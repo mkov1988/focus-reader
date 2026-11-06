@@ -64,7 +64,7 @@ if (!existsSync(NATIVE_DATA)) {
 }
 
 /** Every file this script writes into the Android repo's src/data/. */
-const OUTPUTS = ['catalog.json', 'vibes.json', 'scenes.json', 'story-starts.json', 'about.json', 'rushCovers.ts', 'shelf.ts'];
+const OUTPUTS = ['catalog.json', 'vibes.json', 'scenes.json', 'story-starts.json', 'about.json', 'summaries.json', 'rushCovers.ts', 'shelf.ts'];
 const onlyArg = process.argv.slice(2).find((a) => a.startsWith('--only='));
 const only = onlyArg ? onlyArg.slice('--only='.length).split(',').map((n) => n.trim()).filter(Boolean) : null;
 if (only) {
@@ -180,6 +180,18 @@ if (wanted('about.json')) {
         process.exit(1);
     }
     emit('about.json', aboutJson, 'scripts/deep-starts/meta.json + details.json + levels.json (the deep pass), bundled ids only', Object.keys(about).length);
+}
+
+// summaries.json <- src/data/summaries.json (summaries:build): the Key Ideas
+// shelf's bundled snapshot. The app refreshes it from /summaries-v1.json at
+// runtime (same content, short cache), so a pulled title disappears without a
+// release. The file is absent until the first summaries:build.
+{
+    const p = path.join(ROOT, 'src', 'data', 'summaries.json');
+    if (existsSync(p)) {
+        const summaries = readFileSync(p, 'utf8');
+        emit('summaries.json', summaries, 'src/data/summaries.json (summaries:build)', JSON.parse(summaries).titles.length);
+    }
 }
 
 // The paywall rush's bundled covers <- rush-covers.json + public/covers/.

@@ -33,6 +33,8 @@ Cloudflare Pages project "focus-reader"  →  https://focus-reader-48z.pages.dev
   │                          voice, moods, length, language, chapter count), in
   │                          pieces of 500 ids: book 1342 is in piece 2. The
   │                          directory name IS the version (same contract)
+  │     /summaries/<id>.txt  Key Ideas shelf texts (ids 800001+, scripts/summaries/)
+  │     /summaries-v1.json   the Key Ideas shelf manifest; SHORT cache, it is the kill switch
   │     caching + CORS: public/_headers
   │
   ├── Pages Function  functions/books/[id].js
