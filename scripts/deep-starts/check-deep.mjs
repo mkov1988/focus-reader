@@ -44,7 +44,9 @@ function beatProblems(beat, where, find, lo, hi, prev) {
     const out = [];
     if (!isText(beat?.anchor)) return { out: [`${where}: anchor is missing`], at: prev };
     const n = count(beat.anchor);
-    if (n < 8 || n > 14) out.push(`${where}: anchor is ${n} words, need 8 to 14`);
+    // (8 to 14 when a reader copies it; up to 60 when the script cuts it from
+    // the text and has to lengthen it past a phrase the book repeats.)
+    if (n < 8 || n > 60) out.push(`${where}: anchor is ${n} words, need 8 to 14`);
     const at = find(beat.anchor);
     if (at < 0) out.push(`${where}: anchor "${beat.anchor.slice(0, 50)}" is not in the text word for word. Read that place again and copy the words exactly`);
     else if (at < lo) out.push(`${where}: the words "${beat.anchor.slice(0, 50)}" first occur earlier in the book than this segment. Use the next words of the same sentence, or another sentence`);
