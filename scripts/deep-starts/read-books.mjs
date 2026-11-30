@@ -167,8 +167,10 @@ async function read(job) {
     const book = bookOf(job.id);
     const seg = book.plan.segments.find((s) => s.n === job.n);
     const { prompt, paras } = readerPrompt(book, seg);
+    let problems = null;
     for (let attempt = 0; attempt < 2 && !limitHit; attempt += 1) {
-        const r = parseJson(await ask(READER_MODEL, READER_SYSTEM, prompt, 'low'));
+        const again = problems ? `\n\nYour last answer had these problems. Put them right in a new answer:\n${problems.map((p) => '  ' + p).join('\n')}` : '';
+        const r = parseJson(await ask(READER_MODEL, READER_SYSTEM, prompt + again, 'low'));
         if (!r || !Array.isArray(r.beats)) continue;
         // Each beat's anchor is cut from the text at its paragraph. A beat
         // on a heading moves to the next paragraph of running text; one
@@ -176,7 +178,8 @@ async function read(job) {
         const beats = [];
         let last = -1;
         for (const b of r.beats) {
-            let p = Number(b?.p) - 1;
+            // "p" may come back as 12, "12" or "¶12".
+            let p = Number(String(b?.p ?? '').replace(/\D/g, '')) - 1;
             if (!(p >= 0 && p < paras.length)) continue;
             while (p < paras.length - 1 && paras[p].size < 8) p += 1;
             const start = paras[p].token;
@@ -196,8 +199,11 @@ async function read(job) {
             pace: Number.isInteger(r.pace) ? Math.min(5, Math.max(1, r.pace)) : 3,
             chapterNotes: (Array.isArray(r.chapterNotes) ? r.chapterNotes : []).filter((c) => listed.has(c?.n) && typeof c.note === 'string' && c.note.trim()).map((c) => ({ n: c.n, note: clip(c.note, 24) })),
         };
+        // More beats than asked for: keep an even spread of twelve.
+        if (notes.beats.length > 12) notes.beats = Array.from({ length: 12 }, (_, i) => notes.beats[Math.round(i * (notes.beats.length - 1) / 11)]);
         writeFileSync(path.join(WORK, job.id, `notes-${pad(job.n)}.json`), JSON.stringify(notes, null, 1));
-        if (notesProblems(job.id, job.n).length === 0) return;
+        problems = notesProblems(job.id, job.n);
+        if (problems.length === 0) return;
     }
 }
 

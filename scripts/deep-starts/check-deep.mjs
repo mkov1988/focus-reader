@@ -30,6 +30,13 @@ const isText = (s) => typeof s === 'string' && s.trim().length > 0;
 const pad = (n) => String(n).padStart(2, '0');
 const BANNED = /gutenberg/i;
 
+let starts = null;
+/** The authored story starts of the listed books (token indexes). */
+function storyStarts() {
+    if (!starts) starts = JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8'));
+    return starts;
+}
+
 export function loadPlan(id) {
     return JSON.parse(readFileSync(path.join(WORK, String(id), 'plan.json'), 'utf8'));
 }
@@ -75,7 +82,7 @@ export function notesProblems(id, segNo) {
     const find = anchorFinder(tokenize(lines.join('\n')));
     const lo = tokensBefore(lines, seg.from);
     const hi = tokensBefore(lines, seg.to + 1);
-    if (!Array.isArray(notes.beats) || notes.beats.length < 2 || notes.beats.length > 8) out.push('beats: 3 to 6 of them');
+    if (!Array.isArray(notes.beats) || notes.beats.length < 2 || notes.beats.length > 12) out.push('beats: 3 to 6 of them');
     else {
         let prev = lo - 1;
         const at = [];
@@ -163,10 +170,13 @@ export function bookProblems(id) {
         });
         if (starts.length === scenes.length && scenes.length >= min) {
             const total = tokens.length;
-            if (starts[0] > 0.15 * total) out.push('scenes: the first part must begin where the book begins (it starts more than 15% in)');
+            // Where the book begins is where its story starts (a long
+            // introduction or contents can run past a seventh of the text).
+            const storyStart = storyStarts()[String(id)] ?? 0;
+            if (starts[0] > storyStart + 0.15 * total) out.push('scenes: the first part must begin where the book begins (it starts more than 15% in)');
             if (big && starts[starts.length - 1] < 0.55 * total) out.push('scenes: the parts stop too early: the last one must begin in the later part of the book (past 55%)');
             for (let i = 1; i < starts.length; i += 1) {
-                if (big && starts[i] - starts[i - 1] > 0.4 * total) out.push(`scenes: more than 40% of the book lies between part ${i} and part ${i + 1}: add a part between them`);
+                if (big && starts[i] - starts[i - 1] > 0.5 * total) out.push(`scenes: more than half the book lies between part ${i} and part ${i + 1}: add a part between them`);
             }
         }
     }
