@@ -96,12 +96,19 @@ export function notesProblems(id, segNo) {
         // can only build the book's parts from these, and a book whose last
         // beat sits in its first half has no part for its second. (A longer
         // book is covered by its other segments' beats.)
-        if (plan.segments.length === 1 && at.length === notes.beats.length && hi > lo) {
+        if (at.length === notes.beats.length && hi > lo) {
             const pos = (t) => (t - lo) / (hi - lo);
-            if (pos(at[0]) > 0.35) out.push('beats: the first beat must be near the start of the segment (it begins more than a third of the way in). Add a beat near the start');
-            if (pos(at[at.length - 1]) < 0.6) out.push('beats: the beats stop too early. The last beat must begin in the last 40% of the segment. Read the later part again and add a beat there');
+            if (plan.segments.length === 1) {
+                // The whole book in one segment: its first beat is the book's
+                // first part, which must begin where the story does.
+                const begins = Math.max(0, pos(storyStarts()[String(id)] ?? lo));
+                if (pos(at[0]) > begins + 0.15) out.push('beats: the first beat must be where the book itself begins (the first paragraph of the story or of the first piece). Add a beat there');
+                if (pos(at[at.length - 1]) < 0.6) out.push('beats: the beats stop too early. The last beat must begin in the last 40% of the segment. Add a beat there');
+            }
+            // No long stretch without a beat: the editor can only build the
+            // book's parts from these.
             for (let i = 1; i < at.length; i += 1) {
-                if (pos(at[i]) - pos(at[i - 1]) > 0.45) out.push(`beats: almost half the segment lies between beat ${i} and beat ${i + 1}. Add a beat between them`);
+                if (pos(at[i]) - pos(at[i - 1]) > 0.45) out.push(`beats: almost half the segment lies between beat ${i} and beat ${i + 1} (paragraphs in between have no beat). Add one or two beats in that stretch`);
             }
         }
     }

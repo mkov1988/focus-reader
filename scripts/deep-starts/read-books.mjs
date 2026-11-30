@@ -116,10 +116,14 @@ function bookOf(id) {
 
 /** The anchor for the stretch that starts at token `start`: the words from
  *  there on, as many as it takes for them to occur nowhere earlier. */
-function anchorAt(book, start) {
+function anchorAt(book, from) {
+    // The matcher sees letters and digits only, so an anchor cannot begin on
+    // a bare mark ("§", "*", a dash): begin on the first word after it.
+    let start = from;
+    while (start < book.tokens.length - 1 && !/[a-z0-9]/i.test(book.tokens[start])) start += 1;
     for (let k = 10; k <= 60; k += 4) {
         const anchor = book.tokens.slice(start, start + k).join(' ');
-        if (book.find(anchor) === start) return anchor;
+        if (book.find(anchor) === start) return { anchor, start };
     }
     return null;
 }
@@ -182,12 +186,10 @@ async function read(job) {
             let p = Number(String(b?.p ?? '').replace(/\D/g, '')) - 1;
             if (!(p >= 0 && p < paras.length)) continue;
             while (p < paras.length - 1 && paras[p].size < 8) p += 1;
-            const start = paras[p].token;
-            if (start <= last) continue;
-            const anchor = anchorAt(book, start);
-            if (!anchor) continue;
-            last = start;
-            beats.push({ anchor, label: clip(b.label, 6), recap: clip(b.recap, 30) });
+            const pinned = anchorAt(book, paras[p].token);
+            if (!pinned || pinned.start <= last) continue;
+            last = pinned.start;
+            beats.push({ anchor: pinned.anchor, label: clip(b.label, 6), recap: clip(b.recap, 30) });
         }
         const listed = new Set(seg.chapters.map((c) => c.n));
         const notes = {
@@ -204,6 +206,8 @@ async function read(job) {
         writeFileSync(path.join(WORK, job.id, `notes-${pad(job.n)}.json`), JSON.stringify(notes, null, 1));
         problems = notesProblems(job.id, job.n);
         if (problems.length === 0) return;
+        // Kept for whoever looks into a segment that will not pass.
+        writeFileSync(path.join(WORK, job.id, `raw-${pad(job.n)}.json`), JSON.stringify({ paragraphs: paras.length, problems, answer: r }, null, 1));
     }
 }
 
