@@ -32,11 +32,15 @@ export const meta = {
 // opening and the head of each chapter.
 
 // `books`: [{ id, segments }] (a reference work: { id, segments: 0, reference: true }),
-// or the same as one compact string, "3600:13,2895:5,20851:r".
+// or the same as one compact string, "3600:13,2895:5,20851:r". A book some of
+// whose segments already have passing notes carries the ones still to read:
+// { id, segments: 5, todo: [2, 4] }, "id:5:2.4".
 const BOOKS = typeof (args && args.books) === 'string'
   ? args.books.split(',').filter(Boolean).map((t) => {
-      const [id, n] = t.trim().split(':')
-      return n === 'r' ? { id, segments: 0, reference: true } : { id, segments: Number(n) }
+      const [id, n, todo] = t.trim().split(':')
+      if (n === 'r') return { id, segments: 0, reference: true }
+      // "id:5:2.4": only segments 2 and 4 still need a reader; "id:5:-": none does.
+      return { id, segments: Number(n), ...(todo ? { todo: todo === '-' ? [] : todo.split('.').map(Number) } : {}) }
     })
   : (args && args.books) || []
 const READER = (args && args.reader) || 'haiku'
@@ -57,7 +61,7 @@ const readerPrompt = (id, n) => `You are one of several readers of a public-doma
 
 STEP 1. Read ${WORK}/${id}/seg-${pad(n)}.json. It names the book, your segment's text file ("file", relative to ${ROOT}), the Read calls that cover it ("reads"), and the chapters that start in it ("chapters", possibly empty).
 
-STEP 2. Read the whole segment, in order: make every Read call listed in "reads" on the segment's file, with exactly that offset and limit. Do not skip any and do not stop early.
+STEP 2. Read the whole segment: make every Read call listed in "reads" on the segment's file, with exactly that offset and limit. Send all of those Read calls together in one message (they do not depend on each other), then read their results in order. Do not skip any.
 
 STEP 3. Write your notes to ${WORK}/${id}/notes-${pad(n)}.json as valid JSON with these fields:
   "kind": "story" if this text tells a story (a novel, a tale, a play, a narrative poem, a memoir told as a story). "not-story" for anything else (a reference work, essays, sermons, a collection of poems, a history, a report, a treatise, a collection of letters).
@@ -149,12 +153,13 @@ const results = await pipeline(
   BOOKS,
   async (book) => {
     if (book.reference) return { id: book.id, read: 0 }
+    const todo = book.todo || Array.from({ length: book.segments }, (_, i) => i + 1)
     const read = await parallel(
-      Array.from({ length: book.segments }, (_, i) => () =>
-        agent(readerPrompt(book.id, i + 1), { label: `read ${book.id} ${i + 1}/${book.segments}`, phase: 'Read', schema: OK, effort: 'low', model: READER })
+      todo.map((n) => () =>
+        agent(readerPrompt(book.id, n), { label: `read ${book.id} ${n}/${book.segments}`, phase: 'Read', schema: OK, effort: 'low', model: READER })
       )
     )
-    return { id: book.id, read: read.filter((r) => r && r.passed).length }
+    return { id: book.id, read: book.segments - todo.length + read.filter((r) => r && r.passed).length }
   },
   async (prev, book) => {
     if (book.reference) {

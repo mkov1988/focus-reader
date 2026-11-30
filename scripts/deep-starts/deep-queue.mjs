@@ -21,7 +21,8 @@
  * Each segment lists the chapters that start inside it, the reader's copy
  * of it (deep-work/<id>/seg-NN.txt) and the Read calls that cover it.
  * Prints the chunk as JSON for the workflow's args: [{ id, segments: n }]
- * (a pure reference work: { id, segments: 0, reference: true }).
+ * (a pure reference work: { id, segments: 0, reference: true }; a book some
+ * of whose segments already have passing notes: { id, segments: n, todo: [..] }).
  * Needs public/books/ (node scripts/fetch-data-plane.mjs).
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
@@ -29,6 +30,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listedBooks } from './listed-books.mjs';
 import { partStarts } from './measure-levels.mjs';
+import { notesProblems } from './check-deep.mjs';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -154,7 +156,10 @@ for (const book of wanted) {
         }, null, 1));
     }
     writeFileSync(path.join(WORK, book.id, 'queued'), '');
-    chunk.push(isReference ? { id: book.id, segments: 0, reference: true } : { id: book.id, segments: segments.length });
+    // Segments a reader has already left passing notes for (a run cut short
+    // by a usage limit) are not read again: `todo` lists the ones still to read.
+    const todo = isReference ? [] : segments.map((s) => s.n).filter((n) => notesProblems(book.id, n).length > 0);
+    chunk.push(isReference ? { id: book.id, segments: 0, reference: true } : { id: book.id, segments: segments.length, ...(todo.length < segments.length ? { todo } : {}) });
 }
 console.error(`planned ${chunk.length} books, ${chunk.reduce((n, b) => n + b.segments, 0)} segments; ${left.length} listed books had no authored parts before this chunk`);
 console.log(JSON.stringify(chunk));
