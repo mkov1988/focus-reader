@@ -2,11 +2,11 @@
  * What the pickup page says about every book the app can reach, cut into
  * pieces by id range and served as static files:
  *
- *   node scripts/build-about-pieces.mjs            write public/about-v1/<n>.json
+ *   node scripts/build-about-pieces.mjs            write public/about-v2/<n>.json
  *   node scripts/build-about-pieces.mjs --check    build in memory, write nothing
  *
  * A piece holds PIECE_SPAN consecutive ids: book 1342 is in piece
- * floor(1342 / 500) = 2, public/about-v1/2.json. The app works that out from
+ * floor(1342 / 500) = 2, public/about-v2/2.json. The app works that out from
  * the id alone and downloads only the piece holding the book that was
  * tapped (the Android repo's src/services/aboutPieces.ts), then keeps it on
  * disk. Pieces stay under about 200 KB (the builder refuses a bigger one).
@@ -20,8 +20,13 @@
  * these.
  *
  * The directory name IS the version (the starts-v1.json rule): a published
- * about-v1 piece is never changed in place. New data for books already
- * served ships as about-v2 and one constant in the app.
+ * piece is never changed in place. New data for books already served ships
+ * under the next name (VERSION below) and one constant in the app. about-v1
+ * (2026-11-28) stays on the site for installs that still ask for it. about-v2
+ * (2026-11-30) adds a Language level for verse and plays, the language of a
+ * text that is not English, a Pace (rated where a model read the book,
+ * measured otherwise), chapter counts from the fixed chapter finder, and for
+ * search-only books a model has read: pacing, cast and parts.
  *
  * LEGAL.md: nothing served may carry the word "Gutenberg". A hook or era
  * that does is left out (the book keeps its measures), and the build fails
@@ -32,7 +37,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = path.join(ROOT, 'public', 'about-v1');
+const VERSION = 'about-v2';
+const OUT = path.join(ROOT, 'public', VERSION);
 export const PIECE_SPAN = 500;
 const MAX_PIECE_BYTES = 200 * 1024;
 const VOICES = new Set(['first-person', 'third-person', 'verse', 'play', 'letters', 'diary']);
@@ -43,12 +49,25 @@ const check = process.argv.includes('--check');
 const meta = JSON.parse(readFileSync(path.join(ROOT, 'scripts', 'deep-starts', 'meta.json'), 'utf8'));
 const levels = JSON.parse(readFileSync(path.join(ROOT, 'scripts', 'deep-starts', 'levels.json'), 'utf8'));
 const level = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
+const details = JSON.parse(readFileSync(path.join(ROOT, 'scripts', 'deep-starts', 'details.json'), 'utf8'));
+const listed = new Set(Object.keys(JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8'))));
+// Parts of search-only books a model has read, anchors already resolved to
+// word indexes against the served text (build-read-parts.mjs).
+const readPartsPath = path.join(ROOT, 'scripts', 'deep-starts', 'read-parts.json');
+const readParts = existsSync(readPartsPath) ? JSON.parse(readFileSync(readPartsPath, 'utf8')) : {};
+// The export's rule for a cast line: "Name, what they are".
+const splitCast = (line) => {
+    const whole = String(line).trim();
+    const m = /^(.{2,48}?)(?::\s+|\s+[—–]\s+|,\s+)(\S.*)$/.exec(whole);
+    if (!m || /\b(?:who|whose|whom|that|which|is|are|was|were)\b/i.test(m[1])) return ['', whole];
+    return [m[1], m[2]];
+};
 const text = (v) => (typeof v === 'string' ? v.replace(/&amp;/gi, '&').replace(/\s+/g, ' ').trim() : '');
 
 const pieces = new Map();
 const dropped = [];
 let books = 0;
-const tally = { hook: 0, era: 0, voice: 0, tags: 0, words: 0, language: 0, chapters: 0 };
+const tally = { hook: 0, era: 0, voice: 0, tags: 0, words: 0, language: 0, chapters: 0, lang: 0, pace: 0, pacing: 0, cast: 0, parts: 0 };
 for (const id of new Set([...Object.keys(meta), ...Object.keys(levels)])) {
     if (!/^\d+$/.test(id)) continue;
     const m = meta[id] ?? {};
@@ -69,6 +88,18 @@ for (const id of new Set([...Object.keys(meta), ...Object.keys(levels)])) {
     if (Number.isInteger(l.words) && l.words > 0) entry.words = l.words;
     if (level(l.language)) entry.language = l.language;
     if (Number.isInteger(l.chapters) && l.chapters > 0) entry.chapters = l.chapters;
+    if (typeof l.lang === 'string' && l.lang) entry.lang = l.lang;
+    // Pace: rated by a model that read the book, else measured (pace-model.mjs).
+    if (level(l.pace ?? l.paceEst)) entry.pace = l.pace ?? l.paceEst;
+    // A book outside the lists that a model has read whole carries what the
+    // listed books bundle: its pacing sentence, its cast and its parts.
+    const d = details[id];
+    if (!listed.has(id) && d) {
+        if (text(d.pacing) && !BANNED.test(d.pacing)) entry.pacing = text(d.pacing);
+        const cast = (Array.isArray(d.cast) ? d.cast : []).map(splitCast).filter((c) => !BANNED.test(c.join(' ')));
+        if (cast.length) entry.cast = cast;
+        if (Array.isArray(readParts[id]) && readParts[id].length) entry.parts = readParts[id];
+    }
     if (Object.keys(entry).length === 0) continue;
     for (const k of Object.keys(entry)) tally[k] += 1;
     books += 1;
@@ -96,6 +127,6 @@ if (!check) {
     for (const f of existsSync(OUT) ? readdirSync(OUT) : []) if (!files.has(f)) unlinkSync(path.join(OUT, f));
     for (const [f, json] of files) writeFileSync(path.join(OUT, f), json);
 }
-console.log(`${check ? 'would write' : 'wrote'} ${files.size} pieces to public/about-v1/: ${books} books, ${(total / 1024 / 1024).toFixed(1)} MB in all, biggest ${(biggest / 1024).toFixed(0)} KB`);
-console.log(`  with a hook ${tally.hook}, era ${tally.era}, voice ${tally.voice}, moods ${tally.tags}, length ${tally.words}, language ${tally.language}, chapters ${tally.chapters}`);
+console.log(`${check ? 'would write' : 'wrote'} ${files.size} pieces to public/${VERSION}/: ${books} books, ${(total / 1024 / 1024).toFixed(1)} MB in all, biggest ${(biggest / 1024).toFixed(0)} KB`);
+console.log(`  with a hook ${tally.hook}, era ${tally.era}, voice ${tally.voice}, moods ${tally.tags}, length ${tally.words}, language ${tally.language}, chapters ${tally.chapters}, not in English ${tally.lang}, pace ${tally.pace}, pacing ${tally.pacing}, cast ${tally.cast}, parts ${tally.parts}`);
 if (dropped.length) console.log(`  hook or era left out for carrying the word "Gutenberg": ${dropped.length} books (${dropped.slice(0, 12).join(', ')}${dropped.length > 12 ? ', …' : ''})`);

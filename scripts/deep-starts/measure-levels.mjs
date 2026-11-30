@@ -67,6 +67,7 @@ import { fork } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
+import { loadPaceModel, paceEstimate } from './pace-model.mjs';
 
 const SELF = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(SELF), '..', '..');
@@ -473,6 +474,7 @@ async function main() {
     const VOCAB_ONLY = new Set(['play', 'verse', 'mostly short lines']);
     const vocabScore = (r) => (WEIGHTS.rare * scaled(r, 'rare') + WEIGHTS.long * scaled(r, 'long')) / (WEIGHTS.rare + WEIGHTS.long);
     const level = (s) => 1 + LANGUAGE_BANDS.filter((cut) => s >= cut).length;
+    const paceModel = loadPaceModel();
     const banded = {};
     for (const m of measured) {
         const r = rates(m);
@@ -485,6 +487,10 @@ async function main() {
             // fairly sure) that holds up as parts.
             chapters: (m.conf !== 'none' && partStarts(m.starts ?? [], m.from, m.to).length) || null,
             lang: m.lang || null,
+            // A measured pace (pace-model.mjs), for the same books that can
+            // be given a Language level, and only while no model has rated
+            // the book: a rated pace always wins.
+            paceEst: untrusted(m.id, m, r) || m.lang ? null : paceEstimate(paceModel, m, meta[m.id]),
         };
     }
 
@@ -512,6 +518,7 @@ async function main() {
         if (prev.pace) entry.pace = prev.pace;
         if (b ? b.chapters : prev.chapters) entry.chapters = b ? b.chapters : prev.chapters;
         if (b ? b.lang : prev.lang) entry.lang = b ? b.lang : prev.lang;
+        if (!entry.pace && b && b.paceEst) entry.paceEst = b.paceEst;
         if (Object.keys(entry).length) next[id] = entry;
     }
     const keys = Object.keys(next).sort((a, b) => Number(a) - Number(b) || a.localeCompare(b));
