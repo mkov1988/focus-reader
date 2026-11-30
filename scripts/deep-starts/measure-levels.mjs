@@ -108,6 +108,27 @@ const MAX_RARE = 0.15;
 /** A scaled measure counts at most this far from the middle, so a handful of
  *  extreme texts cannot stretch the scale for everyone else. */
 const CLIP = 3;
+/** A few words each language uses constantly and the others seldom do:
+ *  enough to tell which language a whole book is in. */
+const STOP_WORDS = {
+    en: 'the and of that was his with for had which',
+    fr: 'les des une dans est pour qui pas vous cette',
+    de: 'der und das ist nicht mit den von sie auch',
+    es: 'los las una del por con para pero como más',
+    it: 'che non per una della gli sono anche più questo',
+    la: 'est non cum quod qui sed ut atque enim autem',
+    nl: 'het een van dat niet zijn voor maar ook werd',
+    pt: 'não uma com para dos das mais como foi ele',
+    fi: 'ja on ei oli että se hän kun mutta niin',
+    sv: 'och att det som är på för inte jag hade',
+    da: 'og det at er til af ikke jeg havde var',
+    eo: 'la kaj de en estas al ne mi li por',
+    pl: 'nie na się że jest to jak ale po co',
+    hu: 'az és hogy nem is egy de volt csak meg',
+    tl: 'ang ng sa na at mga ay si ko niya',
+};
+const STOP_LANGS = new Map();
+for (const [lang, list] of Object.entries(STOP_WORDS)) for (const w of list.split(' ')) STOP_LANGS.set(w, [...(STOP_LANGS.get(w) ?? []), lang]);
 const NOT_PROSE_TITLE = /\b(dictionary|encyclop|glossary|lexicon|thesaurus|almanac|catalogue|catalog|handbook|cook ?book|recipes|gazetteer|concordance|index|tables)\b/i;
 /**
  * Which of a book's chapter starts make parts the pickup page can show. This
@@ -219,8 +240,37 @@ if (!invoked) {
                     if (!common.has(letters.toLowerCase())) rare += 1;
                 }
             });
+            // How the prose moves (the Pace estimate, pace-model.json): how
+            // much of it is speech, how long its paragraphs run, how often it
+            // exclaims or asks, how many commas a sentence carries.
+            let paras = 0;
+            let quoteParas = 0;
+            for (const para of parsed.paragraphs) {
+                const first = para[0];
+                if (!first || first.id < from || first.id >= to) continue;
+                paras += 1;
+                if (/^["“‘'«—–]/.test(first.word)) quoteParas += 1;
+            }
+            let exq = 0;
+            let commas = 0;
+            const langHits = {};
+            let scriptOther = '';
+            const scripts = { el: 0, ru: 0, zh: 0 };
+            for (let i = from; i < to; i += 1) {
+                const w = parsed.tokens[i].word;
+                if (/[!?]["”’')\]]*$/.test(w)) exq += 1;
+                if (w.includes(',')) commas += 1;
+                const lw = w.toLowerCase().replace(/[^\p{L}]/gu, '');
+                const langs = STOP_LANGS.get(lw);
+                if (langs) for (const l of langs) langHits[l] = (langHits[l] ?? 0) + 1;
+                if (/[\u0370-\u03FF]/.test(w)) scripts.el += 1; else if (/[\u0400-\u04FF]/.test(w)) scripts.ru += 1; else if (/[\u4E00-\u9FFF\u3040-\u30FF]/.test(w)) scripts.zh += 1;
+            }
+            for (const [k, n] of Object.entries(scripts)) if (n > 0.3 * (to - from)) scriptOther = k;
+            const best = Object.entries(langHits).sort((a, b) => b[1] - a[1])[0];
+            // The language the text is in, when it is plainly not English.
+            const lang = scriptOther || (best && best[0] !== 'en' && best[1] > 2 * (langHits.en ?? 0) && best[1] > 0.02 * (to - from) ? best[0] : '');
             const line = {
-                id, words: to - from, sentences, long, lower, rare,
+                id, words: to - from, sentences, long, lower, rare, paras, quoteParas, exq, commas, ...(lang ? { lang } : {}),
                 shortLines: +shortLineShare(text, from, to, parsed.tokens.length).toFixed(4),
                 // What the reader's parser makes of the book's own chapters
                 // (the pickup page's parts for a book with no authored ones):
@@ -414,16 +464,27 @@ async function main() {
         return { mid: q(0.5), spread: (q(0.75) - q(0.25)) / 1.349 || 1 };
     };
     const st = Object.fromEntries(Object.keys(WEIGHTS).map((k) => [k, stats(k)]));
-    const score = (r) => Object.entries(WEIGHTS).reduce((sum, [k, w]) => sum + w * Math.max(-CLIP, Math.min(CLIP, (r[k] - st[k].mid) / st[k].spread)), 0);
+    const scaled = (r, k) => Math.max(-CLIP, Math.min(CLIP, (r[k] - st[k].mid) / st[k].spread));
+    const score = (r) => Object.entries(WEIGHTS).reduce((sum, [k, w]) => sum + w * scaled(r, k), 0);
+    // Verse and plays: sentence length means nothing there (a line of verse
+    // is not a sentence, a speech prefix is not a word of the speech), so
+    // they are graded on vocabulary alone, the other two measures at their
+    // own weights.
+    const VOCAB_ONLY = new Set(['play', 'verse', 'mostly short lines']);
+    const vocabScore = (r) => (WEIGHTS.rare * scaled(r, 'rare') + WEIGHTS.long * scaled(r, 'long')) / (WEIGHTS.rare + WEIGHTS.long);
     const level = (s) => 1 + LANGUAGE_BANDS.filter((cut) => s >= cut).length;
     const banded = {};
     for (const m of measured) {
         const r = rates(m);
-        const why = untrusted(m.id, m, r);
+        let why = untrusted(m.id, m, r);
+        let s = why ? null : score(r);
+        if (why && VOCAB_ONLY.has(why) && m.words >= MIN_WORDS && r.rare !== null && r.rare <= MAX_RARE) { s = vocabScore(r); why = null; }
         banded[m.id] = {
-            words: m.words, score: why ? null : score(r), language: why ? null : HAND_LEVELS[m.id] ?? level(score(r)), why, r,
-            // The book's own chapters, only where the parser is sure of them.
-            chapters: (m.conf === 'high' && partStarts(m.starts ?? [], m.from, m.to).length) || null,
+            words: m.words, score: s, language: why ? null : HAND_LEVELS[m.id] ?? level(s), why, r,
+            // The book's own chapters, where the parser found a list (sure or
+            // fairly sure) that holds up as parts.
+            chapters: (m.conf !== 'none' && partStarts(m.starts ?? [], m.from, m.to).length) || null,
+            lang: m.lang || null,
         };
     }
 
@@ -450,6 +511,7 @@ async function main() {
         if (b ? b.language : prev.language) entry.language = b ? b.language : prev.language;
         if (prev.pace) entry.pace = prev.pace;
         if (b ? b.chapters : prev.chapters) entry.chapters = b ? b.chapters : prev.chapters;
+        if (b ? b.lang : prev.lang) entry.lang = b ? b.lang : prev.lang;
         if (Object.keys(entry).length) next[id] = entry;
     }
     const keys = Object.keys(next).sort((a, b) => Number(a) - Number(b) || a.localeCompare(b));
@@ -460,6 +522,6 @@ async function main() {
     const notServed = Object.values(measures).filter((m) => m.missing).length;
     console.log(`levels.json: ${keys.length} books (${keys.filter((k) => next[k].words).length} with a length, ${keys.filter((k) => next[k].language).length} with a language level); language 1..5 = ${levels.join(' / ')}`);
     console.log(`no language level: ${Object.entries(whys).sort((a, b) => b[1] - a[1]).map(([w, n]) => `${w} ${n}`).join(', ')}; not served ${notServed}`);
-    const high = measured.filter((m) => m.conf === 'high').length;
-    console.log(`chapters: the parser is sure of them in ${high} of ${measured.length} books, and ${Object.values(banded).filter((x) => x.chapters).length} of those lists make parts the page can show`);
+    const found = measured.filter((m) => m.conf !== 'none').length;
+    console.log(`chapters: the parser finds a list in ${found} of ${measured.length} books, and ${Object.values(banded).filter((x) => x.chapters).length} of those lists make parts the page can show; not in English: ${Object.values(banded).filter((x) => x.lang).length}`);
 }

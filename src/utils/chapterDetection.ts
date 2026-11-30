@@ -279,7 +279,7 @@ function dropTableOfContents(candidates: Candidate[]): Candidate[] {
 function detectDialect(
     lines: string[],
     offsets: number[],
-): { candidates: Candidate[]; dialect: string } | null {
+): { candidates: Candidate[]; dialect: string; confirmed?: boolean } | null {
     const keyword = collect(
         lines,
         offsets,
@@ -344,14 +344,64 @@ function detectDialect(
     // Prefer dialects that carry the most meaning. Keyword and roman-title
     // headings are unambiguous; bare numerals are a last resort because lone
     // numbers/numerals show up in tables, dates, and stray lines.
+    //
+    // But a list that is itself a contents page must not win. Many books set
+    // their contents in one dialect ("I. The Old Sea-Dog at the Admiral
+    // Benbow") and their chapters in another (a bare "I"): the contents then
+    // pass for the chapters, every "chapter" is a line long, and the real
+    // headings are never looked at (a quarter of the lists this detector was
+    // sure of, measured over the catalog, 2026-11-30). So a contents-like
+    // list is passed over when a later dialect has a list with chapters'
+    // worth of words between its headings. When the two number alike, the
+    // body headings are confirmed by the book's own contents and take its
+    // titles. With no better list the first one stands, as it always did.
+    const total = lines.length ? offsets[lines.length - 1] + lines[lines.length - 1].trim().split(/\s+/).filter(Boolean).length : 0;
     const ranked = [keyword, romanTitle, bareRoman, bareNumeric];
+    let first: { candidates: Candidate[]; dialect: string } | null = null;
+    let contents: Candidate[] | null = null;
     for (const candidates of ranked) {
         const deduped = dropTableOfContents(candidates);
-        if (deduped.length >= MIN_CHAPTERS) {
+        if (deduped.length < MIN_CHAPTERS) continue;
+        if (!first) first = { candidates: deduped, dialect: deduped[0].dialect };
+        if (!looksLikeContents(deduped, total)) {
+            if (contents && sameNumbering(contents, deduped)) {
+                const titled = deduped.map((c, i) => ({ ...c, title: contentsTitle(contents![i].title) || c.title }));
+                return { candidates: titled, dialect: deduped[0].dialect, confirmed: true };
+            }
             return { candidates: deduped, dialect: deduped[0].dialect };
         }
+        if (!contents) contents = deduped;
     }
-    return null;
+    return first;
+}
+
+/** A heading with fewer words than this before the next one has no chapter
+ *  under it: a contents entry, or a part title set above its first chapter. */
+const BODILESS_WORDS = 150;
+/** More bodiless headings than this share and the list is a contents page. */
+const CONTENTS_SHARE = 0.3;
+
+function looksLikeContents(list: Candidate[], totalWords: number): boolean {
+    let bodiless = 0;
+    for (let i = 0; i < list.length; i++) {
+        const next = i + 1 < list.length ? list[i + 1].wordIndex : totalWords;
+        if (next - list[i].wordIndex < BODILESS_WORDS) bodiless += 1;
+    }
+    return bodiless > CONTENTS_SHARE * list.length;
+}
+
+/** "chapter:12" and "12" number alike. */
+const numberOf = (key: string): string => key.slice(key.lastIndexOf(':') + 1);
+
+function sameNumbering(a: Candidate[], b: Candidate[]): boolean {
+    if (a.length !== b.length) return false;
+    for (let i = 0; i < a.length; i++) if (numberOf(a[i].key) !== numberOf(b[i].key)) return false;
+    return true;
+}
+
+/** A contents entry's title without its dot leaders and page number. */
+function contentsTitle(title: string): string {
+    return title.replace(/(?:\s*[.·]){2,}\s*\d*\s*$/, '').replace(/\s{2,}\d+\s*$/, '').replace(/\s+/g, ' ').trim();
 }
 
 /**
@@ -415,8 +465,10 @@ export function detectChapters(text: string): ChapterDetection {
 
     // Unambiguous, named dialects are high confidence; bare numerals are
     // structurally plausible but easy to false-positive on, so cap at medium.
+    // Bare numerals that the book's own contents confirm are as sure as a
+    // named dialect.
     const confidence: ChapterConfidence =
-        result.dialect === 'keyword' || result.dialect === 'roman-title'
+        result.dialect === 'keyword' || result.dialect === 'roman-title' || result.confirmed
             ? 'high'
             : 'medium';
 
