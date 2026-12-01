@@ -6,7 +6,7 @@
  *   node scripts/build-about-pieces.mjs --check    build in memory, write nothing
  *
  * A piece holds PIECE_SPAN consecutive ids: book 1342 is in piece
- * floor(1342 / 500) = 2, public/about-v2/2.json. The app works that out from
+ * floor(1342 / 250) = 5, public/about-v2/5.json. The app works that out from
  * the id alone and downloads only the piece holding the book that was
  * tapped (the Android repo's src/services/aboutPieces.ts), then keeps it on
  * disk. Pieces stay under about 200 KB (the builder refuses a bigger one).
@@ -39,7 +39,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VERSION = 'about-v2';
 const OUT = path.join(ROOT, 'public', VERSION);
-export const PIECE_SPAN = 500;
+// about-v1 was cut at 500 ids a piece. about-v2 carries the parts of the books a
+// model has read, so it is cut at 250 to keep every piece well under the limit.
+export const PIECE_SPAN = 250;
 const MAX_PIECE_BYTES = 200 * 1024;
 const VOICES = new Set(['first-person', 'third-person', 'verse', 'play', 'letters', 'diary']);
 const TAGS = new Set(['cozy', 'adventurous', 'grim', 'romantic', 'funny', 'eerie', 'contemplative', 'thrilling', 'tragic', 'whimsical', 'philosophical', 'pastoral']);
