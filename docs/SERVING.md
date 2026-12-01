@@ -17,6 +17,10 @@ Cloudflare Pages project "focus-reader"  →  https://focus-reader-48z.pages.dev
   │     /covers/<id>.webp    1,468 covers (same)
   │     /starts-v1.json      54,525 deep-catalog story starts (filename IS the version)
   │     /narration-v1.json   which books have narration, by voice (same contract)
+  │     /about-v2/<n>.json   the same, second version (2026-12-01): adds a Language
+  │                          level for verse and plays, a measured Pace, "not in
+  │                          English", and chapter counts from the fixed chapter
+  │                          finder. about-v1 stays for installs that still ask for it
   │     /about-v1/<n>.json   what the pickup page says about each book (hook, era,
   │                          voice, moods, length, language, chapter count), in
   │                          pieces of 500 ids: book 1342 is in piece 2. The
