@@ -29,6 +29,11 @@ export default defineConfig({
       injectRegister: 'auto',
       workbox: {
         globPatterns: ['**/*.{js,css,html,woff2}'],
+        // Deploy plumbing, not a feature: the retired web app bundles
+        // src/data/scenes.json, which grew past the 2 MiB precache default
+        // (the build then FAILS) once the deep pass covered every listed
+        // book (2026-11-30, 3.4 MB). The Pages deploy builds this app.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         runtimeCaching: [
           {
             urlPattern: ({ request }) => request.destination === 'image',
