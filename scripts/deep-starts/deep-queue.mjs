@@ -7,6 +7,13 @@
  *   node scripts/deep-starts/deep-queue.mjs --ids 5197,100 plan these books
  *   node scripts/deep-starts/deep-queue.mjs --left         only say how many are left
  *   node scripts/deep-starts/deep-queue.mjs --requeue      put back the planned books a finished chunk left without a result
+ *   node scripts/deep-starts/deep-queue.mjs --popular --count 50
+ *       the same for the search-only books, most downloaded first
+ *       (popular.json, popular-queue.mjs). Their texts are not in public/books:
+ *       each is fetched once from the Pages site into mirror/books/<id>.txt.
+ *       Left out: a book with no Language level (a dictionary, a list, a text
+ *       not in English), a book of over POPULAR_MAX_WORDS words, and a book a
+ *       model has already read (details.json). Their ledger is search-deep.json.
  *
  * A whole book does not fit in one reader's head, so each is cut into
  * segments of about SEGMENT_BYTES at paragraph breaks. One reader takes each
@@ -53,11 +60,57 @@ const meta = JSON.parse(readFileSync(path.join(DIR, 'meta.json'), 'utf8'));
 // Nobody reads one through, and neither does this pass: one agent looks at
 // its opening and the head of each chapter (wf-listed-deep.mjs).
 const reference = new Set(JSON.parse(readFileSync(path.join(DIR, 'listed-reference.json'), 'utf8')));
-const ledger = existsSync(path.join(DIR, 'listed-deep.json')) ? JSON.parse(readFileSync(path.join(DIR, 'listed-deep.json'), 'utf8')) : {};
-const all = listedBooks();
-const hasText = (b) => existsSync(path.join(ROOT, 'public', 'books', `${b.id}.txt`));
+const popular = args.includes('--popular');
+/** The longest search-only book a model reads (about 15 segments). */
+const POPULAR_MAX_WORDS = 600000;
+const ledgerFile = path.join(DIR, popular ? 'search-deep.json' : 'listed-deep.json');
+const ledger = existsSync(ledgerFile) ? JSON.parse(readFileSync(ledgerFile, 'utf8')) : {};
+const levels = popular ? JSON.parse(readFileSync(path.join(DIR, 'levels.json'), 'utf8')) : {};
+const read = popular ? JSON.parse(readFileSync(path.join(DIR, 'details.json'), 'utf8')) : {};
+/** The ranked search-only books, most downloaded first: the ranking's pages
+ *  from the first up to the first one not fetched yet (a page holds the next
+ *  32 books down the ranking, so this is exact while the fetch still runs). */
+function rankedBooks() {
+    const pages = JSON.parse(readFileSync(path.join(DIR, 'popular.json'), 'utf8')).pages;
+    const listed = new Set(Object.keys(JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8'))));
+    const seen = new Set();
+    const out = [];
+    for (let n = 1; pages[n]; n += 1) {
+        for (const b of pages[n]) {
+            const l = levels[b.id] ?? {};
+            if (listed.has(b.id) || seen.has(b.id) || !l.words) continue;
+            seen.add(b.id);
+            if (Number.isInteger(l.language) && !l.lang && l.words <= POPULAR_MAX_WORDS && !read[b.id]) out.push(b);
+        }
+    }
+    return out;
+}
+const all = popular ? rankedBooks() : listedBooks();
+const relOf = (b) => (popular ? `mirror/books/${b.id}.txt` : `public/books/${b.id}.txt`);
+const hasText = (b) => popular || existsSync(path.join(ROOT, relOf(b)));
+/** A search-only book's text, as the app reads it, fetched once. */
+async function fetchText(b) {
+    const file = path.join(ROOT, relOf(b));
+    if (existsSync(file)) return true;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+        try {
+            const res = await fetch(`https://focus-reader-48z.pages.dev/books/${b.id}.txt`, { signal: AbortSignal.timeout(60000) });
+            if (res.ok && !(res.headers.get('content-type') || '').includes('text/html')) {
+                mkdirSync(path.dirname(file), { recursive: true });
+                writeFileSync(file, await res.text());
+                return true;
+            }
+            if (res.status === 404) return false;
+        } catch { /* try again */ }
+        await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
+    }
+    return false;
+}
 // Left to do: no authored parts, not in the ledger of this pass.
-const left = all.filter((b) => !src[b.id] && !ledger[b.id] && hasText(b));
+// (A search-only book two runs could not get past the checks is given up on:
+// read-books.mjs counts the runs in deep-work/<id>/tries.)
+const givenUp = (b) => popular && existsSync(path.join(WORK, b.id, 'tries')) && Number(readFileSync(path.join(WORK, b.id, 'tries'), 'utf8')) >= 2;
+const left = all.filter((b) => !src[b.id] && !ledger[b.id] && hasText(b) && !givenUp(b));
 // Left to read: of those, the ones with no composed result waiting to be
 // gathered (build-listed-chunk.mjs).
 // gathered (build-listed-chunk.mjs) and that are not out with a reader now
@@ -73,13 +126,22 @@ if (args.includes('--requeue')) {
     console.log(`${n} planned books had no result and are back in the queue`);
     process.exit(0);
 }
-if (args.includes('--left')) { console.log(`${left.length} listed books still have no authored parts`); process.exit(0); }
+if (args.includes('--left')) { console.log(popular ? `${left.length} ranked search-only books are still to read` : `${left.length} listed books still have no authored parts`); process.exit(0); }
 const wanted = opt('--ids') ? opt('--ids').split(',').map((id) => all.find((b) => b.id === id.trim())).filter(Boolean) : unread.slice(0, Number(opt('--count') ?? 50));
 
 const tp = loadTextProcessing();
 const chunk = [];
+if (popular) {
+    // Sixteen fetches at a time; a book whose text will not come is left out.
+    const got = new Set();
+    let next = 0;
+    await Promise.all(Array.from({ length: 16 }, async () => {
+        while (next < wanted.length) { const b = wanted[next++]; if (await fetchText(b)) got.add(b.id); }
+    }));
+    for (let i = wanted.length - 1; i >= 0; i -= 1) if (!got.has(wanted[i].id)) wanted.splice(i, 1);
+}
 for (const book of wanted) {
-    const rel = `public/books/${book.id}.txt`;
+    const rel = relOf(book);
     const text = readFileSync(path.join(ROOT, rel), 'utf8').replace(/\r\n?/g, '\n');
     const lines = text.split('\n');
     const parsed = tp.parseText(text);
@@ -161,5 +223,5 @@ for (const book of wanted) {
     const todo = isReference ? [] : segments.map((s) => s.n).filter((n) => notesProblems(book.id, n).length > 0);
     chunk.push(isReference ? { id: book.id, segments: 0, reference: true } : { id: book.id, segments: segments.length, ...(todo.length < segments.length ? { todo } : {}) });
 }
-console.error(`planned ${chunk.length} books, ${chunk.reduce((n, b) => n + b.segments, 0)} segments; ${left.length} listed books had no authored parts before this chunk`);
+console.error(`planned ${chunk.length} books, ${chunk.reduce((n, b) => n + b.segments, 0)} segments; ${left.length} ${popular ? 'ranked search-only books were unread' : 'listed books had no authored parts'} before this chunk`);
 console.log(JSON.stringify(chunk));

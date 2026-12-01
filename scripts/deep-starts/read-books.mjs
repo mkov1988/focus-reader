@@ -5,6 +5,7 @@
  *
  *   node scripts/deep-starts/read-books.mjs --count 100
  *   node scripts/deep-starts/read-books.mjs --ids 5197,10007
+ *   node scripts/deep-starts/read-books.mjs --popular --count 100   search-only books, most downloaded first
  *
  * Why this exists: run as workflow agents, a reader took about eleven turns
  * (open its brief, five Read calls, write notes, run the check, re-read to
@@ -322,8 +323,10 @@ ${heads ? `THE CHAPTERS:\n${heads}` : '(no chapters)'}`;
 
 // ── The run ─────────────────────────────────────────────────────────────
 const started = Date.now();
-execFileSync('node', [path.join(DIR, 'deep-queue.mjs'), '--requeue'], { cwd: ROOT });
-const planArgs = args.includes('--ids') ? ['--ids', opt('--ids')] : ['--count', opt('--count', '50')];
+// --popular: the search-only books, most downloaded first (deep-queue.mjs).
+const which = args.includes('--popular') ? ['--popular'] : [];
+execFileSync('node', [path.join(DIR, 'deep-queue.mjs'), ...which, '--requeue'], { cwd: ROOT });
+const planArgs = [...which, ...(args.includes('--ids') ? ['--ids', opt('--ids')] : ['--count', opt('--count', '50')])];
 const chunk = JSON.parse(execFileSync('node', [path.join(DIR, 'deep-queue.mjs'), ...planArgs], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 }).toString());
 const reads = chunk.filter((b) => !b.reference).flatMap((b) => (b.todo ?? Array.from({ length: b.segments }, (_, i) => i + 1)).map((n) => ({ id: b.id, n })));
 console.log(`${chunk.length} books, ${reads.length} segments to read (${chunk.filter((b) => b.reference).length} reference works)`);
@@ -343,4 +346,10 @@ await pool(ready, EDITORS, async (b) => {
 const unread = chunk.filter((b) => !ready.includes(b)).map((b) => b.id);
 console.log(`composed ${composed.length} of ${chunk.length} in ${Math.round((Date.now() - started) / 60000)} min; editor could not pass the check: ${failed.join(', ') || 'none'}; readers left a segment without passing notes: ${unread.join(', ') || 'none'}`);
 for (const [m, u] of Object.entries(usage)) console.log(`  ${m}: ${u.calls} calls, ${Math.round((u.input + u.cacheWrite) / 1000)}k tokens in, ${Math.round(u.cacheRead / 1000)}k re-read, ${Math.round(u.output / 1000)}k out`);
+// A run that ended without a result for a book counts against it (not a run
+// the usage limit cut short): deep-queue.mjs --popular gives up after two.
+if (!limitHit) for (const id of [...failed, ...unread]) {
+    const file = path.join(WORK, id, 'tries');
+    writeFileSync(file, String((existsSync(file) ? Number(readFileSync(file, 'utf8')) : 0) + 1));
+}
 if (limitHit) console.log('STOPPED: the usage limit was reached. Notes written so far are kept; run again after it resets.');

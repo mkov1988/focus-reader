@@ -31,9 +31,10 @@ const pad = (n) => String(n).padStart(2, '0');
 const BANNED = /gutenberg/i;
 
 let starts = null;
-/** The authored story starts of the listed books (token indexes). */
+/** Where each book's story starts (token indexes). */
 function storyStarts() {
-    if (!starts) starts = JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8'));
+    // (A search-only book's start is in the served deep starts.)
+    if (!starts) starts = { ...JSON.parse(readFileSync(path.join(ROOT, 'public', 'starts-v1.json'), 'utf8')).starts, ...JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8')) };
     return starts;
 }
 

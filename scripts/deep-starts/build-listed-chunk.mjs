@@ -43,9 +43,14 @@ const clean = (s) => String(s ?? '').replace(/&amp;/gi, '&').replace(/\s+/g, ' '
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
 const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
+// A search-only book (deep-queue.mjs --popular) has a ledger of its own.
+const SEARCH_LEDGER = path.join(DIR, 'search-deep.json');
+const searchLedger = existsSync(SEARCH_LEDGER) ? JSON.parse(readFileSync(SEARCH_LEDGER, 'utf8')) : {};
+const listed = new Set(Object.keys(JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'story-starts.json'), 'utf8'))));
+const ledgerOf = (id) => (listed.has(id) ? ledger : searchLedger);
 const src = JSON.parse(readFileSync(path.join(ROOT, 'data-src', 'scenes-src.json'), 'utf8'));
 const levels = JSON.parse(readFileSync(LEVELS, 'utf8'));
-const chunkNo = 1 + Math.max(0, ...readdirSync(RESULTS).map((f) => Number(/^listed-(\d+)\.json$/.exec(f)?.[1] ?? 0)));
+const chunkNo = 1 + Math.max(0, ...readdirSync(RESULTS).map((f) => Number(/^(?:listed|search)-(\d+)\.json$/.exec(f)?.[1] ?? 0)));
 
 /** A chapter's anchor: the words of the text from its first word on, as
  *  many as it takes for them to occur nowhere earlier. Null if 240 words do
@@ -65,7 +70,7 @@ function chapterAnchor(tokens, find, lines, chapter) {
 const books = [];
 const skipped = [];
 for (const id of existsSync(WORK) ? readdirSync(WORK) : []) {
-    if (only ? !only.has(id) : Boolean(ledger[id] || src[id])) continue;
+    if (only ? !only.has(id) : Boolean(ledgerOf(id)[id] || src[id])) continue;
     if (!existsSync(path.join(WORK, id, 'result.json'))) continue;
     const problems = bookProblems(id);
     if (problems.length) { skipped.push(`#${id}: ${problems[0]}`); continue; }
@@ -105,16 +110,18 @@ for (const id of existsSync(WORK) ? readdirSync(WORK) : []) {
         snipShort: null,
         snipStory: null,
     });
-    ledger[id] = { story: !r.nonNarrative, parts: bare ? 'none' : keepsChapters ? 'chapters' : 'authored', chunk: chunkNo };
+    ledgerOf(id)[id] = { story: !r.nonNarrative, parts: bare ? 'none' : keepsChapters ? 'chapters' : 'authored', chunk: chunkNo };
     if (paced) levels[id] = { ...(levels[id] ?? {}), pace: r.pace };
 }
 
 if (!books.length) { console.log(`nothing to gather (${skipped.length} skipped)`); for (const s of skipped.slice(0, 20)) console.log('  ' + s); process.exit(skipped.length ? 1 : 0); }
-const out = path.join(RESULTS, `listed-${String(chunkNo).padStart(3, '0')}.json`);
+const out = path.join(RESULTS, `${books.some((b) => listed.has(b.id)) ? 'listed' : 'search'}-${String(chunkNo).padStart(3, '0')}.json`);
 writeFileSync(out, JSON.stringify({ books }, null, 1));
-writeFileSync(LEDGER, '{\n' + Object.keys(ledger).sort((a, b) => Number(a) - Number(b)).map((k) => `${JSON.stringify(k)}:${JSON.stringify(ledger[k])}`).join(',\n') + '\n}\n');
+for (const [file, l] of [[LEDGER, ledger], [SEARCH_LEDGER, searchLedger]]) {
+    if (Object.keys(l).length) writeFileSync(file, '{\n' + Object.keys(l).sort((a, b) => Number(a) - Number(b)).map((k) => `${JSON.stringify(k)}:${JSON.stringify(l[k])}`).join(',\n') + '\n}\n');
+}
 const keys = Object.keys(levels).sort((a, b) => Number(a) - Number(b) || a.localeCompare(b));
 writeFileSync(LEVELS, '{\n' + keys.map((k) => `${JSON.stringify(k)}:${JSON.stringify(levels[k])}`).join(',\n') + '\n}\n');
-const stories = books.filter((b) => ledger[b.id].story).length;
-console.log(`${path.relative(ROOT, out)}: ${books.length} books (${stories} stories, ${books.length - stories} not stories, ${books.filter((b) => ledger[b.id].parts === 'chapters').length} keeping their own chapters); ${skipped.length} skipped`);
+const stories = books.filter((b) => ledgerOf(b.id)[b.id].story).length;
+console.log(`${path.relative(ROOT, out)}: ${books.length} books (${stories} stories, ${books.length - stories} not stories, ${books.filter((b) => ledgerOf(b.id)[b.id].parts === 'chapters').length} keeping their own chapters); ${skipped.length} skipped`);
 for (const s of skipped.slice(0, 20)) console.log('  ' + s);
