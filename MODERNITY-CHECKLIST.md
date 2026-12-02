@@ -1,13 +1,13 @@
 # Modernity checklist
 
-**89 / 108 done (82%)**
+**108 / 108 done (100%)**
 
-`█████████████████████████░░░░░`
+`██████████████████████████████`
 
 Do not edit by hand; the ledger is scripts/build-modernity-queue.mjs and
 the store is data-src/modernity-src.json. Rerun the script to refresh.
 
-## Streams (82/93)
+## Streams (93/93)
 
 - [x] #2701 **Moby Dick; Or, The Whale** — Herman Melville
 - [x] #1342 **Pride and Prejudice** — Jane Austen
@@ -77,8 +77,8 @@ the store is data-src/modernity-src.json. Rerun the script to refresh.
 - [x] #135 **Les Misérables** — Victor Hugo
 - [x] #14244 **The Romance of Tristan and Iseult** — Joseph Bédier
 - [x] #6130 **The Iliad** — Homer
-- [ ] #69087 **The murder of Roger Ackroyd** — Agatha Christie
-- [ ] #863 **The Mysterious Affair at Styles** — Agatha Christie
+- [x] #69087 **The murder of Roger Ackroyd** — Agatha Christie
+- [x] #863 **The Mysterious Affair at Styles** — Agatha Christie
 - [x] #1514 **A Midsummer Night's Dream** — William Shakespeare
 - [x] #10148 **The Merry Adventures of Robin Hood** — Howard Pyle
 - [x] #4200 **The Diary of Samuel Pepys — Complete** — Samuel Pepys
@@ -90,20 +90,20 @@ the store is data-src/modernity-src.json. Rerun the script to refresh.
 - [x] #5921 **The History of Don Quixote, Volume 1, Complete** — Miguel de Cervantes Saavedra
 - [x] #204 **The innocence of Father Brown** — G. K. (Gilbert Keith) Chesterton
 - [x] #46 **A Christmas Carol in Prose; Being a Ghost Story of Christmas** — Charles Dickens
-- [ ] #766 **David Copperfield** — Charles Dickens
+- [x] #766 **David Copperfield** — Charles Dickens
 - [x] #421 **Kidnapped** — Robert Louis Stevenson
-- [ ] #1608 **Camille (La Dame aux Camilias)** — Alexandre Dumas
-- [ ] #236 **The Jungle Book** — Rudyard Kipling
+- [x] #1608 **Camille (La Dame aux Camilias)** — Alexandre Dumas
+- [x] #236 **The Jungle Book** — Rudyard Kipling
 - [x] #1063 **The Cask of Amontillado** — Edgar Allan Poe
-- [ ] #1257 **The three musketeers** — Alexandre Dumas
-- [ ] #215 **The call of the wild** — Jack London
-- [ ] #68283 **The call of Cthulhu** — H. P. (Howard Phillips) Lovecraft
+- [x] #1257 **The three musketeers** — Alexandre Dumas
+- [x] #215 **The call of the wild** — Jack London
+- [x] #68283 **The call of Cthulhu** — H. P. (Howard Phillips) Lovecraft
 - [x] #1524 **Hamlet** — William Shakespeare
-- [ ] #1533 **Macbeth** — William Shakespeare
-- [ ] #601 **The Monk: A Romance** — M. G. (Matthew Gregory) Lewis
-- [ ] #6400 **The Lives of the Twelve Caesars, Complete** — Suetonius
+- [x] #1533 **Macbeth** — William Shakespeare
+- [x] #601 **The Monk: A Romance** — M. G. (Matthew Gregory) Lewis
+- [x] #6400 **The Lives of the Twelve Caesars, Complete** — Suetonius
 
-## Stacks (7/15)
+## Stacks (15/15)
 
 - [x] #3296 **The Confessions of St. Augustine** — Augustine, of Hippo, Saint
 - [x] #1998 **Thus Spake Zarathustra: A Book for All and None** — Friedrich Wilhelm Nietzsche
@@ -111,15 +111,15 @@ the store is data-src/modernity-src.json. Rerun the script to refresh.
 - [x] #1232 **The Prince** — Niccolò Machiavelli
 - [x] #3207 **Leviathan** — Thomas Hobbes
 - [x] #205 **Walden, and On The Duty Of Civil Disobedience** — Henry David Thoreau
-- [ ] #1497 **The Republic** — Plato
+- [x] #1497 **The Republic** — Plato
 - [x] #2680 **Meditations** — Marcus Aurelius
-- [ ] #45109 **The Teachings of Epictetus** — Epictetus
-- [ ] #56075 **Seneca's Essentials** — Seneca
-- [ ] #76392 **Seneca Explains Nature** — Seneca
-- [ ] #7514 **A Guide to Stoicism** — St. George Stock
-- [ ] #34122 **Roman Society from Nero to Marcus Aurelius** — Samuel Dill
-- [ ] #64488 **Roman Stoicism** — Edward Vernon Arnold
-- [ ] #78320 **The Emperor Marcus Aurelius: A Study in Ideals** — John C. Joy
+- [x] #45109 **The Teachings of Epictetus** — Epictetus
+- [x] #56075 **Seneca's Essentials** — Seneca
+- [x] #76392 **Seneca Explains Nature** — Seneca
+- [x] #7514 **A Guide to Stoicism** — St. George Stock
+- [x] #34122 **Roman Society from Nero to Marcus Aurelius** — Samuel Dill
+- [x] #64488 **Roman Stoicism** — Edward Vernon Arnold
+- [x] #78320 **The Emperor Marcus Aurelius: A Study in Ideals** — John C. Joy
 
 ## Bench (swap candidates)
 

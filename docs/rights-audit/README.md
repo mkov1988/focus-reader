@@ -28,8 +28,8 @@ Illustrators do not count: the app serves plain text without pictures.
 | Home screen | 988 | 5 | 99 | 58 | 6 | 50 | 291 | 479 |
 | Vibe shelves | 692 | 4 | 84 | 46 | 4 | 32 | 187 | 335 |
 | Narrated (audio we generated) | 213 | 1 | 18 | 12 | 1 | 7 | 65 | 109 |
-| Modernity (retellings we wrote) | 86 | 1 | 4 | 2 | 1 | 1 | 27 | 50 |
-| Modernity, queued (not written yet) | 38 | 0 | 2 | 1 | 0 | 1 | 8 | 26 |
+| Modernity (retellings we wrote) | 124 | 1 | 6 | 3 | 1 | 2 | 35 | 76 |
+| Modernity, queued (not written yet) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Search only (the long tail) | 54518 | 0 | 6906 | 10521 | 217 | 3457 | 11609 | 21808 |
 
 248 listed books the catalogue could not place were researched by a model with web
@@ -64,7 +64,7 @@ reaches them too.
 
 | id | Title | Where | Protected until (latest) | Why |
 |---|---|---|---|---|
-| 863 | The Mysterious Affair at Styles | home, modernity-queued, narrated, vibe | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
+| 863 | The Mysterious Affair at Styles | home, modernity, narrated, vibe | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
 | 2641 | A Room with a View | home, modernity, narrated, vibe | 2041 | Forster, E. M. (Edward Morgan) (author, 1879-1970): protected under life+70 until 2041 |
 | 16921 | Plague Ship | home, narrated, vibe | 2076 | Norton, Andre (author, 1912-2005): protected under life+70 until 2076 |
 | 27673 | Oedipus King of Thebes Translated into English Rhyming Verse with Expl | home, modernity, narrated, vibe | 2028 | Murray, Gilbert (translator, 1866-1957): protected under life+70 until 2028 |
@@ -80,7 +80,7 @@ reaches them too.
 | 58820 | Whose Body? A Lord Peter Wimsey Novel | home, narrated | 2028 | Sayers, Dorothy L. (Dorothy Leigh) (author, 1893-1957): protected under life+70 until 2028 |
 | 58866 | The Murder on the Links | home, narrated | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
 | 65238 | The Secret of Chimneys | home, narrated, vibe | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
-| 69087 | The murder of Roger Ackroyd | home, modernity-queued, narrated, vibe | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
+| 69087 | The murder of Roger Ackroyd | home, modernity, narrated, vibe | 2047 | Christie, Agatha (author, 1890-1976): protected under life+70 until 2047 |
 | 75201 | A farewell to arms | home, modernity, narrated, vibe | 2032 | Hemingway, Ernest (author, 1899-1961): protected under life+70 until 2032 |
 
 All 152 tier C listed books are in `listed.csv` (sorted by tier). The options

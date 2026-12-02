@@ -1,0 +1,160 @@
+{
+ "verdicts": [
+  {
+   "title": "The Rotten Little Bounder",
+   "keep": true
+  },
+  {
+   "title": "Secret Detective Arc",
+   "keep": true
+  },
+  {
+   "title": "Evie Rage Quits",
+   "keep": true,
+   "issue": "Minor: in the book Evie beckons Hastings over her shoulder; she doesn't grab his arm. Harmless embellishment."
+  },
+  {
+   "title": "What A Lot Of Bottles",
+   "keep": true
+  },
+  {
+   "title": "Mon Ami Hastings",
+   "keep": true
+  },
+  {
+   "title": "The Muddy Doctor",
+   "keep": true
+  },
+  {
+   "title": "Alfred—Alfred",
+   "keep": true
+  },
+  {
+   "title": "Did She Eat Well",
+   "keep": true
+  },
+  {
+   "title": "Never Trust A Man",
+   "keep": true
+  },
+  {
+   "title": "It Might Have Been Salt",
+   "keep": true
+  },
+  {
+   "title": "Solved By Begonias",
+   "keep": true
+  },
+  {
+   "title": "Triple Pig",
+   "keep": true
+  },
+  {
+   "title": "I Fixed My Mind On My Book",
+   "keep": true
+  },
+  {
+   "title": "Bought It For A Dog",
+   "keep": true,
+   "issue": "Nit: Alfred says there's no dog at Styles 'except an outdoor sheepdog'. 'There is no dog' is close enough."
+  },
+  {
+   "title": "Five Witnesses",
+   "keep": true,
+   "issue": "Flag: spice 1 isn't justified, since the text has no damn/hell-tier language ('side piece' is fine at 0)."
+  },
+  {
+   "title": "That Alters Everything",
+   "keep": true
+  },
+  {
+   "title": "The Beard In The Box",
+   "keep": true,
+   "issue": "Span: the endAnchor (line 5064) stops before Dorcas's black-wool line (5071) and Poirot's 'cut exactly the shape of Mr. Inglethorp's' (5089). Both facts the beat retells fall outside the toggle text. Consider extending the endAnchor to 'Hastings, this affair is very deep.'"
+  },
+  {
+   "title": "Side Of Justice",
+   "keep": true
+  },
+  {
+   "title": "Perhaps",
+   "keep": true
+  },
+  {
+   "title": "Marry Me, Cynthia",
+   "keep": true
+  },
+  {
+   "title": "Wrong Genre Entirely",
+   "keep": true,
+   "issue": "Minor span note: the 'four miles from the coast' line (6057) comes just before the anchor."
+  },
+  {
+   "title": "Prison To Me",
+   "keep": true
+  },
+  {
+   "title": "Not Mr. Lawrence",
+   "keep": true
+  },
+  {
+   "title": "Somebody's Old Friend",
+   "keep": true
+  },
+  {
+   "title": "Naturally Interested In Poison",
+   "keep": true
+  },
+  {
+   "title": "The Card House",
+   "keep": true
+  },
+  {
+   "title": "A Fire In July",
+   "keep": true,
+   "issue": "Minor: the '80 in the shade' detail (line 7686) is just past the endAnchor."
+  },
+  {
+   "title": "The Most Awful Hour",
+   "keep": true
+  },
+  {
+   "title": "Her Medicine",
+   "keep": true,
+   "issue": "Span: the endAnchor stops at 'Her medicine!' (7875), so the bromide and last-dose explanation (7877–7906) isn't in the toggle text. Consider extending it."
+  },
+  {
+   "title": "Dearest Evelyn",
+   "keep": true
+  },
+  {
+   "title": "Hey Presto",
+   "keep": true
+  },
+  {
+   "title": "The Spill Vase",
+   "keep": true
+  },
+  {
+   "title": "Enemies To Lovers, Evil Edition",
+   "keep": true
+  },
+  {
+   "title": "Lawrence Is Down Bad",
+   "keep": true
+  },
+  {
+   "title": "A Woman's Happiness",
+   "keep": true
+  },
+  {
+   "title": "Two Delightful Women",
+   "keep": true
+  }
+ ],
+ "overall": {
+  "voiceOk": true,
+  "accuracyOk": true,
+  "notes": "All 36 beats can stay. The fixes below are optional.\n\n**Edition:** public/books/863.txt is the complete Project Gutenberg text, with all 13 chapters (I Go to Styles through Poirot Explains). No beats need to be cut as 'not in this edition'.\n\n**Anchors and quotes:** I searched for every anchor, endAnchor and quote, and all of them are in the file. Some only match across line breaks, which the build handles. Every endAnchor comes after its anchor. I read the spans for about 20 beats and each one is a single continuous scene, with no two scenes merged. I found no misquotes.\n\n**Plot accuracy:** Facts I checked against the text:\n- the 'Rotten little bounder' and patent-leather-boots lore\n- Mary quoting Bauerstein on undetected poisonings\n- Evie's 'no fool like an old fool' speech to Emily\n- Lawrence left alone in the dispensary\n- three witnesses to the untasted coffee\n- Poirot straightening Hastings's tie\n- Dorcas's 'These few words' and 'Never trust a man'\n- both keys in Poirot's pocket and his shaking hands at the spill vases\n- Mace's 'to poison a dog'\n- the five witnesses and 2½ miles for the Mrs. Raikes alibi\n- the overturned bedside table, and Poirot seizing Hastings by the shoulders\n- the beard trimmed to match Alfred's and the Char of Persia\n- John and Mary quarrelling twelve feet away, with the sphinx smile\n- the proposal and the 'funny dear'\n- espionage, and 'four miles from the coast'\n- the 'deadly' aunts and 'prison to me'\n- the 80° fire\n- Mary's narcotic and the cup in the brass vase\n- the treacherous table that tipped Poirot's case\n- the 'Dearest Evelyn' letter and Alfred's lunge\n- the double-jeopardy plan, and Evie's tall build and deep voice\n- Lawrence crushing the cup\n- Poirot delaying John's release for 'a woman's happiness', and Mary's face when John was brought back\n- Cynthia kissing Hastings and Poirot\n\nThere are no misattributions. The only embellishments are small: Evie beckons rather than grabs Hastings's arm, and the sheepdog nit in 'Bought It For A Dog'.\n\n**Span issues (optional):** 'The Beard In The Box' and 'Her Medicine' end their spans before the details they retell, so readers won't see those details when they toggle to the original. 'Five Witnesses' has spice 1 but should be 0.\n\n**Voice:** It holds well. Hastings is first person, present tense and talking to chat, and his self-own running gag ('I'm the receptive mind', 'I think I just carried') fits him. The gamer idiom isn't overused: NPC, side quest, ratioed, speedrunning, GOAT, gg. Caps and deadpan alternate as the voice bible asks, and 'Prison To Me' plays it straight, which is right for that scene. I found no flat beats; each one ends on a punchline or a reveal.\n\n**Standalones:** There are 5, which is inside the 3–8 target, and all of them work without context.\n\n**Coverage:** The beats cover the whole book in order: arrival, the setup at the tea table, Evie's exit, the dispensary, Poirot, the murder night, the investigation, the will, the inquest, the alibi, the beard, Bauerstein, John's arrest, the trial, the last link, and the full chapter XIII reveal with both romances resolved. Chapter V is a little thin (Japp and the inquest setup), but nothing essential to the plot is missing."
+ }
+}

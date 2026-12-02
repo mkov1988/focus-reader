@@ -1,0 +1,209 @@
+{
+ "verdicts": [
+  {
+   "title": "Dad's Starter Pack",
+   "keep": true
+  },
+  {
+   "title": "The Buttercup Horse",
+   "keep": true
+  },
+  {
+   "title": "Milady In The Carriage",
+   "keep": true
+  },
+  {
+   "title": "Stolen Letter, Sold Horse",
+   "keep": true,
+   "issue": "Minor: the balsam healing happens before the anchor. That's fine as context."
+  },
+  {
+   "title": "Athos Walks In Bleeding",
+   "keep": true
+  },
+  {
+   "title": "Duels Booked Before Lunch",
+   "keep": true
+  },
+  {
+   "title": "All Three Showed Up",
+   "keep": true
+  },
+  {
+   "title": "We Are Four",
+   "keep": true
+  },
+  {
+   "title": "The King Tips Me",
+   "keep": true
+  },
+  {
+   "title": "Landlord Lore Drop",
+   "keep": true
+  },
+  {
+   "title": "All For One",
+   "keep": true,
+   "issue": "Minor: D'Artagnan toasts 'the king and the cardinal', not just the cardinal. Acceptable compression."
+  },
+  {
+   "title": "Mousetrap Rescue",
+   "keep": true,
+   "issue": "Small factual slip: D'Artagnan knocks and the door is opened to him (lines 4678-4685). He doesn't kick it in. Suggest 'knock on the door, charge in'."
+  },
+  {
+   "title": "The Queen's Casket",
+   "keep": true,
+   "issue": "The studs themselves aren't named in this span, but the beat flags it as a later lore drop, so that's OK."
+  },
+  {
+   "title": "Bonacieux Gets Bought",
+   "keep": true
+  },
+  {
+   "title": "The Cardinal's Money",
+   "keep": true
+  },
+  {
+   "title": "Party Wipe On The Road",
+   "keep": false,
+   "issue": "The span (lines 9516-9691, about 1,750 words) goes over the 1,600-word hard cap and merges three separate scenes (Chantilly, the Beauvais ambush, Amiens). The facts are all correct. Re-anchor to the Amiens scene ('Athos entered without the least mistrust' → 'set off at full gallop.') or split the beat."
+  },
+  {
+   "title": "One For Athos",
+   "keep": true
+  },
+  {
+   "title": "Buckingham's Shrine",
+   "keep": true
+  },
+  {
+   "title": "Twelve Studs",
+   "keep": true
+  },
+  {
+   "title": "Date Night Crime Scene",
+   "keep": true
+  },
+  {
+   "title": "Porthos's Fake Duchess",
+   "keep": true
+  },
+  {
+   "title": "Aramis Unsubscribes From Monk Mode",
+   "keep": true
+  },
+  {
+   "title": "Athos Ate The Cellar",
+   "keep": true
+  },
+  {
+   "title": "One Of My Friends",
+   "keep": true
+  },
+  {
+   "title": "Staking Grimaud",
+   "keep": true,
+   "issue": "Span: winning back the saddles (harnesses) comes after the endAnchor (lines 14475-14483), and in the book the 'persistence' line comes before the saddles. Extend the endAnchor to 'That was a superb throw, so I left off there.'"
+  },
+  {
+   "title": "Spare The Brother-In-Law",
+   "keep": true
+  },
+  {
+   "title": "Worst Dinner Ever",
+   "keep": true
+  },
+  {
+   "title": "Wrong Name In The Dark",
+   "keep": true
+  },
+  {
+   "title": "The Brand",
+   "keep": true
+  },
+  {
+   "title": "Escape In A Dress",
+   "keep": true,
+   "issue": "Minor: standalone=true is borderline because it leans on Milady context, but it mostly works cold. spice 1 is fine."
+  },
+  {
+   "title": "Athos IDs His Ex",
+   "keep": true
+  },
+  {
+   "title": "Who Sent The Wine",
+   "keep": true
+  },
+  {
+   "title": "Stovepipe Eavesdrop",
+   "keep": true
+  },
+  {
+   "title": "Drawn Teeth",
+   "keep": true
+  },
+  {
+   "title": "The Breakfast Bet",
+   "keep": true
+  },
+  {
+   "title": "The Napkin Flag",
+   "keep": true
+  },
+  {
+   "title": "Locked Up With A Puritan",
+   "keep": true
+  },
+  {
+   "title": "The Fake Origin Story",
+   "keep": true
+  },
+  {
+   "title": "Blood Will Flow",
+   "keep": true,
+   "issue": "Minor: the book says 'Felton snatched away the knife', not that he pocketed it, but he does use it on Buckingham later, so the setup holds. The self-harm-joke warning is appropriate."
+  },
+  {
+   "title": "Too Late By A Minute",
+   "keep": true
+  },
+  {
+   "title": "Add The Knife",
+   "keep": true
+  },
+  {
+   "title": "Reunited",
+   "keep": true
+  },
+  {
+   "title": "The Executioner Of Lille",
+   "keep": true
+  },
+  {
+   "title": "Remember That I Loved You",
+   "keep": true
+  },
+  {
+   "title": "The Other Bank",
+   "keep": true
+  },
+  {
+   "title": "The Receipt",
+   "keep": true
+  },
+  {
+   "title": "Nobody Wants The Promotion",
+   "keep": true
+  },
+  {
+   "title": "Patch Notes",
+   "keep": true
+  }
+ ],
+ "overall": {
+  "voiceOk": true,
+  "accuracyOk": true,
+  "notes": "EDITION: public/books/1257.txt is the complete text: preface, all 67 chapters and the epilogue. Nothing is missing, so no beat is cut as 'not in this edition'.\n\nACCURACY: I checked every anchor and endAnchor in the file (allowing for line breaks). All 47 are present, in ascending order, with each endAnchor after its anchor. Every quote's words match the source. I read the source text for nearly every span, and the plot holds up very well. Attributions are right (for example: Athos's 'Kill the fellow', Buckingham's silver casket, the executioner's backstory, the pardons at the river, the epilogue facts). Only one beat is rejected: 'Party Wipe On The Road'. Its span runs about 1,750 words over three merged scenes, which breaks the 1,600-word cap. The content itself is accurate; it just needs re-anchoring. Two small fixes are needed but neither is a reject: 'Mousetrap Rescue' says he kicked in the door when he actually knocked, and 'Staking Grimaud' needs its endAnchor extended to cover the saddles.\n\nVOICE: It holds well. Present-tense first-person D'Artagnan talks to chat, switches between caps and lowercase deadpan, and uses gamer idiom sparingly ('tutorial zone', 'speedrunning my own funeral', 'kayfabe', 'gg. stream's over'). Every beat lands a punchline, gut punch or lore drop. The tragic run ('Reunited', 'Add The Knife', 'Remember That I Loved You') is allowed to just hurt, as the bible asks. Sections where D'Artagnan isn't present (Buckingham/Felton, the stovepipe) are framed as 'the boys' or 'lore I learn later', which is a reasonable fix. Profanity is lighter than the Hamlet golden standard, but that fits the tone. There are 6 standalones (Dad's Starter Pack, Buttercup Horse, Athos Ate The Cellar, Staking Grimaud, Worst Dinner Ever, Escape In A Dress), inside the 3–8 target.\n\nCOVERAGE: The beat set covers the whole book from Meung to the epilogue: the duels, the studs, Constance, the equipment comedy, Milady's brand, La Rochelle, Felton, Buckingham, Béthune, the trial and execution, and the commission. Small gaps are acceptable: Constance's abduction by Bonacieux and Rochefort, Kitty's betrayal arc, Milady's escape from the Carmelites, and D'Artagnan's arrest by Rochefort. The 47 beats are within the 18–50 stream template."
+ }
+}

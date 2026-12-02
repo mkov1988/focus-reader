@@ -1677,3 +1677,200 @@ ACCURACY: I grepped every anchor, endAnchor and quote. All of them resol
   - note: Drugged at Breakfast: Minor: 'a man who has never once been tired' is an embellishment. The text only says Aronnax was astonished that Conseil fell asleep.
   - note: Two Tons of Gold: Minor: the diver doesn't knock. He presses his face to the glass and Nemo signs to him. 'More than 4,000 lbs' is roughly two tons, so that figure is fine.
   - verifier: Edition: public/books/164.txt is complete. It has both parts, 23 chapters each, from the Scotia through the Conclusion, so no beat is lost to an edition gap. I grepped every anchor and endAnchor and all of them are in the text and in ascending order. All quotes match on wording; the only differences
+
+## Run merged 2026-12-02 (stitched-2026-12-02.json)
+
+- camille-la-dame-aux-camilias: merged 36/36 beats
+  - note: Late to the Estate Sale: Minor: 'ten franc book' is the auction's opening bid (line 486), not its stated value. Close enough.
+  - note: The Deathbed Letter: Minor embellishment: 'I keep handing this letter to strangers'. He hands it to the narrator once.
+  - note: Blood on the Napkin: 'mid-chicken' is an invented garnish. Harmless.
+  - note: Dog in a Ditch: The punch and chicken wing order (lines 3332-3337) comes just after the endAnchor, so the span leaves out the payoff. Consider extending the endAnchor to 'I am hungry.'
+  - note: Dream House, Duke Funded: 'yes, yes, great idea' (line 5047) comes just after the endAnchor. Consider extending the span by one line.
+  - note: The Breakup Letter: Minor: 'walked all night through the rain' stretches the text. The road was muddy with rain and the walk took about two hours.
+  - note: Revenge Arc Unlocked: The 'fake indifference' plan (lines 6806-6809) sits just past the endAnchor.
+  - note: The Price of Your Night: standalone:true is borderline because the beat leans on the stream's context. Acceptable.
+  - note: Dad Went Behind My Back: Partly inaccurate: the father was missing only on the first day. On the second visit he was at his hotel and charming at dinner (lines 6349-6371). 'never at his hotel' over two days is wrong; reword to 'the day he never came back to his hotel'. The core reveal is accurate.
+  - verifier: Edition: public/books/1608.txt is complete (Chapters I–XXVII, from the auction through the April grave and the return to C.). No beat is affected by edition gaps. Anchors: all 36 anchors and endAnchors found verbatim, in ascending order, and each span checked reads as one continuous scene. Quotes: e
+- david-copperfield: merged 49/49 beats
+  - note: Em'ly Wants To Be A Lady: Minor span issue: the sky-blue coat / diamond buttons line is at 1643, before the anchor at 1657, so the original-text toggle won't show it. Consider moving the anchor up to ‘Good?’ said Em’ly.
+  - note: I Never Will Desert Mr. Micawber: Minor: David running out of the room happens in the sentence right after the endAnchor (7553), so it's outside the span.
+  - note: Agnes Spawns In: Borderline flat. The only payoff is the 'it matters a LOT later' foreshadow. It passes as a lore drop, but it's the weakest beat in the set.
+  - note: Neverberrer: Spice 1 is set, but the beat has no damn/hell-level language. It should be 0.
+  - note: Level 21: Borderline flat, close to a summary. 'professional listener to promises nobody keeps' just about carries it.
+  - note: Child-Wife: 'the dog eats the cookbook': in the text Jip tears the Cookery Book (28039), he doesn't eat it. Close enough to keep.
+  - note: Oh, The River: This is a near-suicide scene. 'death' is the closest available warning, but a self-harm tag (not just self-harm-joke) would fit better if the schema ever adds one.
+  - note: Ham Goes In: Minor: David holding Ham back (34581) comes just before the anchor, so it's outside the span.
+  - note: Switzerland Arc: No joke, mostly summary. It's acceptable as a quiet emotional beat under rule 8.
+  - note: Australia Patch Notes: Minor: the line that Micawber paid off every debt is said by David (37946), not reported by Mr. Peggotty. It's in the span, and the framing is loose but acceptable.
+  - verifier: Edition: complete. 766.txt has all 64 chapters, from 'CHAPTER 1. I AM BORN' to 'CHAPTER 64. A LAST RETROSPECT', so no beat is lost to an edition gap. Accuracy: I checked every anchor and endAnchor against the file. All of them resolve; the ones that missed a plain search were only split across line 
+- epictetus: merged 45/45 beats
+  - note: Who Your Master Is: 'I was an actual slave' is not in the Enchiridion itself, but the Introduction (lines 125-130) says it. It's an accurate lore drop.
+  - note: Handing Over Your Mind: Minor flag: spice 1 is generous, since 'pathetic' isn't damn/hell tier. Spice 0 would fit.
+  - note: Fast, Not Bad: Weakest beat. The closer 'quit adding commentary to the facts' restates the idea rather than landing a punchline. It's borderline flat.
+  - note: Audience Of One: Soft landing. It's close to a summary but passes.
+  - note: Talk Less: Mostly a list of rules. The ending 'just saying.' barely lands.
+  - verifier: Edition: 45109.txt has the complete Enchiridion (Higginson translation, chapters I–LI, plus an introduction and footnotes). Nothing is abridged, and every beat traces to a real chapter. All anchors, endAnchors and quote word runs are in the file (allowing for line breaks). Each endAnchor comes after
+- guide-to-stoicism: merged 45/45 beats
+  - note: The Whole Lesson: Minor span problem: the closing idea ('took it out of the lecture hall and into real life') comes from lines 111-113 ('popularising it and bringing it to bear upon life'), which is after the endAnchor at line 98. Extend the endAnchor or cut that line.
+  - note: Truth Grabs You: Slightly muddled: the critics' case was that Menelaus didn't believe the REAL Helen when he found her on Pharos. The phantom is the Stoic 'impediment' reply. Not wrong, but could be tighter.
+  - note: A Wagon Passes Through: Spice 2 for 'shitposting' is arguably 1-tier. Minor.
+  - note: Killed by a Paradox: 'meanwhile' suggests Philetas lived at the same time as Chrysippus, but the text says he died before Chrysippus was born. Minor wording fix.
+  - note: The Hardest Corner: Accurate and correctly serious. Its subject is choosing to end one's own life; the warnings vocabulary has nothing closer than 'death', so that tag is acceptable.
+  - note: Always High Noon: The quote is Charles Lamb's line about a Scotchman, which Stock applies to the sage; that's fine because the beat doesn't attribute it. The line 'I call it a monstrous doctrine' speaks as Stock in the first person, which shifts the narrator. Minor.
+  - note: The No-Feelings Guys Cared Most: Close to flat: after the 'plot twist' opener it mostly lists ideas. It's still acceptable because the twist itself is the payoff.
+  - note: The Door Is Open: Earnest and fairly close to summary; 'takes you as you are' is a soft landing. Acceptable as a hopeful beat, but a sharper final line would help.
+  - verifier: EDITION: The text is complete. It includes the Foreword, 'Philosophy among the Greeks and Romans', 'Division of Philosophy', Logic, Ethic, Physic, Conclusion, and 'Dates and Authorities'. No beats are missing because of the edition. ACCURACY: I checked every beat against the file. All anchors and en
+- macbeth: merged 26/26 beats
+  - note: Nave to the Chops: Minor: the 'valiant cousin' line (174) comes just after the endAnchor (171). Also, the Captain tells this story in the play, but Macbeth retelling his own fight is a fair stream liberty.
+  - note: All Hail, Macbeth: Minor: 'poof, gone' and Banquo's 'insane root' (416) come after the endAnchor (387). Consider extending the endAnchor.
+  - note: Can the Devil Speak True: Small liberty: the execution of the old Thane of Cawdor isn't stated until I.4. In this scene Angus only says his treasons 'have overthrown him'.
+  - note: Hell's Doorman: The endAnchor sits mid-speech (line 1270). It ends on a period, so it's acceptable.
+  - note: Daggers in Men's Smiles: Minor: the idea that the sons' flight makes them look guilty comes from II.4 (Macduff/Ross), not this span. Macbeth's delight is an inference, not a line.
+  - note: Something Wicked: Minor: the witch says 'something wicked' just before Macbeth enters, not as he walks in.
+  - note: Out, Damned Spot: Spice 1 is fine ('damned'). This could be standalone, though it leans on Thane of Fife context.
+  - note: The Wood Is Moving: The branches order comes from V.4 (Malcolm), outside the span. Framing it as a chat comment is fine.
+  - verifier: Edition is complete: all five acts and every scene from I.1 through V.8 are present in public/books/1533.txt. I searched for every anchor, endAnchor and quote, and all of them are in the text. Where I checked, anchors are in ascending order and spans cover one continuous scene (for example, Daggers 
+- marcus-ideals: merged 45/45 beats
+  - note: Verissimus: Minor: the 'eight years old' detail is about when Hadrian took an interest in him. The plank bed is only dated 'even as a child'. 'At like eight' is loose enough to pass.
+  - note: Æquanimitas: Minor embellishment: in the text Antoninus gives the password to the tribune on duty. Nobody asks him for it. Consider changing to 'he gives the officer on duty the night's password'.
+  - note: The Great Paradox of the Age: Minor: the 'great paradox of the age' phrase in the title comes a few lines before the anchor. The span itself is fine. Spice 1 ('hell') is correct.
+  - note: Don't Expect Plato's Republic: Minor: the Gibbon 'happiest era' line comes just before the anchor ('But later historians…'), so it isn't in the toggled span. Acceptable.
+  - note: Beards as a Career Path: Note: the endAnchor phrase also appears in Ch. VII (Cassius's manifesto). The first match after the anchor is the right one (Ch. III), so the span resolves correctly.
+  - note: Lonely at the Top: Minor: 'saves for his deathbed' slightly over-reads 'Solace your departure with the reflection'. It is a meditation on dying, not a recorded deathbed scene. Tolerable.
+  - note: Your Pity Is Impious: No joke, but this is a deliberate gut-punch beat about a martyr, which rule 8 allows.
+  - note: I Know It: Minor: the text calls Rusticus 'the Emperor's most trusted and intimate friend', not 'the tutor Marcus loved most'. He was a tutor, so this is a small overstatement, not an error.
+  - note: Never Mind Isn't an Answer: Close to plain summary. The closing line ('Stoicism mutes pain. the cross turns it into something.') just about lands it.
+  - verifier: EDITION: The edition is complete. 78320.txt has the full 10-chapter contents (Prelude through The Pagan à Kempis), all chapters are present in the body, and it ends with 'THE END'. I read the whole text and no beat falls outside it.
+
+ACCURACY: Every anchor and endAnchor is in the text, in the right 
+- roman-society: merged 44/44 beats
+  - note: Six Months to Doctor: '(the undertaker gets paid either way.)' is the narrator's own joke, not from the source. That's acceptable as commentary.
+  - note: Trimalchio Reads Homer: The source has Helen as 'sister of Diomede and Ganymede'. The beat leaves out Diomede, which is a harmless simplification.
+  - note: Rehearsing My Own Funeral: The title is first person but the beat is told in third person. Cosmetic only.
+  - note: Worse Than Atheism: Calling Plutarch 'the church guy' is anachronistic. He was a Delphic priest. Acceptable as a joke.
+  - note: The Unbothered Tombstones: Spice 1 seems high. Nothing in the text goes past 'Venus', so 0 fits better. Minor.
+  - note: Isis Keeps Office Hours: The closing line is a weak landing, but it works as a lore drop.
+  - note: Mithra Has No Mother: 'fatal flaw: no women' overstates the source. Dill says women 'may, perhaps, have not been altogether excluded'; Mithra just did not welcome them warmly. 'Didn't last' is not in this span either. Softening is worth considering.
+  - verifier: Edition: the file is the complete 1925 Macmillan reprint of the 2nd edition, with the preface, all four Books (lines 833, 5091, 9644, 14346) and the index, so there are no edition gaps. Every anchor and endAnchor was found by multiline grep, and each endAnchor sits after its anchor in one continuous
+- roman-stoicism: merged 44/45 beats; dropped: Same Soul, Any Gender (flat — accurate summary of §300 but no punchline, gut punch, or lore drop; ends on an editorial 'my call' that just restates Arnold)
+  - note: Everyone's Sleepwalking: Small simplification: in the source the Word 'points to' the unchanging thing (the ever-living fire), rather than being that thing itself. Acceptable.
+  - note: Rarer Than a Phoenix: The opening line about the founders expecting a city of wise men comes from just before the anchor, so it falls outside the span. Minor.
+  - note: All Sins Are Equal: The span crosses a sidenote heading (the end of §391 into §392). It is still one continuous argument, so this is acceptable.
+  - note: Wanting It Counts: Weak landing: it's mostly a paraphrase with no real punchline. It's the borderline keep among the 45.
+  - note: Kanus Finishes the Game: The span says only 'the emperor'. Caligula is named in the paragraph just before it (§438, 'reign of Gaius (Caligula)'), so the name is correct.
+  - verifier: EDITION: The edition is complete. public/books/64488.txt is the full 1911 Cambridge text: all 17 chapters (lines 222–19820) plus notes and index. No beat is affected by gaps.
+
+ANCHORS/QUOTES: Every anchor and endAnchor was checked against the file. They all resolve, with endAnchors after their ancho
+- seneca-essentials: merged 44/44 beats
+  - note: Better Once Than Forever: 'seventy years' is an added flourish; the source has no number. Harmless.
+  - note: Senecio Had Plans: Minor: works cold, so it could be marked standalone:true.
+  - note: I Wish I Couldn't Write: The punchline 'remember he said it' relies on outside knowledge of Nero's later tyranny. That's fine as a lore wink, but the beat is thin.
+  - note: The Lamprey Pond: The source spells the name 'Vedius Pallio'; the beat says 'Pollio'. The passage comes from the Anger section (ch. III), but it fits the mercy theme. Could be standalone:true.
+  - note: Revenge Left Unused: Borderline flat: about 35 words with a soft landing. It passes only because the closing line paraphrases a strong maxim.
+  - verifier: Edition: the file is L'Estrange's 'Seneca's Morals by Way of Abstract'. That is a condensed paraphrase in its own right, but this file holds all four parts complete: Benefits (ch. I–XX), A Happy Life (I–XXV), Anger (I–XII) and Clemency. Every beat retells material that is in this edition, so no 'not
+- seneca-naturales: merged 44/44 beats
+  - note: The Sixty You Don't Have: Minor: the Laelius line is 'the sixty you no longer are'. 'Don't have anymore' is a fair paraphrase, and the quote field uses a different, verbatim line.
+  - note: Death Of A Mullet: Minor flag: the 'death' warning is for a fish's death. Harmless but arguably unneeded.
+  - note: Mirror Costs A Dowry: Minor: 'soldiers included' slightly compresses the source. Seneca says women's adornments are now part of a soldier's kit; he doesn't say soldiers use the mirror for vice. The punchline holds.
+  - note: Hostius Quadra's Mirror Room: Accurate. Spice 2 is debatable since there's no profanity, but the sexual content justifies a high rating. The warnings are correct.
+  - note: Mirrors Were For Astronomy: Minor: 'hot? don't waste it' loosely renders 'the comely man was taught to shun conduct that would degrade him'.
+  - note: The Hail Guards: Span note: the watchers being punished (lines 7335-7338) comes just after the endAnchor 'parcel of lies?', and the beat reverses the order. That detail is real but falls outside the toggled span. Consider extending the endAnchor to '...the vineyards had been beaten down or the crops laid.'
+  - note: Sailing To Get Stabbed: Minor: the wind's beneficial purposes ('air doesn't go stale') come from just before the anchor. The span is tight (about 40 words) but contains the quote and punchline.
+  - note: Flattery Always Gets In: Minor: the source says 'mistress', not 'girlfriend'. Acceptable modernization. Spice 1 is slightly high since there's no profanity.
+  - note: Respect The Beta Testers: Borderline flat: mostly summary, rescued by 'version one is never the finished product'.
+  - verifier: Edition: complete. The file has the full seven-book Naturales Quaestiones (Clarke/Gosse translation) with introduction, prefaces and notes; nothing is abridged. Every anchor and endAnchor was found by grep, often across line breaks, and each endAnchor sits after its anchor within one continuous pass
+- the-call-of-cthulhu: merged 26/26 beats
+  - note: The Locked Box: Minor span problem: the CTHULHU CULT manuscript header is at line 116, after the endAnchor (line 111), so the modern text mentions something the original-text toggle won't show. Facts are accurate.
+  - note: The Dream Survey: Minor span problem: the 'business guys: nothing / scientists: a little weird' part comes from the paragraph before the anchor (lines 247-254). Accurate otherwise.
+  - note: A Cop Brings an Idol: Minor span problem: 'stone geology has never seen' (line 385) and the experts admitting defeat (line 396) both come after the endAnchor (line 383). Facts are correct.
+  - note: The Greenland Crossover: Small simplification: Webb's Greenland fetish was a crude bas-relief that roughly matched the idol, not the same idol. 'Decades ago' (it was 48 years) is fine.
+  - note: The Ring of Fire: Close to plot summary, but Galvez's 'something answered' gives it a lore-drop hook. Borderline, not flat.
+  - note: That Is Not Dead: Slight attribution blur: Castro passes on what the 'deathless Chinamen' said about the Necronomicon couplet. Saying he 'drops' it is acceptable.
+  - note: Nobody Would Believe Him: Minor span problem: the detail about writing in English so his wife couldn't read it is at lines 990-991, before the anchor. The span itself only says 'his wife must not guess'.
+  - verifier: Edition: public/books/68283.txt is the complete Weird Tales (Feb 1928) text. All three chapters are there (Horror in Clay, Tale of Inspector Legrasse, Madness from the Sea), so none of the beats retell anything missing from this edition. Anchors and endAnchors: every one was found in the file. They 
+- the-call-of-the-wild: merged 35/36 beats; dropped: First Love (Wrong fact: 'the Judge was basically a business partner'. The text (lines 2059-2061) says the working partnership was with the Judge's SONS, and with the Judge himself it was 'a stately and dignified friendship'. Fix it to something like 'the Judge's sons were coworkers, the Judge was a dignified friend'.)
+  - note: New Owners Unlocked: 'his wife AND the other one's sister' comes right after Hal, so it reads as Hal's wife. Mercedes is Charles's wife and Hal's sister (line 1560). Name them explicitly.
+  - note: Pencil Math: 'most bitter feeling of my life' isn't in this span, and 'run this trail four times' is an inference (the text says 2500 miles of continuous trail). The voice is fine, but the closing line is a bit soft.
+  - note: The Rapids: 'three broken ribs' doesn't say whose. They are Buck's (line 2306), not Thornton's. Make that clear.
+  - note: Half a Ton: 'one guy's dog starts 500 pounds, 600, 700' merges three different men's brags (line 2320) into one dog. 'Saloon flex war' half-saves it, but it should say three guys.
+  - note: The Moose: The span starts at twilight of the siege, after Buck has already cut the bull out of the herd. The beat's first half sits before the anchor. Minor.
+  - note: Joining the Pack: The half-hour corner fight ends at line 3013, just before the anchor (3018). Consider moving the anchor back a few lines. Minor.
+  - verifier: Edition: public/books/215.txt is the complete book, all 7 chapters (Into the Primitive through The Sounding of the Call). Nothing is abridged, so no beats fail for being missing from the edition. Anchors: all 37 anchors and endAnchors resolve (some wrap across line breaks). They run in ascending ord
+- the-jungle-book: merged 36/36 beats
+  - note: Bought for One Bull: Minor fact slips: Baloo eats 'nuts and roots and honey', not only honey; and the price is a bull, not 'one (1) cow'. Suggest 'one (1) bull'.
+  - note: Finding Sea Cow: The span starts at the 'uglier than Sea Vitch' line, so the bowing and silence the beat opens with (about 15 lines earlier, 'Ahem!' said Kotick...) falls outside the span. Consider moving the anchor back to 'They were like no walrus, sea lion, seal, bear, whale'.
+  - note: Teeth Locked: Minor: the beat opens with the cobras plotting, and that scene does fall inside the span, so it's fine.
+  - note: And If They Weren't, I'm Here: Minor: Teddy's mother says the line to her husband, not in a whisper to Rikki. That's close enough to keep.
+  - note: The Elephant Dance: Minor: Kala Nag, Pudmini and the rope-galled elephant stay behind, so 'every elephant is gone' really means every wild elephant. Also the most descriptive beat in the set, but the eerie ending earns it.
+  - note: Toomai of the Elephants: Minor: Machua Appa is head of all the drivers of all the Keddahs, not strictly the 'head tracker'.
+  - note: Only One Way to Fight: Minor fact slip: the speakers are gun bullocks, but the punchline calls them 'cows'. Suggest 'the bullocks are not okay. the bullocks are at peace.'
+  - verifier: EDITION: public/books/236.txt is complete. All seven stories are there in order: Mowgli's Brothers (l.27), Kaa's Hunting (828), Tiger! Tiger! (1810), The White Seal (2523), Rikki-Tikki-Tavi (3263), Toomai of the Elephants (3916) and Her Majesty's Servants (4646), plus the verse interludes. No beat r
+- the-lives-of-the-twelve: merged 48/48 beats
+  - note: The Triumph Diss Track: Minor: the span runs from the end of ch. XLIX through all of ch. L (the list of Caesar's affairs) to the distich in ch. LI. The two verses come from two chapters, but the span is still reasonably tight (~250 words).
+  - note: The Ides Are Come: Minor: the Rubicon horses omen comes just before the anchor (lines 1629-1632), so it falls outside the span. Moving the anchor back to 'A few days likewise before his death, he was informed that the horses' would contain it.
+  - note: My Three Cancers: Minor: 'exiles his daughter Julia for partying' softens the text's 'infamous conduct' (adultery). Acceptable.
+  - note: Little Boots: Minor: this edition says only 'in the dress of a common soldier'. 'little boots' is the meaning of the name, not stated in the span. Lenient.
+  - note: My Dad Was There: Minor: 'My father, Suetonius Lenis, was in this battle' is at line 14122, just before the anchor, so the lore drop is outside the span. Also, the narrator briefly speaks as Suetonius. Consider starting the anchor at 'My father, Suetonius Lenis'.
+  - note: The Flogger: Minor: the text never says Orbilius was Horace's schoolmaster, only that Horace calls him 'a flogger'. True historically, but it's an inference here.
+  - verifier: Edition: complete. 6400.txt has all twelve lives (Julius through Domitian) plus the Lives of the Grammarians, Rhetoricians, and Poets, so no beat is 'not in this edition'. Anchors and endAnchors: all 46 pairs found verbatim; several wrap across line breaks, which the build normalizes. All are in asc
+- the-monk: merged 38/38 beats
+  - note: The Rose Bush: The span is too short. It ends at line 2396 when he faints, but the swollen hand, foaming, four monks and surgeon all come at lines 2403-2410. Move the endAnchor a few sentences later.
+  - note: Look At The Sheets: Minor point: the forest is near Strasbourg, not clearly 'German'. It's harmless.
+  - note: The Wrong Nun: The two broken ribs and waking up in another city (Ratisbon) are at lines 5277-5283, after the endAnchor at 5260. Extend the span.
+  - note: The Burning Cross: The Wandering Jew theory comes from Raymond's uncle, the Cardinal-Duke (line 5912), so the attribution is correct. But it sits at line 5912, outside the span, which ends at 5765.
+  - note: Matilda Has A Demon: The punchline exchange is outside the span. The endAnchor stops at line 8887, but 'I won't ally with God's enemy' and her 'it's not virtue, you just dare not' come at lines 8889-8914. Move the endAnchor to 'firm Friend or open Enemy!'
+  - note: The Devil Is Hot: The anchor starts too late. The blue fire, three fingers, arm stab and thunder are at lines 9120-9156, before the anchor at 9160. Start the anchor earlier, at the line beginning 'She drew a circle round him' (about 9120).
+  - note: Mom Wakes Up: This one is close to flat: mostly summary that ends on a cliffhanger instead of a landed line. It's acceptable as a tension beat.
+  - note: Yet Three Days: The framing says the landlady tells him the story, but the span is the ghost scene told from Antonia's point of view. Jacintha's retelling to him is around line 10617. The facts are right.
+  - note: The Mob: The convent burning happens after the endAnchor. Small span gap.
+  - note: The Bundle: 'Three days without food' is at line 12208, after the endAnchor at 12161.
+  - note: Three O'Clock: The aside '(the rest is from the archers.)' reads awkwardly. The facts are accurate: Ramirez and the archers find her, and Lorenzo holds her.
+  - note: It Was My Soul: The page-seven book and the blue-fire exit are at lines 14050-14059, after the endAnchor at 14036. Extend the span to 'farewell for ever!'
+  - note: Signing The Contract: The anchor at 14271 misses the summoning and the first hesitation (14237-14254), so 'chicken out twice' is only half inside the span. The 'talons, snake hair' description isn't in the span either; it comes from the earlier appearance.
+  - verifier: Edition: public/books/601.txt is the complete novel, all 12 chapters (I-XII), from the opening sermon to Ambrosio's death by the river. Nothing is abridged, so no beats are rejected as 'not in this edition'. Anchors and quotes: every anchor, endAnchor and quote was found in the text. Some only match
+- the-murder-of-roger-ackroyd: merged 36/36 beats
+  - note: All Chains and Teeth: Minor span issue: Flora's pearl and 'it keeps me in the family' (ll. 1199-1206) come before the anchor at Mrs. Ackroyd's entrance. You could move the anchor back to 'You haven't congratulated me yet'.
+  - note: Breaking the Door: Minor span issue: Parker's 'The master? Murdered? Impossible, sir!' (l. 1721) comes before the anchor 'Parker and I stared at each other blankly' (l. 1739). You could move the anchor back to 'Then I heard the rattle of the chain'.
+  - note: Alive at 9:30: Small point: within the span Parker only says Flora was coming out of the study. The 'said goodnight' part is Flora's own claim, which comes later. Acceptable.
+  - note: A Very Ordinary Man: Minor: Caroline's 'You are speaking of Ralph Paton' (l. 7662) comes just after the endAnchor. You could extend the endAnchor to 'no business to condemn a man unheard.'
+  - note: Flora Took the Forty: Minor span issue: Poirot's account of the stairs and the chink of glass (around l. 8103) comes before the anchor. The span covers the confession and Blunt's lie, which is the core of the beat.
+  - note: Miss Russell's Son: Minor: the payoff that the knee visit was about curing his drug habit comes just after the endAnchor (l. 8667).
+  - note: Mrs. Ralph Paton: Minor: the ring and the March marriage are inferred and don't appear in the span. 'Side scam' overstates it a little. In the book Ralph got engaged to Flora under pressure from Ackroyd while he was already secretly married.
+  - note: In Fact: Minor span issue: the explanations of the phone call and the chair come before the anchor 'You are like Mr. Raymond' (l. 10198). The span keeps the dictaphone reveal and the naming of Sheppard.
+  - note: Vegetable Marrows: Flag note: this beat is a planned suicide by veronal but only carries 'death'. The warning list has no non-joke self-harm tag; consider adding one to the taxonomy.
+  - verifier: Edition: complete. All 27 chapters (I to XXVII, ending with 'Apologia') are in public/books/69087.txt, so no beats are lost to edition gaps. Accuracy: I checked every beat against the text. No wrong facts and no misattributed lines. All quotes match word for word, apart from punctuation and italics.
+- the-mysterious-affair-at-styles: merged 36/36 beats
+  - note: Evie Rage Quits: Minor: in the book Evie beckons Hastings over her shoulder; she doesn't grab his arm. Harmless embellishment.
+  - note: Bought It For A Dog: Nit: Alfred says there's no dog at Styles 'except an outdoor sheepdog'. 'There is no dog' is close enough.
+  - note: Five Witnesses: Flag: spice 1 isn't justified, since the text has no damn/hell-tier language ('side piece' is fine at 0).
+  - note: The Beard In The Box: Span: the endAnchor (line 5064) stops before Dorcas's black-wool line (5071) and Poirot's 'cut exactly the shape of Mr. Inglethorp's' (5089). Both facts the beat retells fall outside the toggle text. Consider extending the endAnchor to 'Hastings, this affair is very deep.'
+  - note: Wrong Genre Entirely: Minor span note: the 'four miles from the coast' line (6057) comes just before the anchor.
+  - note: A Fire In July: Minor: the '80 in the shade' detail (line 7686) is just past the endAnchor.
+  - note: Her Medicine: Span: the endAnchor stops at 'Her medicine!' (7875), so the bromide and last-dose explanation (7877–7906) isn't in the toggle text. Consider extending it.
+  - verifier: All 36 beats can stay. The fixes below are optional.
+
+**Edition:** public/books/863.txt is the complete Project Gutenberg text, with all 13 chapters (I Go to Styles through Poirot Explains). No beats need to be cut as 'not in this edition'.
+
+**Anchors and quotes:** I searched for every anchor, endAn
+- the-republic: merged 42/44 beats; dropped: The Server in Heaven (flat: this is a straight paraphrase of the passage with no punchline, gut punch or lore drop. The 'server' idea in the title never shows up in the text.); Even the Donkeys Are Free (Misattributed: Adeimantus is the respondent from 20490 to 22095 in Book VIII, so 'When I take a country walk, I often experience what you describe' is his line, not Glaucon's. Also minor: the text says the she-dogs are 'as good as their she-mistresses', not that they own their owners.)
+  - note: Do You Have a Nanny: Minor: the text says 'nurse', not 'nanny'. That's an acceptable modernization. The endAnchor ends at 'day and night.', which is a sentence break, so it's fine.
+  - note: Be Good, Get Impaled: Minor: in the text Glaucon puts this speech 'into the mouths of the eulogists of injustice'. Calling it his thought experiment is close enough.
+  - note: The Noble Lie: Glaucon's actual line is 'You had good reason to be ashamed of the lie', and it comes after the earth-born part, before the metals. The paraphrase is acceptable.
+  - note: The Rigged Lottery: Spice 1 is too high: the beat has no damn/hell-tier language, so it should be 0. The no-marriage and common-children setup comes just before the span, but it is in the book.
+  - note: The Beast Wakes at Night: The 'before bed, feed the brain…' advice comes from lines 21842–21854, which is after the endAnchor. Extend the endAnchor to '...the sport of fantastic and lawless visions.' Spice should be 0, not 1.
+  - note: 729 Times Worse: Minor: '729 NEARLY equals the number of days and nights in the year' is the translator's parenthetical note. Socrates only says the number 'nearly concerns human life… days and nights and months and years.' Acceptable, but this is a soft attribution.
+  - note: The Ancient Quarrel: Minor: the beat mentions letting her fans defend her in prose, but that comes after the endAnchor (line 23910). Consider extending the span.
+  - note: Escaped the Mad Master: Spice 1 is a stretch ('thank god'). This should probably be 0.
+  - note: Er Respawns: The punchline reuses the golden-standard Hamlet line ('respawned to drop a review of the death update') almost word for word. It works as a callback but is derivative.
+  - verifier: EDITION: complete. This is Jowett's full translation: a long introduction and analysis, then the dialogue, with all ten books present (BOOK I at line 8604 through BOOK X at 23130). No beats fall in a missing section. ANCHORS: every anchor and endAnchor resolves in the dialogue text, not the introduc
+- the-three-musketeers: merged 47/48 beats; dropped: Party Wipe On The Road (The span (lines 9516-9691, about 1,750 words) goes over the 1,600-word hard cap and merges three separate scenes (Chantilly, the Beauvais ambush, Amiens). The facts are all correct. Re-anchor to the Amiens scene ('Athos entered without the least mistrust' → 'set off at full gallop.') or split the beat.)
+  - note: Stolen Letter, Sold Horse: Minor: the balsam healing happens before the anchor. That's fine as context.
+  - note: All For One: Minor: D'Artagnan toasts 'the king and the cardinal', not just the cardinal. Acceptable compression.
+  - note: Mousetrap Rescue: Small factual slip: D'Artagnan knocks and the door is opened to him (lines 4678-4685). He doesn't kick it in. Suggest 'knock on the door, charge in'.
+  - note: The Queen's Casket: The studs themselves aren't named in this span, but the beat flags it as a later lore drop, so that's OK.
+  - note: Staking Grimaud: Span: winning back the saddles (harnesses) comes after the endAnchor (lines 14475-14483), and in the book the 'persistence' line comes before the saddles. Extend the endAnchor to 'That was a superb throw, so I left off there.'
+  - note: Escape In A Dress: Minor: standalone=true is borderline because it leans on Milady context, but it mostly works cold. spice 1 is fine.
+  - note: Blood Will Flow: Minor: the book says 'Felton snatched away the knife', not that he pocketed it, but he does use it on Buckingham later, so the setup holds. The self-harm-joke warning is appropriate.
+  - verifier: EDITION: public/books/1257.txt is the complete text: preface, all 67 chapters and the epilogue. Nothing is missing, so no beat is cut as 'not in this edition'.
+
+ACCURACY: I checked every anchor and endAnchor in the file (allowing for line breaks). All 47 are present, in ascending order, with each en
