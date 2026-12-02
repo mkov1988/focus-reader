@@ -1,0 +1,106 @@
+{
+ "slug": "the-king-in-yellow",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Government Death Booth": [
+   "Invented detail contradicts the span: \"the crowd claps politely and goes home.\" The text says \"The silence in the street was absolute,\" then \"the solemn hush was broken by a sharp cry of command,\" and the crowd stays \"to gape and stare.\" Nobody claps. The accurate version (dead silence, then everyone just stands there looking at it) is creepier than the joke as written. Everything else checks: 13 April 1920, Washington Square, six Ionic columns, bronze door, marble Fates, white marble."
+  ],
+  "The Lily Turns To Stone": [
+   "\"still faintly warm in the heart\" renders the text's \"a faint flush lingered deep in its heart\" — that is colour, not temperature. And the \"vital spark of the creature escaping\" line Boris actually says is about 25 lines past the endAnchor, outside the span."
+  ],
+  "He Walked Past Twice": [
+   "\"under sixty seconds later\" invents a clock. The text only says \"there had not been time for him to return, and if he had returned, I must have seen him.\" Everything else exact, including the look of hate across the church."
+  ],
+  "The Cat With The Garter": [
+   "spice should be 0, not 1 — nothing in the beat reaches damn/hell tier. Content verified down to the mint mark, the five eyelets, the worn fifth one and \"a well-rounded form.\""
+  ],
+  "Behind The Bed Curtain": [
+   "He does not say her name twice. Text: \"Sylvia, it is I.\" Again he said, \"It is I.\" He says the name once, then repeats the second half."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Government Death Booth",
+   "action": "fix",
+   "why": "No clapping. The street goes dead silent and the crowd stays staring",
+   "beat": {
+    "title": "The Government Death Booth",
+    "modern": "April 1920. the state opens its first Lethal Chamber on Washington Square. white marble, six columns, bronze door, a statue of the Fates out front. the governor cuts the ribbon on a suicide booth like it's a new library wing, and the whole street goes dead silent. nobody claps. nobody leaves. patch notes: dying is now a public service.",
+    "quote": "There a painless death awaits him who can no longer bear the sorrows of this life.",
+    "anchor": "It was, I remember, the 13th day of April, 1920, that the first",
+    "endAnchor": "through me the Government declares the Lethal Chamber to be open.",
+    "spice": 0,
+    "warnings": [
+     "death",
+     "self-harm-joke"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "The Lily Turns To Stone",
+   "action": "fix",
+   "why": "Flush is colour, not warmth. Boris says the sunbeam line as a joke, and it falls after the old endAnchor, so the span now runs to it",
+   "beat": {
+    "title": "The Lily Turns To Stone",
+    "modern": "new story, same cursed book somewhere in the room. sculptor named Boris has a basin of clear liquid. drops in an Easter lily. foam, then colours rolling over the surface, then a shaft of pure sunlight comes UP from the bottom. that beam is the signal, that's when you're allowed to reach in. he pulls out the lily and it's flawless marble, blue-veined, a faint flush still glowing deep in the heart. he jokes the sunbeam might be the thing's life leaving.",
+    "anchor": "He picked up an Easter lily which Geneviève had brought that morning",
+    "endAnchor": "the vital spark of the creature escaping to the source from whence it came.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "He Walked Past Twice",
+   "action": "fix",
+   "why": "The note is wrong: the text says 'less than sixty seconds before'. That line falls just after the old endAnchor, so the span is extended to cover it",
+   "beat": {
+    "title": "He Walked Past Twice",
+    "modern": "the organist leaves the loft. white face, black coat, out the little side door, gone. under sixty seconds later the SAME man comes out from behind the pipes and walks the SAME way. there was no time to loop back. and when he's level with me he turns and sends a look of hate across the whole church, right into my eyes. a stranger. I have never been hated like that in my life.",
+    "anchor": "The organist was coming from behind his pipes, and passing along the gallery",
+    "endAnchor": "same door through which I had watched him depart less than sixty seconds before.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Cat With The Garter",
+   "action": "fix",
+   "why": "No damn/hell-tier language, so spice is 0",
+   "beat": {
+    "title": "The Cat With The Garter",
+    "modern": "broke painter, five flights up, feeds a starving cat the last of his milk. then he clocks what's around her neck: a rose silk garter, embroidered, silver clasp with the mint mark. and he spends the entire evening reading it aloud to the cat like a case file. five eyelets. the fifth one worn through. therefore, he concludes, a well-rounded form. sir. that is a stranger's leg wear and you are running forensics on it.",
+    "anchor": "why do you wear a rose-coloured flowered garter buckled about your neck?",
+    "endAnchor": "he yawned, resting his head on the back of the chair.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Behind The Bed Curtain",
+   "action": "fix",
+   "why": "He says her name once, then repeats only 'It is I'",
+   "beat": {
+    "title": "Behind The Bed Curtain",
+    "modern": "he carries the cat back to the north wing. dark room, clothes flung everywhere, one rose garter on the floor matching the one on the cat. he pulls the bed curtain back and the candle shakes in his hand: eyes open, smiling, gold hair. it's her. it's the Sylvia from Elven. he whispers her name. then again, just \"it is I.\" then he understands, and he kisses her anyway, and the cat purrs on his knee till the sky goes grey.",
+    "quote": "Sylvia, it is I.",
+    "anchor": "he stepped forward and drew the heavy curtains from the bed.",
+    "endAnchor": "until the sky paled above the Street of the Four Winds.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

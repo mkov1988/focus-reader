@@ -1,0 +1,59 @@
+{
+ "slug": "the-count-of-monte-cristo",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Hunger Strike Arc": [
+   "'day six I can't see anymore' is invented precision; the text gives no day count, just 'the next morning he could not see or hear'. Not contradicted, but an easy fix"
+  ],
+  "The Telegraph Hack": [
+   "'three wrong signals' is a small invention (the text just has him alter the message) but the 25,000 francs, the garden, the Don Carlos fake news, and the 'difference of a million' loss are all exactly right"
+  ],
+  "Wrong Glass": [
+   "fixed by hand at merge"
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Hunger Strike Arc",
+   "action": "fix",
+   "why": "The book gives no day count. It only says 'the next morning he could not see or hear'.",
+   "beat": {
+    "title": "The Hunger Strike Arc",
+    "modern": "four years in solitary, chat. I stopped counting at two. new plan, the only unban left: throw every meal out the window and let the hunger finish it. next morning I can't see anymore. no jokes on this one. there was no chat in that cell. there was nothing.",
+    "quote": "It was the twilight of that mysterious country called Death!",
+    "anchor": "Nearly four years had passed away; at the end of the second",
+    "endAnchor": "It was the twilight of that mysterious country called Death!",
+    "spice": 0,
+    "warnings": [
+     "self-harm-joke"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Telegraph Hack",
+   "action": "keep",
+   "why": "The note is wrong. The text says Monte Cristo hands him a paper with 'three signs' and the man works 'the three signs given by the count'."
+  },
+  {
+   "title": "Wrong Glass",
+   "action": "fix",
+   "why": "Wrong order: the doctor says 'People die very suddenly' before the syrup test, not after. Also, Barrois drank after an errand, not during one, and Noirtier drank the lemonade too.",
+   "beat": {
+    "title": "Wrong Glass",
+    "modern": "the lemonade was dosed for grandpa Noirtier — except a year of his own medicine made the old man immune. so Barrois, the loyal servant, thirsty from an errand, gulps a glass too and dies on the floor. the doctor looks the prosecutor dead in the eye: 'people die very suddenly in your house.' then the syrup-of-violets test: green. confirmed poison, victim number three. the leaderboard is public now, chat.",
+    "quote": "People die very suddenly in your house, M. de Villefort.",
+    "anchor": "Impossible, doctor; it is too late; my throat is closing up",
+    "endAnchor": "and I will maintain this assertion before God and man.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}
