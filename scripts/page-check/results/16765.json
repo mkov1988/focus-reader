@@ -1,0 +1,137 @@
+{
+ "id": "16765",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part recaps fixed: one calls Alaric's young men hostages when they were given as slaves, and one includes the battle of Decimum, which comes before its part begins.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the youths were given as slaves, not hostages",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Covers the Visigothic siege of Rome under Alaric and a plot involving young hostages to get the gates opened to the barbarians.",
+   "new": "Covers the Visigothic siege of Rome under Alaric and his ruse of giving young men as slaves to get the gates opened.",
+   "anchor": "After much time had been spent by him in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Decimum is fought before this part begins",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Describes the fighting at Decimum and Tricamarum and Belisarius's entry into Carthage, where he dines in the Vandal king's hall.",
+   "new": "Describes Belisarius's entry into Carthage, his dinner in the Vandal king's hall, and the campaign against Gelimer at Tricamarum and after.",
+   "anchor": "On the following day Belisarius commanded those on the ships"
+  }
+ ],
+ "page": {
+  "hook": "An eyewitness historian follows the empire's armies against the Vandals across a shifting Mediterranean world.",
+  "era": "6th-century Byzantine Mediterranean",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "A chronicle-style history that moves briskly through battles, sieges and betrayals, with the early campaign more dramatic and the later Moorish wars more summary, full of reported speeches and digressions.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "empire",
+   "conquest",
+   "betrayal",
+   "power"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Division of the Roman Empire",
+    "recap": "Describes how the Roman empire was divided between Arcadius and Honorius, and the geography that shaped the two halves.",
+    "note": "",
+    "anchor": "Such, then, was the final outcome of the Persian War"
+   },
+   {
+    "i": 1,
+    "label": "Alaric's Stratagem at Rome",
+    "recap": "Covers the Visigothic siege of Rome under Alaric and a plot involving young hostages to get the gates opened to the barbarians.",
+    "note": "",
+    "anchor": "After much time had been spent by him in the"
+   },
+   {
+    "i": 2,
+    "label": "Vandals Cross Into Libya",
+    "recap": "Tells how Boniface, at odds with Aetius, invited the Vandals into Libya, and how their king Gizeric took the province.",
+    "note": "",
+    "anchor": "Now the Vandals dwelling about the Maeotic Lake, since they"
+   },
+   {
+    "i": 3,
+    "label": "Justinian Resolves on War",
+    "recap": "Follows Justinian's plan for an expedition against Gelimer and the Vandals, despite warnings from his ministers and generals.",
+    "note": "",
+    "anchor": "And when the Emperor Justinian considered that the situation was"
+   },
+   {
+    "i": 4,
+    "label": "Landing at Caputvada",
+    "recap": "Reports the debate over where to land and Belisarius's disembarkation in Libya, where the army entrenches against a Vandal kingdom not yet alarmed.",
+    "note": "",
+    "anchor": "When Belisarius had said this, the whole assembly agreed and"
+   },
+   {
+    "i": 5,
+    "label": "Entry Into Carthage",
+    "recap": "Describes the fighting at Decimum and Tricamarum and Belisarius's entry into Carthage, where he dines in the Vandal king's hall.",
+    "note": "",
+    "anchor": "On the following day Belisarius commanded those on the ships"
+   },
+   {
+    "i": 6,
+    "label": "Triumph at Byzantium",
+    "recap": "Covers the parade of Gelimer and the captured Vandals before Justinian, and Belisarius's consulship and triumph.",
+    "note": "",
+    "anchor": "[Jan. 1, 535 A.D.] A little later the triumph[30] was"
+   },
+   {
+    "i": 7,
+    "label": "Mutiny Erupts at Easter",
+    "recap": "Relates how soldiers in Libya mutinied over confiscated lands and exclusion from Arian rites, threatening Solomon's life.",
+    "note": "",
+    "anchor": "[536 A.D.] At the opening of spring, when the Christians"
+   },
+   {
+    "i": 8,
+    "label": "Solomon Retakes Command",
+    "recap": "Describes how, once the mutiny was over, Solomon was again given charge of Libya and began a campaign against Iaudas and the Moors.",
+    "note": "",
+    "anchor": "[539-540 A.D.] And the emperor summoned Germanus together with Symmachus"
+   },
+   {
+    "i": 9,
+    "label": "Sergius Brings Ruin",
+    "recap": "Covers the misrule of Solomon's nephew Sergius after Solomon's death, and the hostility it provoked among officers, soldiers and Libyans.",
+    "note": "",
+    "anchor": "After the death of Solomon, Sergius, who, as has been"
+   },
+   {
+    "i": 10,
+    "label": "Areobindus Sent to Libya",
+    "recap": "Reports Areobindus's arrival with inexperienced leadership while the Moors overran the land and rival commanders schemed.",
+    "note": "",
+    "anchor": "At this time the emperor sent to Libya, with some"
+   },
+   {
+    "i": 11,
+    "label": "Banquet Assassination Plot",
+    "recap": "Describes Artabanes's plan to kill the tyrant Gontharis at a banquet, with armed men waiting for a signal.",
+    "note": "",
+    "anchor": "And after arranging everything else in the very best way,"
+   }
+  ]
+ }
+}

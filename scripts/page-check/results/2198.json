@@ -1,0 +1,143 @@
+{
+ "id": "2198",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two fixes: the Two Brothers recap had the brothers wrong, and the Talia recap gave away how her part comes out.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the brothers never meet together; poor Lise wanders alone",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A generous brother and a miserly one meet a stranger at an inn who asks what they think of the cold month of March.",
+   "new": "Poor Lise, refused help by his miserly rich brother Cianne, wanders the world and at an inn meets twelve young men who ask about March.",
+   "anchor": "Once upon a time there were two brothers--Cianne, who was"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the curse plays out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "A lord's daughter is cursed by a splinter of flax and lies asleep in a locked palace until a passing king finds her.",
+   "new": "Seers warn that a splinter of flax threatens the lord's newborn daughter Talia, so he bans all flax and hemp from his house.",
+   "anchor": "There was once a great Lord, who, having a daughter"
+  }
+ ],
+ "page": {
+  "hook": "Earthy, magical fairy tales from old Naples, full of ogres, cunning, and enchanted fortune.",
+  "era": "fairy-tale Naples",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "A slow, talky frame opens the book, then the tales come quick and eventful, told in ornate, comic prose full of proverbs, enchantments and reversals.",
+  "pace": 4,
+  "cast": [
+   "Zoza, the king's melancholy daughter who never laughs",
+   "Taddeo, a prince who gathers women to tell tales",
+   "Peruonto, a dim-witted lad with a magic faggot",
+   "Vardiello, a simpleton who ruins his mother's hen and cash",
+   "Tittone, a young traveller helped by animal brothers-in-law",
+   "Miuccio, a page raised in secret at the palace"
+  ],
+  "themes": [
+   "fortune",
+   "cunning",
+   "enchantment",
+   "envy",
+   "transformation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Princess Who Never Laughs",
+    "recap": "Zoza, the king's only daughter, never laughs, and her worried father summons every entertainer he can find to make her smile.",
+    "note": "",
+    "anchor": "Once upon a time the King of Woody Valley had"
+   },
+   {
+    "i": 1,
+    "label": "The Myrtle Sprig",
+    "recap": "A childless couple's wish is granted in the form of a myrtle sprig, which a prince takes for his own.",
+    "note": "",
+    "anchor": "There lived in the village of Miano a man and"
+   },
+   {
+    "i": 2,
+    "label": "A Flea in a Bottle",
+    "recap": "A king keeps a flea in a bottle until it grows huge, then offers his daughter to whoever can name its skin.",
+    "note": "",
+    "anchor": "Once upon a time the King of High-Hill being bitten"
+   },
+   {
+    "i": 3,
+    "label": "The Dragon's Lot",
+    "recap": "A seven-headed dragon devours a maiden each day, and now the lot falls on the king's daughter Menechella.",
+    "note": "",
+    "anchor": "So saying he took his leave; and travelling on a"
+   },
+   {
+    "i": 4,
+    "label": "Spilled Beans",
+    "recap": "A prince spills an old woman's beans for sport, and her curse binds him to an ogress who sets him impossible labours.",
+    "note": "",
+    "anchor": "About eight miles from Naples there was once a deep"
+   },
+   {
+    "i": 5,
+    "label": "Moscione Sets Out",
+    "recap": "An idle rich man's son is sent abroad to trade and gathers a band of strangers with odd gifts along the road.",
+    "note": "",
+    "anchor": "There was once a man who was as rich as"
+   },
+   {
+    "i": 6,
+    "label": "Tittone Takes His Leave",
+    "recap": "Tittone, given a feather and sent on his way, reaches the tower of a captive maiden guarded by a dragon.",
+    "note": "",
+    "anchor": "Now when Tittone had stayed a fortnight on the mountain,"
+   },
+   {
+    "i": 7,
+    "label": "The Fountain",
+    "recap": "Two cousins at a fountain meet the same hungry old woman, and each answers her request for cake differently.",
+    "note": "",
+    "anchor": "There were once two sisters, named Luceta and Troccola, who"
+   },
+   {
+    "i": 8,
+    "label": "A Marble-Pale Wish",
+    "recap": "A king lovesick for a woman pale as marble and dark-haired as a raven sends his brother across the sea to find one like her.",
+    "note": "",
+    "anchor": "It is said that there was once a king of"
+   },
+   {
+    "i": 9,
+    "label": "Two Brothers at the Inn",
+    "recap": "A generous brother and a miserly one meet a stranger at an inn who asks what they think of the cold month of March.",
+    "note": "",
+    "anchor": "Once upon a time there were two brothers--Cianne, who was"
+   },
+   {
+    "i": 10,
+    "label": "A Splinter of Flax",
+    "recap": "A lord's daughter is cursed by a splinter of flax and lies asleep in a locked palace until a passing king finds her.",
+    "note": "",
+    "anchor": "There was once a great Lord, who, having a daughter"
+   },
+   {
+    "i": 11,
+    "label": "The Prince's Vow",
+    "recap": "A prince vows to find a bride as white and red as a cheese stained with his blood, while his father begs him to stay.",
+    "note": "",
+    "anchor": "The King of Long-Tower had once a son, who was"
+   }
+  ]
+ }
+}

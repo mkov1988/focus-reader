@@ -1,0 +1,147 @@
+{
+ "id": "14020",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three factual slips: the Pollio recap misstates the ode, the Maecenas poem is an Epode, and the Quinctius letter is in Epistles I.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the ode does not urge Pollio to love poetry; Horace recalls his own muse to lighter themes",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Horace asks Pollio, who has written a history of the civil wars, to set aside tragedy and turn to lighter love poetry.",
+   "new": "Horace praises Pollio's daring history of the civil wars, mourns Rome's bloodshed, then calls his own muse back to lighter themes.",
+   "anchor": "You are treating of the civil commotion, which began from"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this poem opens the Epodes, not the Odes",
+   "index": 4,
+   "part_field": "label",
+   "old": "Odes: Following Maecenas",
+   "new": "Epodes: Following Maecenas",
+   "anchor": "Thou wilt go, my friend Maecenas, with Liburian galleys among"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the letter to Quinctius is in Epistles I, not II",
+   "index": 10,
+   "part_field": "label",
+   "old": "Epistles II: Farm and Freedom",
+   "new": "Epistles I: Farm and Freedom",
+   "anchor": "Ask me not, my best Quinctius, whether my farm maintains"
+  }
+ ],
+ "page": {
+  "hook": "The odes, satires, and epistles of Rome's great lyric poet, on friendship, wine, and mortality.",
+  "era": "ancient Rome",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "pastoral"
+  ],
+  "pacing": "Short odes read as tight, ornate set pieces, while the satires and epistles are plainer and chattier, so the whole collection moves at a steady, conversational pace.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "friendship",
+   "wine",
+   "mortality",
+   "contentment",
+   "craft"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Odes: To Maecenas",
+    "recap": "Horace addresses his patron Maecenas and surveys the pursuits men delight in: chariot racing, politics, trade, war, hunting, and poetry.",
+    "note": "",
+    "anchor": "Maecenas, descended from royal ancestors, O both my protection and"
+   },
+   {
+    "i": 1,
+    "label": "Odes: To Pollio",
+    "recap": "Horace asks Pollio, who has written a history of the civil wars, to set aside tragedy and turn to lighter love poetry.",
+    "note": "",
+    "anchor": "You are treating of the civil commotion, which began from"
+   },
+   {
+    "i": 2,
+    "label": "Odes: On Contentment",
+    "recap": "Horace argues that no one is satisfied with what he has, and that a modest, contented life is better than luxury.",
+    "note": "",
+    "anchor": "I abominate the uninitiated vulgar, and keep them at a"
+   },
+   {
+    "i": 3,
+    "label": "Odes: To Venus",
+    "recap": "Horace, no longer young, begs Venus to leave him alone and to turn her attentions to a younger nobleman.",
+    "note": "",
+    "anchor": "After a long cessation, O Venus, again are you stirring"
+   },
+   {
+    "i": 4,
+    "label": "Odes: Following Maecenas",
+    "recap": "Horace tells Maecenas he will go with him on Caesar's campaigns, wanting nothing beyond the favor of his friendship.",
+    "note": "",
+    "anchor": "Thou wilt go, my friend Maecenas, with Liburian galleys among"
+   },
+   {
+    "i": 5,
+    "label": "Satires I: On Envy",
+    "recap": "Horace opens the Satires by asking why each man envies another's lot, and imagines the gods granting every man his wish.",
+    "note": "",
+    "anchor": "How comes it to pass, Maecenas, that no one lives"
+   },
+   {
+    "i": 6,
+    "label": "Satires I: On Lucilius",
+    "recap": "Horace asks whether Lucilius's rough verse came from his genius or his subject, and says he would have pruned it.",
+    "note": "",
+    "anchor": "But I said that he flowed muddily, frequently indeed bearing"
+   },
+   {
+    "i": 7,
+    "label": "Satires II: Catius on Cookery",
+    "recap": "Horace accosts Catius, who recites memorized kitchen rules as if they were the highest wisdom.",
+    "note": "",
+    "anchor": "Whence, and whither, Catius? I have not time [to converse"
+   },
+   {
+    "i": 8,
+    "label": "Epistles I: Turning to Philosophy",
+    "recap": "Horace, too old for the arena, sets aside light verse and looks for a philosophical school that suits his moods.",
+    "note": "",
+    "anchor": "Maecenas, the subject of my earliest song, justly entitled to"
+   },
+   {
+    "i": 9,
+    "label": "Epistles I: Admiring Nothing",
+    "recap": "Horace argues that only someone who admires nothing outside virtue can stay happy, and that wealth and show cannot secure happiness.",
+    "note": "",
+    "anchor": "To admire nothing is almost the one and only thing,"
+   },
+   {
+    "i": 10,
+    "label": "Epistles II: Farm and Freedom",
+    "recap": "Horace describes his country estate, then argues that real freedom and goodness rest on inner character rather than reputation.",
+    "note": "",
+    "anchor": "Ask me not, my best Quinctius, whether my farm maintains"
+   },
+   {
+    "i": 11,
+    "label": "The Art of Poetry",
+    "recap": "Addressed to the Pisos, the treatise begins by likening an incoherent poem to a painting that joins a horse's neck to a human head.",
+    "note": "",
+    "anchor": "If a painter should wish to unite a horse's neck"
+   }
+  ]
+ }
+}

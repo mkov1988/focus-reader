@@ -1,0 +1,220 @@
+{
+ "id": "60250",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a cut-off chapter title, a mid-chapter part wrongly titled 'Conclusion', and two parts with no note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid page range",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter XVIII — The Succession To The Kingdom In Ancient Latium Pp",
+   "new": "Chapter XVIII — The Succession To The Kingdom In Ancient Latium Pp. 266-323",
+   "anchor": "Chapter XVIII.—The Succession to the Kingdom in Ancient Latium Pp."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "Europe's ancient forests, trees seen as living spirits, and the powers over rain, crops, herds and childbirth credited to them.",
+   "anchor": "CHAPTER IX THE WORSHIP OF TREES § 1. Tree-spirits [Sidenote:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a conclusion; the text continues Chapter XX",
+   "index": 19,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Chapter XX (continued)",
+   "anchor": "conclusion. [Sidenote: Why should the god of the oak be"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "Why the oak god was also the god of sky, thunder and rain.",
+   "anchor": "conclusion. [Sidenote: Why should the god of the oak be"
+  }
+ ],
+ "page": {
+  "hook": "Frazer follows sacred kings, tree spirits, and May Day rites across the world in his classic hunt for magic's origins.",
+  "era": "ancient and primitive worlds",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Dense, scholarly catalogue of ethnographic and classical examples that moves steadily from parallel to parallel toward a theory, with little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "fertility",
+   "magic",
+   "trees",
+   "ritual"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter IX — The Worship Of Trees Pp. 7-58",
+    "recap": "",
+    "note": "Tree-spirits, animate trees and sacred groves, and the spirits' power over rain, crops, herds and childbirth.",
+    "anchor": "Chapter IX.—The Worship of Trees Pp. 7-58 § 1. _Tree-spirits_—Great"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XII — The Sacred Marriage Pp. 120-170",
+    "recap": "",
+    "note": "Divine marriages as yearly fertility charms, human brides given to gods and water-spirits, and Diana's place at Nemi.",
+    "anchor": "Chapter XII.—The Sacred Marriage Pp. 120-170 § 1. _Diana as"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XIII — The Kings Of Rome And Alba Pp. 171-194",
+    "recap": "",
+    "note": "Numa and Egeria, and the Roman king as Jupiter in a sacred marriage with Juno.",
+    "anchor": "Chapter XIII.—The Kings of Rome and Alba Pp. 171-194 §"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XVIII — The Succession To The Kingdom In Ancient Latium Pp",
+    "recap": "",
+    "note": "Kingship passing through female descent, races for brides, and the violent deaths of kings in early Latium.",
+    "anchor": "Chapter XVIII.—The Succession to the Kingdom in Ancient Latium Pp."
+   },
+   {
+    "i": 4,
+    "label": "Chapter XIX — St. George And The Parilia Pp. 324-348",
+    "recap": "",
+    "note": "The Parilia shepherds' festival compared with St. George's Day customs guarding cattle from wolves and witches.",
+    "anchor": "Chapter XIX.—St. George and the Parilia Pp. 324-348 The early"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XX — The Worship Of The Oak Pp. 349-375",
+    "recap": "",
+    "note": "Oak forests of Europe and the Aryan god of oak, thunder and rain.",
+    "anchor": "Chapter XX.—The Worship of the Oak Pp. 349-375 § 1."
+   },
+   {
+    "i": 6,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "African rain kings and the Kings of Fire and Water in Cambodia, as parallels to Nemi's King of the Wood.",
+    "anchor": "CHAPTER VIII DEPARTMENTAL KINGS OF NATURE The preceding investigation has"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX THE WORSHIP OF TREES § 1. Tree-spirits [Sidenote:"
+   },
+   {
+    "i": 8,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "European May-trees, garlands, leaf-clad mummers and May Kings and Queens as survivals of tree-spirit belief.",
+    "anchor": "CHAPTER X RELICS OF TREE-WORSHIP IN MODERN EUROPE [Sidenote: May-trees"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Sexual union and continence used as magic for crops, and sexual sin blamed for blight.",
+    "anchor": "CHAPTER XI THE INFLUENCE OF THE SEXES ON VEGETATION [Sidenote:"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Divine marriages as fertility charms, brides for gods and water-spirits, and the Rouen pardon ceremony.",
+    "anchor": "CHAPTER XII THE SACRED MARRIAGE § 1. Diana as a"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Diana in the Nemi grove, and a possible link between Roman kings and a sacred marriage with a goddess.",
+    "anchor": "CHAPTER XIII THE KINGS OF ROME AND ALBA § 1."
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Legends of fire-born Latin kings, Vestals as brides of the fire-god, and Vesta's round temple as the king's hut.",
+    "anchor": "CHAPTER XIV THE KING’S FIRE [Sidenote: Sacred Marriage of the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Rekindling the Vestal flame with the fire-drill, and the sexual symbolism many peoples give the two sticks.",
+    "anchor": "CHAPTER XV THE FIRE-DRILL [Sidenote: Mode of rekindling the Vestal"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The Herero sacred hearth and chief's daughter compared with the Roman Vestals.",
+    "anchor": "CHAPTER XVI FATHER JOVE AND MOTHER VESTA [Sidenote: Similarity between"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Perpetual fires begun for convenience, then tied to chiefly and royal dignity.",
+    "anchor": "CHAPTER XVII THE ORIGIN OF PERPETUAL FIRES [Sidenote: The custom"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Alban and Roman king lists suggest the crown passed through women to foreign husbands.",
+    "anchor": "CHAPTER XVIII THE SUCCESSION TO THE KINGDOM IN ANCIENT LATIUM [Sidenote: The Vestal fire and"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Parilia and St. George's Day customs protecting cattle from wolves and witches.",
+    "anchor": "CHAPTER XIX ST. GEORGE AND THE PARILIA [Sidenote: The early"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "European oak forests and the oak and thunder gods of the Aryans, including Zeus, Jupiter, Thor and Perkunas.",
+    "anchor": "CHAPTER XX THE WORSHIP OF THE OAK § 1. The"
+   },
+   {
+    "i": 19,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. [Sidenote: Why should the god of the oak be"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Recaps the divine-king theory and argues the King of the Wood embodied the oak-god Jupiter or Janus, mated with Diana.",
+    "anchor": "CHAPTER XXI DIANUS AND DIANA [Sidenote: Recapitulation.] In this chapter"
+   }
+  ]
+ }
+}

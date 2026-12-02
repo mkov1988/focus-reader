@@ -1,0 +1,630 @@
+{
+ "id": "56795",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook miscounted the children, the first part had no note, and two notes gave away a death and a story's twist.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "The six include adults; Uncle Paul teaches three children",
+   "old": "Around a fireside, curious Uncle Paul turns everyday nature into wonder for six eager young listeners.",
+   "new": "Around the family hearth, curious Uncle Paul turns everyday nature into wonder for his three eager young nephews and niece."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Uncle Paul and the six members of his household are introduced.",
+   "anchor": "CHAPTER I THE SIX ONE evening, at twilight, they were"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away a child's death before the chapter",
+   "index": 56,
+   "part_field": "note",
+   "old": "Two children eat belladonna berries mistaken for cherries; one dies.",
+   "new": "Two village children eat belladonna berries, mistaking them for cherries.",
+   "anchor": "CHAPTER LVII BELLADONNA BERRIES BAD news was circulating from house"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the twist of the gunner's tale",
+   "index": 66,
+   "part_field": "note",
+   "old": "A gunner's letter from Calabria about a near-murder that proved a misunderstanding over breakfast.",
+   "new": "A gunner's letter from Calabria tells of a frightening night's lodging with a travelling companion.",
+   "anchor": "CHAPTER LXVII SHALL WE KILL THEM BOTH? UNCLE PAUL went"
+  }
+ ],
+ "page": {
+  "hook": "Around a fireside, curious Uncle Paul turns everyday nature into wonder for six eager young listeners.",
+  "era": "rural France, evenings",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Unhurried, plain lecture-dialogue in which the children's questions drive each short lesson, with small domestic scenes and occasional vivid passages on volcanoes, storms and swarms.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "curiosity",
+   "science",
+   "learning",
+   "insects"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I THE SIX ONE evening, at twilight, they were"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The children reject Mother Ambroisine's fairy tales and ask Uncle Paul for true stories instead.",
+    "anchor": "CHAPTER II THE FAIRY TALE AND THE TRUE STORY THE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Ants build an underground city grain by grain, with carpenters and miners at work.",
+    "anchor": "CHAPTER III THE BUILDING OF THE CITY “THEY are noble"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Ants farm plant-lice on the elder bush, milking them for sugary drops.",
+    "anchor": "CHAPTER IV THE COWS THE next day Emile, when only"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Ants shelter plant-lice in clay sheepfolds and feed their colony.",
+    "anchor": "CHAPTER V THE SHEEPFOLD IN the evening Uncle Paul resumed"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "A tale of a chessboard and a dervish's wheat shows how doubling numbers explode.",
+    "anchor": "CHAPTER VI THE WILY DERVISH “THERE are ant-hills everywhere, large"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Plant-lice multiply enormously; larvae and ladybirds keep them from overrunning the world.",
+    "anchor": "CHAPTER VII A NUMEROUS FAMILY “A PLANT-LOUSE, we will suppose,”"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Counting the rings of a felled pear tree shows its age.",
+    "anchor": "CHAPTER VIII THE OLD PEAR-TREE UNCLE PAUL had just cut"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Ancient chestnuts, lindens, oaks and yews that have lived many centuries.",
+    "anchor": "CHAPTER IX THE AGE OF TREES “THEY used to tell"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "How long domestic animals, birds and people typically live, and what shortens their lives.",
+    "anchor": "CHAPTER X THE LENGTH OF ANIMAL LIFE JULES and Claire"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "What kettles are made of: copper mining and smelting.",
+    "anchor": "CHAPTER XI THE KETTLE NOW, that day, Mother Ambroisine was"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "What defines a metal, and how brass is made.",
+    "anchor": "CHAPTER XII METALS “COPPER and tin are called metals,” continued"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Rust, why copper rust is poisonous, and how tinning protects cookware.",
+    "anchor": "CHAPTER XIII METAL PLATING IN the morning some wandering coppersmiths"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Gold resists rust, iron does not; why iron tools made humanity master of the earth.",
+    "anchor": "CHAPTER XIV GOLD AND IRON “SOME metals never rust; such"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Sheep shearing, and how wool becomes yarn, dyed and woven cloth.",
+    "anchor": "CHAPTER XV THE FLEECE AS was agreed upon the day"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Flax and hemp fibers, how they are retted and woven, and what mummies are.",
+    "anchor": "CHAPTER XVI FLAX AND HEMP WHILE listening to what Jacques"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The long journey of a handful of cotton to calico.",
+    "anchor": "CHAPTER XVII COTTON “COTTON, the most important of the materials"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Paper is made from pulped and pressed rags.",
+    "anchor": "CHAPTER XVIII PAPER MOTHER AMBROISINE called Claire. A friend had"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "How books are written; Uncle Paul promises the children's questions will become a book.",
+    "anchor": "CHAPTER XIX THE BOOK “NOW that I know what paper"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Movable type, printing, and how it spread knowledge.",
+    "anchor": "CHAPTER XX PRINTING “AFTER a book is written, the author"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Garden butterflies, and how they begin life as caterpillars.",
+    "anchor": "CHAPTER XXI BUTTERFLIES OH, how beautiful! Oh, my goodness, how"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Larvae eat voraciously to prepare for metamorphosis; harmful and helpful kinds.",
+    "anchor": "CHAPTER XXII THE BIG EATERS “INSECTS propagate themselves by eggs,"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Silkworms spin cocoons; how silk is unwound and the pupae killed.",
+    "anchor": "CHAPTER XXIII SILK “SOONER or later, according to its species,"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The chrysalis stage, the moth's escape, and the four stages of insect life.",
+    "anchor": "CHAPTER XXIV THE METAMORPHOSIS “ONCE inclosed in its cocoon, the"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "A spider is killed, and Uncle Paul begins explaining how spiders make silk and webs.",
+    "anchor": "CHAPTER XXV SPIDERS ONE morning, Mother Ambroisine was chopping herbs"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "An epeira spider builds a silk bridge across a stream.",
+    "anchor": "CHAPTER XXVI THE EPEIRA’S BRIDGE HERE Uncle Paul caught Claire"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "How the epeira builds its web's framework and radiating lines, then waits in ambush.",
+    "anchor": "CHAPTER XXVII THE SPIDER’S WEB THE next day the little"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "An epeira catches and poisons a bee and a fly; spider venom explained.",
+    "anchor": "CHAPTER XXVIII THE CHASE [Illustration: Damsel-fly] UNCLE PAUL had said:"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Venomous creatures wound with a weapon; bees, wasps and hornets sting.",
+    "anchor": "CHAPTER XXIX VENOMOUS INSECTS “YOU have heard that certain creatures"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "How venom acts, treating a viper bite, and how venom differs from poison.",
+    "anchor": "CHAPTER XXX VENOM “ALL venomous creatures act in the same"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Vipers and scorpions, how their venom enters the body, and sting versus bite.",
+    "anchor": "CHAPTER XXXI THE VIPER AND THE SCORPION “YOU just said,”"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Emile is stung by a nettle; nettle venom and the Vanessa caterpillar.",
+    "anchor": "CHAPTER XXXII THE NETTLE AFTER dinner, while their uncle read"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Processionary caterpillars march in files and lay silk trails to find home.",
+    "anchor": "CHAPTER XXXIII PROCESSIONARY CATERPILLARS “WE frequently see, at the ends"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Uncle Paul and Jules are caught in a violent storm; lightning strikes a pine nearby.",
+    "anchor": "CHAPTER XXXIV THE STORM AND, in fact, it was very"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "The children ask about thunder; Uncle Paul explains air and begins a sealing-wax experiment.",
+    "anchor": "CHAPTER XXXV ELECTRICITY JULES gave a lengthy account of the"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "The family cat is used to produce static sparks in a darkened room.",
+    "anchor": "CHAPTER XXXVI THE EXPERIMENT WITH THE CAT THE wind blew"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Making static sparks with a heated, folded paper strip rubbed on wool.",
+    "anchor": "CHAPTER XXXVII THE EXPERIMENT WITH PAPER “SINCE the cat threatens"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "De Romas and Franklin draw electricity from storm clouds with kites.",
+    "anchor": "CHAPTER XXXVIII FRANKLIN AND DE ROMAS THE next day Claire"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "How electricity causes thunder, and how lightning rods protect buildings.",
+    "anchor": "CHAPTER XXXIX THUNDER AND THE LIGHTNING-ROD “BY their clever researches,"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Damage done by thunderbolts, effects on people, and treating electric shock.",
+    "anchor": "CHAPTER XL EFFECTS OF THE THUNDERBOLT “A THUNDERBOLT overthrows, breaks,"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Clouds compared to fog, and how their color changes with sunlight.",
+    "anchor": "CHAPTER XLI CLOUDS TO finish his talk on lightning, the"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Sound travels slower than light, so counting seconds between flash and thunder gives a storm's distance.",
+    "anchor": "CHAPTER XLII THE VELOCITY OF SOUND “UNDER that big white"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Evaporation and condensation, shown with a cold bottle that beads with moisture.",
+    "anchor": "CHAPTER XLIII THE EXPERIMENT WITH THE BOTTLE OF COLD WATER"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "How rain forms and falls in drops; causes of so-called rains of blood, sulphur and insects.",
+    "anchor": "CHAPTER XLIV RAIN “THE explanations of this morning account for"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Volcanoes, their craters, and the smoke, fire and lava they throw up.",
+    "anchor": "CHAPTER XLV VOLCANOES “IT is not late yet, Uncle,” said"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Etna's eruption and how brave men saved Catania from advancing lava.",
+    "anchor": "CHAPTER XLVI CATANIA “YESTERDAY,” Uncle Paul resumed, “Jules asked me"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Pliny's account of Vesuvius erupting in 79 and the death of Pliny the elder.",
+    "anchor": "CHAPTER XLVII THE STORY OF PLINY “TO teach you what"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "A train trip, then a sealed vial shows steam pressure bursting a closed container.",
+    "anchor": "CHAPTER XLVIII THE BOILING POT AS their uncle finished speaking,"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "How a locomotive's boiler, pistons, cranks and wheels turn steam into motion.",
+    "anchor": "CHAPTER XLIX THE LOCOMOTIVE UNCLE PAUL showed his nephews the"
+   },
+   {
+    "i": 49,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Why we seem still while a train or the earth carries us.",
+    "anchor": "CHAPTER L EMILE’S OBSERVATION EMILE’S turn came to tell what"
+   },
+   {
+    "i": 50,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "A child's imagined journey to the world's end; why the earth is round and needs no support.",
+    "anchor": "CHAPTER LI A JOURNEY TO THE END OF THE WORLD"
+   },
+   {
+    "i": 51,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Ships and towers as evidence of the earth's roundness, and its great size and weight.",
+    "anchor": "CHAPTER LII THE EARTH “THE earth is round, as proved"
+   },
+   {
+    "i": 52,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "Air is invisible but heavy, and every living creature depends on breathing it.",
+    "anchor": "CHAPTER LIII THE ATMOSPHERE “IF you pass your hand quickly"
+   },
+   {
+    "i": 53,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "The sun's distance and size, compared with the small earth.",
+    "anchor": "CHAPTER LIV THE SUN EARLY in the morning Uncle Paul"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "The earth's daily spin causes day and night, yet goes unnoticed.",
+    "anchor": "CHAPTER LV DAY AND NIGHT “IT seems to me,” said"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "The earth's yearly orbit, the calendar, the seasons, and polar days and nights.",
+    "anchor": "CHAPTER LVI THE YEAR AND ITS SEASONS “YOU told us,”"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Two children eat belladonna berries mistaken for cherries; one dies.",
+    "anchor": "CHAPTER LVII BELLADONNA BERRIES BAD news was circulating from house"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Dangerous plants taught to the village: belladonna, digitalis, hemlock and arum.",
+    "anchor": "CHAPTER LVIII POISONOUS PLANTS THE death of poor Joseph had"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Parts of a flower: calyx, corolla and petals, and how their numbers are arranged.",
+    "anchor": "CHAPTER LIX THE BLOSSOM YES, they had listened very attentively"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Stamens, pistils and ovaries, and how the ovary grows into fruit.",
+    "anchor": "CHAPTER LX FRUIT “IT would be knowing a person very"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "Pollen's role in making fruit, with locust and date trees and a pumpkin experiment.",
+    "anchor": "CHAPTER LXI POLLEN “IN a few days, even in a"
+   },
+   {
+    "i": 61,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "Pollination by wind and insects, vallisneria, and how snapdragons guide bumble-bees.",
+    "anchor": "CHAPTER LXII THE BUMBLE-BEE THE flowers with pollen were cut"
+   },
+   {
+    "i": 62,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Why mushrooms are dangerous, folk tests that fail, and how salted boiling water helps.",
+    "anchor": "CHAPTER LXIII MUSHROOMS WHILE they were talking about insects and"
+   },
+   {
+    "i": 63,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Mushrooms as blossoms of underground mycelium, and the origin of witches' circles.",
+    "anchor": "CHAPTER LXIV IN THE WOODS THE history of mushrooms reduced"
+   },
+   {
+    "i": 64,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Mushroom spores, and a deadly false orange-agaric that mimics the edible one.",
+    "anchor": "CHAPTER LXV THE ORANGE-AGARIC “MUSHROOM seeds, or spores, form on"
+   },
+   {
+    "i": 65,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "Earthquakes felt in the village, and the disasters at Lisbon and Southern Italy.",
+    "anchor": "CHAPTER LXVI EARTHQUAKES EARLY in the morning all the neighbors"
+   },
+   {
+    "i": 66,
+    "label": "Chapter LXVII",
+    "recap": "",
+    "note": "A gunner's letter from Calabria about a near-murder that proved a misunderstanding over breakfast.",
+    "anchor": "CHAPTER LXVII SHALL WE KILL THEM BOTH? UNCLE PAUL went"
+   },
+   {
+    "i": 67,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "How thermometers measure heat, and how temperature rises deeper underground.",
+    "anchor": "CHAPTER LXVIII THE THERMOMETER “THE story of the gunner,” Jules"
+   },
+   {
+    "i": 68,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Underground heat, artesian wells, hot springs, geysers, and the earth's thin crust.",
+    "anchor": "CHAPTER LXIX THE SUBTERRANEAN FURNACE “LET us get back to"
+   },
+   {
+    "i": 69,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "Shells of many kinds, their colors and shapes, and how mollusks build them.",
+    "anchor": "CHAPTER LXX SHELLS IN Uncle Paul’s room was a drawer"
+   },
+   {
+    "i": 70,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "A snail's tentacles serve as eyes, nose and touch, with a La Fontaine fable.",
+    "anchor": "CHAPTER LXXI THE SPIRAL SNAIL “WHEN the snail crawls, it"
+   },
+   {
+    "i": 71,
+    "label": "Chapter LXXII",
+    "recap": "",
+    "note": "Mother-of-pearl and pearls, how they form, and the dangers of pearl diving.",
+    "anchor": "CHAPTER LXXII MOTHER-OF-PEARL AND PEARLS “SOME of the shells you"
+   },
+   {
+    "i": 72,
+    "label": "Chapter LXXIII",
+    "recap": "",
+    "note": "The sea's size, depth and underwater terrain, compared with rivers.",
+    "anchor": "CHAPTER LXXIII THE SEA “DO all those beautiful shells you"
+   },
+   {
+    "i": 73,
+    "label": "Chapter LXXIV",
+    "recap": "",
+    "note": "Waves, why seawater is salty, how salt is harvested, and what seaweeds are.",
+    "anchor": "CHAPTER LXXIV WAVES SALT SEAWEEDS “WHERE do the waves come"
+   },
+   {
+    "i": 74,
+    "label": "Chapter LXXV",
+    "recap": "",
+    "note": "Rivers return to the sea as clouds, rain and springs, keeping its level.",
+    "anchor": "CHAPTER LXXV RUNNING WATERS “I HAVE been told,” said Emile,"
+   },
+   {
+    "i": 75,
+    "label": "Chapter LXXVI",
+    "recap": "",
+    "note": "A bee swarm settles on a currant bush and is hived in a new home.",
+    "anchor": "CHAPTER LXXVI THE SWARM UNCLE PAUL was still talking when"
+   },
+   {
+    "i": 76,
+    "label": "Chapter LXXVII",
+    "recap": "",
+    "note": "The hive's queen, drones and workers, and how workers produce wax for cells.",
+    "anchor": "CHAPTER LXXVII WAX IT was not necessary to remind Uncle"
+   },
+   {
+    "i": 77,
+    "label": "Chapter LXXVIII",
+    "recap": "",
+    "note": "Why bees build hexagonal cells, explained through geometry.",
+    "anchor": "CHAPTER LXXVIII THE CELLS “IN order to store the supply"
+   },
+   {
+    "i": 78,
+    "label": "Chapter LXXIX",
+    "recap": "",
+    "note": "How bees gather nectar and pollen, make honey, and feed their larvae.",
+    "anchor": "CHAPTER LXXIX HONEY “THE bee is diligent: at sunrise it"
+   },
+   {
+    "i": 79,
+    "label": "Chapter LXXX",
+    "recap": "",
+    "note": "How the hive raises queens, and how rival queens fight until one remains.",
+    "anchor": "CHAPTER LXXX THE QUEEN BEE “THE eggs destined to give"
+   }
+  ]
+ }
+}

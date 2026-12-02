@@ -1,0 +1,142 @@
+{
+ "id": "16182",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 0 described a preface that isn't there; part 3's title and recap gave away the proposal and her answer.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with Browning's first letter, not a preface",
+   "index": 0,
+   "part_field": "label",
+   "old": "Opening Letters and Preface",
+   "new": "Opening Letters",
+   "anchor": "I love your verses with all my heart, dear Miss"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with Browning's first letter, not a preface",
+   "index": 0,
+   "part_field": "recap",
+   "old": "A preface on how the letters were kept, then Browning's first letter of praise to Barrett and their early talk of poetry, Prometheus and her seclusion.",
+   "new": "Browning's first letter of praise to Barrett, and their early talk of poetry, Prometheus and her seclusion.",
+   "anchor": "I love your verses with all my heart, dear Miss"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the proposal before the reader reaches it",
+   "index": 3,
+   "part_field": "label",
+   "old": "Grief and a Proposal",
+   "new": "Torquay and Confidences",
+   "anchor": "They sent me down you know to Torquay--Dr. Chambers saying"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the proposal turns out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Barrett recounts her brother's death at sea, and Browning declares his love and proposes, which she declines citing health and her father.",
+   "new": "Barrett recounts her brother's death at sea, and the letters turn to Browning's feelings for her and what stands in their way.",
+   "anchor": "They sent me down you know to Torquay--Dr. Chambers saying"
+  }
+ ],
+ "page": {
+  "hook": "The complete, tender correspondence between two poets whose letters bloomed into one of literature's great love stories.",
+  "era": "1845 England",
+  "voice": "letters",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Long, talky, ornate letters move between wit, literary talk and deepening feeling; slow to read, though the exchanges themselves are brisk and chatty.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "poetry",
+   "secrecy",
+   "illness",
+   "devotion"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Opening Letters and Preface",
+    "recap": "A preface on how the letters were kept, then Browning's first letter of praise to Barrett and their early talk of poetry, Prometheus and her seclusion.",
+    "note": "",
+    "anchor": "I love your verses with all my heart, dear Miss"
+   },
+   {
+    "i": 1,
+    "label": "Friendship and Visit Schedules",
+    "recap": "Barrett asks Browning to forget over-warm words, and the two settle the terms of his calls amid her ill health and callers.",
+    "note": "",
+    "anchor": "I intended to write to you last night and this"
+   },
+   {
+    "i": 2,
+    "label": "Storms, Poems and Criticism",
+    "recap": "Letters from summer 1845 on thunderstorms, Italy, Browning's Hood poems and Barrett's critique of his Duchess.",
+    "note": "",
+    "anchor": "Very well--I shall say no more on the subject--though it"
+   },
+   {
+    "i": 3,
+    "label": "Grief and a Proposal",
+    "recap": "Barrett recounts her brother's death at sea, and Browning declares his love and proposes, which she declines citing health and her father.",
+    "note": "",
+    "anchor": "They sent me down you know to Torquay--Dr. Chambers saying"
+   },
+   {
+    "i": 4,
+    "label": "Fewer Visits, Deeper Feeling",
+    "recap": "Barrett asks Browning to limit his visits for fear of the household noticing, while their letters grow more openly devoted.",
+    "note": "",
+    "anchor": "Even at the risk of teazing you a little I"
+   },
+   {
+    "i": 5,
+    "label": "Tokens and Secret Courtship",
+    "recap": "In December and early January they exchange a ring and a lock of hair and discuss the risks of secrecy and her fears of disappointing him.",
+    "note": "",
+    "anchor": "Then there is another reason for me, entirely mine. You"
+   },
+   {
+    "i": 6,
+    "label": "Horne, Powell and Reviews",
+    "recap": "Early 1846 letters on Horne's poems, the Review's dealings with Mr. Powell, and the family learning of the attachment.",
+    "note": "",
+    "anchor": "_Wednesday._--You are entirely right about those poems of Horne's--I spoke"
+   },
+   {
+    "i": 7,
+    "label": "Luria and Miss Mitford",
+    "recap": "Barrett reads Browning's play Luria at length, Browning lampoons Miss Mitford, and Barrett reflects on her long-held ideal of him.",
+    "note": "",
+    "anchor": "Ever dearest, I have been possessed by your 'Luria' just"
+   },
+   {
+    "i": 8,
+    "label": "Doubts, Presentiment and Father",
+    "recap": "Late February letters on love's phrasing, Browning's presentiment, her father's displeasure, and plans for a life abroad.",
+    "note": "",
+    "anchor": "is doubtful too, for reasons I could give. More or"
+   },
+   {
+    "i": 9,
+    "label": "Chains, Wagers and Luria",
+    "recap": "Playful talk of chains and a window wager gives way to Browning's illness and the failure and revision of Luria.",
+    "note": "",
+    "anchor": "Now listen! I seem to understand myself: it seems to"
+   }
+  ]
+ }
+}

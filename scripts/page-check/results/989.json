@@ -1,0 +1,124 @@
+{
+ "id": "989",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and corrected the voice; fixed two mislabeled parts and one cut-off part title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Dutch Republic, 1670"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Spinoza argues in his own voice, saying 'I'",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Chapter I's argument on God's voice, not Chapter VIII",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chap VIII",
+   "new": "Chapter I, continued: How God Spoke",
+   "anchor": "Chap. VIII. (29) Yet not even thus is all difficulty"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the text and misdescribes this part",
+   "index": 1,
+   "part_field": "note",
+   "old": "Not included in this text; an earlier note promises a chapter on differing versions of the Decalogue.",
+   "new": "Asks whether a created voice could speak for God, and how God revealed himself to the prophets.",
+   "anchor": "Chap. VIII. (29) Yet not even thus is all difficulty"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter III — Of The Vocation Of The Hebrews, And",
+   "new": "Chapter III — Of the Vocation of the Hebrews",
+   "anchor": "CHAPTER III. OF THE VOCATION OF THE HEBREWS, AND WHETHER THE GIFT OF PROPHECY WAS PECULIAR TO THEM. (1) Every"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the author's endnotes, not Chapter I",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Author's Notes",
+   "anchor": "Chapter I Endnote 1. (1) The word _nabi_ is rightly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Chapter I, not the endnotes",
+   "index": 3,
+   "part_field": "note",
+   "old": "Defines prophecy as revelation, and argues God spoke to prophets through imagined words and images, not real sound.",
+   "new": "Spinoza's own notes on the chapters, starting with the Hebrew word for prophet.",
+   "anchor": "Chapter I Endnote 1. (1) The word _nabi_ is rightly"
+  }
+ ],
+ "page": {
+  "hook": "A daring philosopher takes scripture, prophecy, and the state apart with cool, fearless reasoning.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative prose that proceeds by citation and reasoning rather than incident, so it reads slowly and steadily.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "superstition",
+   "prophecy",
+   "scripture",
+   "law",
+   "liberty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Why superstition arises, the author's motives, and his case for liberty of thought under the state.",
+    "anchor": "PREFACE. (1)Men would never be superstitious, if they could govern"
+   },
+   {
+    "i": 1,
+    "label": "Chap VIII",
+    "recap": "",
+    "note": "Not included in this text; an earlier note promises a chapter on differing versions of the Decalogue.",
+    "anchor": "Chap. VIII. (29) Yet not even thus is all difficulty"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III — Of The Vocation Of The Hebrews, And",
+    "recap": "",
+    "note": "Argues the Hebrews' election concerned only government and temporal success, and that prophecy was shared by all nations.",
+    "anchor": "CHAPTER III. OF THE VOCATION OF THE HEBREWS, AND WHETHER THE GIFT OF PROPHECY WAS PECULIAR TO THEM. (1) Every"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines prophecy as revelation, and argues God spoke to prophets through imagined words and images, not real sound.",
+    "anchor": "Chapter I Endnote 1. (1) The word _nabi_ is rightly"
+   }
+  ]
+ }
+}

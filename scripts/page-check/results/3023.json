@@ -1,0 +1,124 @@
+{
+ "id": "3023",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 7's title and recap described a later street confrontation instead of the forest-cave scene where it begins; Martha was called a widow too early.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens in Forest and Cavern, not a street fight; the old title also hints at a coming duel",
+   "index": 6,
+   "part_field": "label",
+   "old": "Swords in the Street",
+   "new": "Alone in the Forest",
+   "anchor": "Good heavens! how all things far and near Must fill"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Valentine's later scene, not where this part begins",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Margaret's soldier brother Valentine confronts the men courting his sister, and tempers flare in the dark street.",
+   "new": "Faust withdraws to a forest cave to thank the great spirit for nature's gifts, but Mephistopheles comes to stir his longing for Margaret.",
+   "anchor": "Good heavens! how all things far and near Must fill"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "when first met her husband has left her; she is not yet known to be a widow",
+   "index": 4,
+   "old": "Martha, Margaret's neighbour, a lively widow",
+   "new": "Martha, Margaret's neighbour, a lively woman whose husband has gone off and left her"
+  }
+ ],
+ "page": {
+  "hook": "The restless scholar strikes his fateful bargain with Mephistopheles in Goethe's towering drama.",
+  "era": "legendary medieval Germany",
+  "voice": "verse",
+  "moods": [
+   "philosophical",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "The opening is talky and ornate, weighing knowledge and magic, but the play then moves into brisk scenes of seduction and violence and a tense, hurried finale.",
+  "pace": 3,
+  "cast": [
+   "Faust, a learned scholar weary of his books and hungry for more from life",
+   "Mephistopheles, a devil who appears as a travelling scholar and attaches himself to Faust",
+   "Margaret, a young, pious girl who catches Faust's eye in the street",
+   "Wagner, Faust's dutiful and bookish assistant",
+   "Martha, Margaret's neighbour, a lively widow",
+   "Valentine, Margaret's soldier brother, protective and quick to anger"
+  ],
+  "themes": [
+   "temptation",
+   "knowledge",
+   "love",
+   "guilt",
+   "redemption"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Restless Scholar at Night",
+    "recap": "Faust, weary of all his learning, sits in his study at night and turns to magic in despair of ever truly knowing anything.",
+    "note": "",
+    "anchor": "A high vaulted narrow Gothic chamber. FAUST, restless, seated at"
+   },
+   {
+    "i": 1,
+    "label": "A Spirit Called Up",
+    "recap": "Faust opens a book of signs and calls on a powerful spirit, hoping to grasp the forces behind nature.",
+    "note": "",
+    "anchor": "Clouds gather over me-- The moon conceals her light-- The"
+   },
+   {
+    "i": 2,
+    "label": "A Knock at the Door",
+    "recap": "Faust's night of dark thoughts is broken by his eager assistant Wagner, and Faust is left brooding on despair and a cup of poison.",
+    "note": "",
+    "anchor": "I, God's own image! And not rank with thee! (A"
+   },
+   {
+    "i": 3,
+    "label": "Easter Holiday Walk",
+    "recap": "Faust and Wagner stroll among cheerful townsfolk outside the city gates, while Faust reflects on his family's past and his own restlessness.",
+    "note": "",
+    "anchor": "BEFORE THE GATE Promenaders of all sorts pass out. ARTISANS"
+   },
+   {
+    "i": 4,
+    "label": "The Stray Follower",
+    "recap": "A black dog trails Faust home from his walk, and something about the animal troubles him as he settles in his study.",
+    "note": "",
+    "anchor": "Now field and meadow I've forsaken; O'er them deep night"
+   },
+   {
+    "i": 5,
+    "label": "Courting in the Garden",
+    "recap": "Faust pursues the young Margaret in her neighbour Martha's garden, while his strange companion keeps Martha busy with talk.",
+    "note": "",
+    "anchor": "I'm sorry I'm so blind! But this I know--that you"
+   },
+   {
+    "i": 6,
+    "label": "Swords in the Street",
+    "recap": "Margaret's soldier brother Valentine confronts the men courting his sister, and tempers flare in the dark street.",
+    "note": "",
+    "anchor": "Good heavens! how all things far and near Must fill"
+   },
+   {
+    "i": 7,
+    "label": "Stone Walls at Night",
+    "recap": "Faust hurries to a prison cell where Margaret is held, and she pleads with him in her distress.",
+    "note": "",
+    "anchor": "FAUST (with a bunch of keys and a lamp before"
+   }
+  ]
+ }
+}

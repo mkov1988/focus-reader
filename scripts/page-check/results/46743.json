@@ -1,0 +1,150 @@
+{
+ "id": "46743",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty and the voice was wrong. One part recap did not match where its part begins. One part title wrongly claims egoism and benevolence are reconciled.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1874"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Sidgwick argues in his own voice, using 'I'",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Book III begins earlier; this part opens at the virtues",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Book III sets out Intuitionism and tests the common-sense virtues, including benevolence and justice, for vagueness and division.",
+   "new": "The common-sense virtues, starting with benevolence and then justice, are examined for clear, precise principles.",
+   "anchor": "1. We have seen that the virtue of Practical Wisdom"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Sidgwick does not reconcile egoism and benevolence here",
+   "index": 9,
+   "part_field": "label",
+   "old": "Egoism and Benevolence Reconciled",
+   "new": "Egoism and Universal Happiness",
+   "anchor": "It remains for us to consider the relation of the"
+  }
+ ],
+ "page": {
+  "hook": "A rigorous, impartial examination of the great methods by which we reason about what we ought to do.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract and argumentative, it moves slowly through long chains of definitions, qualifications and objections with few concrete examples, though the autobiographical preface is more personal.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "duty",
+   "happiness",
+   "reason",
+   "intuition",
+   "freedom"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface: Aim of the Work",
+    "recap": "Sidgwick states that the book examines the methods by which people reason about conduct, offering neither dogma nor moral edification.",
+    "note": "",
+    "anchor": "In offering to the public a new book upon a"
+   },
+   {
+    "i": 1,
+    "label": "Defining the Study of Ethics",
+    "recap": "Ethics is defined as the study of what individuals ought to do, distinguished from politics and from sciences that merely describe.",
+    "note": "",
+    "anchor": "1. The boundaries of the study called Ethics are variously"
+   },
+   {
+    "i": 2,
+    "label": "Egoism and Self-Love",
+    "recap": "Sidgwick sorts the several senses of egoism and self-love, and asks what 'good' can mean as a basis for conduct.",
+    "note": "",
+    "anchor": "1. In the preceding chapters I have used the term"
+   },
+   {
+    "i": 3,
+    "label": "Assumptions of Pleasure Measuring",
+    "recap": "Egoistic hedonism is examined, listing what it must assume about comparing pleasures and pains, and testing it against duty.",
+    "note": "",
+    "anchor": "1. The first and most fundamental assumption, involved not only"
+   },
+   {
+    "i": 4,
+    "label": "Spencer's Life-Preservation Claim",
+    "recap": "Sidgwick weighs psychophysical and biological theories of pleasure and asks whether they can support a deductive ethics.",
+    "note": "",
+    "anchor": "3. I now pass to consider a theory which may"
+   },
+   {
+    "i": 5,
+    "label": "Benevolence as Supreme Virtue",
+    "recap": "Book III sets out Intuitionism and tests the common-sense virtues, including benevolence and justice, for vagueness and division.",
+    "note": "",
+    "anchor": "1. We have seen that the virtue of Practical Wisdom"
+   },
+   {
+    "i": 6,
+    "label": "Obedience to Law",
+    "recap": "Duties such as obeying law, keeping promises and truth-telling are tested to see whether they can stand as self-evident axioms.",
+    "note": "",
+    "anchor": "1. In the discussion of Justice the moral obligations of"
+   },
+   {
+    "i": 7,
+    "label": "Philosophical Intuitionism",
+    "recap": "Sidgwick asks whether philosophers can reach genuine ethical axioms, and finds the search leads to the question of ultimate good.",
+    "note": "",
+    "anchor": "1. Is there, then, no possibility of attaining, by a"
+   },
+   {
+    "i": 8,
+    "label": "Defining Universalistic Hedonism",
+    "recap": "Ultimate good is argued to be desirable conscious life, and utilitarianism is defined and defended as the greatest happiness of all.",
+    "note": "",
+    "anchor": "1. The term Utilitarianism is, at the present day, in"
+   },
+   {
+    "i": 9,
+    "label": "Egoism and Benevolence Reconciled",
+    "recap": "Sidgwick considers whether the egoist's own happiness harmonises with universal happiness, and admits the question remains open.",
+    "note": "",
+    "anchor": "It remains for us to consider the relation of the"
+   },
+   {
+    "i": 10,
+    "label": "Testing the divine-sanction premise",
+    "recap": "The main argument closes by asking whether ethics can stand alone or needs a belief in divine reward to reconcile duty and interest.",
+    "note": "",
+    "anchor": "5. If, then, we may assume the existence of such"
+   },
+   {
+    "i": 11,
+    "label": "Appendix on Kantian freedom",
+    "recap": "A reprinted essay argues that Kant uses the word freedom in two incompatible senses, and weighs the consequences of correcting this.",
+    "note": "",
+    "anchor": "[_Reprinted, with some omissions, from_ MIND, 1888, _Vol. XIII., No."
+   }
+  ]
+ }
+}

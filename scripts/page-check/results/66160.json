@@ -1,0 +1,150 @@
+{
+ "id": "66160",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era filled; chapter XI note described chapter XII, so it was replaced and moved to chapter XII, which had no note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late Victorian, 1892"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the Greek chapter, but this chapter covers Lydian and Persian systems",
+   "index": 11,
+   "part_field": "note",
+   "old": "Opens the Greek system, tracing the gold stater to the Homeric talent and Solon's silver reform at Athens.",
+   "new": "Examines Lydian and Persian coinage and weights, starting from the Lydians as the first to strike gold and silver coin.",
+   "anchor": "CHAPTER XI. THE LYDIAN AND PERSIAN SYSTEMS. “The Lydians,” says"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing because an empty story recap was used instead",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Opens the Greek system, tracing the gold stater to the Homeric talent and Solon's silver reform at Athens.",
+   "anchor": "CHAPTER XII. THE GREEK SYSTEM. We are now come to"
+  }
+ ],
+ "page": {
+  "hook": "Tracing money and weight standards back to their surprising origins in cattle, gold, and ancient trade.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, erudite and slow, moving case by case through long quotations, tables and ancient sources with little narrative drive.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "money",
+   "weights",
+   "gold",
+   "cattle",
+   "coinage"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the author's comparative method, answers critics, and thanks friends and the British Museum staff.",
+    "anchor": "PREFACE. The following pages are an attempt to arrive at"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues the Homeric talent of gold equalled the value of an ox, with Samoyede, Ossetic and Greek parallels.",
+    "anchor": "CHAPTER I. THE OX AND THE TALENT IN HOMER. ἮΜΟϹ Δ’ ΟΎΤ’ ἌΡ ΠΩ ἨῺϹ, ἜΤΙ Δ’ ἈΜΦΙΛΎΚΗ ΝΎΞ. The"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Surveys barter and early currencies worldwide, from shells and hoes to cattle values and African and Asian systems.",
+    "anchor": "CHAPTER II. PRIMITIVE SYSTEMS OF CURRENCY. ἘΞ ἈΝΆΓΚΗϹ Ἠ ΤΟΫ ΝΟΜΊϹΜΑΤΟϹ ἘΠΟΡΊϹΘΗ ΧΡΗϹΙϹ. ARISTOTLE. Let"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues gold and cattle shared one wide region of trade, and gold was known well before silver or copper.",
+    "anchor": "CHAPTER III. THE DISTRIBUTION OF THE OX AND THE DISTRIBUTION OF GOLD. And round about"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Describes early trade routes linking the Black Sea, Danube, Adriatic, Italy and the Baltic amber coasts.",
+    "anchor": "CHAPTER IV. PRIMAEVAL TRADE ROUTES. There can be little doubt"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues weighing began with gold, citing Homeric scales, wool-weighing and Old Testament references to weighed silver.",
+    "anchor": "CHAPTER V. THE ART OF WEIGHING WAS FIRST EMPLOYED FOR GOLD. We have seen in"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues the gold weight unit found across many regions represented the conventional value of a cow.",
+    "anchor": "CHAPTER VI. THE GOLD UNIT EVERYWHERE THE VALUE OF A COW. We have now proved"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Surveys weighing and money in China, Indochina, the Malay islands and India, where gold was weighed against natural units.",
+    "anchor": "CHAPTER VII. THE WEIGHT SYSTEMS OF CHINA AND FURTHER ASIA. Subiectos Orientis orae Seras et"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues early weight units were fixed empirically from seeds such as barley, rice and maize, not by scientific design.",
+    "anchor": "CHAPTER VIII. HOW WERE PRIMITIVE WEIGHT UNITS FIXED? Ordiar ex"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Sets out and criticises the Babylonian-origin and Egyptian-origin theories of weights, and the Lydian and Aeginetan coinage.",
+    "anchor": "CHAPTER IX. STATEMENT AND CRITICISM OF THE OLD DOCTRINES. Nec"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Begins the detailed survey of weight systems in Egypt, Babylon and Palestine, starting with the Egyptian kat and uten.",
+    "anchor": "CHAPTER X. THE SYSTEMS OF EGYPT, BABYLON, AND PALESTINE. We"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Opens the Greek system, tracing the gold stater to the Homeric talent and Solon's silver reform at Athens.",
+    "anchor": "CHAPTER XI. THE LYDIAN AND PERSIAN SYSTEMS. “The Lydians,” says"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII. THE GREEK SYSTEM. We are now come to"
+   }
+  ]
+ }
+}

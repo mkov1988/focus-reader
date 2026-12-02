@@ -1,0 +1,288 @@
+{
+ "id": "7952",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and the notes for the second volume's later chapters were shifted one chapter off; fixed those.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late Victorian England, 1887–1889"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the epigraph, not the chapter",
+   "index": 16,
+   "part_field": "note",
+   "old": "Opens the Poetry chapter with Tennyson's epigraph on the singer's art and the power of song.",
+   "new": "Praises poetry's power to move, console, and elevate, with quotations from ancient and modern poets.",
+   "anchor": "CHAPTER VI. THE VALUE OF TIME. Each day is a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Music, note describes Poetry",
+   "index": 17,
+   "part_field": "note",
+   "old": "Describes poetry's power to move, teach, and elevate, with quotations from classical and modern writers.",
+   "new": "Covers music's origins, early instruments, national songs, and its effect on feeling and worship.",
+   "anchor": "CHAPTER VII. THE PLEASURES OF TRAVEL. \"I am a part"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Beauties of Nature, note describes Music",
+   "index": 18,
+   "part_field": "note",
+   "old": "Covers music's origins, early instruments, national songs, and music's effect on feeling and religion.",
+   "new": "Praises the beauty of nature, from trees and flowers to sea, sky, and stars, and the joy it brings.",
+   "anchor": "CHAPTER VIII. THE PLEASURES OF HOME. \"There's no place like"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Troubles of Life, note describes Nature",
+   "index": 19,
+   "part_field": "note",
+   "old": "Praises the beauty of nature, from trees and flowers to sea, sky, and stars, and the joy it brings.",
+   "new": "Argues that many troubles are imagined, and that courage, virtue, and conscience help us face the real ones.",
+   "anchor": "CHAPTER IX. SCIENCE. \"Happy is he that findeth wisdom, And"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Labor and Rest, note describes Troubles",
+   "index": 20,
+   "part_field": "note",
+   "old": "Argues that most troubles are imagined, and that virtue and conscience help us face the real ones.",
+   "new": "Argues that moderate work is a rich source of happiness and that rest is sweetest when earned.",
+   "anchor": "CHAPTER X. EDUCATION. \"No pleasure is comparable to the standing"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Religion, note describes Labor and Rest",
+   "index": 21,
+   "part_field": "note",
+   "old": "Argues that hard work brings happiness and peace, that rest is earned, and that a good life is one of effort.",
+   "new": "Argues that religion lies in conduct more than creed, that persecution is wrong, and that faith should bring peace.",
+   "anchor": "CHAPTER XI. RELIGION. \"For what doth the Lord require of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Hope of Progress, note describes Religion",
+   "index": 22,
+   "part_field": "note",
+   "old": "Argues that faith should bring peace, that persecution is wrong, and that doubt and true religion can coexist.",
+   "new": "Looks forward to human progress through science and education, citing discoveries long overlooked.",
+   "anchor": "CHAPTER XII. THE HOPE OF PROGRESS. \"To what then may"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Destiny of Man, note describes Progress",
+   "index": 23,
+   "part_field": "note",
+   "old": "Argues that knowledge and education will advance human life, citing discoveries that were long overlooked.",
+   "new": "Considers growing old, death, and the hope of a life beyond, closing the book on a note of faith.",
+   "anchor": "CHAPTER XIII. THE DESTINY OF MAN. \"For I reckon that"
+  }
+ ],
+ "page": {
+  "hook": "Lubbock's gentle essays argue that happiness is a duty and life's simple gifts are everywhere.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "cozy"
+  ],
+  "pacing": "Unhurried and reflective, the essays are short, quotation-rich, and move steadily from topic to topic without narrative tension.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "happiness",
+   "duty",
+   "nature",
+   "knowledge",
+   "friendship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues cheerfulness is a duty, warns against brooding, and urges us to notice everyday blessings.",
+    "anchor": "CHAPTER I. THE DUTY OF HAPPINESS. \"If a man is"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues that useful work and self-control bring peace, and that duty is a kind guide rather than a stern master.",
+    "anchor": "CHAPTER II THE HAPPINESS OF DUTY. \"I am always content"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Praises books as friends and teachers, and describes the pleasures of reading widely and of libraries.",
+    "anchor": "CHAPTER III A SONG OF BOOKS. \"Oh for a booke"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Offers the author's list of recommended books, with comments on how to choose what to read.",
+    "anchor": "CHAPTER IV. THE CHOICE OF BOOKS. \"All round the room"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Explores the value of friendship, choosing friends carefully, and the duty to keep them.",
+    "anchor": "CHAPTER V. THE BLESSING OF FRIENDS. \"They seem to take"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues that time is life itself, that idleness wastes it, and that how we use hours matters most.",
+    "anchor": "CHAPTER VI. THE VALUE OF TIME. Each day is a"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Describes the pleasures of travel and seeing places firsthand, with vivid accounts of the Alps, Mediterranean, and tropics.",
+    "anchor": "CHAPTER VII. THE PLEASURES OF TRAVEL. \"I am a part"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Praises home, the changing seasons, the sky, and family life, with quotations on affection and memory.",
+    "anchor": "CHAPTER VIII. THE PLEASURES OF HOME. \"There's no place like"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Argues that science adds wonder to life, sharpens the mind, and can ennoble character and religion.",
+    "anchor": "CHAPTER IX. SCIENCE. \"Happy is he that findeth wisdom, And"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Argues education should cultivate curiosity and judgment rather than memory, and criticizes narrow schooling that neglects science.",
+    "anchor": "CHAPTER X. EDUCATION. \"No pleasure is comparable to the standing"
+   },
+   {
+    "i": 10,
+    "label": "Preface",
+    "recap": "",
+    "note": "Defends the second volume against critics, answering complaints about the author's privileged life and heavy quotation.",
+    "anchor": "PREFACE \"And what is writ is writ-- Would it were"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Examines ambition and fame, separating worthy from unworthy aims and valuing thinkers over conquerors.",
+    "anchor": "CHAPTER I. THE DUTY OF HAPPINESS. \"If a man is"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Weighs wealth's advantages and dangers, arguing its worth depends on use and that contentment matters more.",
+    "anchor": "CHAPTER II THE HAPPINESS OF DUTY. \"I am always content"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Stresses the value of health, moderation, exercise, cheerfulness, and the wonder of the body's workings.",
+    "anchor": "CHAPTER III A SONG OF BOOKS. \"Oh for a booke"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Explores love in family, friendship, marriage, and toward animals, and its power, fragility, and endurance.",
+    "anchor": "CHAPTER IV. THE CHOICE OF BOOKS. \"All round the room"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Traces art from ancient carvings through Egyptian, Assyrian, and Greek work, asking whether art should copy or create nature.",
+    "anchor": "CHAPTER V. THE BLESSING OF FRIENDS. \"They seem to take"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Opens the Poetry chapter with Tennyson's epigraph on the singer's art and the power of song.",
+    "anchor": "CHAPTER VI. THE VALUE OF TIME. Each day is a"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Describes poetry's power to move, teach, and elevate, with quotations from classical and modern writers.",
+    "anchor": "CHAPTER VII. THE PLEASURES OF TRAVEL. \"I am a part"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers music's origins, early instruments, national songs, and music's effect on feeling and religion.",
+    "anchor": "CHAPTER VIII. THE PLEASURES OF HOME. \"There's no place like"
+   },
+   {
+    "i": 19,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Praises the beauty of nature, from trees and flowers to sea, sky, and stars, and the joy it brings.",
+    "anchor": "CHAPTER IX. SCIENCE. \"Happy is he that findeth wisdom, And"
+   },
+   {
+    "i": 20,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Argues that most troubles are imagined, and that virtue and conscience help us face the real ones.",
+    "anchor": "CHAPTER X. EDUCATION. \"No pleasure is comparable to the standing"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Argues that hard work brings happiness and peace, that rest is earned, and that a good life is one of effort.",
+    "anchor": "CHAPTER XI. RELIGION. \"For what doth the Lord require of"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Argues that faith should bring peace, that persecution is wrong, and that doubt and true religion can coexist.",
+    "anchor": "CHAPTER XII. THE HOPE OF PROGRESS. \"To what then may"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Argues that knowledge and education will advance human life, citing discoveries that were long overlooked.",
+    "anchor": "CHAPTER XIII. THE DESTINY OF MAN. \"For I reckon that"
+   }
+  ]
+ }
+}

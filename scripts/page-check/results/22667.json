@@ -1,0 +1,130 @@
+{
+ "id": "22667",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The part 3 recap wrongly made Lida someone else, and the final part's title gave away the outcome at the dam.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Lida Kennard is the girl from the cafeteria herself, not someone who knows her",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Craig hires a detective agency to stop Ward, and a stenographer who knows the girl from the cafeteria is drawn into the plot.",
+   "new": "Craig hires a detective agency to stop Ward, and Lida Kennard, a young stenographer, is drawn into the plot.",
+   "anchor": "Not cattishly, but with patronizing pity, Miss Leigh, bookkeeper, remarked"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shown before the part reveals the drive wins the fight at the dam",
+   "index": 9,
+   "part_field": "label",
+   "old": "Logs Through the Gorge",
+   "new": "Below Skulltree Dam",
+   "anchor": "The sun at meridian that day burned away the mists,"
+  }
+ ],
+ "page": {
+  "hook": "In the Maine timber country, a young logging heir squares off against a ruthless paper monopoly.",
+  "era": "1920s Maine woods",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "pastoral"
+  ],
+  "pacing": "Quick and eventful, moving through confrontations, journeys and schemes with brisk dialogue, slowing only briefly for reflection before an action-filled climax at the dam.",
+  "pace": 4,
+  "cast": [
+   "Ward Latisan, young Tomah woodsman at the head of the family's independent timber business",
+   "Rufus Craig, field director of the Comas Consolidated Paper Company",
+   "Echford Flagg, aging autocrat of the Noda waters and master of its drive",
+   "Lida Kennard, New York stenographer who comes north as the waitress Patsy Jones",
+   "Buck Crowley, strong-arm operative of the Vose-Mern detective agency",
+   "Martin Brophy, tavernkeeper at Adonia"
+  ],
+  "themes": [
+   "independence",
+   "deception",
+   "love",
+   "labor",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Quarrel on the Tote Road",
+    "recap": "Ward Latisan, a young woodsman, meets Rufus Craig, who wants the independent timber operators to sell out to the paper company.",
+    "note": "",
+    "anchor": "The timber situation in the Tomah country was surcharged. When"
+   },
+   {
+    "i": 1,
+    "label": "A Cafeteria in New York",
+    "recap": "Ward travels to New York to protest against the paper company and meets a gray-eyed girl whose questions about the north interest him.",
+    "note": "",
+    "anchor": "Latisan had eaten his breakfast in the grill of a"
+   },
+   {
+    "i": 2,
+    "label": "Joining the Noda Crew",
+    "recap": "With his family's fortunes shaken, Ward tries to force his way into old Echford Flagg's river drive crew despite Flagg's hostility.",
+    "note": "",
+    "anchor": "When the autocrat of the Noda strode away, a stalwart"
+   },
+   {
+    "i": 3,
+    "label": "The Agency Takes the Case",
+    "recap": "Craig hires a detective agency to stop Ward, and a stenographer who knows the girl from the cafeteria is drawn into the plot.",
+    "note": "",
+    "anchor": "Not cattishly, but with patronizing pity, Miss Leigh, bookkeeper, remarked"
+   },
+   {
+    "i": 4,
+    "label": "Schemes at Adonia",
+    "recap": "At the northern tavern, hired operatives plot against Ward and a new waitress, while Ward's feelings for her push things toward a crisis.",
+    "note": "",
+    "anchor": "Crowley, shrouded in the evening gloom, tapped on the parlor"
+   },
+   {
+    "i": 5,
+    "label": "A Public Claim",
+    "recap": "Jealous and emboldened, Ward announces an engagement before a rival operative and the gathered tavern crowd.",
+    "note": "",
+    "anchor": "His appearance at that moment and the manner of his"
+   },
+   {
+    "i": 6,
+    "label": "The Wedding at Olamon",
+    "recap": "Stranded on the north trail, Lida is carried by canoe to the Tarratine village of Olamon, where a wedding is underway.",
+    "note": "",
+    "anchor": "For a time Lida felt unutterably and miserably lonely and"
+   },
+   {
+    "i": 7,
+    "label": "Mern Loses Patience",
+    "recap": "Back in New York, the detective chief grows wary of his operatives' baffling reports as trouble arrives at his office.",
+    "note": "",
+    "anchor": "\"I'll be cursed if I don't think I ought to"
+   },
+   {
+    "i": 8,
+    "label": "Fog on the Dam",
+    "recap": "In thick fog at the Skulltree dam, the drive crew and the company's hired gunmen contend over the right to pass.",
+    "note": "",
+    "anchor": "The flare of the Flagg camp fires painted the mists"
+   },
+   {
+    "i": 9,
+    "label": "Logs Through the Gorge",
+    "recap": "With the dispute at the dam settled, the logs run through the gorge as Ward and Lida watch.",
+    "note": "",
+    "anchor": "The sun at meridian that day burned away the mists,"
+   }
+  ]
+ }
+}

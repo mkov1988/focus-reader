@@ -1,0 +1,127 @@
+{
+ "id": "24874",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice set to first-person for a mostly third-person collection, and one Estella recap did not match the text that begins there.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "only the first story is first-person; the rest are third-person",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on Estella's revenge as Spencer flees, not a farewell",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Still wounded by Spencer Morgan's betrayal, Estella must decide whether to hear his farewell and whether she can forgive him.",
+   "new": "Estella's jealousy has driven her to a bitter revenge on Spencer, and she must now face what her pride has cost her.",
+   "anchor": "He grew sick at heart and brain; she had her"
+  }
+ ],
+ "page": {
+  "hook": "A spirited twin sets out to change a stubborn uncle's mind, in the first of many warm island tales.",
+  "era": "early 1900s Prince Edward Island",
+  "voice": "first-person",
+  "moods": [
+   "cozy",
+   "whimsical",
+   "romantic"
+  ],
+  "pacing": "Each short story moves briskly through a single situation with quick dialogue, shifting between warm humour, sentiment and heavier melodrama in a plain, unfussy style.",
+  "pace": 4,
+  "cast": [
+   "Prue Melville, a spirited young woman determined to pay for her twin brother's education",
+   "Murray Melville, Prue's gentle twin who dreams of becoming a doctor",
+   "Uncle Abimelech Melville, a rich, proud, stubborn uncle who controls the family farm",
+   "Estella, a proud young woman engaged to Spencer Morgan",
+   "Spencer Morgan, a village man whose attention is drawn to a glamorous boarder",
+   "Chester Stephens, a freckled orphan treated harshly by his aunt"
+  ],
+  "themes": [
+   "love",
+   "pride",
+   "family",
+   "kindness",
+   "forgiveness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Uncle's Unbending Mind",
+    "recap": "Murray's chance to study medicine depends on Uncle Abimelech, who refuses to help, and his twin Prue resolves to change his mind.",
+    "note": "",
+    "anchor": "\"You might as well try to move the rock of"
+   },
+   {
+    "i": 1,
+    "label": "A Hat and Confidences",
+    "recap": "Caught in a Halifax rainstorm, a girl shelters in a pavilion and confides her dislike of an arranged match to a stranger.",
+    "note": "",
+    "anchor": "The Girl in Black-and-Yellow ran frantically down the grey road"
+   },
+   {
+    "i": 2,
+    "label": "A Winter Village Visit",
+    "recap": "Discouraged young minister Allan Telford drives through a gossiping village and hears about Min Palmer, a woman he cannot forget.",
+    "note": "",
+    "anchor": "The morning sun hung, a red, lustreless ball, in the"
+   },
+   {
+    "i": 3,
+    "label": "Miss Corona's Lonely Morning",
+    "recap": "Long estranged from her family by an old quarrel, Miss Corona wakes to find she has not been invited to her cousin's wedding.",
+    "note": "",
+    "anchor": "Miss Corona awoke that June morning with a sigh, the"
+   },
+   {
+    "i": 4,
+    "label": "Estella Waits at the Gate",
+    "recap": "Estella waits for her fiance Spencer, whose attention has turned to a glamorous boarder, while her pride and jealousy grow.",
+    "note": "",
+    "anchor": "Estella was waiting under the poplars at the gate for"
+   },
+   {
+    "i": 5,
+    "label": "Estella at the Lane Gate",
+    "recap": "Still wounded by Spencer Morgan's betrayal, Estella must decide whether to hear his farewell and whether she can forgive him.",
+    "note": "",
+    "anchor": "He grew sick at heart and brain; she had her"
+   },
+   {
+    "i": 6,
+    "label": "Chester Plans His Escape",
+    "recap": "Harshly treated orphan Chester decides to leave his aunt's farm with a few savings and no clear idea where to go.",
+    "note": "",
+    "anchor": "Chester did the chores with unusual vim that night. His"
+   },
+   {
+    "i": 7,
+    "label": "The Putney Church Dispute",
+    "recap": "The Putney women's missionary society is outraged when the church elders forbid a visiting woman missionary to speak from the pulpit.",
+    "note": "",
+    "anchor": "The church at Putney was one that gladdened the hearts"
+   },
+   {
+    "i": 8,
+    "label": "Frances Farquhar's Summer",
+    "recap": "A jilted society beauty retreats to a seaside village and finds herself drawn into the lives of the poor shore families.",
+    "note": "",
+    "anchor": "Frances Farquhar was a beauty and was sometimes called a"
+   },
+   {
+    "i": 9,
+    "label": "A Teacher and the Croppers",
+    "recap": "New teacher Esther Maxwell struggles to control the unruly Cropper boys, whose father opposes women teaching.",
+    "note": "",
+    "anchor": "\"Well, Miss Maxwell, how did you get along today?\" asked"
+   }
+  ]
+ }
+}

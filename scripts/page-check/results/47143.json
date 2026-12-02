@@ -1,0 +1,108 @@
+{
+ "id": "47143",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The first part of the narrative poem had no note, and the note on its last part gave away the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Opening of a narrative poem: the beautiful Ina slips out of Moscow by night to seek refuge with her old foster-parents.",
+   "anchor": "PART I Enough of rose-bud lips, and eyes Like harebells"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals how the poem ends",
+   "index": 7,
+   "part_field": "note",
+   "old": "A hunter chasing a deer finds Ina on her island and recognises her; her parents later welcome her home.",
+   "new": "A year on, a hunter chasing a wounded deer breaks into the wilderness around Ina's hidden island, and the poem draws to its close.",
+   "anchor": "PART IV The ever-changing Moon had traced Twelve times her"
+  }
+ ],
+ "page": {
+  "hook": "A sonnet sequence traces the long history of faith in Britain from ancient rites to modern days.",
+  "era": "historical Britain",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Reflective and formal, mostly short ornate sonnets with occasional editorial and prose notes, with brief narrative poems, so it reads at an unhurried, discursive pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "history",
+   "nature",
+   "memory",
+   "piety"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Opening sonnet in which the poet turns from earlier poems on Duddon and Liberty to seek the source of Church history.",
+    "anchor": "INTRODUCTION I, who accompanied with faithful pace[5] Cerulean Duddon from"
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "Sonnets on the Church from Papal dominion through the Middle Ages and Reformation to the troubles under Charles I.",
+    "anchor": "PART II TO THE CLOSE OF THE TROUBLES IN THE REIGN OF CHARLES I. I \"HOW SOON--ALAS! DID MAN, CREATED PURE\" Published 1845 How soon--alas!"
+   },
+   {
+    "i": 2,
+    "label": "Part III",
+    "recap": "",
+    "note": "Begins with a dream vision, then moves from the Restoration through the Church's later history and worship.",
+    "anchor": "PART III FROM THE RESTORATION TO THE PRESENT TIMES [When"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "A closing sonnet to an unnamed friend, reflecting on the value of brief poetic records and on mortal life.",
+    "anchor": "CONCLUSION TO ----[507] Composed 1827.--Published 1827 One of the \"Miscellaneous"
+   },
+   {
+    "i": 4,
+    "label": "Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "PART I Enough of rose-bud lips, and eyes Like harebells"
+   },
+   {
+    "i": 5,
+    "label": "Part II",
+    "recap": "",
+    "note": "The foster-parents build Ina a secret woodland lodge on a dry island in a swamp, where she lives devoutly and alone.",
+    "anchor": "PART II TO THE CLOSE OF THE TROUBLES IN THE REIGN OF CHARLES I. I \"HOW SOON--ALAS! DID MAN, CREATED PURE\" Published 1845 How soon--alas!"
+   },
+   {
+    "i": 6,
+    "label": "Part III",
+    "recap": "",
+    "note": "Ina reflects on the laurel and the endurance of beauty, dreams of France, and clings to a picture of the Virgin.",
+    "anchor": "PART III FROM THE RESTORATION TO THE PRESENT TIMES [When"
+   },
+   {
+    "i": 7,
+    "label": "Part IV",
+    "recap": "",
+    "note": "A hunter chasing a deer finds Ina on her island and recognises her; her parents later welcome her home.",
+    "anchor": "PART IV The ever-changing Moon had traced Twelve times her"
+   }
+  ]
+ }
+}

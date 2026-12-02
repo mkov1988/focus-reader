@@ -1,0 +1,584 @@
+{
+ "id": "33224",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Four chapter notes described the wrong chapter, two part titles were broken, and several parts had no note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes springs; chapter is on the texture of older and newer rocks",
+   "index": 15,
+   "part_field": "note",
+   "old": "Springs, artesian wells, and mineral and thermal waters, with their calcareous, siliceous and saline deposits.",
+   "new": "Why older rocks are harder and more crystalline than newer ones, and whether this proves different ancient causes.",
+   "anchor": "CHAPTER XII. DIFFERENCE IN TEXTURE OF THE OLDER AND NEWER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes deltas; chapter argues for uniform past change",
+   "index": 16,
+   "part_field": "note",
+   "old": "Deltas in lakes and seas, including Lake Geneva, Lake Superior and the Po's changing course.",
+   "new": "Argues that apparent ages of calm and upheaval fit a uniform, unbroken series of changes in life and land.",
+   "anchor": "CHAPTER XIII. UNIFORMITY IN THE SERIES OF PAST CHANGES IN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note covers the previous chapter; this one is on slow rise of land in Sweden and the Baltic",
+   "index": 34,
+   "part_field": "note",
+   "old": "The rise and fall of the Bay of Baiae coast, read through the Temple of Serapis and related evidence.",
+   "new": "Land rising and sinking without earthquakes, from the debate over the Baltic's sea level to Sweden's slow uplift.",
+   "anchor": "CHAPTER XXX. ELEVATION AND SUBSIDENCE OF LAND WITHOUT EARTHQUAKES. Changes"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes hybrids; chapter is on causes of earthquakes and volcanoes",
+   "index": 35,
+   "part_field": "note",
+   "old": "Hybrids are rarely fertile and support the distinctness of species; brain-development analogies are criticised.",
+   "new": "The link between volcanoes and earthquakes, and theories of the earth's internal heat, crust and fluid interior.",
+   "anchor": "CHAPTER XXXI. CAUSES OF EARTHQUAKES AND VOLCANOES. Intimate connection between"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-chapter",
+   "index": 22,
+   "part_field": "label",
+   "old": "Conclusion — The Rate Of Permanent Advance Of The New Land Has Been Very",
+   "new": "Chapter XVIII (continued)",
+   "anchor": "conclusion. The rate of permanent advance of the new land"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray footnote reference",
+   "index": 55,
+   "part_field": "label",
+   "old": "Chap 34",
+   "new": "Notes",
+   "anchor": "chap. 34. [376] See Manual of Geology by the Author."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 55,
+   "part_field": "note",
+   "old": "",
+   "new": "The author's footnotes and references for the chapters.",
+   "anchor": "chap. 34. [376] See Manual of Geology by the Author."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "How rain and running water wear down and carry away land, from new valleys to floods and burst lakes.",
+   "anchor": "CHAPTER XIV. Division of the subject into changes of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "How river-ice, glaciers and icebergs carry rocks and boulders and mark the ground they pass over.",
+   "anchor": "CHAPTER XV. TRANSPORTATION OF SOLID MATTER BY ICE. Carrying power"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "Springs and artesian wells, and mineral, thermal, limy, salt and petroleum springs and their deposits.",
+   "anchor": "CHAPTER XVI. PHENOMENA OF SPRINGS. Origin of Springs--Artesian wells--Borings at"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "Deltas built by rivers in lakes and inland seas, including Lake Geneva, the Po, the Adriatic and the Rhone.",
+   "anchor": "CHAPTER XVII. REPRODUCTIVE EFFECTS OF RIVERS. Lake deltas--Growth of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 36,
+   "part_field": "note",
+   "old": "",
+   "new": "More on the sources of volcanic heat and earthquakes, Iceland's geysers, and how the balance of dry land is kept.",
+   "anchor": "CHAPTER XXXII. CAUSES OF EARTHQUAKES AND VOLCANOES--_continued_. Review of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 37,
+   "part_field": "note",
+   "old": "",
+   "new": "Opens the study of living things: whether species are real, and Lamarck's theory of transmutation.",
+   "anchor": "CHAPTER XXXIII. CHANGES OF THE ORGANIC WORLD NOW IN PROGRESS."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 38,
+   "part_field": "note",
+   "old": "",
+   "new": "Arguments against transmutation, from dog varieties and wolves to Egyptian animal mummies matching living kinds.",
+   "anchor": "CHAPTER XXXIV. TRANSMUTATION OF SPECIES--_Continued_. Recapitulation of the arguments in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 39,
+   "part_field": "note",
+   "old": "",
+   "new": "The limits of variation in species, domestication, and how acquired traits are inherited.",
+   "anchor": "CHAPTER XXXV. WHETHER SPECIES HAVE A REAL EXISTENCE IN NATURE--_continued_."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 40,
+   "part_field": "note",
+   "old": "",
+   "new": "Hybrid animals and plants as evidence that species are distinct, and theories of graded animal intelligence.",
+   "anchor": "CHAPTER XXXVI. WHETHER SPECIES HAVE A REAL EXISTENCE IN NATURE--_continued_."
+  }
+ ],
+ "page": {
+  "hook": "Lyell argues that the slow forces shaping the earth today explain its whole deep past.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned and expository, built from long catalogues of evidence and quoted authorities, yet steady in argument and readable thanks to its ornate, vivid prose.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "geology",
+   "uniformity",
+   "time",
+   "change",
+   "species"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Ninth Edition",
+    "recap": "",
+    "note": "Explains how the Principles treats modern changes of the earth, separate from the Manual's focus on ancient ones.",
+    "anchor": "PREFACE TO THE NINTH EDITION. The Principles of Geology in"
+   },
+   {
+    "i": 1,
+    "label": "Book I — (Chapters I. To Xiii.)",
+    "recap": "",
+    "note": "Book I: a historical survey of geological thought and how modern changes illuminate ancient geological monuments.",
+    "anchor": "BOOK I. (CHAPTERS I. TO XIII.) HISTORICAL SKETCH OF THE"
+   },
+   {
+    "i": 2,
+    "label": "Book II — (Chapters Xiv. To Xxxii.)",
+    "recap": "",
+    "note": "Book II: changes now in progress, first those caused by water, then those from igneous causes.",
+    "anchor": "BOOK II. (CHAPTERS XIV. to XXXII.) OBSERVED CHANGES IN THE"
+   },
+   {
+    "i": 3,
+    "label": "Book III — (Chapters Xxxiii To L.)",
+    "recap": "",
+    "note": "Book III: changes in the organic world, including species, their distribution and their burial as fossils.",
+    "anchor": "BOOK III. (CHAPTERS XXXIII to L.) OBSERVED CHANGES OF THE"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines geology, compares it to history, and separates it from speculation about the earth's origin.",
+    "anchor": "CHAPTER I. Geology defined--Compared to History--Its relation to other Physical"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Surveys ancient cosmogonies, Greek and Roman theories of catastrophe, and Strabo's account of elevation.",
+    "anchor": "CHAPTER II. HISTORICAL SKETCH OF THE PROGRESS OF GEOLOGY. Oriental"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Arabian, Italian and early modern European writers on fossils, deluges and the earth's history.",
+    "anchor": "CHAPTER III. HISTORY OF THE PROGRESS OF GEOLOGY--_continued_. Arabian writers"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Werner's and Hutton's rival systems, the Neptunist-Vulcanist dispute, and the growth of modern geology.",
+    "anchor": "CHAPTER IV. HISTORY OF THE PROGRESS OF GEOLOGY--_continued_. Werner's application"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Prepossessions about time, position and unseen change that slowed the science's progress.",
+    "anchor": "CHAPTER V. PREJUDICES WHICH HAVE RETARDED THE PROGRESS OF GEOLOGY"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Tests claims of a different ancient climate against fossil shells, mammals and plants of the north.",
+    "anchor": "CHAPTER VI. DOCTRINE OF THE DISCORDANCE OF THE ANCIENT AND"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Causes of climate change: heat distribution, currents, ice, and how land placement drives extreme heat or cold.",
+    "anchor": "CHAPTER VII. FARTHER EXAMINATION OF THE QUESTION AS TO THE"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Former geography and climate from primary to tertiary strata, with astronomical and solar theories of climate change.",
+    "anchor": "CHAPTER VIII. ON FORMER CHANGES IN PHYSICAL GEOGRAPHY AND CLIMATE."
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The doctrine of progressive development of life, fossil plant and animal evidence, and the recent origin of man.",
+    "anchor": "CHAPTER IX. THEORY OF THE PROGRESSIVE DEVELOPMENT OF ORGANIC LIFE AT SUCCESSIVE GEOLOGICAL PERIODS. Theory"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Whether ancient water forces were more intense: denudation, erratics, deluges and wide ancient deposits.",
+    "anchor": "CHAPTER X. SUPPOSED INTENSITY OF AQUEOUS FORCES AT REMOTE PERIODS. Intensity of aqueous causes--Slow accumulation"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Whether ancient volcanic forces were more violent, and de Beaumont's theory of sudden mountain upheaval.",
+    "anchor": "CHAPTER XI. ON THE SUPPOSED FORMER INTENSITY OF THE IGNEOUS"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Springs, artesian wells, and mineral and thermal waters, with their calcareous, siliceous and saline deposits.",
+    "anchor": "CHAPTER XII. DIFFERENCE IN TEXTURE OF THE OLDER AND NEWER"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Deltas in lakes and seas, including Lake Geneva, Lake Superior and the Po's changing course.",
+    "anchor": "CHAPTER XIII. UNIFORMITY IN THE SERIES OF PAST CHANGES IN"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV. Division of the subject into changes of the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV. TRANSPORTATION OF SOLID MATTER BY ICE. Carrying power"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI. PHENOMENA OF SPRINGS. Origin of Springs--Artesian wells--Borings at"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII. REPRODUCTIVE EFFECTS OF RIVERS. Lake deltas--Growth of the"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The Mississippi basin and the Ganges delta: sediment, rafts, lakes, earthquakes, subsidence and the delta's age.",
+    "anchor": "CHAPTER XVIII. REPRODUCTIVE EFFECTS OF RIVERS--_continued_. Deltas formed under the"
+   },
+   {
+    "i": 22,
+    "label": "Conclusion — The Rate Of Permanent Advance Of The New Land Has Been Very",
+    "recap": "",
+    "note": "Concluding remarks on deltas: convergence of rivers, differing ages of deltas, and how their strata form.",
+    "anchor": "conclusion. The rate of permanent advance of the new land"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Tides and currents, their causes and speeds, and their erosion of Shetland, Scottish and English coasts.",
+    "anchor": "CHAPTER XIX. DESTROYING AND TRANSPORTING EFFECTS OF TIDES AND CURRENTS."
+   },
+   {
+    "i": 24,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Inroads of the Rhine and the Dutch coast, Baltic and Jutland losses, bore waves, and the Mediterranean salt balance.",
+    "anchor": "CHAPTER XX. ACTION OF TIDES AND CURRENTS--_continued_. Inroads of the"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "How estuaries form and silt up, sediment carried by currents, and deposits in the North Sea and Atlantic.",
+    "anchor": "CHAPTER XXI. REPRODUCTIVE EFFECTS OF TIDES AND CURRENTS. Estuaries, how"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Volcanic and earthquake regions of the Andes, the Pacific and Asian arcs and the Mediterranean, with traditions of deluges.",
+    "anchor": "CHAPTER XXII. IGNEOUS CAUSES. Changes of the inorganic world, _continued_--Igneous"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The Naples volcanoes: Ischia, Vesuvius's eruption of 79, and the formation of Monte Nuovo and the debate over it.",
+    "anchor": "CHAPTER XXIII. VOLCANIC DISTRICT OF NAPLES. History of the volcanic"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Vesuvius's cone and lavas, the burial of Herculaneum and Pompeii, and the controversy over the mud that buried them.",
+    "anchor": "CHAPTER XXIV. VOLCANIC DISTRICT OF NAPLES--_continued_. Dimensions and structure of"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Etna's zones and lateral cones, its major eruptions, the Val del Bove, and the debate over its formation.",
+    "anchor": "CHAPTER XXV. ETNA. External physiognomy of Etna--Lateral cones--Their successive obliteration--Early"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Iceland's 1783 eruptions, Jorullo in Mexico, Galongoon's 1822 eruption in Java, and submarine volcanoes.",
+    "anchor": "CHAPTER XXVI. Volcanic eruption in Iceland in 1783--New island thrown"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Earthquakes of the nineteenth and eighteenth centuries, including Syria, Chile, Sumbawa, Caraccas and New Madrid.",
+    "anchor": "CHAPTER XXVII. EARTHQUAKES AND THEIR EFFECTS. Earthquakes and their effects--Deficiency"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The 1783 Calabrian earthquake: its authorities, fissures, landslips, lakes and human toll.",
+    "anchor": "CHAPTER XXVIII. EARTHQUAKE IN CALABRIA, 1783. Earthquake in Calabria, February"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Eighteenth-century earthquakes including Java, Lisbon, Chile, Jamaica and Port Royal, and theories of sea waves.",
+    "anchor": "CHAPTER XXIX. EARTHQUAKES--_continued_. Earthquake of Java, 1772--Truncation of a lofty"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "The rise and fall of the Bay of Baiae coast, read through the Temple of Serapis and related evidence.",
+    "anchor": "CHAPTER XXX. ELEVATION AND SUBSIDENCE OF LAND WITHOUT EARTHQUAKES. Changes"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Hybrids are rarely fertile and support the distinctness of species; brain-development analogies are criticised.",
+    "anchor": "CHAPTER XXXI. CAUSES OF EARTHQUAKES AND VOLCANOES. Intimate connection between"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXII. CAUSES OF EARTHQUAKES AND VOLCANOES--_continued_. Review of the"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIII. CHANGES OF THE ORGANIC WORLD NOW IN PROGRESS."
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIV. TRANSMUTATION OF SPECIES--_Continued_. Recapitulation of the arguments in"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXV. WHETHER SPECIES HAVE A REAL EXISTENCE IN NATURE--_continued_."
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVI. WHETHER SPECIES HAVE A REAL EXISTENCE IN NATURE--_continued_."
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Plant distribution by botanical province, and how seeds spread by wind, water, animals and people.",
+    "anchor": "CHAPTER XXXVII. LAWS WHICH REGULATE THE GEOGRAPHICAL DISTRIBUTION OF SPECIES. Analogy of climate not attended"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Animal distribution by region, quadrupeds' ability to cross barriers, migrations, and the spread of birds and reptiles.",
+    "anchor": "CHAPTER XXXVIII. LAWS WHICH REGULATE THE GEOGRAPHICAL DISTRIBUTION OF SPECIES--_continued_."
+   },
+   {
+    "i": 43,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Dispersal of fish, shells, zoophytes and insects, then the spread of humans and canoes drifting across oceans.",
+    "anchor": "CHAPTER XXXIX. LAWS WHICH REGULATE THE GEOGRAPHICAL DISTRIBUTION OF SPECIES--_continued_."
+   },
+   {
+    "i": 44,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Theories of how species first appeared, and the natural checks that keep populations in balance.",
+    "anchor": "CHAPTER XL. THEORIES RESPECTING THE ORIGINAL INTRODUCTION OF SPECIES. Proposal"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "How new species disturb existing ones, human-caused extinctions such as the dodo, and the limits of human power.",
+    "anchor": "CHAPTER XLI. EXTINCTION OF SPECIES.--CHANGES IN THE STATIONS OF ANIMALS."
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Inorganic changes such as subsidence, uplift and channel breaches, and how they shift species ranges.",
+    "anchor": "CHAPTER XLII. EXTINCTION OF SPECIES.--INFLUENCE OF INORGANIC CAUSES. Powers of"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Species are constantly lost to shifting climate, sand and geography; only fossils can reveal their history.",
+    "anchor": "CHAPTER XLIII. EXTINCTION AND CREATION OF SPECIES. Theory of the"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "How vegetation shapes the land, rebutting claims that plants offset erosion, and how forests and humans alter climate.",
+    "anchor": "CHAPTER XLIV. EFFECTS PRODUCED BY THE POWERS OF VITALITY ON"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "How peat and blown sand preserve plants, animals and human remains, with examples from bogs and African deserts.",
+    "anchor": "CHAPTER XLV. INCLOSING OF FOSSILS IN PEAT, BROWN SAND, AND"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "How floods, landslips and caves bury and preserve organic remains, with examples from the Morea and Greece.",
+    "anchor": "CHAPTER XLVI. BURYING OF FOSSILS IN ALLUVIAL DEPOSITS AND IN"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "How drifting timber, flooded animals and wrecked ships sink and are entombed in lakes and seas.",
+    "anchor": "CHAPTER XLVII. IMBEDDING OF ORGANIC REMAINS IN SUBAQUEOUS DEPOSITS. Division"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "How human bodies, ships and cities become fossilized under water, and how long such remains might last.",
+    "anchor": "CHAPTER XLVIII. IMBEDDING OF THE REMAINS OF MAN AND HIS WORKS IN SUBAQUEOUS STRATA. Drifting"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "How freshwater shells, Chara stems and marine remains are preserved in lake marl and estuary deposits.",
+    "anchor": "CHAPTER XLIX. IMBEDDING OF AQUATIC SPECIES IN SUBAQUEOUS STRATA. Inhumation"
+   },
+   {
+    "i": 54,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "How coral reefs grow, how atolls form, and how lagoons and reef structures develop over time.",
+    "anchor": "CHAPTER L. FORMATION OF CORAL REEFS. Growth of coral chiefly"
+   },
+   {
+    "i": 55,
+    "label": "Chap 34",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. 34. [376] See Manual of Geology by the Author."
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "876",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook hinted at the ending, part 5 recap revealed the theft, and part 7 title gave away the sentence and death.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "hints at how Hugh's story ends",
+   "old": "In a smoke-choked mill town, a furnace-tender's hidden longing for beauty meets a grim fate.",
+   "new": "In a smoke-choked mill town, a furnace-tender's hidden longing for beauty collides with the indifference of the men who profit from his labor."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away Deborah's theft, a key turn of this part",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Shaken by the gentlemen's certainty and his own shame, Hugh is left restless, and Deborah takes something that is not hers.",
+   "new": "After the visitors drive off, Hugh and Deborah are left in the dark, he restless and ashamed, brooding on their careless talk of his right to rise.",
+   "anchor": "Wolfe and the woman had stood in the shadow of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the sentence and Hugh's death",
+   "index": 7,
+   "part_field": "label",
+   "old": "Sentenced and Dying",
+   "new": "News in the Paper",
+   "anchor": "“Oh, my dear! You remember that man I told you"
+  }
+ ],
+ "page": {
+  "hook": "In a smoke-choked mill town, a furnace-tender's hidden longing for beauty meets a grim fate.",
+  "era": "industrial 19th-century America",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "The opening is slow and ornate, full of essayistic asides, then quickens as a single night unfolds in concrete scenes and the story presses toward its end.",
+  "pace": 3,
+  "cast": [
+   "Hugh Wolfe, Welsh puddler and furnace-tender at Kirby & John's mill, lonely and hungry for a finer life",
+   "Deborah, Hugh's hunchbacked cousin, a cotton-mill picker who loves him devotedly",
+   "Janey, a young Irish girl sheltering in the cellar, in Hugh's care",
+   "Kirby, the young mill-owner, cynical about his workers",
+   "Mitchell, Kirby's cool, sophisticated brother-in-law visiting from the North",
+   "Doctor May, the kind, well-meaning town physician"
+  ],
+  "themes": [
+   "poverty",
+   "art",
+   "class",
+   "hunger",
+   "hopelessness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Smoke-Choked River Town",
+    "recap": "A narrator describes a fog-and-smoke-covered iron town and the weary, hopeless lives of the mill workers who labor and live there.",
+    "note": "",
+    "anchor": "A cloudy day: do you know what that is in"
+   },
+   {
+    "i": 1,
+    "label": "Night Walk to the Mill",
+    "recap": "On a rainy night Deborah sets out with a supper pail for her cousin Hugh, leaving the cellar where young Janey sleeps.",
+    "note": "",
+    "anchor": "One rainy night, about eleven o'clock, a crowd of half-clothed"
+   },
+   {
+    "i": 2,
+    "label": "Furnaces Like Hell",
+    "recap": "Deborah reaches the roaring mill where Hugh tends the fires, and she waits wearily for him to stop and eat.",
+    "note": "",
+    "anchor": "The road leading to the mills had been quarried from"
+   },
+   {
+    "i": 3,
+    "label": "Gentlemen Visit the Works",
+    "recap": "Three well-dressed men tour the furnaces and stop to talk, while Hugh watches them closely from his work.",
+    "note": "",
+    "anchor": "Wolfe, while Deborah watched him, dug into the furnace of"
+   },
+   {
+    "i": 4,
+    "label": "The Korl Woman",
+    "recap": "The visitors notice a figure Hugh has carved from furnace waste, and their talk turns to hunger, money and who is responsible.",
+    "note": "",
+    "anchor": "He had stepped aside where the light fell boldest on"
+   },
+   {
+    "i": 5,
+    "label": "Hunger for Something Else",
+    "recap": "Shaken by the gentlemen's certainty and his own shame, Hugh is left restless, and Deborah takes something that is not hers.",
+    "note": "",
+    "anchor": "Wolfe and the woman had stood in the shadow of"
+   },
+   {
+    "i": 6,
+    "label": "The Temptation of Right",
+    "recap": "Hugh struggles over what to do with the money in his hands, arguing with his conscience as he walks the night streets.",
+    "note": "",
+    "anchor": "His right! The word struck him. Doctor May had used"
+   },
+   {
+    "i": 7,
+    "label": "Sentenced and Dying",
+    "recap": "A newspaper reports the outcome of Hugh's trouble with the law, and he is left alone, weak and shut off from the world.",
+    "note": "",
+    "anchor": "“Oh, my dear! You remember that man I told you"
+   }
+  ]
+ }
+}

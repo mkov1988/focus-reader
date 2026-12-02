@@ -1,0 +1,106 @@
+{
+ "id": "9656",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and fixed a part 6 recap that did not match its opening and gave away an outcome.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Edwardian England, 1910"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on Wells and truth, not archers; also tells the ending",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Four archers invent outrageous tales to amuse a credulous king, and the last liar is caught in a fatal contradiction.",
+   "new": "Stunned by H. G. Wells's latest book, the writer agrees with much but denies that biology can destroy the sense of truth.",
+   "anchor": "I find myself still sitting in front of the last"
+  }
+ ],
+ "page": {
+  "hook": "Playful essays that spin gargoyles, cheese, and telegraph poles into small philosophies.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Short, self-contained essays shift tone often, mixing wit, paradox and anecdote in a discursive, ornate style that rewards dipping in rather than racing through.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "paradox",
+   "romance",
+   "democracy",
+   "wonder",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Gargoyles and Three Stages",
+    "recap": "A found gargoyle head prompts a reverie on the grotesque in art, the three great stages of art, and a parable about a priest's temple.",
+    "note": "",
+    "anchor": "Alone at some distance from the wasting walls of a"
+   },
+   {
+    "i": 1,
+    "label": "Wind, Sunset, and Verse",
+    "recap": "Sitting in a windy garden, the writer reviews a decadent poem of ancient gods and wonders how fear can be enjoyed safely.",
+    "note": "",
+    "anchor": "A sunset of copper and gold had just broken down"
+   },
+   {
+    "i": 2,
+    "label": "Stranded at a Station",
+    "recap": "A long wait at a country station brings a newspaper's political message and a conversation with a disgruntled villager.",
+    "note": "",
+    "anchor": "At a little station, which I decline to specify, somewhere"
+   },
+   {
+    "i": 3,
+    "label": "Futurist Declaration Mocked",
+    "recap": "A printed Futurist manifesto arrives, and the essayist tests its bold claims against literature and common sense.",
+    "note": "",
+    "anchor": "It was a warm golden evening, fit for October, and"
+   },
+   {
+    "i": 4,
+    "label": "Three Kinds of Men",
+    "recap": "The writer divides people into common folk, the poets who understand them, and the professors who scorn them, and defends that view.",
+    "note": "",
+    "anchor": "Roughly speaking, there are three kinds of people in this"
+   },
+   {
+    "i": 5,
+    "label": "Ethandune, the Elusive Name",
+    "recap": "A place-name no one can locate prompts a reflection on a historic battle that saved the English from barbarism.",
+    "note": "",
+    "anchor": "Perhaps you do not know where Ethandune is. Nor do"
+   },
+   {
+    "i": 6,
+    "label": "The League of the Long Bow",
+    "recap": "Four archers invent outrageous tales to amuse a credulous king, and the last liar is caught in a fatal contradiction.",
+    "note": "",
+    "anchor": "I find myself still sitting in front of the last"
+   },
+   {
+    "i": 7,
+    "label": "Sinking in the Marshes",
+    "recap": "Sunk in a flowery fen, the writer recalls King Alfred's last stand on a marsh island and imagines a fitting romance.",
+    "note": "",
+    "anchor": "In books as a whole marshes are described as desolate"
+   }
+  ]
+ }
+}

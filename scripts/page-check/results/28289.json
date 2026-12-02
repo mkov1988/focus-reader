@@ -1,0 +1,179 @@
+{
+ "id": "28289",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook wrongly said the essays predate the novels; seven part titles carried page-number markers from the file.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "several essays (Lecky review, Felix Holt address) came after her novels",
+   "old": "The collected essays reveal the sharp critical mind behind the great novelist, before the novels began.",
+   "new": "The collected essays reveal the sharp critical mind behind the great novelist, ranging over religion, literature, society and art."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 1,
+   "part_field": "label",
+   "old": "II. Woman In France: Madame De Sablé. {31}",
+   "new": "II. Woman In France: Madame De Sablé.",
+   "anchor": "II. WOMAN IN FRANCE: MADAME DE SABLÉ. {31} In 1847,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 2,
+   "part_field": "label",
+   "old": "III. Evangelical Teaching: Dr. Cumming. {64}",
+   "new": "III. Evangelical Teaching: Dr. Cumming.",
+   "anchor": "III. EVANGELICAL TEACHING: DR. CUMMING. {64} Given, a man with"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 3,
+   "part_field": "label",
+   "old": "IV. German Wit: Henry Heine. {99}",
+   "new": "IV. German Wit: Henry Heine.",
+   "anchor": "IV. GERMAN WIT: HENRY HEINE. {99} “Nothing,” says Goethe, “is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 4,
+   "part_field": "label",
+   "old": "V. The Natural History Of German Life. {141}",
+   "new": "V. The Natural History Of German Life.",
+   "anchor": "V. THE NATURAL HISTORY OF GERMAN LIFE. {141} It is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 6,
+   "part_field": "label",
+   "old": "VII. Worldliness And Other-Worldliness: The Poet Young. {205}",
+   "new": "VII. Worldliness And Other-Worldliness: The Poet Young.",
+   "anchor": "VII. WORLDLINESS AND OTHER-WORLDLINESS: THE POET YOUNG. {205} The study"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 7,
+   "part_field": "label",
+   "old": "VIII. The Influence Of Rationalism. {257}",
+   "new": "VIII. The Influence Of Rationalism.",
+   "anchor": "VIII. THE INFLUENCE OF RATIONALISM. {257} There is a valuable"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "leftover page-number marker from the file",
+   "index": 8,
+   "part_field": "label",
+   "old": "IX. The Grammar Of Ornament. {272}",
+   "new": "IX. The Grammar Of Ornament.",
+   "anchor": "IX. THE GRAMMAR OF ORNAMENT. {272} The inventor of movable"
+  }
+ ],
+ "page": {
+  "hook": "The collected essays reveal the sharp critical mind behind the great novelist, before the novels began.",
+  "era": "Victorian England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, ironic essay prose with long digressions and many quotations, moving slowly by argument and wry commentary rather than incident.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "criticism",
+   "religion",
+   "sympathy",
+   "society",
+   "literature"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Carlyle’S Life Of Sterling.",
+    "recap": "",
+    "note": "Reviews Carlyle's biography of John Sterling, praising its sympathetic tone and its portrait of Coleridge.",
+    "anchor": "I. CARLYLE’S LIFE OF STERLING. As soon as the closing"
+   },
+   {
+    "i": 1,
+    "label": "II. Woman In France: Madame De Sablé. {31}",
+    "recap": "",
+    "note": "Surveys French women's influence on literature through Madame de Sablé's salon and her circle of writers.",
+    "anchor": "II. WOMAN IN FRANCE: MADAME DE SABLÉ. {31} In 1847,"
+   },
+   {
+    "i": 2,
+    "label": "III. Evangelical Teaching: Dr. Cumming. {64}",
+    "recap": "",
+    "note": "A severe critique of Dr. Cumming's evangelical sermons, faulting their misrepresentations, prophetic speculation and lack of genuine charity.",
+    "anchor": "III. EVANGELICAL TEACHING: DR. CUMMING. {64} Given, a man with"
+   },
+   {
+    "i": 3,
+    "label": "IV. German Wit: Henry Heine. {99}",
+    "recap": "",
+    "note": "Contrasts wit and humor, judges German comic writing weak, and follows Heine's life from youth through Paris and illness.",
+    "anchor": "IV. GERMAN WIT: HENRY HEINE. {99} “Nothing,” says Goethe, “is"
+   },
+   {
+    "i": 4,
+    "label": "V. The Natural History Of German Life. {141}",
+    "recap": "",
+    "note": "Reviews Riehl's studies of German peasants, their customs and conservatism, arguing social policy must rest on natural history.",
+    "anchor": "V. THE NATURAL HISTORY OF GERMAN LIFE. {141} It is"
+   },
+   {
+    "i": 5,
+    "label": "VI. Silly Novels By Lady Novelists.",
+    "recap": "",
+    "note": "Satirizes silly novels by lady novelists, sorting them into fashionable, oracular, evangelical and antique kinds with examples.",
+    "anchor": "VI. SILLY NOVELS BY LADY NOVELISTS. Silly Novels by Lady"
+   },
+   {
+    "i": 6,
+    "label": "VII. Worldliness And Other-Worldliness: The Poet Young. {205}",
+    "recap": "",
+    "note": "Portrait of Edward Young as a worldly clergyman-poet, his patrons and flattery, ending in a severe judgment of his religious poetry.",
+    "anchor": "VII. WORLDLINESS AND OTHER-WORLDLINESS: THE POET YOUNG. {205} The study"
+   },
+   {
+    "i": 7,
+    "label": "VIII. The Influence Of Rationalism. {257}",
+    "recap": "",
+    "note": "Reviews Lecky's history of rationalism, showing how belief in witchcraft and persecution faded, and critiques his method.",
+    "anchor": "VIII. THE INFLUENCE OF RATIONALISM. {257} There is a valuable"
+   },
+   {
+    "i": 8,
+    "label": "IX. The Grammar Of Ornament. {272}",
+    "recap": "",
+    "note": "Praises Owen Jones's Grammar of Ornament and argues that the beauty around us shapes mood and morals.",
+    "anchor": "IX. THE GRAMMAR OF ORNAMENT. {272} The inventor of movable"
+   },
+   {
+    "i": 9,
+    "label": "X. Address To Working Men, By Felix Holt.",
+    "recap": "",
+    "note": "Felix Holt urges working men to use the franchise with knowledge, order, patience and fellow-feeling.",
+    "anchor": "X. ADDRESS TO WORKING MEN, BY FELIX HOLT. Fellow-Workmen: I"
+   }
+  ]
+ }
+}

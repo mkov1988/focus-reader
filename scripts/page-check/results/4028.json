@@ -1,0 +1,164 @@
+{
+ "id": "4028",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a wrong club recap and three spoilers: the burglary title and recap, and the majordomo recap.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the club was delighted by the trick, not scandalised",
+   "index": 2,
+   "part_field": "recap",
+   "old": "At a club of Roman artists, Cellini stages a trick that scandalises his companions and tests his reputation for wit.",
+   "new": "As plague-weary Rome revives, Cellini joins a lively club of artists and plans a trick for one of its suppers.",
+   "anchor": "THE PLAGUE had by this time almost died out, so"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the break-in",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Night Burglary",
+   "new": "The Pope's Jewels",
+   "anchor": "THE POPE had sent me all those precious stones, except"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the theft attempt ends",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A thief breaks into Cellini's shop to steal the Pope's precious stones, and his dog raises the alarm.",
+   "new": "Cellini's shop holds the Pope's precious stones and much other valuable work, making it a tempting target.",
+   "anchor": "THE POPE had sent me all those precious stones, except"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the quarrel ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Back in Florence, Cellini clashes with the Duke's majordomo over who authorised his building work and resolves to leave.",
+   "new": "Back in Florence, Cellini is summoned by the Duke's majordomo to explain who authorised his building work.",
+   "anchor": "I HAD got all the above-mentioned things in order, and"
+  }
+ ],
+ "page": {
+  "hook": "The swaggering memoir of a Renaissance goldsmith, brawler, and artist who fears nothing.",
+  "era": "Renaissance Italy",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "whimsical"
+  ],
+  "pacing": "Brisk, boastful and eventful, the book moves through quarrels, escapes and workshop crises in a vivid first-person voice, with occasional talky stretches of courtly dialogue.",
+  "pace": 4,
+  "cast": [
+   "Benvenuto Cellini, a proud, hot-tempered Florentine goldsmith who narrates his own life",
+   "Pope Clement VII, the Medici pope who employs Cellini and sees his talent",
+   "Giovanni Cellini, his father, a Florentine musician who wants his son to play the flute",
+   "Lucagnolo, a skilled goldsmith and Cellini's rival in the Roman workshop",
+   "Cardinal of Ferrara, Cellini's patron, a powerful churchman",
+   "Duke Cosimo, the Florentine duke who commissions the Perseus"
+  ],
+  "themes": [
+   "pride",
+   "art",
+   "rivalry",
+   "patronage",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Writing at Fifty-Eight",
+    "recap": "Cellini, now fifty-eight and back in Florence, explains why he has decided to write the story of his own life.",
+    "note": "",
+    "anchor": "ALL men of whatsoever quality they be, who have done"
+   },
+   {
+    "i": 1,
+    "label": "Quarrel in the Shop",
+    "recap": "A dispute with the Guasconti goldsmiths turns into a brawl, and young Cellini must answer to the Florentine magistrates.",
+    "note": "",
+    "anchor": "IT chanced one day that I was leaning against a"
+   },
+   {
+    "i": 2,
+    "label": "Artists' Club Prank",
+    "recap": "At a club of Roman artists, Cellini stages a trick that scandalises his companions and tests his reputation for wit.",
+    "note": "",
+    "anchor": "THE PLAGUE had by this time almost died out, so"
+   },
+   {
+    "i": 3,
+    "label": "Defending the Castle",
+    "recap": "Imperial troops storm Rome, and Cellini joins the defence of the Castel Sant'Angelo as an artillery officer.",
+    "note": "",
+    "anchor": "THE WHOLE world was now in warfare. [1] Pope Clement"
+   },
+   {
+    "i": 4,
+    "label": "The Night Burglary",
+    "recap": "A thief breaks into Cellini's shop to steal the Pope's precious stones, and his dog raises the alarm.",
+    "note": "",
+    "anchor": "THE POPE had sent me all those precious stones, except"
+   },
+   {
+    "i": 5,
+    "label": "Slow Return to Health",
+    "recap": "Barely recovered from a near-fatal illness, Cellini travels home to Florence, where the Duke's attitude toward him has changed.",
+    "note": "",
+    "anchor": "WHEN eight days had come and gone, my amendment was"
+   },
+   {
+    "i": 6,
+    "label": "A Cellmate's Temptation",
+    "recap": "Imprisoned in the castle, Cellini is pressed by a cellmate friar to reveal how he would pick locks and escape.",
+    "note": "",
+    "anchor": "THIS man had been arrested as a Lutheran. He was"
+   },
+   {
+    "i": 7,
+    "label": "Visions in Prison",
+    "recap": "Despairing in his dungeon, Cellini prays for a single glimpse of the sun.",
+    "note": "",
+    "anchor": "I HAD barely uttered these words, when that invisible being,"
+   },
+   {
+    "i": 8,
+    "label": "A Royal Offer",
+    "recap": "The King of France offers Cellini generous pay and new commissions, though a dispute over his workshop lies ahead.",
+    "note": "",
+    "anchor": "ON our way to the lodgings of the King we"
+   },
+   {
+    "i": 9,
+    "label": "Quarrel With the Majordomo",
+    "recap": "Back in Florence, Cellini clashes with the Duke's majordomo over who authorised his building work and resolves to leave.",
+    "note": "",
+    "anchor": "I HAD got all the above-mentioned things in order, and"
+   },
+   {
+    "i": 10,
+    "label": "Casting the Perseus",
+    "recap": "Cellini drives the great bronze casting through fire, rain and fever, with his workers and the metal at risk.",
+    "note": "",
+    "anchor": "Accordingly I strengthened my heart, and with all the forces"
+   },
+   {
+    "i": 11,
+    "label": "Holiday at Trespiano Farm",
+    "recap": "Cellini spends a holiday at his newly bought farm near Trespiano, where the seller's family treats him with suspicious attention.",
+    "note": "",
+    "anchor": "It was a warm and pleasant season; and this, together"
+   }
+  ]
+ }
+}

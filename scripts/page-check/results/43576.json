@@ -1,0 +1,162 @@
+{
+ "id": "43576",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook wrongly implied a two-way correspondence, and the Letter X note began with the previous letter's topic.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "One writer sends letters to a friend; the friend's replies are not in the book",
+   "old": "Two friends argue by letter that insects deserve wonder, and make the case gloriously.",
+   "new": "Letters to a friend make the case that insects deserve wonder, surveying their changes, harms, benefits, instincts and homes."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Parasitic and predatory insects belong to Letter IX; this letter opens with direct benefits, starting with food",
+   "index": 10,
+   "part_field": "note",
+   "old": "Parasitic and predatory insects, then insects as food, medicine, dyes, wax, honey and silk.",
+   "new": "Direct benefits of insects: as food, medicine, dyes, wax, honey and silk.",
+   "anchor": "LETTER X. _BENEFITS DERIVED FROM INSECTS._ DIRECT BENEFITS. My last"
+  }
+ ],
+ "page": {
+  "hook": "Two friends argue by letter that insects deserve wonder, and make the case gloriously.",
+  "era": "Early 1800s Britain",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Learned, talky and digressive, with long catalogues, quotations and footnotes, though anecdotes and vivid examples keep the survey moving at an unhurried pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "insects",
+   "nature",
+   "wonder",
+   "instinct",
+   "industry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The authors explain their aims, the obstacles facing entomology in Britain, their plan, and thank their sources and friends.",
+    "anchor": "PREFACE. One principal cause of the little attention paid to"
+   },
+   {
+    "i": 1,
+    "label": "Letter I",
+    "recap": "",
+    "note": "Praises entomology's rank and pleasures, and the beauty, variety and symbolic meaning of insects.",
+    "anchor": "LETTER I. DEAR SIR, I cannot wonder that an active"
+   },
+   {
+    "i": 2,
+    "label": "Letter II",
+    "recap": "",
+    "note": "Answers the charges that entomology is trifling and cruel, citing its practical value and insects' insensibility to pain.",
+    "anchor": "LETTER II. _OBJECTIONS ANSWERED._ In my last I gave you"
+   },
+   {
+    "i": 3,
+    "label": "Letter III",
+    "recap": "",
+    "note": "Explains metamorphosis and the four states of egg, larva, pupa and imago, compared to the soul.",
+    "anchor": "LETTER III. _METAMORPHOSES OF INSECTS._ Were a naturalist to announce"
+   },
+   {
+    "i": 4,
+    "label": "Letter IV",
+    "recap": "",
+    "note": "Begins insects' direct injuries to people: lice, mites, fleas, ticks, gnats and the diseases they cause.",
+    "anchor": "LETTER IV. _INJURIES CAUSED BY INSECTS._ DIRECT INJURIES. In the"
+   },
+   {
+    "i": 5,
+    "label": "Letter V",
+    "recap": "",
+    "note": "Insects that harm livestock, including horses, oxen, sheep, deer, dogs, poultry and bees.",
+    "anchor": "LETTER V. _INJURIES CAUSED BY INSECTS._ INDIRECT INJURIES. Having detailed"
+   },
+   {
+    "i": 6,
+    "label": "Letter VI",
+    "recap": "",
+    "note": "Insect damage to field crops, garden vegetables, orchards and forest trees, with many pests named.",
+    "anchor": "LETTER VI. _INJURIES CAUSED BY INSECTS._ INDIRECT INJURIES CONTINUED. Having"
+   },
+   {
+    "i": 7,
+    "label": "Letter VII",
+    "recap": "",
+    "note": "Locust plagues across history and regions, and whether locusts can cross the sea, with scriptural passages.",
+    "anchor": "LETTER VII. _INJURIES CAUSED BY INSECTS._ INDIRECT INJURIES CONTINUED. To"
+   },
+   {
+    "i": 8,
+    "label": "Letter VIII",
+    "recap": "",
+    "note": "Insects that spoil food, drugs, clothing, houses, timber, books and collections, ending with termites.",
+    "anchor": "LETTER VIII. _INJURIES CAUSED BY INSECTS._ INDIRECT INJURIES CONCLUDED. I"
+   },
+   {
+    "i": 9,
+    "label": "Letter IX",
+    "recap": "",
+    "note": "Insects as scavengers and natural checks on pests; begins the account of their benefits with parasitic and predatory larvae.",
+    "anchor": "LETTER IX. _BENEFITS DERIVED FROM INSECTS._ INDIRECT BENEFITS. My last"
+   },
+   {
+    "i": 10,
+    "label": "Letter X",
+    "recap": "",
+    "note": "Parasitic and predatory insects, then insects as food, medicine, dyes, wax, honey and silk.",
+    "anchor": "LETTER X. _BENEFITS DERIVED FROM INSECTS._ DIRECT BENEFITS. My last"
+   },
+   {
+    "i": 11,
+    "label": "Letter XI",
+    "recap": "",
+    "note": "Parental care in insects, from solitary wasps and bees to ants and humble-bees.",
+    "anchor": "LETTER XI. _ON THE AFFECTION OF INSECTS FOR THEIR YOUNG._"
+   },
+   {
+    "i": 12,
+    "label": "Letter XII",
+    "recap": "",
+    "note": "What insects eat: plants, animal matter, feeding times, mouthparts, fasting and dietary specialization.",
+    "anchor": "LETTER XII. _ON THE FOOD OF INSECTS._ Insects like other"
+   },
+   {
+    "i": 13,
+    "label": "Letter XIII",
+    "recap": "",
+    "note": "Spiders' silk, spinning organs, and the snares and stratagems used to catch prey.",
+    "anchor": "LETTER XIII. _FOOD OF INSECTS CONTINUED._ STRATAGEMS EMPLOYED IN PROCURING"
+   },
+   {
+    "i": 14,
+    "label": "Letter XIV",
+    "recap": "",
+    "note": "Habitations built by solitary insects: wild bees, caterpillars, caddis larvae and spiders.",
+    "anchor": "LETTER XIV. _HABITATIONS OF INSECTS._ In forming an estimate of"
+   },
+   {
+    "i": 15,
+    "label": "Letter XV",
+    "recap": "",
+    "note": "Communal dwellings: caterpillar webs, ant mounds, honeycomb, wasp nests and termite towers.",
+    "anchor": "LETTER XV. _HABITATIONS OF INSECTS CONTINUED._ The habitations of insects"
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "id": "10940",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Moods had only one entry, and the last part's title and note described ceremonies when that part covers the history of dress.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "only one mood given; at least two are required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "grim"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins with the history of dress, not ceremonies",
+   "index": 11,
+   "part_field": "label",
+   "old": "Ceremony and the History of Dress",
+   "new": "The History of Dress",
+   "anchor": "\"We must believe that God has permitted this as a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins with the history of dress, not ceremonies",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Coronations, royal entries and civic festivals give way to the development of dress from Roman times through the Renaissance.",
+   "new": "How dress and fashion developed from Roman times through the Middle Ages and into the Renaissance.",
+   "anchor": "\"We must believe that God has permitted this as a"
+  }
+ ],
+ "page": {
+  "hook": "A richly illustrated tour of daily life, dress, and custom across the Middle Ages and Renaissance.",
+  "era": "medieval and Renaissance Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Expository and unhurried, this encyclopedic survey mixes long historical generalizations with quoted chronicles and short vivid anecdotes, with little suspense.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "custom",
+   "feudalism",
+   "justice",
+   "commerce",
+   "dress"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Aims of the Work",
+    "recap": "The author explains why he extends his study of art to the daily manners and customs of past generations.",
+    "note": "",
+    "anchor": "The several successive editions of \"The Arts of the Middle"
+   },
+   {
+    "i": 1,
+    "label": "Collapse of Roman Order",
+    "recap": "Germanic invasions break central power, and a scattered, unequal feudal society forms from Roman, German and servile elements.",
+    "note": "",
+    "anchor": "The period known as the Middle Ages, says the learned"
+   },
+   {
+    "i": 2,
+    "label": "Food and Cookery",
+    "recap": "The chapter on food begins with the history of bread and moves through game, dairy, fish, drinks, kitchen dishes and banquets.",
+    "note": "",
+    "anchor": "\"The private life of a people,\" says Legrand d'Aussy, who"
+   },
+   {
+    "i": 3,
+    "label": "Venery, Hawking, and Fowling",
+    "recap": "The three branches of medieval hunting are described, with how kings and knights practised, honoured and wrote about the sport.",
+    "note": "",
+    "anchor": "By the general term hunting is included the three distinct"
+   },
+   {
+    "i": 4,
+    "label": "Games and Public Amusements",
+    "recap": "Public entertainments, court games, gambling and dancing are covered, with edicts against dice and Church opposition to dancing.",
+    "note": "",
+    "anchor": "People of all countries and at all periods have been"
+   },
+   {
+    "i": 5,
+    "label": "Commerce in the Middle Ages",
+    "recap": "Trade declines after Rome's fall and slowly revives under the Franks and Charlemagne, leading to the rise of the guilds.",
+    "note": "",
+    "anchor": "\"Commerce in the Middle Ages,\" says M. Charles Grandmaison, \"differed"
+   },
+   {
+    "i": 6,
+    "label": "Trade Guilds of Paris",
+    "recap": "Boileau's register of Paris trades introduces the guilds, their privileges, ranks, examinations, rules, disputes and decline.",
+    "note": "",
+    "anchor": "Etienne Boileau's \"Book of Trades\" contained the rules of one"
+   },
+   {
+    "i": 7,
+    "label": "Taxes from Rome Onward",
+    "recap": "French taxation is traced from Roman systems in Gaul through later kings, with disputes over the Parliament's pay.",
+    "note": "",
+    "anchor": "If we believe Caesar's Commentaries on the Gallic War, the"
+   },
+   {
+    "i": 8,
+    "label": "Secret Tribunals and Hidden Courts",
+    "recap": "Courts that passed sentence in secret are described: the Assassins, the Vehmic courts of Westphalia and Venice's Council of Ten.",
+    "note": "",
+    "anchor": "During the Middle Ages, human life was generally held in"
+   },
+   {
+    "i": 9,
+    "label": "Torture and Execution Methods",
+    "recap": "A catalogue of medieval torture and execution practices, from preliminary torments to beheading, burning and the gibbet of Montfaucon.",
+    "note": "",
+    "anchor": "\"It is very sad,\" says the learned M. de Villegille,"
+   },
+   {
+    "i": 10,
+    "label": "The Jewish Dispersion",
+    "recap": "The scattering, segregation, moneylending and persecution of Jews across Europe are recounted, including massacres and expulsions.",
+    "note": "",
+    "anchor": "A painful and gloomy history commences for the Jewish race"
+   },
+   {
+    "i": 11,
+    "label": "Ceremony and the History of Dress",
+    "recap": "Coronations, royal entries and civic festivals give way to the development of dress from Roman times through the Renaissance.",
+    "note": "",
+    "anchor": "\"We must believe that God has permitted this as a"
+   }
+  ]
+ }
+}

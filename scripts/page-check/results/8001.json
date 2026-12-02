@@ -1,0 +1,143 @@
+{
+ "id": "8001",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook described the whole Bible rather than Genesis; part 9's title and recap did not match where the part begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes the whole Bible, not Genesis",
+   "old": "The full sweep of scripture, from creation and covenant to prophecy and promise.",
+   "new": "The book of beginnings: the creation of the world, the first families, and the founding patriarchs from Abraham to Joseph."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after Jacob has died",
+   "index": 9,
+   "part_field": "label",
+   "old": "Jacob's Last Days",
+   "new": "Mourning a Father",
+   "anchor": "01:050:001 And Joseph fell upon his father's face, and wept"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "blessing scene is in the previous part; this one opens with mourning",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Old Jacob, living in Egypt, calls his sons together to bless them, and Joseph prepares for what must follow.",
+   "new": "Joseph mourns his father and honours his burial wishes, while his brothers fear what Joseph may now do to them.",
+   "anchor": "01:050:001 And Joseph fell upon his father's face, and wept"
+  }
+ ],
+ "page": {
+  "hook": "The full sweep of scripture, from creation and covenant to prophecy and promise.",
+  "era": "ancient Near East",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "The opening creation section is brisk and formulaic, while later episodes slow into dialogue, family drama and detail, giving the book a steady, episodic sweep across generations.",
+  "pace": 3,
+  "cast": [
+   "God, the creator who speaks the world into being and makes covenants with humans",
+   "Adam, the first man, formed from dust and placed in a garden",
+   "Eve, the first woman, made from Adam's rib",
+   "Cain, Adam's farmer son, who brings an offering to God",
+   "Noah, a righteous man in a corrupt age",
+   "Abraham, a man God calls out of Ur to found a nation"
+  ],
+  "themes": [
+   "covenant",
+   "family",
+   "faith",
+   "jealousy",
+   "providence"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Creation of the World",
+    "recap": "In the beginning, God shapes light, sky, land, plants and living creatures across six days, judging each part of the work good.",
+    "note": "",
+    "anchor": "01:001:001 In the beginning God created the heaven and the"
+   },
+   {
+    "i": 1,
+    "label": "The Garden Planted",
+    "recap": "God plants a garden, forms the first man from dust, and gives him one command about a single tree.",
+    "note": "",
+    "anchor": "01:002:004 These are the generations of the heavens and of"
+   },
+   {
+    "i": 2,
+    "label": "Two Brothers' Offerings",
+    "recap": "Two brothers, a farmer and a shepherd, bring offerings to God, and resentment begins to stir between them.",
+    "note": "",
+    "anchor": "01:004:001 And Adam knew Eve his wife; and she conceived,"
+   },
+   {
+    "i": 3,
+    "label": "A Corrupt World",
+    "recap": "God sees how corrupt the earth has become and resolves to act, but one righteous man, Noah, finds favour and receives instructions.",
+    "note": "",
+    "anchor": "01:006:001 And it came to pass, when men began to"
+   },
+   {
+    "i": 4,
+    "label": "Sarai's Maid",
+    "recap": "Sarai, still childless, gives her Egyptian maid Hagar to Abram, and tension grows in the household once Hagar conceives.",
+    "note": "",
+    "anchor": "01:016:001 Now Sarai Abram's wife bare him no children: and"
+   },
+   {
+    "i": 5,
+    "label": "Warning in the City",
+    "recap": "Angels visit Lot in a wicked city and urge him to take his family and leave before God's judgment arrives.",
+    "note": "",
+    "anchor": "01:019:001 And there came two angels to Sodom at even;"
+   },
+   {
+    "i": 6,
+    "label": "Judah's Household",
+    "recap": "Judah's sons die one after another, leaving his daughter-in-law Tamar a childless widow with an uncertain future.",
+    "note": "",
+    "anchor": "01:038:001 And it came to pass at that time, that"
+   },
+   {
+    "i": 7,
+    "label": "Joseph in Egypt",
+    "recap": "Sold into Egypt, Joseph prospers in the house of Potiphar, an Egyptian officer, until trouble finds him there.",
+    "note": "",
+    "anchor": "01:039:001 And Joseph was brought down to Egypt; and Potiphar,"
+   },
+   {
+    "i": 8,
+    "label": "Pharaoh's Troubled Sleep",
+    "recap": "Pharaoh is disturbed by dreams of cattle and ears of grain, and no one in his court can explain them.",
+    "note": "",
+    "anchor": "01:041:001 And it came to pass at the end of"
+   },
+   {
+    "i": 9,
+    "label": "Jacob's Last Days",
+    "recap": "Old Jacob, living in Egypt, calls his sons together to bless them, and Joseph prepares for what must follow.",
+    "note": "",
+    "anchor": "01:050:001 And Joseph fell upon his father's face, and wept"
+   },
+   {
+    "i": 10,
+    "label": "A Promise at the End",
+    "recap": "With the family settled in Egypt, Joseph speaks to his brothers about God's promise of a homeland and what they must do.",
+    "note": "",
+    "anchor": "01:050:025 And Joseph took an oath of the children of"
+   }
+  ]
+ }
+}

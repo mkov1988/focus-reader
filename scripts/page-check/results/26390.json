@@ -1,0 +1,81 @@
+{
+ "id": "26390",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era covered only the Greek half of the book. The first part was mislabeled as the Moscow section, and its note described the file instead of the book.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book also covers Napoleon's 1812 retreat",
+   "old": "Ancient Persia, 401 BC",
+   "new": "401 BC Persia; 1812 Russia"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is front matter and prefatory note, not the Moscow section",
+   "index": 0,
+   "part_field": "label",
+   "old": "II. Napoleon'S Retreat From Moscow.",
+   "new": "Prefatory Note",
+   "anchor": "II. NAPOLEON'S RETREAT FROM MOSCOW. _WITH INTRODUCTIONS AND NOTES_ By"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the file's layout instead of the book",
+   "index": 0,
+   "part_field": "note",
+   "old": "Opens with the title and contents; Napoleon's retreat itself is told later in the book.",
+   "new": "A short note introducing the two accounts of retreat that follow.",
+   "anchor": "II. NAPOLEON'S RETREAT FROM MOSCOW. _WITH INTRODUCTIONS AND NOTES_ By"
+  }
+ ],
+ "page": {
+  "hook": "Two of history's most desperate marches, Xenophon's ten thousand Greeks and Napoleon's frozen retreat from Moscow, retold with vivid narrative drive.",
+  "era": "Ancient Persia, 401 BC",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Brisk and eventful in the early battles and betrayals, it grows talkier in the Greek colony chapters, then turns to ornate, harrowing catastrophe in the Napoleon retreat.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "retreat",
+   "survival",
+   "leadership",
+   "betrayal",
+   "winter"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "II. Napoleon'S Retreat From Moscow.",
+    "recap": "",
+    "note": "Opens with the title and contents; Napoleon's retreat itself is told later in the book.",
+    "anchor": "II. NAPOLEON'S RETREAT FROM MOSCOW. _WITH INTRODUCTIONS AND NOTES_ By"
+   },
+   {
+    "i": 1,
+    "label": "I. Retreat Of The Ten Thousand.",
+    "recap": "",
+    "note": "Grote's account of the Ten Thousand Greeks: Cyrus's defeat, the seized generals, Xenophon's rise, and the march to the Black Sea.",
+    "anchor": "I. Retreat of the Ten Thousand. PAGE Sketch of Cyrus"
+   },
+   {
+    "i": 2,
+    "label": "II. Napoleon'S Retreat From Moscow.",
+    "recap": "",
+    "note": "Napoleon's 1812 campaign: the burning of Moscow, the winter retreat, the Berezina crossing, and Ney's last stand.",
+    "anchor": "II. NAPOLEON'S RETREAT FROM MOSCOW. _WITH INTRODUCTIONS AND NOTES_ By"
+   }
+  ]
+ }
+}

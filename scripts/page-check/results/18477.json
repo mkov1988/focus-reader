@@ -1,0 +1,126 @@
+{
+ "id": "18477",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 5's title was a cut-off fragment from Chapter V's exercises, mislabelled as Chapter X, and the era was empty; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence cut from Chapter V's exercises and wrongly says Chapter X",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter X — Use Several Different Keys. In Some Experiments Have No",
+   "new": "Chapter V Exercises",
+   "anchor": "Chapter X. Use several different keys. In some experiments have"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era was left empty",
+   "old": "",
+   "new": "Early twentieth century"
+  }
+ ],
+ "page": {
+  "hook": "A plain-spoken beginner's guide to the workings of the human mind and why we act as we do.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Plain and expository, with long explanatory passages, class exercises and reference lists; it reads as steady instruction rather than eventful, so take it a chapter at a time.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "mind",
+   "habit",
+   "memory",
+   "learning",
+   "behavior"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Defines science as organized knowledge and psychology as a study using observation and experiment.",
+    "anchor": "INTRODUCTION =Science.= Before attempting to define psychology, it will be"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Traces the growth of mind, then heredity, Mendelism, eugenics, and the question of heredity versus environment.",
+    "anchor": "CHAPTER II DEVELOPMENT OF THE RACE AND OF THE INDIVIDUAL =Racial Development.= The purpose of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Shows how mind depends on the brain and senses, with sight, hearing, and defects of the sense organs.",
+    "anchor": "CHAPTER III MIND AND BODY =Gross Dependence.= The relation of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Covers stimulus and response, instincts versus habits, fear, anger, imitation, and play.",
+    "anchor": "CHAPTER IV INHERITED TENDENCIES =Stimulus and Response.= We have learned"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Explains feelings and emotions, their bodily basis, how to train emotion, and attention and interest.",
+    "anchor": "CHAPTER V FEELING AND ATTENTION =The Feelings.= Related to the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter X — Use Several Different Keys. In Some Experiments Have No",
+    "recap": "",
+    "note": "A class exercise on learning using substitution tests with several keys, with and without distracting noises.",
+    "anchor": "Chapter X. Use several different keys. In some experiments have"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Explains habit, nerve paths, plasticity, forming habits, drill, and moral training.",
+    "anchor": "CHAPTER VI HABIT =The Nature of Habit.= We now turn"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Distinguishes perceptions from ideas, then looks at memory and how age, practice, and organization affect it.",
+    "anchor": "CHAPTER VII MEMORY =Perceptions and Ideas.= In a previous chapter,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers thinking, association of ideas and what strengthens it, meaning, reasoning, and the role of language.",
+    "anchor": "CHAPTER VIII THINKING In Chapter III we learned about sensation."
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Covers physical and mental differences between people, mental tests with directions and norms, and their use in schools.",
+    "anchor": "CHAPTER IX INDIVIDUAL DIFFERENCES =Physical Differences.= One never sees two"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Surveys how psychology serves education, medicine, law, business, industry, and everyday life.",
+    "anchor": "CHAPTER X APPLIED PSYCHOLOGY =The General Field.= Psychology has now"
+   }
+  ]
+ }
+}

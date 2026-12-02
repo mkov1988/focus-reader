@@ -1,0 +1,109 @@
+{
+ "id": "23488",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era wrongly limited to the late 17th century; pacing mentioned the edition's publisher catalogue.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book covers 1689 to 1746, mostly 18th century",
+   "old": "late 17th-century Scotland",
+   "new": "Scotland, 1689 to 1746"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions the publisher's catalogue, which is edition matter",
+   "old": "Dense and document-heavy, with long quoted letters and archaic prose that move slowly between events, though battles, riots and the Prince's escape add bursts of action before a flat publisher's catalogue closes the book.",
+   "new": "Dense and document-heavy, with long quoted letters and archaic prose that move slowly between events, though battles, riots and the Prince's escape add bursts of action."
+  }
+ ],
+ "page": {
+  "hook": "Contemporary documents trace the Jacobite risings from 1689 to Culloden.",
+  "era": "late 17th-century Scotland",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Dense and document-heavy, with long quoted letters and archaic prose that move slowly between events, though battles, riots and the Prince's escape add bursts of action before a flat publisher's catalogue closes the book.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "rebellion",
+   "union",
+   "loyalty",
+   "exile",
+   "Scotland"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "State of Parties in Scotland",
+    "recap": "Hamilton, Athole and Stair compete for influence over William's settlement of Scotland after James's flight, each with his own motives.",
+    "note": "",
+    "anchor": "Of those who had offered their services to William for"
+   },
+   {
+    "i": 1,
+    "label": "The Massacre of Glencoe",
+    "recap": "Orders are given to attack the Glencoe men, followed by the 1695 commission inquiring into the slaughter.",
+    "note": "",
+    "anchor": "SIR,--Since my last I understand that the Laird of Glenco,"
+   },
+   {
+    "i": 2,
+    "label": "The Last Scottish Parliament",
+    "recap": "An eyewitness watches the Scottish parliament vote on the Act for a treaty of Union with England, amid disputes over the Aliens clause.",
+    "note": "",
+    "anchor": "It hapned whilst we were at Edenborough, that the Act"
+   },
+   {
+    "i": 3,
+    "label": "Gathering of the Clans",
+    "recap": "Mar, funded and commissioned from abroad, sails to Scotland and calls the Jacobite clans to gather at Braemar for the 1715 rising.",
+    "note": "",
+    "anchor": "The Earl of Mar, then at London, not finding how"
+   },
+   {
+    "i": 4,
+    "label": "The Malt Tax",
+    "recap": "The malt tax, imposed on Scotland alone, is resented by Scots members as a breach of the Union terms, and Glasgow erupts in violence.",
+    "note": "",
+    "anchor": "About the latter end of the year 1724 a resolution"
+   },
+   {
+    "i": 5,
+    "label": "The Capture of Edinburgh",
+    "recap": "The rebels demand that Edinburgh admit Charles as Prince Regent, and the city's magistrates debate resisting or surrendering.",
+    "note": "",
+    "anchor": "+Source.+--_The History of the Rebellion in the year 1745_, p."
+   },
+   {
+    "i": 6,
+    "label": "Prince Leaves Kingsburgh",
+    "recap": "The Prince, disguised in Highland dress, travels by secret byways to Portree and sails to Raasay in July 1746.",
+    "note": "",
+    "anchor": "The day was far advanced before he[108] set out, and"
+   },
+   {
+    "i": 7,
+    "label": "Cluny's Account After Culloden",
+    "recap": "After Culloden the Prince and Locheil hide in the Badenoch hills, where Cluny shelters them until the Prince embarks for France.",
+    "note": "",
+    "anchor": "After the fatal catastrophe of the Highland army at Culloden,"
+   },
+   {
+    "i": 8,
+    "label": "Bell's Illustrated Classics",
+    "recap": "The publisher's catalogue begins with classical texts edited with introductions, notes, vocabularies and illustrations.",
+    "note": "",
+    "anchor": "Edited with Introductions, Notes and Vocabularies. With illustrations, maps and"
+   }
+  ]
+ }
+}

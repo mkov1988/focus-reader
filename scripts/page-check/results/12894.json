@@ -1,0 +1,153 @@
+{
+ "id": "12894",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era left out Arabia; three part notes described text that is not there.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book also covers the Koran from 7th-century Arabia",
+   "old": "ancient India and Persia",
+   "new": "ancient India, Persia, early Arabia"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the verses, not an introduction",
+   "index": 2,
+   "part_field": "recap",
+   "old": "An introduction to the Buddhist book of verses, then its opening chapters on how thoughts shape suffering and happiness.",
+   "new": "The Buddhist book of verses opens with chapters on how thoughts shape suffering and happiness.",
+   "anchor": "All that we are is the result of what we"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the dialogue, not an introduction",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Max Müller's introduction, then a dialogue in which a king questions a priest's son about the road after death, Brahman's couch, breath and rites.",
+   "new": "A dialogue in which a king questions a priest's son about the road after death, Brahman's couch, breath and rites.",
+   "anchor": "Kitra Gângyâyani, wishing to perform a sacrifice, chose Âruni Uddâlaka,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after the death, with the relics",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The Buddha's final passage at Kusinagara, the grief of his followers, the dispute over his relics and the compilation of his teachings.",
+   "new": "The Mallas honor the Buddha's relics, seven kings demand a share, and the teachings are gathered.",
+   "anchor": "Thus those Mallas offered religious reverence to the relics, and"
+  }
+ ],
+ "page": {
+  "hook": "A gathering of the East's sacred scriptures, from Vedic hymns to the words of the Buddha.",
+  "era": "ancient India and Persia",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Short plain verses, ornate hymns and dialogues, and dense scholarly or legal prose alternate, so the whole reads formal, deliberate and unhurried.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "duty",
+   "enlightenment",
+   "suffering",
+   "morality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Vedic Hymns",
+    "recap": "Epiphanius Wilson introduces the Vedic hymns as ancient, nature-filled scripture, compared with the Psalms and Pindar, followed by hymns to the Maruts and other gods.",
+    "note": "",
+    "anchor": "The Vedic Hymns are among the most interesting portions of"
+   },
+   {
+    "i": 1,
+    "label": "The Zend-Avesta",
+    "recap": "An introduction to Zoroaster's dualism of good and evil, fire worship and purity, with a history of how European scholars came to study the texts.",
+    "note": "",
+    "anchor": "The study of religion, like the study of poetry, brings"
+   },
+   {
+    "i": 2,
+    "label": "The Dhammapada",
+    "recap": "An introduction to the Buddhist book of verses, then its opening chapters on how thoughts shape suffering and happiness.",
+    "note": "",
+    "anchor": "All that we are is the result of what we"
+   },
+   {
+    "i": 3,
+    "label": "Old Age",
+    "recap": "Dhammapada verses on the frailty of the aging body, opening a run of moral chapters on self-mastery, the world, the Awakened and the true Brahmana.",
+    "note": "",
+    "anchor": "How is there laughter, how is there joy, as this"
+   },
+   {
+    "i": 4,
+    "label": "Kaushîtaki Upanishad",
+    "recap": "Max Müller's introduction, then a dialogue in which a king questions a priest's son about the road after death, Brahman's couch, breath and rites.",
+    "note": "",
+    "anchor": "Kitra Gângyâyani, wishing to perform a sacrifice, chose Âruni Uddâlaka,"
+   },
+   {
+    "i": 5,
+    "label": "Carlyle on Mohammed",
+    "recap": "Carlyle's essay on how ages receive their great men, arguing that Mohammed was a sincere prophet and not an impostor.",
+    "note": "",
+    "anchor": "From the first rude times of Paganism among the Scandinavians"
+   },
+   {
+    "i": 6,
+    "label": "The Koran: Opening Chapters",
+    "recap": "The opening prayer, then the long chapter of the Cow and the chapter of the Family of Imran.",
+    "note": "",
+    "anchor": "Praise be to God, the Lord of all creatures, the"
+   },
+   {
+    "i": 7,
+    "label": "Koran: Chapter of Women",
+    "recap": "Revealed rules on orphans, inheritance, marriage and the duties of believers toward women and kin.",
+    "note": "",
+    "anchor": "O men, fear your Lord, who hath created you out"
+   },
+   {
+    "i": 8,
+    "label": "Life of Buddha: Birth",
+    "recap": "A verse biography begins with the Buddha's birth to Queen Mâyâ, his sheltered youth, and his first encounters with age, sickness and death.",
+    "note": "",
+    "anchor": "There was a descendant of the Ikshvâku family, an invincible"
+   },
+   {
+    "i": 9,
+    "label": "Renunciation and Search",
+    "recap": "The prince leaves the palace, visits forest hermits and questions their austerities, then is courted by King Bimbisâra.",
+    "note": "",
+    "anchor": "The prince having dismissed Kandaka, as he entered the Rishis'"
+   },
+   {
+    "i": 10,
+    "label": "Mâra and Enlightenment",
+    "recap": "After years of teachers and asceticism, the seated prince is assailed by the demon Mâra and attains enlightenment, then begins to teach.",
+    "note": "",
+    "anchor": "The spirits, Nâgas, and the heavenly multitude, all were filled"
+   },
+   {
+    "i": 11,
+    "label": "Death and Relics",
+    "recap": "The Buddha's final passage at Kusinagara, the grief of his followers, the dispute over his relics and the compilation of his teachings.",
+    "note": "",
+    "anchor": "Thus those Mallas offered religious reverence to the relics, and"
+   }
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "40388",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two parts were footnote sections with garbled titles and a wrong or missing note; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title on a run of footnotes",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chap IV",
+   "new": "Notes to Chapter III",
+   "anchor": "chap. IV. [279] Washington to Livingston, Dec. 31, 1777; _Writings_:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is footnotes, not the Valley Forge chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "Valley Forge's starving camp set against British comfort in Philadelphia.",
+   "new": "Source notes and references for the chapter on Marshall's Revolutionary service.",
+   "anchor": "chap. IV. [279] Washington to Livingston, Dec. 31, 1777; _Writings_:"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title on a run of footnotes",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chap XXVII",
+   "new": "Notes to Chapter X",
+   "anchor": "chap. xxvii.) [1172] This was the point Washington had made"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty; this part needs a note",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Source notes and references for the chapter on the Virginia convention.",
+   "anchor": "chap. xxvii.) [1172] This was the point Washington had made"
+  }
+ ],
+ "page": {
+  "hook": "The making of America's greatest Chief Justice, from frontier boyhood through revolution and nationhood.",
+  "era": "American frontier, 1700s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Scholarly and dense, with long background, heavy quotation, and footnoted detail, enlivened by eyewitness passages and the talky, tense Virginia ratifying convention scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Union",
+   "Liberty",
+   "Revolution",
+   "Law",
+   "Ratification"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Beveridge explains Marshall's neglected reputation, his aims and sources, and thanks the scholars and libraries who helped.",
+    "anchor": "PREFACE The work of John Marshall has been of supreme"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Braddock's defeat, Marshall's birth and Randolph and Keith ancestry, and the social structure of colonial Virginia.",
+    "anchor": "CHAPTER I ANCESTRY AND ENVIRONMENT Often do the spirits of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Marshall's frontier boyhood, his father's career and Fairfax ties, and the Stamp Act resolutions in the Burgesses.",
+    "anchor": "CHAPTER II A FRONTIER EDUCATION \"Come to me,\" quoth the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Marshall's service with the Culpeper Minute Men, the Great Bridge fight, and army shortages through Brandywine and Germantown.",
+    "anchor": "Chapter III A SOLDIER OF THE REVOLUTION Our liberties are"
+   },
+   {
+    "i": 4,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Valley Forge's starving camp set against British comfort in Philadelphia.",
+    "anchor": "chap. IV. [279] Washington to Livingston, Dec. 31, 1777; _Writings_:"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Valley Forge's starving camp set against British comfort in Philadelphia.",
+    "anchor": "CHAPTER IV VALLEY FORGE AND AFTER Unless some great and"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Marshall courts Mary Ambler at Yorktown, briefly studies law at William and Mary, and begins practice in Richmond.",
+    "anchor": "CHAPTER V MARRIAGE AND LAW BEGINNINGS He was always and"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Marshall in the Virginia Legislature and Council, amid disputes over British debts, extradition, and the need for national power.",
+    "anchor": "CHAPTER VI IN THE LEGISLATURE AND COUNCIL OF STATE The"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Poor roads and isolated communities shape American distrust of government and the case for a stronger nation.",
+    "anchor": "CHAPTER VII LIFE OF THE PEOPLE: COMMUNITY ISOLATION An infant"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Frontier roads, mail, newspapers, schools, and drinking habits that fed popular suspicion of government.",
+    "anchor": "CHAPTER VIII POPULAR ANTAGONISM TO GOVERNMENT Mankind, when left to"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The ratification fight in Pennsylvania, Massachusetts, and New Hampshire, including tactics, quorum-breaking, and bargains.",
+    "anchor": "CHAPTER IX THE STRUGGLE FOR RATIFICATION The plot thickens fast."
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Virginia's convention: election maneuvers, Randolph's change of sides, Mason's tactical error, and Henry's speech against the Constitution.",
+    "anchor": "CHAPTER X IN THE GREAT CONVENTION There is no alternative"
+   },
+   {
+    "i": 12,
+    "label": "Chap XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xxvii.) [1172] This was the point Washington had made"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Political managers arrive in Richmond, both sides plan in secret, and Henry pushes for Kentucky's votes.",
+    "anchor": "CHAPTER XI THE SUPREME DEBATE There will undoubtedly be a"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Final tactics, Henry's last stand, and Virginia's ratification by ten votes on June 25, 1788, with Marshall named to committees.",
+    "anchor": "CHAPTER XII THE STRATEGY OF VICTORY Washington's influence carried this"
+   }
+  ]
+ }
+}

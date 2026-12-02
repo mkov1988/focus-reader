@@ -1,0 +1,106 @@
+{
+ "id": "9411",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 7 title was a garbled footnote reference, and the hook misstated where the texts come from.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray footnote reference, not a chapter name",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chap XVII — 25",
+   "new": "Horus of Edfu",
+   "anchor": "Chap. xvii. 25. [FN#218] These are the balsam-trees for which"
+  },
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "texts come from papyri, tomb walls and inscriptions, not only temple papyri",
+   "old": "Ancient Egyptian myths of creation, gods, and cosmic battle, translated from the original temple papyri.",
+   "new": "Ancient Egyptian myths of creation, gods, and cosmic battle, translated from original papyri and tomb and temple inscriptions."
+  }
+ ],
+ "page": {
+  "hook": "Ancient Egyptian myths of creation, gods, and cosmic battle, translated from the original temple papyri.",
+  "era": "ancient Egypt, myths",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "eerie",
+   "whimsical"
+  ],
+  "pacing": "Scholarly commentary alternates with dense, ornate translated legends and incantations, so the book reads as unhurried, talky and learned rather than eventful.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "gods",
+   "creation",
+   "magic",
+   "death",
+   "kingship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the series' aims and why Egyptian texts are printed with translations for beginners and general readers.",
+    "anchor": "PREFACE The welcome which has been accorded to the volumes"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Covers the Creation papyrus's history and date, and what the Legend of Creation means in Egyptian religion.",
+    "anchor": "INTRODUCTION I. THE LEGEND OF THE GOD NEB-ER-TCHER, AND THE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Ra's subjects complain of his age, and his Eye, sent as Hathor, slaughters the rebels at Suten-henen.",
+    "anchor": "CHAPTER I. [Here is the story of Ra,] the god"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Instructions for painting the Cow of Heaven, with its supporting gods and inscriptions.",
+    "anchor": "CHAPTER II. II. This Chapter shall be said over [a"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Ra commands Seb to guard the serpents and gives Osiris the words of power against their bites.",
+    "anchor": "CHAPTER III. III. Then the majesty of this god spake"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Ra gives Thoth power over the Tuat and names the sacred birds and animals that come from his commands.",
+    "anchor": "CHAPTER IV. IV. And the majesty of this god said,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Rules for purifying and anointing the reciter, and Ra's self-praise over the gods and the earth.",
+    "anchor": "CHAPTER V. V. Whosoever shall recite the words of this"
+   },
+   {
+    "i": 7,
+    "label": "Chap XVII — 25",
+    "recap": "",
+    "note": "Horus's later battles at Edfu and the Lake of Meh, with the founding of sanctuaries and festival dates.",
+    "anchor": "Chap. xvii. 25. [FN#218] These are the balsam-trees for which"
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "12629",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era filled in, and the last part's note no longer describes the earlier race-and-culture chapter.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early 20th century (1921)"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "race and culture are covered in the previous part; this one is on literature",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Separates language from race and culture, and argues that literature is shaped by its language, so some art translates well and some does not.",
+   "new": "Argues that literature is shaped by the form of its language, so some literary art translates well and some does not.",
+   "anchor": "Languages are more to us than systems of thought-transference. They"
+  }
+ ],
+ "page": {
+  "hook": "A lucid classic on what language really is and how it shapes human thought.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, expository and discursive, with long argumentative paragraphs, footnotes and many examples, moving slowly and steadily from one idea to the next.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "language",
+   "speech",
+   "grammar",
+   "change",
+   "culture"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introductory: Language Defined",
+    "recap": "Sapir contrasts walking, a biological inheritance, with speech, which depends on society and tradition, and defines language as a learned, symbolic human function.",
+    "note": "",
+    "anchor": "Speech is so familiar a feature of daily life that"
+   },
+   {
+    "i": 1,
+    "label": "The Elements of Speech",
+    "recap": "Examines the basic units of language, arguing the single sound is not yet meaningful, and covers words, radical and grammatical elements, sentences and speech sounds.",
+    "note": "",
+    "anchor": "We have more than once referred to the \"elements of"
+   },
+   {
+    "i": 2,
+    "label": "Form in Language: Processes",
+    "recap": "Separates the formal methods languages use, such as word order, affixing, vowel change, reduplication and accent, from the functions they express, with examples from many tongues.",
+    "note": "",
+    "anchor": "The question of form in language presents itself under two"
+   },
+   {
+    "i": 3,
+    "label": "Form in Language: Concepts",
+    "recap": "Breaks one simple English sentence into the concrete and relational concepts it packs in, comparing how other languages analyze them.",
+    "note": "",
+    "anchor": "We have seen that the single word expresses either a"
+   },
+   {
+    "i": 4,
+    "label": "Types of Linguistic Structure",
+    "recap": "Argues that languages seem to share broad structural types, but warns that classifying them is difficult and prone to error.",
+    "note": "",
+    "anchor": "So far, in dealing with linguistic form, we have been"
+   },
+   {
+    "i": 5,
+    "label": "Values in classification",
+    "recap": "Rejects ranking languages by preferred forms such as Latin's inflection, and sets out a conceptual scheme of pure and mixed relational types.",
+    "note": "",
+    "anchor": "There is a fourth reason why the classification of languages"
+   },
+   {
+    "i": 6,
+    "label": "Variation and dialect drift",
+    "recap": "Describes how individual speech differences are corrected by group norms, and how a language's directional drift lets dialects form and split over time.",
+    "note": "",
+    "anchor": "Every one knows that language is variable. Two individuals of"
+   },
+   {
+    "i": 7,
+    "label": "Sound change in English",
+    "recap": "Traces step by step how the English and German plural vowel changes in foot and mouse arose through phonetic laws and later analogy.",
+    "note": "",
+    "anchor": "I have preferred to take up in some detail the"
+   },
+   {
+    "i": 8,
+    "label": "Borrowing between languages",
+    "recap": "Considers how cultural contact spreads words and sounds between languages, and how little it reshapes their basic morphology.",
+    "note": "",
+    "anchor": "Languages, like cultures, are rarely sufficient unto themselves. The necessities"
+   },
+   {
+    "i": 9,
+    "label": "Language as literary medium",
+    "recap": "Separates language from race and culture, and argues that literature is shaped by its language, so some art translates well and some does not.",
+    "note": "",
+    "anchor": "Languages are more to us than systems of thought-transference. They"
+   }
+  ]
+ }
+}

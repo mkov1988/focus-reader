@@ -1,0 +1,140 @@
+{
+ "id": "42856",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part's title and recap did not match its text, and one title gave away what happens in its part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on swallows and a Quaker anecdote, not a sleepless night",
+   "index": 4,
+   "part_field": "label",
+   "old": "Sleepless Night, Dawn Birds",
+   "new": "Swallows and the Lone Quaker",
+   "anchor": "_Saturday, 19th._--The swallows were very busy under my window this"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe the entry that begins here",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A June night spent awake, Dorothy listens to the birds at dawn while William sleeps.",
+   "new": "A June entry: swallows busy under Dorothy's window, and Coleridge's tale of an old Quaker woman worshipping alone at Keswick.",
+   "anchor": "_Saturday, 19th._--The swallows were very busy under my window this"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the visit turns out",
+   "index": 9,
+   "part_field": "label",
+   "old": "Refused at Hamilton House",
+   "new": "Visiting Hamilton House",
+   "anchor": "_Monday, August 22nd._--Immediately after breakfast walked to the Duke of"
+  }
+ ],
+ "page": {
+  "hook": "Quiet, luminous daily jottings of nature and country life beside her poet brother.",
+  "era": "1798 rural England",
+  "voice": "diary",
+  "moods": [
+   "pastoral",
+   "contemplative",
+   "cozy"
+  ],
+  "pacing": "Plain, unhurried daily entries, with weather, walks and small domestic detail filling most days and rare dramatic moments arriving quietly.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "family",
+   "walking",
+   "friendship",
+   "home"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Alfoxden Winter Journal",
+    "recap": "Dorothy's early 1798 journal at Alfoxden records the late-winter landscape, the sea, birds, walks, and the garden turning to early spring.",
+    "note": "",
+    "anchor": "Alfoxden, _January 20th 1798_.--The green paths down the hill-sides are"
+   },
+   {
+    "i": 1,
+    "label": "Grasmere Journal Begins",
+    "recap": "In May 1800 William and John leave for Yorkshire, and Dorothy starts a Grasmere journal to pass the time and please William.",
+    "note": "",
+    "anchor": "_May 14th, 1800._--Wm. and John set off into Yorkshire after"
+   },
+   {
+    "i": 2,
+    "label": "Coleridge Departs Keswick",
+    "recap": "After a visit, Coleridge leaves, and Dorothy rides home melancholy, worried about his health amid entries on letters, gardening, and callers.",
+    "note": "",
+    "anchor": "_Tuesday, 10th_ [_November_].--Poor C. left us, and we came home"
+   },
+   {
+    "i": 3,
+    "label": "Lakeside Spring Walk",
+    "recap": "In April, Dorothy and William walk the lake shore, finding a long belt of daffodils and sheltering from strong wind.",
+    "note": "",
+    "anchor": "_Thursday, 15th._--It was a threatening, misty morning, but mild. We"
+   },
+   {
+    "i": 4,
+    "label": "Sleepless Night, Dawn Birds",
+    "recap": "A June night spent awake, Dorothy listens to the birds at dawn while William sleeps.",
+    "note": "",
+    "anchor": "_Saturday, 19th._--The swallows were very busy under my window this"
+   },
+   {
+    "i": 5,
+    "label": "Orchard Talk at Grasmere",
+    "recap": "Dorothy and William talk quietly in the orchard about their future, then watch a glowing evening sky from the grass.",
+    "note": "",
+    "anchor": "_Sunday, 20th._-- ... We were in the orchard a great"
+   },
+   {
+    "i": 6,
+    "label": "Wedding Morning at Gallow Hill",
+    "recap": "On the morning of William's wedding to Mary Hutchinson, Dorothy waits upstairs, hears the news, and is overcome with feeling.",
+    "note": "",
+    "anchor": "On Monday, 4th October 1802, my brother William was married"
+   },
+   {
+    "i": 7,
+    "label": "Setting Out for Scotland",
+    "recap": "In August 1803 William, Coleridge and Dorothy leave Keswick on a hot day's walk and car ride, past a quiet glen and the Caldbeck falls.",
+    "note": "",
+    "anchor": "William and I parted from Mary on Sunday afternoon, August"
+   },
+   {
+    "i": 8,
+    "label": "Ragged Children on the Hill",
+    "recap": "Above Wanlockhead, Dorothy meets barefoot boys with honeysuckle in their hats, then a miners' village and a strange grey engine house.",
+    "note": "",
+    "anchor": "After some time our road took us upwards towards the"
+   },
+   {
+    "i": 9,
+    "label": "Refused at Hamilton House",
+    "recap": "Turned away from the Duke of Hamilton's door, the travellers find a hidden garden at Baroncleugh and go on to Glasgow.",
+    "note": "",
+    "anchor": "_Monday, August 22nd._--Immediately after breakfast walked to the Duke of"
+   },
+   {
+    "i": 10,
+    "label": "Morning on Loch Lomond",
+    "recap": "At Luss the travellers wake to a bright morning and plan a boat trip to an island despite rough water and a hostile landlady.",
+    "note": "",
+    "anchor": "_Thursday, August 25th._--We were glad when we awoke to see"
+   }
+  ]
+ }
+}

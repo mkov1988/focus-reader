@@ -1,0 +1,698 @@
+{
+ "id": "14880",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, changed voice to other for an anthology, and removed endings from five story notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 19th-century America"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an anthology of many authors' prose, verse and dialogues, not one third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the search ends",
+   "index": 58,
+   "part_field": "note",
+   "old": "A boy is lost in the woods, and a village searches all night until he is found.",
+   "new": "A boy is lost in the woods, and his village turns out to search for him through the night.",
+   "anchor": "LXI. THE LOST CHILD. (165) 1. A few years since,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the fawn's death",
+   "index": 60,
+   "part_field": "note",
+   "old": "A tame fawn runs from a hunter's hound into a lake and is later shot.",
+   "new": "A tame fawn, the pet of a village household, is chased by a hunter's hound.",
+   "anchor": "LXIII. THE PET FAWN. (172) 1. A pretty little fawn"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the trial turns out",
+   "index": 71,
+   "part_field": "note",
+   "old": "A nine-year-old girl's oath and testimony in court win over the judge and expose the prisoner's deceit.",
+   "new": "A nine-year-old girl is questioned in court about the oath before giving her testimony.",
+   "anchor": "LXXIV. THE YOUNG WITNESS. (207) By S. H. HAMMOND. 1."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the raid's failure and Schenk's death",
+   "index": 79,
+   "part_field": "note",
+   "old": "Martin Schenk's surprise raid on Nymwegen fails, and the freebooter drowns fleeing the city.",
+   "new": "The freebooter Martin Schenk leads a surprise night raid on the city of Nymwegen.",
+   "anchor": "LXXXIII. THE ATTACK ON NYMWEGEN. (233) From \"The History of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the pirate's fate",
+   "index": 83,
+   "part_field": "note",
+   "old": "A pirate cuts the warning bell from the Inchcape Rock and is wrecked on the rock he endangered.",
+   "new": "A pirate cuts the warning bell from the Inchcape Rock to spite the abbot who placed it.",
+   "anchor": "LXXXVIII. THE INCHCAPE ROCK. Robert Southey was a celebrated English"
+  }
+ ],
+ "page": {
+  "hook": "The classic schoolroom reader of moral tales, poems, and lessons for young readers.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "Short, self-contained lessons of tales, poems, and facts follow one another in plain language, so the book reads steadily and is easy to dip into.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "perseverance",
+   "honesty",
+   "kindness",
+   "industry",
+   "faith"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Perseverance. (25)",
+    "recap": "",
+    "note": "A boy and his sister fail repeatedly to fly a kite, and their aunt teaches perseverance.",
+    "anchor": "I. PERSEVERANCE. (25) 1. \"Will you give my kite a"
+   },
+   {
+    "i": 1,
+    "label": "II. Try, Try Again. (28)",
+    "recap": "",
+    "note": "",
+    "anchor": "II. TRY, TRY AGAIN. (28) 1. 'T is a lesson"
+   },
+   {
+    "i": 2,
+    "label": "III. Why The Sea Is Salt. (29)",
+    "recap": "",
+    "note": "A poor man trades a ham for a magic hand mill from the dwarfs, and his luck changes.",
+    "anchor": "III. WHY THE SEA IS SALT. (29) A FAIRY TALE."
+   },
+   {
+    "i": 3,
+    "label": "IV. Why The Sea Is Salt. (32)",
+    "recap": "",
+    "note": "A dishonest merchant steals the mill, which grinds salt until his ship sinks, explaining why the sea is salt.",
+    "anchor": "IV. WHY THE SEA IS SALT. (32) (Concluded.) 1. When"
+   },
+   {
+    "i": 4,
+    "label": "VI. Smiles. (35)",
+    "recap": "",
+    "note": "A smile and a kind word from a schoolboy brighten the days of a lame girl.",
+    "anchor": "VI. SMILES. (35) 1. Poor lame Jennie sat at her"
+   },
+   {
+    "i": 5,
+    "label": "VIII. The Monkey. (39)",
+    "recap": "",
+    "note": "A monkey washes a doll's face and trains to fight a dog, showing mischief and cunning.",
+    "anchor": "VIII. THE MONKEY. (39) 1. The monkey is a very"
+   },
+   {
+    "i": 6,
+    "label": "IX. Meddlesome Matty. (42)",
+    "recap": "",
+    "note": "A girl who meddles with her grandmother's snuffbox learns a lesson when she is caught.",
+    "anchor": "IX. MEDDLESOME MATTY. (42) 1. Oh, how one ugly trick"
+   },
+   {
+    "i": 7,
+    "label": "X. The Good Son. (44)",
+    "recap": "",
+    "note": "A jeweler refuses to wake his sleeping father, and the elders bless his filial respect.",
+    "anchor": "X. THE GOOD SON. (44) 1. There was once a"
+   },
+   {
+    "i": 8,
+    "label": "XI. To-Morrow. (45)",
+    "recap": "",
+    "note": "A child keeps asking when tomorrow will come, and his mother teaches him to enjoy today.",
+    "anchor": "XI. TO-MORROW. (45) Mrs. M. B. Johnson is the authoress"
+   },
+   {
+    "i": 9,
+    "label": "XII. Where There Is A Will There Is A Way. (47)",
+    "recap": "",
+    "note": "A boy earns money clearing snow to buy a grammar book and becomes a top student.",
+    "anchor": "XII. WHERE THERE IS A WILL THERE IS A WAY."
+   },
+   {
+    "i": 10,
+    "label": "XIII. Piccola. (48)",
+    "recap": "",
+    "note": "A poor French girl's Christmas shoe holds a sparrow, a gift that brings her joy.",
+    "anchor": "XIII. PICCOLA. (48) By Celia Laighton Thaxter, who was born"
+   },
+   {
+    "i": 11,
+    "label": "XIV. True Manliness. (50)",
+    "recap": "",
+    "note": "Fred takes over the housework while his mother is ill and resists his schoolmates' teasing.",
+    "anchor": "XIV. TRUE MANLINESS. (50) By MRS. M. O. JOHNSON.--(ADAPTED.) 1."
+   },
+   {
+    "i": 12,
+    "label": "XV. True Manliness. (52)",
+    "recap": "",
+    "note": "Fred risks himself to rescue a girl from a burning house, showing true manliness.",
+    "anchor": "XV. TRUE MANLINESS. (52) (Concluded.) 1. \"Fire! fire!\" The cry"
+   },
+   {
+    "i": 13,
+    "label": "XVI. The Brown Thrush. (54)",
+    "recap": "",
+    "note": "",
+    "anchor": "XVI. THE BROWN THRUSH. (54) Lucy Larcom, the author of"
+   },
+   {
+    "i": 14,
+    "label": "XVII. A Ship In A Storm. (55)",
+    "recap": "",
+    "note": "A ship in a storm loses a man overboard, and the crew risks a rescue boat to save him.",
+    "anchor": "XVII. A SHIP IN A STORM. (55) 1. Did you"
+   },
+   {
+    "i": 15,
+    "label": "XVIII. The Sailor'S Consolation. (58)",
+    "recap": "",
+    "note": "Two sailors, safe at sea, pity landsmen caught in a hurricane and thank Providence.",
+    "anchor": "XVIII. THE SAILOR'S CONSOLATION. (58) Charles Dibdin, the author, was"
+   },
+   {
+    "i": 16,
+    "label": "XIX. Two Ways Of Telling A Story. (60)",
+    "recap": "",
+    "note": "A boy's exaggerated sleigh-ride story is retold by a teacher from the victim's point of view.",
+    "anchor": "XIX. TWO WAYS OF TELLING A STORY. (60) By HENRY"
+   },
+   {
+    "i": 17,
+    "label": "XX. Freaks Of The Frost. (63)",
+    "recap": "",
+    "note": "",
+    "anchor": "XX. FREAKS OF THE FROST. (63) By Hannah Flagg Gould,"
+   },
+   {
+    "i": 18,
+    "label": "XXI. Waste Not, Want Not. (64)",
+    "recap": "",
+    "note": "Two boys handle a parcel's string differently, and the careful one is later rewarded.",
+    "anchor": "XXI. WASTE NOT, WANT NOT. (64) 1. Mr. Jones. Boys,"
+   },
+   {
+    "i": 19,
+    "label": "XXII. Jeannette And Jo. (67)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXII. JEANNETTE AND JO. (67) By Mary Mapes Dodge, who"
+   },
+   {
+    "i": 20,
+    "label": "XXIII. The Lion. (69)",
+    "recap": "",
+    "note": "Facts about the lion's size, habitat, and strength, with a story of a keeper and a tame lion.",
+    "anchor": "XXIII. THE LION. (69) 1. The lion is often called"
+   },
+   {
+    "i": 21,
+    "label": "XXIV. Strawberries. (71)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXIV. STRAWBERRIES. (71) By John Townsend Trowbridge, who was born"
+   },
+   {
+    "i": 22,
+    "label": "XVV. Harry'S Riches. (74)",
+    "recap": "",
+    "note": "Harry learns his riches are worth more than money, after Uncle Ben offers absurd prices for his body parts.",
+    "anchor": "XVV. HARRY'S RICHES. (74) 1. One day, our little Harry"
+   },
+   {
+    "i": 23,
+    "label": "XXVI. In Time'S Swing. (77)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXVI. IN TIME'S SWING. (77) By Lucy Larcom. 1. Father"
+   },
+   {
+    "i": 24,
+    "label": "XXVII. Harry And His Dog. (79)",
+    "recap": "",
+    "note": "A boy's bad temper gets him sent to bed, while his dog Frisk shows loyalty and kindness.",
+    "anchor": "XXVII. HARRY AND HIS DOG. (79) 1. \"Beg, Frisk, beg,\""
+   },
+   {
+    "i": 25,
+    "label": "XXVIII. The Voice Of The Grass. (83)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXVIII. THE VOICE OF THE GRASS. (83) By Sarah Roberts."
+   },
+   {
+    "i": 26,
+    "label": "XXIX. The Eagle. (84)",
+    "recap": "",
+    "note": "Facts about eagles, including the golden eagle, the bald eagle, and the harpy eagle.",
+    "anchor": "XXIX. THE EAGLE. (84) 1. The eagle seems to enjoy"
+   },
+   {
+    "i": 27,
+    "label": "XXX. The Old Eagle Tree. (86)",
+    "recap": "",
+    "note": "A boy watches a determined eagle recover her fish and feed her young, and resolves to persevere.",
+    "anchor": "XXX. THE OLD EAGLE TREE. (86) 1. In a distant"
+   },
+   {
+    "i": 28,
+    "label": "XXXI. Alpine Song. (88)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXXI. ALPINE SONG. (88) William W. Story, the author, was"
+   },
+   {
+    "i": 29,
+    "label": "XXXII. Circumstances Alter Cases. (89)",
+    "recap": "",
+    "note": "Neighbor Derby tries to borrow Scrapewell's mare, and Scrapewell makes excuses.",
+    "anchor": "XXXII. CIRCUMSTANCES ALTER CASES. (89) 1. Derby. Good morning, neighbor"
+   },
+   {
+    "i": 30,
+    "label": "XXXIII. The Noblest Revenge. (94)",
+    "recap": "",
+    "note": "Philip seeks revenge on a boy who broke his cane, but Stephen's advice leads to kindness.",
+    "anchor": "XXXIII. THE NOBLEST REVENGE. (94) 1. \"I will have revenge"
+   },
+   {
+    "i": 31,
+    "label": "XXXIV. Evening Hymn. (97)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXXIV. EVENING HYMN. (97) 1. Come to the sunset tree,"
+   },
+   {
+    "i": 32,
+    "label": "XXXV. How Margery Wondered. (99)",
+    "recap": "",
+    "note": "A young girl wonders at the sunrise, the waves, and the first bluebird of spring.",
+    "anchor": "XXXV. HOW MARGERY WONDERED. (99) By Lucy Larcom. 1. One"
+   },
+   {
+    "i": 33,
+    "label": "XXXVI. The Child'S World. (103)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXXVI. THE CHILD'S WORLD. (103) 1. \"Great, wide, beautiful, wonderful"
+   },
+   {
+    "i": 34,
+    "label": "XXXVII. Susie'S Composition. (104)",
+    "recap": "",
+    "note": "Susie despairs over a composition, and her mother helps her write one from observation.",
+    "anchor": "XXXVII. SUSIE'S COMPOSITION. (104) 1. Susie Smith came home from"
+   },
+   {
+    "i": 35,
+    "label": "XXXVIII. The Summer Shower. (109)",
+    "recap": "",
+    "note": "",
+    "anchor": "XXXVIII. THE SUMMER SHOWER. (109) The author, Thomas Buchanan Read,"
+   },
+   {
+    "i": 36,
+    "label": "XXXIX. Consequences Of Idleness. (110)",
+    "recap": "",
+    "note": "George Jones, an idle boy, wastes his schooling and fails at college, a warning to readers.",
+    "anchor": "XXXIX. CONSEQUENCES OF IDLENESS. (110) 1. Many young persons seem"
+   },
+   {
+    "i": 37,
+    "label": "XL. Advantages Of Industry. (113)",
+    "recap": "",
+    "note": "Charles Bullard, a diligent student, succeeds in school and college, a model of industry.",
+    "anchor": "XL. ADVANTAGES OF INDUSTRY. (113) 1. I gave you, in"
+   },
+   {
+    "i": 38,
+    "label": "XLI. The Fountain. (116)",
+    "recap": "",
+    "note": "",
+    "anchor": "XLI. THE FOUNTAIN. (116) By James Russell Lowell, one of"
+   },
+   {
+    "i": 39,
+    "label": "XLII. Coffee. (117)",
+    "recap": "",
+    "note": "History of the coffee plant, its spread from Africa and Arabia, and how coffee is grown and prepared.",
+    "anchor": "XLII. COFFEE. (117) 1. The coffee tree is a native"
+   },
+   {
+    "i": 40,
+    "label": "XLIII. The Winter King. (120)",
+    "recap": "",
+    "note": "A bird's cheerful song in winter shows trust in a higher power and teaches gratitude.",
+    "anchor": "XLIII. THE WINTER KING. (120) 1. Oh! what will become"
+   },
+   {
+    "i": 41,
+    "label": "XLIV. The Nettle. (121)",
+    "recap": "",
+    "note": "Anna is stung by a nettle, and her father shows her its beauty and its uses.",
+    "anchor": "XLIV. THE NETTLE. (121) 1. Anna. O papa! I have"
+   },
+   {
+    "i": 42,
+    "label": "XLV. The Tempest. (125)",
+    "recap": "",
+    "note": "A child's question during a storm, 'Is not God upon the ocean?', steadies frightened passengers.",
+    "anchor": "XLV. THE TEMPEST. (125) By James T. Fields (born 1817,"
+   },
+   {
+    "i": 43,
+    "label": "XLVI. The Creator. (126)",
+    "recap": "",
+    "note": "",
+    "anchor": "XLVI. THE CREATOR. (126) The poetry at the close of"
+   },
+   {
+    "i": 44,
+    "label": "XLVII. The Horse. (128)",
+    "recap": "",
+    "note": "Uncle Thomas describes wild horses, their capture, an Arab's loyal mare, and a planter's heroic rescue.",
+    "anchor": "XLVII. THE HORSE. (128) 1. Uncle Thomas. Well, boys, I"
+   },
+   {
+    "i": 45,
+    "label": "XLVIII. Emulation. (132)",
+    "recap": "",
+    "note": "Frank's father describes two schoolboys, a rich farmer's son and a poor widow's son, who compete fairly.",
+    "anchor": "XLVIII. EMULATION. (132) 1. Frank's father was speaking to a"
+   },
+   {
+    "i": 46,
+    "label": "XLIX. The Sandpiper. (134)",
+    "recap": "",
+    "note": "",
+    "anchor": "XLIX. THE SANDPIPER. (134) By CELIA THAXTER. 1. Across the"
+   },
+   {
+    "i": 47,
+    "label": "L. The Right Way. (136)",
+    "recap": "",
+    "note": "Andrew must choose between his school and his friend Jenny, who needs help crossing a creek.",
+    "anchor": "L. THE RIGHT WAY. (136) Adapted from a story by"
+   },
+   {
+    "i": 48,
+    "label": "LI. The Golden Rule. (139)",
+    "recap": "",
+    "note": "Susan learns the Golden Rule, then is tested by two bills given her in error.",
+    "anchor": "LI. THE GOLDEN RULE. (139) 1. To act with integrity"
+   },
+   {
+    "i": 49,
+    "label": "LII. The Snow Man. (143)",
+    "recap": "",
+    "note": "",
+    "anchor": "LII. THE SNOW MAN. (143) By Marian Douglas. 1. Look!"
+   },
+   {
+    "i": 50,
+    "label": "LIII. Robinson Crusoe'S House. (144)",
+    "recap": "",
+    "note": "Robinson Crusoe describes building his shelter, cave, and furniture on the island.",
+    "anchor": "LIII. ROBINSON CRUSOE'S HOUSE. (144) Daniel DeFoe, the author of"
+   },
+   {
+    "i": 51,
+    "label": "LIV. Robinson Crusoe'S Dress. (147)",
+    "recap": "",
+    "note": "Robinson Crusoe describes the odd goatskin clothing and gear he wears on the island.",
+    "anchor": "LIV. ROBINSON CRUSOE'S DRESS. (147) 1. But had any man"
+   },
+   {
+    "i": 52,
+    "label": "LV. Somebody'S Darling. (150)",
+    "recap": "",
+    "note": "A wounded young soldier, a nameless 'somebody's darling,' dies in a hospital ward.",
+    "anchor": "LV. SOMEBODY'S DARLING. (150) 1. Into a ward of the"
+   },
+   {
+    "i": 53,
+    "label": "LVI. Knowledge Is Power. (151)",
+    "recap": "",
+    "note": "An old man explains that knowledge is power, good only when rightly applied.",
+    "anchor": "LVI. KNOWLEDGE IS POWER. (151) 1. \"What an excellent thing"
+   },
+   {
+    "i": 54,
+    "label": "LVII. Good Will. (153)",
+    "recap": "",
+    "note": "Trowbridge urges boys to pursue success through good will in all their work.",
+    "anchor": "LVII. GOOD WILL. (153) By J. T. Trowbridge.--(Adapted) 1. I"
+   },
+   {
+    "i": 55,
+    "label": "LVIII. A Chinese Story. (156)",
+    "recap": "",
+    "note": "Two near-sighted friends argue over an inscription, and a priest settles the quarrel.",
+    "anchor": "LVIII. A CHINESE STORY. (156) By Christopher Pearse Cranch, who"
+   },
+   {
+    "i": 56,
+    "label": "LXX. The Way To Be Happy. (159)",
+    "recap": "",
+    "note": "How to be happy by making friends through kindness, generosity, and unselfishness.",
+    "anchor": "LXX. THE WAY TO BE HAPPY. (159) 1. Every child"
+   },
+   {
+    "i": 57,
+    "label": "LX. The Giraffe, Or Camelopard. (162)",
+    "recap": "",
+    "note": "Facts about the giraffe, and Le Vaillant's account of hunting one in South Africa.",
+    "anchor": "LX. THE GIRAFFE, OR CAMELOPARD. (162) 1. The giraffe is"
+   },
+   {
+    "i": 58,
+    "label": "LXI. The Lost Child. (165)",
+    "recap": "",
+    "note": "A boy is lost in the woods, and a village searches all night until he is found.",
+    "anchor": "LXI. THE LOST CHILD. (165) 1. A few years since,"
+   },
+   {
+    "i": 59,
+    "label": "LXII. Which? (168)",
+    "recap": "",
+    "note": "A mother and father must choose which of their seven children to give away for a house and land.",
+    "anchor": "LXII. WHICH? (168) By MRS. E. L. BEERS. 1. Which"
+   },
+   {
+    "i": 60,
+    "label": "LXIII. The Pet Fawn. (172)",
+    "recap": "",
+    "note": "A tame fawn runs from a hunter's hound into a lake and is later shot.",
+    "anchor": "LXIII. THE PET FAWN. (172) 1. A pretty little fawn"
+   },
+   {
+    "i": 61,
+    "label": "LXIV. Annie'S Dream. (175)",
+    "recap": "",
+    "note": "Annie dreams of water sprites and frost fairies, learning how heat and cold change water.",
+    "anchor": "LXIV. ANNIE'S DREAM. (175) 1. It was a clear, cold,"
+   },
+   {
+    "i": 62,
+    "label": "LXV. My Ghost. (178)",
+    "recap": "",
+    "note": "A girl is shown a poem about a ghost that turns out to be the speaker's own shadow.",
+    "anchor": "LXV. MY GHOST. (178) By Mrs. S. M. B. Piatt,"
+   },
+   {
+    "i": 63,
+    "label": "LXVI. The Elephant. (180)",
+    "recap": "",
+    "note": "Natural history of the elephant, with anecdotes of its intelligence, care, and gentleness toward people.",
+    "anchor": "LXVI. THE ELEPHANT. (180) 1. The elephant is the largest"
+   },
+   {
+    "i": 64,
+    "label": "LXVII. Dare To Do Right. (183)",
+    "recap": "",
+    "note": "Tom and young Arthur at Rugby; Tom defends Arthur's right to pray before hostile boys.",
+    "anchor": "LXVII. DARE TO DO RIGHT. (183) Adapted from \"School Days"
+   },
+   {
+    "i": 65,
+    "label": "LXVIII. Dare To Do Right. (Concluded.) (186)",
+    "recap": "",
+    "note": "Tom's shame and resolve, and the boys who follow Arthur's example of kneeling to pray openly.",
+    "anchor": "LXVIII. DARE TO DO RIGHT. (Concluded.) (186) 1. It was"
+   },
+   {
+    "i": 66,
+    "label": "LXIX. The Wreck Of The Hesperus. (190)",
+    "recap": "",
+    "note": "Ballad of a schooner lost at sea in a storm, with a skipper and his young daughter aboard.",
+    "anchor": "LXIX. THE WRECK OF THE HESPERUS. (190) By Henry Wadsworth"
+   },
+   {
+    "i": 67,
+    "label": "LXX. Anecdotes Of Birds. (193)",
+    "recap": "",
+    "note": "Anecdotes of a loyal hen, a talking parrot, and a martin family that returns to its old nest.",
+    "anchor": "LXX. ANECDOTES OF BIRDS. (193) 1. I had once a"
+   },
+   {
+    "i": 68,
+    "label": "LXXI. The Rainbow Pilgrimage. (197)",
+    "recap": "",
+    "note": "A child chases a rainbow's end, gets lost, is found by her brothers, and hears her mother's explanation.",
+    "anchor": "LXXI. THE RAINBOW PILGRIMAGE. (197) By Sara J. Lippincott, born"
+   },
+   {
+    "i": 69,
+    "label": "LXXII. The Old Oaken Bucket. (202)",
+    "recap": "",
+    "note": "Poem recalling the moss-covered oaken bucket at a childhood well and the home around it.",
+    "anchor": "LXXII. THE OLD OAKEN BUCKET. (202) By Samuel Woodworth, who"
+   },
+   {
+    "i": 70,
+    "label": "LXXIII. The Sermon On The Mount. (204)",
+    "recap": "",
+    "note": "Selected verses of the Sermon on the Mount on blessings, oaths, enemies, judging, and the wise builder.",
+    "anchor": "LXXIII. THE SERMON ON THE MOUNT. (204) 1. And seeing"
+   },
+   {
+    "i": 71,
+    "label": "LXXIV. The Young Witness. (207)",
+    "recap": "",
+    "note": "A nine-year-old girl's oath and testimony in court win over the judge and expose the prisoner's deceit.",
+    "anchor": "LXXIV. THE YOUNG WITNESS. (207) By S. H. HAMMOND. 1."
+   },
+   {
+    "i": 72,
+    "label": "LXXV. King Solomon And The Ants. (211)",
+    "recap": "",
+    "note": "Solomon halts his train to spare an ant-hill and earns the Queen of Sheba's admiration.",
+    "anchor": "LXXV. KING SOLOMON AND THE ANTS. (211) By John Greenleaf"
+   },
+   {
+    "i": 73,
+    "label": "LXXVI. Rivermouth Theater. (213)",
+    "recap": "",
+    "note": "Memoir of a boy's homemade theater, which ends in a mishap during a William Tell performance.",
+    "anchor": "LXXVI. RIVERMOUTH THEATER. (213) From \"The Story of a Bad"
+   },
+   {
+    "i": 74,
+    "label": "LXXVII. Alfred The Great. (217)",
+    "recap": "",
+    "note": "Biography of Alfred, from his early love of learning to his defeat of the Danes and his reforms.",
+    "anchor": "LXXVII. ALFRED THE GREAT. (217) 1. More than a thousand"
+   },
+   {
+    "i": 75,
+    "label": "LXXIX. Hugh Idle And Mr. Toil. (221)",
+    "recap": "",
+    "note": "Hugh runs from his strict schoolmaster but meets Mr. Toil's many brothers wherever he goes.",
+    "anchor": "LXXIX. HUGH IDLE AND MR. TOIL. (221) Adapted from the"
+   },
+   {
+    "i": 76,
+    "label": "LXXX. Hugh Idle And Mr. Toil. (Concluded.) (224)",
+    "recap": "",
+    "note": "Hugh learns the futility of running from work and returns, resolved to be diligent.",
+    "anchor": "LXXX. HUGH IDLE AND MR. TOIL. (Concluded.) (224) 1. Now"
+   },
+   {
+    "i": 77,
+    "label": "LXXXI. Burning The Fallow. (227)",
+    "recap": "",
+    "note": "A settler's family is trapped by a forest fire, set by a servant, until a sudden storm arrives.",
+    "anchor": "LXXXI. BURNING THE FALLOW. (227) Adapted from \"Roughing it in"
+   },
+   {
+    "i": 78,
+    "label": "LXXXII. The Dying Soldiers. (230)",
+    "recap": "",
+    "note": "Two enemy soldiers dying on a battlefield forgive each other and speak of the families they leave.",
+    "anchor": "LXXXII. THE DYING SOLDIERS. (230) 1. A waste of land,"
+   },
+   {
+    "i": 79,
+    "label": "LXXXIII. The Attack On Nymwegen. (233)",
+    "recap": "",
+    "note": "Martin Schenk's surprise raid on Nymwegen fails, and the freebooter drowns fleeing the city.",
+    "anchor": "LXXXIII. THE ATTACK ON NYMWEGEN. (233) From \"The History of"
+   },
+   {
+    "i": 80,
+    "label": "LXXXV. Brandywine Ford. (239)",
+    "recap": "",
+    "note": "Gilbert Potter tries to cross the flooded Brandywine at night, and his horse is swept away.",
+    "anchor": "LXXXV. BRANDYWINE FORD. (239) Bayard Taylor was born at Kennett"
+   },
+   {
+    "i": 81,
+    "label": "LXXXVI. Brandywine Ford. (Concluded.) (242)",
+    "recap": "",
+    "note": "Gilbert is rescued at dawn by two horsemen, led to him by Roger's persistent warning neighs.",
+    "anchor": "LXXXVI. BRANDYWINE FORD. (Concluded.) (242) 1. The moon was low"
+   },
+   {
+    "i": 82,
+    "label": "LXXXVII. The Best Capital (245)",
+    "recap": "",
+    "note": "Friends remember the quiet, honest life of John Brooke, and Uncle Fritz names goodness the best capital.",
+    "anchor": "LXXXVII. THE BEST CAPITAL (245) Louisa May Alcott was born"
+   },
+   {
+    "i": 83,
+    "label": "LXXXVIII. The Inchcape Rock.",
+    "recap": "",
+    "note": "A pirate cuts the warning bell from the Inchcape Rock and is wrecked on the rock he endangered.",
+    "anchor": "LXXXVIII. THE INCHCAPE ROCK. Robert Southey was a celebrated English"
+   },
+   {
+    "i": 84,
+    "label": "LXXXIX. My Mother'S Grave. (253)",
+    "recap": "",
+    "note": "The narrator recalls a harsh moment toward his sick mother, who died before he could ask forgiveness.",
+    "anchor": "LXXXIX. MY MOTHER'S GRAVE. (253) 1. It was thirteen years"
+   },
+   {
+    "i": 85,
+    "label": "XC. A Mother'S Gift-The Bible. (255)",
+    "recap": "",
+    "note": "Poem urging a son to keep the Bible his mother gave him and remember her love.",
+    "anchor": "XC. A MOTHER'S GIFT-THE BIBLE. (255) 1. Remember, love, who"
+   }
+  ]
+ }
+}

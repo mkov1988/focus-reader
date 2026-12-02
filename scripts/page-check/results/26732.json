@@ -1,0 +1,137 @@
+{
+ "id": "26732",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 8's recap put Claire in Seattle while the part opens on the train, and part 10's recap gave away who joins the picnic and how it turns out.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens on the train, and Claire has not been to Seattle before",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Back in Seattle, Claire rests amid her cousins' luxury, uneasy about the decision she has made concerning Milt.",
+   "new": "Riding the train on toward Seattle and her cousins' luxury, Claire broods over the decision she has just made concerning Milt.",
+   "anchor": "Mr. Henry B. Boltwood was decorously asleep in a chair"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Reveals Milt turning up at a Milt-less picnic and how it plays out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "At a farewell picnic in the mountains, Claire slips away with Milt, and their outing on a flooded road forces a decision.",
+   "new": "At a farewell picnic in the Cascades, the Gilsons set out to prove themselves hardy adventurers, while Claire's choice between Jeff and Milt hangs in the balance.",
+   "anchor": "It was the farewell to Claire and Jeff Saxton, a"
+  }
+ ],
+ "page": {
+  "hook": "A spirited Brooklyn heiress drives cross-country through mud and mountains in 1919, discovering the raw American West and an unlikely romance.",
+  "era": "1919 American West",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "funny"
+  ],
+  "pacing": "Brisk and eventful, with comic set pieces of mud, bad meals and bluster, then a talkier Seattle society stretch before a lively, comic-romantic close.",
+  "pace": 4,
+  "cast": [
+   "Claire Boltwood, a spirited young Brooklyn Heights woman driving west in a Gomez roadster",
+   "Henry B. Boltwood, her widowed, nervous father, a railway-supply executive",
+   "Milt Daggett, a young Minnesota garage owner who drives a tin Teal bug",
+   "Geoffrey \"Jeff\" Saxton, Claire's polished, well-off Brooklyn suitor",
+   "Pinky Parrott, a flamboyant self-styled gentleman adventurer touring by car",
+   "Eugene Gilson, Claire's cousin, a prosperous Seattle lumber owner"
+  ],
+  "themes": [
+   "independence",
+   "class",
+   "romance",
+   "travel",
+   "modernity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Mud on the Country Road",
+    "recap": "Claire Boltwood drives her ailing father west toward Seattle through rain-soaked Minnesota, where the mud proves far harder than she expected.",
+    "note": "",
+    "anchor": "When the windshield was closed it became so filmed with"
+   },
+   {
+    "i": 1,
+    "label": "A Night in Town",
+    "recap": "The Boltwoods reach a shabby prairie hotel with no bath and a rude staff, and Claire's pride and patience are tested.",
+    "note": "",
+    "anchor": "Gopher Prairie has all of five thousand people. Its commercial"
+   },
+   {
+    "i": 2,
+    "label": "Into the Far West",
+    "recap": "Claire crosses into the Dakota badlands, where an uneasy encounter with a hitchhiker puts her and her father on edge, and Milt Daggett reappears.",
+    "note": "",
+    "anchor": "When her car had crossed the Missouri River on the"
+   },
+   {
+    "i": 3,
+    "label": "Morning at the Corral",
+    "recap": "At a Yellowstone camp Milt and Claire ready their cars for the road, and a quiet morning is interrupted by trouble.",
+    "note": "",
+    "anchor": "They met in the frost-shimmering mountain morning, on their way"
+   },
+   {
+    "i": 4,
+    "label": "Night Drive Through Pines",
+    "recap": "With her father sick, Claire drives alone through a dark national forest in search of a town and rest as her strength fades.",
+    "note": "",
+    "anchor": "On the edge of Kootenai Canyon, feeling more like an"
+   },
+   {
+    "i": 5,
+    "label": "Night at Pellago",
+    "recap": "Stranded with her sick father in a shabby town, Claire must deal with the hotel's pestering landlord.",
+    "note": "",
+    "anchor": "When she was alone Claire cried a good deal. Her"
+   },
+   {
+    "i": 6,
+    "label": "Morning Truce",
+    "recap": "Claire and Milt, still estranged after their quarrel, sit down to breakfast while their flamboyant fellow traveler Pinky Parrott looks on.",
+    "note": "",
+    "anchor": "Before breakfast, Claire darted down to the hotel yard. She"
+   },
+   {
+    "i": 7,
+    "label": "A Sudden Pursuit",
+    "recap": "Pinky takes off in his red car, and Claire and Milt follow him along a dangerous mountain road.",
+    "note": "",
+    "anchor": "\"That couldn't have been Pinky! Why! Why, the car he"
+   },
+   {
+    "i": 8,
+    "label": "Among the Gilsons",
+    "recap": "Back in Seattle, Claire rests amid her cousins' luxury, uneasy about the decision she has made concerning Milt.",
+    "note": "",
+    "anchor": "Mr. Henry B. Boltwood was decorously asleep in a chair"
+   },
+   {
+    "i": 9,
+    "label": "Talk in the Drawing-Room",
+    "recap": "Jeff Saxton speaks ill of Milt to the Gilsons, who begin to scheme about how to turn Claire's mind.",
+    "note": "",
+    "anchor": "Mr. Geoffrey Saxton, in Alaskan tan and New York evening"
+   },
+   {
+    "i": 10,
+    "label": "Picnic in the Cascades",
+    "recap": "At a farewell picnic in the mountains, Claire slips away with Milt, and their outing on a flooded road forces a decision.",
+    "note": "",
+    "anchor": "It was the farewell to Claire and Jeff Saxton, a"
+   }
+  ]
+ }
+}

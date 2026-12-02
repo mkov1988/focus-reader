@@ -1,0 +1,95 @@
+{
+ "id": "8147",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: Carnehan's cast line called him gaunt, but he is a huge man when the narrator first meets him.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Carnehan is a huge man when first met, not gaunt",
+   "index": 2,
+   "old": "Peachey Carnehan, Dravot's gaunt partner and fellow drifter",
+   "new": "Peachey Carnehan, Dravot's partner, a big fellow drifter met on a train"
+  }
+ ],
+ "page": {
+  "hook": "Two roguish adventurers set out to make themselves kings of a remote land.",
+  "era": "British India",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "The opening is leisurely, then the tale picks up speed through the kingdom-building and grows tense and eventful in the final account.",
+  "pace": 4,
+  "cast": [
+   "The Narrator, a hard-pressed newspaper editor and occasional traveler",
+   "Daniel Dravot, a huge red-bearded vagabond with grand ambitions",
+   "Peachey Carnehan, Dravot's gaunt partner and fellow drifter",
+   "Billy Fish, a chief of Bashkai in the mountain villages"
+  ],
+  "themes": [
+   "ambition",
+   "hubris",
+   "kingship",
+   "empire",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Cheap Carriage",
+    "recap": "A cash-strapped traveler on a crowded train meets a large, talkative stranger who has a favor to ask of him.",
+    "note": "",
+    "anchor": "The beginning of everything was in a railway train upon"
+   },
+   {
+    "i": 1,
+    "label": "Visitors After Midnight",
+    "recap": "Two drifters in worn white clothes arrive late at a newspaper office, wanting something more from the editor than a drink.",
+    "note": "",
+    "anchor": "Then the roar and rattle of the wheels shivered the"
+   },
+   {
+    "i": 2,
+    "label": "The Contract",
+    "recap": "The two men lay out a daring written scheme to claim a distant, unmapped land, while the editor tries to dissuade them.",
+    "note": "",
+    "anchor": "“Neither drunk nor sunstruck,” said Dravot. “We have slept over"
+   },
+   {
+    "i": 3,
+    "label": "A Ragged Figure",
+    "recap": "Years pass in the editor's routine of deadlines and heat, until a broken-looking man appears at his office with an unsettling claim.",
+    "note": "",
+    "anchor": "The wheel of the world swings through the same phases"
+   },
+   {
+    "i": 4,
+    "label": "Among the Mountains",
+    "recap": "The ragged man recounts how two outsiders won influence over mountain villages and began building an army.",
+    "note": "",
+    "anchor": "“Then ten men with bows and arrows ran down that"
+   },
+   {
+    "i": 5,
+    "label": "A Question of Marriage",
+    "recap": "One partner wants a local bride, and the customs and rules of the new kingdom press against his wishes.",
+    "note": "",
+    "anchor": "“‘I wished then that we had explained about the loss"
+   },
+   {
+    "i": 6,
+    "label": "The Last Account",
+    "recap": "The visitor sets out to tell the editor how the venture ended and what became of his partner.",
+    "note": "",
+    "anchor": "“What was you pleased to say?” whined Carnehan. “They took"
+   }
+  ]
+ }
+}

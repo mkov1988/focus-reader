@@ -1,0 +1,106 @@
+{
+ "id": "1002",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Mostly fine; the final part's recap described Beatrice's earlier stern meeting instead of the prophecy that opens the part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This last part opens with Beatrice's grieving dark prophecy, not her stern first meeting with Dante",
+   "index": 7,
+   "part_field": "recap",
+   "old": "In a garden at the mountain's top, a woman Dante has long known speaks to him sternly and leads him toward the waters.",
+   "new": "In the summit garden, Beatrice grieves over what the procession has suffered and speaks a dark prophecy to Dante before a last stream.",
+   "anchor": "“Deus venerunt gentes,” alternating Now three, now four, melodious psalmody"
+  }
+ ],
+ "page": {
+  "hook": "The climb up Purgatory's mountain, soul by soul, toward light and the promise of paradise.",
+  "era": "medieval afterlife",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "adventurous"
+  ],
+  "pacing": "An unhurried climb in dense, ornate verse, alternating vivid encounters with long similes and slow theological argument, so it rewards patient reading over speed.",
+  "pace": 2,
+  "cast": [
+   "Dante, the poet who travels through the afterlife as narrator",
+   "Virgil, the Roman poet who guides Dante",
+   "Cato of Utica, the stern guardian of the shore of Purgatory",
+   "Sordello, a Mantuan poet who welcomes the travelers and guides them",
+   "Manfredi, a king with a wounded face who asks Dante to carry a message to his daughter",
+   "Beatrice, the beloved woman who appears to guide Dante at the summit"
+  ],
+  "themes": [
+   "repentance",
+   "love",
+   "pride",
+   "purification",
+   "hope"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Dawn on the Shore",
+    "recap": "Dante leaves the dark air of Hell behind and begins his second kingdom, calling on the Muses as he and Virgil reach a new shore.",
+    "note": "",
+    "anchor": "To run o’er better waters hoists its sail The little"
+   },
+   {
+    "i": 1,
+    "label": "At the Mountain's Foot",
+    "recap": "Virgil and Dante reach the steep base of the mountain, where a band of souls asks the way and one of them speaks to Dante.",
+    "note": "",
+    "anchor": "Inasmuch as the instantaneous flight Had scattered them asunder o’er"
+   },
+   {
+    "i": 2,
+    "label": "The Flowered Valley",
+    "recap": "Dante and Virgil meet the Mantuan poet Sordello, who offers to guide them to a valley where princes wait until nightfall.",
+    "note": "",
+    "anchor": "After the gracious and glad salutations Had three and four"
+   },
+   {
+    "i": 3,
+    "label": "Through the Narrow Gate",
+    "recap": "The travelers pass a sealed gate and climb a rifted rock to a ledge, where carved marble scenes line the way.",
+    "note": "",
+    "anchor": "When we had crossed the threshold of the door Which"
+   },
+   {
+    "i": 4,
+    "label": "A Blinding Light",
+    "recap": "Dazzled by a bright presence, Dante is led to a stairway while Virgil answers his questions about the nature of love and sin.",
+    "note": "",
+    "anchor": "As much as ’twixt the close of the third hour"
+   },
+   {
+    "i": 5,
+    "label": "Faces Worn Thin",
+    "recap": "Climbing on, Dante meets an old friend whose face is changed and who asks how he comes to be walking the mountain alive.",
+    "note": "",
+    "anchor": "The while among the verdant leaves mine eyes I riveted,"
+   },
+   {
+    "i": 6,
+    "label": "The Wall of Flame",
+    "recap": "Dante walks a narrow ledge beside a wall of fire, where groups of souls pass one another in opposite directions.",
+    "note": "",
+    "anchor": "While on the brink thus one before the other We"
+   },
+   {
+    "i": 7,
+    "label": "The Summit Garden",
+    "recap": "In a garden at the mountain's top, a woman Dante has long known speaks to him sternly and leads him toward the waters.",
+    "note": "",
+    "anchor": "“Deus venerunt gentes,” alternating Now three, now four, melodious psalmody"
+   }
+  ]
+ }
+}

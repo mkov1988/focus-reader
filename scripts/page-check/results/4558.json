@@ -1,0 +1,130 @@
+{
+ "id": "4558",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Lady Lyndon's cast line gave away her husband's death, one recap had a wrong detail about money, and the last recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "She is still married when Barry first meets her; her husband's death comes later",
+   "index": 5,
+   "old": "Lady Lyndon, a wealthy, vain and bookish widowed countess",
+   "new": "Lady Lyndon, a wealthy, vain and bookish countess married to the ailing Sir Charles Lyndon"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "He sets out with a well-filled purse, not short of money",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Short of money and in flight, young Redmond rides toward Dublin and meets a couple who promise to introduce him to fashionable society.",
+   "new": "Fleeing home with a full purse, young Redmond rides toward Dublin and meets a couple who promise to introduce him to fashionable society.",
+   "anchor": "I rode that night as far as Carlow, where I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The part opens after Bryan's fall, with doctors at his bedside",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Redmond's young son Bryan is forbidden to ride a wild new horse, and the household's affections and quarrels come to a head.",
+   "new": "Young Bryan has been thrown from his new horse, and the doctors summoned can offer Redmond and Lady Lyndon little hope.",
+   "anchor": "But what does a doctor avail in a contest with"
+  }
+ ],
+ "page": {
+  "hook": "A charming Irish rogue schemes, gambles, and lies his way into high society.",
+  "era": "18th century Ireland and Europe",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Brisk and eventful in the duels, escapes and schemes, but ornate and digressive, with self-admiring narrator asides that slow the courtship and marriage stretches.",
+  "pace": 3,
+  "cast": [
+   "Redmond Barry, a proud, hot-headed young Irish gentleman who narrates his own memoirs",
+   "Nora Brady, his flirtatious cousin at Castle Brady",
+   "Captain Quin, an English officer who courts Nora",
+   "Captain Potzdorff, a Prussian officer who takes Barry into his service",
+   "Chevalier de Balibari, a flamboyant gambler and exile in the German courts",
+   "Lady Lyndon, a wealthy, vain and bookish widowed countess"
+  ],
+  "themes": [
+   "ambition",
+   "deceit",
+   "vanity",
+   "class",
+   "fortune"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Proud Pedigree",
+    "recap": "Redmond Barry boasts of his noble Irish family and his fiercely proud mother, and of the lands the family claims to have lost.",
+    "note": "",
+    "anchor": "Since the days of Adam, there has been hardly a"
+   },
+   {
+    "i": 1,
+    "label": "The Road to Dublin",
+    "recap": "Short of money and in flight, young Redmond rides toward Dublin and meets a couple who promise to introduce him to fashionable society.",
+    "note": "",
+    "anchor": "I rode that night as far as Carlow, where I"
+   },
+   {
+    "i": 2,
+    "label": "Garrison Life in Berlin",
+    "recap": "Stationed in Berlin, Redmond becomes the confidential servant of a Prussian captain and schemes to win his release from the ranks.",
+    "note": "",
+    "anchor": "After the war our regiment was garrisoned in the capital,"
+   },
+   {
+    "i": 3,
+    "label": "A Spying Errand",
+    "recap": "Captain Potzdorff sends Barry to watch a suspected gambler in Berlin, promising a reward for any useful information.",
+    "note": "",
+    "anchor": "Although I did not believe a word of this speech,"
+   },
+   {
+    "i": 4,
+    "label": "Debts and Emeralds",
+    "recap": "Barry presses the Chevalier de Magny deeper into debt, hoping to win the Countess Ida, while the Princess's favour hangs in the balance.",
+    "note": "",
+    "anchor": "My hopes of obtaining the hand of one of the"
+   },
+   {
+    "i": 5,
+    "label": "A Rich Widow",
+    "recap": "Guided by his uncle's advice, Barry sets out to win the wealthy widow Lady Lyndon, using her old letters and a duel to press his suit.",
+    "note": "",
+    "anchor": "As my uncle’s attainder was not reversed for being out"
+   },
+   {
+    "i": 6,
+    "label": "Letters for Sale",
+    "recap": "Redmond bribes a drunken footman to smuggle Lady Lyndon's private letters to him so that he can read her correspondence.",
+    "note": "",
+    "anchor": "‘Listen, then,’ said I. ‘Your lady’s letters pass through your"
+   },
+   {
+    "i": 7,
+    "label": "Berkeley Square",
+    "recap": "Redmond marries the widowed Countess of Lyndon in London, celebrating his rise while her family and the wits mock the match.",
+    "note": "",
+    "anchor": "A year from that day, on the 15th of May,"
+   },
+   {
+    "i": 8,
+    "label": "The New Horse",
+    "recap": "Redmond's young son Bryan is forbidden to ride a wild new horse, and the household's affections and quarrels come to a head.",
+    "note": "",
+    "anchor": "But what does a doctor avail in a contest with"
+   }
+  ]
+ }
+}
