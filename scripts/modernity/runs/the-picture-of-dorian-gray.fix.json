@@ -1,0 +1,46 @@
+{
+ "slug": "the-picture-of-dorian-gray",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "You Killed My Love": [
+   "spice:1 with no profanity in the text; by the bible's scale (1 = damn/hell tier) this should be 0."
+  ],
+  "The Mouth Moved": [
+   "Span is only 40 words, under the 60-word floor, and the beat's punchline (grabbing the ivory hand mirror, his own face still perfect) happens after the endAnchor."
+  ]
+ },
+ "beats": [
+  {
+   "title": "You Killed My Love",
+   "action": "fix",
+   "why": "No swearing in the modern text, so spice is 0. The span also ended before 'don't touch me', her plea at his feet and him leaving, so it now runs to his exit from the theatre.",
+   "beat": {
+    "title": "You Killed My Love",
+    "modern": "so I said it. you've killed my love. you were the art and without the art you're nothing, you're a third-rate actress with a pretty face. she's on the floor at my feet asking me to kiss her once more. I told her not to touch me and I left. chat I felt nothing walking out of that building. remember that for later.",
+    "quote": "A third-rate actress with a pretty face.",
+    "anchor": "you have killed my love. You used to stir my imagination.",
+    "endAnchor": "left the room. In a few moments he was out of the theatre.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Mouth Moved",
+   "action": "fix",
+   "why": "The note is right: the span was too short and missed the hand mirror. It also began after he gets home and walks back to the portrait, so it now starts at the cab ride home and ends after the mirror.",
+   "beat": {
+    "title": "The Mouth Moved",
+    "modern": "got home at dawn. walked past the portrait, stopped, walked back. chat there is a line of cruelty round the mouth that was not there yesterday. I grabbed a hand mirror and checked. my face is perfect. his isn't.",
+    "anchor": "After a little while, he hailed a hansom and drove home.",
+    "endAnchor": "No line like that warped his red lips. What did it mean?",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

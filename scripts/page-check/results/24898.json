@@ -1,0 +1,130 @@
+{
+ "id": "24898",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described the opening scene instead of the book, and pacing gave away later events; the rest is fine.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes the opening scene, not what the book is or why to read it",
+   "old": "A bright late-May afternoon settles over a remote Westmoreland valley, where a farmhouse stands among fells and blossoming hedgerows.",
+   "new": "Mrs. Humphry Ward's celebrated Victorian novel of an earnest young clergyman, the devout woman he loves, and the questions of faith that test them."
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "mentions an accident and a deathbed still to come",
+   "old": "A slow, talky Victorian novel of long conversations and interior debate, with brief bursts of action in an epidemic, an accident and a deathbed.",
+   "new": "A slow, talky Victorian novel of long conversations and interior debate, written in rich, ornate prose, with occasional livelier scenes."
+  }
+ ],
+ "page": {
+  "hook": "A bright late-May afternoon settles over a remote Westmoreland valley, where a farmhouse stands among fells and blossoming hedgerows.",
+  "era": "Late Victorian Westmoreland, England",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "A slow, talky Victorian novel of long conversations and interior debate, with brief bursts of action in an epidemic, an accident and a deathbed.",
+  "pace": 2,
+  "cast": [
+   "Robert Elsmere, a young, eager Oxford clergyman newly appointed to the Surrey parish of Murewell",
+   "Catherine Leyburn, the devout, self-possessed eldest sister who nurses the sick of her northern valley",
+   "Rose Leyburn, the youngest sister, a gifted violinist who chafes at her narrow life",
+   "Edward Langham, Robert's melancholy, self-doubting Oxford tutor",
+   "Roger Wendover, the proud, sardonic scholar-squire of Murewell Hall",
+   "Hugh Flaxman, a wealthy, witty London friend and admirer of Rose"
+  ],
+  "themes": [
+   "faith",
+   "doubt",
+   "duty",
+   "marriage",
+   "class"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Valley in May",
+    "recap": "On a late-May afternoon at Burwood Farm, the Leyburn sisters idle in the garden after an unsettling day in the valley.",
+    "note": "",
+    "anchor": "It was a brilliant afternoon towards the end of May. The spring had been"
+   },
+   {
+    "i": 1,
+    "label": "Oxford and Its Mentors",
+    "recap": "Robert's Oxford years bring him a melancholy tutor and a respected older mentor, and he must decide what to do with his future.",
+    "note": "",
+    "anchor": "In his Oxford life Robert surrendered himself to the best and most"
+   },
+   {
+    "i": 2,
+    "label": "A Dying Girl's Bogle",
+    "recap": "Catherine keeps vigil with a dying girl who believes a ghost has sentenced her to death by Midsummer.",
+    "note": "",
+    "anchor": "Mary Backhouse, the girl whom Catherine had been visiting with"
+   },
+   {
+    "i": 3,
+    "label": "A Reading in the Institute",
+    "recap": "Langham joins Robert at a village reading and sees how happy his old pupil has become in his parish.",
+    "note": "",
+    "anchor": "Langham not only endured, but enjoyed the first part of the hour that"
+   },
+   {
+    "i": 4,
+    "label": "The Hamlet by the Bridge",
+    "recap": "Robert takes Langham to the squalid hamlet of Mile End to show him the sick families who live there.",
+    "note": "",
+    "anchor": "'Now, having seen our sight,' said Robert, as they left the great mass"
+   },
+   {
+    "i": 5,
+    "label": "A Meeting at the Bridge",
+    "recap": "Robert meets the squire on a frosty bridge and offers to show him the damage the epidemic has done in Mile End.",
+    "note": "",
+    "anchor": "As he neared the bridge he suddenly caught sight of a figure upon it"
+   },
+   {
+    "i": 6,
+    "label": "A Night Conversation",
+    "recap": "Robert tells his wife of his doubts about the faith they share, and their marriage is tested at its core.",
+    "note": "",
+    "anchor": "But she did not notice the outstretched hands. She covered her face"
+   },
+   {
+    "i": 7,
+    "label": "A London Afternoon",
+    "recap": "Rose settles in London among artists and admirers, and her pride is at stake as two men begin to court her.",
+    "note": "",
+    "anchor": "It was a November afternoon. London lay wrapped in rainy fog."
+   },
+   {
+    "i": 8,
+    "label": "Dinner With Fashionable Guests",
+    "recap": "Robert, exhausted after a harrowing afternoon in his London district, attends a dinner party at a hostess's house.",
+    "note": "",
+    "anchor": "Robert, tired and sick at heart, felt himself in no mood this evening"
+   },
+   {
+    "i": 9,
+    "label": "Summer at Burwood",
+    "recap": "Rose, restless and unsettled, meets Hugh Flaxman again in the Lake District and must decide what she feels.",
+    "note": "",
+    "anchor": "Meanwhile the Leyburns were at Burwood again. Rose's summer, indeed, was"
+   },
+   {
+    "i": 10,
+    "label": "Closing Days",
+    "recap": "Robert's health becomes a serious worry, and he and Catherine must face what that means for their future.",
+    "note": "",
+    "anchor": "There is little more to tell. The man who had lived so fast was no"
+   }
+  ]
+ }
+}
