@@ -1,0 +1,130 @@
+{
+ "id": "43629",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap did not match the text and hinted at a twist, and another got a fact wrong; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the tea comes from an old woman, not a pretty stranger, and the recap hints at a twist",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A thirsty young man accepts tea from a pretty stranger, unaware of what she really is.",
+   "new": "On his way to visit a friend, a thirsty young man accepts tea from an old woman at a roadside shed.",
+   "anchor": "A young man named Chu was on his way to"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "he wrote verses on the handkerchief; there was no ink stain",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A scholar's careless ink stain on a princess's handkerchief leaves him facing punishment in a strange palace.",
+   "new": "Lost in a strange palace garden, a scholar who scribbled verses on a princess's handkerchief faces punishment.",
+   "anchor": "Humming this stanza to himself, Ch‘ên walked along seeking for"
+  }
+ ],
+ "page": {
+  "hook": "Uncanny Chinese tales of ghosts, foxes, and spirits, drawn from a classic studio of strange stories.",
+  "era": "old China",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "whimsical",
+   "thrilling"
+  ],
+  "pacing": "Each tale is brisk and self-contained, moving from a striking premise to a quick twist in plain, lively prose, often closing with a moral or wry aside.",
+  "pace": 4,
+  "cast": [
+   "Sung Tao, a sick graduate summoned to a divine examination",
+   "Fang Tung, a rakish scholar of Ch'ang-an who pursues strangers",
+   "Mr. Yin, a poor student and bold drinker",
+   "Yu-yü, a patient scholar among quarrelling brothers",
+   "Ch'ên, a young scholar who scribbles verses on a princess's handkerchief",
+   "Tou Hsün, a sleeper summoned in a dream to a prince's court"
+  ],
+  "themes": [
+   "supernatural",
+   "fate",
+   "justice",
+   "devotion",
+   "satire"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Summons to Examination",
+    "recap": "A sick graduate is summoned to a divine examination and must weigh a heavenly post against the remaining years of his aged mother.",
+    "note": "",
+    "anchor": "My eldest sister’s husband’s grandfather, named Sung Tao, was a"
+   },
+   {
+    "i": 1,
+    "label": "Night in the House",
+    "recap": "A poor student keeps a vigil in a house said to be haunted and finds himself a guest at a banquet.",
+    "note": "",
+    "anchor": "A president of the Board of Civil Office,[54] named Yin,"
+   },
+   {
+    "i": 2,
+    "label": "A Cup of Tea",
+    "recap": "A thirsty young man accepts tea from a pretty stranger, unaware of what she really is.",
+    "note": "",
+    "anchor": "A young man named Chu was on his way to"
+   },
+   {
+    "i": 3,
+    "label": "Aboard the Night Boat",
+    "recap": "A failed scholar sleeping on a boat is hauled before a river king over a drunken prank and must plead for his life.",
+    "note": "",
+    "anchor": "Now a certain Mr. Lin, returning home after having failed"
+   },
+   {
+    "i": 4,
+    "label": "Brothers at Odds",
+    "recap": "After their father's death, six quarrelsome brothers feud over funeral rites and property, with the scholar Yu-yü caught between them.",
+    "note": "",
+    "anchor": "At K‘un-yang there lived a wealthy man named Tsêng. When"
+   },
+   {
+    "i": 5,
+    "label": "Rescue and Shipwreck",
+    "recap": "A poor secretary saves a wounded dolphin, is later shipwrecked, and wanders into a hidden palace garden.",
+    "note": "",
+    "anchor": "Ch‘ên Pi-chiao was a Pekingese; and being a poor man"
+   },
+   {
+    "i": 6,
+    "label": "Verses on Silk",
+    "recap": "A scholar's careless ink stain on a princess's handkerchief leaves him facing punishment in a strange palace.",
+    "note": "",
+    "anchor": "Humming this stanza to himself, Ch‘ên walked along seeking for"
+   },
+   {
+    "i": 7,
+    "label": "The Son's Petition",
+    "recap": "A grieving son travels to the underworld to plead for his wronged father before judges he cannot trust.",
+    "note": "",
+    "anchor": "Hsi Fang-p‘ing was a native of Tung-an. His father’s name"
+   },
+   {
+    "i": 8,
+    "label": "Wishes by the Lake",
+    "recap": "Guests at a lakeside feast on a cold day wish for lilies, and a wandering priest takes up the challenge.",
+    "note": "",
+    "anchor": "Now this Pavilion stood upon the bank of a small"
+   },
+   {
+    "i": 9,
+    "label": "The Ten Courts",
+    "recap": "The rulers of the Ten Courts of Purgatory gather to set out who will be punished and how sinners might be spared.",
+    "note": "",
+    "anchor": "His Infernal Majesty Ch‘in Kuang is specially in charge of"
+   }
+  ]
+ }
+}

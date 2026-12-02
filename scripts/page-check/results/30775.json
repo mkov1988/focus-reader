@@ -1,0 +1,330 @@
+{
+ "id": "30775",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, relabelled the two contents listings and the Part III introduction, corrected that introduction's note, and repaired a broken mid-chapter part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 18th-century France"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the table of contents, not Part II itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Contents — Part II",
+   "anchor": "PART II. Of the Combinations of Acids with Salifiable Bases,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the table of contents, not Part III itself",
+   "index": 2,
+   "part_field": "label",
+   "old": "Part III",
+   "new": "Contents — Part III",
+   "anchor": "PART III. Description of the Instruments and Operations of Chemistry,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this introduction opens Part III",
+   "index": 21,
+   "part_field": "label",
+   "old": "Introduction",
+   "new": "Part III — Introduction",
+   "anchor": "INTRODUCTION. In the two former parts of this work I"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this is Part III's introduction, not Part II's",
+   "index": 21,
+   "part_field": "note",
+   "old": "Part II recapitulates earlier chapters and borrows from Morveau's Encyclopedia.",
+   "new": "Explains why the instruments and manual operations of chemistry are described here, apart from the reasoning of the earlier parts.",
+   "anchor": "INTRODUCTION. In the two former parts of this work I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 30,
+   "part_field": "label",
+   "old": "Part I — Chap. Viii. And Need Not Be Here Repeated, Will Answer The",
+   "new": "Chap VIII, continued",
+   "anchor": "Part I. Chap. VIII. and need not be here repeated,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the text instead of the book",
+   "index": 30,
+   "part_field": "note",
+   "old": "A stray fragment of running text referring to an earlier hydrogen apparatus; not a separate chapter.",
+   "new": "Continues the combustion operations, including burning hydrogen to form water and the oxydation of metals.",
+   "anchor": "Part I. Chap. VIII. and need not be here repeated,"
+  }
+ ],
+ "page": {
+  "hook": "The revolutionary treatise that founded modern chemistry, laying out its elements and reactions anew.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Plain, technical and talky, with long explanatory sentences and procedural passages that read as careful instruction rather than drama, relieved by occasional reasoning about theory.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "chemistry",
+   "combustion",
+   "heat",
+   "air",
+   "method"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — Of The Author",
+    "recap": "",
+    "note": "Lavoisier explains how a nomenclature reform grew into a full treatise, and why he proceeds only from known facts.",
+    "anchor": "PREFACE OF THE AUTHOR. When I began the following Work,"
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "Contents of Part II: combinations of acids with salifiable bases and the formation of neutral salts.",
+    "anchor": "PART II. Of the Combinations of Acids with Salifiable Bases,"
+   },
+   {
+    "i": 2,
+    "label": "Part III",
+    "recap": "",
+    "note": "Contents of Part III: laboratory instruments and operations, from gazometry to fusion.",
+    "anchor": "PART III. Description of the Instruments and Operations of Chemistry,"
+   },
+   {
+    "i": 3,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Caloric separates particles and turns liquids into gases, illustrated by experiments with ether and water.",
+    "anchor": "CHAP. I. _Of the Combinations of Caloric, and the Formation of Elastic Aëriform Fluids._ That"
+   },
+   {
+    "i": 4,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Speculates how the atmosphere formed and how changes of temperature would alter Earth's substances.",
+    "anchor": "CHAP. II. _General Views relative to the Formation and Composition of our Atmosphere._ These views"
+   },
+   {
+    "i": 5,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Mercury calcined in air and iron burned in oxygen show that air divides into respirable and mephitic gases.",
+    "anchor": "CHAP. III. _Analysis of Atmospheric Air, and its Division into two Elastic Fluids; the one"
+   },
+   {
+    "i": 6,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Names the constituent gases of air: oxygen for the respirable part, azote for the noxious part.",
+    "anchor": "CHAP. IV. _Nomenclature of the several Constituent Parts of Atmospheric Air._ Hitherto I have been"
+   },
+   {
+    "i": 7,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Burning phosphorus, sulphur and charcoal in oxygen shows how combustion forms acids; introduces oxygenation.",
+    "anchor": "CHAP. V. _Of the Decomposition of Oxygen Gas by Sulphur, Phosphorus, and Charcoal--and of the Formation of Acids in general._ In performing experiments, it is"
+   },
+   {
+    "i": 8,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Nomenclature of acids by their endings, applied to sulphur, muriatic and nitric acids.",
+    "anchor": "CHAP. VI. _Of the Nomenclature of Acids in general, and particularly of those drawn from Nitre and Sea-Salt._ It becomes"
+   },
+   {
+    "i": 9,
+    "label": "Chap VII",
+    "recap": "",
+    "note": "Metals decompose oxygen gas as they calcine, forming oxyds; introduces the term oxyd.",
+    "anchor": "CHAP. VII. _Of the Decomposition of Oxygen Gas by means of Metals, and the Formation of Metallic Oxyds._ Oxygen has"
+   },
+   {
+    "i": 10,
+    "label": "Chap VIII",
+    "recap": "",
+    "note": "Water is shown to be oxygen and hydrogen, by decomposition with charcoal and iron and then recombination.",
+    "anchor": "CHAP. VIII. _Of the Radical Principle of Water, and of its Decomposition by Charcoal and Iron._ Until very lately, water"
+   },
+   {
+    "i": 11,
+    "label": "Chap IX",
+    "recap": "",
+    "note": "Measures the caloric released by burning phosphorus, charcoal and hydrogen, using ice calorimetry.",
+    "anchor": "CHAP. IX. _Of the quantities of Caloric disengaged from different species of Combustion._ We have"
+   },
+   {
+    "i": 12,
+    "label": "Chap X",
+    "recap": "",
+    "note": "Combustible substances combine with one another, forming alloys, sulphurets, phosphurets and oils.",
+    "anchor": "CHAP. X. _Of the Combination of Combustible Substances with each"
+   },
+   {
+    "i": 13,
+    "label": "Chap XI",
+    "recap": "",
+    "note": "Oxyds and acids with double and triple bases; lists vegetable and animal acids and oxyds.",
+    "anchor": "CHAP. XI. _Observations upon Oxyds and Acids with several Bases--and upon the Composition of Animal and Vegetable Substances._ We have,"
+   },
+   {
+    "i": 14,
+    "label": "Chap XII",
+    "recap": "",
+    "note": "Vegetable and animal substances decompose under heat into water, oil, carbonic acid and charcoal.",
+    "anchor": "CHAP. XII. _Of the Decomposition of Vegetable and Animal Substances by the Action of Fire._ Before we can thoroughly comprehend"
+   },
+   {
+    "i": 15,
+    "label": "Chap XIII",
+    "recap": "",
+    "note": "Vinous fermentation turns sugar into carbonic acid and alkohol, analysed with tables of elements.",
+    "anchor": "CHAP. XIII. _Of the Decomposition of Vegetable Oxyds by the Vinous Fermentation._ The manner in"
+   },
+   {
+    "i": 16,
+    "label": "Chap XIV",
+    "recap": "",
+    "note": "Putrefaction breaks organic matter into gases and earth; azote drives it and produces ammoniac.",
+    "anchor": "CHAP. XIV. _Of the Putrefactive Fermentation._ The phenomena of putrefaction"
+   },
+   {
+    "i": 17,
+    "label": "Chap XV",
+    "recap": "",
+    "note": "Acetous fermentation turns wine into vinegar through oxygen absorbed from the air.",
+    "anchor": "CHAP. XV. _Of the Acetous Fermentation._ The acetous fermentation is"
+   },
+   {
+    "i": 18,
+    "label": "Chap XVI",
+    "recap": "",
+    "note": "Neutral salts and their bases, beginning with potash and its origin in the fire decomposition of vegetables.",
+    "anchor": "CHAP. XVI. _Of the Formation of Neutral Salts, and of their different Bases._ We have"
+   },
+   {
+    "i": 19,
+    "label": "Chap XVII",
+    "recap": "",
+    "note": "Explains metallic solution in acids, acid nomenclature, and how many neutral salts can form.",
+    "anchor": "CHAP. XVII. _Continuation of the Observations upon Salifiable Bases, and the Formation of Neutral Salts._ It is necessary to remark,"
+   },
+   {
+    "i": 20,
+    "label": "Part II",
+    "recap": "",
+    "note": "Tables of simple substances, their combinations, and the acids and salts formed.",
+    "anchor": "PART II. Of the Combinations of Acids with Salifiable Bases,"
+   },
+   {
+    "i": 21,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Part II recapitulates earlier chapters and borrows from Morveau's Encyclopedia.",
+    "anchor": "INTRODUCTION. In the two former parts of this work I"
+   },
+   {
+    "i": 22,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Instruments for weighing solids and liquids and finding specific gravity with balances and hydrometers.",
+    "anchor": "CHAP. I. _Of the Combinations of Caloric, and the Formation of Elastic Aëriform Fluids._ That"
+   },
+   {
+    "i": 23,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Gazometry: the pneumato-chemical apparatus, the gazometer, and measuring and separating gases.",
+    "anchor": "CHAP. II. _General Views relative to the Formation and Composition of our Atmosphere._ These views"
+   },
+   {
+    "i": 24,
+    "label": "Chap III",
+    "recap": "",
+    "note": "The calorimeter: its parts, operation, ice-melting method, and an iron-cooling example.",
+    "anchor": "CHAP. III. _Analysis of Atmospheric Air, and its Division into two Elastic Fluids; the one"
+   },
+   {
+    "i": 25,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Mechanical division of bodies: trituration, levigation, pulverization, sifting, washing, filtration and decantation.",
+    "anchor": "CHAP. IV. _Nomenclature of the several Constituent Parts of Atmospheric Air._ Hitherto I have been"
+   },
+   {
+    "i": 26,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Chemical separation: solution of salts, lixiviation, evaporation, crystallization and simple distillation.",
+    "anchor": "CHAP. V. _Of the Decomposition of Oxygen Gas by Sulphur, Phosphorus, and Charcoal--and of the Formation of Acids in general._ In performing experiments, it is"
+   },
+   {
+    "i": 27,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Compound and pneumato-chemical distillation, metallic dissolution, fermentation apparatus, and decomposition of water.",
+    "anchor": "CHAP. VI. _Of the Nomenclature of Acids in general, and particularly of those drawn from Nitre and Sea-Salt._ It becomes"
+   },
+   {
+    "i": 28,
+    "label": "Chap VII",
+    "recap": "",
+    "note": "Composition and use of lutes for sealing vessels, including a proposed mercury-sealed apparatus.",
+    "anchor": "CHAP. VII. _Of the Decomposition of Oxygen Gas by means of Metals, and the Formation of Metallic Oxyds._ Oxygen has"
+   },
+   {
+    "i": 29,
+    "label": "Chap VIII",
+    "recap": "",
+    "note": "Combustion and oxydation of phosphorus, charcoal, oils, alcohol, ether, hydrogen and metals in oxygen.",
+    "anchor": "CHAP. VIII. _Of the Radical Principle of Water, and of its Decomposition by Charcoal and Iron._ Until very lately, water"
+   },
+   {
+    "i": 30,
+    "label": "Part I — Chap. Viii. And Need Not Be Here Repeated, Will Answer The",
+    "recap": "",
+    "note": "A stray fragment of running text referring to an earlier hydrogen apparatus; not a separate chapter.",
+    "anchor": "Part I. Chap. VIII. and need not be here repeated,"
+   },
+   {
+    "i": 31,
+    "label": "Chap IX",
+    "recap": "",
+    "note": "Deflagration of nitre, charcoal and sulphur mixtures, collecting the gases produced, and gunpowder's expansive force.",
+    "anchor": "CHAP. IX. _Of the quantities of Caloric disengaged from different species of Combustion._ We have"
+   },
+   {
+    "i": 32,
+    "label": "Chap X",
+    "recap": "",
+    "note": "Fusion and high temperatures: crucibles, furnace designs, cupellation, and oxygen-blown experiments on many substances.",
+    "anchor": "CHAP. X. _Of the Combination of Combustible Substances with each"
+   }
+  ]
+ }
+}

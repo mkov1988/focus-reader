@@ -1,0 +1,137 @@
+{
+ "id": "47935",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles fixed: one did not match its opening scene, one got the time gap wrong.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after dinner in the garden, not in the morning",
+   "index": 5,
+   "part_field": "label",
+   "old": "Morning at Nikolsköe",
+   "new": "In the Garden at Nikolsköe",
+   "anchor": "Dinner over, she conducted her guests into the garden, and,"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "text says six months have passed, not years",
+   "index": 10,
+   "part_field": "label",
+   "old": "Years Afterward",
+   "new": "Six Months Later",
+   "anchor": "Since that time six months have passed, and there has"
+  }
+ ],
+ "page": {
+  "hook": "A young graduate brings home a coldly rational friend whose nihilism unsettles two generations.",
+  "era": "1859 rural Russia",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "tragic"
+  ],
+  "pacing": "Unhurried and talky, with quiet, descriptive country scenes and ironic debates building to a few sharp emotional turns before a reflective close.",
+  "pace": 3,
+  "cast": [
+   "Arkady Nikolaevitch Kirsanov, a young university graduate returning to his father's estate",
+   "Evgenii Vasilevitch Bazarov, Arkady's blunt, nihilist friend and a student of medicine",
+   "Nikolai Petrovitch Kirsanov, Arkady's gentle, widowed landowner father",
+   "Paul Petrovitch Kirsanov, Nikolai's elegant, aristocratic older brother",
+   "Anna Sergievna Odintsov, a rich, composed young widow",
+   "Thenichka, a young woman living in Nikolai's household"
+  ],
+  "themes": [
+   "generations",
+   "nihilism",
+   "love",
+   "tradition",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Waiting on the Road",
+    "recap": "Nikolai Petrovitch waits anxiously at a posting-house for his son Arkady, newly graduated, to come home.",
+    "note": "",
+    "anchor": "\"Well, Peter? Cannot you see them yet?\" asked a _barin_[1]"
+   },
+   {
+    "i": 1,
+    "label": "Arrival at Marino",
+    "recap": "Arkady brings his friend Bazarov to the family's new estate, where the household is subdued and his uncle greets the guest coolly.",
+    "note": "",
+    "anchor": "There issued on to the verandah to greet the arrivals"
+   },
+   {
+    "i": 2,
+    "label": "Paul Petrovitch's Past",
+    "recap": "Arkady tells Bazarov about his uncle's youth and a mysterious attachment that shaped the elegant man he has become.",
+    "note": "",
+    "anchor": "\"Like his brother, Paul Petrovitch Kirsanov received his early education"
+   },
+   {
+    "i": 3,
+    "label": "The Governor's Ball",
+    "recap": "In town, the two friends meet the composed, wealthy widow Madame Odintsov, and both are drawn to her.",
+    "note": "",
+    "anchor": "Looking up, Arkady beheld, halted in the doorway, a tall"
+   },
+   {
+    "i": 4,
+    "label": "In the Boudoir",
+    "recap": "Bazarov, whose cold principles are unsettled by his feelings, has a charged private conversation with Madame Odintsov.",
+    "note": "",
+    "anchor": "When Madame Odintsov entered the breakfast-room next morning, Bazarov had"
+   },
+   {
+    "i": 5,
+    "label": "Morning at Nikolsköe",
+    "recap": "After the tense evening, Bazarov and Arkady must decide whether to stay on at the estate or leave.",
+    "note": "",
+    "anchor": "Dinner over, she conducted her guests into the garden, and,"
+   },
+   {
+    "i": 6,
+    "label": "On the Road",
+    "recap": "Bazarov, uneasy and sharp-tongued, lectures Arkady on women and mocks the peasants as they travel toward his family home.",
+    "note": "",
+    "anchor": "\"Aye, aye,\" commented Bazarov. \"Take warning from me, my young"
+   },
+   {
+    "i": 7,
+    "label": "The Bazarov Home",
+    "recap": "The friends reach Bazarov's parents, who greet their son with tearful, awkward devotion while Arkady feels like an outsider.",
+    "note": "",
+    "anchor": "Bazarov leant forward from the _tarantass_, and Arkady, peering over"
+   },
+   {
+    "i": 8,
+    "label": "A Call on Bazarov",
+    "recap": "Long-simmering hostility between Paul Petrovitch and Bazarov reaches a point where Paul comes to see him with a serious purpose.",
+    "note": "",
+    "anchor": "Two hours later he knocked at Bazarov's door. \"I feel"
+   },
+   {
+    "i": 9,
+    "label": "A Doctor's Errand",
+    "recap": "Bazarov helps with a typhus case in the countryside, and his anxious father fusses over an injury.",
+    "note": "",
+    "anchor": "\"There--on that finger. To-day I went to the village whence"
+   },
+   {
+    "i": 10,
+    "label": "Years Afterward",
+    "recap": "Time passes, and the narrator looks in on each of the characters and the lives they have settled into.",
+    "note": "",
+    "anchor": "Since that time six months have passed, and there has"
+   }
+  ]
+ }
+}

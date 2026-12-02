@@ -1,0 +1,112 @@
+{
+ "id": "5614",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty and one part note described the layout of the text rather than the book; otherwise ok.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early twentieth century (1915)"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the page layout instead of the book",
+   "index": 1,
+   "part_field": "note",
+   "old": "Part II heading; the annotated master games are listed in the contents rather than given here.",
+   "new": "Lists the annotated master tournament games that make up Part II.",
+   "anchor": "PART II ILLUSTRATIVE GAMES FROM MASTER TOURNAMENTS 1. Tartakower-Burn (Carlsbad,"
+  }
+ ],
+ "page": {
+  "hook": "A master lays out the principles of chess as clearly as a battle plan.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Instructional and analytical, with many diagrams and move sequences; quick through the rules, slower and denser through variations and annotated games.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "strategy",
+   "chess",
+   "development",
+   "planning",
+   "attack"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I",
+    "recap": "",
+    "note": "Opens Part I with an introduction to rules, notation, beginners' tips, and the strategic principles that follow.",
+    "anchor": "PART I I. INTRODUCTORY I. Rules of the Game II."
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "Part II heading; the annotated master games are listed in the contents rather than given here.",
+    "anchor": "PART II ILLUSTRATIVE GAMES FROM MASTER TOURNAMENTS 1. Tartakower-Burn (Carlsbad,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers the board, piece movement, castling, check, and the algebraic and descriptive notation systems.",
+    "anchor": "CHAPTER I INTRODUCTORY I. RULES OF THE GAME A GAME"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Hints for beginners: elementary combinations, counting attackers and defenders, and complications from pins and overloads.",
+    "anchor": "CHAPTER II HINTS FOR BEGINNERS--ELEMENTARY COMBINATIONS THE mental development of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Strategy versus war, balancing attack and defence, and mobility as the key to a piece's value.",
+    "anchor": "CHAPTER III GENERAL PRINCIPLES OF CHESS STRATEGY In bringing the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Development, lost moves, pawn play, centre control, and King's and Queen's pawn lines with gambits.",
+    "anchor": "CHAPTER IV THE OPENING The only pieces available on the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Mating with major and minor pieces, king and pawn endings, opposition, and master examples.",
+    "anchor": "CHAPTER V THE END-GAME JUST as it is difficult to"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "General remarks on pawn structure, exchanges, and transforming the pawn skeleton, plus principles for choosing an attack.",
+    "anchor": "CHAPTER VI THE MIDDLE GAME GENERAL REMARKS HAVING now a"
+   },
+   {
+    "i": 8,
+    "label": "Part II",
+    "recap": "",
+    "note": "Introduces annotated master games from many openings, with commentary on the principles behind each line.",
+    "anchor": "PART II ILLUSTRATIVE GAMES FROM MASTER TOURNAMENTS 1. Tartakower-Burn (Carlsbad,"
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "29614",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two cast lines gave away the dice pairings; three recaps did not fit their text or named the wrong person.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "gives away who the dice pair her with",
+   "index": 4,
+   "old": "Lady May, a Persian cat who becomes Underhill's Partner, graceful and affectionate",
+   "new": "Lady May, a graceful, affectionate Persian cat and Underhill's favorite Partner"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "gives away who the dice pair him with",
+   "index": 5,
+   "old": "Captain Wow, a leering Persian tomcat who is West's Partner",
+   "new": "Captain Wow, a leering tomcat who serves as a Partner"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "he is already in the Fighting Room, not storming off his job",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Underhill, stung by a dismissive remark, storms off his job and heads for the Fighting Room still angry.",
+   "new": "Underhill, stung by a dismissive remark, settles angrily into his pin-set chair in the Fighting Room as duty begins.",
+   "anchor": "Pinlighting is a hell of a way to earn a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text says light bombs worked and cut the losses",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Humanity's first answers to the Dragons, telepaths and light bombs, fail as ships keep vanishing, leaving the defense in doubt.",
+   "new": "Telepaths with pin-sets fling light bombs that break up the Dragons, but human minds may be too slow to win every fight.",
+   "anchor": "Planoforming ships always carried telepaths. Telepaths had their sensitiveness enlarged"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Underhill senses the danger, not West",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The ship skips again and again through empty space until West spots a huge Dragon approaching, and the team must act before it arrives.",
+   "new": "The ship skips into open, empty space, and Underhill reaches out for danger, ready to fling the Lady May at it.",
+   "anchor": "And so they had. The ship had moved to a"
+  }
+ ],
+ "page": {
+  "hook": "Telepaths and their cat partners fight unseen horrors lurking beneath the space between the stars.",
+  "era": "Deep space, far future",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "eerie"
+  ],
+  "pacing": "The opening and the closing hospital scenes linger in Underhill's moods and memories, while the battle in the middle moves in quick, clipped beats.",
+  "pace": 3,
+  "cast": [
+   "Underhill, a telepathic pinlighter who is proud, cheerful and quick to take offense",
+   "Woodley, an older pinlighter near retirement, gruff and seldom showing feeling",
+   "Father Moontree, a red-faced pinlighter who came late to the work from farm life",
+   "West, a small, childlike pinlighter who giggles",
+   "Lady May, a Persian cat who becomes Underhill's Partner, graceful and affectionate",
+   "Captain Wow, a leering Persian tomcat who is West's Partner"
+  ],
+  "themes": [
+   "partnership",
+   "duty",
+   "pride",
+   "fear",
+   "sacrifice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Sour Mood Before Duty",
+    "recap": "Underhill, stung by a dismissive remark, storms off his job and heads for the Fighting Room still angry.",
+    "note": "",
+    "anchor": "Pinlighting is a hell of a way to earn a"
+   },
+   {
+    "i": 1,
+    "label": "How the Dragons Came",
+    "recap": "Humanity's first answers to the Dragons, telepaths and light bombs, fail as ships keep vanishing, leaving the defense in doubt.",
+    "note": "",
+    "anchor": "Planoforming ships always carried telepaths. Telepaths had their sensitiveness enlarged"
+   },
+   {
+    "i": 2,
+    "label": "The Stone Dice",
+    "recap": "The last pinlighters enter the Fighting Room, where a cup of stone dice decides who will be paired with which Partner.",
+    "note": "",
+    "anchor": "Father Moontree and the little girl named West entered the"
+   },
+   {
+    "i": 3,
+    "label": "Farewell and Sealing",
+    "recap": "Underhill says goodbye to his Partner in private, then seals her into a projectile as the team prepares for battle.",
+    "note": "",
+    "anchor": "Underhill spun the combination lock on the Lady May's cage."
+   },
+   {
+    "i": 4,
+    "label": "Skipping Through Emptiness",
+    "recap": "The ship skips again and again through empty space until West spots a huge Dragon approaching, and the team must act before it arrives.",
+    "note": "",
+    "anchor": "And so they had. The ship had moved to a"
+   },
+   {
+    "i": 5,
+    "label": "The Strike",
+    "recap": "The Dragon's attack hits Underhill's mind, and the fight turns on what he and Lady May can do in a few seconds.",
+    "note": "",
+    "anchor": "His consciousness absorbed the tearing wound inflicted by the alien"
+   },
+   {
+    "i": 6,
+    "label": "Afterward",
+    "recap": "In a hospital, Underhill struggles to understand what happened to him and worries about his Partner.",
+    "note": "",
+    "anchor": "They put him in the hospital at Caledonia. The doctor"
+   }
+  ]
+ }
+}

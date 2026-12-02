@@ -1,0 +1,63 @@
+{
+ "id": "7001",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The note for part 1 described material that is not in that part; the rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part is only the second volume's title page and contents; Cambodia was covered earlier",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens the second volume, with contents, illustrations and a list of the work's sections; covers Dutch raids, trade and the Cambodia ventures.",
+   "new": "Title page, contents and list of illustrations for the second volume.",
+   "anchor": "Volume II HISTORY OF THE PHILIPPINE ISLANDS From their discovery"
+  }
+ ],
+ "page": {
+  "hook": "An early eyewitness history of the Spanish Philippines, its conquests, trade, and clashes across the Pacific world.",
+  "era": "colonial Philippines",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A dry, dense chronicle of governors, expeditions, letters and reports, with sudden bursts of battle, closing on scholarly annotations that switch subject every few lines.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "conquest",
+   "trade",
+   "empire",
+   "piracy",
+   "colonialism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Front matter, Morga's dedication and preface, and the first part of his history, from early voyages and Legazpi to the 1590s.",
+    "anchor": "VOLUME I Of this work five hundred copies are issued"
+   },
+   {
+    "i": 1,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Opens the second volume, with contents, illustrations and a list of the work's sections; covers Dutch raids, trade and the Cambodia ventures.",
+    "anchor": "Volume II HISTORY OF THE PHILIPPINE ISLANDS From their discovery"
+   },
+   {
+    "i": 2,
+    "label": "Preface",
+    "recap": "",
+    "note": "Editors' preface summarizing Morga's later chapters on Mexico, Manila, the Dutch threat and the islands' peoples.",
+    "anchor": "PREFACE In the present volume is concluded the notable work"
+   }
+  ]
+ }
+}

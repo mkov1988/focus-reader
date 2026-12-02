@@ -1,0 +1,143 @@
+{
+ "id": "657",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Opening note mentioned the edition; the last two parts' title and notes did not match where they begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the preparer and the edition",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The preparer explains that nine versions of the Chronicle survive and that this edition blends readings from several of them.",
+   "new": "Describes the nine surviving versions of the Chronicle and how this translation draws on readings from several of them.",
+   "anchor": "At present there are nine known versions or fragments of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers only 1066, but the part runs to 1125",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Harold defeats his brother Tosty and the Norwegian king, then faces William's invasion at Hastings.",
+   "new": "Covers 1066 to 1125: Harold's battles against Tosty, the Norwegian king and William, then Norman rule under William, Rufus and Henry I.",
+   "anchor": "A.D. 1066. This year came King Harold from York to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins in 1126, long after Rufus's reign",
+   "index": 9,
+   "part_field": "label",
+   "old": "Rufus and Henry's Reigns",
+   "new": "Henry's Last Years and Stephen",
+   "anchor": "A.D. 1126. All this year was the King Henry in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Rufus and Henry's dispute with Robert come before 1126",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The chronicle covers royal succession disputes, harsh taxation, and Henry's stormy relationship with his brother Robert, and ends with Stephen's reign and Henry II's accession.",
+   "new": "Covers Henry I's last years, the troubled reign of Stephen, and ends with Henry II's accession.",
+   "anchor": "A.D. 1126. All this year was the King Henry in"
+  }
+ ],
+ "page": {
+  "hook": "Centuries of English history recorded year by year, from invasions to kings and battles.",
+  "era": "early medieval England",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A plain year-by-year annal with brief entries, occasional verse and long lists of kings, it moves slowly at first and picks up in the dense, eventful later centuries.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "invasion",
+   "war",
+   "faith",
+   "succession"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Surviving Manuscripts Explained",
+    "recap": "The preparer explains that nine versions of the Chronicle survive and that this edition blends readings from several of them.",
+    "note": "",
+    "anchor": "At present there are nine known versions or fragments of"
+   },
+   {
+    "i": 1,
+    "label": "Ingram's Case for the Chronicle",
+    "recap": "Ingram's 1823 introduction argues the Chronicle deserves more attention than it has received. He compares it with earlier English historians and discusses its authorship and dating.",
+    "note": "",
+    "anchor": "England may boast of two substantial monuments of its early"
+   },
+   {
+    "i": 2,
+    "label": "Early Britain and Roman Campaigns",
+    "recap": "The annals begin with the island's peoples, including the Picts and Scots, and with Caesar's landings, where the Britons resist at the Thames.",
+    "note": "",
+    "anchor": "The island Britain (1) is 800 miles long, and 200"
+   },
+   {
+    "i": 3,
+    "label": "Alfred's Hard Winter Campaign",
+    "recap": "The Danes overrun Wessex at Chippenham, Alfred hides in the marshes, and he later regroups and campaigns against them.",
+    "note": "",
+    "anchor": "A.D. 878. This year about mid-winter, after twelfth-night, the Danish"
+   },
+   {
+    "i": 4,
+    "label": "Raids on the Southern Shires",
+    "recap": "In 1011 Danish armies overrun the southern shires. Canterbury falls through treachery and the archbishop is taken captive.",
+    "note": "",
+    "anchor": "A.D. 1011. This year sent the king and his council"
+   },
+   {
+    "i": 5,
+    "label": "Danish Conquest Begins",
+    "recap": "In 1013 Sweyne's fleet sweeps England, forcing submission and tribute, while King Ethelred flees to Normandy.",
+    "note": "",
+    "anchor": "A.D. 1013. The year after that Archbishop Elfeah was martyred,"
+   },
+   {
+    "i": 6,
+    "label": "Treachery Among the Thanes",
+    "recap": "Alderman Edric betrays leading thanes at Oxford, and rival factions jockey for power as Knute advances.",
+    "note": "",
+    "anchor": "A.D. 1015. This year was the great council at Oxford;"
+   },
+   {
+    "i": 7,
+    "label": "Godwin's Fall and Return",
+    "recap": "Earl Godwin is outlawed after a clash with the king over Eustace, then returns in force to win back his earldom.",
+    "note": "",
+    "anchor": "A.D. 1049. (62) This year the emperor gathered an innumerable"
+   },
+   {
+    "i": 8,
+    "label": "Battle for the Crown",
+    "recap": "Harold defeats his brother Tosty and the Norwegian king, then faces William's invasion at Hastings.",
+    "note": "",
+    "anchor": "A.D. 1066. This year came King Harold from York to"
+   },
+   {
+    "i": 9,
+    "label": "Rufus and Henry's Reigns",
+    "recap": "The chronicle covers royal succession disputes, harsh taxation, and Henry's stormy relationship with his brother Robert, and ends with Stephen's reign and Henry II's accession.",
+    "note": "",
+    "anchor": "A.D. 1126. All this year was the King Henry in"
+   }
+  ]
+ }
+}

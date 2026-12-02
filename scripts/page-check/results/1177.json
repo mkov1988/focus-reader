@@ -1,0 +1,77 @@
+{
+ "id": "1177",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part title was a cut-off sentence fragment; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of the opening sentence",
+   "index": 1,
+   "part_field": "label",
+   "old": "Conclusion — It Is With The Workings Of The Soul As With Those Of The",
+   "new": "Book I, continued",
+   "anchor": "conclusion. It is with the workings of the soul as"
+  }
+ ],
+ "page": {
+  "hook": "A devoted pupil defends Socrates, recalling his teacher's words and daily wisdom.",
+  "era": "ancient Athens",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Long, talky question-and-answer dialogues move at an unhurried, plain pace, broken up by anecdotes, quoted poetry and the occasional longer speech.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "virtue",
+   "piety",
+   "friendship",
+   "leadership",
+   "self-control"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Xenophon defends Socrates against the charges of impiety and corrupting the young, citing his piety, self-discipline and loyalty to the city.",
+    "anchor": "BOOK I I I have often wondered by what arguments"
+   },
+   {
+    "i": 1,
+    "label": "Conclusion — It Is With The Workings Of The Soul As With Those Of The",
+    "recap": "",
+    "note": "Argues that virtue needs constant practice to last, using Critias and Alcibiades as men who fell away after leaving Socrates.",
+    "anchor": "conclusion. It is with the workings of the soul as"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "Socrates on self-control, Prodicus' tale of Heracles, gratitude to parents, brotherhood, friendship and useful work.",
+    "anchor": "BOOK II I Now, if the effect of such discourses"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Socrates advises would-be officers, questions Pericles and Glaucon on leadership, and discusses painting and the representation of beauty.",
+    "anchor": "BOOK III I Aspirants to honour and distinction (1) derived"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Socrates' helpfulness, his questioning of Euthydemus, teaching on the gods, law, self-command and dialectic, and his death.",
+    "anchor": "BOOK IV I Such was Socrates; so helpful under all"
+   }
+  ]
+ }
+}

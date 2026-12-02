@@ -1,0 +1,182 @@
+{
+ "id": "3435",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Kalandars' secret royal birth in cast; Magnet Mountain recap gave away its outcome; last two parts' titles and recaps spoiled the empty feast and the Hunchback's revival.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "their royal birth is revealed only in their own tales",
+   "index": 4,
+   "old": "The Three Kalandars, one-eyed princes who each recount how they lost their sight",
+   "new": "The Three Kalandars, shaven, one-eyed wandering mendicants who arrive at the women's house"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the wreck comes out",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A king's fleet is wrecked on a strange mountain, and he alone survives to find a hidden dwelling.",
+   "new": "King Ajib's fleet loses its way at sea and drifts toward a mountain of loadstone that draws ships to their ruin.",
+   "anchor": "Know, O my lady, that I also am a King"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the trick of the feast",
+   "index": 10,
+   "part_field": "label",
+   "old": "The Feast of Nothing",
+   "new": "The Sixth Brother Begs",
+   "anchor": "My sixth brother, O Commander of the Faithful, Shakashik,[FN#683] or"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at the feast's twist",
+   "index": 10,
+   "part_field": "recap",
+   "old": "A ruined man begs at a grand mansion and is pulled into a lavish feast where the host's generosity is not what it seems.",
+   "new": "A ruined man begs at a grand mansion, and its wealthy master invites him in to dine.",
+   "anchor": "My sixth brother, O Commander of the Faithful, Shakashik,[FN#683] or"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals how the Hunchback's case ends",
+   "index": 11,
+   "part_field": "label",
+   "old": "The Bone Drawn Out",
+   "new": "The Barber Before the King",
+   "anchor": "Then said the King, \"Explain to the Barber the case"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints the Hunchback can be saved",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Before the King and his court, the barber examines the dead Hunchback and claims he can still be helped.",
+   "new": "Before the King and his court, the Barber hears of the dead Hunchback and the tales told over him, and asks to see the body.",
+   "anchor": "Then said the King, \"Explain to the Barber the case"
+  }
+ ],
+ "page": {
+  "hook": "A betrayed king weds a new bride each night until one clever storyteller spins tales to survive.",
+  "era": "ancient Persia and India",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "whimsical"
+  ],
+  "pacing": "Ornate, poetry-laced tales nest inside one another, moving slowly through long retellings but punctuated by quick turns of violence, wonder and comic reversal.",
+  "pace": 3,
+  "cast": [
+   "Shahrazad, the Wazir's clever daughter who offers herself to the king and tells tales through the night",
+   "King Shahryar, a ruler of India and China embittered by his wife's betrayal",
+   "Shah Zaman, Shahryar's brother, who has suffered the same betrayal",
+   "Caliph Harun al-Rashid, ruler of Baghdad who listens to strangers' tales in disguise",
+   "The Three Kalandars, one-eyed princes who each recount how they lost their sight",
+   "The Barber, an aged, talkative man who tells of his six brothers"
+  ],
+  "themes": [
+   "storytelling",
+   "betrayal",
+   "fate",
+   "fidelity",
+   "fortune"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A King's Broken Trust",
+    "recap": "King Shahryar discovers his wife's betrayal, and his brother Shah Zaman has suffered the same, leaving both men in despair and bitterness toward women.",
+    "note": "",
+    "anchor": "And afterwards. Verily the works and words of those gone"
+   },
+   {
+    "i": 1,
+    "label": "The Fisherman's Net",
+    "recap": "A poor fisherman draws a sealed jar from the sea, and the enormous spirit inside it threatens his life.",
+    "note": "",
+    "anchor": "It hath reached me, O auspicious King, that there was"
+   },
+   {
+    "i": 2,
+    "label": "A Porter in Baghdad",
+    "recap": "A porter is hired to carry goods for three mysterious women, and his errand draws him into their house and its strange rules.",
+    "note": "",
+    "anchor": "Once upon a time there was a Porter in Baghdad,"
+   },
+   {
+    "i": 3,
+    "label": "Three One-Eyed Strangers",
+    "recap": "The lady of the house demands to know who three one-eyed Kalandars are, and the guests must answer or face punishment.",
+    "note": "",
+    "anchor": "She said, It hath reached me, O auspicious King, that the lady, after laughing"
+   },
+   {
+    "i": 4,
+    "label": "The Magnet Mountain",
+    "recap": "A king's fleet is wrecked on a strange mountain, and he alone survives to find a hidden dwelling.",
+    "note": "",
+    "anchor": "Know, O my lady, that I also am a King"
+   },
+   {
+    "i": 5,
+    "label": "The Three Apples",
+    "recap": "The Caliph must find who killed a woman found in a chest, and the search turns on a single apple.",
+    "note": "",
+    "anchor": "They relate, O King of the age and lord of"
+   },
+   {
+    "i": 6,
+    "label": "Dawn at the Gate",
+    "recap": "A bridegroom wakes outside a city he has never seen, insists he was elsewhere the night before, and is taken for a madman.",
+    "note": "",
+    "anchor": "This much concerning Badr al-Hasan and Sitt al-Husn his cousin;"
+   },
+   {
+    "i": 7,
+    "label": "A Boy Seeks His Father",
+    "recap": "A young boy and his eunuch search out the cook who has taken in a stranger, and an old wrong is felt.",
+    "note": "",
+    "anchor": "Then the Wazir sent for Ajib and his grandmother stood"
+   },
+   {
+    "i": 8,
+    "label": "The Hunchback's Tale",
+    "recap": "A hunchback dies at a tailor's house, and his body passes from home to home until the court hears every claim.",
+    "note": "",
+    "anchor": "It hath reached me, O auspicious King, that there dwelt"
+   },
+   {
+    "i": 9,
+    "label": "The Barber's Brothers",
+    "recap": "The barber tells the Caliph of his six talkative brothers, each ruined by a foolish adventure, and of his own silence.",
+    "note": "",
+    "anchor": "I was living in Baghdad during the times of Al-Mustansir"
+   },
+   {
+    "i": 10,
+    "label": "The Feast of Nothing",
+    "recap": "A ruined man begs at a grand mansion and is pulled into a lavish feast where the host's generosity is not what it seems.",
+    "note": "",
+    "anchor": "My sixth brother, O Commander of the Faithful, Shakashik,[FN#683] or"
+   },
+   {
+    "i": 11,
+    "label": "The Bone Drawn Out",
+    "recap": "Before the King and his court, the barber examines the dead Hunchback and claims he can still be helped.",
+    "note": "",
+    "anchor": "Then said the King, \"Explain to the Barber the case"
+   }
+  ]
+ }
+}

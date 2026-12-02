@@ -1,0 +1,130 @@
+{
+ "id": "16464",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 6's title and recap described the later Ferdiad episode instead of the text that begins there; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Cur's fall reported, not a Ferdiad summons",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Summons from Medb",
+   "new": "Another Champion Needed",
+   "anchor": "[10]Fergus greeted each one there and this is what he"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Ferdiad's summons comes much later; this part opens with Fergus reporting Cur's fall",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Medb calls Ferdiad, Cuchulain's foster-brother, into the camp with gifts and drink to press him toward single combat.",
+   "new": "Fergus reports that Cur son of Da Loth has fallen, and Medb's camp must choose another warrior to send against Cuchulain at the ford.",
+   "anchor": "[10]Fergus greeted each one there and this is what he"
+  }
+ ],
+ "page": {
+  "hook": "A queen's pillow-talk sparks a great cattle-raid, and one boy-hero stands against an army.",
+  "era": "ancient Ireland",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Ornate speeches, genealogies and repeated formulae alternate with brisk episodes of single combat and magic, so the pace shifts from talky to sharp and builds toward the great battle.",
+  "pace": 3,
+  "cast": [
+   "Medb, queen of Connacht, wife of Ailill and driver of the cattle-raid",
+   "Cuchulain, a young Ulster hero, son of Sualtaim and Dechtire",
+   "Ailill, king of Connacht and Medb's husband",
+   "Fergus macRoig, exiled former king of Ulster who guides Medb's host",
+   "Dare macFiachna, owner of the Brown Bull of Cualnge",
+   "Conchobar, king of Ulster and Cuchulain's uncle"
+  ],
+  "themes": [
+   "war",
+   "honor",
+   "pride",
+   "fate",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Quarrel in Bed",
+    "recap": "Ailill and Medb, king and queen of Connacht, quarrel over whose wealth is greater, and the comparison of their herds sets a war in motion.",
+    "note": "",
+    "anchor": "[W.1.] [LL.fo.53.] Once of a time, that Ailill and Medb"
+   },
+   {
+    "i": 1,
+    "label": "The Boy Sets Out",
+    "recap": "A small boy leaves home to reach Conchobar's royal court at Emain Macha and joins the youths' games there.",
+    "note": "",
+    "anchor": "\"And the lad was told the tales of the boys"
+   },
+   {
+    "i": 2,
+    "label": "A Meeting in the Wood",
+    "recap": "Cuchulain, newly armed, meets Orlam's charioteer while both are cutting poles in the wood.",
+    "note": "",
+    "anchor": "[W.1393.] The four grand provinces of Erin set forth on"
+   },
+   {
+    "i": 3,
+    "label": "A Pact at the Ford",
+    "recap": "Medb makes Fergus guarantee a one-man-a-day combat pact with Cuchulain, though Fergus fears she will not keep it.",
+    "note": "",
+    "anchor": "\"By our conscience,\" said Ailill, \"this is a grievous proposal.\""
+   },
+   {
+    "i": 4,
+    "label": "A Challenger at the Ford",
+    "recap": "Etarcumul, a proud young warrior, comes to face Cuchulain at the ford, and the terms of the pact are tested.",
+    "note": "",
+    "anchor": "Then, too, came Etarcumul. \"What seekest thou, gilla?\" demanded Cuchulain."
+   },
+   {
+    "i": 5,
+    "label": "Champions Keep Coming",
+    "recap": "Medb's camp keeps sending warriors against Cuchulain at the ford, and the killing wears on both sides.",
+    "note": "",
+    "anchor": "[1]\"Let us ask for a sword-truce from Cuchulain,\" says Ailill."
+   },
+   {
+    "i": 6,
+    "label": "A Summons from Medb",
+    "recap": "Medb calls Ferdiad, Cuchulain's foster-brother, into the camp with gifts and drink to press him toward single combat.",
+    "note": "",
+    "anchor": "[10]Fergus greeted each one there and this is what he"
+   },
+   {
+    "i": 7,
+    "label": "A Chariot Rushes In",
+    "recap": "A lone chariot rushes toward the Connacht camp as the wounded Cethern, son of Fintan, comes seeking a cure.",
+    "note": "",
+    "anchor": "[2]While now Cuchulain went to bathe in the waters, the"
+   },
+   {
+    "i": 8,
+    "label": "Sualtaim's Alarm",
+    "recap": "Sualtaim hears that his son is overmatched and carries the warning to the court at Emain Macha.",
+    "note": "",
+    "anchor": "[5]It is then that Sualtaim said[5]: \"Whate'er it be, [6]this"
+   },
+   {
+    "i": 9,
+    "label": "The War-Goddess Stirs",
+    "recap": "The Morrigan sows strife between the two camps, and the Ulster army must decide whether to rise against the Connacht host.",
+    "note": "",
+    "anchor": "[W.5727.] It was on that night that the Morrigan,[a] daughter"
+   }
+  ]
+ }
+}

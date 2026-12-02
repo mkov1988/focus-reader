@@ -1,0 +1,132 @@
+{
+ "id": "39784",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a spoiled ending in the Cock Robin wedding recap, a wrong ending in the fox recap, and an edition mention in the last part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away how the wedding poem ends",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Robin proposes to Jenny Wren, the birds gather for a wedding feast, and a Cuckoo's quarrel turns deadly.",
+   "new": "Robin proposes to Jenny Wren, and the birds gather for a merry wedding feast until a rude Cuckoo arrives.",
+   "anchor": "THE MARRIAGE OF COCK ROBIN AND JENNY WREN. IT was"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "in the song the fox escapes home with the goose",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A fox sneaks into town to raid the farmer's geese, and the farmer shoots him in return.",
+   "new": "A fox sneaks into town on a moonlit night to raid the farmer's geese, and the farmer's household gives chase.",
+   "anchor": "A FOX jumped up on a moonlight night, The stars"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions transcriber's notes",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Late rhymes on proverbs and nursery sayings, followed by the transcriber's notes at the end of the book.",
+   "new": "Late rhymes on proverbs, nursery sayings and jingles that close the collection.",
+   "anchor": "A MAN of words and not of deeds Is like"
+  }
+ ],
+ "page": {
+  "hook": "A treasury of the beloved nursery rhymes, jingles, and tales children clamor to hear.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "Brief rhymes alternate with longer narrative poems, mostly brisk and lightly comic, so the collection is easy to dip into at any point.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "childhood",
+   "play",
+   "animals",
+   "humor",
+   "tradition"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Old Mother Goose",
+    "recap": "A verse tale introduces Mother Goose, her foolish son Jack, and the goose that lays a golden egg.",
+    "note": "",
+    "anchor": "OLD Mother Goose, when She wanted to wander, Would ride"
+   },
+   {
+    "i": 1,
+    "label": "Boys and Girls Rhymes",
+    "recap": "Short nursery rhymes call children out to play and run through the alphabet and other jingles.",
+    "note": "",
+    "anchor": "BOYS and girls, come out to play, The moon does"
+   },
+   {
+    "i": 2,
+    "label": "The Walrus and the Carpenter",
+    "recap": "Carroll's poem in which a Walrus and a Carpenter lure a line of oysters along a beach.",
+    "note": "",
+    "anchor": "THE sun was shining on the sea, Shining with all"
+   },
+   {
+    "i": 3,
+    "label": "Old Mother Hubbard and Her Dog",
+    "recap": "Mother Hubbard finds her cupboard bare, and on each errand she returns to find her dog doing something unexpected.",
+    "note": "",
+    "anchor": "OLD Mother Hubbard Went to the cupboard, To get her"
+   },
+   {
+    "i": 4,
+    "label": "Cock Robin and Jenny Wren",
+    "recap": "Robin proposes to Jenny Wren, the birds gather for a wedding feast, and a Cuckoo's quarrel turns deadly.",
+    "note": "",
+    "anchor": "THE MARRIAGE OF COCK ROBIN AND JENNY WREN. IT was"
+   },
+   {
+    "i": 5,
+    "label": "Death of Cock Robin",
+    "recap": "A mock inquest lists which bird killed Cock Robin and which creatures will bury him.",
+    "note": "",
+    "anchor": "THE DEATH AND BURIAL OF POOR COCK ROBIN. WHO killed"
+   },
+   {
+    "i": 6,
+    "label": "Ship and Piper Rhymes",
+    "recap": "Short rhymes describe a ship laden with mice and ducks, Tom the Piper's Son, and an old woman's misadventure.",
+    "note": "",
+    "anchor": "I SAW a ship a-sailing, A-sailing on the sea; And,"
+   },
+   {
+    "i": 7,
+    "label": "The Fox and the Farmer",
+    "recap": "A fox sneaks into town to raid the farmer's geese, and the farmer shoots him in return.",
+    "note": "",
+    "anchor": "A FOX jumped up on a moonlight night, The stars"
+   },
+   {
+    "i": 8,
+    "label": "Good Dobbin and John Gilpin",
+    "recap": "A faithful horse brings papa home, followed by John Gilpin's runaway ride to Edmonton, losing his hat and wig.",
+    "note": "",
+    "anchor": "OH! thank you, good Dobbin, you've been a long track,"
+   },
+   {
+    "i": 9,
+    "label": "Closing Rhymes and Notes",
+    "recap": "Late rhymes on proverbs and nursery sayings, followed by the transcriber's notes at the end of the book.",
+    "note": "",
+    "anchor": "A MAN of words and not of deeds Is like"
+   }
+  ]
+ }
+}

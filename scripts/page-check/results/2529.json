@@ -1,0 +1,117 @@
+{
+ "id": "2529",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty; three part titles were footnote fragments, and two parts had no notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early twentieth century (1921)"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a footnote fragment, not a chapter name",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part II — (September, 1918), P. 90. Cf. Also Wohlgemuth, Loc",
+   "new": "Desire and Feeling",
+   "anchor": "part ii (September, 1918), p. 90. Cf. also Wohlgemuth, loc."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for a non-story part",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Looks at pleasure, discomfort and feeling in a behaviourist account of desire.",
+   "anchor": "part ii (September, 1918), p. 90. Cf. also Wohlgemuth, loc."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a citation fragment, not a chapter name",
+   "index": 2,
+   "part_field": "label",
+   "old": "Introduction — By H. Wildon Carr, Williams & Norgate, 1918",
+   "new": "Influence of Past History on Present Occurrences",
+   "anchor": "Introduction. By H. Wildon Carr, Williams & Norgate, 1918. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for a non-story part",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Examines mnemic causation and whether memory depends wholly on the brain.",
+   "anchor": "Introduction. By H. Wildon Carr, Williams & Norgate, 1918. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cross-reference fragment",
+   "index": 3,
+   "part_field": "label",
+   "old": "Section I",
+   "new": "Sensations and Images",
+   "anchor": "Section I). It is this fact, that images resemble antecedent"
+  }
+ ],
+ "page": {
+  "hook": "Bertrand Russell dismantles the notion of consciousness, arguing that mind and matter are woven from the same neutral stuff.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative lectures move steadily from consciousness through desire, perception, memory, words and belief, relieved by examples from animals and everyday life.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "mind",
+   "matter",
+   "consciousness",
+   "behaviour",
+   "knowledge"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Author's preface: aims to reconcile behaviourist psychology with modern physics; notes the book's origin in lectures.",
+    "anchor": "PREFACE This book has grown out of an attempt to"
+   },
+   {
+    "i": 1,
+    "label": "Part II — (September, 1918), P. 90. Cf. Also Wohlgemuth, Loc",
+    "recap": "",
+    "note": "",
+    "anchor": "part ii (September, 1918), p. 90. Cf. also Wohlgemuth, loc."
+   },
+   {
+    "i": 2,
+    "label": "Introduction — By H. Wildon Carr, Williams & Norgate, 1918",
+    "recap": "",
+    "note": "",
+    "anchor": "Introduction. By H. Wildon Carr, Williams & Norgate, 1918. The"
+   },
+   {
+    "i": 3,
+    "label": "Section I",
+    "recap": "",
+    "note": "Distinguishes images from sensations by their causes and effects, and rejects Watson's denial that images occur.",
+    "anchor": "Section I). It is this fact, that images resemble antecedent"
+   }
+  ]
+ }
+}

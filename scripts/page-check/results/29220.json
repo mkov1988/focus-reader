@@ -1,0 +1,103 @@
+{
+ "id": "29220",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place rather than a time, and voice ignored the many first-person pieces; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a setting, not an era",
+   "old": "an English country house",
+   "new": "Early 1920s England"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "pieces mix first-person and third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "A ghostly couple drift through a sleeping house seeking buried treasure, in shimmering experimental sketches of consciousness.",
+  "era": "an English country house",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Ornate, playful and varied: eerie and musical at the start, briefly impressionistic in the middle, and looping in thought at the close, with no plot driving it.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Consciousness",
+   "Perception",
+   "Memory",
+   "Women",
+   "Time"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Haunted House",
+    "recap": "A ghostly couple wander a silent house at night searching for buried treasure, while the narrator drifts between waking and dreaming.",
+    "note": "",
+    "anchor": "Whatever hour you woke there was a door shutting. From"
+   },
+   {
+    "i": 1,
+    "label": "A Society",
+    "recap": "Six women, shaken by a friend's despair over books, vow to examine men's achievements before bearing any children, and report on what they find.",
+    "note": "",
+    "anchor": "This is how it all came about. Six or seven"
+   },
+   {
+    "i": 2,
+    "label": "Monday or Tuesday",
+    "recap": "A heron glides above London while the narrator muses on truth, moving between street noise and firelit rooms.",
+    "note": "",
+    "anchor": "Lazy and indifferent, shaking space easily from his wings, knowing"
+   },
+   {
+    "i": 3,
+    "label": "An Unwritten Novel",
+    "recap": "On a train, the narrator studies an unhappy woman opposite and invents her hidden shame and ordinary family life.",
+    "note": "",
+    "anchor": "Such an expression of unhappiness was enough by itself to"
+   },
+   {
+    "i": 4,
+    "label": "The String Quartet",
+    "recap": "Concert guests move between small talk and the music, their thoughts carried along by the quartet and its images.",
+    "note": "",
+    "anchor": "Well, here we are, and if you cast your eye"
+   },
+   {
+    "i": 5,
+    "label": "Blue & Green",
+    "recap": "Two brief colour studies: green light on marble and a blue sea creature, each told in shifting, drifting images.",
+    "note": "",
+    "anchor": "The pointed fingers of glass hang downwards. The light slides"
+   },
+   {
+    "i": 6,
+    "label": "Kew Gardens",
+    "recap": "On a hot July day, strollers pass flowerbeds carrying private memories, while a snail labours across the soil.",
+    "note": "",
+    "anchor": "From the oval-shaped flower-bed there rose perhaps a hundred stalks"
+   },
+   {
+    "i": 7,
+    "label": "The Mark on the Wall",
+    "recap": "Idle thoughts about a mark on a wall wander through reflection, history and reality in a quiet January room.",
+    "note": "",
+    "anchor": "Perhaps it was the middle of January in the present"
+   }
+  ]
+ }
+}

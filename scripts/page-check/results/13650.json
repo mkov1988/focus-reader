@@ -1,0 +1,115 @@
+{
+ "id": "13650",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, corrected one tale wrongly called verse, and removed an outcome from the last part's note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1846 to 1877"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this tale is prose, not verse",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Verse in which Violet, Slingsby, Guy and Lionel set off in a painted boat to sail round the world, with a cat and a cook.",
+   "new": "A prose tale in which Violet, Slingsby, Guy and Lionel set off in a painted boat to sail round the world, with a cat and a cook.",
+   "anchor": "VIOLET, SLINGSBY, GUY, and LIONEL; and they all thought they"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the couple's decision",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A poem of a married couple who climb a wall at sunset and, fearing a fall, resolve never to come down again.",
+   "new": "A poem of a married couple who climb a wall to watch the sunset, until Mrs. Discobbolos begins to worry about falling.",
+   "anchor": "Mr. and Mrs. Discobbolos Climbed to the top of a"
+  }
+ ],
+ "page": {
+  "hook": "Edward Lear's complete nonsense, brimming with limericks, runcible creatures and joyful rhymes for readers of every age.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "Dense, ornate prose about Lear alternates with brisk, rhythmic verse, so the whole reads at an unhurried pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nonsense",
+   "absurdity",
+   "whimsy",
+   "longing",
+   "travel"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Publisher's Notice",
+    "recap": "The publishers list the four Nonsense volumes Lear wrote and introduce the collection as a whole.",
+    "note": "",
+    "anchor": "PUBLISHERS' NOTICE. The first _Book of Nonsense_ was published in"
+   },
+   {
+    "i": 1,
+    "label": "Life of Edward Lear",
+    "recap": "An obituary-style account of Lear's death at San Remo, his talents as a painter, and his generous, troubled temperament.",
+    "note": "",
+    "anchor": "Edward Lear, the artist, Author of \"Journals of a Landscape"
+   },
+   {
+    "i": 2,
+    "label": "A Critic on Nonsense",
+    "recap": "A reviewer praises Lear's absurd verse and illustrations and quotes sample rhymes from the first two volumes.",
+    "note": "",
+    "anchor": "Among the writers who have striven with varying success during"
+   },
+   {
+    "i": 3,
+    "label": "Four Children Set Sail",
+    "recap": "Verse in which Violet, Slingsby, Guy and Lionel set off in a painted boat to sail round the world, with a cat and a cook.",
+    "note": "",
+    "anchor": "VIOLET, SLINGSBY, GUY, and LIONEL; and they all thought they"
+   },
+   {
+    "i": 4,
+    "label": "Seven Families of Pipple-Popple",
+    "recap": "A tale set in the Land of Gramble-Blamble, where seven families live by a lake and send their children out into the world.",
+    "note": "",
+    "anchor": "In former days,--that is to say, once upon a time,--there"
+   },
+   {
+    "i": 5,
+    "label": "Lear Introduces Third Volume",
+    "recap": "Lear defends his nonsense as purely absurd and recounts a train ride where he was mistaken for a fictional author.",
+    "note": "",
+    "anchor": "In offering this little book--the third of its kind--to the"
+   },
+   {
+    "i": 6,
+    "label": "The Dong's Lonely Search",
+    "recap": "A poem of a lovesick Dong who wanders the dark plains with a glowing nose, searching for the Jumbly Girl who sailed away.",
+    "note": "",
+    "anchor": "When awful darkness and silence reign Over the great Gromboolian"
+   },
+   {
+    "i": 7,
+    "label": "Mr. and Mrs. Discobbolos",
+    "recap": "A poem of a married couple who climb a wall at sunset and, fearing a fall, resolve never to come down again.",
+    "note": "",
+    "anchor": "Mr. and Mrs. Discobbolos Climbed to the top of a"
+   }
+  ]
+ }
+}

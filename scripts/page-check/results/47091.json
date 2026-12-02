@@ -1,0 +1,137 @@
+{
+ "id": "47091",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Moods list had only one entry, and part 2's recap described text from before the part begins.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "only one mood given; at least two required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "grim"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "family and religious contention come before this part begins",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Joseph Smith's own first-person account of his family, the religious contention around him, and his prayer in the woods.",
+   "new": "Joseph Smith's own first-person account of praying alone in the woods and what he says he saw there.",
+   "anchor": "After I had retired to the place where I had"
+  }
+ ],
+ "page": {
+  "hook": "The founding prophet's own account of the events and revelations that began a new church.",
+  "era": "19th-century America",
+  "voice": "first-person",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Slow and documentary overall, with long revelations, letters and petitions, relieved by plainer first-person narrative and a few sharper episodes of mob violence.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "restoration",
+   "revelation",
+   "persecution",
+   "faith",
+   "gathering"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface on Church History",
+    "recap": "The editors explain why the Prophet's own manuscript history is being published, and describe its strengths and its annalistic limits.",
+    "note": "",
+    "anchor": "In publishing the History of the Church of Jesus Christ"
+   },
+   {
+    "i": 1,
+    "label": "Dispensations and Their Relation",
+    "recap": "The introduction defines a dispensation and argues that the Fulness of Times gathers together all earlier dispensations of the Gospel.",
+    "note": "",
+    "anchor": "The History of the Church of Jesus Christ of Latter-day Saints is also the"
+   },
+   {
+    "i": 2,
+    "label": "Young Joseph's Ordeal in the Grove",
+    "recap": "Joseph Smith's own first-person account of his family, the religious contention around him, and his prayer in the woods.",
+    "note": "",
+    "anchor": "After I had retired to the place where I had"
+   },
+   {
+    "i": 3,
+    "label": "Moroni's Message",
+    "recap": "Joseph describes the angel Moroni's visits and the buried book of gold plates and sacred instruments.",
+    "note": "",
+    "anchor": "When first I looked upon him, I was afraid; but"
+   },
+   {
+    "i": 4,
+    "label": "Organizing the Church",
+    "recap": "Joseph and Oliver Cowdery gather a small group of brethren to formally organize the Church in April 1830.",
+    "note": "",
+    "anchor": "Whilst the Book of Mormon was in the hands of"
+   },
+   {
+    "i": 5,
+    "label": "Revelation on the Gathering",
+    "recap": "A long revelation covers the last days, the gathering of the elect, the Millennium, and the fate of the wicked.",
+    "note": "",
+    "anchor": "7. And ye are called to bring to pass the"
+   },
+   {
+    "i": 6,
+    "label": "Laying the First Log",
+    "recap": "The Saints travel to Missouri, where the first log of Zion is laid and the land is consecrated and dedicated.",
+    "note": "",
+    "anchor": "On the second day of August, I assisted the Colesville"
+   },
+   {
+    "i": 7,
+    "label": "Move to Hiram",
+    "recap": "The Prophet moves to Hiram to resume Bible revision, while Ezra Booth turns against the Church and revelations continue.",
+    "note": "",
+    "anchor": "On the 12th of September, I removed with my family"
+   },
+   {
+    "i": 8,
+    "label": "Mob Violence at Hiram",
+    "recap": "A night mob drags the Prophet from his home, tars and beats him, and leaves Sidney Rigdon badly hurt.",
+    "note": "",
+    "anchor": "On the 24th of March, the twins before mentioned, which"
+   },
+   {
+    "i": 9,
+    "label": "Revelation to the Assembled Saints",
+    "recap": "A December 1832 revelation describes the Comforter, the celestial glory, and the coming of the Lord.",
+    "note": "",
+    "anchor": "2. Behold, this is pleasing unto your Lord, and the"
+   },
+   {
+    "i": 10,
+    "label": "Mob Seizes Printing Office",
+    "recap": "A mob in Jackson County demands the Church stop its press and store, then tears down the printing office.",
+    "note": "",
+    "anchor": "On the 20th of July, the mob collected, [1] and"
+   },
+   {
+    "i": 11,
+    "label": "Expulsion from Jackson County",
+    "recap": "Armed mobs attack the Saints in Jackson County, disarm them, and drive them from their homes while appeals to officials continue.",
+    "note": "",
+    "anchor": "[Sidenote: Attack on the Saints Settled on Big Blue.] Thursday"
+   }
+  ]
+ }
+}

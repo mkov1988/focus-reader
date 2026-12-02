@@ -1,0 +1,106 @@
+{
+ "id": "885",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap did not match where its part begins; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with Mrs. Cheveley already cornered, not arriving",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Mrs. Cheveley comes to Lord Goring's house with the letter and a price, and Goring must decide how to answer her.",
+   "new": "Caught out over a stolen bracelet and facing the police, Mrs. Cheveley is in Goring's power, and he demands Robert's letter.",
+   "anchor": "LORD GORING. To-morrow the Berkshires will prosecute you. That is"
+  }
+ ],
+ "page": {
+  "hook": "In glittering London society, a rising statesman's spotless reputation is menaced by a blackmailer from his past.",
+  "era": "1890s London society",
+  "voice": "play",
+  "moods": [
+   "thrilling",
+   "romantic",
+   "funny"
+  ],
+  "pacing": "A social, talky opening gives way to a tense blackmail plot that tightens steadily, with sharp, witty dialogue carrying the story to its close.",
+  "pace": 4,
+  "cast": [
+   "Sir Robert Chiltern, an admired Under-Secretary whose career rests on a hidden secret",
+   "Lady Chiltern, his serious, principled wife",
+   "Mrs. Cheveley, a glamorous, scheming woman from Vienna with a past",
+   "Lord Goring, a witty bachelor dandy and Sir Robert's close friend",
+   "Mabel Chiltern, Sir Robert's lively, teasing younger sister",
+   "Earl of Caversham, a stern, elderly peer who scolds his idle son"
+  ],
+  "themes": [
+   "reputation",
+   "marriage",
+   "blackmail",
+   "forgiveness",
+   "ambition"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Brilliant Reception",
+    "recap": "Guests gather at the Chilterns' London party, where society gossip flows and a stranger, Mrs. Cheveley, draws curious attention.",
+    "note": "",
+    "anchor": "[_The room is brilliantly lighted and full of guests_. _At"
+   },
+   {
+    "i": 1,
+    "label": "An Unwelcome Visitor",
+    "recap": "Sir Robert meets Mrs. Cheveley, who hints at an old connection and at the business she has come to discuss.",
+    "note": "",
+    "anchor": "[SIR ROBERT CHILTERN _enters_. _A man of forty_, _but looking"
+   },
+   {
+    "i": 2,
+    "label": "Terms Laid Out",
+    "recap": "Mrs. Cheveley sets out what she wants from Sir Robert: that he suppress his report and back an Argentine scheme.",
+    "note": "",
+    "anchor": "MRS. CHEVELEY. [_Shaking her head_.] I am not in a"
+   },
+   {
+    "i": 3,
+    "label": "The Pressure Mounts",
+    "recap": "Mrs. Cheveley holds a letter from Sir Robert's past over him, and Lady Chiltern begins to suspect something is wrong.",
+    "note": "",
+    "anchor": "MRS. CHEVELEY. Thank you. I knew we should come to"
+   },
+   {
+    "i": 4,
+    "label": "A Wife's Questions",
+    "recap": "Lady Chiltern presses her husband about his secrets and asks him to write Mrs. Cheveley a refusal at once.",
+    "note": "",
+    "anchor": "LADY CHILTERN. I was sure of it, Robert, I was"
+   },
+   {
+    "i": 5,
+    "label": "A Hard Conversation",
+    "recap": "Lady Chiltern demands the whole truth about her husband's fortune, and he begs her to understand what he did.",
+    "note": "",
+    "anchor": "LADY CHILTERN. Don’t come near me. Don’t touch me. I"
+   },
+   {
+    "i": 6,
+    "label": "In Goring's Library",
+    "recap": "Mrs. Cheveley comes to Lord Goring's house with the letter and a price, and Goring must decide how to answer her.",
+    "note": "",
+    "anchor": "LORD GORING. To-morrow the Berkshires will prosecute you. That is"
+   },
+   {
+    "i": 7,
+    "label": "Choices to Make",
+    "recap": "Goring tries to set things right as Lady Chiltern and Sir Robert face a choice between his career and their trust.",
+    "note": "",
+    "anchor": "LORD GORING. Lady Chiltern, I have a certain amount of"
+   }
+  ]
+ }
+}

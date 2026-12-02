@@ -1,0 +1,790 @@
+{
+ "id": "4928",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era too narrow for the whole book, a misnumbered Ariadne section, and parts 62–79 had empty recaps instead of notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Book spans Norse, Arthurian and Charlemagne legend, not just antiquity",
+   "old": "classical antiquity",
+   "new": "Classical antiquity to medieval Europe"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This is the Ariadne section continuing Chapter XXI, not Chapter XXIX",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chapter XXIX",
+   "new": "Chapter XXI (continued)",
+   "anchor": "CHAPTER XXIX. \"Bacchus that first from out the purple grapes"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 62,
+   "part_field": "note",
+   "old": "",
+   "new": "The Grail quest continued: Sir Launcelot's wanderings and visions in search of the Sangreal.",
+   "anchor": "CHAPTER XX THESEUS--DAEDALUS--CASTOR AND POLLUX THESEUS Theseus was the son"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 63,
+   "part_field": "note",
+   "old": "",
+   "new": "The Grail quest continued: Sir Bohort's trials of virtue on the quest for the Sangreal.",
+   "anchor": "CHAPTER XXI BACCHUS--ARIADNE BACCHUS Bacchus was the son of Jupiter"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 64,
+   "part_field": "note",
+   "old": "",
+   "new": "After the Grail quest, Sir Agrivain's plot against Launcelot and Guenever divides the Round Table.",
+   "anchor": "CHAPTER XXII THE RURAL DEITIES--ERISICHTHON--RHOECUS--THE WATER DEITIES-- CAMENAE--WINDS THE RURAL"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 65,
+   "part_field": "note",
+   "old": "",
+   "new": "Modred's usurpation, Arthur's last battle, and the passing of Arthur.",
+   "anchor": "CHAPTER XXIII ACHELOUS AND HERCULES--ADMETUS AND ALCESTIS--ANTIGONE--PENELOPE ACHELOUS AND HERCULES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 66,
+   "part_field": "note",
+   "old": "",
+   "new": "The ancient Britons and Welsh, their origins and bards, introducing the Welsh tales.",
+   "anchor": "CHAPTER I INTRODUCTION The religions of ancient Greece and Rome"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 67,
+   "part_field": "note",
+   "old": "",
+   "new": "The Lady of the Fountain: Kynon tells Arthur's court of his adventure at a magic fountain.",
+   "anchor": "CHAPTER II PROMETHEUS AND PANDORA The creation of the world"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 68,
+   "part_field": "note",
+   "old": "",
+   "new": "The Lady of the Fountain continued: Owain, son of Urien, seeks the fountain himself.",
+   "anchor": "CHAPTER III APOLLO AND DAPHNE--PYRAMUS AND THISBE CEPHALUS AND PROCRIS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 69,
+   "part_field": "note",
+   "old": "",
+   "new": "The Lady of the Fountain continued: Gawain and Arthur set out in search of the lost Owain.",
+   "anchor": "CHAPTER IV JUNO AND HER RIVALS, IO AND CALLISTO--DIANA AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 70,
+   "part_field": "note",
+   "old": "",
+   "new": "Geraint, son of Erbin: Arthur's Whitsuntide court at Caerleon and the start of Geraint's tale.",
+   "anchor": "CHAPTER V PHAETON Phaeton was the son of Apollo and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 71,
+   "part_field": "note",
+   "old": "",
+   "new": "Geraint's tale continued, from Arthur's stag hunt onward.",
+   "anchor": "CHAPTER VI MIDAS--BAUCIS AND PHILEMON Bacchus, on a certain occasion,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 72,
+   "part_field": "note",
+   "old": "",
+   "new": "Geraint's tale continued: his life at his own court and the journeys that follow.",
+   "anchor": "CHAPTER VII PROSERPINE--GLAUCUS AND SCYLLA When Jupiter and his brothers"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 73,
+   "part_field": "note",
+   "old": "",
+   "new": "Pwyll, Prince of Dyved, and the marvels that come to him at Narberth.",
+   "anchor": "CHAPTER VIII PYGMALION--DRYOPE-VENUS AND ADONIS--APOLLO AND HYACINTHUS Pygmalion saw so"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 74,
+   "part_field": "note",
+   "old": "",
+   "new": "Branwen, daughter of Llyr, and the dealings of her brother Bendigeid Vran's court with Ireland.",
+   "anchor": "CHAPTER IX CEYX AND HALCYONE: OR, THE HALCYON BIRDS Ceyx"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 75,
+   "part_field": "note",
+   "old": "",
+   "new": "Manawyddan, dispossessed after the Irish war, and his fortunes with Pryderi in Dyved.",
+   "anchor": "CHAPTER X VERTUMNUS AND POMONA The Hamadryads were Wood-nymphs. Pomona"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 76,
+   "part_field": "note",
+   "old": "",
+   "new": "Kilwich and Olwen: Kilwich's birth and his quest, with Arthur's help, to win Olwen.",
+   "anchor": "CHAPTER XI CUPID AND PSYCHE A certain king and queen"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 77,
+   "part_field": "note",
+   "old": "",
+   "new": "Kilwich and Olwen continued: the journey to the giant's castle and the tasks set there.",
+   "anchor": "CHAPTER XII CADMUS--THE MYRMIDONS Jupiter, under the disguise of a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 78,
+   "part_field": "note",
+   "old": "",
+   "new": "Taliesin, the bard, and his connection with Elphin, son of Gwyddno.",
+   "anchor": "CHAPTER XIII NISUS AND SCYLLA--ECHO AND NARCISSUS--CLYTIE--HERO AND LEANDER NISUS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing",
+   "index": 79,
+   "part_field": "note",
+   "old": "",
+   "new": "Introduction to the legends of Charlemagne: the history behind them and the age they grew from.",
+   "anchor": "INTRODUCTION Those who have investigated the origin of the romantic"
+  }
+ ],
+ "page": {
+  "hook": "The gods, heroes, and monsters of Greek, Norse, and medieval legend retold as vivid, connected stories.",
+  "era": "classical antiquity",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "A sprawling anthology of myths and legends told in brisk, episodic retellings, broken up by quoted poetry and scholarly asides, with later Welsh and Charlemagne tales more leisurely and ornate.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Love",
+   "Heroism",
+   "Fate",
+   "Transformation",
+   "Chivalry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Greek cosmology, the flat earth, Olympus, and the principal gods and goddesses.",
+    "anchor": "CHAPTER I INTRODUCTION The religions of ancient Greece and Rome"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Creation, Prometheus's gift of fire, Pandora's jar, and Deucalion's flood.",
+    "anchor": "CHAPTER II PROMETHEUS AND PANDORA The creation of the world"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Apollo and Daphne, Pyramus and Thisbe, Cephalus and Procris: love stories ending in transformation or death.",
+    "anchor": "CHAPTER III APOLLO AND DAPHNE--PYRAMUS AND THISBE CEPHALUS AND PROCRIS"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Io, Callisto, Actaeon, and Latona's rustics, all punished by the gods.",
+    "anchor": "CHAPTER IV JUNO AND HER RIVALS, IO AND CALLISTO--DIANA AND"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Phaeton asks to drive the sun's chariot and brings catastrophe to the earth.",
+    "anchor": "CHAPTER V PHAETON Phaeton was the son of Apollo and"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Midas and his golden touch and ass's ears; Baucis and Philemon rewarded for hospitality.",
+    "anchor": "CHAPTER VI MIDAS--BAUCIS AND PHILEMON Bacchus, on a certain occasion,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Typhon and the giants, Proserpine and Ceres, Glaucus and Scylla, and the origin of the seasons.",
+    "anchor": "CHAPTER VII PROSERPINE--GLAUCUS AND SCYLLA When Jupiter and his brothers"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Pygmalion's statue, Dryope, Venus and Adonis, and Apollo and Hyacinthus.",
+    "anchor": "CHAPTER VIII PYGMALION--DRYOPE-VENUS AND ADONIS--APOLLO AND HYACINTHUS Pygmalion saw so"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Ceyx and Halcyone: a shipwreck, a dream sent by Juno, and transformation into halcyon birds.",
+    "anchor": "CHAPTER IX CEYX AND HALCYONE: OR, THE HALCYON BIRDS Ceyx"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Vertumnus and Pomona; Iphis and Anaxarete, in which a cruel lady is turned to stone.",
+    "anchor": "CHAPTER X VERTUMNUS AND POMONA The Hamadryads were Wood-nymphs. Pomona"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Cupid and Psyche: Venus's jealousy, Psyche's trials, and her reunion with Cupid.",
+    "anchor": "CHAPTER XI CUPID AND PSYCHE A certain king and queen"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Cadmus founds Thebes from dragon's teeth; the Myrmidons arise from ants.",
+    "anchor": "CHAPTER XII CADMUS--THE MYRMIDONS Jupiter, under the disguise of a"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Nisus and Scylla, Echo and Narcissus, Clytie, Hero and Leander: betrayal, vanity, devotion.",
+    "anchor": "CHAPTER XIII NISUS AND SCYLLA--ECHO AND NARCISSUS--CLYTIE--HERO AND LEANDER NISUS"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Minerva and Arachne's weaving contest; Niobe's pride in her children and scorn of Latona.",
+    "anchor": "CHAPTER XIV MINERVA--NIOBE MINERVA Minerva, the goddess of wisdom, was"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The Graeae and Gorgons, Perseus slays Medusa, and Andromeda is rescued from the sea-monster.",
+    "anchor": "CHAPTER XV THE GRAEAE OR GRAY-MAIDS--PERSEUS--MEDUSA--ATLAS--ANDROMEDA THE GRAEAE AND THE"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Giants, the Sphinx and Oedipus, Pegasus and the Chimaera, centaurs, pygmies, and griffins.",
+    "anchor": "CHAPTER XVI MONSTERS GIANTS, SPHINX, PEGASUS AND CHIMAERA, CENTAURS, GRIFFIN,"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The golden-fleeced ram, Jason's voyage for the Fleece, and Medea's sorcery and revenges.",
+    "anchor": "CHAPTER XVII THE GOLDEN FLEECE--MEDEA THE GOLDEN FLEECE In very"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The Calydonian boar hunt, Meleager's fated death, and Atalanta's footrace.",
+    "anchor": "CHAPTER XVIII MELEAGER AND ATALANTA One of the heroes of"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Hercules' birth, his twelve labors, his death on Mount Oeta, and his marriage to Hebe.",
+    "anchor": "CHAPTER XIX HERCULES--HEBE AND GANYMEDE HERCULES Hercules was the son"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Theseus and the Minotaur, Daedalus and Icarus, the Olympic games, and Castor and Pollux.",
+    "anchor": "CHAPTER XX THESEUS--DAEDALUS--CASTOR AND POLLUX THESEUS Theseus was the son"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Bacchus's birth, sailors turned to dolphins, and Pentheus torn apart by the Bacchanals.",
+    "anchor": "CHAPTER XXI BACCHUS--ARIADNE BACCHUS Bacchus was the son of Jupiter"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Ariadne abandoned on Naxos, consoled by Bacchus, her crown set among the stars.",
+    "anchor": "CHAPTER XXIX. \"Bacchus that first from out the purple grapes"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Rural deities, Erisichthon punished by Famine, Rhoecus and the nymph, and water and wind deities.",
+    "anchor": "CHAPTER XXII THE RURAL DEITIES--ERISICHTHON--RHOECUS--THE WATER DEITIES-- CAMENAE--WINDS THE RURAL"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Achelous and Hercules, Admetus and Alcestis, Antigone's burial of Polynices, and Penelope's web.",
+    "anchor": "CHAPTER XXIII ACHELOUS AND HERCULES--ADMETUS AND ALCESTIS--ANTIGONE--PENELOPE ACHELOUS AND HERCULES"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Orpheus and Eurydice, Aristaeus and the bees, Amphion, Linus, Marsyas, and other poet-musicians.",
+    "anchor": "CHAPTER XXIV ORPHEUS AND EURYDICE--ARISTAEUS--AMPHION--LINUS--THAMYRIS-- MARSYAS--MELAMPUS--MUSAEUS ORPHEUS AND EURYDICE Orpheus"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Arion rescued by a dolphin, Ibycus's murderers exposed by cranes, Simonides, and Sappho.",
+    "anchor": "CHAPTER XXV ARION--IBYCUS--SIMONIDES--SAPPHO The poets whose adventures compose this chapter"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Endymion, Orion, Aurora and Tithonus, Memnon, and Acis and Galatea.",
+    "anchor": "CHAPTER XXVI ENDYMION--ORION--AURORA AND TITHONUS--ACIS AND GALATEA DIANA AND ENDYMION"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The Judgment of Paris, Achilles' quarrel, Patroclus's death, and Hector's death and ransom.",
+    "anchor": "CHAPTER XXVII THE TROJAN WAR Minerva was the goddess of"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The fall of Troy, Achilles' death, the wooden horse, Menelaus and Helen, and Orestes.",
+    "anchor": "CHAPTER XXVIII THE FALL OF TROY--RETURN OF THE GREEKS--ORESTES AND"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Ulysses' wanderings: the Lotus-eaters, the Cyclopes, and the escape from Polyphemus.",
+    "anchor": "CHAPTER XXIX. \"Bacchus that first from out the purple grapes"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Ulysses is aided by Nausicaa and the Phaeacians, returns to Ithaca, and slays the suitors.",
+    "anchor": "CHAPTER XXX THE PHAEACIANS--FATE OF THE SUITORS THE PHAEACIANS Ulysses"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Aeneas flees Troy, wanders past the Harpies, reaches Dido's Carthage, and loses Palinurus.",
+    "anchor": "CHAPTER XXXI ADVENTURES OF AENEAS--THE HARPIES--DIDO--PALINURUS ADVENTURES OF AENEAS We"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Aeneas and the Sibyl descend to the underworld and learn of souls' return.",
+    "anchor": "CHAPTER XXXII THE INFERNAL REGIONS--THE SIBYL THE INFERNAL REGIONS As"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Latinus, Juno's war, Camilla, Evander, and the battles in Italy.",
+    "anchor": "CHAPTER XXXIII CAMILLA--EVANDER--NISUS AND EURYALUS--MEZENTIUS--TURNUS Aeneas, having parted from the"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Pythagoras's teachings, Egyptian gods and Osiris, and the oracles of Delphi, Dodona, and Trophonius.",
+    "anchor": "CHAPTER XXXIV PYTHAGORAS--EGYPTIAN DEITIES--ORACLES PYTHAGORAS The teachings of Anchises to"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Theories of mythology's origin, famous statues of the gods, and Homer and Virgil.",
+    "anchor": "CHAPTER XXXV ORIGIN OF MYTHOLOGY--STATUES OF GODS AND GODDESSES--POETS OF"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Imaginary creatures of natural history: the phoenix, basilisk, unicorn, and salamander.",
+    "anchor": "CHAPTER XXXVI MODERN MONSTERS--THE PHOENIX--BASILISK--UNICORN--SALAMANDER MODERN MONSTERS There is a"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Zoroastrian dualism, Hindu gods and castes, Buddha's life, the Grand Lama, and Prester John.",
+    "anchor": "CHAPTER XXXVII EASTERN MYTHOLOGY--ZOROASTER--HINDU MYTHOLOGY--CASTES--BUDDHA-- GRAND LAMA ZOROASTER Our knowledge"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Norse creation, Valhalla and the Valkyries, and the exploits of Thor and Loki.",
+    "anchor": "CHAPTER XXXVIII NORTHERN MYTHOLOGY--VALHALLA--THE VALKYRIOR NORTHERN MYTHOLOGY The stories which"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Thor's journey to Jotunheim, where giants trick him with illusions.",
+    "anchor": "CHAPTER XXXIX THOR'S VISIT TO JOTUNHEIM THOR'S VISIT TO JOTUNHEIM,"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Baldur's death, Loki's punishment, elves, Ragnarok, runes, the Nibelungen legend, and Wagner's Ring.",
+    "anchor": "CHAPTER XL THE DEATH OF BALDUR--THE ELVES--RUNIC LETTERS--ICELAND--TEUTONIC MYTHOLOGY--NIBELUNGEN LIED"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "The Druids, their gods, sacred circles, and mistletoe rites, then Iona's history.",
+    "anchor": "CHAPTER XLI THE DRUIDS--IONA DRUIDS The Druids were the priests"
+   },
+   {
+    "i": 42,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Chivalry's ideals, knightly training, tournaments, armor, and the origins of romance.",
+    "anchor": "CHAPTER I INTRODUCTION The religions of ancient Greece and Rome"
+   },
+   {
+    "i": 43,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Mythical British kings from Brutus onward, including Leir and Cymbeline.",
+    "anchor": "CHAPTER II PROMETHEUS AND PANDORA The creation of the world"
+   },
+   {
+    "i": 44,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Merlin's origins, his prophecy at Vortigern's tower, and his enchantment by Viviane.",
+    "anchor": "CHAPTER III APOLLO AND DAPHNE--PYRAMUS AND THISBE CEPHALUS AND PROCRIS"
+   },
+   {
+    "i": 45,
+    "label": "Canto III",
+    "recap": "",
+    "note": "Spenser's account of Merlin's imprisoned fiends and the brazen wall at Caermarthen.",
+    "anchor": "Canto iii.: CAER-MERDIN, OR CAERMARTHEN (IN WALES), MERLIN'S TOWER, AND"
+   },
+   {
+    "i": 46,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Arthur's historical reign, his battles, his death at Camlan, and his marriage to Guenever.",
+    "anchor": "CHAPTER IV JUNO AND HER RIVALS, IO AND CALLISTO--DIANA AND"
+   },
+   {
+    "i": 47,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Arthur's conquests abroad, the Caerleon feast, and the killing of the giant of St. Michael's Mount.",
+    "anchor": "CHAPTER V PHAETON Phaeton was the son of Apollo and"
+   },
+   {
+    "i": 48,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Gawain's marriage to the loathly lady, whose enchantment breaks.",
+    "anchor": "CHAPTER VI MIDAS--BAUCIS AND PHILEMON Bacchus, on a certain occasion,"
+   },
+   {
+    "i": 49,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Caradoc's shrunken arm, his cure by the serpent trial, and the ballad of the Boy and the Mantle.",
+    "anchor": "CHAPTER VII PROSERPINE--GLAUCUS AND SCYLLA When Jupiter and his brothers"
+   },
+   {
+    "i": 50,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Launcelot's upbringing by the Lady of the Lake and his early feats.",
+    "anchor": "CHAPTER VIII PYGMALION--DRYOPE-VENUS AND ADONIS--APOLLO AND HYACINTHUS Pygmalion saw so"
+   },
+   {
+    "i": 51,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Guenever's abduction by Maleagans, Launcelot's cart ride, and the battle that frees her.",
+    "anchor": "CHAPTER IX CEYX AND HALCYONE: OR, THE HALCYON BIRDS Ceyx"
+   },
+   {
+    "i": 52,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Launcelot's disguised tournament at Winchester and the Lady of Shalott.",
+    "anchor": "CHAPTER X VERTUMNUS AND POMONA The Hamadryads were Wood-nymphs. Pomona"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Guenever falsely accused of poisoning, Launcelot's victory over Mador, and La Joyeuse Garde.",
+    "anchor": "CHAPTER XI CUPID AND PSYCHE A certain king and queen"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Tristram's youth, his battle with Moraunt, and the love potion shared with Isoude.",
+    "anchor": "CHAPTER XII CADMUS--THE MYRMIDONS Jupiter, under the disguise of a"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Tristram's exile, jealousy, madness in the forest, and tournament triumphs.",
+    "anchor": "CHAPTER XIII NISUS AND SCYLLA--ECHO AND NARCISSUS--CLYTIE--HERO AND LEANDER NISUS"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Tristram rescues Palamedes, fights Launcelot unknowingly, and joins the Round Table.",
+    "anchor": "CHAPTER XIV MINERVA--NIOBE MINERVA Minerva, the goddess of wisdom, was"
+   },
+   {
+    "i": 57,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The Perilous Seat, Mark's jealous plot against Tristram, and Isoude's song in the forest.",
+    "anchor": "CHAPTER XV THE GRAEAE OR GRAY-MAIDS--PERSEUS--MEDUSA--ATLAS--ANDROMEDA THE GRAEAE AND THE"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Tristram fights Palamedes without armor; Palamedes is baptized after their truce.",
+    "anchor": "CHAPTER XVI MONSTERS GIANTS, SPHINX, PEGASUS AND CHIMAERA, CENTAURS, GRIFFIN,"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Tristram's marriage to Isoude of the White Hands, the deaths of the lovers, and the vine.",
+    "anchor": "CHAPTER XVII THE GOLDEN FLEECE--MEDEA THE GOLDEN FLEECE In very"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Perceval's wilderness upbringing, his deeds at Arthur's court, and his meeting with Gawain.",
+    "anchor": "CHAPTER XVIII MELEAGER AND ATALANTA One of the heroes of"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Sangreal's history, its guardians, and the Sinner King's wound as divine punishment.",
+    "anchor": "CHAPTER XIX HERCULES--HEBE AND GANYMEDE HERCULES Hercules was the son"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX THESEUS--DAEDALUS--CASTOR AND POLLUX THESEUS Theseus was the son"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI BACCHUS--ARIADNE BACCHUS Bacchus was the son of Jupiter"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII THE RURAL DEITIES--ERISICHTHON--RHOECUS--THE WATER DEITIES-- CAMENAE--WINDS THE RURAL"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII ACHELOUS AND HERCULES--ADMETUS AND ALCESTIS--ANTIGONE--PENELOPE ACHELOUS AND HERCULES"
+   },
+   {
+    "i": 66,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I INTRODUCTION The religions of ancient Greece and Rome"
+   },
+   {
+    "i": 67,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II PROMETHEUS AND PANDORA The creation of the world"
+   },
+   {
+    "i": 68,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III APOLLO AND DAPHNE--PYRAMUS AND THISBE CEPHALUS AND PROCRIS"
+   },
+   {
+    "i": 69,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV JUNO AND HER RIVALS, IO AND CALLISTO--DIANA AND"
+   },
+   {
+    "i": 70,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V PHAETON Phaeton was the son of Apollo and"
+   },
+   {
+    "i": 71,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI MIDAS--BAUCIS AND PHILEMON Bacchus, on a certain occasion,"
+   },
+   {
+    "i": 72,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII PROSERPINE--GLAUCUS AND SCYLLA When Jupiter and his brothers"
+   },
+   {
+    "i": 73,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII PYGMALION--DRYOPE-VENUS AND ADONIS--APOLLO AND HYACINTHUS Pygmalion saw so"
+   },
+   {
+    "i": 74,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX CEYX AND HALCYONE: OR, THE HALCYON BIRDS Ceyx"
+   },
+   {
+    "i": 75,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X VERTUMNUS AND POMONA The Hamadryads were Wood-nymphs. Pomona"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI CUPID AND PSYCHE A certain king and queen"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII CADMUS--THE MYRMIDONS Jupiter, under the disguise of a"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII NISUS AND SCYLLA--ECHO AND NARCISSUS--CLYTIE--HERO AND LEANDER NISUS"
+   },
+   {
+    "i": 79,
+    "label": "Introduction",
+    "recap": "",
+    "note": "",
+    "anchor": "INTRODUCTION Those who have investigated the origin of the romantic"
+   }
+  ]
+ }
+}

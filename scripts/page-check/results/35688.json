@@ -1,0 +1,130 @@
+{
+ "id": "35688",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled in the empty era, and fixed part 4's title and recap, which described events from before that part begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian childhood, in a dream"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on a Gryphon rescue and a weeping shore, not a bottle",
+   "index": 4,
+   "part_field": "label",
+   "old": "Tears and a Bottle",
+   "new": "A Weeping Shore",
+   "anchor": "[_The GRYPHON, a huge green creature with big glittering wings,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the bottle and sea of tears come before this part begins",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Alice drinks from a bottle and finds herself in trouble in a sea of tears, with a strange creature coming to her aid.",
+   "new": "A Gryphon snatches Alice away and brings her to a rocky shore, where a Mock Turtle weeps over his sorrowful past.",
+   "anchor": "[_The GRYPHON, a huge green creature with big glittering wings,"
+  }
+ ],
+ "page": {
+  "hook": "A stage version of Alice's adventures, where a chess game slips her through the looking glass into Wonderland.",
+  "era": "",
+  "voice": "play",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "funny"
+  ],
+  "pacing": "Dense with nonsense exchanges and riddles, the play moves in fast, playful bursts of dialogue and stage action, with dream logic keeping every scene shifting.",
+  "pace": 4,
+  "cast": [
+   "Alice, a curious golden-haired girl dreaming at home",
+   "Lewis Carroll, her uncle, playing chess at home",
+   "Red Queen, a haughty chess queen who beckons Alice through the glass",
+   "White Queen, a flustered chess queen who blurts out strange truths",
+   "Humpty Dumpty, a self-satisfied egg-shaped figure who sits on a wall",
+   "Mock Turtle, a sobbing creature who tells of his schooling"
+  ],
+  "themes": [
+   "curiosity",
+   "nonsense",
+   "dreams",
+   "identity",
+   "authority"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Game at Home",
+    "recap": "Alice plays chess with her uncle and imagines two versions of herself, drifting into a dream where the Queens call to her.",
+    "note": "",
+    "anchor": "Author of \"The Conscience of Sarah Platt\", \"Unquenched Fire,\" \"A"
+   },
+   {
+    "i": 1,
+    "label": "Through the Glass",
+    "recap": "Alice steps into the looking-glass world, where the Red Queen insists on running and speaks of a path to becoming a queen.",
+    "note": "",
+    "anchor": "'Twas brillig, and the slithy toves Did gyre and gimble"
+   },
+   {
+    "i": 2,
+    "label": "A Strange Hall",
+    "recap": "Alice finds herself in an odd hall, where the fan and gloves change her size and she looks for a way out.",
+    "note": "",
+    "anchor": "I've never been smaller than any table before! I've always"
+   },
+   {
+    "i": 3,
+    "label": "Words on a Wall",
+    "recap": "Alice meets a self-assured figure sitting on a wall, and their conversation becomes a contest over what words mean.",
+    "note": "",
+    "anchor": "Don't stand chattering to yourself like that, but tell me"
+   },
+   {
+    "i": 4,
+    "label": "Tears and a Bottle",
+    "recap": "Alice drinks from a bottle and finds herself in trouble in a sea of tears, with a strange creature coming to her aid.",
+    "note": "",
+    "anchor": "[_The GRYPHON, a huge green creature with big glittering wings,"
+   },
+   {
+    "i": 5,
+    "label": "The Turtle's Lessons",
+    "recap": "A sobbing Mock Turtle tells of his schooling under the sea and teaches Alice a dance, until an interruption arrives.",
+    "note": "",
+    "anchor": "[_Creatures solemnly dance round and round ALICE, treading on her"
+   },
+   {
+    "i": 6,
+    "label": "Tea Without a Seat",
+    "recap": "At a crowded tea table Alice faces rude riddles, a stopped watch and a sleepy Dormouse, and is told there is no room.",
+    "note": "",
+    "anchor": "_The March Hare's garden, showing part of the Duchess' house."
+   },
+   {
+    "i": 7,
+    "label": "The Queen's Croquet",
+    "recap": "At a croquet game ruled by a Queen who demands executions, Alice is in danger and must find a way to slip free.",
+    "note": "",
+    "anchor": "It belongs to the Duchess; you'd better ask her about"
+   },
+   {
+    "i": 8,
+    "label": "The Stolen Tarts",
+    "recap": "Alice is called to a court where tarts have gone missing, and the proceedings grow more illogical with her own safety at stake.",
+    "note": "",
+    "anchor": "What are they doing? They can't have anything to put"
+   }
+  ]
+ }
+}

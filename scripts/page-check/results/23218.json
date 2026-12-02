@@ -1,0 +1,103 @@
+{
+ "id": "23218",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a period, and the cast listed a housekeeper who is not in the story.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time period",
+   "old": "old English castle",
+   "new": "Late Victorian England"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "no separate housekeeper; the three caretakers just gather in the housekeeper's room",
+   "index": 4,
+   "old": "Old housekeeper, who tends the fire in the caretakers' quarters",
+   "new": ""
+  }
+ ],
+ "page": {
+  "hook": "A confident young man vows to spend the night alone in a house said to be haunted.",
+  "era": "old English castle",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Brisk dialogue and slow, atmospheric description build the dread, then the pace tightens into a fast, escalating run that carries the reader to the finish.",
+  "pace": 4,
+  "cast": [
+   "Narrator, a confident, skeptical young visitor who means to spend the night in the Red Room",
+   "Man with the withered arm, a caretaker who warns the visitor against the room",
+   "Old woman, a caretaker who stares into the fire and speaks of sorrow",
+   "Man with the green shade, a coughing, half-blind caretaker who is cold toward the visitor",
+   "Old housekeeper, who tends the fire in the caretakers' quarters"
+  ],
+  "themes": [
+   "fear",
+   "darkness",
+   "skepticism",
+   "superstition",
+   "isolation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Bold Declaration",
+    "recap": "A confident young man says he fears no ghost and insists on spending the night alone in a house said to be haunted, despite warnings.",
+    "note": "",
+    "anchor": "“I can assure you,” said I, “that it will take"
+   },
+   {
+    "i": 1,
+    "label": "The Old Attendants",
+    "recap": "The visitor studies the three ancient, unfriendly caretakers, whose odd manner and warnings unsettle him despite his effort to stay rational.",
+    "note": "",
+    "anchor": "“Why don’t you drink?” said the man with the withered"
+   },
+   {
+    "i": 2,
+    "label": "Down the Cold Passage",
+    "recap": "Alone with a single candle, he crosses dim, chilly corridors toward the room while old superstitions begin to press on his nerves.",
+    "note": "",
+    "anchor": "I must confess that the oddness of these three old"
+   },
+   {
+    "i": 3,
+    "label": "The Red Chamber",
+    "recap": "He locks himself into the vast room, where old legends cling, and tries to settle himself in its heavy silence.",
+    "note": "",
+    "anchor": "I entered, closed the door behind me at once, turned"
+   },
+   {
+    "i": 4,
+    "label": "Candles Against Shadow",
+    "recap": "Hoping to drive back the shadows, he sets out many candles and takes comfort in their light as midnight nears.",
+    "note": "",
+    "anchor": "The sombre reds and grays of the room troubled me;"
+   },
+   {
+    "i": 5,
+    "label": "As the Night Deepens",
+    "recap": "Things in the room begin to change, and his hold on his composure is tested as the hours wear on.",
+    "note": "",
+    "anchor": "As I stood undecided, an invisible hand seemed to sweep"
+   },
+   {
+    "i": 6,
+    "label": "Morning Light",
+    "recap": "Daylight finds him in the company of the caretakers, who now regard him differently, and he must say what he makes of the night.",
+    "note": "",
+    "anchor": "I opened my eyes in daylight. My head was roughly"
+   }
+  ]
+ }
+}

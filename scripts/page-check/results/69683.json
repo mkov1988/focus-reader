@@ -1,0 +1,180 @@
+{
+ "id": "69683",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era too narrow; cast and recaps gave away the major's wife's death, Campbell's addiction and later turns in Fifty Grand and A Simple Enquiry; Campbell's job was wrong.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "stories are set in Italy, France and America as well as Spain",
+   "old": "1920s Spain",
+   "new": "1920s Europe and America"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "he is an advance man for a burlesque show, and his addiction comes out later",
+   "index": 2,
+   "old": "William Campbell, a drug-addicted vaudeville manager",
+   "new": "William Campbell, advance man for a touring burlesque show"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "the wife's death is the story's late turn",
+   "index": 4,
+   "old": "The major, a wounded Italian officer whose wife has just died",
+   "new": "The major, a wounded Italian officer and former fencing champion"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out (the wife's death)",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A wounded narrator in Milan attends rehabilitation sessions alongside a major whose wife has just died, and is afraid of dying.",
+   "new": "A wounded American in wartime Milan goes to the hospital's therapy machines each afternoon alongside a bitter Italian major, once a fencing champion.",
+   "anchor": "IN the fall the war was always there, but we"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at the betting twist",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A trainer-friend watches boxer Jack Brennan, sleepless and betting heavily, prepare for his fight against Walcott.",
+   "new": "A trainer-friend watches boxer Jack Brennan, sleepless and homesick, prepare for his big fight against Walcott.",
+   "anchor": "“HOW are you going yourself, Jack?” I asked him. “You"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at where the major's questions lead",
+   "index": 6,
+   "part_field": "recap",
+   "old": "An Italian major, burned by snow and tangled in army rules, quietly questions his young orderly about love and corruption.",
+   "new": "In a snowed-in hut on the Italian front, a snow-burned major questions his young orderly about whether he has ever been in love.",
+   "anchor": "OUTSIDE, the snow was higher than the window. The sunlight"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals his addiction and wrong job",
+   "index": 9,
+   "part_field": "recap",
+   "old": "William Campbell, a drug-addicted vaudeville manager, stays in bed while his employer tries to persuade him to take a cure.",
+   "new": "William Campbell, advance man for a burlesque show that has caught up with him, lies in bed when the show's manager comes to find him.",
+   "anchor": "WILLIAM CAMPBELL had been in a pursuit race with a"
+  }
+ ],
+ "page": {
+  "hook": "An aging bullfighter, fresh out of hospital, begs for one more chance in the ring.",
+  "era": "1920s Spain",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Taut and clipped in the early bullfight and boxing pieces, then looser, sparer and more reflective in the later vignettes, where much is left unsaid.",
+  "pace": 3,
+  "cast": [
+   "Manuel Garcia, an aging bullfighter just out of hospital",
+   "Jack Brennan, a boxer preparing for a big fight",
+   "William Campbell, a drug-addicted vaudeville manager",
+   "Ole Andreson, a man two hitmen are waiting for",
+   "The major, a wounded Italian officer whose wife has just died",
+   "The narrator, a wounded soldier in Italy kept awake by fear"
+  ],
+  "themes": [
+   "loneliness",
+   "pride",
+   "fear",
+   "failure",
+   "masculinity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Undefeated",
+    "recap": "Manuel Garcia, a fading bullfighter just out of hospital, asks a promoter for a substitute fight and a picador he can't afford.",
+    "note": "",
+    "anchor": "MANUEL GARCIA climbed the stairs to Don Miguel Retana’s office."
+   },
+   {
+    "i": 1,
+    "label": "In Another Country",
+    "recap": "A wounded narrator in Milan attends rehabilitation sessions alongside a major whose wife has just died, and is afraid of dying.",
+    "note": "",
+    "anchor": "IN the fall the war was always there, but we"
+   },
+   {
+    "i": 2,
+    "label": "Hills Like White Elephants",
+    "recap": "A man and a girl wait at a junction station while he presses her toward an operation she is unsure about.",
+    "note": "",
+    "anchor": "THE hills across the valley of the Ebro were long"
+   },
+   {
+    "i": 3,
+    "label": "The Killers",
+    "recap": "Two hitmen hold a lunch-counter cook and a boy hostage, waiting for a man named Ole Andreson to walk in.",
+    "note": "",
+    "anchor": "THE door of Henry’s lunch-room opened and two men came"
+   },
+   {
+    "i": 4,
+    "label": "Che Ti Dice La Patria",
+    "recap": "Two travellers drive along the Italian coast, picking up a young man and meeting a brothel restaurant and a Fascist.",
+    "note": "",
+    "anchor": "THE road of the pass was hard and smooth and"
+   },
+   {
+    "i": 5,
+    "label": "Fifty Grand",
+    "recap": "A trainer-friend watches boxer Jack Brennan, sleepless and betting heavily, prepare for his fight against Walcott.",
+    "note": "",
+    "anchor": "“HOW are you going yourself, Jack?” I asked him. “You"
+   },
+   {
+    "i": 6,
+    "label": "A Simple Enquiry",
+    "recap": "An Italian major, burned by snow and tangled in army rules, quietly questions his young orderly about love and corruption.",
+    "note": "",
+    "anchor": "OUTSIDE, the snow was higher than the window. The sunlight"
+   },
+   {
+    "i": 7,
+    "label": "Ten Indians",
+    "recap": "A boy riding home from a Fourth of July outing hears teasing about an Indian girl he knows.",
+    "note": "",
+    "anchor": "AFTER one Fourth of July, Nick, driving home late from"
+   },
+   {
+    "i": 8,
+    "label": "A Canary for One",
+    "recap": "On a train to Paris, the narrator listens to a deaf American woman talk about her daughter's romance and her caged canary.",
+    "note": "",
+    "anchor": "THE train passed very quickly a long, red stone house"
+   },
+   {
+    "i": 9,
+    "label": "A Pursuit Race",
+    "recap": "William Campbell, a drug-addicted vaudeville manager, stays in bed while his employer tries to persuade him to take a cure.",
+    "note": "",
+    "anchor": "WILLIAM CAMPBELL had been in a pursuit race with a"
+   },
+   {
+    "i": 10,
+    "label": "Now I Lay Me",
+    "recap": "A war-wounded narrator lies awake, afraid his soul will leave his body, and talks through the night with his orderly.",
+    "note": "",
+    "anchor": "THAT night we lay on the floor in the room"
+   }
+  ]
+ }
+}

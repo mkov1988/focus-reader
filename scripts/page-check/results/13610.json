@@ -1,0 +1,171 @@
+{
+ "id": "13610",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Several part titles were stray citations or cut-off sentences, and four parts had no note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title is a stray citation, not a chapter",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter XIV",
+   "new": "Modesty and Nakedness in European Custom",
+   "anchor": "Chapter XIV.) Passek, a Polish officer who wrote an account"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Travellers' accounts of nakedness and undressing customs in earlier European societies, as evidence on the nature of modesty.",
+   "anchor": "Chapter XIV.) Passek, a Polish officer who wrote an account"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title is a stray citation, not a chapter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter V",
+   "new": "Nakedness in Ireland and Beyond",
+   "anchor": "Chapter V.) \"In the more remote parts of Ireland,\" Moryson"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "More historical reports of near-nakedness and lax customs, showing how much modesty varies with time and place.",
+   "anchor": "Chapter V.) \"In the more remote parts of Ireland,\" Moryson"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 3,
+   "part_field": "label",
+   "old": "Conclusion — So Far From Being The Mere Heartless Play By Which A",
+   "new": "Modesty and Coquetry",
+   "anchor": "conclusion. So far from being the mere heartless play by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Coquetry and courtship as play rooted in the pull between sexual desire and inborn modesty.",
+   "anchor": "conclusion. So far from being the mere heartless play by"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title is a stray citation; text is notes on modesty",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter VI",
+   "new": "Modesty: Notes and Sources",
+   "anchor": "Chapter VI. [6] Bell, \"A Preliminary Study of the Emotion"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "References and asides supporting the study of modesty, including its growth at puberty and its depiction in art.",
+   "anchor": "Chapter VI. [6] Bell, \"A Preliminary Study of the Emotion"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title runs into a cut-off sentence",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter III — On A Lofty Tumulus Near The Megalithic Remains At Carnac, In",
+   "new": "Chapter III — The Annual Rhythm",
+   "anchor": "Chapter III. On a lofty tumulus near the megalithic remains"
+  }
+ ],
+ "page": {
+  "hook": "A pioneering scientist argues for approaching human sexuality with sincerity, openness, and cold clear light.",
+  "era": "Late 19th-century science",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, scholarly and discursive, it advances by numbered argument, long quotations and case histories, with little narrative drive but occasional vivid folklore and cases.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "modesty",
+   "sexuality",
+   "periodicity",
+   "hysteria",
+   "science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The First Edition",
+    "recap": "",
+    "note": "Argues for plain, fact-based study of sex in place of reticence, and explains why the volume was first published in America.",
+    "anchor": "PREFACE TO THE FIRST EDITION. The present volume contains three"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XIV.) Passek, a Polish officer who wrote an account"
+   },
+   {
+    "i": 2,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter V.) \"In the more remote parts of Ireland,\" Moryson"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion — So Far From Being The Mere Heartless Play By Which A",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. So far from being the mere heartless play by"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter VI. [6] Bell, \"A Preliminary Study of the Emotion"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III — On A Lofty Tumulus Near The Megalithic Remains At Carnac, In",
+    "recap": "",
+    "note": "Annual sexual rhythm: animal and human breeding seasons, spring and autumn festivals, birthrate curves, and seasonal crime and illness patterns.",
+    "anchor": "Chapter III. On a lofty tumulus near the megalithic remains"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Traces the history of hysteria from Greek womb theories through Charcot to Breuer and Freud's sexual account.",
+    "anchor": "Chapter II. [256] It may be noted that this treatment"
+   }
+  ]
+ }
+}

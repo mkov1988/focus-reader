@@ -1,0 +1,73 @@
+{
+ "id": "50857",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part fixes: the Laodicean appendix was mislabeled 'Prologue', and the Philemon introduction's note described the earlier Colossians material.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This section covers the apocryphal Epistle to the Laodiceans, not a prologue.",
+   "index": 1,
+   "part_field": "label",
+   "old": "Prologue",
+   "new": "The Epistle to the Laodiceans",
+   "anchor": "prologue. In the College Libraries at Cambridge I have accidentally"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part is the introduction to Philemon. The Colossian material comes much earlier.",
+   "index": 2,
+   "part_field": "note",
+   "old": "Covers the Lycus valley, the Colossian heresy, the epistle's structure, then Philemon: Onesimus's flight, the appeal, and Roman slavery.",
+   "new": "Introduction to Philemon: a uniquely private letter, Onesimus's flight, Paul's appeal, and slavery in the Roman world.",
+   "anchor": "INTRODUCTION TO THE EPISTLE. [Sidenote: Unique character of the epistle.]"
+  }
+ ],
+ "page": {
+  "hook": "Three earthquake-shaken Phrygian towns, a runaway slave, and the letters Paul wrote into that valley.",
+  "era": "1st-century Roman Phrygia",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, scholarly commentary that moves slowly through geography, Greek usage, manuscript evidence and long footnoted digressions, then eases into the short, warm letter to Philemon.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Heresy",
+   "Slavery",
+   "Christology",
+   "Scholarship",
+   "Letters"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Lightfoot thanks earlier scholars, explains the volume's scope, defers the question of authenticity, and stresses the Person of Christ.",
+    "anchor": "PREFACE. On the completion of another volume of my commentary,"
+   },
+   {
+    "i": 1,
+    "label": "Prologue",
+    "recap": "",
+    "note": "Catalogue of manuscripts containing the spurious Laodicean epistle, its varying positions, and the Latin text with apparatus.",
+    "anchor": "prologue. In the College Libraries at Cambridge I have accidentally"
+   },
+   {
+    "i": 2,
+    "label": "Introduction — To The Epistle",
+    "recap": "",
+    "note": "Covers the Lycus valley, the Colossian heresy, the epistle's structure, then Philemon: Onesimus's flight, the appeal, and Roman slavery.",
+    "anchor": "INTRODUCTION TO THE EPISTLE. [Sidenote: Unique character of the epistle.]"
+   }
+  ]
+ }
+}

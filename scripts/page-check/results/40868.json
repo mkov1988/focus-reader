@@ -1,0 +1,129 @@
+{
+ "id": "40868",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, fixed the first part's title so it matches its text, and completed a cut-off part title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1840s German philosophy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title belongs to an earlier chapter; text opens on the will in unconscious nature",
+   "index": 0,
+   "part_field": "label",
+   "old": "Retrospect and More General View",
+   "new": "The Will in Unconscious Nature",
+   "anchor": "If the _intellect_ were not of a subordinate nature, as"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 7,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "The Metaphysics of the Love of the Sexes"
+  }
+ ],
+ "page": {
+  "hook": "Schopenhauer's supplements probe the will, the intellect, art, and the deep nature of existence.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate philosophical prose that moves slowly through argument, quotation and digression, with no narrative events and a demanding, deliberate pace.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "Will",
+   "Suffering",
+   "Death",
+   "Art",
+   "Genius"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Retrospect and More General View",
+    "recap": "Argues that the intellect is secondary to the will, which works throughout nature without any intellect.",
+    "note": "",
+    "anchor": "If the _intellect_ were not of a subordinate nature, as"
+   },
+   {
+    "i": 1,
+    "label": "On Matter",
+    "recap": "Examines matter as a form of the intellect and as the visibility of the will, and criticises atomism and materialism.",
+    "note": "",
+    "anchor": "Matter has already been spoken of in the fourth chapter"
+   },
+   {
+    "i": 2,
+    "label": "Characterisation of the Will to Live",
+    "recap": "Describes the will to live as a blind drive behind all striving, and the suffering that follows from it.",
+    "note": "",
+    "anchor": "Our second book closed with the question as to the"
+   },
+   {
+    "i": 3,
+    "label": "What Genius Is",
+    "recap": "Defines genius as a surplus of intellect over the service of the will, set against talent and the ordinary mind.",
+    "note": "",
+    "anchor": "What is properly denoted by the name genius is the"
+   },
+   {
+    "i": 4,
+    "label": "Support and Burden in Building",
+    "recap": "Treats architecture as having one theme, the relation of support and burden, with the column as its purest form.",
+    "note": "",
+    "anchor": "In accordance with the deduction given in the text of"
+   },
+   {
+    "i": 5,
+    "label": "Tragedy and the Will",
+    "recap": "Argues that tragedy turns the spectator away from the will to live, comparing ancient and modern tragic spirit.",
+    "note": "",
+    "anchor": "Our pleasure in tragedy belongs, not to the sense of"
+   },
+   {
+    "i": 6,
+    "label": "Death Is No Evil",
+    "recap": "Argues that ceasing to be is no evil, since consciousness ends painlessly and the fear of death springs from the will.",
+    "note": "",
+    "anchor": "But, also, regarded entirely apart from these temporal considerations, it"
+   },
+   {
+    "i": 7,
+    "label": "The Metaphysics of the Love of",
+    "recap": "Examines heredity and the choice of partners, arguing that passionate love serves the next generation rather than private happiness.",
+    "note": "",
+    "anchor": "Chapter XLIV. The Metaphysics Of The Love Of The Sexes. “Ye wise men, highly,"
+   },
+   {
+    "i": 8,
+    "label": "Vanity and Suffering of Life",
+    "recap": "Portrays life as a chain of frustrated desire, with pleasure as mere absence of pain and optimism as false.",
+    "note": "",
+    "anchor": "Awakened to life out of the night of unconsciousness, the"
+   },
+   {
+    "i": 9,
+    "label": "The Way of Salvation",
+    "recap": "Presents existence as a debt and a fall, with suffering and death as the route by which the will turns from life.",
+    "note": "",
+    "anchor": "There is only one inborn error, and that is, that"
+   }
+  ]
+ }
+}

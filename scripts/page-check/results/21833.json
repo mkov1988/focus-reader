@@ -1,0 +1,552 @@
+{
+ "id": "21833",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook overstated the author's role. Notes for the contents-page parts were shifted out of line with their text. Two titles were cut-off sentences, and most chapter parts had no note.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "he ran operations only until early 1916, not the whole war",
+   "old": "A British general's candid, anecdote-rich account of steering War Office operations through the whole of the First World War.",
+   "new": "A British general's candid, anecdote-rich account of wartime work at the War Office, from directing operations to missions in Russia."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray word from contents page",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I — Page",
+   "new": "Chapter I",
+   "anchor": "CHAPTER I Page THE OUTBREAK OF WAR....................................... 1 Unfair disparagement"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XI, text is Chapter XII",
+   "index": 10,
+   "part_field": "note",
+   "old": "War Councils and Cabinets: whether experts should speak unasked, the Dardanelles Committee, and ministers' personalities.",
+   "new": "Inter-Allied conferences: the 1915 Paris talks with Italy, a visit to the front, and later meetings.",
+   "anchor": "CHAPTER XII SOME INTER-ALLIES CONFERENCES........................... 222 The Conference with the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes conferences, text is second Russian mission",
+   "index": 11,
+   "part_field": "note",
+   "old": "Allied conferences in 1915: Paris talks with Italy, Chantilly, and the Quai d'Orsay meeting over Salonika.",
+   "new": "Second mission to Russia: Petrograd, Sir Mark Sykes, and talks with General Alexeieff at Mohileff.",
+   "anchor": "CHAPTER XIV A SECOND MISSION TO RUSSIA.............................. 253 Object of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes first Russian journey, text is the Russian Bungle",
+   "index": 12,
+   "part_field": "note",
+   "old": "First Russian journey: Petrograd, the Stavka and the Emperor, Polish and Church encounters, and the matter of swords.",
+   "new": "The Russian Revolution as the Entente's worst disaster, and the Allies' over-estimate of Russian strength.",
+   "anchor": "CHAPTER XV THE RUSSIAN BUNGLE...................................... 280 The Russian Revolution the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes second journey, text is supplying the Allies",
+   "index": 13,
+   "part_field": "note",
+   "old": "Second Russian journey: Mohileff talks, Tiflis, Black Sea visits, Sarikamish, Moscow, and the North Sea crossing.",
+   "new": "Supplying the Allies: Colonel Ellershaw's munitions branch, the international supply commission, and goods for Russia.",
+   "anchor": "CHAPTER XVI CATERING FOR THE ALLIES................................. 293 The appointment of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Revolution, text is the Press",
+   "index": 14,
+   "part_field": "note",
+   "old": "The Revolution as the Entente's worst disaster, Russian munitions and decline, and British and American failures.",
+   "new": "The Press: newspaper attacks on the War Office, war correspondents, and newspaper optimism.",
+   "anchor": "CHAPTER XVII THE PRESS............................................... 310 The constant newspaper attacks upon"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes supply, text is criticisms and suggestions",
+   "index": 15,
+   "part_field": "note",
+   "old": "Munitions and supply for Russia, Roumania, Greece, and Serbia, with logistical problems and bureaucratic muddles.",
+   "new": "Criticisms and suggestions: extravagance, the Treasury, saluting, red tabs, and the age of generals.",
+   "anchor": "CHAPTER XVIII SOME CRITICISMS, SUGGESTIONS, AND GENERALITIES.......... 328 Post-war extravagance"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the Press, text is outbreak of war",
+   "index": 16,
+   "part_field": "note",
+   "old": "War Office complaints about the Press, censorship difficulties, and criticism of newspaper errors and optimism.",
+   "new": "Outbreak of war, the War Office's unfair reputation, and the author's pre-war look at German railways.",
+   "anchor": "CHAPTER I THE OUTBREAK OF WAR Unfair disparagement of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes critiques, text is early War Office days",
+   "index": 17,
+   "part_field": "note",
+   "old": "Miscellaneous critiques: Treasury and finance, saluting and red tabs, age of generals, a Defence Ministry, untried troops.",
+   "new": "Early War Office days: communiqués, news from Belgium, the retreat from Mons, and refugee officers.",
+   "anchor": "CHAPTER II EARLY DAYS AT THE WAR OFFICE............................. 18 Plan"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "Kitchener's start as War Minister: early meetings with him and his ignorance of War Office organization.",
+   "anchor": "CHAPTER III LORD KITCHENER'S START................................... 42 A first meeting with"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter I — General Hanbury Williams Had Been Earmarked In Advance For",
+   "new": "Chapter III (continued)",
+   "anchor": "Chapter I. General Hanbury Williams had been earmarked in advance"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence; falls within Chapter IV",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chapter VII — Suffice It To Say Here That, At The Juncture Under",
+   "new": "Chapter IV (continued)",
+   "anchor": "Chapter VII. Suffice it to say here that, at the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "The Dardanelles: the 1906 memorandum, Churchill's naval project, and its fundamental errors.",
+   "anchor": "CHAPTER V THE DARDANELLES.......................................... 86 The Tabah incident -- The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "War Office life: manpower statistics, the blockade, and schemes against the Belgian coast.",
+   "anchor": "CHAPTER VI SOME EXPERIENCES IN THE WAR OFFICE...................... 107 A"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 24,
+   "part_field": "note",
+   "old": "",
+   "new": "Varied War Office duties, Lord Methuen, and the Man of Business in government departments.",
+   "anchor": "CHAPTER VII FURTHER EXPERIENCES IN THE WAR OFFICE................... 127 Varied"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 25,
+   "part_field": "note",
+   "old": "",
+   "new": "The Near East: Salonika, operations based on Macedonia, and the easterners' case.",
+   "anchor": "CHAPTER VIII THE NEAR EAST........................................... 152 The first talk about"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 26,
+   "part_field": "note",
+   "old": "",
+   "new": "Side-shows by category: the Pacific, Africa, Kiao Chao, the Shatt-el-Arab, Egypt and East Africa.",
+   "anchor": "CHAPTER IX OTHER SIDE-SHOWS........................................ 170 Three categories of side-shows --"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "The munitions question: Asquith's Newcastle speech and the credit taken by the Ministry of Munitions.",
+   "anchor": "CHAPTER X THE MUNITIONS QUESTION.................................. 190 Mr. Asquith's Newcastle speech"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "War Councils, committees and cabinets: experts' responsibilities and the Dardanelles Committee.",
+   "anchor": "CHAPTER XI COUNCILS, COMMITTEES, AND CABINETS The responsibilities of experts"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Inter-Allied conferences, beginning with the 1915 Paris talks with Italy.",
+   "anchor": "CHAPTER XII SOME INTER-ALLIES CONFERENCES........................... 222 The Conference with the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "First mission to Russia: the journey via Stockholm and Haparanda, Petrograd, and the Stavka.",
+   "anchor": "CHAPTER XIII A FIRST MISSION TO RUSSIA Reasons for Mission"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "Second mission to Russia: Petrograd, Sir Mark Sykes, and talks with General Alexeieff at Mohileff.",
+   "anchor": "CHAPTER XIV A SECOND MISSION TO RUSSIA.............................. 253 Object of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "The Russian Revolution as the Entente's worst disaster, and the Allies' over-estimate of Russian strength.",
+   "anchor": "CHAPTER XV THE RUSSIAN BUNGLE...................................... 280 The Russian Revolution the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Supplying the Allies: Colonel Ellershaw's munitions branch, the international supply commission, and goods for Russia.",
+   "anchor": "CHAPTER XVI CATERING FOR THE ALLIES................................. 293 The appointment of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "The Press: newspaper attacks on the War Office, war correspondents, and newspaper optimism.",
+   "anchor": "CHAPTER XVII THE PRESS............................................... 310 The constant newspaper attacks upon"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 35,
+   "part_field": "note",
+   "old": "",
+   "new": "Criticisms and suggestions: extravagance, the Treasury, saluting, red tabs, and the age of generals.",
+   "anchor": "CHAPTER XVIII SOME CRITICISMS, SUGGESTIONS, AND GENERALITIES.......... 328 Post-war extravagance"
+  }
+ ],
+ "page": {
+  "hook": "A British general's candid, anecdote-rich account of steering War Office operations through the whole of the First World War.",
+  "era": "First World War Britain",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "contemplative",
+   "thrilling"
+  ],
+  "pacing": "A reflective, digressive run of anecdote, opinion and dry wit, with lively travel narrative in the Russian missions and long stretches of commentary between brief scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "war",
+   "command",
+   "bureaucracy",
+   "Russia",
+   "strategy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Page",
+    "recap": "",
+    "note": "Outbreak of war, the author's pre-war look at German railways, and his sudden appointment as Director of Military Operations.",
+    "anchor": "CHAPTER I Page THE OUTBREAK OF WAR....................................... 1 Unfair disparagement"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Early War Office days: communiqués, maps, refugee officers, interpreters, Lord Roberts's visit, and the Antwerp affair.",
+    "anchor": "CHAPTER II EARLY DAYS AT THE WAR OFFICE............................. 18 Plan"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Kitchener's start as War Minister, his gaps in organization, and his handling of the Territorial Forces and New Armies.",
+    "anchor": "CHAPTER III LORD KITCHENER'S START................................... 42 A first meeting with"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Kitchener's later record: Alexandretta, the Queen Elizabeth dispute, Russian missions, and his character.",
+    "anchor": "CHAPTER IV LORD KITCHENER'S LATER RECORD............................ 60 The munitions question"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Dardanelles: the 1906 memorandum, the naval attack, the landings, and the decision to evacuate.",
+    "anchor": "CHAPTER V THE DARDANELLES.......................................... 86 The Tabah incident -- The"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "War Office life: manpower statistics, the blockade, Belgian coast schemes, dug-out staff, the tank's origins, Fisher's lighters.",
+    "anchor": "CHAPTER VI SOME EXPERIENCES IN THE WAR OFFICE...................... 107 A"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Censorship branches, Bacon's Ostend plan, Dardanelles papers, acting as Deputy C.I.G.S., manpower disputes, and American visitors.",
+    "anchor": "CHAPTER VII FURTHER EXPERIENCES IN THE WAR OFFICE................... 127 Varied"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Near East: the Salonika scheme, Serbia's peril, Bulgaria's stance, French pressure, and the Salonika stalemate.",
+    "anchor": "CHAPTER VIII THE NEAR EAST........................................... 152 The first talk about"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Side-shows sorted as necessary, excusable or unjustifiable: East Africa, Mesopotamia, Egypt, Alexandretta, and Palestine.",
+    "anchor": "CHAPTER IX OTHER SIDE-SHOWS........................................ 170 Three categories of side-shows --"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The munitions shortage: Asquith's Newcastle speech, the press campaign, Lloyd George's reply, Lord French's claims, and the Ministry's record.",
+    "anchor": "CHAPTER X THE MUNITIONS QUESTION.................................. 190 Mr. Asquith's Newcastle speech"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "War Councils and Cabinets: whether experts should speak unasked, the Dardanelles Committee, and ministers' personalities.",
+    "anchor": "CHAPTER XII SOME INTER-ALLIES CONFERENCES........................... 222 The Conference with the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Allied conferences in 1915: Paris talks with Italy, Chantilly, and the Quai d'Orsay meeting over Salonika.",
+    "anchor": "CHAPTER XIV A SECOND MISSION TO RUSSIA.............................. 253 Object of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "First Russian journey: Petrograd, the Stavka and the Emperor, Polish and Church encounters, and the matter of swords.",
+    "anchor": "CHAPTER XV THE RUSSIAN BUNGLE...................................... 280 The Russian Revolution the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Second Russian journey: Mohileff talks, Tiflis, Black Sea visits, Sarikamish, Moscow, and the North Sea crossing.",
+    "anchor": "CHAPTER XVI CATERING FOR THE ALLIES................................. 293 The appointment of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The Revolution as the Entente's worst disaster, Russian munitions and decline, and British and American failures.",
+    "anchor": "CHAPTER XVII THE PRESS............................................... 310 The constant newspaper attacks upon"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Munitions and supply for Russia, Roumania, Greece, and Serbia, with logistical problems and bureaucratic muddles.",
+    "anchor": "CHAPTER XVIII SOME CRITICISMS, SUGGESTIONS, AND GENERALITIES.......... 328 Post-war extravagance"
+   },
+   {
+    "i": 16,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "War Office complaints about the Press, censorship difficulties, and criticism of newspaper errors and optimism.",
+    "anchor": "CHAPTER I THE OUTBREAK OF WAR Unfair disparagement of the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Miscellaneous critiques: Treasury and finance, saluting and red tabs, age of generals, a Defence Ministry, untried troops.",
+    "anchor": "CHAPTER II EARLY DAYS AT THE WAR OFFICE............................. 18 Plan"
+   },
+   {
+    "i": 18,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III LORD KITCHENER'S START................................... 42 A first meeting with"
+   },
+   {
+    "i": 19,
+    "label": "Chapter I — General Hanbury Williams Had Been Earmarked In Advance For",
+    "recap": "",
+    "note": "The missing cipher for Hanbury Williams and Kitchener's rebuke over the War Office's handling of it.",
+    "anchor": "Chapter I. General Hanbury Williams had been earmarked in advance"
+   },
+   {
+    "i": 20,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Kitchener's later record: Alexandretta, the Queen Elizabeth recall, and the Russian munitions and missions.",
+    "anchor": "CHAPTER IV LORD KITCHENER'S LATER RECORD............................ 60 The munitions question"
+   },
+   {
+    "i": 21,
+    "label": "Chapter VII — Suffice It To Say Here That, At The Juncture Under",
+    "recap": "",
+    "note": "Kitchener's interview with the Serbian attaché, who asks approval for an attack on Bulgaria.",
+    "anchor": "Chapter VII. Suffice it to say here that, at the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V THE DARDANELLES.......................................... 86 The Tabah incident -- The"
+   },
+   {
+    "i": 23,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI SOME EXPERIENCES IN THE WAR OFFICE...................... 107 A"
+   },
+   {
+    "i": 24,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII FURTHER EXPERIENCES IN THE WAR OFFICE................... 127 Varied"
+   },
+   {
+    "i": 25,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII THE NEAR EAST........................................... 152 The first talk about"
+   },
+   {
+    "i": 26,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX OTHER SIDE-SHOWS........................................ 170 Three categories of side-shows --"
+   },
+   {
+    "i": 27,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X THE MUNITIONS QUESTION.................................. 190 Mr. Asquith's Newcastle speech"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI COUNCILS, COMMITTEES, AND CABINETS The responsibilities of experts"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII SOME INTER-ALLIES CONFERENCES........................... 222 The Conference with the"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII A FIRST MISSION TO RUSSIA Reasons for Mission"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV A SECOND MISSION TO RUSSIA.............................. 253 Object of"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV THE RUSSIAN BUNGLE...................................... 280 The Russian Revolution the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI CATERING FOR THE ALLIES................................. 293 The appointment of"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII THE PRESS............................................... 310 The constant newspaper attacks upon"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII SOME CRITICISMS, SUGGESTIONS, AND GENERALITIES.......... 328 Post-war extravagance"
+   }
+  ]
+ }
+}

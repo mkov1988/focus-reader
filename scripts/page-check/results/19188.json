@@ -1,0 +1,113 @@
+{
+ "id": "19188",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and corrected one recap that named poems from before its part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1860s–1890s"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Dream-Land and At Home come before this point; the part opens with a ballad's close and Winter Rain",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Separate poems follow, each presenting its own emotional situation, among them pieces such as Dream-Land and At Home.",
+   "new": "Separate poems follow, each with its own mood, opening with the close of a love ballad and the lyric Winter Rain.",
+   "anchor": "He took me in his strong white arms, He bore"
+  }
+ ],
+ "page": {
+  "hook": "Two sisters face the sweet, dangerous temptation of goblin fruit in a shimmering fairy-tale poem.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "eerie",
+   "romantic"
+  ],
+  "pacing": "A collection that opens with one dense, musical narrative poem, then settles into an unhurried run of lyrical and devotional verse, lightened now and then by ballads.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "temptation",
+   "sisterhood",
+   "longing",
+   "mortality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Goblin Market",
+    "recap": "A long narrative poem in which two sisters, Laura and Lizzie, hear the goblin merchants' cry of fruit for sale at the brook.",
+    "note": "",
+    "anchor": "Morning and evening Maids heard the goblins cry: \"Come buy"
+   },
+   {
+    "i": 1,
+    "label": "Shorter Poems and Lyrics",
+    "recap": "Separate poems follow, each presenting its own emotional situation, among them pieces such as Dream-Land and At Home.",
+    "note": "",
+    "anchor": "He took me in his strong white arms, He bore"
+   },
+   {
+    "i": 2,
+    "label": "Later Poems and Devotions",
+    "recap": "Shorter poems move through a range of moods, touching on lovers, loss and religious themes.",
+    "note": "",
+    "anchor": "Why were you born when the snow was falling? You"
+   },
+   {
+    "i": 3,
+    "label": "The Prince's Progress",
+    "recap": "A bride waits for her prince in the second part of the book, while his long journey to reach her begins.",
+    "note": "",
+    "anchor": "Till all sweet gums and juices flow, Till the blossom"
+   },
+   {
+    "i": 4,
+    "label": "Paradise",
+    "recap": "The speaker recalls a dream of Paradise, with its flowers, birds, river and tree, and sets it against waking life.",
+    "note": "",
+    "anchor": "Once in a dream I saw the flowers That bud"
+   },
+   {
+    "i": 5,
+    "label": "The Months Pageant",
+    "recap": "A seasonal pageant personifies the months, opening in a warm cottage where January tends the fire and calls in robins.",
+    "note": "",
+    "anchor": "Cold the day and cold the drifted snow, Dim the"
+   },
+   {
+    "i": 6,
+    "label": "Johnny",
+    "recap": "A ballad of poverty about a poor boy with a dying mother and no money for medicine.",
+    "note": "",
+    "anchor": "Johnny had a golden head Like a golden mop in"
+   },
+   {
+    "i": 7,
+    "label": "Later Life Sonnets",
+    "recap": "A sequence of sonnets reflects on weariness, faith, and hope in God's faithfulness through life and death.",
+    "note": "",
+    "anchor": "Before the mountains were brought forth, before Earth and the"
+   },
+   {
+    "i": 8,
+    "label": "Take Care of Him",
+    "recap": "The Lord asks the speaker how her love shows itself, and she answers with a devoted pledge of service.",
+    "note": "",
+    "anchor": "\"Thou whom I love, for whom I died, Lovest thou"
+   }
+  ]
+ }
+}
