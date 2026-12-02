@@ -72,7 +72,9 @@ const mark = (id, s) => { id = String(id); if (!surfaces.has(id)) surfaces.set(i
 for (const b of listed) mark(b.id, b.shelf ? 'shelf' : 'home');
 for (const b of listed) if (vibesText.includes(`"${b.id}"`)) mark(b.id, 'vibe');
 for (const id of Object.keys(narration)) mark(id, 'narrated');
-for (const w of modernity) for (const id of w.ids) mark(id, 'modernity');
+// Retold already (in the store), or only queued for it.
+const retold = JSON.parse(readFileSync(path.join(ROOT, 'data-src', 'modernity-src.json'), 'utf8'));
+for (const w of modernity) for (const id of w.ids) mark(id, retold[w.slug]?.beats?.length ? 'modernity' : 'modernity-queued');
 const reachable = new Set([...Object.keys(meta), ...surfaces.keys()]);
 
 // ── One person's standing ──────────────────────────────────────────────
@@ -90,6 +92,17 @@ function clearYear(p, term) {
 }
 const who = (p) => `${p[1] || '?'} (${ROLE_NAMES[p[0]] ?? p[0]}, ${p[2] ?? '?'}-${p[3] ?? '?'})`;
 
+// ── What research-unknowns.mjs found ───────────────────────────────────
+const RESEARCH_DIR = path.join(ROOT, 'scripts', 'rights', 'research');
+/** Its roles as relator codes. An anthology's contributors count as authors ("ctb*"). */
+const RESEARCH_ROLE = { author: 'aut', translator: 'trl', editor: 'edt', introduction: 'aui', notes: 'ann', contributor: 'ctb' };
+CORE.add('ctb*');
+ROLE_NAMES['ctb*'] = 'contributor to an anthology';
+function research(id) {
+    const file = path.join(RESEARCH_DIR, `${id}.json`);
+    return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+}
+
 // ── The text scan (listed books only) ──────────────────────────────────
 const SCAN_LINES = 900;
 const COPYRIGHT = /\bcopyright(ed)?\b|©|\(c\)\s*1[89]\d\d|all rights reserved/i;
@@ -99,10 +112,11 @@ function scanText(id) {
     const file = path.join(ROOT, 'public', 'books', `${id}.txt`);
     if (!existsSync(file)) return null;
     const lines = readFileSync(file, 'utf8').split(/\r?\n/);
-    const hits = { copyright: [], translated: [], intro: [] };
+    const hits = { copyright: [], translated: [], intro: [], renewal: false };
     const clip = (s) => s.trim().replace(/\s+/g, ' ').slice(0, 140);
     lines.forEach((line, i) => {
         if (COPYRIGHT.test(line) && hits.copyright.length < 3) hits.copyright.push(`L${i + 1}: ${clip(line)}`);
+        if (/copyright on this publication was renewed/i.test(`${lines[i - 1] ?? ''} ${line}`)) hits.renewal = true;
         if (i >= SCAN_LINES) return;
         if (TRANSLATED.test(line) && hits.translated.length < 2) hits.translated.push(`L${i + 1}: ${clip(line)}`);
         if (INTRO.test(line) && hits.intro.length < 2) hits.intro.push(`L${i + 1}: ${clip(line)}`);
@@ -115,7 +129,12 @@ function judge(id, withText) {
     const rec = catalog[id];
     if (!rec) return { id, tier: 'U', why: ['no catalog record'], rec: null, text: withText ? scanText(id) : null };
     const why = [];
-    const counted = rec.people.filter((p) => CORE.has(p[0]) || SEPARABLE.has(p[0]));
+    // A researched book (research-unknowns.mjs) is judged on the people the
+    // research found in its text, not on the catalog's list.
+    const found = withText ? research(id) : null;
+    const anthology = found?.anthology === true;
+    const roster = found ? found.people.map((p) => [RESEARCH_ROLE[p.role] === 'ctb' && anthology ? 'ctb*' : (RESEARCH_ROLE[p.role] ?? 'oth'), p.name, p.born ?? null, p.died ?? null]) : rec.people;
+    const counted = roster.filter((p) => CORE.has(p[0]) || SEPARABLE.has(p[0]));
     const core = counted.filter((p) => CORE.has(p[0]));
     const separable = counted.filter((p) => SEPARABLE.has(p[0]));
     const isTranslation = rec.alt.some((a) => /\.\s*english\b/i.test(a)) || rec.people.some((p) => p[0] === 'trl');
@@ -143,13 +162,22 @@ function judge(id, withText) {
     } else {
         tier = 'A';
     }
-    if (isTranslation && !rec.people.some((p) => p[0] === 'trl')) why.push('a translation with no translator on record');
+    // The ancients and the unnamed have no death year, but research can
+    // still say when the whole text is clear; take its word where it gives one.
+    const clear = Number(found?.clearLife70);
+    if (tier === 'U' && found && Number.isFinite(clear) && found.clearLife70 !== null) {
+        if (clear <= AS_OF) { tier = 'B'; why.push(`research: every person in the text clear under life+70 by ${clear}`); }
+        else { tier = 'C'; why.push(`research: protected under life+70 until ${clear}`); }
+    }
+    if (isTranslation && !roster.some((p) => p[0] === 'trl')) why.push('a translation with no translator on record');
     if (tier !== 'U' && unknown(separable).length) why.push(...unknown(separable).map((p) => `${who(p)}: no death year (separable)`));
     const text = withText ? scanText(id) : null;
     if (text?.copyright.length) why.push('the served text carries a copyright line');
-    if (text?.translated.length && !rec.people.some((p) => p[0] === 'trl')) why.push('the text credits a translator the catalog does not name');
-    if (text?.intro.length && !separable.length) why.push('the text credits an introduction, notes or editor the catalog does not name');
-    return { id, tier, why, rec, text, isTranslation };
+    if (text?.renewal) why.push('a transcriber note says the US copyright was not renewed: public domain in the US only by non-renewal');
+    if (!found && text?.translated.length && !rec.people.some((p) => p[0] === 'trl')) why.push('the text credits a translator the catalog does not name');
+    if (!found && text?.intro.length && !separable.length) why.push('the text credits an introduction, notes or editor the catalog does not name');
+    const confidence = found ? ['high', 'medium', 'low'].reduce((worst, c) => (found.people.some((p) => p.confidence === c) ? c : worst), 'high') : '';
+    return { id, tier, why, rec, text, isTranslation, found, roster, confidence };
 }
 
 // ── Build ──────────────────────────────────────────────────────────────
@@ -158,25 +186,27 @@ const csv = (v) => {
     const s = String(v ?? '');
     return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
-const people = (rec, roles) => (rec?.people ?? []).filter((p) => roles.has(p[0])).map(who).join('; ');
+const people = (list, roles) => (list ?? []).filter((p) => roles.has(p[0])).map(who).join('; ');
 const OTHER = new Set(Object.keys(ROLE_NAMES).filter((r) => !CORE.has(r)));
 
 const listedIds = [...surfaces.keys()];
 const listedRows = listedIds.map((id) => judge(id, true));
 const ORDER = 'RCUSEBA';
 listedRows.sort((a, b) => ORDER.indexOf(a.tier) - ORDER.indexOf(b.tier) || Number(a.id) - Number(b.id));
-const head = ['id', 'tier', 'title', 'surfaces', 'authors and translators', 'introductions, notes, editors', 'us_rights', 'language', 'translation', 'why', 'text: copyright lines', 'text: translation credit', 'text: introduction credit', 'source'];
+const head = ['id', 'tier', 'title', 'surfaces', 'authors and translators', 'introductions, notes, editors', 'us_rights', 'language', 'translation', 'why', 'basis', 'research confidence', 'first published (research)', 'research note', 'research sources', 'text: copyright lines', 'text: translation credit', 'text: introduction credit', 'source'];
 writeFileSync(path.join(OUT, 'listed.csv'), [head.map(csv).join(','), ...listedRows.map((r) => [
     r.id, r.tier, r.rec?.title ?? '', [...surfaces.get(r.id)].sort().join(' '),
-    people(r.rec, CORE), people(r.rec, OTHER), r.rec?.rights ?? '', (r.rec?.lang ?? []).join(' '), r.isTranslation ? 'yes' : '',
-    r.why.join(' | '), (r.text?.copyright ?? []).join(' | '), (r.text?.translated ?? []).join(' | '), (r.text?.intro ?? []).join(' | '),
+    people(r.roster, CORE), people(r.roster, OTHER), r.rec?.rights ?? '', (r.rec?.lang ?? []).join(' '), r.isTranslation ? 'yes' : '',
+    r.why.join(' | '), r.found ? 'web research (model, sources given)' : 'catalog', r.confidence, r.found?.firstPublished ?? '', r.found?.note ?? '',
+    r.found ? [...new Set(r.found.people.map((p) => p.source).filter((u) => /^https?:/.test(u ?? '')))].join(' ') : '',
+    (r.text?.copyright ?? []).join(' | '), (r.text?.translated ?? []).join(' | '), (r.text?.intro ?? []).join(' | '),
     `https://www.gutenberg.org/ebooks/${r.id}`,
 ].map(csv).join(','))].join('\n') + '\n');
 
 const tail = [...reachable].filter((id) => !surfaces.has(id)).map((id) => judge(id, false));
 const tailFlagged = tail.filter((r) => 'RCU'.includes(r.tier)).sort((a, b) => ORDER.indexOf(a.tier) - ORDER.indexOf(b.tier) || Number(a.id) - Number(b.id));
 writeFileSync(path.join(OUT, 'long-tail.csv'), [['id', 'tier', 'title', 'authors and translators', 'why'].join(','), ...tailFlagged.map((r) => [
-    r.id, r.tier, r.rec?.title ?? '', people(r.rec, CORE), r.why.join(' | '),
+    r.id, r.tier, r.rec?.title ?? '', people(r.roster, CORE), r.why.join(' | '),
 ].map(csv).join(','))].join('\n') + '\n');
 
 const count = (rows) => Object.fromEntries([...ORDER].map((t) => [t, rows.filter((r) => r.tier === t).length]));
@@ -188,10 +218,142 @@ const summary = {
     vibe: { total: by('vibe').length, tiers: count(by('vibe')) },
     narrated: { total: by('narrated').length, tiers: count(by('narrated')) },
     modernity: { total: by('modernity').length, tiers: count(by('modernity')) },
+    modernityQueued: { total: by('modernity-queued').length, tiers: count(by('modernity-queued')) },
     longTail: { total: tail.length, tiers: count(tail) },
     listedTranslations: listedRows.filter((r) => r.isTranslation).length,
     listedTextCopyrightLines: listedRows.filter((r) => r.text?.copyright.length).length,
     listedNoTranslatorOnRecord: listedRows.filter((r) => r.why.includes('a translation with no translator on record')).length,
+    listedResearched: listedRows.filter((r) => r.found).length,
+    listedUsOnlyByNonRenewal: listedRows.filter((r) => r.text?.renewal).length,
 };
 writeFileSync(path.join(OUT, 'summary.json'), JSON.stringify(summary, null, 2) + '\n');
 console.log(JSON.stringify(summary, null, 1));
+
+// ── README.md: the page a lawyer opens first ───────────────────────────
+const md = [];
+const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
+const short = (t) => esc(t).replace(/\s*:\s*\$b.*$/, '').slice(0, 70);
+const tierRow = (name, s) => `| ${name} | ${s.total} | ${[...ORDER].map((t) => s.tiers[t]).join(' | ')} |`;
+const surf = (id) => [...surfaces.get(id)].sort().join(', ');
+const untilOf = (r) => Math.max(...r.why.map((w) => Number((/until (\d{4})/.exec(w) ?? [])[1] ?? 0)));
+md.push(`# Rights audit: the title list for the lawyer
+
+Generated by \`node scripts/rights/build-rights-audit.mjs\`; do not edit by hand.
+Judged as of 1 January ${AS_OF}. **This sorts the catalogue for a lawyer's
+review (the gate in ../../LEGAL.md); it is not legal advice.** Every book the
+app serves is public domain in the USA by the catalogue's own record, except
+the five in tier R. The question is the rest of the world.
+
+## Tiers
+
+| Tier | Meaning |
+|---|---|
+| R | The US rights line says **copyrighted**: posted with the holder's permission, not public domain. |
+| C | Someone whose words are in the text (author, translator, or an anthology's contributor) died in ${AS_OF - 70} or later: **protected in life + 70 countries** (EU, UK, Australia and most of the world). |
+| U | Not enough known to place it (no death year, pen name, unnamed translator). |
+| S | Only separable material (an introduction, notes, an editor) is protected that way; the work itself is clear. |
+| E | Clear under life + 70, still protected where the term is life + 80 or longer (Spain for authors who died before 1987, Colombia, Mexico). |
+| B | Clear under life + 70 and life + 80, not yet under life + 100. |
+| A | Clear even under life + 100. |
+
+Illustrators do not count: the app serves plain text without pictures.
+
+## Counts
+
+| Surface | Books | ${[...ORDER].join(' | ')} |
+|---|---|${[...ORDER].map(() => '---').join('|')}|
+${tierRow('Listed (home screen and vibe shelves)', summary.listed)}
+${tierRow('Home screen', summary.home)}
+${tierRow('Vibe shelves', summary.vibe)}
+${tierRow('Narrated (audio we generated)', summary.narrated)}
+${tierRow('Modernity (retellings we wrote)', summary.modernity)}
+${tierRow('Modernity, queued (not written yet)', summary.modernityQueued)}
+${tierRow('Search only (the long tail)', summary.longTail)}
+
+${summary.listedResearched} listed books the catalogue could not place were researched by a model with web
+search (\`research-unknowns.mjs\`); their rows say so in \`basis\`, give the
+model's sources and its lowest confidence, and need a human check before
+anyone relies on them. ${summary.listedUsOnlyByNonRenewal} listed books carry a transcriber's note that the
+US copyright was not renewed: public domain in the US only for that reason,
+and usually protected elsewhere.
+
+## Decisions before payments go live
+
+### 1. Tier R: copyrighted in the US (remove, or get a licence)
+
+| id | Title | Where the app uses it | Why |
+|---|---|---|---|
+${listedRows.filter((r) => r.tier === 'R').map((r) => `| ${r.id} | ${short(r.rec?.title)} | ${surf(r.id)} | ${esc(r.why[0]).slice(0, 120)} |`).join('\n')}
+
+Project Gutenberg's permission covers its own free distribution, not a paid
+app. Metamorphosis (5200) is a modern translation (David Wyllie) and is
+narrated in three voices and retold in Modernity; Twenty Thousand Leagues
+(2488) is F. P. Walter's 1999 translation. Older public-domain translations
+of both exist and could replace them.
+
+### 2. Tier C on the surfaces we built ourselves
+
+Narration and Modernity are derived works, so a book's protection abroad
+reaches them too.
+
+| id | Title | Where | Protected until (latest) | Why |
+|---|---|---|---|---|
+${listedRows.filter((r) => r.tier === 'C' && ['narrated', 'modernity', 'modernity-queued'].some((k) => surfaces.get(r.id).has(k))).map((r) => `| ${r.id} | ${short(r.rec?.title)} | ${surf(r.id)} | ${untilOf(r) || '?'} | ${esc(r.why[0]).slice(0, 110)} |`).join('\n')}
+
+All ${summary.listed.tiers.C} tier C listed books are in \`listed.csv\` (sorted by tier). The options
+the lawyer can weigh: launch in the US only (the catalogue is cleared there),
+geo-restrict these titles, or drop them; for a translation, a public-domain
+translation of the same work can often replace it.
+
+### 3. The long tail
+
+The app can also reach ${summary.longTail.total.toLocaleString('en-US')} search-only books. On the catalogue's record
+alone, ${summary.longTail.tiers.C.toLocaleString('en-US')} are protected in life + 70 countries and ${summary.longTail.tiers.U.toLocaleString('en-US')} cannot be placed
+(\`long-tail.csv\` lists both). A worldwide launch that serves search-only
+books would need a filter on this list or a US-only search.
+
+## Questions for the lawyer
+
+From LEGAL.md, still open:
+
+1. Do bare \`gutenberg.org\` URLs and phrases like "this eText" left in about
+   50 served texts count as references that must also be removed?
+2. International exposure (this audit is the list for it).
+3. The provenance of the Kokoro voice packs behind the narrators.
+
+New from this audit:
+
+4. Tier R: is removal enough, or does anything already distributed (the
+   Metamorphosis narration) need handling?
+5. US-only launch versus geo-restriction for tier C and U titles.
+6. Anthologies (the annual "Best Short Stories" volumes, the Journal of Negro
+   History, magazine issues): many contributors, several of whom died after
+   ${AS_OF - 70}. Is it the latest contributor's death that governs?
+7. Peter Pan (16, 26654, narrated): Barrie died in 1937, but UK law gives
+   Great Ormond Street Hospital a perpetual right to royalties on the play
+   "Peter Pan". Our texts are the novel (Peter and Wendy). Does the right
+   reach a novel's text and its narration?
+8. The King James Bible (10): no copyright anywhere, but a perpetual Crown
+   right (letters patent) in the UK.
+9. French authors who died in wartime (Maurice Leblanc, 1941: Arsène Lupin is
+   narrated and retold): France's wartime term extensions.
+10. Modernity retellings of tier C books (the two Agatha Christie novels in its
+    queue): a retelling that quotes and follows the plot is an adaptation.
+
+## Files
+
+- \`listed.csv\`: every listed, narrated or retold book, one row each: tier,
+  people with roles and dates, the US rights line, why, the research note and
+  sources where researched, copyright and credit lines found in the served
+  text, and the source link.
+- \`long-tail.csv\`: search-only books in tiers R, C and U.
+- \`summary.json\`: the counts above.
+
+To rebuild: download the mirror's catalogue records
+(\`https://gutenberg.pglaf.org/cache/epub/feeds/rdf-files.tar.bz2\`), run
+\`python3 -I scripts/rights/extract-catalog.py <that file>\`,
+\`node scripts/fetch-data-plane.mjs\`, optionally
+\`node scripts/rights/research-unknowns.mjs\`, then this script. Set
+\`AS_OF=2028\` to judge a later launch year.
+`);
+writeFileSync(path.join(OUT, 'README.md'), md.join('\n'));
