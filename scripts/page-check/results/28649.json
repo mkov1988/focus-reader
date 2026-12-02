@@ -1,0 +1,146 @@
+{
+ "id": "28649",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 0 title and recap did not match the text about the Emperor's reply; part 7 recap wrongly said Delhi was only nearly retaken.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about deferring a reply to the Emperor, not Persia",
+   "index": 0,
+   "part_field": "label",
+   "old": "Persia and Moral Scruples",
+   "new": "Deferring a Reply to the Emperor",
+   "anchor": "The Queen thanks Lord Clarendon for his letter just received with the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "no Persian expedition at this point; text is about the Emperor's answer",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The Queen weighs the Persian expedition, saying she dislikes it on moral grounds, and defers a reply to the Emperor.",
+   "new": "The Queen advises Lord Clarendon to put off answering the Emperor, since the proposed reply only repeats her former letter.",
+   "anchor": "The Queen thanks Lord Clarendon for his letter just received with the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text reports Delhi taken, not nearly retaken",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Canning reports Delhi nearly retaken and warns that only a strong English force can restore order across India.",
+   "new": "Canning reports the capture of Delhi by British troops and warns that only a strong English force can restore order across India.",
+   "anchor": "Lord Canning presents his humble duty to your Majesty, and although"
+  }
+ ],
+ "page": {
+  "hook": "Selected letters from Queen Victoria's correspondence through the Crimean War and the Indian Mutiny years.",
+  "era": "Britain and Europe, 1854-1861",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Unhurried and talky: formal letters and memoranda with explanatory footnotes, moving faster during cabinet crises and the Crimean and Indian news.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "monarchy",
+   "war",
+   "diplomacy",
+   "politics",
+   "duty"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Persia and Moral Scruples",
+    "recap": "The Queen weighs the Persian expedition, saying she dislikes it on moral grounds, and defers a reply to the Emperor.",
+    "note": "",
+    "anchor": "The Queen thanks Lord Clarendon for his letter just received with the"
+   },
+   {
+    "i": 1,
+    "label": "A Letter to Prussia",
+    "recap": "The Queen answers Prussia's neutrality at length, arguing that refusing to join the war abandons Prussia's place among the great powers.",
+    "note": "",
+    "anchor": "The dreadful and incalculable consequences of a War weigh upon my"
+   },
+   {
+    "i": 2,
+    "label": "Lord Derby's Attempt",
+    "recap": "Lord Derby, asked to form a government, needs the Peelites' help, and the Queen weighs his chances against the alternatives.",
+    "note": "",
+    "anchor": "Lord Derby came down here at eleven o'clock, and brought with him two"
+   },
+   {
+    "i": 3,
+    "label": "Cabinet Quarrel Over Inquiry",
+    "recap": "Three Peelite ministers threaten to resign over the proposed parliamentary inquiry into the army's conduct in the Crimea.",
+    "note": "",
+    "anchor": "Sir James Graham, Mr Gladstone, and Mr Sidney Herbert announced at the Cabinet"
+   },
+   {
+    "i": 4,
+    "label": "A Visit to Paris",
+    "recap": "The Queen writes to her uncle with delight about the crowds and grand sights of her first trip to Paris.",
+    "note": "",
+    "anchor": "I do not intend to attempt any description, for I"
+   },
+   {
+    "i": 5,
+    "label": "Weighing the Peace Terms",
+    "recap": "The Queen reluctantly agrees peace must be accepted, though she hoped another campaign would win better terms.",
+    "note": "",
+    "anchor": "With reference to Lord Clarendon's letter, the Queen must say that"
+   },
+   {
+    "i": 6,
+    "label": "A Title for the Prince",
+    "recap": "The Queen argues that her husband lacks any legal rank in England and asks for a settled title for him.",
+    "note": "",
+    "anchor": "It is a strange omission in our Constitution that while"
+   },
+   {
+    "i": 7,
+    "label": "Canning Reports from India",
+    "recap": "Canning reports Delhi nearly retaken and warns that only a strong English force can restore order across India.",
+    "note": "",
+    "anchor": "Lord Canning presents his humble duty to your Majesty, and although"
+   },
+   {
+    "i": 8,
+    "label": "The Oudh Proclamation Problem",
+    "recap": "Ministers must decide how to respond after Lord Canning's Oudh proclamation was presented to the House in full.",
+    "note": "",
+    "anchor": "At half-past four o'clock, before the Chancellor of the Exchequer"
+   },
+   {
+    "i": 9,
+    "label": "The Indian Army Question",
+    "recap": "The Queen warns Lord Derby she will not sanction a separate British Army for India.",
+    "note": "",
+    "anchor": "With regard to a decision which will have to be taken when the report"
+   },
+   {
+    "i": 10,
+    "label": "Lord John on Garibaldi",
+    "recap": "Lord John urges the Queen to allow a letter to Garibaldi, to stop a planned expedition against Austria.",
+    "note": "",
+    "anchor": "General Garibaldi is generally esteemed by Italians; even Count Ludolf"
+   },
+   {
+    "i": 11,
+    "label": "A Letter of Grief",
+    "recap": "The Queen writes to King Leopold, her uncle, in deep grief and sets out her resolve for the future.",
+    "note": "",
+    "anchor": "MY _OWN_ DEAREST, KINDEST _FATHER_,--For as such have I _ever_ loved"
+   }
+  ]
+ }
+}

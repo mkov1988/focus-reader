@@ -1,0 +1,138 @@
+{
+ "id": "27288",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era stopped too early, and one recap gave away how its part ends; the rest is ok.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book runs from his 1805 birth and boyhood to 1860",
+   "old": "1820s-1850s Prussia and England",
+   "new": "1810s-1860s Prussia and England"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Newly settled in England and awkward in the language, he preaches in small chapels and is eventually asked to stay on as pastor.",
+   "new": "Newly settled in England and awkward in the language, he preaches in small Devon chapels, unsure where his work should be.",
+   "anchor": "After I had preached about three weeks at Exmouth and its neighborhood"
+  }
+ ],
+ "page": {
+  "hook": "A reckless young thief becomes the man who fed a thousand orphans, asking no human being for a penny.",
+  "era": "1820s-1850s Prussia and England",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow and repetitive by design: after the vivid early chapters it becomes a dated journal of prayers, sums of money and donation lists, absorbing in patches and easy to skim in others.",
+  "pace": 1,
+  "cast": [
+   "George Müller, a Prussian student who lies, steals and drifts before his life changes course",
+   "Müller's father, an excise collector who wants his son comfortably settled as a clergyman",
+   "Beta, a quiet former schoolfellow whose friendship he cultivates for the wrong reasons",
+   "Henry Craik, the fellow preacher whose letters keep pulling him toward Bristol",
+   "Brother T., the patient co-worker who walks between the houses counting out the day's shillings"
+  ],
+  "themes": [
+   "faith",
+   "poverty",
+   "charity",
+   "perseverance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A boy and the money",
+    "recap": "An excise collector's son in Prussia describes helping himself to his father's government money and being caught out by a simple trap.",
+    "note": "",
+    "anchor": "I was born at Kroppenstaedt, near Halberstadt, in the kingdom of Prussia"
+   },
+   {
+    "i": 1,
+    "label": "Jail at sixteen",
+    "recap": "After running up hotel bills he cannot pay, the boy is arrested, examined, and held for weeks until his father sends money.",
+    "note": "",
+    "anchor": "I was in prison from Dec. 18, 1821, till January 12, 1822"
+   },
+   {
+    "i": 2,
+    "label": "A Saturday evening meeting",
+    "recap": "A friend takes him to a small house gathering where people read, sing, and kneel to pray, and the evening leaves him quietly happy.",
+    "note": "",
+    "anchor": "The time was now come when God would have mercy upon me"
+   },
+   {
+    "i": 3,
+    "label": "Preaching in Devon",
+    "recap": "Newly settled in England and awkward in the language, he preaches in small chapels and is eventually asked to stay on as pastor.",
+    "note": "",
+    "anchor": "After I had preached about three weeks at Exmouth and its neighborhood"
+   },
+   {
+    "i": 4,
+    "label": "The call to Bristol",
+    "recap": "An invitation from a fellow minister sets him weighing, day by day, whether his work in Teignmouth is finished.",
+    "note": "",
+    "anchor": "Found a letter from brother Craik, from Bristol, on my return from Torquay"
+   },
+   {
+    "i": 5,
+    "label": "An orphan house imagined",
+    "recap": "Reading about an earlier charitable work, he begins praying about whether to attempt something similar himself.",
+    "note": "",
+    "anchor": "This evening I took tea at a sister's house, where I found Franke's life"
+   },
+   {
+    "i": 6,
+    "label": "Nobody applies",
+    "recap": "The house is rented and furnished, but no child is offered, and he uses the silence to re-examine his own motives.",
+    "note": "",
+    "anchor": "The appointed time came, and not even one application was made"
+   },
+   {
+    "i": 7,
+    "label": "A day with nothing in hand",
+    "recap": "With three houses needing bread and only pennies available, he records hour by hour exactly what arrives and when.",
+    "note": "",
+    "anchor": "Brother T. called, between eleven and twelve o'clock, to tell me"
+   },
+   {
+    "i": 8,
+    "label": "Why he takes no credit",
+    "recap": "In a lean stretch he sets out, point by point, his refusal to buy anything on credit however tight things become.",
+    "note": "",
+    "anchor": "Nothing had come in, except five shillings for needlework"
+   },
+   {
+    "i": 9,
+    "label": "A polite complaint",
+    "recap": "A neighbour's courteous letter about the noise of children sends him listing reasons for and against moving the whole work.",
+    "note": "",
+    "anchor": "On Oct. 30, 1845, I received from a gentleman, who lived in the street"
+   },
+   {
+    "i": 10,
+    "label": "The doors open",
+    "recap": "After years of praying and building, a new house stands ready and children begin to be received into it.",
+    "note": "",
+    "anchor": "The long looked-for and long prayed-for day had now arrived when the desire"
+   },
+   {
+    "i": 11,
+    "label": "A last look back",
+    "recap": "He closes with an account of a stirring among the children in his care, deliberately withholding details for their sake.",
+    "note": "",
+    "anchor": "The second season of the mighty working of the Holy Spirit among the orphans"
+   }
+  ]
+ }
+}

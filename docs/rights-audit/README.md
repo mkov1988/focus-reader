@@ -99,8 +99,12 @@ books would need a filter on this list or a US-only search.
 
 From LEGAL.md, still open:
 
-1. Do bare `gutenberg.org` URLs and phrases like "this eText" left in about
-   50 served texts count as references that must also be removed?
+1. Do bare `gutenberg.org` URLs and phrases like "this eText" left in
+   served texts count as references that must also be removed? In the listed
+   books: 137 texts carry such a leftover (37 of them a link),
+   11 of them narrated (the narration gate keeps leftovers out of the audio
+   itself); every line is in `leftovers.csv`. Mentions of Johannes
+   Gutenberg the printer are marked "printer" there.
 2. International exposure (this audit is the list for it).
 3. The provenance of the Kokoro voice packs behind the narrators.
 
@@ -130,6 +134,8 @@ New from this audit:
   sources where researched, copyright and credit lines found in the served
   text, and the source link.
 - `long-tail.csv`: search-only books in tiers R, C and U.
+- `leftovers.csv`: listed texts that still carry a link, an "etext" note or
+  the "PG" abbreviation after the strip, with the lines.
 - `summary.json`: the counts above.
 
 To rebuild: download the mirror's catalogue records

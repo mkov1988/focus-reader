@@ -1,0 +1,143 @@
+{
+ "id": "54879",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 10's title and recap describe the journey, but the text starts with his arrival in Rome; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after he has already arrived in Rome, not on the journey",
+   "index": 10,
+   "part_field": "recap",
+   "old": "He travels to the Roman embassy with his wife, his melancholy keeping pace with him through Switzerland and the Alps.",
+   "new": "Newly arrived as ambassador in Rome, he finds the city cold at first until the fever of the ruins slowly takes hold of him.",
+   "anchor": "On my arrival in the Eternal City, I feel a certain dislike"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with his arrival in Rome, not the road there",
+   "index": 10,
+   "part_field": "label",
+   "old": "The road to Rome",
+   "new": "In the Eternal City",
+   "anchor": "On my arrival in the Eternal City, I feel a certain dislike"
+  }
+ ],
+ "page": {
+  "hook": "A famous writer turned ambassador watches the world shrink after Napoleon, and records it with magnificent scorn and tenderness.",
+  "era": "Restoration France and Europe, 1815-1829",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "tragic",
+   "philosophical"
+  ],
+  "pacing": "Slow and digressive: long stretches of quoted letters and diplomatic dispatches sit between bursts of vivid scene and very sharp portrait-drawing.",
+  "pace": 1,
+  "cast": [
+   "François-René de Chateaubriand, the proud and melancholy writer newly made a peer of France, telling his own story.",
+   "Louis XVIII, the restored king whose favour and coldness the author measures at every turn.",
+   "The Duc de Berry, a prince of the royal family lately home from exile and beginning to enjoy his happiness.",
+   "Madame Récamier, the celebrated Parisian beauty whose friendship and salon draw every party and opinion.",
+   "M. de Villèle, the careful calculating minister whose rise the author helps arrange.",
+   "George IV, the English king who receives the new French ambassador with easy familiarity."
+  ],
+  "themes": [
+   "memory",
+   "vanity",
+   "politics",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "After the giant",
+    "recap": "The author confesses his reluctance to write about the small world left behind once Napoleon vanished from the stage.",
+    "note": "",
+    "anchor": "To fall back from Bonaparte and the Empire"
+   },
+   {
+    "i": 1,
+    "label": "A seat among the peers",
+    "recap": "While winning votes at Orleans he is summoned instead to the House of Peers, and his career changes direction.",
+    "note": "",
+    "anchor": "After the second return of the King and the final disappearance"
+   },
+   {
+    "i": 2,
+    "label": "Night at the Opera",
+    "recap": "Roused from bed by terrible news, he pushes through crowds at the Opera and reaches the door of a box where a prince lies dying.",
+    "note": "",
+    "anchor": "I had gone to bed, on the evening of the 13th of February"
+   },
+   {
+    "i": 3,
+    "label": "Arriving in Berlin",
+    "recap": "As the new ambassador to Prussia he presents his credentials to a king who drives himself out each day to smoke a cigar in the park.",
+    "note": "",
+    "anchor": "On the 17th of January, I had the honour of presenting to the King"
+   },
+   {
+    "i": 4,
+    "label": "A court polonaise",
+    "recap": "At a palace celebration two royal ladies take his arm for the dance, and a Berlin paper prints an admiring sketch of the visiting author.",
+    "note": "",
+    "anchor": "There was a fête at Court, and with that commenced for me honours"
+   },
+   {
+    "i": 5,
+    "label": "London again",
+    "recap": "Installed in Portland Place, he walks in Kensington Gardens among memories of the poverty and exile he once knew in England.",
+    "note": "",
+    "anchor": "In London, in the month of April 1822, I was within fifty leagues"
+   },
+   {
+    "i": 6,
+    "label": "What the King noticed",
+    "recap": "He sets down the private details behind a British minister's sudden death, including a strange conversation the King had reported to him.",
+    "note": "",
+    "anchor": "Here are some details which did not enter into my dispatches"
+   },
+   {
+    "i": 7,
+    "label": "Farewell to England",
+    "recap": "Called away to the Congress of Verona, he takes leave of a changed England and of a woman who belonged to his youth.",
+    "note": "",
+    "anchor": "By these monuments, around which the void was beginning to form"
+   },
+   {
+    "i": 8,
+    "label": "A borrowed crown",
+    "recap": "The King of Naples wavers between Napoleon and the Allies while his army is driven back across Italy.",
+    "note": "",
+    "anchor": "Murat's army, set in motion on the 16th of February 1814"
+   },
+   {
+    "i": 9,
+    "label": "The little room upstairs",
+    "recap": "Reduced fortunes bring Madame Récamier to a small convent apartment that becomes the meeting place of every opinion in Paris.",
+    "note": "",
+    "anchor": "It was at that time that I was obliged to sell the Vallée-aux-Loups"
+   },
+   {
+    "i": 10,
+    "label": "The road to Rome",
+    "recap": "He travels to the Roman embassy with his wife, his melancholy keeping pace with him through Switzerland and the Alps.",
+    "note": "",
+    "anchor": "On my arrival in the Eternal City, I feel a certain dislike"
+   },
+   {
+    "i": 11,
+    "label": "Digging in the campagna",
+    "recap": "He opens an excavation among grassy ruins outside Rome and writes home about marble fragments and the silence of the dead.",
+    "note": "",
+    "anchor": "Torre Vergata is a domain of monks situated at about a"
+   }
+  ]
+ }
+}

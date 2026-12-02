@@ -1,0 +1,1120 @@
+{
+ "id": "69566",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed two missing notes, two cut-off titles, one note that mentions the edition, and two parts whose title or note does not match the text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 14,
+   "part_field": "note",
+   "old": "",
+   "new": "Further notes on Chapter XV, including later additions about Shu raising the sky.",
+   "anchor": "CHAPTER XV. [Illustration: Horus at the Look-out of the Ship.]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 46,
+   "part_field": "label",
+   "old": "Chapter I — It Was One Of Those Commemorative And Representative Of The",
+   "new": "Notes on the Tenait Festival",
+   "anchor": "Chapter I. It was one of those commemorative and representative"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 46,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on the Tenait festival, which commemorated the death and burial of Osiris.",
+   "anchor": "Chapter I. It was one of those commemorative and representative"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 94,
+   "part_field": "label",
+   "old": "Introduction — The Notes In This Place Must Be Confined To The Text And",
+   "new": "Notes on Chapter CXXV",
+   "anchor": "Introduction. The notes in this place must be confined to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions translators and the edition",
+   "index": 105,
+   "part_field": "note",
+   "old": "A note that this chapter repeats Chapter 123, then Naville's preface on finishing Renouf's translation.",
+   "new": "A note that this chapter is the same as Chapter CXXIII, followed by an introduction to the remaining chapters.",
+   "anchor": "CHAPTER CXXXIX. Identical with CHAPTER CXXIII. _This completes Sir P."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Chapters CXLI to CXLIII",
+   "index": 107,
+   "part_field": "label",
+   "old": "Chapter CXLIV",
+   "new": "Chapters CXLI to CXLIV",
+   "anchor": "CHAPTER CXLIV. =Brit. Mus. Pap. Brocklehurst II.= ] ------------------------------------------------------------------------ PLATE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with the festival offering chapters, not the gates",
+   "index": 107,
+   "part_field": "note",
+   "old": "The seven gates are listed with their keepers, wardens and heralds, and the dead man greets each one.",
+   "new": "Offerings named for the gods at the festival of Amenta, then the seven gates with their keepers, wardens and heralds.",
+   "anchor": "CHAPTER CXLIV. =Brit. Mus. Pap. Brocklehurst II.= ] ------------------------------------------------------------------------ PLATE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Chapter CLIIIA, not 161",
+   "index": 114,
+   "part_field": "label",
+   "old": "Chapter 161",
+   "new": "Chapter CLIII",
+   "anchor": "CHAPTER 161. =Louvre, III, 93.= ] ------------------------------------------------------------------------ CHAPTER CLIIIA. _The"
+  }
+ ],
+ "page": {
+  "hook": "A translated collection of ancient Egyptian funerary spells, arranged as chapters for the soul's passage through the afterlife.",
+  "era": "Ancient Egypt, afterlife texts",
+  "voice": "other",
+  "moods": [
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "Short, repetitive spells and hymns with long scholarly notes between them, so it reads slowly and ritually, with a few sharper hymn passages.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Afterlife",
+   "Judgment",
+   "Ritual",
+   "Gods",
+   "Rebirth"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The deceased claims a place among the gods and identities that secure the triumph of Osiris at the Weighing of the Words.",
+    "anchor": "CHAPTER I. (1.)_The Beginning of the Chapters of Coming forth"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "A prayer asking the sun to let the deceased come forth by day and be revealed among the glorious.",
+    "anchor": "CHAPTER II. _Chapter for Coming forth by day and Living"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Tmu is asked to let the deceased live after death daily, as Râ does, with the helmsman's reply.",
+    "anchor": "CHAPTER III. _Another chapter like it._ Oh Tmu, who proceedest"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The deceased crosses the stream that divides the divine pair and asks to be given the lands of Osiris.",
+    "anchor": "CHAPTER IV. _Another Chapter, for travelling on the road which"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The deceased declares that no work may be imposed on him in the Netherworld.",
+    "anchor": "CHAPTER V. _Chapter whereby work may not be imposed [upon"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "A funerary statuette is told to do the deceased's labour in the fields of the Netherworld.",
+    "anchor": "CHAPTER VI. _Chapter whereby the funereal Statuettes may be made"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The deceased asks that the serpent Apepi's venom not paralyse his limbs, which belong to Tmu.",
+    "anchor": "CHAPTER VII. _Chapter of passing through the chine of Apepi"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The deceased declares himself Osiris and speaks of time, the Eye of Horus and the end of being.",
+    "anchor": "CHAPTER VIII. _Chapter of opening the Tuat by day._ The"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The deceased, as Râ, comes out against his adversary, who cannot be delivered from him.",
+    "anchor": "CHAPTER XI. _Chapter for coming out against the adversary in"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The deceased enters as a hawk and comes forth as a bennu at dawn, asking for the way to be made clear.",
+    "anchor": "CHAPTER XIII. _Chapter for entering after coming out from Amenta._"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "A prayer to remove the god's displeasure against the deceased and to be reconciled.",
+    "anchor": "CHAPTER XIV. _Chapter for removing displeasure from the heart of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Hymns to the sun at rising and setting, a litany, and a hymn to Tmu, with notes on each.",
+    "anchor": "CHAPTER XV. HYMN I(1.). _Adored be Râ, when he riseth"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Notes on the vignettes of the rising and setting sun, with the sun-worship figures described.",
+    "anchor": "CHAPTER XVI. NOTE. When Lepsius divided the _Todtenbuch_ into 165"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "A long string of self-identifications with the sun and other gods, each glossed by a commentary.",
+    "anchor": "CHAPTER XVII. _Chapter whereby one cometh forth by day out"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV. [Illustration: Horus at the Look-out of the Ship.]"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "A litany to Thoth asking that the deceased triumph over his enemies before each sacred circle of gods.",
+    "anchor": "CHAPTER XVIII. [_Introductory._] _The An-māut(1.) saith_:— I come to you,"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "A crown of triumph is placed on the deceased, and Horus is proclaimed victor over his adversaries.",
+    "anchor": "CHAPTER XIX. _Chapter of the Crown of Triumph._ Thy Father"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "A prayer to the Lord of Light asking for a mouth to speak with and for guidance in darkness.",
+    "anchor": "CHAPTER XXI. _Chapter whereby the mouth of a person is"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "The deceased shines from the egg in the unseen world and asks for his mouth to speak before the god.",
+    "anchor": "CHAPTER XXII. _Another Chapter whereby the Mouth of a person"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The deceased asks Ptah and Thoth to open his mouth and loose the muzzles upon it.",
+    "anchor": "CHAPTER XXIII. _Chapter whereby the Mouth of a person is"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Words of Power are gathered for the deceased from every quarter, faster than light.",
+    "anchor": "CHAPTER XXIV. _Chapter whereby the Words of Power are brought"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The deceased asks for his heart and limbs to be restored, so that he can rise and speak in heaven.",
+    "anchor": "CHAPTER XXVI. _Chapter whereby the Heart(1.) is given to a"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The deceased asks the gods who take hearts not to tear out his heart or refashion it by his deeds.",
+    "anchor": "CHAPTER XXVII. _Chapter whereby the Heart of a person is"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The deceased pleads that his whole heart not be torn from him by the divine champions at Heliopolis.",
+    "anchor": "CHAPTER XXVIII. _Chapter whereby the Heart of a person is"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "A messenger is told that the living heart will not be surrendered, and the gods fall before their offerings.",
+    "anchor": "CHAPTER XXIX. _Chapter whereby the Heart of a person may"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Crocodiles are repulsed who come to carry off the deceased's Words of Power.",
+    "anchor": "CHAPTER XXXI. _Chapter whereby the Crocodiles are repulsed who come"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Osiris rises, and the deceased, as Râ, drives back the crocodiles of each quarter of the sky.",
+    "anchor": "CHAPTER XXXII. _Chapter whereby the Crocodiles are repulsed who come"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "A short charm: the deceased is the flame that opens eternity and the lynx goddess drives off the dweller in the shrine.",
+    "anchor": "CHAPTER XXXIV. _Chapter whereby a person is not devoured by"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "The deceased is kept from a serpent, and Osiris is buried with wormwood and reeds.",
+    "anchor": "CHAPTER XXXV. _Chapter whereby the person is not devoured by"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "The deceased lives by the breath of air, accompanies Râ at sunset and repeats his life after death.",
+    "anchor": "CHAPTER XXXVIII. _Chapter whereby one liveth by the breath of"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "A long charm driving back the serpent Apep, bound by the gods, while Râ is triumphant.",
+    "anchor": "CHAPTER XXXIX. _Chapter whereby the Serpent Rekrek is repulsed in"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "A charm against the serpent Haiu and the Eater of the Ass, who is cut off by the gods.",
+    "anchor": "CHAPTER XL. _Chapter whereby the Eater of the Ass is"
+   },
+   {
+    "i": 32,
+    "label": "Chapter 41",
+    "recap": "",
+    "note": "The deceased asks to be glorified before the gods and to avoid the slaughter of the Netherworld.",
+    "anchor": "Chapter 41. 9. Here I follow the general authority of"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "The deceased identifies his body parts with gods and warns the serpent Abur against the block of execution.",
+    "anchor": "CHAPTER XLII. _Chapter whereby one hindereth the slaughter which is"
+   },
+   {
+    "i": 34,
+    "label": "Chapter 71",
+    "recap": "",
+    "note": "Invocations to the Divine Hawk and several gods asking that the deceased be made sound and given long life.",
+    "anchor": "chapter 71. 6. _The god within the Tamarisk._ The rising"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "The deceased declares that he will not die a second time in the Netherworld.",
+    "anchor": "CHAPTER XLIV. _Chapter whereby one dieth not a second time._"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "The deceased says his rising is the rising of Osiris, addressed to future generations of men.",
+    "anchor": "CHAPTER XLVI. _Chapter whereby he that is living is not"
+   },
+   {
+    "i": 37,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Protection of the head at the divine Block of Execution, with its fastenings fixed by gods.",
+    "anchor": "CHAPTER L. _Chapter whereby one cometh not to the divine"
+   },
+   {
+    "i": 38,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "Refusal to eat dirt or drink lye, so the deceased does not stumble into them.",
+    "anchor": "CHAPTER LI. _Chapter whereby one goeth not headlong in the"
+   },
+   {
+    "i": 39,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Refusal of dirt; the deceased asks to eat corn and bread among the gods and sit where he desires.",
+    "anchor": "CHAPTER LII. _Chapter whereby one eateth not dirt in the"
+   },
+   {
+    "i": 40,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "Air given in the Netherworld; the god in Lion form watches over the Egg that Seb has parted from the earth.",
+    "anchor": "CHAPTER LIV. _Chapter whereby air is given in the Netherworld._"
+   },
+   {
+    "i": 41,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Breathing air and command of water; the deceased asks to prevail over those who preside at the Inundation.",
+    "anchor": "CHAPTER LVII. _Chapter for breathing air and command of water"
+   },
+   {
+    "i": 42,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Ferry passage to the Abode of those who have found their faces, naming the parts of the sailing bark.",
+    "anchor": "CHAPTER LVIII. _Chapter for breathing air and command of water._"
+   },
+   {
+    "i": 43,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Water and wind from the sycomore of Nut, linked to the Egg of the Great Cackler.",
+    "anchor": "CHAPTER LIX. _Chapter for breathing air and command of water._"
+   },
+   {
+    "i": 44,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "Drinking water in the Netherworld; the deceased claims the names of Ra and Eternity.",
+    "anchor": "CHAPTER LXII. _Chapter whereby water is drank in the Netherworld._"
+   },
+   {
+    "i": 45,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Coming forth by day from the Netherworld; a long series of identifications and requests addressed to Ra.",
+    "anchor": "CHAPTER LXIV. _Chapter whereby one cometh forth by day from"
+   },
+   {
+    "i": 46,
+    "label": "Chapter I — It Was One Of Those Commemorative And Representative Of The",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter I. It was one of those commemorative and representative"
+   },
+   {
+    "i": 47,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Coming forth by day and prevailing over adversaries; calls on the Moon and the glorified ones.",
+    "anchor": "CHAPTER LXV. _Chapter whereby one cometh forth by day and"
+   },
+   {
+    "i": 48,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "Doors of heaven and earth opened so the deceased can come forth and take possession of his heart and limbs.",
+    "anchor": "CHAPTER LXVIII. _Chapter whereby one cometh forth by day._ Let"
+   },
+   {
+    "i": 49,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Identification with Osiris and Horus; the deceased asks to be made vigorous and to avenge himself.",
+    "anchor": "CHAPTER LXIX. _Otherwise said_: I am a Flaming One, and"
+   },
+   {
+    "i": 50,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "The deceased seizes the winds and gives the breezes to the faithful dead.",
+    "anchor": "CHAPTER LXX. _Another Chapter._ I have come to an end(7.)"
+   },
+   {
+    "i": 51,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "Repeated call to the Hawk and gods to make the deceased sound, with requests for long life.",
+    "anchor": "CHAPTER LXXI. _Chapter whereby one cometh forth by day._(1.) O"
+   },
+   {
+    "i": 52,
+    "label": "Chapter LXXII",
+    "recap": "",
+    "note": "Passage through the Ammehit before the Lords of Rule; the deceased asks for bread, beer and offerings.",
+    "anchor": "CHAPTER LXXII. _Chapter whereby one cometh forth by day and"
+   },
+   {
+    "i": 53,
+    "label": "Chapter LXXIV",
+    "recap": "",
+    "note": "Legs set in motion on earth; the deceased fears the teeth of those who devour in the Netherworld.",
+    "anchor": "CHAPTER LXXIV. _Chapter whereby the legs are set in motion"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LXXV",
+    "recap": "",
+    "note": "Coming out of the Tuat to Heliopolis and receiving a seat there, with the Tet amulet's help.",
+    "anchor": "CHAPTER LXXV. _Chapter whereby one cometh to Heliopolis and receiveth"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LXXVII",
+    "recap": "",
+    "note": "Transformation into the Golden Hawk, which flies, feeds and sits among the great gods.",
+    "anchor": "CHAPTER LXXVII. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LXXVIII",
+    "recap": "",
+    "note": "Transformation into the Sacred Hawk; the deceased asks Horus to clear his paths and claim Osiris's inheritance.",
+    "anchor": "CHAPTER LXXVIII. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LXXIX",
+    "recap": "",
+    "note": "Transformation into Tmu, chief god of the divine cycle; the deceased offers perfume, incense and Maat.",
+    "anchor": "CHAPTER LXXIX. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LXXX",
+    "recap": "",
+    "note": "Transformation into the god who gives light to the darkness; the deceased claims to lighten the darkness.",
+    "anchor": "CHAPTER LXXX. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LXXXII",
+    "recap": "",
+    "note": "Transformation into Ptah; the deceased eats bread and drinks beer among the great gods, refusing dirt.",
+    "anchor": "CHAPTER LXXXII. _Chapter whereby one assumeth the form of Ptah,"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LXXXIII",
+    "recap": "",
+    "note": "Transformation into the Bennu bird; the deceased whirls like a flower and chases all boastfulness.",
+    "anchor": "CHAPTER LXXXIII. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 61,
+    "label": "Chapter LXXXIV",
+    "recap": "",
+    "note": "Transformation into the Hernshaw heron; the deceased strikes the earth and cuts down those who rebel.",
+    "anchor": "CHAPTER LXXXIV. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 62,
+    "label": "Chapter LXXXV",
+    "recap": "",
+    "note": "Transformation into a Soul, so the deceased does not enter the dungeons of the gods of the Tuat.",
+    "anchor": "CHAPTER LXXXV. _Chapter whereby one assumeth the form of a"
+   },
+   {
+    "i": 63,
+    "label": "Chapter LXXXVI",
+    "recap": "",
+    "note": "Transformation into the Swallow; the deceased reports what he saw at Sechem and asks to enter.",
+    "anchor": "CHAPTER LXXXVI. _Chapter whereby one assumeth the form of the"
+   },
+   {
+    "i": 64,
+    "label": "Chapter LXXXIX",
+    "recap": "",
+    "note": "Calls on the gods to bring the deceased's Soul and Shade back to his dead body.",
+    "anchor": "CHAPTER LXXXIX. _Chapter whereby the Soul is united to the"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XC",
+    "recap": "",
+    "note": "Restoring memory to the dead through Words of Power; only one damaged copy of this chapter is known.",
+    "anchor": "CHAPTER XC. _Chapter whereby Memory is restored(1.) to a person._"
+   },
+   {
+    "i": 66,
+    "label": "Chapter XCI",
+    "recap": "",
+    "note": "Securing the Soul from imprisonment at the doors of the Netherworld so it can come and go.",
+    "anchor": "CHAPTER XCI. _Chapter whereby the Soul is secured from imprisonment"
+   },
+   {
+    "i": 67,
+    "label": "Chapter XCII",
+    "recap": "",
+    "note": "Opening the tomb to the Soul and Shade so the deceased can come forth by day.",
+    "anchor": "CHAPTER XCII. _Chapter whereby the Tomb is opened to the"
+   },
+   {
+    "i": 68,
+    "label": "Chapter XCIII",
+    "recap": "",
+    "note": "Protection against being carried off to the East, where fiends would hold a feast against the deceased.",
+    "anchor": "CHAPTER XCIII. _Chapter whereby one avoideth being conveyed to the"
+   },
+   {
+    "i": 69,
+    "label": "Chapter XCIV",
+    "recap": "",
+    "note": "Prayer for the palette and inkstand of Thoth; the deceased brings writings and Maat to Horus and Ra.",
+    "anchor": "CHAPTER XCIV. _Chapter whereby one prayeth for a Palette and"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XCV",
+    "recap": "",
+    "note": "Protection of the Great One against assault, and strength for the sword of Thoth in the storm.",
+    "anchor": "CHAPTER XCV. _Chapter whereby is opened the place wherein Thoth"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XCVII",
+    "recap": "",
+    "note": "Said at the Bark; the deceased asks the four Glorified ones to be propitiated and purified in the lake.",
+    "anchor": "CHAPTER XCVII. _Said at the Bark_: Staff of Anubis, may"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XCVIII",
+    "recap": "",
+    "note": "Sailing a ship across the sky under the Leg in the North, while stars and Shu lift the ladder.",
+    "anchor": "CHAPTER XCVIII. _Chapter whereby one saileth a ship in the"
+   },
+   {
+    "i": 73,
+    "label": "Chapter XCIX",
+    "recap": "",
+    "note": "Sailing a ship in the Netherworld; the deceased names the parts of the boat and asks for food.",
+    "anchor": "CHAPTER XCIX. _Chapter whereby one Saileth a Ship in the"
+   },
+   {
+    "i": 74,
+    "label": "Chapter C",
+    "recap": "",
+    "note": "Conveying the divine Heron to the East; the deceased fastens his tackle and asks Isis for strength.",
+    "anchor": "CHAPTER C. _The Book whereby the glorified one is made"
+   },
+   {
+    "i": 75,
+    "label": "Chapter CI",
+    "recap": "",
+    "note": "Safeguards of the Bark of Ra; the deceased, a powerful Chu, asks Ra to make him sound.",
+    "anchor": "CHAPTER CI. _Chapter of the Safeguards of the Bark of"
+   },
+   {
+    "i": 76,
+    "label": "Chapter CII",
+    "recap": "",
+    "note": "Entering the Bark of Ra; the deceased asks to be lifted aboard, healed and given charge of the convoy.",
+    "anchor": "CHAPTER CII. _Chapter whereby one entereth into the Bark of"
+   },
+   {
+    "i": 77,
+    "label": "Chapter CV",
+    "recap": "",
+    "note": "Propitiating the Ka; the deceased asks his Ka for strength and soundness and pardon of his wrongs.",
+    "anchor": "CHAPTER CV. _Chapter whereby one propitiateth_(1.) _the Ka._ Hail to"
+   },
+   {
+    "i": 78,
+    "label": "Chapter CVI",
+    "recap": "",
+    "note": "Largess at Hat-ka-Ptah; the deceased asks for bread and beer and to be carried in the divine ship.",
+    "anchor": "CHAPTER CVI. _Chapter whereby a largess is presented at Hat-ka-Ptah._(1.)"
+   },
+   {
+    "i": 79,
+    "label": "Chapter CVIII",
+    "recap": "",
+    "note": "Powers of the West: a serpent on a hill, and the binding of Sutu in his prison with a chain of steel.",
+    "anchor": "CHAPTER CVIII. _Chapter whereby one knoweth the Powers of the"
+   },
+   {
+    "i": 80,
+    "label": "Chapter CIX",
+    "recap": "",
+    "note": "Powers of the East: the Eastern gate of heaven, the Garden of Aarru and its reapers, and the Star of Dawn.",
+    "anchor": "CHAPTER CIX. _Chapter whereby one knoweth the Powers of the"
+   },
+   {
+    "i": 81,
+    "label": "Chapter CXII",
+    "recap": "",
+    "note": "Powers of Pu: Horus's eye wounded by Sutu in the form of a black swine, and the gods' decree about the swine.",
+    "anchor": "CHAPTER CXII. _Chapter whereby one knoweth the Powers of Pu._[(1.)]"
+   },
+   {
+    "i": 82,
+    "label": "Chapter CXIII",
+    "recap": "",
+    "note": "Powers of Nechen: Horus's arms restored as fishes caught in the net of Sebak, and Horus's guards named.",
+    "anchor": "CHAPTER CXIII. _Chapter whereby one knoweth the Powers of Nechen._(1.)"
+   },
+   {
+    "i": 83,
+    "label": "Chapter CXIV",
+    "recap": "",
+    "note": "Powers of Hermopolis: Maat and Neith, the Eye restored, and the reckoning of the moon's phases.",
+    "anchor": "CHAPTER CXIV. _Chapter whereby one knoweth the Powers of Hermopolis._"
+   },
+   {
+    "i": 84,
+    "label": "Chapter CXV",
+    "recap": "",
+    "note": "Coming forth into heaven and the Powers of Heliopolis; the deceased names Ra, Shu and Tefnut.",
+    "anchor": "CHAPTER CXV. _Chapter whereby one cometh forth into Heaven, and"
+   },
+   {
+    "i": 85,
+    "label": "Chapter CXVI",
+    "recap": "",
+    "note": "Powers of Hermopolis: Thoth, Sau and Tmu are named, and filth and lye are avoided.",
+    "anchor": "CHAPTER CXVI. _Chapter whereby one knoweth the Power of Hermopolis._"
+   },
+   {
+    "i": 86,
+    "label": "Chapter CX",
+    "recap": "",
+    "note": "The Garden of Hotepit and Aarru; the deceased sails, ploughs, eats and loves in the Elysian fields.",
+    "anchor": "CHAPTER CX. _The Beginning of the Chapters of the Garden"
+   },
+   {
+    "i": 87,
+    "label": "Chapter CXVII",
+    "recap": "",
+    "note": "The blissful path at Restau; the deceased claims triumph over adversaries before Osiris.",
+    "anchor": "CHAPTER CXVII. _Chapter whereby one taketh the blissful path at"
+   },
+   {
+    "i": 88,
+    "label": "Chapter CXIX",
+    "recap": "",
+    "note": "Entering or leaving Restau; the deceased worships Osiris and praises the effluxes that flow from him.",
+    "anchor": "CHAPTER CXIX. _Chapter whereby one entereth or goeth forth from"
+   },
+   {
+    "i": 89,
+    "label": "Chapter CXXIII",
+    "recap": "",
+    "note": "Entering the Great House; Thoth says he balanced Horus and Sutu and rescued the Atu from its backward course.",
+    "anchor": "CHAPTER CXXIII. _Chapter_(1.) _whereby one entereth into the Great House._"
+   },
+   {
+    "i": 90,
+    "label": "Chapter CXXIV",
+    "recap": "",
+    "note": "Coming to the Divine Circle of Osiris; the deceased's soul builds a hall in Tattu and he claims to be better equipped.",
+    "anchor": "CHAPTER CXXIV. _Chapter whereby one cometh to the Divine Circle"
+   },
+   {
+    "i": 91,
+    "label": "Part I",
+    "recap": "",
+    "note": "Part I: arriving at the Hall of Righteousness, the deceased declares himself free of wrong before Osiris's judges.",
+    "anchor": "PART I. Said on arriving at the Hall of Righteousness,"
+   },
+   {
+    "i": 92,
+    "label": "Part II",
+    "recap": "",
+    "note": "Part II: the deceased answers the forty-two gods one by one, each time denying a particular sin.",
+    "anchor": "PART II. 1. Oh thou of long strides, who makest"
+   },
+   {
+    "i": 93,
+    "label": "Part III",
+    "recap": "",
+    "note": "Part III: the dead man speaks to the gods of the Tuat and asks to be cleared before the Hall of Righteousness.",
+    "anchor": "PART III. [Said upon approaching to the gods who are"
+   },
+   {
+    "i": 94,
+    "label": "Introduction — The Notes In This Place Must Be Confined To The Text And",
+    "recap": "",
+    "note": "Editor's notes on Chapter 125: its three parts, the forty-two assessors and the Two Eyes symbolism.",
+    "anchor": "Introduction. The notes in this place must be confined to"
+   },
+   {
+    "i": 95,
+    "label": "Chapter CXXVI",
+    "recap": "",
+    "note": "The four Harbingers are asked to end the dead man's ills and open the way to Restau and Amenta.",
+    "anchor": "CHAPTER CXXVI. Oh ye four Harbingers(1.) who sit at the"
+   },
+   {
+    "i": 96,
+    "label": "Chapter CXXVII",
+    "recap": "",
+    "note": "An invocation to the gods of the Bounds, asking them to open the gates so the dead man may pass freely.",
+    "anchor": "CHAPTER CXXVII. _The Book_(1.) _for invoking the gods of the"
+   },
+   {
+    "i": 97,
+    "label": "Chapter CXXVIII",
+    "recap": "",
+    "note": "A hymn to Osiris, with Horus raising his father and restoring him to life.",
+    "anchor": "CHAPTER CXXVIII. _Invocation of Osiris._ Hail to thee, Osiris Unneferu,"
+   },
+   {
+    "i": 98,
+    "label": "Chapter CXXX",
+    "recap": "",
+    "note": "A chapter for the Bark of Rā: the gates open and the dead man sails with the sun-god past Apepi.",
+    "anchor": "CHAPTER CXXX. _A Book whereby the Soul is made to"
+   },
+   {
+    "i": 99,
+    "label": "Chapter CXXXI",
+    "recap": "",
+    "note": "The dead man asks to sail beside Rā in the night bark and to take the crown.",
+    "anchor": "CHAPTER CXXXI. _Chapter whereby one proceedeth into Heaven by the"
+   },
+   {
+    "i": 100,
+    "label": "Chapter CXXXII",
+    "recap": "",
+    "note": "A short chapter in which the dead man declares himself the Lion-god and the Eye of Horus, without defect.",
+    "anchor": "CHAPTER CXXXII. _Chapter whereby a person is enabled to go"
+   },
+   {
+    "i": 101,
+    "label": "Chapter CXXXIII",
+    "recap": "",
+    "note": "The dead man gains might among the gods on his journey through the Netherworld, with instructions for a boat image.",
+    "anchor": "CHAPTER CXXXIII. _Book whereby the Deceased acquireth Might(1.) in the"
+   },
+   {
+    "i": 102,
+    "label": "Chapter CXXXIV",
+    "recap": "",
+    "note": "The dead man is protected from fiends and enemies of Osiris, and a hawk in a boat is anointed and offered to.",
+    "anchor": "CHAPTER CXXXIV. _Chapter whereby the Deceased acquireth might._ Hail to"
+   },
+   {
+    "i": 103,
+    "label": "Chapter CXXXV",
+    "recap": "",
+    "note": "Recited when the Moon renews itself: Horus drives off the storm and the dead man escapes a second death.",
+    "anchor": "CHAPTER CXXXV. _Another chapter recited when the Moon renews itself"
+   },
+   {
+    "i": 104,
+    "label": "Chapter CXXXVIII",
+    "recap": "",
+    "note": "The dead man asks to enter Abydos and claims the land as Horus, heir of the Red Land.",
+    "anchor": "CHAPTER CXXXVIII. _Chapter whereby one is enabled to enter into"
+   },
+   {
+    "i": 105,
+    "label": "Chapter CXXXIX",
+    "recap": "",
+    "note": "A note that this chapter repeats Chapter 123, then Naville's preface on finishing Renouf's translation.",
+    "anchor": "CHAPTER CXXXIX. Identical with CHAPTER CXXIII. _This completes Sir P."
+   },
+   {
+    "i": 106,
+    "label": "Chapter CXL",
+    "recap": "",
+    "note": "Read on the last day of Mechir when the Eye is full, with a list of offerings for Rā and the gods.",
+    "anchor": "CHAPTER CXL. _The book read on the last day of"
+   },
+   {
+    "i": 107,
+    "label": "Chapter CXLIV",
+    "recap": "",
+    "note": "The seven gates are listed with their keepers, wardens and heralds, and the dead man greets each one.",
+    "anchor": "CHAPTER CXLIV. =Brit. Mus. Pap. Brocklehurst II.= ] ------------------------------------------------------------------------ PLATE"
+   },
+   {
+    "i": 108,
+    "label": "Chapter CXLVII",
+    "recap": "",
+    "note": "The dead man speaks at each of the seven gates, saying the keepers' names and claiming passage.",
+    "anchor": "CHAPTER CXLVII. The first gate. The name of the doorkeeper"
+   },
+   {
+    "i": 109,
+    "label": "Chapter CXLVIII",
+    "recap": "",
+    "note": "Sustenance for the dead: the seven cows and the four rudders are asked for bread, drink and protection.",
+    "anchor": "CHAPTER CXLVIII. _Giving sustenance_(1.) _to the deceased in the Netherworld,"
+   },
+   {
+    "i": 110,
+    "label": "Chapter CXLIX",
+    "recap": "",
+    "note": "The fifteen domains of the Netherworld are named with their guardians, and the dead man asks to pass each.",
+    "anchor": "CHAPTER CXLIX. The first domain. O this domain of the"
+   },
+   {
+    "i": 111,
+    "label": "Chapter CL",
+    "recap": "",
+    "note": "A note on the vignettes of Chapter 149, naming its domains and the gods who guard them.",
+    "anchor": "Chapter CL. NOTES. This is not a separate chapter: it"
+   },
+   {
+    "i": 112,
+    "label": "Chapter CLI",
+    "recap": "",
+    "note": "Protective words spoken by Anubis, Isis, Nephthys, the wall figures, the statuettes and the four genii.",
+    "anchor": "CHAPTER CLI. (_a_) Words of Anubis. Thy right eye is"
+   },
+   {
+    "i": 113,
+    "label": "Chapter CLII",
+    "recap": "",
+    "note": "A house is built on earth for the dead man, and Osiris and the gods praise it.",
+    "anchor": "CHAPTER CLII. _The Chapter of building a house_(1.) _on earth._"
+   },
+   {
+    "i": 114,
+    "label": "Chapter 161",
+    "recap": "",
+    "note": "The dead man names the fowlers, fishers and their gear, so that they cannot catch him in the net.",
+    "anchor": "CHAPTER 161. =Louvre, III, 93.= ] ------------------------------------------------------------------------ CHAPTER CLIIIA. _The"
+   },
+   {
+    "i": 115,
+    "label": "Chapter CLIV",
+    "recap": "",
+    "note": "The dead man asks Osiris and Tmu to keep his body from rot, worms and decay.",
+    "anchor": "CHAPTER CLIV. _The Chapter of not letting the body decay(1.)"
+   },
+   {
+    "i": 116,
+    "label": "Chapter CLV",
+    "recap": "",
+    "note": "The Tat of gold: a backbone amulet placed on the neck of the mummy so the dead may come forth by day.",
+    "anchor": "CHAPTER CLV. _Chapter of the Tat of gold._(1.) Here is"
+   },
+   {
+    "i": 117,
+    "label": "Chapter CLVI",
+    "recap": "",
+    "note": "The buckle of carnelian: the magic of Isis guards the dead man and opens every way to him.",
+    "anchor": "CHAPTER CLVI. _Chapter of the buckle of carnelian, which is"
+   },
+   {
+    "i": 118,
+    "label": "Chapter CLVII",
+    "recap": "",
+    "note": "The vulture of gold placed on the neck, under which Isis protects the dead man on the day of the funeral.",
+    "anchor": "CHAPTER CLVII. _Chapter of the vulture of gold, put on"
+   },
+   {
+    "i": 119,
+    "label": "Chapter CLIX",
+    "recap": "",
+    "note": "The column of green felspar placed on the neck, with a text that is partly unintelligible.",
+    "anchor": "CHAPTER CLIX. _The Chapter of the column of green Felspar,_(1.)"
+   },
+   {
+    "i": 120,
+    "label": "Chapter CLX",
+    "recap": "",
+    "note": "The column of green felspar speaks: the stone cannot be crushed, so the dead man's limbs cannot be crushed.",
+    "anchor": "CHAPTER CLX. _Giving the column of green Felspar._ I am"
+   },
+   {
+    "i": 121,
+    "label": "Chapter CLXI",
+    "recap": "",
+    "note": "Four winds open the doors of heaven for whoever has these figures on his coffin.",
+    "anchor": "CHAPTER CLXI. _The Chapter of unfastening the opening in the"
+   },
+   {
+    "i": 122,
+    "label": "Chapter CLXII",
+    "recap": "",
+    "note": "A gold cow to be placed on the neck or under the head, so that flames guard the dead man like the sun-god.",
+    "anchor": "CHAPTER CLXII. LEPSIUS, Todtenbuch. ] [Illustration: CHAPTER CLXIV. LEPSIUS, Todtenbuch.]"
+   },
+   {
+    "i": 123,
+    "label": "Chapter CLXIII",
+    "recap": "",
+    "note": "A magic chapter against worms and devourers: the body is kept whole and the soul is restored to it.",
+    "anchor": "CHAPTER CLXIII. _Chapters brought from another book, in addition to"
+   },
+   {
+    "i": 124,
+    "label": "Chapter CLXIV",
+    "recap": "",
+    "note": "Hymn to the goddesses Sekhet and Bast, with a three-faced figure described for the amulet.",
+    "anchor": "CHAPTER CLXIV. _Another Chapter._ Hail, Sekhet, Bast, daughter of Rā,"
+   },
+   {
+    "i": 125,
+    "label": "Chapter CLXV",
+    "recap": "",
+    "note": "Hymn of many divine names that sets the deceased to drink water and shine like a star.",
+    "anchor": "CHAPTER CLXV. _Chapter of landing and not being obscured, so"
+   },
+   {
+    "i": 126,
+    "label": "Chapter CLXVI",
+    "recap": "",
+    "note": "Short spell of waking and rising, said over the head-rest, so the head is never taken away.",
+    "anchor": "CHAPTER CLXVI. _Chapter of the Pillow._ Awake! thy sufferings are"
+   },
+   {
+    "i": 127,
+    "label": "Chapter CLXVIII",
+    "recap": "",
+    "note": "Gods and genii of the Tuat grant blessings; the chapter is described by its pictures and is not translated.",
+    "anchor": "CHAPTER CLXVIII. Chapter 168 should not have been placed among"
+   },
+   {
+    "i": 128,
+    "label": "Chapter CLXIX",
+    "recap": "",
+    "note": "Spell for raising the funereal bed, restoring the dead man's limbs, senses and food.",
+    "anchor": "CHAPTER CLXIX. _Chapter of raising the funereal Bed._ Thou art"
+   },
+   {
+    "i": 129,
+    "label": "Chapter CLXX",
+    "recap": "",
+    "note": "Spell for arranging the funereal bed; the gods greet the dead man as he rises and goes to his house.",
+    "anchor": "CHAPTER CLXX. _Chapter of arranging the funereal Bed._ Thy limbs"
+   },
+   {
+    "i": 130,
+    "label": "Chapter CLXXI",
+    "recap": "",
+    "note": "Prayer to the gods for a pure garment, so that all wrong in the dead man is destroyed.",
+    "anchor": "CHAPTER CLXXI _Chapter of wrapping up (the deceased) in a"
+   },
+   {
+    "i": 131,
+    "label": "Chapter CLXXII",
+    "recap": "",
+    "note": "Long hymn praising each limb of the dead man, with food offered and the gods greeting him.",
+    "anchor": "CHAPTER CLXXII. _Beginning of the Chapter of reciting the ceremonies"
+   },
+   {
+    "i": 132,
+    "label": "Chapter CLXXIII",
+    "recap": "",
+    "note": "Horus speaks to Osiris, listing deeds of avenging and providing, so the dead man is glorified.",
+    "anchor": "CHAPTER CLXXIII. _The addresses of Horus to his father when"
+   },
+   {
+    "i": 133,
+    "label": "Chapter CLXXIV",
+    "recap": "",
+    "note": "Spell for the Chu to come out as a star, its words drawn from the Pyramid of Unas.",
+    "anchor": "CHAPTER CLXXIV. _Chapter of causing the Chu to come out"
+   },
+   {
+    "i": 134,
+    "label": "Chapter CLXXV",
+    "recap": "",
+    "note": "Speech to Thoth and Tmu, complaining of enemies and asking for glory in the dark place.",
+    "anchor": "CHAPTER CLXXV. _Chapter of not dying a second death in"
+   },
+   {
+    "i": 135,
+    "label": "Chapter CLXXVII",
+    "recap": "",
+    "note": "Spell to raise the Chu and give him life in the Netherworld, with Nut and Horus named.",
+    "anchor": "CHAPTER CLXXVII. _Chapter of raising the Chu, of vivifying his"
+   },
+   {
+    "i": 136,
+    "label": "Chapter CLXXVIII",
+    "recap": "",
+    "note": "Spell giving the body eyes, ears and a head, with bread, water and offerings from the gods.",
+    "anchor": "CHAPTER CLXXVIII. _Chapter of raising the body, of giving it"
+   },
+   {
+    "i": 137,
+    "label": "Chapter CLXXIX",
+    "recap": "",
+    "note": "Spell for coming out of yesterday into today, with the dead man defeating his enemy.",
+    "anchor": "CHAPTER CLXXIX. _Chapter of coming forth when going out of"
+   },
+   {
+    "i": 138,
+    "label": "Chapter CLXXX",
+    "recap": "",
+    "note": "Litany praising Rā in the Tuat, with requests to be towed and guided among the blessed gods.",
+    "anchor": "CHAPTER CLXXX. _Chapter of coming forth by day, of giving"
+   },
+   {
+    "i": 139,
+    "label": "Chapter CLXXXI",
+    "recap": "",
+    "note": "Greeting to Osiris, lord of Ta-tsert, with a hope that the dead man shares his life and power.",
+    "anchor": "CHAPTER CLXXXI. _Chapter of arriving before the Divine circle of"
+   },
+   {
+    "i": 140,
+    "label": "Chapter CLXXXII",
+    "recap": "",
+    "note": "Hymn spoken by Thoth to revive Osiris, giving breath to his motionless heart and praising his rising.",
+    "anchor": "CHAPTER CLXXXII. _Book of vivifying(1.) Osiris, of giving air to"
+   },
+   {
+    "i": 141,
+    "label": "Chapter CLXXXIII",
+    "recap": "",
+    "note": "Hymn in which Thoth praises Osiris, offers Maat, and speaks of Horus receiving the throne.",
+    "anchor": "CHAPTER CLXXXIII. _Adoration to Osiris, giving him praise, bowing down"
+   },
+   {
+    "i": 142,
+    "label": "Chapter CLXXXV",
+    "recap": "",
+    "note": "Hymn to Osiris, the prince of eternity, asking to be given a place among the living in his train.",
+    "anchor": "CHAPTER CLXXXV. _Giving praise to Osiris, falling on the earth"
+   },
+   {
+    "i": 143,
+    "label": "Chapter CLXXXVI",
+    "recap": "",
+    "note": "Short prayer to Hathor, lady of the West, asking to be at the head of her attendants.",
+    "anchor": "CHAPTER CLXXXVI. _Adoration to Hathor, the lady of the West,"
+   }
+  ]
+ }
+}

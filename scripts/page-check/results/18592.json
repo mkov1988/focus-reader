@@ -1,0 +1,150 @@
+{
+ "id": "18592",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The author was listed as a cast member, the Fort Necessity recap gave away its outcome, and the Saratoga title revealed the result.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "The author is not a character; the history is told impersonally in the third person.",
+   "index": 4,
+   "old": "John Marshall, the narrator, a fellow Virginian who writes with a lawyer's care and a soldier's memory.",
+   "new": ""
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Tells how the siege ends.",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A hastily built stockade is attacked from ten in the morning until dark, and terms are signed in the night.",
+   "new": "A hastily built stockade faces a far larger French force, its defenders fighting from a ditch nearly filled with mud and water.",
+   "anchor": "the French, amounting to about fifteen hundred men, commanded by Monsieur de Villier"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The title gives away how the British army's predicament ends.",
+   "index": 10,
+   "part_field": "label",
+   "old": "A treaty at Saratoga",
+   "new": "Hemmed in at Saratoga",
+   "anchor": "Nothing could be more hopeless than the condition of the British army"
+  }
+ ],
+ "page": {
+  "hook": "A young surveyor rides into the wilderness with a governor's letter and comes out, years later, commanding an army that has almost nothing.",
+  "era": "Revolutionary-era America, 1732 to 1778",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Slow and dispatch-like: dates in the margin, long letters quoted whole, and footnotes that argue with the text, though the battle chapters move briskly.",
+  "pace": 1,
+  "cast": [
+   "George Washington, a Virginia surveyor with a taste for soldiering, sent as an envoy into the wilderness at twenty-one.",
+   "Robert Dinwiddie, the Lieutenant Governor whose orders arrive faster than his money or his wagons.",
+   "General Braddock, a regular officer so attached to the usages of European war that he levels every mole-hill on the march.",
+   "Sir William Howe, the opposing commander, patient, unhurried, and reluctant to storm a strong position.",
+   "John Marshall, the narrator, a fellow Virginian who writes with a lawyer's care and a soldier's memory."
+  ],
+  "themes": [
+   "duty",
+   "endurance",
+   "command",
+   "independence"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Virginia boyhood",
+    "recap": "A planter's son loses his father early, takes work as a frontier surveyor, and is sent as an envoy into unmapped country.",
+    "note": "",
+    "anchor": "George Washington, the third son of Augustine Washington, was born on the 22d"
+   },
+   {
+    "i": 1,
+    "label": "The ditch at Fort Necessity",
+    "recap": "A hastily built stockade is attacked from ten in the morning until dark, and terms are signed in the night.",
+    "note": "",
+    "anchor": "the French, amounting to about fifteen hundred men, commanded by Monsieur de Villier"
+   },
+   {
+    "i": 2,
+    "label": "March to the Monongahela",
+    "recap": "A young volunteer aide, ill with fever, urges speed on a general who halts to bridge every brook.",
+    "note": "",
+    "anchor": "General Braddock, being informed of his merit, his knowledge of the country"
+   },
+   {
+    "i": 3,
+    "label": "Chosen to command",
+    "recap": "Years of quiet estate management end when a congress at Philadelphia looks for one man to lead its forces.",
+    "note": "",
+    "anchor": "The attention of Colonel Washington, for several years after his marriage, was principally directed"
+   },
+   {
+    "i": 4,
+    "label": "Designs upon Canada",
+    "recap": "Congress gambles on seizing a lightly defended province before it can be used as a base against the colonies.",
+    "note": "",
+    "anchor": "Serious dissatisfaction prevailed in Canada. The measures of administration had disquieted the British settlers"
+   },
+   {
+    "i": 5,
+    "label": "Storm in a snowstorm",
+    "recap": "Four divisions move against a walled town under driving snow, along paths so narrow the columns stretch thin.",
+    "note": "",
+    "anchor": "Between four and five in the morning, the signal was given"
+   },
+   {
+    "i": 6,
+    "label": "A fleet off New York",
+    "recap": "Sails appear off Sandy Hook while politicians debate, and troops land unopposed on Staten Island.",
+    "note": "",
+    "anchor": "While congress was deliberating in Philadelphia on the great question of independence"
+   },
+   {
+    "i": 7,
+    "label": "Manoeuvred out of position",
+    "recap": "Rather than storm a strong camp, the British work to turn its rear and cut the river above it.",
+    "note": "",
+    "anchor": "The armies did not long retain their position on York Island."
+   },
+   {
+    "i": 8,
+    "label": "Crossing in the ice",
+    "recap": "A night crossing in snow, hail and floating ice is timed so three columns strike a river town at once.",
+    "note": "",
+    "anchor": "In the plan of attack which had been digested, it was proposed"
+   },
+   {
+    "i": 9,
+    "label": "Late afternoon at Brandywine",
+    "recap": "A flanking column arrives after a seventeen-mile circuit, and the hastily reformed line begins to break from the right.",
+    "note": "",
+    "anchor": "On perceiving the Americans, the British army was formed in order of battle"
+   },
+   {
+    "i": 10,
+    "label": "A treaty at Saratoga",
+    "recap": "Boxed in with three days' provisions, a general calls a council of his officers and opens a negotiation.",
+    "note": "",
+    "anchor": "Nothing could be more hopeless than the condition of the British army"
+   },
+   {
+    "i": 11,
+    "label": "Winter without provisions",
+    "recap": "Meat unfit to eat gives way to no meat at all, and the commander is pushed toward seizing food from farmers.",
+    "note": "",
+    "anchor": "The present total failure of all supply was preceded, for a few days"
+   }
+  ]
+ }
+}

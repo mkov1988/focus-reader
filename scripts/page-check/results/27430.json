@@ -1,0 +1,151 @@
+{
+ "id": "27430",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed John Adams's cast line to match how he is first met, and retitled part 6, whose recap did not match where it begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "describes Adams late in the book, not when first met as a peace negotiator",
+   "index": 5,
+   "old": "John Adams, back from England weary of representing a country nobody respects",
+   "new": "John Adams, the blunt New Englander helping negotiate peace in Paris"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here turns to calls for stronger government and choosing delegates",
+   "index": 6,
+   "part_field": "label",
+   "old": "Debt in the countryside",
+   "new": "Calls for a stronger union",
+   "anchor": "Part of the distress in Massachusetts could be traced to the inability of Congress"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here turns to calls for stronger government and choosing delegates",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Massachusetts farmers, crushed by taxes and lawsuits and losing homesteads to foreclosure, begin turning their anger on lawyers, judges and merchants.",
+   "new": "Distress in Massachusetts wins converts to a stronger national government, and states begin choosing delegates for a convention, Virginia naming Washington.",
+   "anchor": "Part of the distress in Massachusetts could be traced to the inability of Congress"
+  }
+ ],
+ "page": {
+  "hook": "The young republic nearly fell apart before it began: mutinous soldiers, worthless paper money, armed farmers, and a summer of secret argument in Philadelphia.",
+  "era": "1780s post-Revolutionary America",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "thrilling",
+   "philosophical"
+  ],
+  "pacing": "Dense and argument-heavy, with long stretches of finance, land claims and constitutional theory, but Fiske breaks these up with vivid, briskly told set pieces and a lot of dry wit.",
+  "pace": 2,
+  "cast": [
+   "George Washington, the general everyone trusts, who wants nothing more than to go home to his farm",
+   "Alexander Hamilton, a brilliant, fearless young lawyer who arrived from the West Indies as a boy",
+   "Benjamin Franklin, the elderly philosopher whose homely jokes defuse a roomful of angry men",
+   "Samuel Adams, the old revolutionary with an unbending idea of what a republic owes itself",
+   "Daniel Shays, a former Continental army captain who ends up leading indebted farmers",
+   "John Adams, back from England weary of representing a country nobody respects"
+  ],
+  "themes": [
+   "union",
+   "debt",
+   "compromise",
+   "liberty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A ministry falls",
+    "recap": "Lord North's government collapses in London, and the Whig politicians who had openly cheered the American cause find themselves suddenly near power.",
+    "note": "",
+    "anchor": "The 20th of March, 1782, the day which witnessed the fall of Lord"
+   },
+   {
+    "i": 1,
+    "label": "The war ends",
+    "recap": "Word of the peace treaty reaches America, hostilities formally cease, and furloughed soldiers walk home to farms they have not seen in years.",
+    "note": "",
+    "anchor": "The preliminary articles had been signed at Paris on the 20th of"
+   },
+   {
+    "i": 2,
+    "label": "Washington gives up command",
+    "recap": "Washington says goodbye to his officers, hands in an itemised account of his own expenses, resigns before Congress, and goes home to Mount Vernon.",
+    "note": "",
+    "anchor": "At Fraunces's Tavern, near the ferry, he took leave of the officers"
+   },
+   {
+    "i": 3,
+    "label": "A widow sues",
+    "recap": "A New York widow sues for her confiscated house, and the young lawyer who takes the unpopular other side sets off a pamphlet war.",
+    "note": "",
+    "anchor": "Elizabeth Rutgers was a widow, who had fled from New York after"
+   },
+   {
+    "i": 4,
+    "label": "The paper money craze",
+    "recap": "State after state prints its own currency, and each attempt to force people to accept it at face value drives the value down faster.",
+    "note": "",
+    "anchor": "North Carolina issued a large amount of paper, and, in order to"
+   },
+   {
+    "i": 5,
+    "label": "Who owns the west",
+    "recap": "Old royal charters leave four states claiming the same enormous wilderness beyond the mountains, and the claims cannot all be true.",
+    "note": "",
+    "anchor": "When England began to contend with France and Spain for the possession"
+   },
+   {
+    "i": 6,
+    "label": "Debt in the countryside",
+    "recap": "Massachusetts farmers, crushed by taxes and lawsuits and losing homesteads to foreclosure, begin turning their anger on lawyers, judges and merchants.",
+    "note": "",
+    "anchor": "Part of the distress in Massachusetts could be traced to the inability of Congress"
+   },
+   {
+    "i": 7,
+    "label": "Behind closed doors",
+    "recap": "The Philadelphia convention shuts its doors, rumours of monarchy fly through the country, and Washington rises to warn the delegates against half measures.",
+    "note": "",
+    "anchor": "The Federal Convention did wisely in withholding its debates from the knowledge"
+   },
+   {
+    "i": 8,
+    "label": "A hair's breadth compromise",
+    "recap": "With the convention close to breaking up over how states should be counted, two Connecticut delegates float a compromise that nobody much likes.",
+    "note": "",
+    "anchor": "When things were looking darkest, Oliver Ellsworth and Roger Sherman suggested a"
+   },
+   {
+    "i": 9,
+    "label": "Sent to the states",
+    "recap": "The finished draft goes to Congress amid determined opposition, and is passed on to the states, splitting the country into two new parties.",
+    "note": "",
+    "anchor": "It was on the 17th of September, 1787, that the Federal Convention broke"
+   },
+   {
+    "i": 10,
+    "label": "Essays for a hostile state",
+    "recap": "Facing a convention packed with opponents in New York, Hamilton enlists two collaborators to explain the new plan in a run of newspaper essays.",
+    "note": "",
+    "anchor": "It soon occurred to Hamilton that it would be well worth while"
+   },
+   {
+    "i": 11,
+    "label": "The journey to New York",
+    "recap": "Washington leaves Mount Vernon again, is met with flowers and arches along the road, and takes the oath of office before a packed street.",
+    "note": "",
+    "anchor": "On the 14th of April Washington was informed of his election, and on"
+   }
+  ]
+ }
+}

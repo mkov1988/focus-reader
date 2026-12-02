@@ -1,0 +1,103 @@
+{
+ "id": "21615",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were cut-off text, one title and two notes did not match the text that begins there; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off quotation, not a chapter name",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — \"As For Myself, I Have Been Unceasingly Occupied For Such A",
+   "new": "The Labours of Scholars",
+   "anchor": "preface. \"As for myself, I have been unceasingly occupied for"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about scholars' toil and writers' humble lodgings, not the book's own preface",
+   "index": 0,
+   "part_field": "note",
+   "old": "The author's preface on how the Curiosities came to be written and revised over fifty years.",
+   "new": "Anecdotes of scholars' long working hours and the modest homes where writers produced their work.",
+   "anchor": "preface. \"As for myself, I have been unceasingly occupied for"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 1,
+   "part_field": "label",
+   "old": "Conclusion — It Does Not Require Much Penetration To Observe That _cyrus_",
+   "new": "Scudery's Romances",
+   "anchor": "conclusion. It does not require much penetration to observe that"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "'Canto II' does not describe the anecdote that begins here",
+   "index": 2,
+   "part_field": "label",
+   "old": "Canto II",
+   "new": "Querno, Laureate of Leo X",
+   "anchor": "CANTO II. This man was made laureat, for the joke's"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is a prose anecdote about Querno, not Dunciad verses",
+   "index": 2,
+   "part_field": "note",
+   "old": "Verses from the Dunciad on Querno, a poor poet crowned laureate by Leo X.",
+   "new": "Querno, a tipsy buffoon poet whom Leo X crowned laureate as a joke.",
+   "anchor": "CANTO II. This man was made laureat, for the joke's"
+  }
+ ],
+ "page": {
+  "hook": "A son's memoir of his father opens a collection of literary anecdotes and curious facts about books, authors and their ways.",
+  "era": "18th-century England, literary anecdotes",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "Short essays of anecdote and quotation that move briskly from one example to the next, plain in tone with some sly jokes, though the pace varies by piece.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "books",
+   "scholarship",
+   "curiosity",
+   "authors",
+   "customs"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — \"As For Myself, I Have Been Unceasingly Occupied For Such A",
+    "recap": "",
+    "note": "The author's preface on how the Curiosities came to be written and revised over fifty years.",
+    "anchor": "preface. \"As for myself, I have been unceasingly occupied for"
+   },
+   {
+    "i": 1,
+    "label": "Conclusion — It Does Not Require Much Penetration To Observe That _cyrus_",
+    "recap": "",
+    "note": "Menage defends Scudery's long romances as epic poems; a French critic grants they are tedious but praises their inventions.",
+    "anchor": "conclusion. It does not require much penetration to observe that"
+   },
+   {
+    "i": 2,
+    "label": "Canto II",
+    "recap": "",
+    "note": "Verses from the Dunciad on Querno, a poor poet crowned laureate by Leo X.",
+    "anchor": "CANTO II. This man was made laureat, for the joke's"
+   }
+  ]
+ }
+}

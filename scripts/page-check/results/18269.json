@@ -1,0 +1,181 @@
+{
+ "id": "18269",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and pacing described this edition's introduction; a stray split in Section II had a wrong title and no note; the last note mentioned the edition.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes this edition's introduction, not the book",
+   "old": "T. S. Eliot introduces Pascal's Pensees, tracing how a brilliant scientist turned toward religious thought and the search for meaning.",
+   "new": "Pascal's unfinished notes toward a defense of Christianity, probing human misery, reason and faith in sharp, searching fragments."
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "refers to this edition's introduction",
+   "old": "Dense and talky: short numbered fragments that jump between subjects, with plain prose in the introduction and sharp aphorisms after it.",
+   "new": "Dense and talky: short numbered fragments that jump between subjects, mixing sharp aphorisms with longer stretches of argument."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "stray split inside Section II, not a chapter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chap 4",
+   "new": "Section II (continued)",
+   "anchor": "chap. 4. 180 The great and the humble have the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "More on man's misery: the great and the humble share the same griefs, and pleasure is bound up with fear of loss.",
+   "anchor": "chap. 4. 180 The great and the humble have the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition's notes",
+   "index": 14,
+   "part_field": "note",
+   "old": "Polemical fragments on the Church, the Pope, Jesuit probability and truth, with the editor's notes.",
+   "new": "Polemical fragments on the Church, the Pope, Jesuit probability and truth.",
+   "anchor": "SECTION XIV APPENDIX: POLEMICAL FRAGMENTS 856 _Clearness, obscurity._--There would be"
+  }
+ ],
+ "page": {
+  "hook": "T. S. Eliot introduces Pascal's Pensees, tracing how a brilliant scientist turned toward religious thought and the search for meaning.",
+  "era": "17th-century France, religious thought",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and talky: short numbered fragments that jump between subjects, with plain prose in the introduction and sharp aphorisms after it.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "reason",
+   "doubt",
+   "mortality",
+   "miracles"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Section I",
+    "recap": "",
+    "note": "Short numbered thoughts on the mind, intuition, eloquence, style, and how custom shapes judgment.",
+    "anchor": "SECTION I THOUGHTS ON MIND AND ON STYLE 1 _The"
+   },
+   {
+    "i": 1,
+    "label": "Section II",
+    "recap": "",
+    "note": "Man's place between two infinities, his restlessness, and the diversions he uses to avoid thinking.",
+    "anchor": "SECTION II THE MISERY OF MAN WITHOUT GOD 60 _First"
+   },
+   {
+    "i": 2,
+    "label": "Chap 4",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. 4. 180 The great and the humble have the"
+   },
+   {
+    "i": 3,
+    "label": "Section III",
+    "recap": "",
+    "note": "The wager: why a person must choose whether God exists, and how belief might be reached.",
+    "anchor": "SECTION III OF THE NECESSITY OF THE WAGER 184 A"
+   },
+   {
+    "i": 4,
+    "label": "Section IV",
+    "recap": "",
+    "note": "The means of belief: reason, custom and feeling, and why faith is a gift.",
+    "anchor": "SECTION IV OF THE MEANS OF BELIEF 242 _Preface to"
+   },
+   {
+    "i": 5,
+    "label": "Section V",
+    "recap": "",
+    "note": "Justice and custom: why laws seem just, and how might comes to make them obeyed.",
+    "anchor": "SECTION V JUSTICE AND THE REASON OF EFFECTS 291 In"
+   },
+   {
+    "i": 6,
+    "label": "Section VI",
+    "recap": "",
+    "note": "The philosophers: man as a thinking reed, and the limits of reason and of the sceptics.",
+    "anchor": "SECTION VI THE PHILOSOPHERS 339 I can well conceive a"
+   },
+   {
+    "i": 7,
+    "label": "Section VII",
+    "recap": "",
+    "note": "Morality and doctrine: man without faith cannot find the true good, and no other religion meets his needs.",
+    "anchor": "SECTION VII MORALITY AND DOCTRINE 425 _Second part.--That man without"
+   },
+   {
+    "i": 8,
+    "label": "Section VIII",
+    "recap": "",
+    "note": "The foundations of Christianity: knowledge of God, of human corruption, and of the Redeemer, held together.",
+    "anchor": "SECTION VIII THE FUNDAMENTALS OF THE CHRISTIAN RELIGION 555 ..."
+   },
+   {
+    "i": 9,
+    "label": "Section IX",
+    "recap": "",
+    "note": "Perpetuity: the Jewish and Christian faith has lasted through history, and the Jews keep the books foretelling Christ.",
+    "anchor": "SECTION IX PERPETUITY 588 _On the fact that the Christian"
+   },
+   {
+    "i": 10,
+    "label": "Section X",
+    "recap": "",
+    "note": "Typology: Old Testament events, laws and sacrifices are read as pictures of Christ and the Church.",
+    "anchor": "SECTION X TYPOLOGY 641 _Proof of the two Testaments at"
+   },
+   {
+    "i": 11,
+    "label": "Section XI",
+    "recap": "",
+    "note": "The prophecies: Old Testament predictions the author says Jesus fulfilled, including the visions of Daniel.",
+    "anchor": "SECTION XI THE PROPHECIES 692 When I see the blindness"
+   },
+   {
+    "i": 12,
+    "label": "Section XII",
+    "recap": "",
+    "note": "Proofs of Jesus Christ: why the author rejects other religions and what he believes about Christ.",
+    "anchor": "SECTION XII PROOFS OF JESUS CHRIST 736 ... Therefore I"
+   },
+   {
+    "i": 13,
+    "label": "Section XIII",
+    "recap": "",
+    "note": "Fragments on miracles: how to judge true and false ones, and what miracles prove about religion.",
+    "anchor": "SECTION XIII THE MIRACLES 802 _The beginning._--Miracles enable us to"
+   },
+   {
+    "i": 14,
+    "label": "Section XIV",
+    "recap": "",
+    "note": "Polemical fragments on the Church, the Pope, Jesuit probability and truth, with the editor's notes.",
+    "anchor": "SECTION XIV APPENDIX: POLEMICAL FRAGMENTS 856 _Clearness, obscurity._--There would be"
+   }
+  ]
+ }
+}

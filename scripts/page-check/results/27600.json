@@ -1,0 +1,56 @@
+{
+ "id": "27600",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1's title was a garbled numbering fragment and is now a readable title; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Title is a leftover numbering fragment ('2. 3'), not a real title",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section XXXVI — 2. 3",
+   "new": "Diseases of Decreased Sensation",
+   "anchor": "Section XXXVI. 2. 3. M. M. Opium a grain every"
+  }
+ ],
+ "page": {
+  "hook": "Erasmus Darwin sorts diseases by their proximate causes, arguing that the true nature of an illness is found in what drives it.",
+  "era": "18th-century England, medical classification",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and clinical, built from short entries, case histories and lists of remedies, with long chains of argument and little to break them up.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "Disease",
+   "Mind",
+   "Remedy",
+   "Fever",
+   "Nature"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II",
+    "recap": "",
+    "note": "The preface, then the classes of disease and their remedies, beginning with diseases of irritation.",
+    "anchor": "PART II. CONTAINING A CATALOGUE OF DISEASES DISTRIBUTED INTO NATURAL"
+   },
+   {
+    "i": 1,
+    "label": "Section XXXVI — 2. 3",
+    "recap": "",
+    "note": "Contagious fevers, diseases of the will and madness, then the theory of fever and the medicines.",
+    "anchor": "Section XXXVI. 2. 3. M. M. Opium a grain every"
+   }
+  ]
+ }
+}

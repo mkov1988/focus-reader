@@ -1,0 +1,240 @@
+{
+ "id": "27713",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three part titles were sentence fragments or cut off, and one note did not match the text where its part begins; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray list item, not a heading",
+   "index": 15,
+   "part_field": "label",
+   "old": "IV. By The Inoculation Of Toxin-Antitoxin Mixtures.",
+   "new": "Immunisation.",
+   "anchor": "IV. By the inoculation of toxin-antitoxin mixtures. ACTIVE IMMUNISATION. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the post-mortem record card, not the abdominal cavity",
+   "index": 19,
+   "part_field": "label",
+   "old": "C. Abdominal Cavity.",
+   "new": "The Post-Mortem Record.",
+   "anchor": "C. Abdominal Cavity. D. Cranial Cavity. +-------------------+---- -------------+--------------------------+ _Bacteriological_ |"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text covers the post-mortem card and drawing conclusions, not opening the abdomen",
+   "index": 19,
+   "part_field": "note",
+   "old": "The abdominal part of the post-mortem: opening the cavity, examining organs, collecting fluids and samples.",
+   "new": "The post-mortem record card, and linking the organisms found to the animal's symptoms.",
+   "anchor": "C. Abdominal Cavity. D. Cranial Cavity. +-------------------+---- -------------+--------------------------+ _Bacteriological_ |"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-sentence",
+   "index": 22,
+   "part_field": "label",
+   "old": "C. Some Observers Still Attach Importance To The Presence Of B.",
+   "new": "Bacteria Sought In Water Analysis.",
+   "anchor": "C. Some observers still attach importance to the presence of"
+  }
+ ],
+ "page": {
+  "hook": "A laboratory guide to bacteriological technique, written for medical and technical students who learn by doing.",
+  "era": "Written in 1913 London, England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, plain and procedural, built of numbered steps, recipes and tables, so it reads slowly and steadily with few surprises.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Bacteriology",
+   "Technique",
+   "Sterilisation",
+   "Culture",
+   "Laboratory"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Laboratory Regulations.",
+    "recap": "",
+    "note": "Rules for handling infective material, disinfecting hands, waste, animals and accidents in the laboratory.",
+    "anchor": "I. LABORATORY REGULATIONS. The following regulations are laid down for"
+   },
+   {
+    "i": 1,
+    "label": "II. Glass Apparatus In Common Use.",
+    "recap": "",
+    "note": "Glass apparatus such as test-tubes, flasks, plates and pipettes, and how to clean and plug them.",
+    "anchor": "II. GLASS APPARATUS IN COMMON USE. The equipment of the"
+   },
+   {
+    "i": 2,
+    "label": "III. Methods Of Sterilisation.",
+    "recap": "",
+    "note": "Sterilisation by dry heat, boiling, steam and autoclave, and by filtering gases and liquids.",
+    "anchor": "III. METHODS OF STERILISATION. STERILISING AGENTS. Sterilisation--i. e., the removal"
+   },
+   {
+    "i": 3,
+    "label": "IV. The Microscope.",
+    "recap": "",
+    "note": "The microscope: its parts, lenses, condensers and illumination, and ways of measuring objects.",
+    "anchor": "IV. THE MICROSCOPE. The essentials of a microscope for bacteriological"
+   },
+   {
+    "i": 4,
+    "label": "V. Microscopical Examination Of Bacteria And Other Micro-Fungi.",
+    "recap": "",
+    "note": "Routine microscopy: apparatus, living and fixed specimens, and hanging-drop and dark-ground methods.",
+    "anchor": "V. MICROSCOPICAL EXAMINATION OF BACTERIA AND OTHER MICRO-FUNGI. APPARATUS AND"
+   },
+   {
+    "i": 5,
+    "label": "VI. Staining Methods.",
+    "recap": "",
+    "note": "Stock stains and staining methods for showing bacteria, their structure and differences.",
+    "anchor": "VI. STAINING METHODS. In the following pages are collected the"
+   },
+   {
+    "i": 6,
+    "label": "VII. Methods Of Demonstrating Bacteria In Tissues.",
+    "recap": "",
+    "note": "Showing bacteria in tissues: freezing and paraffin sections, and special staining of sections.",
+    "anchor": "VII. METHODS OF DEMONSTRATING BACTERIA IN TISSUES. For bacteriological purposes,"
+   },
+   {
+    "i": 7,
+    "label": "IX. Schizomycetes.",
+    "recap": "",
+    "note": "Bacteria classified by shape, with cell structure, reproduction, spores and growth conditions.",
+    "anchor": "IX. SCHIZOMYCETES. ~Classification and Morphology.~--Bacteria are often classified, in general"
+   },
+   {
+    "i": 8,
+    "label": "X. Nutrient Media.",
+    "recap": "",
+    "note": "Preparing nutrient media: meat extract, adjusting reaction, standardising, filtering and storing.",
+    "anchor": "X. NUTRIENT MEDIA. In order that the life and growth"
+   },
+   {
+    "i": 9,
+    "label": "XI. Culture Media.",
+    "recap": "",
+    "note": "Stock culture media recipes: bouillon, gelatine, agar, serum, blood agar and milk.",
+    "anchor": "XI. CULTURE MEDIA. ORDINARY OR STOCK MEDIA. ~Nutrient Bouillon.~-- 1."
+   },
+   {
+    "i": 10,
+    "label": "XII. Special Media.",
+    "recap": "",
+    "note": "Special media recipes for chemical tests, colour, yeasts, moulds, milk, luminous bacteria and protozoa.",
+    "anchor": "XII. SPECIAL MEDIA. In this chapter are collected a number"
+   },
+   {
+    "i": 11,
+    "label": "XIII. Incubators.",
+    "recap": "",
+    "note": "Building incubators and their thermo-regulators.",
+    "anchor": "XIII. INCUBATORS. [Illustration: FIG. 113.--Incubator.] An incubator (Fig. 113) consists"
+   },
+   {
+    "i": 12,
+    "label": "XIV. Methods Of Cultivation.",
+    "recap": "",
+    "note": "Tube, plate and hanging-drop cultures, and the main methods for growing organisms without air.",
+    "anchor": "XIV. METHODS OF CULTIVATION. Cultivations of micro-organisms are usually prepared"
+   },
+   {
+    "i": 13,
+    "label": "XV. Methods Of Isolation.",
+    "recap": "",
+    "note": "Separating one organism from a mixture by plates, serial cultivation, differential media, heat and sterilisation.",
+    "anchor": "XV. METHODS OF ISOLATION. The work in the preceding sections,"
+   },
+   {
+    "i": 14,
+    "label": "XVI. Methods Of Identification And Study.",
+    "recap": "",
+    "note": "A scheme for recording an organism's cultural, form, chemical, physical and disease-causing characters.",
+    "anchor": "XVI. METHODS OF IDENTIFICATION AND STUDY. In order to identify"
+   },
+   {
+    "i": 15,
+    "label": "IV. By The Inoculation Of Toxin-Antitoxin Mixtures.",
+    "recap": "",
+    "note": "Immunisation, opening with active immunisation of a rabbit, then complement and haemolytic serum.",
+    "anchor": "IV. By the inoculation of toxin-antitoxin mixtures. ACTIVE IMMUNISATION. The"
+   },
+   {
+    "i": 16,
+    "label": "XVII. Experimental Inoculation Of Animals.",
+    "recap": "",
+    "note": "Why and how living animals are inoculated, licensing rules, animal care, apparatus and routes of inoculation.",
+    "anchor": "XVII. EXPERIMENTAL INOCULATION OF ANIMALS. The use of living animals"
+   },
+   {
+    "i": 17,
+    "label": "XVIII. The Study Of Experimental Infections During Life.",
+    "recap": "",
+    "note": "Judging whether an infection has taken hold: daily observations, temperatures, blood examination and immune tests.",
+    "anchor": "XVIII. THE STUDY OF EXPERIMENTAL INFECTIONS DURING LIFE. The possession"
+   },
+   {
+    "i": 18,
+    "label": "XIX. Post-Mortem Examinations Of Experimental Animals.",
+    "recap": "",
+    "note": "Step-by-step post-mortem of an experimental animal, with bacterial sampling and museum preservation.",
+    "anchor": "XIX. POST-MORTEM EXAMINATIONS OF EXPERIMENTAL ANIMALS. The post-mortem examination should"
+   },
+   {
+    "i": 19,
+    "label": "C. Abdominal Cavity.",
+    "recap": "",
+    "note": "The abdominal part of the post-mortem: opening the cavity, examining organs, collecting fluids and samples.",
+    "anchor": "C. Abdominal Cavity. D. Cranial Cavity. +-------------------+---- -------------+--------------------------+ _Bacteriological_ |"
+   },
+   {
+    "i": 20,
+    "label": "XX. The Study Of The Pathogenic Bacteria.",
+    "recap": "",
+    "note": "Disease-causing bacteria sorted into groups, with exercises for each group.",
+    "anchor": "XX. THE STUDY OF THE PATHOGENIC BACTERIA. The student, who"
+   },
+   {
+    "i": 21,
+    "label": "XXI. Bacteriological Analyses.",
+    "recap": "",
+    "note": "Analysis of water, milk, ice cream, butter, meat, shellfish, sewage, air, soil and filters.",
+    "anchor": "XXI. BACTERIOLOGICAL ANALYSES. Each bacteriological or bacterioscopical analysis of air,"
+   },
+   {
+    "i": 22,
+    "label": "C. Some Observers Still Attach Importance To The Presence Of B.",
+    "recap": "",
+    "note": "Why routine water tests look for coli and streptococci, and when other bacteria are sought.",
+    "anchor": "C. Some observers still attach importance to the presence of"
+   },
+   {
+    "i": 23,
+    "label": "III. The Eberth Group.",
+    "recap": "",
+    "note": "The Eberth group of intestinal bacteria, with the identification steps used in water analysis.",
+    "anchor": "III. The Eberth Group. B. typhosus. B. dysenteriæ (Shiga). B."
+   }
+  ]
+ }
+}

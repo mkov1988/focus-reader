@@ -1,0 +1,2831 @@
+{
+ "id": "2739",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed garbled and cut-off part titles, a mismatched Volume I note and a misdescribed extract, and four notes that confused who wrote to whom.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is an outline of Darwin's life and corrections, not a contents list",
+   "index": 2,
+   "part_field": "note",
+   "old": "Contents of Volume I: early letters, evolution, and geographical distribution, plus the illustrations list.",
+   "new": "An outline of Darwin's life drawn from his diary, with corrections to the earlier Life and Letters.",
+   "anchor": "VOLUME I. OUTLINE OF CHARLES DARWIN'S LIFE. BASED ON HIS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title made from a footnote fragment",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter VII — \"Central Chile; Structure Of The Cordillera.\") These",
+   "new": "Letter 7 (continued)",
+   "anchor": "Chapter VII.: \"Central Chile; Structure of the Cordillera.\") These islands"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Darwin's letter, not an extract from a book",
+   "index": 10,
+   "part_field": "note",
+   "old": "Extract from Darwin's 1846 book on the structure of central Chile and the ancient volcanic Cordillera.",
+   "new": "Darwin goes on about the Andes: silicified trees, undersea lavas and the upheaval of the range.",
+   "anchor": "Chapter VII.: \"Central Chile; Structure of the Cordillera.\") These islands"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "letter is from Darwin to Hooker, not from Hooker",
+   "index": 57,
+   "part_field": "note",
+   "old": "Hooker letter on Cucurbitaceae and divergent affinities; asks whether isolated groups have more diverging affinities.",
+   "new": "Darwin tells Hooker of Wight's remark on Cucurbitaceae and asks whether isolated groups have more diverging affinities.",
+   "anchor": "LETTER 55. TO J.D. HOOKER. Down [1857?]. You know how"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Darwin is writing to Huxley and keeping Huxley's secret, not the reverse",
+   "index": 88,
+   "part_field": "note",
+   "old": "Huxley thanks Darwin for keeping a secret about the Times article; Owen is mocked and Dana's health is poor.",
+   "new": "Darwin thanks Huxley and promises to keep his secret about the Times article; Owen is mocked and Dana's health is poor.",
+   "anchor": "LETTER 89. TO T.H. HUXLEY. January 1st [1860]. I write"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this is Darwin's letter, and the sick son is Darwin's",
+   "index": 136,
+   "part_field": "note",
+   "old": "Gray's letter: a son's serious illness, the stamp Gray sent, and Owen's lecture on flightless birds.",
+   "new": "Darwin tells Gray of his son's serious illness and mentions the stamp Gray sent and Owen's lecture on flightless birds.",
+   "anchor": "LETTER 139. TO ASA GRAY. Down, July 23rd [1862]. I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title made from a footnote fragment",
+   "index": 183,
+   "part_field": "label",
+   "old": "Chapter IX — (192/2. Chapter Ix., \"Theory Of The Progressive Development",
+   "new": "Letter 192 (continued)",
+   "anchor": "Chapter IX. (192/2. Chapter IX., \"Theory of the Progressive Development"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this is Darwin's letter; Darwin regrets Hilgendorf's error",
+   "index": 244,
+   "part_field": "note",
+   "old": "Hyatt regrets his past treatment of Hilgendorf and discusses Planorbis variation and species origin.",
+   "new": "Darwin answers Hyatt on the puzzling Planorbis case, regrets Hilgendorf's error, and discusses variation.",
+   "anchor": "LETTER 257. TO A. HYATT. Down, February 13th, 1877. I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 13,
+   "part_field": "label",
+   "old": "Letter 10 — To Emma Wedgwood. Sunday Night. Athenaeum. [January 20th,",
+   "new": "Letter 10 — To Emma Wedgwood. Athenaeum, January 20th, 1839",
+   "anchor": "LETTER 10. TO EMMA WEDGWOOD. Sunday Night. Athenaeum. [January 20th,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 68,
+   "part_field": "label",
+   "old": "Letter 67 — To J.D. Hooker. Moor Park, Farnham, Surrey [October] 29th",
+   "new": "Letter 67 — To J.D. Hooker. Moor Park, Farnham, October 29th, 1858",
+   "anchor": "LETTER 67. TO J.D. HOOKER. Moor Park, Farnham, Surrey [October]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 82,
+   "part_field": "label",
+   "old": "Letter 82 — Francis Galton To Charles Darwin. 42, Rutland Gate, London,",
+   "new": "Letter 82 — Francis Galton To Charles Darwin. London, December 9th, 1859",
+   "anchor": "LETTER 82. FRANCIS GALTON TO CHARLES DARWIN. 42, Rutland Gate,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 106,
+   "part_field": "label",
+   "old": "Letter 108 — To T.H. Huxley. Sudbrook Park, Richmond, Thursday [July,",
+   "new": "Letter 108 — To T.H. Huxley. Sudbrook Park, Richmond, July 1860",
+   "anchor": "LETTER 108. TO T.H. HUXLEY. Sudbrook Park, Richmond, Thursday [July,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 110,
+   "part_field": "label",
+   "old": "Letter 112 — To C. Lyell. 15, Marine Parade, Eastbourne, 26th [September",
+   "new": "Letter 112 — To C. Lyell. Eastbourne, September 26th, 1860",
+   "anchor": "LETTER 112. TO C. LYELL. 15, Marine Parade, Eastbourne, 26th"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 111,
+   "part_field": "label",
+   "old": "Letter 113 — To C. Lyell. 15, Marine Parade, Eastbourne, October 3rd",
+   "new": "Letter 113 — To C. Lyell. Eastbourne, October 3rd, 1860",
+   "anchor": "LETTER 113. TO C. LYELL. 15, Marine Parade, Eastbourne, October"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 137,
+   "part_field": "label",
+   "old": "Letter 141 — To John Lubbock (Lord Avebury). Cliff Cottage, Bournemouth,",
+   "new": "Letter 141 — To John Lubbock (Lord Avebury). Bournemouth, September 5th, 1862",
+   "anchor": "LETTER 141. TO JOHN LUBBOCK (LORD AVEBURY). Cliff Cottage, Bournemouth,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 140,
+   "part_field": "label",
+   "old": "Letter 144 — J.D. Hooker To Charles Darwin. Royal Gardens, Kew, November",
+   "new": "Letter 144 — J.D. Hooker To Charles Darwin. Kew, November 7th, 1862",
+   "anchor": "LETTER 144. J.D. HOOKER TO CHARLES DARWIN. Royal Gardens, Kew,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 161,
+   "part_field": "label",
+   "old": "Letter 167 — To H.W. Bates. At Rev. C. Langton, Hartfield, Tunbridge",
+   "new": "Letter 167 — To H.W. Bates. Hartfield, April 30th, 1863",
+   "anchor": "LETTER 167. TO H.W. BATES. At Rev. C. Langton, Hartfield,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 168,
+   "part_field": "label",
+   "old": "Letter 176 — B.D. Walsh To Charles Darwin. Rock Island, Illinois, U.S.,",
+   "new": "Letter 176 — B.D. Walsh To Charles Darwin. Rock Island, Illinois, April 29th, 1864",
+   "anchor": "LETTER 176. B.D. WALSH TO CHARLES DARWIN. Rock Island, Illinois,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 181,
+   "part_field": "label",
+   "old": "Letter 190 — A.R. Wallace To Charles Darwin. Hurstpierpoint, Sussex, July",
+   "new": "Letter 190 — A.R. Wallace To Charles Darwin. Hurstpierpoint, July 2nd, 1866",
+   "anchor": "LETTER 190. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, Sussex, July"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 203,
+   "part_field": "label",
+   "old": "Letter 214 — A.R. Wallace To Charles Darwin. Hurstpierpoint, [April?",
+   "new": "Letter 214 — A.R. Wallace To Charles Darwin. Hurstpierpoint, April 8th, 1868",
+   "anchor": "LETTER 214. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, [April?] 8th,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 205,
+   "part_field": "label",
+   "old": "Letter 216 — A.R. Wallace To Charles Darwin. 9, St. Mark'S Crescent,",
+   "new": "Letter 216 — A.R. Wallace To Charles Darwin. August 16th, 1868",
+   "anchor": "LETTER 216. A.R. WALLACE TO CHARLES DARWIN. 9, St. Mark's"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 209,
+   "part_field": "label",
+   "old": "Letter 220 — A.R. Wallace To Charles Darwin. Hurstpierpoint, March 1st,",
+   "new": "Letter 220 — A.R. Wallace To Charles Darwin. Hurstpierpoint, March 1st, 1868",
+   "anchor": "LETTER 220. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, March 1st,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 217,
+   "part_field": "label",
+   "old": "Letter 229 — To J.D. Hooker. Caerdeon, Barmouth, North Wales, July 24th",
+   "new": "Letter 229 — To J.D. Hooker. Barmouth, North Wales, July 24th, 1869",
+   "anchor": "LETTER 229. TO J.D. HOOKER. Caerdeon, Barmouth, North Wales, July"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 231,
+   "part_field": "label",
+   "old": "Letter 244 — To John Lubbock (Lord Avebury). Haredene, Albury, Guildford,",
+   "new": "Letter 244 — To John Lubbock (Lord Avebury). Albury, Guildford, August 12th, 1871",
+   "anchor": "LETTER 244. TO JOHN LUBBOCK (LORD AVEBURY). Haredene, Albury, Guildford,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 242,
+   "part_field": "label",
+   "old": "Letter 255 — A. Hyatt To Charles Darwin. Cannstadt Bei Stuttgart,",
+   "new": "Letter 255 — A. Hyatt To Charles Darwin. Cannstadt, December 8th, 1872",
+   "anchor": "LETTER 255. A. HYATT TO CHARLES DARWIN. Cannstadt bei Stuttgart,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title runs into the letter text",
+   "index": 297,
+   "part_field": "label",
+   "old": "Letter 315 — To J.D. Hooker. Down, December 25th [1844]. Happy Christmas",
+   "new": "Letter 315 — To J.D. Hooker. Down, December 25th, 1844",
+   "anchor": "LETTER 315. TO J.D. HOOKER. Down, December 25th [1844]. Happy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 312,
+   "part_field": "label",
+   "old": "Letter 330 — Asa Gray To Charles Darwin. Cambridge, Mass., September",
+   "new": "Letter 330 — Asa Gray To Charles Darwin. Cambridge, Mass., September 23rd, 1856",
+   "anchor": "LETTER 330. ASA GRAY TO CHARLES DARWIN. Cambridge, Mass., September"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 326,
+   "part_field": "label",
+   "old": "Letter 345 — To J.D. Hooker. Wells Terrace, Ilkley, Otley, Yorkshire,",
+   "new": "Letter 345 — To J.D. Hooker. Ilkley, Yorkshire, December 1859",
+   "anchor": "LETTER 345. TO J.D. HOOKER. Wells Terrace, Ilkley, Otley, Yorkshire,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 331,
+   "part_field": "label",
+   "old": "Letter 350 — To T.H. Huxley. 15, Marine Parade, Eastbourne, November 1st",
+   "new": "Letter 350 — To T.H. Huxley. Eastbourne, November 1st, 1860",
+   "anchor": "LETTER 350. TO T.H. HUXLEY. 15, Marine Parade, Eastbourne, November"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 348,
+   "part_field": "label",
+   "old": "Letter 368 — J.D. Hooker To Charles Darwin. Kew, Monday [August 6th,",
+   "new": "Letter 368 — J.D. Hooker To Charles Darwin. Kew, August 6th, 1866",
+   "anchor": "LETTER 368. J.D. HOOKER TO CHARLES DARWIN. Kew, Monday [August"
+  }
+ ],
+ "page": {
+  "hook": "Hitherto unpublished letters from Charles Darwin, arranged by subject, record the patient work behind his theories.",
+  "era": "Victorian England, nineteenth century",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow and talky: mostly short dated letters of scientific argument, with long runs on plants, breeding and species, and little personal drama.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Evolution",
+   "Botany",
+   "Correspondence",
+   "Geography",
+   "Science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Editors explain how the letters were selected, arranged and annotated, and thank their helpers.",
+    "anchor": "PREFACE The \"Life and Letters of Charles Darwin\" was published"
+   },
+   {
+    "i": 1,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Contents of Volume II: later chapters on geographical distribution, man, geology, botany and vivisection.",
+    "anchor": "VOLUME II CHAPTER 2.VII.--Geographical Distribution, 1867-1882. CHAPTER 2.VIII.--Man, 1860-1882. 2.VIII.I."
+   },
+   {
+    "i": 2,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Contents of Volume I: early letters, evolution, and geographical distribution, plus the illustrations list.",
+    "anchor": "VOLUME I. OUTLINE OF CHARLES DARWIN'S LIFE. BASED ON HIS"
+   },
+   {
+    "i": 3,
+    "label": "Letter 1 — To R.W. Darwin. Sunday Morning [Edinburgh, October, 1825",
+    "recap": "",
+    "note": "Darwin, a new Edinburgh student, reports his lodgings, the city and first lectures to his father.",
+    "anchor": "LETTER 1. TO R.W. DARWIN. Sunday Morning [Edinburgh, October, 1825]."
+   },
+   {
+    "i": 4,
+    "label": "Letter 2 — To Caroline Darwin. January 6th, 1826. Edinburgh",
+    "recap": "",
+    "note": "Darwin writes his sister Caroline about dull medical lectures, the Edinburgh students and family news.",
+    "anchor": "LETTER 2. TO CAROLINE DARWIN. January 6th, 1826. Edinburgh. Many"
+   },
+   {
+    "i": 5,
+    "label": "Letter 3 — To J.S. Henslow",
+    "recap": "",
+    "note": "Darwin tells Henslow about his collections, Rio and Monte Video specimens, and the voyage's progress.",
+    "anchor": "LETTER 3. TO J.S. HENSLOW. (3/1. Extracts from Darwin's letters"
+   },
+   {
+    "i": 6,
+    "label": "Letter 4 — To J.S. Henslow. Monte Video, 24th November 1832",
+    "recap": "",
+    "note": "Darwin describes fossil bones, sea creatures and the Patagonian coast, and asks Henslow to unpack his casks.",
+    "anchor": "LETTER 4. TO J.S. HENSLOW. Monte Video, 24th November 1832."
+   },
+   {
+    "i": 7,
+    "label": "Letter 5 — To J.S. Henslow. Valparaiso, July 24th 1834",
+    "recap": "",
+    "note": "Darwin thanks Henslow for letters, reports on corallines and Chiloe lavas, and plans the next cargo.",
+    "anchor": "LETTER 5. TO J.S. HENSLOW. Valparaiso, July 24th 1834. A"
+   },
+   {
+    "i": 8,
+    "label": "Letter 6 — To J.S. Henslow. April 18th, 1835. Valparaiso",
+    "recap": "",
+    "note": "Darwin reports his Andes crossing, the porphyry and gypsum strata, petrified trees and recent upheaval.",
+    "anchor": "LETTER 6. TO J.S. HENSLOW. April 18th, 1835. Valparaiso. I"
+   },
+   {
+    "i": 9,
+    "label": "Letter 7 — To J.S. Henslow. Lima, July 12th, 1835",
+    "recap": "",
+    "note": "Darwin's last letter from America, sent from Lima, covers Andean geology and boxes sent home.",
+    "anchor": "LETTER 7. TO J.S. HENSLOW. Lima, July 12th, 1835. This"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII — \"Central Chile; Structure Of The Cordillera.\") These",
+    "recap": "",
+    "note": "Extract from Darwin's 1846 book on the structure of central Chile and the ancient volcanic Cordillera.",
+    "anchor": "Chapter VII.: \"Central Chile; Structure of the Cordillera.\") These islands"
+   },
+   {
+    "i": 11,
+    "label": "Letter 8 — To Josiah Wedgwood. [Shrewsbury, October 5th, 1836",
+    "recap": "",
+    "note": "Darwin tells his uncle Josiah Wedgwood he is home from the voyage and reports his arrival in Shrewsbury.",
+    "anchor": "LETTER 8. TO JOSIAH WEDGWOOD. [Shrewsbury, October 5th, 1836.] My"
+   },
+   {
+    "i": 12,
+    "label": "Letter 9 — To C. Lyell. Shrewsbury, Monday [November 12th, 1838",
+    "recap": "",
+    "note": "Darwin tells Lyell of his engagement to his cousin Emma Wedgwood.",
+    "anchor": "LETTER 9. TO C. LYELL. Shrewsbury, Monday [November 12th, 1838]."
+   },
+   {
+    "i": 13,
+    "label": "Letter 10 — To Emma Wedgwood. Sunday Night. Athenaeum. [January 20th,",
+    "recap": "",
+    "note": "Darwin writes Emma about his Maer visit, his love, his solitude, and their future house.",
+    "anchor": "LETTER 10. TO EMMA WEDGWOOD. Sunday Night. Athenaeum. [January 20th,"
+   },
+   {
+    "i": 14,
+    "label": "Letter 11 — C. Lyell To C. Darwin. [July?, 1841?",
+    "recap": "",
+    "note": "Lyell, away in America, regrets missing Darwin after his illness and his move to the country.",
+    "anchor": "LETTER 11. C. LYELL TO C. DARWIN. [July?, 1841?]. (11/1."
+   },
+   {
+    "i": 15,
+    "label": "Letter 12 — To Catherine Darwin",
+    "recap": "",
+    "note": "Darwin describes the Down house in Kent: position, rooms, land, price, and Emma's reaction.",
+    "anchor": "LETTER 12. TO CATHERINE DARWIN. (12/1. The following letter was"
+   },
+   {
+    "i": 16,
+    "label": "Letter 13 — To J.D. Hooker. Down, Thursday [January 11th, 1844",
+    "recap": "",
+    "note": "Darwin asks Hooker plant questions and admits he is nearly convinced species are not fixed.",
+    "anchor": "LETTER 13. TO J.D. HOOKER. Down, Thursday [January 11th, 1844]."
+   },
+   {
+    "i": 17,
+    "label": "Letter 14 — To J.D. Hooker. [November] 1844",
+    "recap": "",
+    "note": "Darwin discusses Lycopodium variation, Hooker's Lycopodium report, and Prichard's views on species.",
+    "anchor": "LETTER 14. TO J.D. HOOKER. [November] 1844. ...What a curious,"
+   },
+   {
+    "i": 18,
+    "label": "Letter 15 — To J.D. Hooker. Down [1844",
+    "recap": "",
+    "note": "Darwin links the ranges of shells and genera, from America through Europe to India.",
+    "anchor": "LETTER 15. TO J.D. HOOKER. Down [1844]. Thank you exceedingly"
+   },
+   {
+    "i": 19,
+    "label": "Letter 16 — To J.D. Hooker. Down [1845",
+    "recap": "",
+    "note": "Darwin discusses variety, alpine plants and Galapagos birds, and asks Hooker about his Antarctic work.",
+    "anchor": "LETTER 16. TO J.D. HOOKER. Down [1845]. I ought to"
+   },
+   {
+    "i": 20,
+    "label": "Letter 17 — To L. Blomefield [Jenyns]. Down. February 14th [1845",
+    "recap": "",
+    "note": "Darwin replies to Jenyns on the increase of species and on terms for mutation and development.",
+    "anchor": "LETTER 17. TO L. BLOMEFIELD [JENYNS]. Down. February 14th [1845]."
+   },
+   {
+    "i": 21,
+    "label": "Letter 18 — To J.D. Hooker. Down [1845",
+    "recap": "",
+    "note": "Darwin thanks Hooker for his books and sends corrected pages of his Journal for checking.",
+    "anchor": "LETTER 18. TO J.D. HOOKER. Down [1845]. I hope you"
+   },
+   {
+    "i": 22,
+    "label": "Letter 19 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin discusses island species, broom seeds and crossing, and asks Hooker to check Galapagos plant names.",
+    "anchor": "LETTER 19. TO J.D. HOOKER. (19/1. Sir J.D. Hooker's letters"
+   },
+   {
+    "i": 23,
+    "label": "Letter 20 — Edward Forbes To C. Darwin",
+    "recap": "",
+    "note": "Forbes answers Darwin's objections on plant migration and a Miocene land link to explain the Irish flora.",
+    "anchor": "LETTER 20. EDWARD FORBES TO C. DARWIN. (20/1. Edward Forbes"
+   },
+   {
+    "i": 24,
+    "label": "Letter 21 — To L. Jenyns (Blomefield). Down. [1846",
+    "recap": "",
+    "note": "Darwin thanks Jenyns for a book and describes his struggle to finish his South American geology.",
+    "anchor": "LETTER 21. TO L. JENYNS (BLOMEFIELD). Down. [1846]. I am"
+   },
+   {
+    "i": 25,
+    "label": "Letter 22 — To J.D. Hooker. Shrewsbury [End Of February 1846",
+    "recap": "",
+    "note": "Darwin comments on Hooker's new botany post, Forbes's subsidence ideas and the Sicilian flora.",
+    "anchor": "LETTER 22. TO J.D. HOOKER. Shrewsbury [end of February 1846]."
+   },
+   {
+    "i": 26,
+    "label": "Letter 23 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin asks Hooker whether the law of balancement holds for plants as it does for animals.",
+    "anchor": "LETTER 23. TO J.D. HOOKER. (23/1. The following extract gives"
+   },
+   {
+    "i": 27,
+    "label": "Letter 24 — To E. Cresy",
+    "recap": "",
+    "note": "Darwin criticises Sir John Barrow and the Arctic expeditions, and the money spent on them.",
+    "anchor": "LETTER 24. TO E. CRESY. (24/2. Mr. Cresy was, we"
+   },
+   {
+    "i": 28,
+    "label": "Letter 25 — To Richard Owen. Down [March 26th, 1848",
+    "recap": "",
+    "note": "Darwin praises his new simple microscope and advises Owen on choosing instruments for dissection.",
+    "anchor": "LETTER 25. TO RICHARD OWEN. Down [March 26th, 1848]. My"
+   },
+   {
+    "i": 29,
+    "label": "Letter 26 — To J.S. Henslow. Down [April 1st, 1848",
+    "recap": "",
+    "note": "Darwin replies to Henslow's lecture on applied science and states his own instinct for truth.",
+    "anchor": "LETTER 26. TO J.S. HENSLOW. Down [April 1st, 1848.] Thank"
+   },
+   {
+    "i": 30,
+    "label": "Letter 27 — To J.D. Hooker, At Dr. Falconer'S, Botanic Garden, Calcutta",
+    "recap": "",
+    "note": "Darwin answers Hooker's Calcutta letter on plants, animals, boulders and his barnacle work.",
+    "anchor": "LETTER 27. TO J.D. HOOKER, at Dr. Falconer's, Botanic Garden,"
+   },
+   {
+    "i": 31,
+    "label": "Letter 28 — To J.S. Henslow. The Lodge, Malvern, May 6th, 1849",
+    "recap": "",
+    "note": "Darwin reports his health at Malvern's cold-water cure and declines some invitations.",
+    "anchor": "LETTER 28. TO J.S. HENSLOW. The Lodge, Malvern, May 6th,"
+   },
+   {
+    "i": 32,
+    "label": "Letter 30 — To Hugh Strickland",
+    "recap": "",
+    "note": "Darwin defends his naming rules for barnacles and asks Strickland for consent on genus names.",
+    "anchor": "LETTER 30. TO HUGH STRICKLAND. (30/1. The first paragraph of"
+   },
+   {
+    "i": 33,
+    "label": "Letter 31 — J.D. Hooker To Charles Darwin",
+    "recap": "",
+    "note": "Hooker writes that his Himalayan Journals dedication to Darwin has been well received, and reflects on his career.",
+    "anchor": "LETTER 31. J.D. HOOKER TO CHARLES DARWIN. (31/1. In the"
+   },
+   {
+    "i": 34,
+    "label": "Letter 32 — To T.H. Huxley. Down, April 23rd, 1873",
+    "recap": "",
+    "note": "Darwin tells Huxley that friends have given him money so that he can rest and recover his health.",
+    "anchor": "LETTER 32. TO T.H. HUXLEY. Down, April 23rd, 1873. My"
+   },
+   {
+    "i": 35,
+    "label": "Letter 33 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin sends Huxley specimens and discusses archetypes, Cleodora hearts and his barnacle volume.",
+    "anchor": "LETTER 33. TO T.H. HUXLEY. (33/1. The following letter is"
+   },
+   {
+    "i": 36,
+    "label": "Letter 34 — To T.H. Huxley. Down, September 2nd, [1854",
+    "recap": "",
+    "note": "Darwin asks Huxley for names of naturalists for his barnacle volume and praises Huxley's review of the Vestiges.",
+    "anchor": "LETTER 34. TO T.H. HUXLEY. Down, September 2nd, [1854]. My"
+   },
+   {
+    "i": 37,
+    "label": "Letter 35 — To J.D. Hooker. Down [1854",
+    "recap": "",
+    "note": "Darwin discusses highness and lowness in animals, and Milne Edwards's division of labour.",
+    "anchor": "LETTER 35. TO J.D. HOOKER. Down [1854]. With respect to"
+   },
+   {
+    "i": 38,
+    "label": "Letter 36 — To J.D. Hooker. Down, July 2nd [1854",
+    "recap": "",
+    "note": "Darwin answers Hooker on plant highness and parallelism, and mocks Forbes's polarity theory.",
+    "anchor": "LETTER 36. TO J.D. HOOKER. Down, July 2nd [1854]. I"
+   },
+   {
+    "i": 39,
+    "label": "Letter 37 — To J.D. Hooker. Down, [May] 29th, 1854",
+    "recap": "",
+    "note": "Darwin urges Hooker to look after his health with exercise and rest, and comments on Forbes's lecture.",
+    "anchor": "LETTER 37. TO J.D. HOOKER. Down, [May] 29th, 1854. I"
+   },
+   {
+    "i": 40,
+    "label": "Letter 38 — To J.D. Hooker. Down, December 2nd [1854",
+    "recap": "",
+    "note": "Darwin praises Hooker's speech at the medal dinner and mentions other speakers and papers.",
+    "anchor": "LETTER 38. TO J.D. HOOKER. Down, December 2nd [1854]. You"
+   },
+   {
+    "i": 41,
+    "label": "Letter 39 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin supports Westwood for a Royal Society medal and asks Huxley to say frankly if the letter is right.",
+    "anchor": "LETTER 39. TO T.H. HUXLEY. (39/1. The following letter shows"
+   },
+   {
+    "i": 42,
+    "label": "Letter 40 — To T.H. Huxley. Down, June 10th, 1855",
+    "recap": "",
+    "note": "Darwin asks Huxley to back Barrande and Dana for medals and congratulates him on his marriage.",
+    "anchor": "LETTER 40. TO T.H. HUXLEY. Down, June 10th, 1855. Shall"
+   },
+   {
+    "i": 43,
+    "label": "Letter 41 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin explains his aberrant genera statistics, with counts of species per genus across families.",
+    "anchor": "LETTER 41. TO J.D. HOOKER. (41/1. The following letter illustrates"
+   },
+   {
+    "i": 44,
+    "label": "Letter 42 — To Mrs. Lyell",
+    "recap": "",
+    "note": "Darwin advises Mrs. Lyell on giving beetle collections to museums and on not giving children specimens.",
+    "anchor": "LETTER 42. TO MRS. LYELL. (42/1. Mrs. Lyell is a"
+   },
+   {
+    "i": 45,
+    "label": "Letter 43 — To J.D. Hooker. Down [1855",
+    "recap": "",
+    "note": "Darwin tests disuse by weighing duck wing skeletons and tabulates species per genus for Hooker.",
+    "anchor": "LETTER 43. TO J.D. HOOKER. Down [1855]. I should have"
+   },
+   {
+    "i": 46,
+    "label": "Letter 44 — To J.D. Hooker. Down, April 8th [1856",
+    "recap": "",
+    "note": "Darwin discusses which botanist, Lindley, could win a Royal Society medal, and who would oppose him.",
+    "anchor": "LETTER 44. TO J.D. HOOKER. Down, April 8th [1856]. I"
+   },
+   {
+    "i": 47,
+    "label": "Letter 45 — To J.D. Hooker. Down, May 9th [1856",
+    "recap": "",
+    "note": "Darwin considers proposing Huxley for a medal and worries that Owen would oppose him.",
+    "anchor": "LETTER 45. TO J.D. HOOKER. Down, May 9th [1856]. ...With"
+   },
+   {
+    "i": 48,
+    "label": "Letter 46 — To J.D. Hooker. Down [1856",
+    "recap": "",
+    "note": "Darwin reviews Huxley's Royal Institution lectures and advises against proposing him for the Athenaeum.",
+    "anchor": "LETTER 46. TO J.D. HOOKER. Down [1856]. I have got"
+   },
+   {
+    "i": 49,
+    "label": "Letter 47 — C. Lyell To Charles Darwin",
+    "recap": "",
+    "note": "Lyell challenges Darwin's views on submerged continents, the age of land and sea, and shell migration.",
+    "anchor": "LETTER 47. C. LYELL TO CHARLES DARWIN. (47/1. In the"
+   },
+   {
+    "i": 50,
+    "label": "Letter 48 — To J.D. Hooker. Down, July 5th [1856",
+    "recap": "",
+    "note": "Darwin discusses the Tristan d'Acunha flora, continental extensions, and insect pollination with Hooker.",
+    "anchor": "LETTER 48. TO J.D. HOOKER. Down, July 5th [1856]. I"
+   },
+   {
+    "i": 51,
+    "label": "Letter 49 — To J.D. Hooker. July 13th, 1856",
+    "recap": "",
+    "note": "Darwin asks Hooker to read his chapters on Alpine and polar floras and faunas for botanical errors.",
+    "anchor": "LETTER 49. TO J.D. HOOKER. July 13th, 1856. What a"
+   },
+   {
+    "i": 52,
+    "label": "Letter 50 — To S.P. Woodward. Down, July 18th [1856",
+    "recap": "",
+    "note": "Darwin thanks Woodward for shell range lists and admits he has almost lost belief in fixed species.",
+    "anchor": "LETTER 50. TO S.P. WOODWARD. Down, July 18th [1856]. Very"
+   },
+   {
+    "i": 53,
+    "label": "Letter 51 — To C. Lyell. November 10th [1856",
+    "recap": "",
+    "note": "Darwin reports a Chalk sessile barnacle, contrary to his earlier view that such forms did not exist then.",
+    "anchor": "LETTER 51. TO C. LYELL. November 10th [1856]. I know"
+   },
+   {
+    "i": 54,
+    "label": "Letter 52 — To T.H. Huxley. Down, July 9th, 1857",
+    "recap": "",
+    "note": "Darwin discusses Brulle's and Barneoud's theories of organ development with Huxley, and his own doubts.",
+    "anchor": "LETTER 52. TO T.H. HUXLEY. Down, July 9th, 1857. I"
+   },
+   {
+    "i": 55,
+    "label": "Letter 53 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin shares tables on varieties in large and small genera and explains his plan for the species book.",
+    "anchor": "LETTER 53. TO J.D. HOOKER. (53/1. The following letter is"
+   },
+   {
+    "i": 56,
+    "label": "Letter 54 — To J.D. Hooker. Down, November 14th [1857",
+    "recap": "",
+    "note": "Darwin asks Hooker for more Floras to tabulate varieties, and reports that large genera vary most.",
+    "anchor": "LETTER 54. TO J.D. HOOKER. Down, November 14th [1857]. On"
+   },
+   {
+    "i": 57,
+    "label": "Letter 55 — To J.D. Hooker. Down [1857?",
+    "recap": "",
+    "note": "Hooker letter on Cucurbitaceae and divergent affinities; asks whether isolated groups have more diverging affinities.",
+    "anchor": "LETTER 55. TO J.D. HOOKER. Down [1857?]. You know how"
+   },
+   {
+    "i": 58,
+    "label": "Letter 56 — To J.D. Hooker. Down, April 8th [1857",
+    "recap": "",
+    "note": "Asks Hooker for facts on varieties recurring in very different climates, and on the New Zealand Sonchus.",
+    "anchor": "LETTER 56. TO J.D. HOOKER. Down, April 8th [1857]. I"
+   },
+   {
+    "i": 59,
+    "label": "Letter 57 — To T.H. Huxley. Moor Park, Farnham, Surrey [1857?",
+    "recap": "",
+    "note": "Huxley's work on aphid reproduction; Owen's parthenogenesis theory; Darwin's speculation on fertilisation and inheritance.",
+    "anchor": "LETTER 57. TO T.H. HUXLEY. Moor Park, Farnham, Surrey [1857?]."
+   },
+   {
+    "i": 60,
+    "label": "Letter 58 — To T.H. Huxley. Down, September 26th [1857",
+    "recap": "",
+    "note": "Agassiz and Lyell's glacier work; classification should be genealogical, though the trees of descent remain unwritten.",
+    "anchor": "LETTER 58. TO T.H. HUXLEY. Down, September 26th [1857]. Thanks"
+   },
+   {
+    "i": 61,
+    "label": "Letter 59 — To T.H. Huxley. Down, December 16th [1857",
+    "recap": "",
+    "note": "Praise for Huxley's Catalogue preface; Darwin agrees with it and offers only trivial criticisms.",
+    "anchor": "LETTER 59. TO T.H. HUXLEY. Down, December 16th [1857]. In"
+   },
+   {
+    "i": 62,
+    "label": "Letter 60 — To J.D. Hooker. Down, February 28th [1858",
+    "recap": "",
+    "note": "Thanks Hooker for De Candolle and remarks on genera; Watson agrees with Hooker; local Floras to be tabulated.",
+    "anchor": "LETTER 60. TO J.D. HOOKER. Down, February 28th [1858]. Hearty"
+   },
+   {
+    "i": 63,
+    "label": "Letter 61 — To J.D. Hooker. Down [1858?",
+    "recap": "",
+    "note": "Thanks for Ledebour and Hooker's objections; Darwin asks about monotypic genera and promises careful manuscript work.",
+    "anchor": "LETTER 61. TO J.D. HOOKER. Down [1858?] Many thanks for"
+   },
+   {
+    "i": 64,
+    "label": "Letter 63 — To J.D. Hooker. Down, February 9th [1858",
+    "recap": "",
+    "note": "Tables of Orders and genus size; Labiatae and Verbenaceae as exceptions; asks for Hooker's help with divisions.",
+    "anchor": "LETTER 63. TO J.D. HOOKER. Down, February 9th [1858]. I"
+   },
+   {
+    "i": 65,
+    "label": "Letter 64 — To J.D. Hooker. Down, June 8th [1858",
+    "recap": "",
+    "note": "Darwin, confined by boils, thanks Hooker for frank criticism of his manuscript and sends a pound for a diploma.",
+    "anchor": "LETTER 64. TO J.D. HOOKER. Down, June 8th [1858]. I"
+   },
+   {
+    "i": 66,
+    "label": "Letter 65 — To R.I. Murchison. Down, June 19th [1858",
+    "recap": "",
+    "note": "Darwin tells Murchison that British Museum natural history collections should stay in London, not move to Kew.",
+    "anchor": "LETTER 65. TO R.I. MURCHISON. Down, June 19th [1858]. I"
+   },
+   {
+    "i": 67,
+    "label": "Letter 66 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin doubts the memorial on moving the Museum collections, fearing loss of visitors and government support.",
+    "anchor": "LETTER 66. TO T.H. HUXLEY. (66/1. The memorial referred to"
+   },
+   {
+    "i": 68,
+    "label": "Letter 67 — To J.D. Hooker. Moor Park, Farnham, Surrey [October] 29th",
+    "recap": "",
+    "note": "Darwin will sign the memorial now that removal is expected, but wants stress on public access to a London site.",
+    "anchor": "LETTER 67. TO J.D. HOOKER. Moor Park, Farnham, Surrey [October]"
+   },
+   {
+    "i": 69,
+    "label": "Letter 68 — To T.H. Huxley. Down, November 3rd [1858",
+    "recap": "",
+    "note": "Darwin agrees with Huxley on the memorial, fears too little money for books, and objects to a western site.",
+    "anchor": "LETTER 68. TO T.H. HUXLEY. Down, November 3rd [1858]. I"
+   },
+   {
+    "i": 70,
+    "label": "Letter 69 — To J.D. Hooker. Down, November 9th [1858",
+    "recap": "",
+    "note": "Pleasure at Lyell's Copley Medal and Hancock's award; Darwin offers notes for Lyell's eulogy and a paper.",
+    "anchor": "LETTER 69. TO J.D. HOOKER. Down, November 9th [1858]. I"
+   },
+   {
+    "i": 71,
+    "label": "Letter 70 — To J.D. Hooker. Down, December 30th [1858",
+    "recap": "",
+    "note": "Darwin on higher and lower organisation, competition between Asian and Australian productions, and island floras.",
+    "anchor": "LETTER 70. TO J.D. HOOKER. Down, December 30th [1858]. I"
+   },
+   {
+    "i": 72,
+    "label": "Letter 71 — To A.R. Wallace. Down, April 6th, 1859",
+    "recap": "",
+    "note": "Darwin sends Wallace news of Murray's publication of the abstract and acknowledges Wallace's paper.",
+    "anchor": "LETTER 71. TO A.R. WALLACE. Down, April 6th, 1859. I"
+   },
+   {
+    "i": 73,
+    "label": "Letter 72 — To J.D. Hooker. Down, May 3rd, 1859",
+    "recap": "",
+    "note": "Darwin on reversion, a bet on cauliflower and red cabbage, and fear his book will fail commercially.",
+    "anchor": "LETTER 72. TO J.D. HOOKER. Down, May 3rd, 1859. With"
+   },
+   {
+    "i": 74,
+    "label": "Letter 73 — To W.H. Miller. Down, June 5th [1859",
+    "recap": "",
+    "note": "Darwin asks Miller to check bee-cell wall thickness; his own measurements show only a small difference.",
+    "anchor": "LETTER 73. TO W.H. MILLER. Down, June 5th [1859]. I"
+   },
+   {
+    "i": 75,
+    "label": "Letter 74 — To W.H. Miller. [1859",
+    "recap": "",
+    "note": "Darwin discusses Brougham's bee-cell paper and natural selection, and asks Miller for more measurements.",
+    "anchor": "LETTER 74. TO W.H. MILLER. [1859] I had no thought"
+   },
+   {
+    "i": 76,
+    "label": "Letter 75 — To W.H. Miller",
+    "recap": "",
+    "note": "Darwin presses Miller for wall measurements and asks whether thicker basal plates bear the weight of honey.",
+    "anchor": "LETTER 75. TO W.H. MILLER. Down, December 1st [1859]. Some"
+   },
+   {
+    "i": 77,
+    "label": "Letter 76 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin on Erasmus Darwin's account of Lamarck's theory and an invitation to a pigeon show.",
+    "anchor": "LETTER 76. TO T.H. HUXLEY. (76/1. The date of this"
+   },
+   {
+    "i": 78,
+    "label": "Letter 77 — To C. Lyell. Down, 28 [June 1859",
+    "recap": "",
+    "note": "Darwin thanks Lyell for his Etna paper and promises a copy of his book in about two months.",
+    "anchor": "LETTER 77. TO C. LYELL. Down, 28 [June 1859]. It"
+   },
+   {
+    "i": 79,
+    "label": "Letter 78 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin comments on proofs of Hooker's Australian flora and says his own volume goes slowly.",
+    "anchor": "LETTER 78. TO J.D. HOOKER. (78/1. The reference in the"
+   },
+   {
+    "i": 80,
+    "label": "Letter 79 — To Asa Gray. Down, November 29th [1859",
+    "recap": "",
+    "note": "Darwin explains natural selection as an agent, with a sheep example, in reply to Gray's objection.",
+    "anchor": "LETTER 79. TO ASA GRAY. Down, November 29th [1859]. This"
+   },
+   {
+    "i": 81,
+    "label": "Letter 80 — To C. Lyell. Ilkley, October 31st [1859",
+    "recap": "",
+    "note": "Darwin on dogs' descent, the crossing of races, Pallas's doctrine, and Hooker's terms of distribution.",
+    "anchor": "LETTER 80. TO C. LYELL. Ilkley, October 31st [1859]. That"
+   },
+   {
+    "i": 82,
+    "label": "Letter 82 — Francis Galton To Charles Darwin. 42, Rutland Gate, London,",
+    "recap": "",
+    "note": "Galton congratulates Darwin on the Origin, corrects a rhinoceros passage, and offers half a dozen notes.",
+    "anchor": "LETTER 82. FRANCIS GALTON TO CHARLES DARWIN. 42, Rutland Gate,"
+   },
+   {
+    "i": 83,
+    "label": "Letter 84 — To T.H. Huxley. Down, December 13th [1859",
+    "recap": "",
+    "note": "Darwin offers large pigeon drawings and asks whether they would pay for enlarged copies for Huxley's lecture.",
+    "anchor": "LETTER 84. TO T.H. HUXLEY. Down, December 13th [1859]. I"
+   },
+   {
+    "i": 84,
+    "label": "Letter 85 — To T.H. Huxley. Down, December 16th [1859",
+    "recap": "",
+    "note": "Darwin arranges to deliver pigeon drawings, skulls, and manuscripts to Huxley and plans separate volumes.",
+    "anchor": "LETTER 85. TO T.H. HUXLEY. Down, December 16th [1859]. I"
+   },
+   {
+    "i": 85,
+    "label": "Letter 86 — To L. Horner. Down, December 23rd [1859",
+    "recap": "",
+    "note": "Darwin thanks Horner for praise, notes his ill health, and hopes Bunbury will be shaken in his belief in fixity.",
+    "anchor": "LETTER 86. TO L. HORNER. Down, December 23rd [1859]. I"
+   },
+   {
+    "i": 86,
+    "label": "Letter 87 — To C. Lyell",
+    "recap": "",
+    "note": "Darwin tells Lyell where Clift's reference is and says Owen ignored his earlier work on the succession of types.",
+    "anchor": "LETTER 87. TO C. LYELL. (87/1. In the \"Origin of"
+   },
+   {
+    "i": 87,
+    "label": "Letter 88 — J.D. Hooker To Charles Darwin. [1859 Or 1860",
+    "recap": "",
+    "note": "Hooker reports Bentham's agitation over the Origin and his own view of the weakness of the geological record.",
+    "anchor": "LETTER 88. J.D. HOOKER TO CHARLES DARWIN. [1859 or 1860.]"
+   },
+   {
+    "i": 88,
+    "label": "Letter 89 — To T.H. Huxley. January 1st [1860",
+    "recap": "",
+    "note": "Huxley thanks Darwin for keeping a secret about the Times article; Owen is mocked and Dana's health is poor.",
+    "anchor": "LETTER 89. TO T.H. HUXLEY. January 1st [1860]. I write"
+   },
+   {
+    "i": 89,
+    "label": "Letter 91 — To C. Lyell",
+    "recap": "",
+    "note": "Darwin sends Sedgwick's letter, reports corrections for the second edition, and notes Ramsay as a convert.",
+    "anchor": "LETTER 91. TO C. LYELL. (91/1. The date of this"
+   },
+   {
+    "i": 90,
+    "label": "Letter 92 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin says sterility of crosses is a hard difficulty and cites the Origin's pages on fertility.",
+    "anchor": "LETTER 92. TO T.H. HUXLEY. (92/1. The point here discussed"
+   },
+   {
+    "i": 91,
+    "label": "Letter 93 — To T.H. Huxley. Down, [February] 2nd [1860",
+    "recap": "",
+    "note": "Darwin on Bronn's offer of a German translation and whether Kolliker has been written to.",
+    "anchor": "LETTER 93. TO T.H. HUXLEY. Down, [February] 2nd [1860]. I"
+   },
+   {
+    "i": 92,
+    "label": "Letter 94 — To J.D. Hooker. Down, February 14th [1860",
+    "recap": "",
+    "note": "Darwin judges Huxley's Royal Institution lecture a failure and admires Gray's review of the Origin.",
+    "anchor": "LETTER 94. TO J.D. HOOKER. Down, February 14th [1860]. I"
+   },
+   {
+    "i": 93,
+    "label": "Letter 95 — To C. Lyell. Down, [February] 18th [1860",
+    "recap": "",
+    "note": "Darwin on Bronn's Jahrbuch, Wollaston's review, Harvey's monstrosity attack, and the origin of life.",
+    "anchor": "LETTER 95. TO C. LYELL. Down, [February] 18th [1860]. I"
+   },
+   {
+    "i": 94,
+    "label": "Letter 96 — To James Lamont. Down, March 5th [1860?",
+    "recap": "",
+    "note": "Lamont on grouse colour, the wildness of grouse, and reindeer; Darwin asks about birds' feet and seeds.",
+    "anchor": "LETTER 96. TO JAMES LAMONT. Down, March 5th [1860?]. I"
+   },
+   {
+    "i": 95,
+    "label": "Letter 97 — To G.H.K. Thwaites. Down, March 21st [1860",
+    "recap": "",
+    "note": "Darwin on beauty, homology, and slow conversion; few naturalists change at once, but they will go further.",
+    "anchor": "LETTER 97. TO G.H.K. THWAITES. Down, March 21st [1860]. I"
+   },
+   {
+    "i": 96,
+    "label": "Letter 98 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin rebuts Owen's misquotations in the Edinburgh Review and resolves to think no more of the attack.",
+    "anchor": "LETTER 98. TO T.H. HUXLEY. (98/1. The reference here is"
+   },
+   {
+    "i": 97,
+    "label": "Letter 99 — To Maxwell Masters. Down, April 13th [1860",
+    "recap": "",
+    "note": "Darwin thanks Masters, discusses sweet pea crosses, monstrosities, and peloric flowers, and asks about furze seedlings.",
+    "anchor": "LETTER 99. TO MAXWELL MASTERS. Down, April 13th [1860]. I"
+   },
+   {
+    "i": 98,
+    "label": "Letter 100 — To J.S. Henslow. Down, May 8th [1860",
+    "recap": "",
+    "note": "Darwin on the Elodea case, Owen's spite, and Sedgwick's claim that the theory is not inductive.",
+    "anchor": "LETTER 100. TO J.S. HENSLOW. Down, May 8th [1860]. Very"
+   },
+   {
+    "i": 99,
+    "label": "Letter 101 — To J.S. Henslow. Down, May 14th [1860",
+    "recap": "",
+    "note": "Darwin thanks Henslow for defending him and says his conclusions rest on far more study than the public knows.",
+    "anchor": "LETTER 101. TO J.S. HENSLOW. Down, May 14th [1860]. I"
+   },
+   {
+    "i": 100,
+    "label": "Letter 102 — To C. Lyell. Down, May 22nd [1860",
+    "recap": "",
+    "note": "Darwin on Thwaites's objection about simple forms, the imperfect geological record, and coal plants in the sea.",
+    "anchor": "LETTER 102. TO C. LYELL. Down, May 22nd [1860]. Hooker"
+   },
+   {
+    "i": 101,
+    "label": "Letter 103 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin on Harvey's letter and the overwhelming importance of selection; asks Hooker to observe Pyrola.",
+    "anchor": "LETTER 103. TO J.D. HOOKER. (103/1. This letter is of"
+   },
+   {
+    "i": 102,
+    "label": "Letter 104 — To Asa Gray. Down, June 8th [1860",
+    "recap": "",
+    "note": "Darwin reports unfair reviews by Haughton and Hopkins and says Owen has never reared a pupil.",
+    "anchor": "LETTER 104. TO ASA GRAY. Down, June 8th [1860]. I"
+   },
+   {
+    "i": 103,
+    "label": "Letter 105 — To C. Lyell. Down, June 17th [1860",
+    "recap": "",
+    "note": "Darwin says natural selection is like an architect and that general laws need no special divine interference.",
+    "anchor": "LETTER 105. TO C. LYELL. Down, June 17th [1860]. One"
+   },
+   {
+    "i": 104,
+    "label": "Letter 106 — To C. Lyell. Down [June?] 20th [1860",
+    "recap": "",
+    "note": "Darwin on hound gestation, the reasons for duck eggs, Hooker's Arctic plants, and an orchid adaptation disputed.",
+    "anchor": "LETTER 106. TO C. LYELL. Down [June?] 20th [1860]. I"
+   },
+   {
+    "i": 105,
+    "label": "Letter 107 — To T.H. Huxley. July 20th [1860",
+    "recap": "",
+    "note": "Darwin on Hopkins and Wilberforce's Quarterly review, the Oxford meeting, and advice on a natural history review.",
+    "anchor": "LETTER 107. TO T.H. HUXLEY. July 20th [1860]. Many thanks"
+   },
+   {
+    "i": 106,
+    "label": "Letter 108 — To T.H. Huxley. Sudbrook Park, Richmond, Thursday [July,",
+    "recap": "",
+    "note": "Darwin praises Huxley's account of Oxford, teases him for attacking a bishop, and criticises Hopkins's review.",
+    "anchor": "LETTER 108. TO T.H. HUXLEY. Sudbrook Park, Richmond, Thursday [July,"
+   },
+   {
+    "i": 107,
+    "label": "Letter 109 — To J.D. Dana. Down, July 30th [1860",
+    "recap": "",
+    "note": "Darwin to Dana: daughter's long illness, Agassiz's attack, and his resolve not to answer his critics.",
+    "anchor": "LETTER 109. TO J.D. DANA. Down, July 30th [1860]. I"
+   },
+   {
+    "i": 108,
+    "label": "Letter 110 — To W.H. Harvey",
+    "recap": "",
+    "note": "Darwin answers Harvey point by point on selection, the bear, the ostrich, island trees, and the origin of life.",
+    "anchor": "LETTER 110. TO W.H. HARVEY. (110/1. See Letter 95, note."
+   },
+   {
+    "i": 109,
+    "label": "Letter 111 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin sends Gray's review to Huxley, proposes reprinting it, and criticises the Athenaeum on Tyndall.",
+    "anchor": "LETTER 111. TO T.H. HUXLEY. (111/1. Dr. Asa Gray's articles"
+   },
+   {
+    "i": 110,
+    "label": "Letter 112 — To C. Lyell. 15, Marine Parade, Eastbourne, 26th [September",
+    "recap": "",
+    "note": "Darwin on St Helena extinction, the dingo error, pigeon woodcuts, and birds ranking above mammals in respiration.",
+    "anchor": "LETTER 112. TO C. LYELL. 15, Marine Parade, Eastbourne, 26th"
+   },
+   {
+    "i": 111,
+    "label": "Letter 113 — To C. Lyell. 15, Marine Parade, Eastbourne, October 3rd",
+    "recap": "",
+    "note": "Darwin on Wyman's letter, Gray's dialogue, the Apteryx wing, and a jay replaced by crows over time.",
+    "anchor": "LETTER 113. TO C. LYELL. 15, Marine Parade, Eastbourne, October"
+   },
+   {
+    "i": 112,
+    "label": "Letter 115 — To H.G. Bronn. Down, October 5th [1860",
+    "recap": "",
+    "note": "Darwin replies to Bronn's criticisms: rat tails, the count of creations, the Glacial period, and electricity.",
+    "anchor": "LETTER 115. TO H.G. BRONN. Down, October 5th [1860]. I"
+   },
+   {
+    "i": 113,
+    "label": "Letter 116 — To J.S. Henslow. October 26th [1860",
+    "recap": "",
+    "note": "Darwin thanks Henslow for seeds and attacks Dr Bree's doubt about his word; cites Kingsley and Baden Powell.",
+    "anchor": "LETTER 116. TO J.S. HENSLOW. October 26th [1860]. Many thanks"
+   },
+   {
+    "i": 114,
+    "label": "Letter 117 — To D.T. Ansted",
+    "recap": "",
+    "note": "Darwin praises Ansted's sketch of natural selection in Geological Gossip, which he finds clearer than most reviews.",
+    "anchor": "LETTER 117. TO D.T. ANSTED. (117/1. The following letter was"
+   },
+   {
+    "i": 115,
+    "label": "Letter 118 — To H.W. Bates. Down, November 22nd [1860",
+    "recap": "",
+    "note": "Darwin on Bates's health, neuter ants, Glacial migration, and Bates's view that good observers are good theorists.",
+    "anchor": "LETTER 118. TO H.W. BATES. Down, November 22nd [1860]. I"
+   },
+   {
+    "i": 116,
+    "label": "Letter 119 — To T.H. Huxley",
+    "recap": "",
+    "note": "Darwin congratulates Huxley on the first Natural History Review and mocks Owen's Leeds address.",
+    "anchor": "LETTER 119. TO T.H. HUXLEY. (119/1. This refers to the"
+   },
+   {
+    "i": 117,
+    "label": "Letter 120 — To James Lamont. Down, February 25th [1861",
+    "recap": "",
+    "note": "Darwin thanks Lamont for Seasons with the Sea-Horses and defends the bear illustration, which Lamont supports.",
+    "anchor": "LETTER 120. TO JAMES LAMONT. Down, February 25th [1861]. I"
+   },
+   {
+    "i": 118,
+    "label": "Letter 121 — To W.B. Tegetmeier",
+    "recap": "",
+    "note": "Darwin asks Tegetmeier to review his poultry manuscript for a fee and requests a rabbit skeleton.",
+    "anchor": "LETTER 121. TO W.B. TEGETMEIER. (121/1. Mr. Darwin's letters to"
+   },
+   {
+    "i": 119,
+    "label": "Letter 122 — To H.W. Bates. Down, March 26th [1861",
+    "recap": "",
+    "note": "Darwin praises Bates's papers on variation, the distribution of varieties, and the greater variability of females.",
+    "anchor": "LETTER 122. TO H.W. BATES. Down, March 26th [1861]. I"
+   },
+   {
+    "i": 120,
+    "label": "Letter 123 — To H.W. Bates. Down, April 4th [1861",
+    "recap": "",
+    "note": "Darwin urges Bates to publish, asks for native breeding facts, and discusses sexual selection and butterflies.",
+    "anchor": "LETTER 123. TO H.W. BATES. Down, April 4th [1861]. I"
+   },
+   {
+    "i": 121,
+    "label": "Letter 124 — To F.W. Hutton. Down, April 20th [1861",
+    "recap": "",
+    "note": "Darwin thanks Hutton for seeing that direct proof of species change is lacking but the theory explains much.",
+    "anchor": "LETTER 124. TO F.W. HUTTON. Down, April 20th [1861]. I"
+   },
+   {
+    "i": 122,
+    "label": "Letter 125 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin on Bentham's paper, Rolleston's canons, Owen's hostility, and talks with Lyell and Chambers.",
+    "anchor": "LETTER 125. TO J.D. HOOKER. (125/1. Parts of this letter"
+   },
+   {
+    "i": 123,
+    "label": "Letter 126 — To J.L.A. De Quatrefages. Down, April 25 [1861",
+    "recap": "",
+    "note": "Darwin thanks De Quatrefages for his book, notes geologists' acceptance, and mentions Naudin and Patrick Matthew.",
+    "anchor": "LETTER 126. TO J.L.A. DE QUATREFAGES. Down, April 25 [1861]."
+   },
+   {
+    "i": 124,
+    "label": "Letter 127 — To L. Hindmarsh",
+    "recap": "",
+    "note": "Darwin asks about Chillingham cattle numbers and deaths; he wants birth and sex records kept.",
+    "anchor": "LETTER 127. TO L. HINDMARSH. (127/1. The following letter was"
+   },
+   {
+    "i": 125,
+    "label": "Letter 128 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin on Henslow's death, doubts a biography can do him justice, and recalls the old Cambridge days.",
+    "anchor": "LETTER 128. TO J.D. HOOKER. (128/1. The death of Professor"
+   },
+   {
+    "i": 126,
+    "label": "Letter 129 — Henry Fawcett To Charles Darwin",
+    "recap": "",
+    "note": "Fawcett reports Mill's view that Darwin's reasoning follows the strict principles of logic.",
+    "anchor": "LETTER 129. HENRY FAWCETT TO CHARLES DARWIN. (129/1. It was"
+   },
+   {
+    "i": 127,
+    "label": "Letter 130 — To C. Lyell. 2, Hesketh Terrace, Torquay [August 2nd, 1861",
+    "recap": "",
+    "note": "Darwin on sexuality, orchid work, and Herschel's and Gray's providential views; variations are unguided.",
+    "anchor": "LETTER 130. TO C. LYELL. 2, Hesketh Terrace, Torquay [August"
+   },
+   {
+    "i": 128,
+    "label": "Letter 131 — To C. Lyell. Torquay, [August 13th, 1861",
+    "recap": "",
+    "note": "Darwin on whether domestic variations were ordained, and on the vanity of calling a stone's fall providential.",
+    "anchor": "LETTER 131. TO C. LYELL. Torquay, [August 13th, 1861]. Very"
+   },
+   {
+    "i": 129,
+    "label": "Letter 132 — To C. Lyell",
+    "recap": "",
+    "note": "Darwin on Hutton's review, his own nose, and whether natural selection of small variations makes new species.",
+    "anchor": "LETTER 132. TO C. LYELL. (132/1. The first paragraph probably"
+   },
+   {
+    "i": 130,
+    "label": "Letter 133 — To Henry Fawcett",
+    "recap": "",
+    "note": "Darwin thanks Fawcett for defending his method, scorns critics, and reports timid German naturalists.",
+    "anchor": "LETTER 133. TO HENRY FAWCETT. (133/1. The following letter was"
+   },
+   {
+    "i": 131,
+    "label": "Letter 134 — To H.W. Bates. Down, September 25th [1861",
+    "recap": "",
+    "note": "Darwin on neuter ants, the Volucella fly, and Bates's forthcoming travels with natural history.",
+    "anchor": "LETTER 134. TO H.W. BATES. Down, September 25th [1861]. Now"
+   },
+   {
+    "i": 132,
+    "label": "Letter 135 — To J.D. Hooker. Down, March 18th [1862",
+    "recap": "",
+    "note": "Darwin on Hooker's question about individual plants and whether conditions cause variation; quotes Prosper Lucas.",
+    "anchor": "LETTER 135. TO J.D. HOOKER. Down, March 18th [1862]. Your"
+   },
+   {
+    "i": 133,
+    "label": "Letter 136 — To J.D. Hooker. 26th [March, 1862",
+    "recap": "",
+    "note": "Darwin on use and disuse, Hooker's centrifugal variation, and Bates's support for selection.",
+    "anchor": "LETTER 136. TO J.D. HOOKER. 26th [March, 1862]. Thanks also"
+   },
+   {
+    "i": 134,
+    "label": "Letter 137 — To H.W. Bates. Down, May 4th [1862",
+    "recap": "",
+    "note": "Darwin on South American Carabi, whether insects change quickly, land shells, and the length of the Glacial period.",
+    "anchor": "LETTER 137. TO H.W. BATES. Down, May 4th [1862]. Hearty"
+   },
+   {
+    "i": 135,
+    "label": "Letter 138 — To J.L.A. De Quatrefages. Down, July 11th [1862",
+    "recap": "",
+    "note": "Darwin thanks De Quatrefages for answers on moths and larvae and comments on the translator of the Origin.",
+    "anchor": "LETTER 138. TO J.L.A. DE QUATREFAGES. Down, July 11th [1862]."
+   },
+   {
+    "i": 136,
+    "label": "Letter 139 — To Asa Gray. Down, July 23rd [1862",
+    "recap": "",
+    "note": "Gray's letter: a son's serious illness, the stamp Gray sent, and Owen's lecture on flightless birds.",
+    "anchor": "LETTER 139. TO ASA GRAY. Down, July 23rd [1862]. I"
+   },
+   {
+    "i": 137,
+    "label": "Letter 141 — To John Lubbock (Lord Avebury). Cliff Cottage, Bournemouth,",
+    "recap": "",
+    "note": "Darwin thanks Lubbock for the insect-diving case, jokes about his wife's watching, and hopes to be home at work.",
+    "anchor": "LETTER 141. TO JOHN LUBBOCK (LORD AVEBURY). Cliff Cottage, Bournemouth,"
+   },
+   {
+    "i": 138,
+    "label": "Letter 142 — H. Falconer To Charles Darwin",
+    "recap": "",
+    "note": "Falconer's letter sending his memoir on elephants and the persistence of mammoth characters.",
+    "anchor": "LETTER 142. H. FALCONER TO CHARLES DARWIN. (142/1. This refers"
+   },
+   {
+    "i": 139,
+    "label": "Letter 143 — To Hugh Falconer. Down, October 1st [1862",
+    "recap": "",
+    "note": "Darwin praises Falconer's paper, discusses elephant teeth, and argues natural selection checks variation.",
+    "anchor": "LETTER 143. TO HUGH FALCONER. Down, October 1st [1862]. On"
+   },
+   {
+    "i": 140,
+    "label": "Letter 144 — J.D. Hooker To Charles Darwin. Royal Gardens, Kew, November",
+    "recap": "",
+    "note": "Hooker on his Arctic essay, Dawson's geology, and his own mental bias in opposing Darwin.",
+    "anchor": "LETTER 144. J.D. HOOKER TO CHARLES DARWIN. Royal Gardens, Kew,"
+   },
+   {
+    "i": 141,
+    "label": "Letter 145 — To Hugh Falconer. Down, November 14th [1862",
+    "recap": "",
+    "note": "Darwin praises Falconer's Plagiaulax paper and suspects Owen will not reply.",
+    "anchor": "LETTER 145. TO HUGH FALCONER. Down, November 14th [1862]. I"
+   },
+   {
+    "i": 142,
+    "label": "Letter 146 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin argues with Hooker about crossing, pigeons and the direct action of conditions.",
+    "anchor": "LETTER 146. TO J.D. HOOKER. (146/1. The following letter is"
+   },
+   {
+    "i": 143,
+    "label": "Letter 147 — To J.D. Hooker. Down, 24th [November, 1862",
+    "recap": "",
+    "note": "Darwin comments on the American war, praises Bates's paper and admits leaning toward direct action.",
+    "anchor": "LETTER 147. TO J.D. HOOKER. Down, 24th [November, 1862]. I"
+   },
+   {
+    "i": 144,
+    "label": "Letter 148 — To H.W. Bates. Down, November 25th [1862?",
+    "recap": "",
+    "note": "Darwin advises Bates on his book and praises his paper on mimetic butterflies.",
+    "anchor": "LETTER 148. TO H.W. BATES. Down, November 25th [1862?]. I"
+   },
+   {
+    "i": 145,
+    "label": "Letter 149 — To T.H. Huxley. Down, December 7th [1862",
+    "recap": "",
+    "note": "Darwin praises Huxley's lectures to working men and raises a geology and etymology point.",
+    "anchor": "LETTER 149. TO T.H. HUXLEY. Down, December 7th [1862]. I"
+   },
+   {
+    "i": 146,
+    "label": "Letter 150 — To John Scott",
+    "recap": "",
+    "note": "Darwin suggests fertility experiments on hollyhocks, cabbages and peloric flowers to Scott.",
+    "anchor": "LETTER 150. TO JOHN SCOTT. (150/1. The following is the"
+   },
+   {
+    "i": 147,
+    "label": "Letter 151 — To John Scott. Down, December 11th [1862",
+    "recap": "",
+    "note": "Darwin critiques Scott's fern-spore paper on style and comments on sexes and variability.",
+    "anchor": "LETTER 151. TO JOHN SCOTT. Down, December 11th [1862]. I"
+   },
+   {
+    "i": 148,
+    "label": "Letter 152 — To J.D. Hooker. Down, 12th [December, 1862",
+    "recap": "",
+    "note": "Darwin explains his book's aims and suggests sterility may be a selected quality.",
+    "anchor": "LETTER 152. TO J.D. HOOKER. Down, 12th [December, 1862]. My"
+   },
+   {
+    "i": 149,
+    "label": "Letter 153 — To W.B. Tegetmeier",
+    "recap": "",
+    "note": "Darwin proposes a poultry breeding experiment to test sterility from hybridism to Tegetmeier.",
+    "anchor": "LETTER 153. TO W.B. TEGETMEIER. (153/1. The following letter also"
+   },
+   {
+    "i": 150,
+    "label": "Letter 154 — To T.H. Huxley. Down, December, 28th [1862",
+    "recap": "",
+    "note": "Darwin discusses Kingsley's parable and disagrees with Huxley about hybrid sterility.",
+    "anchor": "LETTER 154. TO T.H. HUXLEY. Down, December, 28th [1862]. I"
+   },
+   {
+    "i": 151,
+    "label": "Letter 155 — To Hugh Falconer",
+    "recap": "",
+    "note": "Darwin praises Falconer's fossil elephant paper and attacks Owen's naming of the species.",
+    "anchor": "LETTER 155. TO HUGH FALCONER. (155/1. The original letter is"
+   },
+   {
+    "i": 152,
+    "label": "Letter 156 — To T.H. Huxley. Down, December 18th [1862",
+    "recap": "",
+    "note": "Darwin criticises Huxley's lectures on hybrid sterility and his geological section.",
+    "anchor": "LETTER 156. TO T.H. HUXLEY. Down, December 18th [1862]. I"
+   },
+   {
+    "i": 153,
+    "label": "Letter 157 — To T.H. Huxley. Down, [January] 10th [1863",
+    "recap": "",
+    "note": "Darwin accepts some of Huxley's reservations but keeps his dispute over sterility.",
+    "anchor": "LETTER 157. TO T.H. HUXLEY. Down, [January] 10th [1863]. You"
+   },
+   {
+    "i": 154,
+    "label": "Letter 158 — To John Lubbock [Lord Avebury]. Down, January 23rd [1863",
+    "recap": "",
+    "note": "Darwin comments on Lubbock's paper on mayfly development and freshwater fauna.",
+    "anchor": "LETTER 158. TO JOHN LUBBOCK [LORD AVEBURY]. Down, January 23rd"
+   },
+   {
+    "i": 155,
+    "label": "Letter 160 — To A. De Candolle. Down, January 14th [1863",
+    "recap": "",
+    "note": "Darwin praises De Candolle's study of oaks and argues against fixed species.",
+    "anchor": "LETTER 160. TO A. DE CANDOLLE. Down, January 14th [1863]."
+   },
+   {
+    "i": 156,
+    "label": "Letter 161 — To Horace Dobell. Down, February 16th [1863",
+    "recap": "",
+    "note": "Darwin discusses vital force and the regrowth of supernumerary digits with Dobell.",
+    "anchor": "LETTER 161. TO HORACE DOBELL. Down, February 16th [1863]. Absence"
+   },
+   {
+    "i": 157,
+    "label": "Letter 162 — To C. Lyell. [February 17th, 1863",
+    "recap": "",
+    "note": "Darwin criticises Dana's mammal classification to Lyell as too narrow.",
+    "anchor": "LETTER 162. TO C. LYELL. [February 17th, 1863.] The same"
+   },
+   {
+    "i": 158,
+    "label": "Letter 164 — To T.H. Huxley. Down [February?] 26th, 1863",
+    "recap": "",
+    "note": "Darwin admires Huxley's Man's Place and suggests additions on apes and embryology.",
+    "anchor": "LETTER 164. TO T.H. HUXLEY. Down [February?] 26th, 1863. I"
+   },
+   {
+    "i": 159,
+    "label": "Letter 165 — To John Scott. Down, March 6th, 1863",
+    "recap": "",
+    "note": "Darwin answers Scott's criticism of natural selection and reports his poor health.",
+    "anchor": "LETTER 165. TO JOHN SCOTT. Down, March 6th, 1863. I"
+   },
+   {
+    "i": 160,
+    "label": "Letter 166 — To J.D. Hooker. Down, April 23rd [1863",
+    "recap": "",
+    "note": "Darwin defends Lyell against Falconer's complaints about the Antiquity of Man.",
+    "anchor": "LETTER 166. TO J.D. HOOKER. Down, April 23rd [1863]. The"
+   },
+   {
+    "i": 161,
+    "label": "Letter 167 — To H.W. Bates. At Rev. C. Langton, Hartfield, Tunbridge",
+    "recap": "",
+    "note": "Darwin praises Bates's Amazon book and wishes him better prospects.",
+    "anchor": "LETTER 167. TO H.W. BATES. At Rev. C. Langton, Hartfield,"
+   },
+   {
+    "i": 162,
+    "label": "Letter 168 — To J.D. Hooker. Down, May 15th [1863",
+    "recap": "",
+    "note": "Darwin discusses Lyell's caution and island floras with Hooker.",
+    "anchor": "LETTER 168. TO J.D. HOOKER. Down, May 15th [1863]. Your"
+   },
+   {
+    "i": 163,
+    "label": "Letter 170 — To T.H. Huxley. June 27th [1863?",
+    "recap": "",
+    "note": "Darwin comments on Owen's writings, Lyell's caution and Huxley's reviews.",
+    "anchor": "LETTER 170. TO T.H. HUXLEY. June 27th [1863?] What are"
+   },
+   {
+    "i": 164,
+    "label": "Letter 171 — To C. Lyell. Down, August 14th [1863",
+    "recap": "",
+    "note": "Darwin praises Bentham's remarks on species and Bates's Amazon book.",
+    "anchor": "LETTER 171. TO C. LYELL. Down, August 14th [1863]. Have"
+   },
+   {
+    "i": 165,
+    "label": "Letter 172 — To H. Falconer. December 26th [1863",
+    "recap": "",
+    "note": "Darwin asks Falconer about a Pliocene mammal and rejects Heer's sudden species.",
+    "anchor": "LETTER 172. TO H. FALCONER. December 26th [1863]. Thank you"
+   },
+   {
+    "i": 166,
+    "label": "Letter 173 — To A.R. Wallace. Down, January 1st, 1864",
+    "recap": "",
+    "note": "Darwin asks Wallace about a review of the bee-cell theory and his current work.",
+    "anchor": "LETTER 173. TO A.R. WALLACE. Down, January 1st, 1864. I"
+   },
+   {
+    "i": 167,
+    "label": "Letter 175 — To T.H. Huxley. Down, April 11th [1864",
+    "recap": "",
+    "note": "Darwin thanks Huxley for his anatomy book and attacks Owen's conduct over Oken.",
+    "anchor": "LETTER 175. TO T.H. HUXLEY. Down, April 11th [1864]. I"
+   },
+   {
+    "i": 168,
+    "label": "Letter 176 — B.D. Walsh To Charles Darwin. Rock Island, Illinois, U.S.,",
+    "recap": "",
+    "note": "American entomologist B.D. Walsh writes to Darwin, praising the Origin and sending papers.",
+    "anchor": "LETTER 176. B.D. WALSH TO CHARLES DARWIN. Rock Island, Illinois,"
+   },
+   {
+    "i": 169,
+    "label": "Letter 177 — To B.D. Walsh. Down, October 21st [1864",
+    "recap": "",
+    "note": "Darwin replies to Walsh about Cynips dimorphism and suggests a gall experiment.",
+    "anchor": "LETTER 177. TO B.D. WALSH. Down, October 21st [1864]. Ill-health"
+   },
+   {
+    "i": 170,
+    "label": "Letter 178 — To W.H. Flower. Down, July 11th, 1864",
+    "recap": "",
+    "note": "Darwin discusses frog toe rudiments and supernumerary digits with William Flower.",
+    "anchor": "LETTER 178. TO W.H. FLOWER. Down, July 11th, 1864. I"
+   },
+   {
+    "i": 171,
+    "label": "Letter 179 — To J.D. Hooker. Down [October 22nd, 1864",
+    "recap": "",
+    "note": "Darwin reports illness and debates glacial lakes and the primrose and oxlip with Hooker.",
+    "anchor": "LETTER 179. TO J.D. HOOKER. Down [October 22nd, 1864]. The"
+   },
+   {
+    "i": 172,
+    "label": "Letter 180 — Hugh Falconer To W. Sharpey",
+    "recap": "",
+    "note": "Falconer writes to Sharpey backing Darwin's nomination for the Copley Medal.",
+    "anchor": "LETTER 180. HUGH FALCONER TO W. SHARPEY. (180/1. Falconer had"
+   },
+   {
+    "i": 173,
+    "label": "Letter 181 — To Hugh Falconer. Down, November 4th [1864",
+    "recap": "",
+    "note": "Darwin thanks Falconer for the Copley Medal and notes French and German converts.",
+    "anchor": "LETTER 181. TO HUGH FALCONER. Down, November 4th [1864]. What"
+   },
+   {
+    "i": 174,
+    "label": "Letter 182 — To Hugh Falconer. Down, November 8th [1864",
+    "recap": "",
+    "note": "Darwin explains why he cannot attend the Copley Medal anniversary.",
+    "anchor": "LETTER 182. TO HUGH FALCONER. Down, November 8th [1864]. Your"
+   },
+   {
+    "i": 175,
+    "label": "Letter 183 — To B.D. Walsh. Down, December 4th [1864",
+    "recap": "",
+    "note": "Darwin praises Walsh's views on Agassiz and mentions German converts.",
+    "anchor": "LETTER 183. TO B.D. WALSH. Down, December 4th [1864]. I"
+   },
+   {
+    "i": 176,
+    "label": "Letter 184 — To J.D. Hooker. Down, January 19th [1865",
+    "recap": "",
+    "note": "Darwin discusses climbing plants, Hooker's need for rest and colonial floras.",
+    "anchor": "LETTER 184. TO J.D. HOOKER. Down, January 19th [1865]. It"
+   },
+   {
+    "i": 177,
+    "label": "Letter 186 — To B.D. Walsh. Down, March 27th [1865",
+    "recap": "",
+    "note": "Darwin comments on Walsh's work on phytophagous varieties and hybrid willows.",
+    "anchor": "LETTER 186. TO B.D. WALSH. Down, March 27th [1865]. I"
+   },
+   {
+    "i": 178,
+    "label": "Letter 187 — To A.R. Wallace. Down, September 22nd [1865",
+    "recap": "",
+    "note": "Darwin asks Wallace about a blackbird variation, his journal and Lubbock's book.",
+    "anchor": "LETTER 187. TO A.R. WALLACE. Down, September 22nd [1865]. I"
+   },
+   {
+    "i": 179,
+    "label": "Letter 188 — To F. Muller. Down, January 11th [1866",
+    "recap": "",
+    "note": "Darwin offers Muller a copy of the Origin and praises his prawn embryology.",
+    "anchor": "LETTER 188. TO F. MULLER. Down, January 11th [1866]. I"
+   },
+   {
+    "i": 180,
+    "label": "Letter 189 — To A.R. Wallace. Down, January 22nd, 1866",
+    "recap": "",
+    "note": "Darwin praises Wallace's Malayan butterfly paper and questions its dimorphism argument.",
+    "anchor": "LETTER 189. TO A.R. WALLACE. Down, January 22nd, 1866. I"
+   },
+   {
+    "i": 181,
+    "label": "Letter 190 — A.R. Wallace To Charles Darwin. Hurstpierpoint, Sussex, July",
+    "recap": "",
+    "note": "Wallace urges Darwin to replace natural selection with survival of the fittest.",
+    "anchor": "LETTER 190. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, Sussex, July"
+   },
+   {
+    "i": 182,
+    "label": "Letter 191 — To A.R. Wallace",
+    "recap": "",
+    "note": "Darwin accepts survival of the fittest as a useful term but keeps natural selection.",
+    "anchor": "LETTER 191. TO A.R. WALLACE. (191/1. From \"Life and Letters,\""
+   },
+   {
+    "i": 183,
+    "label": "Chapter IX — (192/2. Chapter Ix., \"Theory Of The Progressive Development",
+    "recap": "",
+    "note": "Darwin responds to Lyell's chapter on progressive development and questions its Cetacea argument.",
+    "anchor": "Chapter IX. (192/2. Chapter IX., \"Theory of the Progressive Development"
+   },
+   {
+    "i": 184,
+    "label": "Letter 193 — To V. Carus",
+    "recap": "",
+    "note": "Darwin declines to write at length on Nageli's pamphlet about natural species.",
+    "anchor": "LETTER 193. TO V. CARUS. (193/1. The following letter refers"
+   },
+   {
+    "i": 185,
+    "label": "Letter 194 — To T.H. Huxley. Down, December 22nd [1866?",
+    "recap": "",
+    "note": "Darwin reviews Haeckel's book and asks Huxley to read his hybridism chapter.",
+    "anchor": "LETTER 194. TO T.H. HUXLEY. Down, December 22nd [1866?]. I"
+   },
+   {
+    "i": 186,
+    "label": "Letter 195 — To T. Rivers",
+    "recap": "",
+    "note": "Darwin asks nurseryman Rivers about slight bud-variations in roses and fruit.",
+    "anchor": "LETTER 195. TO T. RIVERS. (195/1. For another letter of"
+   },
+   {
+    "i": 187,
+    "label": "Letter 196 — To T. Rivers. Down, January 7th [1867?",
+    "recap": "",
+    "note": "Darwin thanks Rivers for plum and rose evidence and asks about moss-rose seedlings.",
+    "anchor": "LETTER 196. TO T. RIVERS. Down, January 7th [1867?]. I"
+   },
+   {
+    "i": 188,
+    "label": "Letter 197 — To T.H. Huxley. Down, January 7th [1867",
+    "recap": "",
+    "note": "Darwin gives up hope of translating Haeckel and reports his big book is delayed.",
+    "anchor": "LETTER 197. TO T.H. HUXLEY. Down, January 7th [1867]. Very"
+   },
+   {
+    "i": 189,
+    "label": "Letter 199 — To T. Rivers. Down, January 11th [1867?",
+    "recap": "",
+    "note": "Darwin asks Rivers about rose and peach seedlings and almond-like stones.",
+    "anchor": "LETTER 199. TO T. RIVERS. Down, January 11th [1867?]. How"
+   },
+   {
+    "i": 190,
+    "label": "Letter 201 — To J.D. Hooker. Down, April 4th [1867",
+    "recap": "",
+    "note": "Darwin welcomes Traill's potato evidence for pangenesis and plans a similar trial.",
+    "anchor": "LETTER 201. TO J.D. HOOKER. Down, April 4th [1867]. You"
+   },
+   {
+    "i": 191,
+    "label": "Letter 202 — To T.H. Huxley. Down, June 12th [1867?",
+    "recap": "",
+    "note": "Darwin asks Huxley for help finding a better name than pangenesis.",
+    "anchor": "LETTER 202. TO T.H. HUXLEY. Down, June 12th [1867?]. We"
+   },
+   {
+    "i": 192,
+    "label": "Letter 203 — To A.R. Wallace. Down, October, 12th And 13th [1867",
+    "recap": "",
+    "note": "Darwin reviews Wallace's article on the Duke of Argyll and the limits of selection.",
+    "anchor": "LETTER 203. TO A.R. WALLACE. Down, October, 12th and 13th"
+   },
+   {
+    "i": 193,
+    "label": "Letter 204 — To T.H. Huxley. Down, October 3rd [No Date",
+    "recap": "",
+    "note": "Darwin argues that a genealogical classification is best even when structure differs.",
+    "anchor": "LETTER 204. TO T.H. HUXLEY. Down, October 3rd [no date]."
+   },
+   {
+    "i": 194,
+    "label": "Letter 205 — To C. Lyell. Down, December 7th [1867",
+    "recap": "",
+    "note": "Darwin discusses how birds and eggs could spread frogs' spawn and land snails to Lyell.",
+    "anchor": "LETTER 205. TO C. LYELL. Down, December 7th [1867]. I"
+   },
+   {
+    "i": 195,
+    "label": "Letter 206 — To F. Hildebrand. Down, January 5th [1868",
+    "recap": "",
+    "note": "Darwin congratulates Hildebrand on a graft-hybrid and on direct effects of pollen.",
+    "anchor": "LETTER 206. TO F. HILDEBRAND. Down, January 5th [1868]. I"
+   },
+   {
+    "i": 196,
+    "label": "Letter 207 — To J.D. Hooker. Down, January 6th [1868",
+    "recap": "",
+    "note": "Darwin comments on Watson's views and welcomes Hildebrand's potato graft-hybrid to Hooker.",
+    "anchor": "LETTER 207. TO J.D. HOOKER. Down, January 6th [1868]. Many"
+   },
+   {
+    "i": 197,
+    "label": "Letter 208 — To T.H. Huxley. Down, January 30th [1868",
+    "recap": "",
+    "note": "Darwin warns Huxley that his pangenesis chapter may upset him.",
+    "anchor": "LETTER 208. TO T.H. HUXLEY. Down, January 30th [1868]. Most"
+   },
+   {
+    "i": 198,
+    "label": "Letter 209 — A.R. Wallace To Charles Darwin. February 1868",
+    "recap": "",
+    "note": "Wallace argues natural selection could accumulate sterility between incipient species.",
+    "anchor": "LETTER 209. A.R. WALLACE TO CHARLES DARWIN. February 1868. The"
+   },
+   {
+    "i": 199,
+    "label": "Letter 210 — To A.R. Wallace. February 27th [1868",
+    "recap": "",
+    "note": "Darwin argues that natural selection cannot easily increase sterility between species.",
+    "anchor": "LETTER 210. TO A.R. WALLACE. February 27th [1868]. I shall"
+   },
+   {
+    "i": 200,
+    "label": "Letter 211 — A.R. Wallace To Charles Darwin. March 1st, 1868",
+    "recap": "",
+    "note": "Wallace sets out a numbered argument for natural selection producing hybrid sterility.",
+    "anchor": "LETTER 211. A.R. WALLACE TO CHARLES DARWIN. March 1st, 1868."
+   },
+   {
+    "i": 201,
+    "label": "Letter 212 — To A.R. Wallace. 4, Chester Place, March 17th, 1868",
+    "recap": "",
+    "note": "Darwin says his children's objections trouble him and he will answer later.",
+    "anchor": "LETTER 212. TO A.R. WALLACE. 4, Chester Place, March 17th,"
+   },
+   {
+    "i": 202,
+    "label": "Letter 213 — To A.R. Wallace. Down, April 6th [1868",
+    "recap": "",
+    "note": "Darwin rebuts Wallace's sterility argument point by point with examples.",
+    "anchor": "LETTER 213. TO A.R. WALLACE. Down, April 6th [1868]. I"
+   },
+   {
+    "i": 203,
+    "label": "Letter 214 — A.R. Wallace To Charles Darwin. Hurstpierpoint, [April?",
+    "recap": "",
+    "note": "Wallace says the sterility question is about even and calls it insoluble.",
+    "anchor": "LETTER 214. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, [April?] 8th,"
+   },
+   {
+    "i": 204,
+    "label": "Letter 215 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin comments on Hooker's presidential address and Bagehot's article on politics.",
+    "anchor": "LETTER 215. TO J.D. HOOKER. (215/1. The following extract from"
+   },
+   {
+    "i": 205,
+    "label": "Letter 216 — A.R. Wallace To Charles Darwin. 9, St. Mark'S Crescent,",
+    "recap": "",
+    "note": "Wallace praises pangenesis and reports on Bentham's address and the Athenaeum.",
+    "anchor": "LETTER 216. A.R. WALLACE TO CHARLES DARWIN. 9, St. Mark's"
+   },
+   {
+    "i": 206,
+    "label": "Letter 217 — To C. Lyell. Down, October 4th [1867",
+    "recap": "",
+    "note": "Darwin clarifies his remark on direct action of conditions causing variation to Lyell.",
+    "anchor": "LETTER 217. TO C. LYELL. Down, October 4th [1867]. With"
+   },
+   {
+    "i": 207,
+    "label": "Letter 218 — A.R. Wallace To Charles Darwin. [End Of February, 1868",
+    "recap": "",
+    "note": "Wallace praises pangenesis and calls it a feasible explanation of heredity.",
+    "anchor": "LETTER 218. A.R. WALLACE TO CHARLES DARWIN. [End of February,"
+   },
+   {
+    "i": 208,
+    "label": "Letter 219 — To A.R. Wallace. Down, February 27th [1868",
+    "recap": "",
+    "note": "Darwin says pangenesis brings relief and notes Spencer's view is quite distinct.",
+    "anchor": "LETTER 219. TO A.R. WALLACE. Down, February 27th [1868]. You"
+   },
+   {
+    "i": 209,
+    "label": "Letter 220 — A.R. Wallace To Charles Darwin. Hurstpierpoint, March 1st,",
+    "recap": "",
+    "note": "Wallace praises pangenesis and finds Spencer's view explains less than Darwin's.",
+    "anchor": "LETTER 220. A.R. WALLACE TO CHARLES DARWIN. Hurstpierpoint, March 1st,"
+   },
+   {
+    "i": 210,
+    "label": "Letter 221 — To J.D. Hooker. Down, May 21st [1868",
+    "recap": "",
+    "note": "Darwin discusses sexual selection, mignonette and Wallace's bird-nest theory with Hooker.",
+    "anchor": "LETTER 221. TO J.D. HOOKER. Down, May 21st [1868]. I"
+   },
+   {
+    "i": 211,
+    "label": "Letter 222 — To J.D. Hooker. Freshwater, Isle Of Wight, July 28th [1868",
+    "recap": "",
+    "note": "Darwin discusses Hooker's Norwich address and the reception of natural selection.",
+    "anchor": "LETTER 222. TO J.D. HOOKER. Freshwater, Isle of Wight, July"
+   },
+   {
+    "i": 212,
+    "label": "Letter 223 — To G.H. Lewes",
+    "recap": "",
+    "note": "Darwin rejects the view that luminous and electric organs arose from environment alone.",
+    "anchor": "LETTER 223. TO G.H. LEWES. (223/1. The following is printed"
+   },
+   {
+    "i": 213,
+    "label": "Letter 224 — To J.D. Hooker. Down, September 8th [1868",
+    "recap": "",
+    "note": "Darwin comments on a Pall Mall article about Hooker's address and on religion and science.",
+    "anchor": "LETTER 224. TO J.D. HOOKER. Down, September 8th [1868]. About"
+   },
+   {
+    "i": 214,
+    "label": "Letter 225 — To M.J. Berkeley. Down, September 7th, 1868",
+    "recap": "",
+    "note": "Darwin thanks Berkeley for praise and explains how gemmules might act.",
+    "anchor": "LETTER 225. TO M.J. BERKELEY. Down, September 7th, 1868. I"
+   },
+   {
+    "i": 215,
+    "label": "Letter 226 — To August Weismann. Down, October 22nd, 1868",
+    "recap": "",
+    "note": "Darwin answers Weismann on variation laws and Wagner's migration theory.",
+    "anchor": "LETTER 226. TO AUGUST WEISMANN. Down, October 22nd, 1868. I"
+   },
+   {
+    "i": 216,
+    "label": "Letter 227 — To F. Muller. Down, March 18th [1869",
+    "recap": "",
+    "note": "Darwin praises Muller's Facts and Arguments for Darwin and its cirripede discussion.",
+    "anchor": "LETTER 227. TO F. MULLER. Down, March 18th [1869]. Since"
+   },
+   {
+    "i": 217,
+    "label": "Letter 229 — To J.D. Hooker. Caerdeon, Barmouth, North Wales, July 24th",
+    "recap": "",
+    "note": "Darwin reports a disappointing Welsh holiday and comments on articles on positivism and geology.",
+    "anchor": "LETTER 229. TO J.D. HOOKER. Caerdeon, Barmouth, North Wales, July"
+   },
+   {
+    "i": 218,
+    "label": "Letter 230 — To J.D. Hooker. Down, August 7th [1869",
+    "recap": "",
+    "note": "Darwin discusses Hallett's wheat, Anoplotherium and a North British Review article with Hooker.",
+    "anchor": "LETTER 230. TO J.D. HOOKER. Down, August 7th [1869]. There"
+   },
+   {
+    "i": 219,
+    "label": "Letter 231 — To J.D. Hooker. Down, August 14th [1869?",
+    "recap": "",
+    "note": "Darwin invites Hooker for a Sunday visit and comments on subscriptions for dead men.",
+    "anchor": "LETTER 231. TO J.D. HOOKER. Down, August 14th [1869?] I"
+   },
+   {
+    "i": 220,
+    "label": "Letter 232 — To J.D. Hooker. Down, November 13th [1869",
+    "recap": "",
+    "note": "Darwin congratulates Hooker on his C.B. and gives his view of the Duke of Argyll.",
+    "anchor": "LETTER 232. TO J.D. HOOKER. Down, November 13th [1869]. I"
+   },
+   {
+    "i": 221,
+    "label": "Letter 233 — To J.D. Hooker. Down, November 19th [1869",
+    "recap": "",
+    "note": "Darwin discusses Hooker's C.B., Kerner's study of Cytisus and recent journals.",
+    "anchor": "LETTER 233. TO J.D. HOOKER. Down, November 19th [1869]. Thank"
+   },
+   {
+    "i": 222,
+    "label": "Letter 234 — To Camille Dareste. Down, November 20th, 1869",
+    "recap": "",
+    "note": "Darwin writes to Dareste supporting experiments on how conditions alter structure.",
+    "anchor": "LETTER 234. TO CAMILLE DARESTE. Down, November 20th, 1869. Dear"
+   },
+   {
+    "i": 223,
+    "label": "Letter 235 — To J. Jenner Weir. Down, March 17th [1870",
+    "recap": "",
+    "note": "Darwin advises Weir how to report a horse with quagga-like markings.",
+    "anchor": "LETTER 235. TO J. JENNER WEIR. Down, March 17th [1870]."
+   },
+   {
+    "i": 224,
+    "label": "Letter 236 — To J.D. Hooker. Down, July 12th [1870",
+    "recap": "",
+    "note": "Darwin doubts preordination and spontaneous generation and raises his gemmule idea again.",
+    "anchor": "LETTER 236. TO J.D. HOOKER. Down, July 12th [1870]. Your"
+   },
+   {
+    "i": 225,
+    "label": "Letter 237 — To W.B. Tegetmeier. Down, July 15th [1870",
+    "recap": "",
+    "note": "Darwin encourages Tegetmeier to study analogous variations in pigeons.",
+    "anchor": "LETTER 237. TO W.B. TEGETMEIER. Down, July 15th [1870]. It"
+   },
+   {
+    "i": 226,
+    "label": "Letter 238 — To J.D. Hooker. Down, September 27th [1870",
+    "recap": "",
+    "note": "Darwin comments on Huxley's Liverpool address and on Tyndall's lecture to Hooker.",
+    "anchor": "LETTER 238. TO J.D. HOOKER. Down, September 27th [1870]. Yours"
+   },
+   {
+    "i": 227,
+    "label": "Letter 239 — To H. Settegast. Down, September 29th, 1870",
+    "recap": "",
+    "note": "Thanks Settegast for a book on domestic animals; Darwin had already read the first edition.",
+    "anchor": "LETTER 239. TO H. SETTEGAST. Down, September 29th, 1870. I"
+   },
+   {
+    "i": 228,
+    "label": "Letter 241 — To John Morley. Down, March 24th, 1871",
+    "recap": "",
+    "note": "Asks John Morley how his talk of beauty errs, and defends his sense of beauty in animals.",
+    "anchor": "LETTER 241. TO JOHN MORLEY. Down, March 24th, 1871. From"
+   },
+   {
+    "i": 229,
+    "label": "Letter 242 — To John Morley. Down, April 14th [1871",
+    "recap": "",
+    "note": "Accepts Morley's point on the moral sense and discusses bees, the social instinct and utilitarianism.",
+    "anchor": "LETTER 242. TO JOHN MORLEY. Down, April 14th [1871]. As"
+   },
+   {
+    "i": 230,
+    "label": "Letter 243 — To J.D. Hooker",
+    "recap": "",
+    "note": "Responds to Hooker on Kelvin's address, Herschel's criticism and the Raphael's Madonna comparison.",
+    "anchor": "LETTER 243. TO J.D. HOOKER. (243/1. Sir Joseph Hooker wrote"
+   },
+   {
+    "i": 231,
+    "label": "Letter 244 — To John Lubbock (Lord Avebury). Haredene, Albury, Guildford,",
+    "recap": "",
+    "note": "Comments on Lubbock's paper on insect origins and the difficulty of metamorphosis.",
+    "anchor": "LETTER 244. TO JOHN LUBBOCK (LORD AVEBURY). Haredene, Albury, Guildford,"
+   },
+   {
+    "i": 232,
+    "label": "Letter 245 — To J.D. Hooker",
+    "recap": "",
+    "note": "Complains of Mivart's hostile review and plans a new Origin chapter on gradation.",
+    "anchor": "LETTER 245. TO J.D. HOOKER. (245/1. The following letter refers"
+   },
+   {
+    "i": 233,
+    "label": "Letter 246 — To J.D. Hooker. Down, October 4th [1871",
+    "recap": "",
+    "note": "Praises Huxley's review of Wallace and Mivart and enjoys his revenge on Mivart.",
+    "anchor": "LETTER 246. TO J.D. HOOKER. Down, October 4th [1871]. I"
+   },
+   {
+    "i": 234,
+    "label": "Letter 247 — To John Fiske",
+    "recap": "",
+    "note": "Thanks Fiske for lectures, discusses prolonged infancy in human evolution and the Origin edition.",
+    "anchor": "LETTER 247. TO JOHN FISKE. (247/1. Mr. Fiske, who is"
+   },
+   {
+    "i": 235,
+    "label": "Letter 248 — To E. Hackel. Down, December 27th, 1871",
+    "recap": "",
+    "note": "Praises Haeckel's sponge work, defends pangenesis and describes his Origin revision.",
+    "anchor": "LETTER 248. TO E. HACKEL. Down, December 27th, 1871. I"
+   },
+   {
+    "i": 236,
+    "label": "Letter 249 — To E. Ray Lankester. Down, April 15th [1872",
+    "recap": "",
+    "note": "Corrects an elephant-breeding calculation and praises Lankester's work at Naples.",
+    "anchor": "LETTER 249. TO E. RAY LANKESTER. Down, April 15th [1872]."
+   },
+   {
+    "i": 237,
+    "label": "Letter 250 — To C. Lyell. Down, May 10th [1872",
+    "recap": "",
+    "note": "Thanks Lyell for Principles of Geology and disputes his criticism of natural selection.",
+    "anchor": "LETTER 250. TO C. LYELL. Down, May 10th [1872]. I"
+   },
+   {
+    "i": 238,
+    "label": "Letter 251 — To J. Traherne Moggridge. Sevenoaks, October 9th [1872",
+    "recap": "",
+    "note": "Thanks Moggridge for his forthcoming book on insect habits and suggests spider experiments.",
+    "anchor": "LETTER 251. TO J. TRAHERNE MOGGRIDGE. Sevenoaks, October 9th [1872]."
+   },
+   {
+    "i": 239,
+    "label": "Letter 252 — To A. Hyatt",
+    "recap": "",
+    "note": "Apologises to Hyatt for misrepresenting his and Cope's views on acceleration and retardation.",
+    "anchor": "LETTER 252. TO A. HYATT. (252/1. The correspondence with Professor"
+   },
+   {
+    "i": 240,
+    "label": "Letter 253 — A. Hyatt To Charles Darwin",
+    "recap": "",
+    "note": "Hyatt explains acceleration through ammonite series and Cope's retardation idea.",
+    "anchor": "LETTER 253. A. HYATT TO CHARLES DARWIN. (253/1. Mr. Hyatt"
+   },
+   {
+    "i": 241,
+    "label": "Letter 254 — To A. Hyatt. Down, December 4th, 1872",
+    "recap": "",
+    "note": "Darwin doubts acceleration explains adult differences and discusses laws of growth.",
+    "anchor": "LETTER 254. TO A. HYATT. Down, December 4th, 1872. I"
+   },
+   {
+    "i": 242,
+    "label": "Letter 255 — A. Hyatt To Charles Darwin. Cannstadt Bei Stuttgart,",
+    "recap": "",
+    "note": "Hyatt defends acceleration and concedes that Cope and he overreached on adult differences.",
+    "anchor": "LETTER 255. A. HYATT TO CHARLES DARWIN. Cannstadt bei Stuttgart,"
+   },
+   {
+    "i": 243,
+    "label": "Letter 256 — To A. Hyatt. Down, December 14th [1872",
+    "recap": "",
+    "note": "Sends Hyatt the Origin and suggests comparing decapod developmental stages.",
+    "anchor": "LETTER 256. TO A. HYATT. Down, December 14th [1872]. (256/1."
+   },
+   {
+    "i": 244,
+    "label": "Letter 257 — To A. Hyatt. Down, February 13th, 1877",
+    "recap": "",
+    "note": "Hyatt regrets his past treatment of Hilgendorf and discusses Planorbis variation and species origin.",
+    "anchor": "LETTER 257. TO A. HYATT. Down, February 13th, 1877. I"
+   },
+   {
+    "i": 245,
+    "label": "Letter 258 — To A. De Candolle. Down, January 18th [1873",
+    "recap": "",
+    "note": "Replies to De Candolle on butterflies, the inheritance of emotion and the origin of blushing.",
+    "anchor": "LETTER 258. TO A. DE CANDOLLE. Down, January 18th [1873]."
+   },
+   {
+    "i": 246,
+    "label": "Letter 259 — To J.D. Hooker. Down, June 28th, 1873",
+    "recap": "",
+    "note": "Praises Bentham's Linnean address and differs with him on the separation of the sexes.",
+    "anchor": "LETTER 259. TO J.D. HOOKER. Down, June 28th, 1873. I"
+   },
+   {
+    "i": 247,
+    "label": "Letter 260 — To R. Meldola",
+    "recap": "",
+    "note": "Says abrupt large variations are rarely taken up by nature and rarely pass to offspring.",
+    "anchor": "LETTER 260. TO R. MELDOLA. (260/1. This letter, with others"
+   },
+   {
+    "i": 248,
+    "label": "Letter 261 — To E.S. Morse. [Undated",
+    "recap": "",
+    "note": "Praises Morse's essay treating Brachiopoda as annelids and their fossil record.",
+    "anchor": "LETTER 261. TO E.S. MORSE. [Undated.] I must have the"
+   },
+   {
+    "i": 249,
+    "label": "Letter 262 — To H. Spencer",
+    "recap": "",
+    "note": "Praises Spencer's Study of Sociology and argues late-appearing characters pass to one sex.",
+    "anchor": "LETTER 262. TO H. SPENCER. (262/1. Mr. Spencer's book \"The"
+   },
+   {
+    "i": 250,
+    "label": "Letter 263 — G.J. Romanes To Charles Darwin",
+    "recap": "",
+    "note": "Romanes sends his letter arguing that cessation of selection can reduce organs in species.",
+    "anchor": "LETTER 263. G.J. ROMANES TO CHARLES DARWIN. (263/1. This is,"
+   },
+   {
+    "i": 251,
+    "label": "Letter 264 — To G.J. Romanes. July 16th, 1874",
+    "recap": "",
+    "note": "Darwin agrees decreasing organs vary, but is too unwell and busy to pursue the subject.",
+    "anchor": "LETTER 264. TO G.J. ROMANES. July 16th, 1874. I am"
+   },
+   {
+    "i": 252,
+    "label": "Letter 266 — To G. Jager. Down, February 3rd, 1875",
+    "recap": "",
+    "note": "Praises Jager's book against Wigand and questions whether species are fixed.",
+    "anchor": "LETTER 266. TO G. JAGER. Down, February 3rd, 1875. I"
+   },
+   {
+    "i": 253,
+    "label": "Letter 267 — To Chauncey Wright. Down, March 13th, 1875",
+    "recap": "",
+    "note": "Discusses co-selection of uses and whether eyebrows protect the eyes from sweat.",
+    "anchor": "LETTER 267. TO CHAUNCEY WRIGHT. Down, March 13th, 1875. I"
+   },
+   {
+    "i": 254,
+    "label": "Letter 268 — To A. Weismann. Down, May 1st, 1875",
+    "recap": "",
+    "note": "Praises Weismann's seasonal dimorphism essay and discusses sexual selection in butterflies.",
+    "anchor": "LETTER 268. TO A. WEISMANN. Down, May 1st, 1875. I"
+   },
+   {
+    "i": 255,
+    "label": "Letter 269 — To Lawson Tait",
+    "recap": "",
+    "note": "Discusses Lawson Tait's mouse tails as recording organs and the fox tail as a respirator.",
+    "anchor": "LETTER 269. TO LAWSON TAIT. (269/1. The late Mr. Lawson"
+   },
+   {
+    "i": 256,
+    "label": "Letter 270 — To G.J. Romanes. Down, July 12th, 1875",
+    "recap": "",
+    "note": "Asks Romanes about potato graft-hybrids for the second Variation of Animals and Plants edition.",
+    "anchor": "LETTER 270. TO G.J. ROMANES. Down, July 12th, 1875. I"
+   },
+   {
+    "i": 257,
+    "label": "Letter 271 — To Francis Galton. Down, November 7th, 1875",
+    "recap": "",
+    "note": "Finds Galton's heredity essay hard to follow and lists objections on gemmules and sexuality.",
+    "anchor": "LETTER 271. TO FRANCIS GALTON. Down, November 7th, 1875. I"
+   },
+   {
+    "i": 258,
+    "label": "Letter 273 — To Francis Galton. December 18th [1875",
+    "recap": "",
+    "note": "Corrects a citation and asks how buds of hybrids would carry hybrid gemmules.",
+    "anchor": "LETTER 273. TO FRANCIS GALTON. December 18th [1875]. George has"
+   },
+   {
+    "i": 259,
+    "label": "Letter 274 — To Lawson Tait. March 25th, 1876",
+    "recap": "",
+    "note": "Reports German surgeons' evidence against regrowth of extra digits and retracts his atavism claim.",
+    "anchor": "LETTER 274. TO LAWSON TAIT. March 25th, 1876. (274/1. The"
+   },
+   {
+    "i": 260,
+    "label": "Letter 275 — To G.J. Romanes",
+    "recap": "",
+    "note": "Sends Romanes Haeckel's molecular essay against pangenesis and comments on Morton's striped mare.",
+    "anchor": "LETTER 275. TO G.J. ROMANES. (275/1. Mr. Romanes' reply to"
+   },
+   {
+    "i": 261,
+    "label": "Letter 277 — Naphtali Lewy To Charles Darwin",
+    "recap": "",
+    "note": "Naphtali Lewy asks Darwin's permission to name his Hebrew book on evolution after him.",
+    "anchor": "LETTER 277. NAPHTALI LEWY TO CHARLES DARWIN. (277/1. The following"
+   },
+   {
+    "i": 262,
+    "label": "Letter 278 — To Otto Zacharias. 1877",
+    "recap": "",
+    "note": "Zacharias receives Darwin's account of his early belief in fixed species and later mutability.",
+    "anchor": "LETTER 278. TO OTTO ZACHARIAS. 1877. When I was on"
+   },
+   {
+    "i": 263,
+    "label": "Letter 279 — To G.J. Romanes",
+    "recap": "",
+    "note": "Discusses unconscious selection and productiveness, and finds Grant Allen's book unconvincing.",
+    "anchor": "LETTER 279. TO G.J. ROMANES. (279/1. The following letter refers"
+   },
+   {
+    "i": 264,
+    "label": "Letter 280 — To A. De Candolle. Down, August 3rd, 1877",
+    "recap": "",
+    "note": "Defends his use of purpose terms and reports son's experiments feeding Drosera with meat.",
+    "anchor": "LETTER 280. TO A. DE CANDOLLE. Down, August 3rd, 1877."
+   },
+   {
+    "i": 265,
+    "label": "Letter 281 — To G.J. Romanes",
+    "recap": "",
+    "note": "Praises Romanes's evolution lecture and comments on the failure of his graft experiments.",
+    "anchor": "LETTER 281. TO G.J. ROMANES. (281/1. Published in the \"Life"
+   },
+   {
+    "i": 266,
+    "label": "Letter 282 — To T.H. Huxley",
+    "recap": "",
+    "note": "Thanks Huxley for his generous Cambridge speech on the Origin, and feels he is overrated.",
+    "anchor": "LETTER 282. TO T.H. HUXLEY. (282/1. In 1877 the honorary"
+   },
+   {
+    "i": 267,
+    "label": "Letter 283 — To W. Bowman",
+    "recap": "",
+    "note": "Suggests that a prize essay on the vegetable kingdom should pose specific questions.",
+    "anchor": "LETTER 283. TO W. BOWMAN. (283/1. We have not discovered"
+   },
+   {
+    "i": 268,
+    "label": "Letter 284 — To J. Torbitt",
+    "recap": "",
+    "note": "Reports poor prospects for Torbitt's fungus-proof potato and advises a quiet, careful plan.",
+    "anchor": "LETTER 284. TO J. TORBITT. (284/1. Mr. Torbitt was engaged"
+   },
+   {
+    "i": 269,
+    "label": "Letter 285 — To E. Von Mojsisovics. Down, June 1st, 1878",
+    "recap": "",
+    "note": "Praises Mojsisovics's dolomite work that dates beds by the descent of their fossils.",
+    "anchor": "LETTER 285. TO E. VON MOJSISOVICS. Down, June 1st, 1878."
+   },
+   {
+    "i": 270,
+    "label": "Letter 286 — To J.W. Judd. Down, June 27th, 1878",
+    "recap": "",
+    "note": "Congratulates Judd on his marriage and recalls his own ill health and fatigue.",
+    "anchor": "LETTER 286. TO J.W. JUDD. Down, June 27th, 1878. I"
+   },
+   {
+    "i": 271,
+    "label": "Letter 287 — To Count Saporta. Down, August 15th, 1878",
+    "recap": "",
+    "note": "Thanks Saporta for his election to the Institute and asks for Tertiary plant gradation.",
+    "anchor": "LETTER 287. TO COUNT SAPORTA. Down, August 15th, 1878. I"
+   },
+   {
+    "i": 272,
+    "label": "Letter 288 — To The Duke Of Argyll",
+    "recap": "",
+    "note": "Argues that the same species cannot have arisen in two distant places by chance variation.",
+    "anchor": "LETTER 288. TO THE DUKE OF ARGYLL. (288/1. The following"
+   },
+   {
+    "i": 273,
+    "label": "Letter 289 — W.T. Thiselton-Dyer To The Editor Of \"Nature.\"",
+    "recap": "",
+    "note": "Thiselton-Dyer prints Darwin's 1869 letter to Bentham on races and single origins.",
+    "anchor": "LETTER 289. W.T. THISELTON-DYER TO THE EDITOR OF \"NATURE.\" (289/1."
+   },
+   {
+    "i": 274,
+    "label": "Letter 290 — To G. Bentham. Down, November 25th, 1869",
+    "recap": "",
+    "note": "Comments on Bentham's address on isolation, large genera, and the single origin of races.",
+    "anchor": "LETTER 290. TO G. BENTHAM. Down, November 25th, 1869. (290/1."
+   },
+   {
+    "i": 275,
+    "label": "Letter 291 — To R. Meldola",
+    "recap": "",
+    "note": "Refuses to point out in his preface where Weismann agrees with his own work.",
+    "anchor": "LETTER 291. TO R. MELDOLA. (291/1. \"This letter was in"
+   },
+   {
+    "i": 276,
+    "label": "Letter 292 — To T.H. Huxley. Down, January 18th, 1879",
+    "recap": "",
+    "note": "Praises Huxley's Life of Hume but fears the general public will find it stiff.",
+    "anchor": "LETTER 292. TO T.H. HUXLEY. Down, January 18th, 1879. I"
+   },
+   {
+    "i": 277,
+    "label": "Letter 293 — To F. Muller. Down, March 4th [1879",
+    "recap": "",
+    "note": "Praises Muller's caddis-fly leg findings and sends them to Nature with a note.",
+    "anchor": "LETTER 293. TO F. MULLER. Down, March 4th [1879]. I"
+   },
+   {
+    "i": 278,
+    "label": "Letter 295 — To E.S. Morse. Down, October 21st, 1879",
+    "recap": "",
+    "note": "Thanks Morse for his shell mounds paper and remarks on the ridges of Arca.",
+    "anchor": "LETTER 295. TO E.S. MORSE. Down, October 21st, 1879. Although"
+   },
+   {
+    "i": 279,
+    "label": "Letter 296 — To A.R. Wallace. Down, January 5th 1880",
+    "recap": "",
+    "note": "Praises Wallace's essay and says selection from a single varying individual will not suffice.",
+    "anchor": "LETTER 296. TO A.R. WALLACE. Down, January 5th 1880. As"
+   },
+   {
+    "i": 280,
+    "label": "Letter 297 — To J.H. Fabre",
+    "recap": "",
+    "note": "Discusses Fabre's plan to rotate insects before homing tests and the cat-finding belief.",
+    "anchor": "LETTER 297. TO J.H. FABRE. (297/1. A letter to M."
+   },
+   {
+    "i": 281,
+    "label": "Letter 298 — To J.H. Fabre. Down, January 21st, 1881",
+    "recap": "",
+    "note": "Suggests a magnet fixed to an insect's thorax as a test of direction sense.",
+    "anchor": "LETTER 298. TO J.H. FABRE. Down, January 21st, 1881. I"
+   },
+   {
+    "i": 282,
+    "label": "Letter 299 — To T.H. Huxley",
+    "recap": "",
+    "note": "Tells Huxley that the fact of evolution must come first, and discusses dogs and plant structures.",
+    "anchor": "LETTER 299. TO T.H. HUXLEY. (299/1. On April 9th, 1880,"
+   },
+   {
+    "i": 283,
+    "label": "Letter 300 — To T.H. Huxley. Down, November 5th, 1880",
+    "recap": "",
+    "note": "Asks Huxley to post his reply to Wyville Thomson's remark on extreme variation.",
+    "anchor": "LETTER 300. TO T.H. HUXLEY. Down, November 5th, 1880. On"
+   },
+   {
+    "i": 284,
+    "label": "Letter 301 — Charles Darwin To The Editor Of \"Nature.\"",
+    "recap": "",
+    "note": "Rebukes Wyville Thomson in Nature for misstating natural selection in the Challenger introduction.",
+    "anchor": "LETTER 301. CHARLES DARWIN TO THE EDITOR OF \"NATURE.\" (301/1."
+   },
+   {
+    "i": 285,
+    "label": "Letter 302 — To G.J. Romanes",
+    "recap": "",
+    "note": "Sends Romanes a manuscript and discusses sugar-cane varieties raised from grafts and split stems.",
+    "anchor": "LETTER 302. TO G.J. ROMANES. (302/1. Part of this letter"
+   },
+   {
+    "i": 286,
+    "label": "Letter 303 — To K. Semper. Down, February 6th, 1881",
+    "recap": "",
+    "note": "Praises Semper's book on natural conditions and disputes Wagner's view of the struggle for existence.",
+    "anchor": "LETTER 303. TO K. SEMPER. Down, February 6th, 1881. Owing"
+   },
+   {
+    "i": 287,
+    "label": "Letter 304 — To Count Saporta. Down, February 13th, 1881",
+    "recap": "",
+    "note": "Thanks Saporta for his plant evolution volume and praises his open belief in evolution.",
+    "anchor": "LETTER 304. TO COUNT SAPORTA. Down, February 13th, 1881. I"
+   },
+   {
+    "i": 288,
+    "label": "Letter 306 — To A. Hyatt. Down, May 8th, 1881",
+    "recap": "",
+    "note": "Thanks Hyatt for his Planorbis book and admits his past writings did too little for descent.",
+    "anchor": "LETTER 306. TO A. HYATT. Down, May 8th, 1881. I"
+   },
+   {
+    "i": 289,
+    "label": "Letter 307 — To Lord Farrer",
+    "recap": "",
+    "note": "Rejects chance as the explanation of the universe and mourns the death of his brother Erasmus.",
+    "anchor": "LETTER 307. TO LORD FARRER. (307/1. Mr. Graham's book, the"
+   },
+   {
+    "i": 290,
+    "label": "Letter 308 — To G.J. Romanes",
+    "recap": "",
+    "note": "Praises Romanes's letter against the Duke of Argyll and says he hates controversy.",
+    "anchor": "LETTER 308. TO G.J. ROMANES. (308/1. Romanes had reviewed Roux's"
+   },
+   {
+    "i": 291,
+    "label": "Letter 309 — To J. Jenner Weir",
+    "recap": "",
+    "note": "Thanks Jenner Weir for mule coat observations and suggests reversion explains hermaphrodite moths.",
+    "anchor": "LETTER 309. TO J. JENNER WEIR. (309/1. On December 27th,"
+   },
+   {
+    "i": 292,
+    "label": "Letter 310 — To R. Meldola. Down, February 2nd, 1882",
+    "recap": "",
+    "note": "Declines to revise his Weismann notice and offers to help cover costs of the translation.",
+    "anchor": "LETTER 310. TO R. MELDOLA. Down, February 2nd, 1882. I"
+   },
+   {
+    "i": 293,
+    "label": "Letter 311 — To W. Horsfall. Down, February 8th, 1882",
+    "recap": "",
+    "note": "Argues that sudden trilobite appearance does not refute evolution, since earlier strata are lost.",
+    "anchor": "LETTER 311. TO W. HORSFALL. Down, February 8th, 1882. In"
+   },
+   {
+    "i": 294,
+    "label": "Letter 312 — To John Collier. Down, February 16th, 1882",
+    "recap": "",
+    "note": "Thanks Collier for his Art Primer and portrait, and praises Huxley's essays on Priestley.",
+    "anchor": "LETTER 312. TO JOHN COLLIER. Down, February 16th, 1882. I"
+   },
+   {
+    "i": 295,
+    "label": "Letter 313 — To J.D. Hooker. Down, Tuesday [December 12th, 1843",
+    "recap": "",
+    "note": "Asks Hooker about southern beech, Chiloe and the Galapagos plants, and sends rough journal notes.",
+    "anchor": "LETTER 313. TO J.D. HOOKER. Down, Tuesday [December 12th, 1843]."
+   },
+   {
+    "i": 296,
+    "label": "Letter 314 — To J.D. Hooker. Down, March 31st (1844)",
+    "recap": "",
+    "note": "Details Galapagos collecting by island and asks whether widespread genera have widespread species.",
+    "anchor": "LETTER 314. TO J.D. HOOKER. Down, March 31st (1844). I"
+   },
+   {
+    "i": 297,
+    "label": "Letter 315 — To J.D. Hooker. Down, December 25th [1844]. Happy Christmas",
+    "recap": "",
+    "note": "Gives a long critique of Hooker's Antarctic flora tables and asks for clearer groupings.",
+    "anchor": "LETTER 315. TO J.D. HOOKER. Down, December 25th [1844]. Happy"
+   },
+   {
+    "i": 298,
+    "label": "Letter 316 — To J.D. Hooker. Down, March 19th [1845",
+    "recap": "",
+    "note": "Argues that absence of shared plants does not disprove migration across the oceans.",
+    "anchor": "LETTER 316. TO J.D. HOOKER. Down, March 19th [1845]. ...I"
+   },
+   {
+    "i": 299,
+    "label": "Letter 317 — To J.D. Hooker. Friday [June 29th, 1845",
+    "recap": "",
+    "note": "Discusses evaporation and Falklands hawks, and Forbes's theories and Hooker's Edinburgh candidacy.",
+    "anchor": "LETTER 317. TO J.D. HOOKER. Friday [June 29th, 1845]. I"
+   },
+   {
+    "i": 300,
+    "label": "Letter 318 — To J.D. Hooker. Down, November [1845",
+    "recap": "",
+    "note": "Praises Hooker's Flora and asks why alpine floras are absent in the south and why pollen flowers are called sterile.",
+    "anchor": "LETTER 318. TO J.D. HOOKER. Down, November [1845]. I have"
+   },
+   {
+    "i": 301,
+    "label": "Letter 319 — To J.D. Hooker. Down, Friday [1845-6",
+    "recap": "",
+    "note": "Discusses Forbes on the Azores and asks about polymorphism, Africa and Java, and Hilaire's views.",
+    "anchor": "LETTER 319. TO J.D. HOOKER. Down, Friday [1845-6]. It is"
+   },
+   {
+    "i": 302,
+    "label": "Letter 320 — To J.D. Hooker. Down, April 10th [1846",
+    "recap": "",
+    "note": "Thanks Hooker for cake and books, and discusses Africa-Java plants and impregnation in bud.",
+    "anchor": "LETTER 320. TO J.D. HOOKER. Down, April 10th [1846]. I"
+   },
+   {
+    "i": 303,
+    "label": "Letter 321 — To J.D. Hooker. Down, April 19th [1855",
+    "recap": "",
+    "note": "Discusses salt-water seed experiments and asks Hooker to mark plants he considers suitable.",
+    "anchor": "LETTER 321. TO J.D. HOOKER. Down, April 19th [1855]. Thank"
+   },
+   {
+    "i": 304,
+    "label": "Letter 322 — To J.D. Hooker. Down, June 10th [1855",
+    "recap": "",
+    "note": "Argues for a continental connection, asks about New Zealand, and reports frog spawn and seed tests.",
+    "anchor": "LETTER 322. TO J.D. HOOKER. Down, June 10th [1855]. If"
+   },
+   {
+    "i": 305,
+    "label": "Letter 323 — To J.S Henslow. Down, July 2nd [1855",
+    "recap": "",
+    "note": "Asks Henslow to have schoolgirls collect Azorean seeds for salt-water tests and to mark close species.",
+    "anchor": "LETTER 323. TO J.S HENSLOW. Down, July 2nd [1855]. Very"
+   },
+   {
+    "i": 306,
+    "label": "Letter 324 — Asa Gray To Charles Darwin",
+    "recap": "",
+    "note": "Gray marks close species in his Manual and discusses species limits in American and European floras.",
+    "anchor": "LETTER 324. ASA GRAY TO CHARLES DARWIN. (324/1. In reply"
+   },
+   {
+    "i": 307,
+    "label": "Letter 325 — To Asa Gray. Down, May 2nd [1856?",
+    "recap": "",
+    "note": "Asks Gray detailed questions on American genera, naturalised plants and variability.",
+    "anchor": "LETTER 325. TO ASA GRAY. Down, May 2nd [1856?] I"
+   },
+   {
+    "i": 308,
+    "label": "Letter 326 — To J.D. Hooker",
+    "recap": "",
+    "note": "Admits forgetting Hooker's Tristan remarks and asks about shared New Zealand and Chile species.",
+    "anchor": "LETTER 326. TO J.D. HOOKER. (326/1. On July 5th, 1856,"
+   },
+   {
+    "i": 309,
+    "label": "Letter 327 — To C. Lyell. Down, July 8th [1856",
+    "recap": "",
+    "note": "Argues against continental extension using a Maury chart, and discusses glacial migration through the tropics.",
+    "anchor": "LETTER 327. TO C. LYELL. Down, July 8th [1856]. Very"
+   },
+   {
+    "i": 310,
+    "label": "Letter 328 — Asa Gray To Charles Darwin. Received August 20th, 1856",
+    "recap": "",
+    "note": "Gray describes intermediate varieties being rare and the way type specimens fix species names.",
+    "anchor": "LETTER 328. ASA GRAY TO CHARLES DARWIN. Received August 20th,"
+   },
+   {
+    "i": 311,
+    "label": "Letter 329 — To Asa Gray. Down, August 24th [1856",
+    "recap": "",
+    "note": "Discusses rare intermediate varieties and Watson's figures on plants common to both Old and New World.",
+    "anchor": "LETTER 329. TO ASA GRAY. Down, August 24th [1856]. I"
+   },
+   {
+    "i": 312,
+    "label": "Letter 330 — Asa Gray To Charles Darwin. Cambridge, Mass., September",
+    "recap": "",
+    "note": "Gray reports spreading barberry, Hypericum and other weeds, and the progress of his essay.",
+    "anchor": "LETTER 330. ASA GRAY TO CHARLES DARWIN. Cambridge, Mass., September"
+   },
+   {
+    "i": 313,
+    "label": "Letter 331 — To Asa Gray. Down, October 12th [1856",
+    "recap": "",
+    "note": "Praises Gray's statistics essay as clear to a non-botanist and says it is not too long.",
+    "anchor": "LETTER 331. TO ASA GRAY. Down, October 12th [1856]. I"
+   },
+   {
+    "i": 314,
+    "label": "Letter 332 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin thanks Hooker for a verdict on his manuscript and reports tests of seeds in an eagle's stomach.",
+    "anchor": "LETTER 332. TO J.D. HOOKER. (332/1. The \"verdict\" referred to"
+   },
+   {
+    "i": 315,
+    "label": "Letter 333 — J.D. Hooker To Charles Darwin. November 9th, 1856",
+    "recap": "",
+    "note": "Hooker finishes reading the manuscript and gives his doubts about cooling the tropics and iceberg transport.",
+    "anchor": "LETTER 333. J.D. HOOKER TO CHARLES DARWIN. November 9th, 1856."
+   },
+   {
+    "i": 316,
+    "label": "Letter 334 — To J.D. Hooker. Down, November 15th [1856",
+    "recap": "",
+    "note": "Darwin argues that warm-temperate species would have changed more than sub-arctic ones as they crossed the tropics.",
+    "anchor": "LETTER 334. TO J.D. HOOKER. Down, November 15th [1856]. I"
+   },
+   {
+    "i": 317,
+    "label": "Letter 336 — To J.D. Hooker. Down, November 18th [1856",
+    "recap": "",
+    "note": "Darwin defends his view on slow change, and Hooker reports a seed that germinated after time in an owl.",
+    "anchor": "LETTER 336. TO J.D. HOOKER. Down, November 18th [1856]. Many"
+   },
+   {
+    "i": 318,
+    "label": "Letter 337 — To J.D. Hooker. Down, December 10th [1856",
+    "recap": "",
+    "note": "Darwin reports sea-water tests on land snail eggs and a pigeon floating with seeds in its crop.",
+    "anchor": "LETTER 337. TO J.D. HOOKER. Down, December 10th [1856]. It"
+   },
+   {
+    "i": 319,
+    "label": "Letter 338 — Asa Gray To Charles Darwin",
+    "recap": "",
+    "note": "Gray reports Japanese species, the Pacific connections of North American plants, and doubts about Greenland.",
+    "anchor": "LETTER 338. ASA GRAY TO CHARLES DARWIN. (338/1. In reply"
+   },
+   {
+    "i": 320,
+    "label": "Letter 339 — To J.D. Hooker. Down, [1857?",
+    "recap": "",
+    "note": "Darwin discusses De Candolle's book and why he doubts that plants spread by accidental means.",
+    "anchor": "LETTER 339. TO J.D. HOOKER. Down, [1857?] One must judge"
+   },
+   {
+    "i": 321,
+    "label": "Letter 340 — To J.D. Hooker. Down, November 14th [1858",
+    "recap": "",
+    "note": "Darwin responds to Hooker's plant lists, the Australian forest question, and the length of his abstract.",
+    "anchor": "LETTER 340. TO J.D. HOOKER. Down, November 14th [1858]. I"
+   },
+   {
+    "i": 322,
+    "label": "Letter 341 — To J.D. Hooker. Down [November?] 27th [1858",
+    "recap": "",
+    "note": "Darwin questions whether the Cape flora links to Australia, and recalls his own review of mammal distribution.",
+    "anchor": "LETTER 341. TO J.D. HOOKER. Down [November?] 27th [1858]. What"
+   },
+   {
+    "i": 323,
+    "label": "Letter 342 — To G. Bentham. Down, December 1st [1858?",
+    "recap": "",
+    "note": "Darwin discusses naturalised plants and asks Bentham to say which Silene species are true species.",
+    "anchor": "LETTER 342. TO G. BENTHAM. Down, December 1st [1858?]. I"
+   },
+   {
+    "i": 324,
+    "label": "Letter 343 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin answers Hooker on naturalised plants in Australia and on why northern plants spread south.",
+    "anchor": "LETTER 343. TO J.D. HOOKER. (343/1. Mr. Darwin used the"
+   },
+   {
+    "i": 325,
+    "label": "Letter 344 — To J.D. Hooker. Down, March 30th, 1859",
+    "recap": "",
+    "note": "Darwin rejects Hooker's climate reasoning and sends the geographical manuscript for publication.",
+    "anchor": "LETTER 344. TO J.D. HOOKER. Down, March 30th, 1859. Many"
+   },
+   {
+    "i": 326,
+    "label": "Letter 345 — To J.D. Hooker. Wells Terrace, Ilkley, Otley, Yorkshire,",
+    "recap": "",
+    "note": "Darwin praises Hooker's Tasmanian essay, suggests an ancient marsupial world, and sends his book.",
+    "anchor": "LETTER 345. TO J.D. HOOKER. Wells Terrace, Ilkley, Otley, Yorkshire,"
+   },
+   {
+    "i": 327,
+    "label": "Letter 346 — To Hugh Falconer. Down, December 17th, [1859",
+    "recap": "",
+    "note": "Darwin asks Falconer to record a hippopotamus tooth from Madagascar and describes Hooker's opposition to his views.",
+    "anchor": "LETTER 346. TO HUGH FALCONER. Down, December 17th, [1859]. Whilst"
+   },
+   {
+    "i": 328,
+    "label": "Letter 347 — To Asa Gray. Down, December 24th [1859",
+    "recap": "",
+    "note": "Darwin answers Gray's case for a warmer period after the Glacial, and finds the evidence thin.",
+    "anchor": "LETTER 347. TO ASA GRAY. Down, December 24th [1859]. I"
+   },
+   {
+    "i": 329,
+    "label": "Letter 348 — To J.D. Hooker. Down, [December] 26th, [1859",
+    "recap": "",
+    "note": "Darwin praises Hooker's Tasmanian essay, questions its comparison of islands, and asks for a Sandwich Islands flora.",
+    "anchor": "LETTER 348. TO J.D. HOOKER. Down, [December] 26th, [1859]. I"
+   },
+   {
+    "i": 330,
+    "label": "Letter 349 — To Asa Gray. Down, January 7th [1860",
+    "recap": "",
+    "note": "Darwin thanks Gray for his Japan memoir and wonders why eastern America holds more shared species.",
+    "anchor": "LETTER 349. TO ASA GRAY. Down, January 7th [1860]. I"
+   },
+   {
+    "i": 331,
+    "label": "Letter 350 — To T.H. Huxley. 15, Marine Parade, Eastbourne, November 1st",
+    "recap": "",
+    "note": "Darwin writes from Eastbourne, anxious over his daughter's illness, and holds to a worldwide Glacial period.",
+    "anchor": "LETTER 350. TO T.H. HUXLEY. 15, Marine Parade, Eastbourne, November"
+   },
+   {
+    "i": 332,
+    "label": "Letter 351 — To C. Lyell. Down, November 20th [1860",
+    "recap": "",
+    "note": "Darwin discusses Forbes's essay, Glacial survival of Spanish saxifrages in Ireland, and ice transport.",
+    "anchor": "LETTER 351. TO C. LYELL. Down, November 20th [1860]. I"
+   },
+   {
+    "i": 333,
+    "label": "Letter 352 — To J.D. Hooker. Down, March 18th [1861",
+    "recap": "",
+    "note": "Darwin argues the Glacial cold affected the whole world together, not in longitudinal belts.",
+    "anchor": "LETTER 352. TO J.D. HOOKER. Down, March 18th [1861]. I"
+   },
+   {
+    "i": 334,
+    "label": "Letter 353 — To H.W. Bates. March 26th [1861",
+    "recap": "",
+    "note": "Darwin answers Bates's argument that tropical fauna survived the Glacial period, and admits he is stumped.",
+    "anchor": "LETTER 353. TO H.W. BATES. March 26th [1861]. I have"
+   },
+   {
+    "i": 335,
+    "label": "Letter 354 — To J.D. Hooker. Down, February 25th [1862",
+    "recap": "",
+    "note": "Darwin praises Hooker's Arctic plants paper and doubts that Greenland's flora survived the Glacial period.",
+    "anchor": "LETTER 354. TO J.D. HOOKER. Down, February 25th [1862]. I"
+   },
+   {
+    "i": 336,
+    "label": "Letter 355 — J.D. Hooker To Charles Darwin. Kew, November 2nd, 1862",
+    "recap": "",
+    "note": "Hooker reports Dawson's attack on his Arctic essay and raises the question of Basques and Finns.",
+    "anchor": "LETTER 355. J.D. HOOKER TO CHARLES DARWIN. Kew, November 2nd,"
+   },
+   {
+    "i": 337,
+    "label": "Letter 356 — To J.D. Hooker. Down, November 4th [1862",
+    "recap": "",
+    "note": "Darwin defends Hooker against Dawson, and discusses Scandinavian plants and Greenland's extinction.",
+    "anchor": "LETTER 356. TO J.D. HOOKER. Down, November 4th [1862]. I"
+   },
+   {
+    "i": 338,
+    "label": "Letter 357 — J.D. Hooker To Charles Darwin. [November 1862",
+    "recap": "",
+    "note": "Hooker weighs Greenland's flora against ice and sea transport and finds neither explanation convincing.",
+    "anchor": "LETTER 357. J.D. HOOKER TO CHARLES DARWIN. [November 1862]. ...I"
+   },
+   {
+    "i": 339,
+    "label": "Letter 358 — To J.D. Hooker. Down, November 12th [1862",
+    "recap": "",
+    "note": "Darwin replies on Dawson's lecture and Greenland, and describes his work on cultivated plants and his health.",
+    "anchor": "LETTER 358. TO J.D. HOOKER. Down, November 12th [1862]. I"
+   },
+   {
+    "i": 340,
+    "label": "Letter 359 — To J.D. Hooker. Down, 26th [March 1863",
+    "recap": "",
+    "note": "Darwin argues tropical plants survived the cooling, asks about orchid seeds, and admits a madman's experiment.",
+    "anchor": "LETTER 359. TO J.D. HOOKER. Down, 26th [March 1863]. I"
+   },
+   {
+    "i": 341,
+    "label": "Letter 361 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin praises an article on naming plants and laments that scientists read too little.",
+    "anchor": "LETTER 361. TO J.D. HOOKER. (361/1. In the earlier part"
+   },
+   {
+    "i": 342,
+    "label": "Letter 362 — To J.D. Hooker. Down, October 22nd And 28th, 1865",
+    "recap": "",
+    "note": "Darwin reads Travers on the Chatham Islands and asks Hooker to test whether birds and seeds reached them by ice.",
+    "anchor": "LETTER 362. TO J.D. HOOKER. Down, October 22nd and 28th,"
+   },
+   {
+    "i": 343,
+    "label": "Letter 363 — To C. Lyell. Down, February 7th [1866",
+    "recap": "",
+    "note": "Darwin discusses Agassiz's glacial claims for Brazil and the Glacial plants of the Organ Mountains.",
+    "anchor": "LETTER 363. TO C. LYELL. Down, February 7th [1866]. I"
+   },
+   {
+    "i": 344,
+    "label": "Letter 364 — To C. Lyell. Down, Thursday, February 15th [1866",
+    "recap": "",
+    "note": "Darwin admits errors over Organ Mountains plants and holds that the cold period still affected the tropics.",
+    "anchor": "LETTER 364. TO C. LYELL. Down, Thursday, February 15th [1866]."
+   },
+   {
+    "i": 345,
+    "label": "Letter 365 — To J.D. Hooker. Down, July 30th [1866",
+    "recap": "",
+    "note": "Darwin rejects an Atlantis land bridge for Madeira and argues that occasional seed transport is more probable.",
+    "anchor": "LETTER 365. TO J.D. HOOKER. Down, July 30th [1866]. Many"
+   },
+   {
+    "i": 346,
+    "label": "Letter 366 — To J.D. Hooker",
+    "recap": "",
+    "note": "Darwin answers Hooker on Glacial land and Channel history, and asks him to admit how little is known.",
+    "anchor": "LETTER 366. TO J.D. HOOKER. (366/1. Sir Joseph had asked"
+   },
+   {
+    "i": 347,
+    "label": "Letter 367 — J.D. Hooker To Charles Darwin",
+    "recap": "",
+    "note": "Hooker presents the Azores plant and bird puzzles, which he says tell against Darwin's transport view.",
+    "anchor": "LETTER 367. J.D. HOOKER TO CHARLES DARWIN. (367/1. In a"
+   },
+   {
+    "i": 348,
+    "label": "Letter 368 — J.D. Hooker To Charles Darwin. Kew, Monday [August 6th,",
+    "recap": "",
+    "note": "Hooker explains his reading of the isthmus passage and gives insect counts for Madeira and Porto Santo.",
+    "anchor": "LETTER 368. J.D. HOOKER TO CHARLES DARWIN. Kew, Monday [August"
+   },
+   {
+    "i": 349,
+    "label": "Letter 369 — J.D. Hooker To Charles Darwin. Kew, August 7th, 1866",
+    "recap": "",
+    "note": "Hooker says he leans toward Darwin but cannot accept the transport theory as established.",
+    "anchor": "LETTER 369. J.D. HOOKER TO CHARLES DARWIN. Kew, August 7th,"
+   },
+   {
+    "i": 350,
+    "label": "Letter 370 — To J.D. Hooker. Down, August 8th [1866",
+    "recap": "",
+    "note": "Darwin argues that occasional transport is far more probable than continental extension for island life.",
+    "anchor": "LETTER 370. TO J.D. HOOKER. Down, August 8th [1866]. It"
+   },
+   {
+    "i": 351,
+    "label": "Letter 371 — J.D. Hooker To Charles Darwin. Kew, August 9th, 1866",
+    "recap": "",
+    "note": "Hooker asks why island plants changed while island birds did not, and finds the origin still obscure.",
+    "anchor": "LETTER 371. J.D. HOOKER TO CHARLES DARWIN. Kew, August 9th,"
+   },
+   {
+    "i": 352,
+    "label": "Letter 372 — J.D. Hooker To Charles Darwin. Kew, December 4th, 1866",
+    "recap": "",
+    "note": "Hooker describes the New Zealand flora and suggests the islands were once joined and later shrank.",
+    "anchor": "LETTER 372. J.D. HOOKER TO CHARLES DARWIN. Kew, December 4th,"
+   },
+   {
+    "i": 353,
+    "label": "Letter 373 — J.D. Hooker To Charles Darwin. Kew, December 14th, 1866",
+    "recap": "",
+    "note": "Hooker asks how Antarctic plants reached New Zealand and Borneo's highlands, and Darwin replies on Borneo.",
+    "anchor": "LETTER 373. J.D. HOOKER TO CHARLES DARWIN. Kew, December 14th,"
+   },
+   {
+    "i": 354,
+    "label": "Letter 375 — J.D. Hooker To Charles Darwin. Kew, December 25th, 1866",
+    "recap": "",
+    "note": "Hooker counts New Zealand annuals and links evergreen vegetation with few species and few annuals.",
+    "anchor": "LETTER 375. J.D. HOOKER TO CHARLES DARWIN. Kew, December 25th,"
+   },
+   {
+    "i": 355,
+    "label": "Letter 376 — To J.D. Hooker. Down, January 9th [1867",
+    "recap": "",
+    "note": "Darwin praises the first part of Hooker's Gardeners' Chronicle lecture and questions some of its wording.",
+    "anchor": "LETTER 376. TO J.D. HOOKER. Down, January 9th [1867]. I"
+   },
+   {
+    "i": 356,
+    "label": "Letter 377 — To J.D. Hooker. Down, January 15th [1867",
+    "recap": "",
+    "note": "Darwin praises the second article, suggests Atlantic island genera came from Europe, and worries about his book's size.",
+    "anchor": "LETTER 377. TO J.D. HOOKER. Down, January 15th [1867]. Thanks"
+   }
+  ]
+ }
+}

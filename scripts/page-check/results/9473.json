@@ -1,0 +1,138 @@
+{
+ "id": "9473",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Danusia was wrongly called an orphan, and the pacing line mentioned the edition's footnotes.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Her father Jurand is alive, so she is not an orphan; only her mother died",
+   "index": 2,
+   "old": "Danusia, the child singer of the princess's court, orphaned by a border raid",
+   "new": "Danusia, the child singer of the princess's court, whose mother died after a border raid"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "The footnotes belong to this edition, not the book",
+   "old": "Broad and unhurried, with long stretches of custom, feasting, hunting and household business between sudden bursts of violence; the footnoted Polish terms slow the first chapters.",
+   "new": "Broad and unhurried, with long stretches of custom, feasting, hunting and household business between sudden bursts of violence."
+  }
+ ],
+ "page": {
+  "hook": "A hot-headed young knight swears a rash vow before a girl who sings, and the Teutonic Order is listening.",
+  "era": "Poland around 1400",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "tragic"
+  ],
+  "pacing": "Broad and unhurried, with long stretches of custom, feasting, hunting and household business between sudden bursts of violence; the footnoted Polish terms slow the first chapters.",
+  "pace": 2,
+  "cast": [
+   "Zbyszko of Bogdaniec, a boy knight, quick to fight and quicker to swear oaths",
+   "Macko, his uncle, five years in armour and forever counting what things cost",
+   "Danusia, the child singer of the princess's court, orphaned by a border raid",
+   "Princess Anna Danuta of Mazowsze, who loves songs and travels by night for the cool",
+   "Jurand of Spychow, Danusia's father, a gloomy lord who has spent years avenging his wife",
+   "Powala of Taczew, one of the kingdom's most famous knights, answerable for order around Krakow"
+  ],
+  "themes": [
+   "honour",
+   "vengeance",
+   "loyalty",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An inn at Tyniec",
+    "recap": "A travelling knight and his young nephew drink with merchants and tell them where the wars have taken them.",
+    "note": "",
+    "anchor": "He had a large beard but he was not yet old, and"
+   },
+   {
+    "i": 1,
+    "label": "A song at the inn",
+    "recap": "The princess's court arrives and a small girl sings on a bench, and the young knight cannot stop looking at her.",
+    "note": "",
+    "anchor": "Zbyszko looked at her fair hair, her uplifted head, her half-closed eyes"
+   },
+   {
+    "i": 2,
+    "label": "A giant on the road",
+    "recap": "On the road to Krakow the party sees an enormous horseman motionless on a hill, and the courtiers begin to pray.",
+    "note": "",
+    "anchor": "But at that moment Macko of Bogdaniec, who being seated on a high"
+   },
+   {
+    "i": 3,
+    "label": "Alone in the tower",
+    "recap": "Shut in a castle cell while the city mourns its queen, Zbyszko waits for an uncle who does not come back.",
+    "note": "",
+    "anchor": "During this time Zbyszko was entirely forgotten. Who in the time of"
+   },
+   {
+    "i": 4,
+    "label": "The market square",
+    "recap": "Krakow fills at dawn for a beheading, the crowd's mood turns ugly, and the prisoner is walked out to the scaffold.",
+    "note": "",
+    "anchor": "The day of execution arrived. From early morning, crowds of people had"
+   },
+   {
+    "i": 5,
+    "label": "Home to Bogdaniec",
+    "recap": "Back on their own ruined land, uncle and nephew count the fields, the cattle and the debts they have inherited.",
+    "note": "",
+    "anchor": "The next day after their arrival at Bogdaniec, Macko and Zbyszko began"
+   },
+   {
+    "i": 6,
+    "label": "The neighbour's daughter",
+    "recap": "Macko rides to Zgorzelice to patch up a quarrel and finds Jagienka alone and unusually quiet.",
+    "note": "",
+    "anchor": "Macko waited patiently for several days, hoping to receive some news from"
+   },
+   {
+    "i": 7,
+    "label": "A challenge postponed",
+    "recap": "A foreign knight and Zbyszko are made to swear they will not fight without permission, and ride off through wolf country.",
+    "note": "",
+    "anchor": "Mikolaj of Dlugolas having learned from Jendrek of Kropiwnica about the challenge"
+   },
+   {
+    "i": 8,
+    "label": "Deep winter",
+    "recap": "The court leaves the forest lodge for Ciechanow and Zbyszko, still too weak to ride, is left behind to mend and to miss his wife.",
+    "note": "",
+    "anchor": "After abundant snowfalls, heavy frost and dry, clear days set in. By"
+   },
+   {
+    "i": 9,
+    "label": "Inside the castle gates",
+    "recap": "Jurand of Spychow walks alone into a Teutonic castle yard, jeered by the soldiers, and is shown to a door.",
+    "note": "",
+    "anchor": "Jurand, finding himself in the castleyard, did not know at first where"
+   },
+   {
+    "i": 10,
+    "label": "Storm in the wilderness",
+    "recap": "Macko's train pushes into the forest at daybreak as gales tear at the pines and the daylight keeps going out.",
+    "note": "",
+    "anchor": "After a mild and foggy night, a windy and gloomy day came"
+   },
+   {
+    "i": 11,
+    "label": "The road to Spychow",
+    "recap": "Zbyszko carries the rescued Danusia the last miles home through country where every door opens to help them.",
+    "note": "",
+    "anchor": "It was not until the end of the ninth day after Jagienka's"
+   }
+  ]
+ }
+}

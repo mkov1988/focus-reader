@@ -1,0 +1,146 @@
+{
+ "id": "26416",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era wrongly limited the book to American waters, and part 8's title gave away its outcome.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book also covers the Dead Sea, Africa, the Arctic and English waters",
+   "old": "American waters, 1813 to 1898",
+   "new": "War of 1812 to 1898"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that the steamer is stopped",
+   "index": 8,
+   "part_field": "label",
+   "old": "Stopping a neutral packet",
+   "new": "Captain Wilkes reads the law",
+   "anchor": "The United States frigate \"San Jacinto,\" which was one of the many vessels"
+  }
+ ],
+ "page": {
+  "hook": "Cutters boarded in the dark, ironclads dreamed up out of wreckage, and one lieutenant who kept rowing into enemy rivers for fun.",
+  "era": "American waters, 1813 to 1898",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Brisk and episodic, jumping from one action to the next; dense with ship names, dates and gun counts, and cheerfully partisan in its asides.",
+  "pace": 3,
+  "cast": [
+   "Admiral Cockburn: the British commander whose raiding parties terrorise the shores of Chesapeake Bay",
+   "Commodore Hardy: a blockading officer who prefers ultimatums to landings",
+   "Stephen Decatur: an American captain bottled up with his frigates at New London",
+   "Commodore Chauncey: the shipbuilder-commodore racing the British to launch on Lake Ontario",
+   "The privateersmen: crews of Baltimore schooners, in it as much for plunder as for country"
+  ],
+  "themes": [
+   "courage",
+   "war",
+   "invention",
+   "nation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Boarded in the dark",
+    "recap": "A tiny American cutter in the York River is rushed at night by a far larger boarding party, and defends herself in a way her enemy remembers.",
+    "note": "",
+    "anchor": "a little craft manned by a crew of fifteen men, and mounting six"
+   },
+   {
+    "i": 1,
+    "label": "The guns at Craney Island",
+    "recap": "A column of British boats rows in against an earthwork battery guarding the approach to Norfolk.",
+    "note": "",
+    "anchor": "The British set the 22d as the date for the attack"
+   },
+   {
+    "i": 2,
+    "label": "Raids along New England",
+    "recap": "Landing parties begin burning shipping and surprising small coastal towns from Connecticut up into Massachusetts.",
+    "note": "",
+    "anchor": "In April, 1814, the British blockaders on the New England coast began"
+   },
+   {
+    "i": 3,
+    "label": "One hour to leave town",
+    "recap": "A British squadron gives a small Connecticut village an hour to clear out, and the villagers send back an answer instead.",
+    "note": "",
+    "anchor": "In August, 1814, Commodore Hardy appeared off Stonington with a fleet"
+   },
+   {
+    "i": 4,
+    "label": "Gathering in the Gulf",
+    "recap": "British naval forces collect in the Gulf of Mexico and open fire on the fort guarding Mobile Bay.",
+    "note": "",
+    "anchor": "As the autumn came on, the British naval forces began to rendezvous"
+   },
+   {
+    "i": 5,
+    "label": "The privateers fit out",
+    "recap": "Shipyards from Maine to Savannah race to arm fast schooners for private war on British commerce.",
+    "note": "",
+    "anchor": "The declaration of war had hardly been made public, when the hundreds"
+   },
+   {
+    "i": 6,
+    "label": "The navy at peace",
+    "recap": "With no war to fight, naval officers survey the Dead Sea, chase slavers off Africa, and push north into Arctic ice.",
+    "note": "",
+    "anchor": "Shortly after the close of the Mexican War, the armed ship"
+   },
+   {
+    "i": 7,
+    "label": "An unready navy",
+    "recap": "As the Union splits, the fleet is found scattered across the world, half of it laid up or under sail.",
+    "note": "",
+    "anchor": "When the first mutterings of the storm of war began to be heard"
+   },
+   {
+    "i": 8,
+    "label": "Stopping a neutral packet",
+    "recap": "An American captain, confident in his reading of international law, decides to intercept a British mail steamer.",
+    "note": "",
+    "anchor": "The United States frigate \"San Jacinto,\" which was one of the many vessels"
+   },
+   {
+    "i": 9,
+    "label": "Raising a burnt frigate",
+    "recap": "A sunken frigate abandoned at Norfolk is lifted from the mud and rebuilt into something no one has seen before.",
+    "note": "",
+    "anchor": "It will be remembered that when the Union forces, alarmed by the threatening"
+   },
+   {
+    "i": 10,
+    "label": "A cruiser built in secret",
+    "recap": "A suspiciously sturdy merchantman is fitted out on the Mersey while customs officers are kept comfortably entertained.",
+    "note": "",
+    "anchor": "This vessel was built in England, ostensibly as a merchant-vessel, although her heavy"
+   },
+   {
+    "i": 11,
+    "label": "Facing Mobile Bay",
+    "recap": "Farragut gathers wooden ships and monitors before the strongest harbour defences a fleet has yet been asked to enter.",
+    "note": "",
+    "anchor": "It was on a bright August morning in 1864 that Admiral Farragut stood"
+   },
+   {
+    "i": 12,
+    "label": "Out of Santiago harbour",
+    "recap": "Trapped between an army ashore and a squadron outside, a Spanish admiral gambles everything on a run for open sea.",
+    "note": "",
+    "anchor": "When the event was least expected the Spaniards made a desperate dash from"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "2002",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook misdescribed the book as a meditation on past years; the last two recaps misdescribed the final sonnets.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first sonnet's framing; the book is a sequence of love sonnets",
+   "old": "A sonnet sequence in which a poet, weeping over her past, meditates on the sweet and sad years of her life.",
+   "new": "A sequence of love sonnets in which a woman, long resigned to illness and death, works through doubt toward an unexpected love."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is mostly the start of the flower sonnet, not the list of ways",
+   "index": 6,
+   "part_field": "recap",
+   "old": "She lists the ways she loves him, from the depth of her soul to the breath of her life.",
+   "new": "The close of her count of how she loves him, then the final sonnet begins with the flowers he has brought her all year.",
+   "anchor": "I love thee with a love I seemed to lose"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "she offers her own thoughts as flowers in return, not his flowers back",
+   "index": 7,
+   "part_field": "recap",
+   "old": "In the last sonnet she sends back the flowers he gave her, asking him to keep them with their roots in her.",
+   "new": "She offers her own thoughts as flowers in return for his, asking him to keep them and remember where they grew.",
+   "anchor": "Take back these thoughts which here unfolded too,"
+  }
+ ],
+ "page": {
+  "hook": "A sonnet sequence in which a poet, weeping over her past, meditates on the sweet and sad years of her life.",
+  "era": "Written in 1840s England",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Measured and ornate, each sonnet is one unhurried argument built from dense imagery and inward turns, best read a few at a time.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Love",
+   "Doubt",
+   "Gratitude",
+   "Grief",
+   "Devotion"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Visions of the Sweet Years",
+    "recap": "Opening sonnets in which the speaker, weeping over her past years, is seized by a mystic figure who asks who holds her.",
+    "note": "",
+    "anchor": "Of the sweet years, the dear and wished-for years,"
+   },
+   {
+    "i": 1,
+    "label": "A Changed World of Love",
+    "recap": "The speaker recalls being lifted from despair by a love that remade her whole life.",
+    "note": "",
+    "anchor": "Since first I heard the footsteps of thy soul"
+   },
+   {
+    "i": 2,
+    "label": "Doubt Before the Grave",
+    "recap": "She asks whether her death would matter to him, and whether she can pour his wine while trembling.",
+    "note": "",
+    "anchor": "Wouldst thou miss any life in losing mine?"
+   },
+   {
+    "i": 3,
+    "label": "A Palm Tree Plea",
+    "recap": "She asks her beloved not to let her thoughts stand in for him, and to renew his presence.",
+    "note": "",
+    "anchor": "Yet, O my palm-tree, be it understood I will not"
+   },
+   {
+    "i": 4,
+    "label": "Thou Comest, Silent Joy",
+    "recap": "In her beloved's company the speaker finds words unnecessary and asks him to calm her fears.",
+    "note": "",
+    "anchor": "I sit beneath thy looks, as children do"
+   },
+   {
+    "i": 5,
+    "label": "A Sculpted Counterfeit",
+    "recap": "She admits she has distorted his worthy love, and compares her error to a sculpture made after a shipwreck.",
+    "note": "",
+    "anchor": "As if a shipwrecked Pagan, safe in port,"
+   },
+   {
+    "i": 6,
+    "label": "Love Beyond Counting",
+    "recap": "She lists the ways she loves him, from the depth of her soul to the breath of her life.",
+    "note": "",
+    "anchor": "I love thee with a love I seemed to lose"
+   },
+   {
+    "i": 7,
+    "label": "Returning the Flowers",
+    "recap": "In the last sonnet she sends back the flowers he gave her, asking him to keep them with their roots in her.",
+    "note": "",
+    "anchor": "Take back these thoughts which here unfolded too,"
+   }
+  ]
+ }
+}

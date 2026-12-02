@@ -1,0 +1,125 @@
+{
+ "slug": "the-prince-and-the-pauper",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Nightly Routine": [
+   "Near verbatim accurate: father thrashes, grandmother \"would do it all over again and improve on it\", mother slips him a crust by going hungry and is beaten for it. Flag nit: spice 1 but there is no profanity in the beat, so spice should be 0."
+  ],
+  "Beggar's Spawn": [
+   "Accurate and quote verbatim. Flag nit: spice 1 with no profanity present, should be 0."
+  ],
+  "Ho, There, Lion": [
+   "Accurate (Christ's Hospital boys are called \"pensioners of his grace's princely father\", mock homage, \"Ho, there, Lion!\", buffeted and torn by dogs). Flag nit: spice 1 with no profanity, should be 0."
+  ],
+  "Claimed By A Drunk": [
+   "Fully verified including \"Gone stark mad as any Tom o' Bedlam\" and the soft places line. Flag nit: spice 1 with no profanity, should be 0."
+  ],
+  "Someone Is Wearing My Life": [
+   "Accurate. Flag nit: spice 1 with no profanity, should be 0."
+  ],
+  "Boiled Alive": [
+   "MUST FIX before shipping: \"lowered by rope, slowly, feet first\" is not the English poisoner sentence. In the text that is Hertford's aside that in Germany coiners are boiled to death in oil by a rope let down by degrees. English poisoners are simply boiled alive. The rest of the beat is exact. Also spice 1 with no profanity, should be 0."
+  ],
+  "Make Me A Storm": [
+   "Every detail verified including the daughter aged nine, the stockings, and \"Her habitation was swept away\". Flag nit: spice 1 with no profanity, should be 0."
+  ],
+  "An English Slave": [
+   "Minor conflation: the children starved while the law lashed Yokel town to town; the stocks are what cost him the first ear. Everything else in the list is exact. One of the strongest beats in the set."
+  ],
+  "Foo-foo The First": [
+   "Props verified exactly (tin basin, tattered blanket, barrel throne, soldering iron sceptre). Flag inconsistency: spice 1 with an empty warnings array and no profanity in the text, so spice should be 0."
+  ],
+  "Pray The Prayer For The Dying": [
+   "Accurate. Flag nit: spice 1 with no profanity, should be 0."
+  ],
+  "King Of The Game-Cocks": [
+   "Accurate including single stick and \"first masters of Europe\". Flag nit: spice 1 with no profanity, should be 0."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Nightly Routine",
+   "action": "keep",
+   "why": "Accurate. The spice 1 vs 0 note is about a label, not about the book, so it doesn't need a fact fix"
+  },
+  {
+   "title": "Beggar's Spawn",
+   "action": "keep",
+   "why": "Accurate and the quote is verbatim. The spice note is a label nit only"
+  },
+  {
+   "title": "Ho, There, Lion",
+   "action": "keep",
+   "why": "Accurate. The spice note is a label nit only"
+  },
+  {
+   "title": "Claimed By A Drunk",
+   "action": "keep",
+   "why": "Accurate. The spice note is a label nit only"
+  },
+  {
+   "title": "Someone Is Wearing My Life",
+   "action": "keep",
+   "why": "Accurate. The spice note is a label nit only"
+  },
+  {
+   "title": "Boiled Alive",
+   "action": "fix",
+   "why": "The slow rope lowering is Hertford's aside about German coiners. English poisoners are just boiled. The span also ended before the law is doomed and the man is freed, so I extended it",
+   "beat": {
+    "title": "Boiled Alive",
+    "modern": "condemned man on his knees begging me for a favour, and the favour is not his life. he wants to be HANGED. because the sentence for poisoners in this country is boiled alive. granted instantly. then Hertford adds that in Germany they lower you into the oil slowly, feet first, and I kill the law on the spot. then I read his case and the whole conviction was a rumour, so he walked.",
+    "quote": "O good my liege, not so!  It is ordered that I be _boiled alive_!",
+    "anchor": "The prisoner clasped his hands together with sudden energy, and wrung",
+    "endAnchor": "Let the prisoner go free--it is the King’s will!",
+    "spice": 1,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Make Me A Storm",
+   "action": "keep",
+   "why": "Every detail is verified. The spice note is a label nit only"
+  },
+  {
+   "title": "An English Slave",
+   "action": "fix",
+   "why": "The children starved while the law lashed him from town to town. The stocks cost him an ear",
+   "beat": {
+    "title": "An English Slave",
+    "modern": "a man at this fire just listed what my kingdom did to his family. mother burned as a witch for nursing a sick man who died. wife whipped through three towns until it killed her. children starved while the law lashed him town to town. both ears cut off. branded and sold. an English slave. I stood up out of the straw. that law ends today.",
+    "quote": "An English _slave_!--that is he that stands before ye.",
+    "anchor": "I am Yokel, once a farmer and prosperous, with loving wife and",
+    "endAnchor": "this day the end of that law is come!",
+    "spice": 0,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Foo-foo The First",
+   "action": "keep",
+   "why": "The props and title are verified. The spice note is a label nit only"
+  },
+  {
+   "title": "Pray The Prayer For The Dying",
+   "action": "keep",
+   "why": "Accurate. The spice note is a label nit only"
+  },
+  {
+   "title": "King Of The Game-Cocks",
+   "action": "keep",
+   "why": "Accurate. The spice note is a label nit only"
+  }
+ ]
+}

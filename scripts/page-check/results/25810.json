@@ -1,0 +1,143 @@
+{
+ "id": "25810",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 7's title and recap described a New England mill town, but the text there opens on Washington; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here opens on Washington at sunrise, not a mill town",
+   "index": 7,
+   "part_field": "label",
+   "old": "A New England mill town",
+   "new": "Washington at sunrise",
+   "anchor": "For an imaginative or an untravelled person to approach the city"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here describes approaching the capital, not a northern village",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Far to the north, a portrait of a narrow, church-going factory village and the lives lived inside it.",
+   "new": "The white dome of the Capitol gleams over Washington, the city where the great claim must now be pressed.",
+   "anchor": "For an imaginative or an untravelled person to approach the city"
+  }
+ ],
+ "page": {
+  "hook": "A vast, idle mountain storekeeper takes in an orphaned baby, and years later a buried family claim drags them all to Washington.",
+  "era": "Post-Civil War Tennessee and Washington",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Warm and unhurried, with long stretches of dialect talk and gentle description; the plot advances in patient steps and a second storyline runs far to the north.",
+  "pace": 2,
+  "cast": [
+   "Tom De Willoughby: a huge, famously lazy, warm-hearted storekeeper who runs the post office from a chair.",
+   "Mr. Stamps: a small, meek, endlessly watchful neighbour who notices everything and always wants something.",
+   "Aunt Mornin: the stout housekeeper who cooks Tom's meals and takes charge when there is a crisis.",
+   "The stranger of Blair's Hollow: a gaunt, educated man hiding in the mountains with a young wife.",
+   "Sheba: the child raised at the Cross-roads among flowers, firelight and mountain talk.",
+   "Judge Rutherford: a homesick Barnesville man adrift in Washington, loyal and out of his depth."
+  ],
+  "themes": [
+   "kindness",
+   "secrecy",
+   "belonging",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Noon at the Cross-roads",
+    "recap": "A drowsing post-office porch in blazing heat, presided over by an enormous and immovable storekeeper.",
+    "note": "",
+    "anchor": "High noon at Talbot's Cross-roads, with the mercury standing at ninety-eight"
+   },
+   {
+    "i": 1,
+    "label": "The silent stranger",
+    "recap": "The mysterious newcomer from a mountain hollow buys a few supplies and leaves without offering a word.",
+    "note": "",
+    "anchor": "He was a man about thirty years of age, thin, narrow-chested, and"
+   },
+   {
+    "i": 2,
+    "label": "The cabin on the hillside",
+    "recap": "Help reaches the lonely cabin, and the storekeeper sits by the bed doing what little he knows how to do.",
+    "note": "",
+    "anchor": "In a little over an hour Aunt Mornin dismounted from her mule"
+   },
+   {
+    "i": 3,
+    "label": "The county talks",
+    "recap": "Word of what Tom has decided to do next spreads through the mountains and nobody quite believes it.",
+    "note": "",
+    "anchor": "But that which roused the greatest excitement in the community was Tom"
+   },
+   {
+    "i": 4,
+    "label": "New rooms",
+    "recap": "Tom offers the little girl brighter rooms and finds she would rather keep the plain ones she knows.",
+    "note": "",
+    "anchor": "It was upon the evening after this interview with Mr. Stamps that"
+   },
+   {
+    "i": 5,
+    "label": "The mountain acres",
+    "recap": "How a distant branch of the family came by thousands of worthless acres, and what was found under them.",
+    "note": "",
+    "anchor": "Just before the breaking out of the Civil War, Delisleville had been"
+   },
+   {
+    "i": 6,
+    "label": "Growing up in Hamlin",
+    "recap": "Seasons of blossom, chestnuts and firelight as the child grows up beside the man who took her in.",
+    "note": "",
+    "anchor": "The years had passed for the child Sheba so sweetly, and had"
+   },
+   {
+    "i": 7,
+    "label": "A New England mill town",
+    "recap": "Far to the north, a portrait of a narrow, church-going factory village and the lives lived inside it.",
+    "note": "",
+    "anchor": "For an imaginative or an untravelled person to approach the city"
+   },
+   {
+    "i": 8,
+    "label": "Supper in Washington",
+    "recap": "In a small rented room in the capital the claimants gather over hot biscuits to plan their campaign.",
+    "note": "",
+    "anchor": "Naturally Judge Rutherford gravitated towards the little house near Dupont Circle."
+   },
+   {
+    "i": 9,
+    "label": "On the marble corridors",
+    "recap": "Tom becomes a familiar figure at the Capitol and learns how hard the proof he needs is to come by.",
+    "note": "",
+    "anchor": "Frequenters of the Capitol--whether loungers or politicians--had soon become familiar"
+   },
+   {
+    "i": 10,
+    "label": "A claim of his own",
+    "recap": "The small mountain man pursues his own claim in Washington, growing shabbier and hungrier by the week.",
+    "note": "",
+    "anchor": "The need of money was merely the natural expression of Mr. Stamps's"
+   },
+   {
+    "i": 11,
+    "label": "Spring at the Cross-roads",
+    "recap": "In apple-blossom weather the whole county crowds the post-office to welcome travellers home again.",
+    "note": "",
+    "anchor": "The springtime sunshine had been smiling upon Talbot's Cross-roads all the day."
+   }
+  ]
+ }
+}

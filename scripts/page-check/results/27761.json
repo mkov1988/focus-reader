@@ -1,0 +1,149 @@
+{
+ "id": "27761",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition; Polonius's cast line and the queen's-chamber recap hinted at what happens there.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "talks about the 1859 edition and its footnote markers",
+   "old": "This is a heavily cut 1859 acting text, so it moves fast between scenes; the verse is dense, footnote markers interrupt almost every page, and the soliloquies deliberately stop the action dead.",
+   "new": "A fast-moving play that cuts briskly between scenes; the verse is dense and rich, and the long soliloquies deliberately stop the action dead."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "hiding behind curtains foreshadows how he dies",
+   "index": 5,
+   "old": "Polonius: the elderly counsellor, generous with advice and fond of listening from behind curtains.",
+   "new": "Polonius: the elderly counsellor, generous with advice and eager to get to the bottom of things."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the scene turns out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "With a listener concealed behind the hangings, the queen confronts her son, and the interview goes violently wrong.",
+   "new": "With a listener concealed behind the hangings, the queen summons her son to rebuke him for his recent behaviour.",
+   "anchor": "He will come straight. Look, you lay home to him"
+  }
+ ],
+ "page": {
+  "hook": "Sentries on a freezing rampart see a dead king walking, and send for his son.",
+  "era": "Medieval Denmark",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "eerie",
+   "philosophical",
+   "thrilling"
+  ],
+  "pacing": "This is a heavily cut 1859 acting text, so it moves fast between scenes; the verse is dense, footnote markers interrupt almost every page, and the soliloquies deliberately stop the action dead.",
+  "pace": 3,
+  "cast": [
+   "Hamlet: prince of Denmark, still deep in mourning while the court celebrates his uncle's wedding.",
+   "Claudius: his uncle, newly king and newly married, smooth and busy with the business of state.",
+   "Gertrude: Hamlet's mother, queen again within two months, anxious that her son should cheer up.",
+   "Horatio: Hamlet's level-headed fellow scholar, the one man at Elsinore he trusts completely.",
+   "Ophelia: daughter of the king's counsellor, courted by the prince and warned off him by her family.",
+   "Polonius: the elderly counsellor, generous with advice and fond of listening from behind curtains."
+  ],
+  "themes": [
+   "revenge",
+   "mortality",
+   "madness",
+   "doubt"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The midnight watch",
+    "recap": "Two sentries bring a sceptical friend onto the cold castle platform to see for himself the shape that has visited them twice already.",
+    "note": "",
+    "anchor": "Horatio says, 'tis but our fantasy, And will not let belief take hold"
+   },
+   {
+    "i": 1,
+    "label": "The new king's court",
+    "recap": "The new king addresses his court about his brother's death and his own marriage, then asks his nephew why he is still in black.",
+    "note": "",
+    "anchor": "Though yet of Hamlet our dear brother's death The memory be green"
+   },
+   {
+    "i": 2,
+    "label": "Farewells at Polonius's house",
+    "recap": "Laertes leaves for France after warning his sister about the prince's attentions, and their father presses the same point harder.",
+    "note": "",
+    "anchor": "My necessaries are embarked: farewell: And, sister, as the winds give benefit"
+   },
+   {
+    "i": 3,
+    "label": "Hamlet keeps the watch",
+    "recap": "Hamlet waits out on the platform in the bitter cold and speaks to the figure when it appears, over his friends' objections.",
+    "note": "",
+    "anchor": "The air bites shrewdly; it is very cold."
+   },
+   {
+    "i": 4,
+    "label": "Alone with the ghost",
+    "recap": "Drawn away from the others to a remote part of the platform, Hamlet finally hears what the apparition has come to say.",
+    "note": "",
+    "anchor": "Whither wilt thou lead me? Speak; I'll go no further."
+   },
+   {
+    "i": 5,
+    "label": "Ophelia's fright",
+    "recap": "Ophelia describes a wordless and unsettling visit from the prince, and her father decides the king must be told at once.",
+    "note": "",
+    "anchor": "My lord, as I was sewing in my closet, Lord Hamlet"
+   },
+   {
+    "i": 6,
+    "label": "A staged encounter",
+    "recap": "The king and his counsellor place Ophelia where Hamlet will come upon her, and hide themselves to judge what passes between them.",
+    "note": "",
+    "anchor": "And can you, by no drift of conference, Get from him why he puts"
+   },
+   {
+    "i": 7,
+    "label": "The recorder lesson",
+    "recap": "Hamlet hands a musician's pipe to his old schoolfellow and uses it to accuse them both of trying to play upon him.",
+    "note": "",
+    "anchor": "how unworthy a thing you make of me! You would play upon me"
+   },
+   {
+    "i": 8,
+    "label": "The queen's chamber",
+    "recap": "With a listener concealed behind the hangings, the queen confronts her son, and the interview goes violently wrong.",
+    "note": "",
+    "anchor": "He will come straight. Look, you lay home to him"
+   },
+   {
+    "i": 9,
+    "label": "Flowers and songs",
+    "recap": "Ophelia comes into the hall singing snatches of ballads and handing out herbs, while her brother looks on unable to reach her.",
+    "note": "",
+    "anchor": "O rose of May! Dear maid, kind sister, sweet Ophelia!"
+   },
+   {
+    "i": 10,
+    "label": "The gravediggers",
+    "recap": "Two grave-diggers argue coroner's law over a fresh grave, and Hamlet stops to talk with them about the bones they turn up.",
+    "note": "",
+    "anchor": "Is she to be buried in christian burial that wilfully seeks her own salvation?"
+   },
+   {
+    "i": 11,
+    "label": "The wager",
+    "recap": "The court assembles for a fencing match between Hamlet and Laertes, with foils chosen, wine set out and a wager laid.",
+    "note": "",
+    "anchor": "Come, Hamlet, come, and take this hand from me."
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "48480",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing was empty and six part titles were cut-off sentence fragments; the last part's note named the subject's law partners instead of the subject.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Slow and plain: dense entries packed with dates, family ties, firms and offices held, best dipped into rather than read straight through."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 0,
+   "part_field": "label",
+   "old": "L. Villeneuve Company And Of The Eagle Lumber Company And Is A",
+   "new": "Villeneuve, Angus and Others",
+   "anchor": "L. Villeneuve Company and of the Eagle Lumber Company and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 1,
+   "part_field": "label",
+   "old": "C. L., A Distinguished Jurist, And His Mother Alice Mattice,",
+   "new": "Thornton Davidson and Others",
+   "anchor": "C. L., a distinguished jurist, and his mother Alice Mattice,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 3,
+   "part_field": "label",
+   "old": "X. Roy Has Devoted His Attention To Commercial Law, In Which",
+   "new": "Roy, Lacasse and Others",
+   "anchor": "X. Roy has devoted his attention to commercial law, in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 4,
+   "part_field": "label",
+   "old": "C. Stephens; And Mrs. J. Wedderburn Wilson And Mrs. A. Hamilton",
+   "new": "Stephens, Mitchell and Others",
+   "anchor": "C. Stephens; and Mrs. J. Wedderburn Wilson and Mrs. A."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 6,
+   "part_field": "label",
+   "old": "X. Trudel, Late Senator; N. Charbonneau, Now Mr. Justice",
+   "new": "Godin and Others",
+   "anchor": "X. Trudel, late Senator; N. Charbonneau, now Mr. Justice Charbonneau,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text opens on Godin, a lawyer who partnered with these men, not on their own biographies",
+   "index": 6,
+   "part_field": "note",
+   "old": "Biographies of Senator Trudel, Justice Charbonneau, Charles de Lorimier and Hon. John Young.",
+   "new": "Biography of the lawyer Godin, partner of Trudel, de Lorimier and Angers, and others.",
+   "anchor": "X. Trudel, late Senator; N. Charbonneau, now Mr. Justice Charbonneau,"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "new": "Hastings of the Lake of the Woods Milling Company"
+  }
+ ],
+ "page": {
+  "hook": "Short biographies of Montreal's financiers and civic leaders, beginning with a Scottish-born banker's rise.",
+  "era": "Montreal and Canada, 1831-1914",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "finance",
+   "commerce",
+   "law",
+   "philanthropy",
+   "civic"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "L. Villeneuve Company And Of The Eagle Lumber Company And Is A",
+    "recap": "",
+    "note": "Short biographies of Richard Angus, Leonidas Villeneuve, Henry Gray, James Johnston and others.",
+    "anchor": "L. Villeneuve Company and of the Eagle Lumber Company and"
+   },
+   {
+    "i": 1,
+    "label": "C. L., A Distinguished Jurist, And His Mother Alice Mattice,",
+    "recap": "",
+    "note": "Biographies of Thornton Davidson, a Montreal broker lost on the Titanic, and Dr. William Hamilton.",
+    "anchor": "C. L., a distinguished jurist, and his mother Alice Mattice,"
+   },
+   {
+    "i": 2,
+    "label": "V. Hastings, He Became Associated With The Ogilvie Company At",
+    "recap": "",
+    "note": "Biography of V. Hastings, flour-milling executive of the Lake of the Woods Milling Company.",
+    "anchor": "V. Hastings, he became associated with the Ogilvie Company at"
+   },
+   {
+    "i": 3,
+    "label": "X. Roy Has Devoted His Attention To Commercial Law, In Which",
+    "recap": "",
+    "note": "Biography of X. Roy, a commercial lawyer, and of Napoleon Lacasse.",
+    "anchor": "X. Roy has devoted his attention to commercial law, in"
+   },
+   {
+    "i": 4,
+    "label": "C. Stephens; And Mrs. J. Wedderburn Wilson And Mrs. A. Hamilton",
+    "recap": "",
+    "note": "Biographies of Stephens, Major Victor Mitchell, a corporation lawyer, and others.",
+    "anchor": "C. Stephens; and Mrs. J. Wedderburn Wilson and Mrs. A."
+   },
+   {
+    "i": 5,
+    "label": "L. Joseph Theophile Decary.",
+    "recap": "",
+    "note": "Biography of Joseph Theophile Decary, a Montreal architect and water-colour artist.",
+    "anchor": "L. JOSEPH THEOPHILE DECARY. L. Joseph Theophile Decary, an architect"
+   },
+   {
+    "i": 6,
+    "label": "X. Trudel, Late Senator; N. Charbonneau, Now Mr. Justice",
+    "recap": "",
+    "note": "Biographies of Senator Trudel, Justice Charbonneau, Charles de Lorimier and Hon. John Young.",
+    "anchor": "X. Trudel, late Senator; N. Charbonneau, now Mr. Justice Charbonneau,"
+   }
+  ]
+ }
+}

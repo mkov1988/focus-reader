@@ -1,0 +1,416 @@
+{
+ "id": "21012",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One stray part, mislabeled 'Chap II' with no note, actually continues Chapter VII; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Stray running head; the text continues Chapter VII, not Chapter II",
+   "index": 32,
+   "part_field": "label",
+   "old": "Chap II",
+   "new": "Chapter VII, continued",
+   "anchor": "Chap. II. Such is an abstract of the provisions of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note missing; only an empty recap was given",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "How the second Massachusetts Charter was received and how it worked in practice.",
+   "anchor": "Chap. II. Such is an abstract of the provisions of"
+  }
+ ],
+ "page": {
+  "hook": "Ryerson's documentary history of the Loyalists, the Americans who stayed loyal to Britain and settled Canada.",
+  "era": "Colonial America to 1816",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Documentary and argumentative, built from long quoted letters, records and footnotes, so it reads slowly and talks more than it acts, with brief bursts of conflict.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "loyalty",
+   "liberty",
+   "empire",
+   "dissent",
+   "rebellion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author explains why he tells the Loyalists' history through documents and aims to correct American accounts.",
+    "anchor": "PREFACE. As no Indian pen has ever traced the history"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The two Puritan emigrations and the Pilgrims' landing at Cape Cod.",
+    "anchor": "CHAPTER I. INTRODUCTION.--TWO CLASSES OF EMIGRANTS--TWO GOVERNMENTS FOR SEVENTY YEARS--THE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Plymouth Pilgrim government compared with the Puritan government of Massachusetts Bay.",
+    "anchor": "CHAPTER II. GOVERNMENT OF THE \"PILGRIM FATHERS\" AT NEW PLYMOUTH"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Massachusetts Bay Puritans, their first settlement, and the Endicot church dispute.",
+    "anchor": "CHAPTER III. THE PURITANS OF MASSACHUSETTS BAY COMPANY AND THEIR"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Massachusetts under the Long Parliament, the Commonwealth and Cromwell.",
+    "anchor": "CHAPTER IV. THE GOVERNMENT OF MASSACHUSETTS BAY UNDER THE LONG"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Massachusetts under Charles the Second, from 1660 to 1680.",
+    "anchor": "CHAPTER V. GOVERNMENT OF MASSACHUSETTS BAY AND OTHER COLONIES DURING"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Massachusetts under James the Second and the cancelling of the first Charter.",
+    "anchor": "CHAPTER VI. MASSACHUSETTS DURING THE LAST FOUR YEARS OF CHARLES"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The second Royal Charter and Massachusetts from 1691 to 1748, with the first French war.",
+    "anchor": "CHAPTER VII. SECOND ROYAL CHARTER, AND THE GOVERNMENT OF MASSACHUSETTS"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The colonies in the second war with France, from 1748 to 1763.",
+    "anchor": "CHAPTER VIII. MASSACHUSETTS AND OTHER COLONIES DURING THE SECOND WAR"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The Stamp Act, its effects, riots in Boston, and its repeal.",
+    "anchor": "CHAPTER X. THE STAMP ACT; ITS EFFECTS IN AMERICA; VIRGINIA"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Events of 1768 and the colonists' protests against the revenue acts.",
+    "anchor": "CHAPTER XIV. EVENTS OF 1768.--PROTESTS AND LOYAL PETITIONS OF THE"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Events of 1769, when loyal colonial petitions are answered with accusations.",
+    "anchor": "CHAPTER XV. EVENTS OF 1769.--UNJUST IMPUTATIONS OF PARLIAMENT ON THE"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Events of 1770, including the Boston Massacre.",
+    "anchor": "CHAPTER XVI. EVENTS OF 1770.--AN EVENTFUL EPOCH.--EXPECTATIONS OF RECONCILIATION AND"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Events of 1771 to 1773, and the East India Company's tea rejected in America.",
+    "anchor": "CHAPTER XVII. EVENTS OF 1771, 1772, 1773.--THE EAST INDIA COMPANY'S"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Events of 1774 and the penal Acts against Boston and Massachusetts.",
+    "anchor": "CHAPTER XVIII. EVENTS OF 1774.--ALL CLASSES IN THE COLONIES DISCONTENTED;"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The General Congress at Philadelphia in September and October 1774.",
+    "anchor": "CHAPTER XX. GENERAL CONGRESS OR CONVENTION AT PHILADELPHIA, SEPTEMBER AND"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Parliament in 1775 and the ministry's coercive policy toward the colonies.",
+    "anchor": "CHAPTER XXI. (1775.) THE RE-ASSEMBLING OF PARLIAMENT THE 20TH OF"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Parliament's act restricting New England trade, and the New York petition.",
+    "anchor": "CHAPTER XXII. (1775, CONTINUED.) PARLIAMENT PROCEEDS TO PASS AN ACT"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The second Continental Congress of 1775 and its petition to the King.",
+    "anchor": "CHAPTER XXIII. (1775, CONTINUED.) THE SECOND CONTINENTAL CONGRESS IN AMERICA."
+   },
+   {
+    "i": 19,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The year 1775 and early 1776, including Lord Dunmore's actions in Virginia.",
+    "anchor": "CHAPTER XXIV. (THE YEAR 1775 AND BEGINNING OF 1776.) AN"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The 1776 Congress, the road to independence, and the adoption of the Declaration.",
+    "anchor": "CHAPTER XXV. CONGRESS OF 1776: PROCEEDINGS PRELIMINARY TO, AND ADOPTION"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The Declaration of Independence discussed, with the author's objections.",
+    "anchor": "CHAPTER XXVI. DECLARATION OF INDEPENDENCE DISCUSSED. 492-517 The Author's sympathy"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Introduction: two classes of emigrants, two governments for seventy years, and the Pilgrim Fathers' settlement.",
+    "anchor": "CHAPTER I. INTRODUCTION.--TWO CLASSES OF EMIGRANTS--TWO GOVERNMENTS FOR SEVENTY YEARS--THE \"PILGRIM FATHERS\"--THEIR PILGRIMAGES AND SETTLEMENT. In proceeding to trace the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Pilgrim government at New Plymouth for seventy years, kept distinct from the Puritans of Massachusetts Bay.",
+    "anchor": "CHAPTER II. THE GOVERNMENT OF THE PILGRIM[10] FATHERS DURING SEVENTY"
+   },
+   {
+    "i": 24,
+    "label": "Part I",
+    "recap": "",
+    "note": "The Puritan settlement at Salem, the royal charter, and Endicot's first church dispute.",
+    "anchor": "PART I. FIRST SETTLEMENT--ROYAL CHARTER GRANTED. English Puritanism, transferred from"
+   },
+   {
+    "i": 25,
+    "label": "Part II",
+    "recap": "",
+    "note": "The new form of worship at Salem, set against the London company's instructions and oaths.",
+    "anchor": "PART II. THE QUESTION INVOLVING THE PRIMARY CAUSE OF THE"
+   },
+   {
+    "i": 26,
+    "label": "Part III",
+    "recap": "",
+    "note": "The London company's denials and letters, and proof that the first settlers belonged to the Church of England.",
+    "anchor": "PART III. EVASIONS AND DENIALS OF THE ABOLITION OF EPISCOPAL,"
+   },
+   {
+    "i": 27,
+    "label": "Part IV",
+    "recap": "",
+    "note": "The ten-year contest between Charles the First and Massachusetts, from 1630 to 1640.",
+    "anchor": "PART IV. CONTEST BETWEEN KING CHARLES AND THE MASSACHUSETTS BAY"
+   },
+   {
+    "i": 28,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Massachusetts Bay's dealings with the Long Parliament, the Commonwealth and Cromwell, and its persecution of dissenters.",
+    "anchor": "CHAPTER IV. THE GOVERNMENT OF MASSACHUSETTS BAY UNDER THE LONG PARLIAMENT, THE COMMONWEALTH, AND CROMWELL. Charles the First ceased to"
+   },
+   {
+    "i": 29,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Massachusetts under Charles the Second: the Restoration, the King's conditions for the Charter, and the Royal Commission.",
+    "anchor": "CHAPTER V. GOVERNMENT OF MASSACHUSETTS BAY AND OTHER COLONIES, DURING TWENTY YEARS, UNDER CHARLES THE SECOND. The restoration of Charles"
+   },
+   {
+    "i": 30,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The colony's last years under Charles II and James II, and the cancelling of its first Charter in 1684-85.",
+    "anchor": "CHAPTER VI. MASSACHUSETTS DURING THE LAST FOUR YEARS OF CHARLES THE SECOND AND JAMES THE"
+   },
+   {
+    "i": 31,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The second royal Charter of 1691 and the colony's sixty years under it, up to 1748.",
+    "anchor": "CHAPTER VII. THE SECOND ROYAL CHARTER; HOW OBTAINED--MASSACHUSETTS NEARLY SIXTY"
+   },
+   {
+    "i": 32,
+    "label": "Chap II",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. II. Such is an abstract of the provisions of"
+   },
+   {
+    "i": 33,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Massachusetts and the other colonies during the French war from 1748 to 1763.",
+    "anchor": "CHAPTER VIII. MASSACHUSETTS AND OTHER COLONIES DURING THE SECOND WAR BETWEEN GREAT BRITAIN AND FRANCE, FROM THE PEACE OF AIX-LA-CHAPELLE, 1748, TO THE PEACE OF PARIS IN 1763. By the"
+   },
+   {
+    "i": 34,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Britain's place among European powers after 1763, and the colonies' trade with England and other nations.",
+    "anchor": "CHAPTER IX. RELATIONS OF ENGLAND AND THE COLONIES WITH EACH"
+   },
+   {
+    "i": 35,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The Stamp Act, colonial protests and Boston riots, its repeal in 1766, and the Declaratory Act.",
+    "anchor": "CHAPTER X. STAMP ACT--ITS EFFECTS IN AMERICA--VIRGINIA LEADS THE OPPOSITION"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "How far Parliament's authority over the colonies extended, as argued by statesmen on both sides.",
+    "anchor": "CHAPTER XI. AUTHORITY OF PARLIAMENT OVER THE BRITISH COLONIES. Before"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Quarrels after the Stamp Act's repeal, including the Massachusetts Assembly and New York's billeting dispute.",
+    "anchor": "CHAPTER XII. SUMMARY OF EVENTS FROM THE REPEAL OF THE STAMP ACT, MARCH, 1766, TO THE END OF THE YEAR. The universal joy caused in"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Events of 1767: New York's assembly is suspended, and Townshend's duties and Customs Board are set up.",
+    "anchor": "CHAPTER XIII. EVENTS OF 1767--A NEW PARLIAMENT--FIRST ACT AGAINST THE"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Events of 1768: Massachusetts's circular letter, Hillsborough's rebuke, and troops landing in Boston.",
+    "anchor": "CHAPTER XIV. EVENTS OF 1768--PROTESTS AND LOYAL PETITIONS OF THE COLONISTS AGAINST THE ENGLISH PARLIAMENTARY ACTS FOR RAISING REVENUE IN"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Events of 1769: Parliament condemns Massachusetts as disloyal while colonial loyal petitions are misrepresented.",
+    "anchor": "CHAPTER XV. EVENTS OF 1769--UNJUST IMPUTATIONS OF PARLIAMENT ON THE LOYALTY OF THE COLONISTS, AND MISREPRESENTATIONS OF THEIR JUST AND LOYAL PETITIONS. The earliest proceedings"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The 1770 Boston clash, the repeal of most duties, and the tea duty that remained.",
+    "anchor": "CHAPTER XVI. EVENTS OF 1770--AN EVENTFUL EPOCH--EXPECTATIONS OF RECONCILIATION AND UNION DISAPPOINTED. This was the"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The East India Company's tea is rejected across the colonies, and Boston destroys its cargo.",
+    "anchor": "CHAPTER XVII. EVENTS OF 1771, 1772, 1773--THE EAST INDIA COMPANY'S TEA REJECTED IN EVERY PROVINCE OF AMERICA--RESOLUTIONS OF A PUBLIC"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The Boston Port Act and other coercive laws, and the colonies' united protest.",
+    "anchor": "CHAPTER XVIII. EVENTS OF 1774--ALL CLASSES IN THE COLONIES DISCONTENTED--ALL CLASSES AND ALL THE PROVINCES REJECT THE EAST INDIA COMPANY'S TEA. The year 1774 commenced,"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Virginia and other colonies answer Boston's appeal, and aid for the town spreads.",
+    "anchor": "CHAPTER XIX. 1774, UNTIL THE MEETING OF THE FIRST GENERAL"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The First Continental Congress meets in Philadelphia, adopts a declaration of rights, and petitions the King.",
+    "anchor": "CHAPTER XX. THE GENERAL CONGRESS OR CONVENTION AT PHILADELPHIA, SEPTEMBER"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Parliament reassembles in 1775, Chatham's motion fails, and Massachusetts is declared in rebellion.",
+    "anchor": "CHAPTER XXI. THE RE-ASSEMBLING OF PARLIAMENT--LETTERS FROM COLONIAL GOVERNORS, REVENUE"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Parliament restricts New England trade and fisheries, and rejects New York's petition.",
+    "anchor": "CHAPTER XXII. 1775 CONTINUED--PARLIAMENT PROCEEDS TO PASS AN ACT TO PUNISH ALL THE NEW ENGLAND"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The Second Continental Congress petitions the King, whose proclamation brands the colonists rebels.",
+    "anchor": "CHAPTER XXIII. 1775 CONTINUED--THE SECOND CONTINENTAL CONGRESS IN AMERICA. Six"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "British preparations to subdue the colonies, Gage's and Dunmore's actions, Bunker Hill, and the 1775 Parliament debates.",
+    "anchor": "CHAPTER XXIV. 1775 AND BEGINNING OF 1776--PREPARATION IN ENGLAND TO"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Congress reconvenes in May 1776, debates independence, records a split vote, and prints the Declaration.",
+    "anchor": "CHAPTER XXV. THE ASSEMBLING OF CONGRESS, MAY 10TH, 1776, AND"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The author argues the Declaration of Independence was a mistake and sets out his grounds in numbered points.",
+    "anchor": "CHAPTER XXVI. DECLARATION OF INDEPENDENCE DISCUSSED. The foregoing chapters bear"
+   }
+  ]
+ }
+}

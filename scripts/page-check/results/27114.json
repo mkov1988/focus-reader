@@ -1,0 +1,388 @@
+{
+ "id": "27114",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were garbled sentence fragments; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment from mid-chapter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Introduction — Satan And The Weakness Of Man, With The Penalty Of Labour,",
+   "new": "Chapter I (continued)",
+   "anchor": "introduction Satan and the weakness of man, with the penalty"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from mid-text, not a chapter name",
+   "index": 12,
+   "part_field": "label",
+   "old": "Conclusion — They May Have Been The Ancestors Of The Christian Converts",
+   "new": "The Later History of the Jews",
+   "anchor": "conclusion. They may have been the ancestors of the Christian"
+  }
+ ],
+ "page": {
+  "hook": "A schoolbook tour of four thousand years of ancient history, from the antediluvian world to the Roman Empire.",
+  "era": "Ancient Near East to Rome",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A plain, fast-moving school history that covers four thousand years in broad summary, with frequent moral commentary on rulers and nations.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Empire",
+   "War",
+   "Power",
+   "Decline",
+   "Religion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Purpose of the book: a connected school history of the ancient world, drawn from standard authorities.",
+    "anchor": "PREFACE. This work is designed chiefly for educational purposes, since"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Creation, Eden, the Fall, Cain and Abel, and the Flood as the start of recorded history.",
+    "anchor": "CHAPTER I. THE ANTEDILUVIAN WORLD. (M1) The history of this"
+   },
+   {
+    "i": 2,
+    "label": "Introduction — Satan And The Weakness Of Man, With The Penalty Of Labour,",
+    "recap": "",
+    "note": "The serpent's temptation, the sentence of labour, pain and death, and the promise of a Saviour.",
+    "anchor": "introduction Satan and the weakness of man, with the penalty"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Noah's family after the Flood, the division of nations, and the Tower of Babel.",
+    "anchor": "CHAPTER II. POSTDILUVIAN HISTORY TO THE CALL OF ABRAHAM.—THE PATRIARCHAL CONSTITUTION, AND THE DIVISION OF NATIONS. (M25) When Noah and"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Abraham's call and wanderings, Isaac and Jacob, and Joseph sold into Egypt.",
+    "anchor": "CHAPTER III. THE HEBREW RACE FROM ABRAHAM TO THE SALE OF JOSEPH. (M36) We postpone"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Egypt's dynasties, rulers, pyramids, religion, customs and learning, down to Necho.",
+    "anchor": "CHAPTER IV. EGYPT AND THE PHARAOHS. (M65) The first country"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Joseph's rise in Egypt, the Exodus, the giving of the law, and the death of Moses.",
+    "anchor": "CHAPTER V. THE JEWS UNTIL THE CONQUEST OF CANAAN. (M85)"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The conquest of Canaan under Joshua, the judges, Samuel, and the fall of Saul.",
+    "anchor": "CHAPTER VI. THE CONQUEST OF CANAAN TO THE ESTABLISHMENT OF THE KINGDOM OF DAVID. The"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "David's reign, Solomon's temple and wealth, and the split into Judah and Israel.",
+    "anchor": "CHAPTER VII. THE JEWISH MONARCHY. (M122) We can not enter"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Chaldean and Assyrian monarchies, the rise and fall of Nineveh, and Babylon's last kings.",
+    "anchor": "CHAPTER VIII. THE OLD CHALDEAN AND ASSYRIAN MONARCHIES. (M159) On"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The Medes and Persians rise under Cyrus, with Darius, Xerxes, and the story of Esther.",
+    "anchor": "CHAPTER IX. THE EMPIRE OF THE MEDES AND PERSIANS. (M174)"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The peoples and kingdoms of Asia Minor, and the Phoenician cities and their far-flung trade.",
+    "anchor": "CHAPTER X. ASIA MINOR AND PHŒNICIA. (M201) Concerning the original"
+   },
+   {
+    "i": 12,
+    "label": "Conclusion — They May Have Been The Ancestors Of The Christian Converts",
+    "recap": "",
+    "note": "Jewish history from the return from Babylon through the Maccabees and Herod, and the ten tribes' fate.",
+    "anchor": "conclusion. They may have been the ancestors of the Christian"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Roman governors of Judea, the Pharisees and Sadducees, and the outbreak of revolt against Rome.",
+    "anchor": "CHAPTER XII. THE ROMAN GOVERNORS. (M255) The history of the"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Geography of Greece, its mountains, rivers, regions and islands, and its early peoples.",
+    "anchor": "CHAPTER XIII. THE GEOGRAPHY OF ANCIENT GREECE AND ITS EARLY INHABITANTS. (M281) We have seen"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Greek legends of gods, heroes, Thebes, Troy and the Argonauts, and early royal families.",
+    "anchor": "CHAPTER XIV. THE LEGENDS OF ANCIENT GREECE. (M315) The Greeks"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Rise of Sparta and Athens, their tyrants and reforms, and the colonies of the Greek world.",
+    "anchor": "CHAPTER XV. THE GRECIAN STATES AND COLONIES TO THE PERSIAN WARS. We come now to"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Early Greek civilization: the Amphictyonic council, the great games, art, literature and philosophy.",
+    "anchor": "CHAPTER XVI. GRECIAN CIVILIZATION BEFORE THE PERSIAN WARS. Early civilization."
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The Persian invasions from the Ionian revolt through Marathon, Thermopylae, Salamis and Plataea.",
+    "anchor": "CHAPTER XVII. THE PERSIAN WAR. We come now to the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The age of Pericles: Athenian empire, rebuilt walls, democracy, the arts, and his decline.",
+    "anchor": "CHAPTER XVIII. THE AGE OF PERICLES. (M456) With the defeat"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Causes and early years of the Peloponnesian War, the great plague, and the death of Pericles.",
+    "anchor": "CHAPTER XIX. THE PELOPONNESIAN WAR. (M489) The great and disastrous"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The march of Cyrus's Greek mercenaries, his defeat at Cunaxa, and the Ten Thousand's retreat to the Euxine.",
+    "anchor": "CHAPTER XX. MARCH OF CYRUS AND RETREAT OF THE TEN THOUSAND GREEKS. (M574) The Peloponnesian"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Sparta's rule over Greece after Athens falls, the revolt against it, and the Persian war that follows.",
+    "anchor": "CHAPTER XXI. THE LACEDÆMONIAN EMPIRE. (M597) I have already shown"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Thebes rises under Pelopidas and Epaminondas, wins at Leuctra and Mantinea, and Epaminondas dies.",
+    "anchor": "CHAPTER XXII. THE REPUBLIC OF THEBES. (M620) After Sparta and"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Dionysius and his tyranny in Syracuse, Dion's rebellion, and Timoleon's restoration of the city.",
+    "anchor": "CHAPTER XXIII. DIONYSIUS AND SICILY. We have already seen how"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Philip of Macedon rises, wins over Athens and Thebes at Chaeronea, and is then assassinated.",
+    "anchor": "CHAPTER XXIV. PHILIP OF MACEDON. (M698) No one would have"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Alexander inherits his father's army, subdues Greece, and crosses into Asia to the battle of Issus.",
+    "anchor": "CHAPTER XXV. ALEXANDER THE GREAT. (M726) We come now to"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Rome's legendary founding, its early kings, and the religion, trades and farming of the early city.",
+    "anchor": "CHAPTER XXVI. ROME IN ITS INFANCY, UNDER KINGS. In presenting"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The early republic: consuls, Senate, tribunes, the wars with Etruria, and the Gallic sack of Rome.",
+    "anchor": "CHAPTER XXVII. THE ROMAN REPUBLIC TILL THE INVASION OF THE GAULS. (M787) The Tarquins being"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The conquest of Italy: wars with the Samnites and Latins, and the campaign of Pyrrhus of Epirus.",
+    "anchor": "CHAPTER XXVIII. THE CONQUEST OF ITALY. Hitherto, the Romans, after"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "The First Punic War over Sicily, from its causes through the naval battles to the peace.",
+    "anchor": "CHAPTER XXIX. THE FIRST PUNIC WAR. A contest greater than"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "The Second Punic War: Hannibal's invasion of Italy, Cannae, Zama, and the peace that followed.",
+    "anchor": "CHAPTER XXX. THE SECOND PUNIC OR HANNIBALIC WAR. The peace"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "The Macedonian and Asiatic wars, ending with Pydna and the reduction of Macedonia to a province.",
+    "anchor": "CHAPTER XXXI. THE MACEDONIAN AND ASIATIC WARS. Scarcely was Rome"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "The Third Punic War and the destruction of Carthage, with the Roman state's decline afterward.",
+    "anchor": "CHAPTER XXXII. THE THIRD PUNIC WAR. The peace between Carthage"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Roman conquest of Spain, Numantia, Macedonia, Greece and Pergamum, and the remaining client states.",
+    "anchor": "CHAPTER XXXIII. ROMAN CONQUESTS FROM THE FALL OF CARTHAGE TO THE TIMES OF THE GRACCHI. Although the Roman domination now"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Roman wealth, a new nobility, slave labor on farms, and a survey of letters and manners.",
+    "anchor": "CHAPTER XXXIV. ROMAN CIVILIZATION AT THE CLOSE OF THE THIRD PUNIC WAR, AND THE FALL OF GREECE. (M921) Rome was"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "The land reform of Tiberius and Gaius Gracchus, the opposition they met, and their deaths.",
+    "anchor": "CHAPTER XXXV. THE REFORM MOVEMENT OF THE GRACCHI. A new"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "The Jugurthine War in Numidia, then the Cimbri invasion and the rise of Marius as commander.",
+    "anchor": "CHAPTER XXXVI. THE WARS WITH JUGURTHA AND THE CIMBRI.—MARIUS. The"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "The Italian allies' revolt in the Social War, and Sulla's march on Rome against Marius.",
+    "anchor": "CHAPTER XXXVII. THE REVOLT OF ITALY, AND THE SOCIAL WAR.—MARIUS AND SULLA. Great discontent had"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Mithridates of Pontus is introduced as the leader of the eastern revolt against Rome.",
+    "anchor": "CHAPTER XXXVIII. THE MITHRIDATIC AND CIVIL WARS.—MARIUS AND SULLA. There"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Rome after Sulla's death: Pompey's commands, Cicero's consulship, Catiline's plot, and Caesar's rise.",
+    "anchor": "CHAPTER XXXIX. ROME FROM THE DEATH OF SULLA TO THE GREAT CIVIL WARS OF CÆSAR AND POMPEY.—CICERO, POMPEY, AND CÆSAR. On the death of Sulla,"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Caesar and Pompey's civil war, Caesar's dictatorship, his murder, and the rise of Antony and Octavius.",
+    "anchor": "CHAPTER XL. THE CIVIL WARS BETWEEN CÆSAR AND POMPEY. (M1010)"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Rivals fight for Rome, through Philippi and Actium, until Octavius rules alone as Augustus.",
+    "anchor": "CHAPTER XLI. THE CIVIL WARS FOLLOWING THE DEATH OF CÆSAR.—ANTONIUS.—AUGUSTUS. The assassination of Cæsar was"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "The Roman empire at Augustus's accession: its extent, great cities, offices, army and daily life.",
+    "anchor": "CHAPTER XLII. THE ROMAN EMPIRE ON THE ACCESSION OF AUGUSTUS. Octavius, now master of the"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "The Julian line of emperors from Augustus through Tiberius, Caligula, Claudius and Nero.",
+    "anchor": "CHAPTER XLIII. THE SIX CÆSARS OF THE JULIAN LINE. We"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Galba to Commodus: the Flavian emperors, Trajan and Hadrian, and the Antonines to Commodus's death.",
+    "anchor": "CHAPTER XLIV. THE CLIMAX OF THE ROMAN EMPIRE. On the"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Decline of Roman society, third-century soldier emperors, and Diocletian's division of power.",
+    "anchor": "CHAPTER XLV. THE DECLINE OF THE EMPIRE. (M1102) Able or"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Constantine's heirs, Julian, Valens's defeat, Theodosius, and Gothic and Vandal invasions to 409.",
+    "anchor": "CHAPTER XLVI. THE FALL OF THE EMPIRE. After the death"
+   }
+  ]
+ }
+}

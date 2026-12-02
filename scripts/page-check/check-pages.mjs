@@ -26,7 +26,7 @@
  * if it still says what the checker saw. Stops cleanly at the usage limit;
  * a rerun asks only what is missing.
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -205,7 +205,8 @@ function validFix(f, page) {
             const part = page.parts.find((p) => p.i === i);
             const key = f.part_field;
             if (!part || !['label', 'recap', 'note'].includes(key) || !text) return null;
-            if (key === 'label' && count(text) > 6) return null;
+            // A book's own chapter headings run longer than an invented title.
+            if (key === 'label' && count(text) > (page.ownChapters ? 14 : 6)) return null;
             if (key === 'recap' && count(text) > 30) return null;
             if (key === 'note' && count(text) > 24) return null;
             return { ...fix, index: i, part_field: key, old: part[key], new: text, anchor: part.anchor };
@@ -247,6 +248,27 @@ function parseJson(text) {
     const b = text.lastIndexOf('}');
     if (a < 0 || b <= a) return null;
     try { return JSON.parse(text.slice(a, b + 1)); } catch { return null; }
+}
+
+// --revalidate: run the checks again over saved answers (after a rule
+// changes here), without asking the model again.
+if (args.includes('--revalidate')) {
+    let moved = 0;
+    for (const f of readdirSync(OUT).filter((n) => n.endsWith('.json'))) {
+        const file = path.join(OUT, f);
+        const r = read(file);
+        if (!r.droppedFixes?.length) continue;
+        const now = r.droppedFixes.map((x) => validFix(x, r.page));
+        const passing = now.filter(Boolean);
+        if (!passing.length) continue;
+        r.fixes = [...r.fixes, ...passing];
+        r.droppedFixes = r.droppedFixes.filter((x, i) => !now[i]);
+        if (!r.droppedFixes.length) delete r.droppedFixes;
+        writeFileSync(file, JSON.stringify(r, null, 1) + '\n');
+        moved += passing.length;
+    }
+    console.log(`revalidated: ${moved} fixes now pass`);
+    process.exit(0);
 }
 
 const only = opt('--ids', null)?.split(',');

@@ -1,0 +1,131 @@
+{
+ "id": "35",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 3 recap and part 6 title gave away twists; part 6 recap described events from the previous part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the shock of the vanished machine",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Puzzling over the frail Eloi, the Traveller discovers his time machine has been dragged away and hidden.",
+   "new": "Puzzling over the frail, incurious Eloi and their crumbling world, the Traveller explores and theorises about what has become of mankind.",
+   "anchor": "A queer thing I soon discovered about my little hosts"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the trap",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Trap of the White Sphinx",
+   "new": "The White Sphinx",
+   "anchor": "About eight or nine in the morning I came to the same seat of yellow metal"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Weena is lost in the previous part; this part starts back at the sphinx",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Fighting the Morlocks in the dark to reach his machine, the Traveller loses Weena in the chaos.",
+   "new": "Alone again, the Traveller returns to the White Sphinx, desperate to recover his machine from the Morlocks and get home.",
+   "anchor": "About eight or nine in the morning I came to the same seat of yellow metal"
+  }
+ ],
+ "page": {
+  "hook": "An inventor staggers into his own dinner party filthy and starving, with an impossible story about the year eight hundred thousand.",
+  "era": "1890s London and far future",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Short and quick, almost all of it a single unbroken after-dinner monologue, with occasional pauses to theorise about evolution and society.",
+  "pace": 4,
+  "cast": [
+   "The Time Traveller: a restless inventor who lectures his friends on a fourth dimension between courses.",
+   "The narrator: one of the dinner guests, a careful witness who records exactly what he sees.",
+   "Filby: an argumentative red-haired friend, quick to scoff at the whole idea.",
+   "The Medical Man and the Psychologist: professional sceptics who prod the machine and look under the table.",
+   "Weena: a small, affectionate person of the far future who attaches herself to the traveller."
+  ],
+  "themes": [
+   "evolution",
+   "class",
+   "decay",
+   "time"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Machine",
+    "recap": "At his dinner party the Time Traveller shows a small glittering machine and sends it vanishing into time before his startled guests.",
+    "note": "",
+    "anchor": "The thing the Time Traveller held in his hand was a glittering"
+   },
+   {
+    "i": 1,
+    "label": "Time Travelling",
+    "recap": "Returning dishevelled a week later, the Traveller tells how he first hurtled forward through the centuries.",
+    "note": "",
+    "anchor": "I told some of you last Thursday of the principles of the Time Machine"
+   },
+   {
+    "i": 2,
+    "label": "In the Golden Age",
+    "recap": "He arrives in the year 802,701 among the gentle, childlike Eloi in a soft and crumbling paradise.",
+    "note": "",
+    "anchor": "In another moment we were standing face to face, I and this fragile thing"
+   },
+   {
+    "i": 3,
+    "label": "The Sunset of Mankind",
+    "recap": "Puzzling over the frail Eloi, the Traveller discovers his time machine has been dragged away and hidden.",
+    "note": "",
+    "anchor": "A queer thing I soon discovered about my little hosts"
+   },
+   {
+    "i": 4,
+    "label": "The Morlocks",
+    "recap": "He uncovers the pale, underground Morlocks and the grim truth of how the two races of the future now live.",
+    "note": "",
+    "anchor": "It may seem odd to you, but it was two days before I could follow up"
+   },
+   {
+    "i": 5,
+    "label": "The Palace of Green Porcelain",
+    "recap": "Hunting for a weapon, the Traveller and his Eloi friend Weena explore a vast ruined museum of the past.",
+    "note": "",
+    "anchor": "I found the Palace of Green Porcelain"
+   },
+   {
+    "i": 6,
+    "label": "The Trap of the White Sphinx",
+    "recap": "Fighting the Morlocks in the dark to reach his machine, the Traveller loses Weena in the chaos.",
+    "note": "",
+    "anchor": "About eight or nine in the morning I came to the same seat of yellow metal"
+   },
+   {
+    "i": 7,
+    "label": "The Further Vision",
+    "recap": "Escaping forward in time, he travels on to a dying earth beneath a vast, cold, red sun.",
+    "note": "",
+    "anchor": "I have already told you of the sickness and confusion that comes with time travelling"
+   },
+   {
+    "i": 8,
+    "label": "The Traveller's Return",
+    "recap": "He races home to his laboratory and his waiting guests, exhausted and forever changed by what he has seen.",
+    "note": "",
+    "anchor": "So I came back. For a long time I must have been insensible"
+   }
+  ]
+ }
+}

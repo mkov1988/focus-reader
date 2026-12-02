@@ -1,0 +1,140 @@
+{
+ "id": "30691",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook and era described only the first story of this multi-story magazine, and one part title gave away what the machine does.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first story of a multi-story magazine",
+   "old": "A young professor pushes deep into a bewitched Amazon village, ignoring his guides' warnings and the alligators in the water.",
+   "new": "A pulp magazine of science-fiction adventures: a bewitched Amazon village, Earthmen captive on Venus, a ship's lost gold, and a flyer stranded in Mexico."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "stories range from Venus to future New York to Mexico, not just the Amazon",
+   "old": "Amazon jungle, 1930s",
+   "new": "Various settings, written in 1930"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away what the machine does before the reader sees it",
+   "index": 2,
+   "part_field": "label",
+   "old": "The Death Machine",
+   "new": "Sir Basil's Machine",
+   "anchor": "Sir Basil, as though he had made a sudden decision, went over to that"
+  }
+ ],
+ "page": {
+  "hook": "A young professor pushes deep into a bewitched Amazon village, ignoring his guides' warnings and the alligators in the water.",
+  "era": "Amazon jungle, 1930s",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "adventurous"
+  ],
+  "pacing": "Quick and eventful throughout, with fights, chases and escapes every few pages, written in plain brisk prose and mixing several pulp stories.",
+  "pace": 4,
+  "cast": [
+   "Hale Oakham, a young scientist from New York who joins Sir Basil's work",
+   "Sir Basil Addington, an English scientist who has built a life-machine in the jungle",
+   "Kirby, an American flying instructor from Kansas stranded in Mexico",
+   "Naida, a girl of the People of the Temple",
+   "Lieutenant McGuire, an army flyer held captive on Venus",
+   "Dr. Bird, a famous Bureau of Standards scientist"
+  ],
+  "themes": [
+   "science",
+   "peril",
+   "adventure",
+   "revenge",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Visitor in the Jungle",
+    "recap": "A young scientist in Brazil finds his guides refusing to go further into a village said to be bewitched.",
+    "note": "",
+    "anchor": "Hale Oakham, as long and lanky and level-eyed as Charles Lindbergh, ran"
+   },
+   {
+    "i": 1,
+    "label": "Inside the Laboratory",
+    "recap": "Hale is shown the strange creatures kept in the laboratory of the scientist he came to meet.",
+    "note": "",
+    "anchor": "Hale steeled himself and looked around half fearfully"
+   },
+   {
+    "i": 2,
+    "label": "The Death Machine",
+    "recap": "Sir Basil, the scientist who rules the village, turns to a machine in his laboratory and shows Hale what it can do.",
+    "note": "",
+    "anchor": "Sir Basil, as though he had made a sudden decision, went over to that"
+   },
+   {
+    "i": 3,
+    "label": "Captives on Venus",
+    "recap": "Two Earthmen held aboard a fleet's ship are brought to a glittering alien city to face its council.",
+    "note": "",
+    "anchor": "Miles underneath the great ship, from which Lieutenant McGuire and"
+   },
+   {
+    "i": 4,
+    "label": "A Sailor's Strange Story",
+    "recap": "A ship's mate arrives at Dr. Bird's office with a strange account of a ship lost at night with its gold.",
+    "note": "",
+    "anchor": "I beg your pardon, sir. I'm looking for Dr. Bird."
+   },
+   {
+    "i": 5,
+    "label": "Unrest in the Square",
+    "recap": "A speaker addresses a crowd of gray-clad workers in a city square while red-uniformed police watch the meeting.",
+    "note": "",
+    "anchor": "Beneath the huge central arch in Cooper Square a meeting was in"
+   },
+   {
+    "i": 6,
+    "label": "Escape Across the Plateau",
+    "recap": "Kirby, a flyer alone in unknown mountains, runs from eleven armed bandits on a stolen horse.",
+    "note": "",
+    "anchor": "Kirby did not know what mountains they were."
+   },
+   {
+    "i": 7,
+    "label": "The Duca's Tower",
+    "recap": "Kirby holds the Duca's tower, and the caciques below argue about how to force him out.",
+    "note": "",
+    "anchor": "It seemed that the tower was to the Duca what hair was to Sampson."
+   },
+   {
+    "i": 8,
+    "label": "Deeper Into the Jungle",
+    "recap": "Kirby leads two girls through a jungle full of dangerous creatures, searching for Naida.",
+    "note": "",
+    "anchor": "On and on, deeper into the jungle Kirby pushed, and never for a moment"
+   },
+   {
+    "i": 9,
+    "label": "Watching From the Trees",
+    "recap": "Kirby and the girls watch a thousand apes gather around a pit with Naida caged above it.",
+    "note": "",
+    "anchor": "I couldn't guess at first. Now I think I can."
+   },
+   {
+    "i": 10,
+    "label": "A Daring Rescue Plan",
+    "recap": "Kirby gives the girls their task and himself heads for the clearing where Naida is held.",
+    "note": "",
+    "anchor": "No sooner did Kirby see comprehension in the girls' faces than he swung"
+   }
+  ]
+ }
+}

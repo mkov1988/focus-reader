@@ -1,0 +1,93 @@
+{
+ "id": "46",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps gave away their own outcomes: the grave in part 4 and Scrooge's lasting change in part 5.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals whose grave it is, the part's climax",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A silent, hooded phantom shows Scrooge a death no one mourns, and lets him read his own name upon a neglected grave.",
+   "new": "A silent, hooded phantom shows Scrooge a death that no one mourns, and Scrooge grows desperate to know what it means.",
+   "anchor": "THE Phantom slowly, gravely, silently, approached"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part and the book come out",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Scrooge wakes on Christmas morning overjoyed and made new, and keeps Christmas generously for the rest of his days.",
+   "new": "Scrooge wakes on Christmas morning, overjoyed to find he still has time, and sets out to make amends.",
+   "anchor": "YES! and the bedpost was his own"
+  }
+ ],
+ "page": {
+  "hook": "A cold-hearted London miser locks his door on Christmas Eve, and something that used to be his business partner comes through it.",
+  "era": "1840s London",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Short and brisk, told in five 'staves'; Dickens keeps interrupting himself with comic asides and piled-up descriptions, but every section is a compact, forward-moving scene.",
+  "pace": 4,
+  "cast": [
+   "Ebenezer Scrooge: a squeezing, grasping London man of business who ices his own office and shuts the door on the season.",
+   "Bob Cratchit: Scrooge's underpaid clerk, copying letters in a freezing back room and trying to warm himself at a candle.",
+   "Fred: Scrooge's nephew, who arrives glowing from the frost to wish his uncle a merry Christmas and refuses to be snubbed.",
+   "Jacob Marley: Scrooge's partner, seven years dead, whose name still stands above the warehouse door.",
+   "Tiny Tim: the clerk's small son, who goes about on a little crutch and thinks unexpectedly gentle things."
+  ],
+  "themes": [
+   "redemption",
+   "generosity",
+   "memory",
+   "poverty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Marley's Ghost",
+    "recap": "On Christmas Eve the miser Scrooge sneers at the season, until his dead partner Marley's chained ghost warns that three spirits will visit him.",
+    "note": "",
+    "anchor": "Marley was dead, to begin with"
+   },
+   {
+    "i": 1,
+    "label": "The First of the Spirits",
+    "recap": "The Ghost of Christmas Past carries Scrooge through his lonely boyhood, a kind old employer, and the sweetheart he lost to greed.",
+    "note": "",
+    "anchor": "WHEN Scrooge awoke, it was so dark"
+   },
+   {
+    "i": 2,
+    "label": "The Second of the Spirits",
+    "recap": "The Ghost of Christmas Present reveals the warm, poor Cratchit home and frail Tiny Tim, and the world's mingled joy and want.",
+    "note": "",
+    "anchor": "AWAKING in the middle of a prodigiously tough snore"
+   },
+   {
+    "i": 3,
+    "label": "The Last of the Spirits",
+    "recap": "A silent, hooded phantom shows Scrooge a death no one mourns, and lets him read his own name upon a neglected grave.",
+    "note": "",
+    "anchor": "THE Phantom slowly, gravely, silently, approached"
+   },
+   {
+    "i": 4,
+    "label": "The End of It",
+    "recap": "Scrooge wakes on Christmas morning overjoyed and made new, and keeps Christmas generously for the rest of his days.",
+    "note": "",
+    "anchor": "YES! and the bedpost was his own"
+   }
+  ]
+ }
+}

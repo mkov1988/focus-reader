@@ -1,0 +1,158 @@
+{
+ "id": "60316",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition's notes, Sipahsalar was called a commander, and the final part gave away the recognition.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "talks about the volume's editorial notes",
+   "old": "Brisk, plain fairy-tale prose in short chapters, one framed tale each, so it reads in easy pieces; note that the romance itself finishes well under halfway through the volume and the whole remainder is the editor's notes and parallels.",
+   "new": "Brisk, plain fairy-tale prose in short chapters, one framed tale each, so it reads in easy pieces."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Sipahsalar is the king's vizier, not a commander",
+   "index": 1,
+   "old": "Sipahsalar, his best commander, whose daughter is taken from him on the road.",
+   "new": "Sipahsalar, the king's brave vizier, whose daughter is taken from him on the road."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title hints at the recognition",
+   "index": 11,
+   "part_field": "label",
+   "old": "The cloak produced",
+   "new": "At the place of execution",
+   "anchor": "It happened at this time that Farrukhsuwār, who had found Bakhtyār at the side"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the king's recognition",
+   "index": 11,
+   "part_field": "recap",
+   "old": "As the crowd gathers for the execution, the robber chief rides in wearing something the king recognises.",
+   "new": "As Bakhtyar is led out to die, the robber chief who once found him happens to ride into the city.",
+   "anchor": "It happened at this time that Farrukhsuwār, who had found Bakhtyār at the side"
+  }
+ ],
+ "page": {
+  "hook": "Condemned to die at dawn, a young man buys himself one more day with every story he tells the king.",
+  "era": "Legendary medieval Persia",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Brisk, plain fairy-tale prose in short chapters, one framed tale each, so it reads in easy pieces; note that the romance itself finishes well under halfway through the volume and the whole remainder is the editor's notes and parallels.",
+  "pace": 4,
+  "cast": [
+   "Azadbakht, a king of Sistan who acts first and reflects afterwards.",
+   "Sipahsalar, his best commander, whose daughter is taken from him on the road.",
+   "The Queen, who flees the city at his side and pays for it in the desert.",
+   "Farrukhsuwar, chief of a band of desert robbers, who badly wants a son.",
+   "Bakhtyar, a foundling renamed 'Fortune's Favourite' and raised into the king's confidence.",
+   "Ten viziers, who would rather see him dead than promoted."
+  ],
+  "themes": [
+   "patience",
+   "destiny",
+   "injustice",
+   "fortune"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A litter on the road",
+    "recap": "A king of Sistan, riding home from a hunt, catches sight of his vizier's daughter and decides on the spot to marry her.",
+    "note": "",
+    "anchor": "Thus it is recorded by the authors of remarkable histories, and the narrators"
+   },
+   {
+    "i": 1,
+    "label": "Flight by night",
+    "recap": "With the city seized around them, the king and his pregnant queen slip out through a hidden passage into the desert.",
+    "note": "",
+    "anchor": "The King, astonished and alarmed at the tumult, consulted with the Queen"
+   },
+   {
+    "i": 2,
+    "label": "The robbers' find",
+    "recap": "A band of robbers riding past the well discovers a richly wrapped infant, and their chief takes him home to raise.",
+    "note": "",
+    "anchor": "It happened that the desert in which they had left the infant was frequented"
+   },
+   {
+    "i": 3,
+    "label": "Keeper of the treasure",
+    "recap": "The young man rises fast in the king's service until ten viziers begin to resent how far he has come.",
+    "note": "",
+    "anchor": "After this Bakhtyār continued day and night in attendance on the King"
+   },
+   {
+    "i": 4,
+    "label": "The wrong room",
+    "recap": "Too drunk to know where he is walking, Bakhtyar falls asleep somewhere he has no business being.",
+    "note": "",
+    "anchor": "It happened one day that Bakhtyār, having indulged in the pleasures of wine"
+   },
+   {
+    "i": 5,
+    "label": "The unluckiest merchant",
+    "recap": "To buy himself a day, Bakhtyar tells of a rich man whose every sensible venture went wrong.",
+    "note": "",
+    "anchor": "In the city of Basra there was a certain man, a merchant, who possessed"
+   },
+   {
+    "i": 6,
+    "label": "The impatient prince",
+    "recap": "The next tale concerns a prince who could never wait for anything, and what his haste ended up costing.",
+    "note": "",
+    "anchor": "The King of Aleppo was an upright and generous monarch, who protected strangers"
+   },
+   {
+    "i": 7,
+    "label": "The patient man",
+    "recap": "Against the impatient prince, Bakhtyar sets a villager whose entire fortune is his patience.",
+    "note": "",
+    "anchor": "There lived in a certain village, a worthy man, whose principal riches"
+   },
+   {
+    "i": 8,
+    "label": "Two viziers, one daughter",
+    "recap": "A king's ear is turned against an innocent girl by the counsellor she refused.",
+    "note": "",
+    "anchor": "There was a certain King named Dādīn, who had two viziers, Kārdār and"
+   },
+   {
+    "i": 9,
+    "label": "The jeweller's son",
+    "recap": "A jewel-merchant is summoned to court and leaves his pregnant wife, naming the son he has not yet seen.",
+    "note": "",
+    "anchor": "There was a certain jewel-merchant, a very wealthy man, and eminently skilled in"
+   },
+   {
+    "i": 10,
+    "label": "Arguing with fate",
+    "recap": "The last tale tells of a king warned in a dream about his unborn son, who sets out to defeat the prophecy.",
+    "note": "",
+    "anchor": "There was a certain King of Persia, a very powerful and wealthy monarch"
+   },
+   {
+    "i": 11,
+    "label": "The cloak produced",
+    "recap": "As the crowd gathers for the execution, the robber chief rides in wearing something the king recognises.",
+    "note": "",
+    "anchor": "It happened at this time that Farrukhsuwār, who had found Bakhtyār at the side"
+   }
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "26000",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing was empty; most part titles and some recaps did not match where their text begins; the last recap mentioned corrections to the text.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Dense and slow if read straight through: thousands of short, plain definitions, best dipped into, enlivened by old quotations and the occasional dry joke."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part runs past Bilander up to Boatswain",
+   "index": 2,
+   "part_field": "label",
+   "old": "Entries A to Bilander",
+   "new": "Entries A to Boat",
+   "anchor": "A. The highest class of the excellence of merchant ships"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Boatswain, not Bilbo",
+   "index": 3,
+   "part_field": "label",
+   "old": "Bilbo to Cockswain",
+   "new": "Boatswain to Cockswain",
+   "anchor": "BOATSWAIN. The officer who superintends the boat-sails, ship's-sails, rigging, canvas,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Flowing-Sheet and runs through I",
+   "index": 5,
+   "part_field": "label",
+   "old": "Feathering-Paddles to High-Water",
+   "new": "Flowing-Sheet to I",
+   "anchor": "FLOWING-SHEET. In sailing free or large, is the position of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Jelba, not Higre",
+   "index": 6,
+   "part_field": "label",
+   "old": "Higre to Mato",
+   "new": "Jelba to M",
+   "anchor": "JELBA. A large coasting-boat of the Red Sea. JELLY-FISH. A"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "holds fall in the previous part",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Entries on holds, anchoring, keels, knots, lead lines, longitude, masts and the organisation of men aboard ship.",
+   "new": "Entries on jibs, keels, anchoring, knots, lead lines, longitude, masts and the organisation of men aboard ship.",
+   "anchor": "JELBA. A large coasting-boat of the Red Sea. JELLY-FISH. A"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Mylkere, not Matrass",
+   "index": 7,
+   "part_field": "label",
+   "old": "Matrass to Registry",
+   "new": "Mylkere to R",
+   "anchor": "MYLKERE. The old English name for the milt of a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "meridians fall in the previous part",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Entries on meridians, discipline, oaths, oars, seabirds, pilots, prize law and the registry of seamen.",
+   "new": "Entries on naval discipline, oaths, oars, seabirds, pilots, prize law and the registry of seamen.",
+   "anchor": "MYLKERE. The old English name for the milt of a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at S, not Regni Populi",
+   "index": 8,
+   "part_field": "label",
+   "old": "Regni Populi to Stopper",
+   "new": "S Entries",
+   "anchor": "S. A bent iron, called a crooked catch, or pot-hook,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "R entries fall in the previous part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The R and S entries, covering ribs, rudders, ropes, salvage rules, sails, boats, sea phenomena and cable stoppers.",
+   "new": "The S entries, covering sabres, sails, salvage rules, boats, sea phenomena and cable stoppers.",
+   "anchor": "S. A bent iron, called a crooked catch, or pot-hook,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Tab, not Stoppering",
+   "index": 9,
+   "part_field": "label",
+   "old": "Stoppering to Z",
+   "new": "Tab to Z",
+   "anchor": "TAB. The arming of an archer's gauntlet or glove. TABERIN."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions corrections to the text; storm terms fall earlier",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Storm terms, tackle, tides, trade-winds, under-sail terms and yachts, closing with notes on corrections made to the text.",
+   "new": "Tackle, tides, trade-winds, under-sail terms and yachts, through to the end of the alphabet.",
+   "anchor": "TAB. The arming of an archer's gauntlet or glove. TABERIN."
+  }
+ ],
+ "page": {
+  "hook": "A seaman's dictionary of nautical terms, old and new, with meanings and derivations traced for sailors and landsmen alike.",
+  "era": "Written in 1860s Victorian England",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "seafaring",
+   "language",
+   "navy",
+   "etymology",
+   "tradition"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface",
+    "recap": "The editor introduces Admiral Smyth's posthumous work and explains how it was revised for publication after his death.",
+    "note": "",
+    "anchor": "The recent loss of Admiral William Henry Smyth, noticed as"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "Smyth reflects on dictionaries, recounts how his plan for a nautical dictionary began, and argues for the value of sea terms in everyday language.",
+    "note": "",
+    "anchor": "What's in a word? is a question which it is"
+   },
+   {
+    "i": 2,
+    "label": "Entries A to Bilander",
+    "recap": "The alphabetical digest begins, defining early terms from A through Bilander, including Lloyd's ratings and abaft.",
+    "note": "",
+    "anchor": "A. The highest class of the excellence of merchant ships"
+   },
+   {
+    "i": 3,
+    "label": "Bilbo to Cockswain",
+    "recap": "Entries on ship parts, rigging and discipline, including the boatswain's duties, plank butts and the cat-o'-nine-tails, with quotations from older writers.",
+    "note": "",
+    "anchor": "BOATSWAIN. The officer who superintends the boat-sails, ship's-sails, rigging, canvas,"
+   },
+   {
+    "i": 4,
+    "label": "C to F Entries",
+    "recap": "Short definitions on ships, gunnery, fishing, insurance and naval law, including the rules governing courts-martial.",
+    "note": "",
+    "anchor": "COURT-MARTIAL. A tribunal held under an act of parliament, of"
+   },
+   {
+    "i": 5,
+    "label": "Feathering-Paddles to High-Water",
+    "recap": "Entries on rigging, sails, sailing free, fuses, galleys and harbours, with etymologies and quotations.",
+    "note": "",
+    "anchor": "FLOWING-SHEET. In sailing free or large, is the position of"
+   },
+   {
+    "i": 6,
+    "label": "Higre to Mato",
+    "recap": "Entries on holds, anchoring, keels, knots, lead lines, longitude, masts and the organisation of men aboard ship.",
+    "note": "",
+    "anchor": "JELBA. A large coasting-boat of the Red Sea. JELLY-FISH. A"
+   },
+   {
+    "i": 7,
+    "label": "Matrass to Registry",
+    "recap": "Entries on meridians, discipline, oaths, oars, seabirds, pilots, prize law and the registry of seamen.",
+    "note": "",
+    "anchor": "MYLKERE. The old English name for the milt of a"
+   },
+   {
+    "i": 8,
+    "label": "Regni Populi to Stopper",
+    "recap": "The R and S entries, covering ribs, rudders, ropes, salvage rules, sails, boats, sea phenomena and cable stoppers.",
+    "note": "",
+    "anchor": "S. A bent iron, called a crooked catch, or pot-hook,"
+   },
+   {
+    "i": 9,
+    "label": "Stoppering to Z",
+    "recap": "Storm terms, tackle, tides, trade-winds, under-sail terms and yachts, closing with notes on corrections made to the text.",
+    "note": "",
+    "anchor": "TAB. The arming of an archer's gauntlet or glove. TABERIN."
+   }
+  ]
+ }
+}

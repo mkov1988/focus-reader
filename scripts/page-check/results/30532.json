@@ -1,0 +1,140 @@
+{
+ "id": "30532",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described the anthology as a single novel, voice ignored the first-person stories, and one recap gave away how its part ends.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "presents a magazine of several stories as one novel",
+   "old": "From a towering New York skyline, a troubled young airline heir watches a great silver liner dropping through the sky.",
+   "new": "A pulp science-fiction magazine issue: airships over future New York, a robot snatching people across time, and other tales of wonder."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "stories mix third-person and first-person",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the rescue comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Harkness tries to pull a woman from a damaged ship while the rescue magnets fail and both craft sink.",
+   "new": "Harkness's ship grips a damaged red speedster with its magnets, hoping to land it safely and learn who is aboard.",
+   "anchor": "He felt the smash and jar as the two ships came together."
+  }
+ ],
+ "page": {
+  "hook": "From a towering New York skyline, a troubled young airline heir watches a great silver liner dropping through the sky.",
+  "era": "Future New York, airships",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Fast and eventful, with short scenes, chases and sudden disasters in plain pulp prose; the time-cage passages are slower and dreamlike.",
+  "pace": 4,
+  "cast": [
+   "Walter Harkness, young owner of a New York shipping and terminal company",
+   "Chet Bullard, a master pilot and Harkness's friend and partner",
+   "Diane Vernier, a young woman in a financier's circle who flies a red speedster",
+   "George Rankin, a man from 1935 taken from his home by a Robot",
+   "Mary Atwood, a girl from 1777 whom the Robot abducted",
+   "Bruce Dixon, a radium chemist living alone in a lead-lined laboratory"
+  ],
+  "themes": [
+   "Space",
+   "Time",
+   "Invasion",
+   "Survival",
+   "War"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Harkness at His Window",
+    "recap": "Walter Harkness watches his shipping empire from a tower window while a huge land deal weighs on him.",
+    "note": "",
+    "anchor": "The one hundred and fifty-ninth floor of the great Transportation"
+   },
+   {
+    "i": 1,
+    "label": "Flight From Vienna",
+    "recap": "Harkness takes a speedster from a financier's estate and tries to escape a storm while guards shoot at him.",
+    "note": "",
+    "anchor": "The grips let go with a crashing of metal arms."
+   },
+   {
+    "i": 2,
+    "label": "Locked Together Above",
+    "recap": "Harkness tries to pull a woman from a damaged ship while the rescue magnets fail and both craft sink.",
+    "note": "",
+    "anchor": "He felt the smash and jar as the two ships came together."
+   },
+   {
+    "i": 3,
+    "label": "A Valley of Fires",
+    "recap": "The stranded travelers reach a green valley beside lava beds, home to a tribe of ape-like men.",
+    "note": "",
+    "anchor": "Where the lava flow had stopped and the lower valley began, came"
+   },
+   {
+    "i": 4,
+    "label": "A Train Off Course",
+    "recap": "The President's special train lurches as the track begins to sink near Charleston.",
+    "note": "",
+    "anchor": "Bells jangled discordantly. A whistle split the air with a piercing"
+   },
+   {
+    "i": 5,
+    "label": "Chained in the Cage",
+    "recap": "George tries to learn the controls while the Robot warns him that it cannot be controlled.",
+    "note": "",
+    "anchor": "I whispered against her ear, \"Those are controls on its chest. If only"
+   },
+   {
+    "i": 6,
+    "label": "Through the Gray Void",
+    "recap": "From the cage window George watches the Earth take shape across a billion years as the cage speeds through Time.",
+    "note": "",
+    "anchor": "I saw at first, from the window of the cage, nothing more than"
+   },
+   {
+    "i": 7,
+    "label": "The Crippled Master",
+    "recap": "The cage stops in a burned forest of 762 A.D. as a cloaked, crippled man comes limping toward it.",
+    "note": "",
+    "anchor": "Tugh came limping forward. His cloak hung askew upon his thick"
+   },
+   {
+    "i": 8,
+    "label": "A Late Night Laboratory",
+    "recap": "Bruce Dixon leaves his lead-lined laboratory at midnight and finds the world outside changed and silent.",
+    "note": "",
+    "anchor": "It was nearly midnight when Bruce Dixon finished his labors and"
+   },
+   {
+    "i": 9,
+    "label": "Dinner Above New York",
+    "recap": "Eric Bolton tells of the Last War and of the airship New York that vanished into a cloud.",
+    "note": "",
+    "anchor": "We sat, Eric Bolton and I, at a parapet table atop the 200-story"
+   },
+   {
+    "i": 10,
+    "label": "Waking Behind Enemy Lines",
+    "recap": "Bolton wakes in an enemy infirmary, pretending to have lost his memory, while someone searches for him.",
+    "note": "",
+    "anchor": "I was in a cool white bed, in a low ceilinged room, white painted."
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "jane-eyre",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Objection At The Altar": [
+   "span nit: 'carriage back to the coach house' actually sits inside the NEXT beat's span (Meet The Wife), not this one. Span 715 words."
+  ],
+  "Meet The Wife": [
+   "span + flag nits: the struggle, the 'compare' speech and 'cheated into it' all fall after the endAnchor ('the clothed hyena rose up'). spice:2 but the beat contains no profanity at all; should be 0 or 1 by the bible's definition."
+  ],
+  "Twenty Thousand": [
+   "accuracy nit: 'asked three separate times if he'd misread the figures' — the text has two challenges ('don't you think there is a mistake?' and 'perhaps you have read the figures wrong—it may be two thousand!'). The four-thousand guess and the 'trifle' line are both exact."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Objection At The Altar",
+   "action": "fix",
+   "why": "The carriage line falls in the next beat's span. I swapped it for Rochester telling the vicar Wood to close his book, which is inside this span.",
+   "beat": {
+    "title": "Objection At The Altar",
+    "modern": "we are AT the altar. a lawyer stands up and says there is a previous marriage. the wife is alive. she is living in the house. I didn't faint, I didn't cry, I just looked at him and he didn't deny a single syllable of it. wedding cancelled. clerk sent home. vicar told to close his book.",
+    "quote": "Mr. Rochester has a wife now living.",
+    "anchor": "It simply consists in the existence of a previous marriage.",
+    "endAnchor": "leave the church: there will be no wedding to-day.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Meet The Wife",
+   "action": "fix",
+   "why": "The struggle and the 'compare' speech come after the old endAnchor, so I moved it to the end of that speech. The beat has no profanity, so spice is now 0.",
+   "beat": {
+    "title": "Meet The Wife",
+    "modern": "he marched the entire wedding party up to the third floor to LOOK at her. fifteen years married. windowless room, a keeper stirring a pot, and her running back and forth in the dark. she came at him and he wrestled her down while telling the room to compare the two of us. he says he was cheated into it. I have never been colder in my life.",
+    "quote": "she is my wife, whom I married fifteen years ago,—Bertha Mason by name",
+    "anchor": "Bigamy is an ugly word!—I meant, however, to be a bigamist",
+    "endAnchor": "ye shall be judged! Off with you now. I must shut up my prize.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "era-racism"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Twenty Thousand",
+   "action": "fix",
+   "why": "In the text she questions the figure twice, not three times.",
+   "beat": {
+    "title": "Twenty Thousand",
+    "modern": "my uncle in Madeira died and left me everything. I had mentally budgeted for maybe four thousand. it is TWENTY. and the man delivering this news says it like he's reading a grocery list, then calls it a trifle. I asked him twice if he'd misread the figures. he says it's written out in words, not numbers.",
+    "anchor": "Merely to tell you that your uncle, Mr. Eyre of Madeira, is dead",
+    "endAnchor": "It is written in letters, not figures,—twenty thousand.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

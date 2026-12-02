@@ -1,0 +1,63 @@
+{
+ "slug": "alices-adventures-in-wonderland",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Still Falling": [
+   "the ten minutes timing is invented flavor; the text only says the fall felt endless. Harmless."
+  ],
+  "The Riddle Has No Answer": [
+   "grinded this for ten minutes is invented timing; trivial streamer color"
+  ],
+  "Painting the Roses Red": [
+   "trumpets is an invented detail; the text announces the Queen with the gardeners' cry and a sound of many footsteps. One word swap fixes it."
+  ],
+  "The Lobster Quadrille": [
+   "two large crying reptiles overstates it; only the Mock Turtle sobs, and a gryphon is half eagle half lion. Reads as comic license."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Still Falling",
+   "action": "keep",
+   "why": "Ten minutes is harmless color; everything else matches the text"
+  },
+  {
+   "title": "The Riddle Has No Answer",
+   "action": "keep",
+   "why": "Ten minutes is streamer color; the riddle and the Hatter's and Hare's answers match"
+  },
+  {
+   "title": "Painting the Roses Red",
+   "action": "fix",
+   "why": "No trumpets in the text; Five cries 'The Queen!'",
+   "beat": {
+    "title": "Painting the Roses Red",
+    "modern": "made it into the garden AND the gardeners are panic painting white roses red by hand. they planted the wrong rose tree. if the Queen finds out, everyone gets beheaded. chat, it's a landscaping error. the penalty for wrong flowers here is DEATH. they're speedrunning the paint job and... one of them yells THE QUEEN. all three just threw themselves flat on their faces.",
+    "quote": "if the Queen was to find it out, we should all have our heads cut off, you know",
+    "anchor": "A large rose-tree stood near the entrance of the garden",
+    "endAnchor": "of many footsteps, and Alice looked round, eager to see the Queen.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Lobster Quadrille",
+   "action": "fix",
+   "why": "The Gryphon is no reptile and only the Mock Turtle sings, sadly",
+   "beat": {
+    "title": "The Lobster Quadrille",
+    "modern": "they're performing the Lobster Quadrille AT me. a weepy turtle and a gryphon dancing in circles around my body, stepping on my toes, while the turtle sings about throwing lobsters into the sea and swimming after them. will you, won't you, will you, won't you, will you join the dance. I did not join the dance. the song has been stuck in my head for nine years and it has been four minutes.",
+    "quote": "Will you, won’t you, will you, won’t you, will you join the dance?",
+    "anchor": "So they began solemnly dancing round and round Alice, every now and then",
+    "endAnchor": "and I do so like that curious song about the whiting!",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

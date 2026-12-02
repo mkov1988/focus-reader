@@ -1,0 +1,306 @@
+{
+ "id": "23319",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Parts 1-6 are pieces of the table of contents but were titled and described as the chapters themselves; retitled as contents entries. Everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Contents: Chapter III",
+   "anchor": "CHAPTER III. LINES AND CURVES. Explanation of simple geometrical terms;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 1,
+   "part_field": "note",
+   "old": "Geometric terms, angles, triangles, polygons, ellipses, parabolas and the heart cam.",
+   "new": "Contents entries for Chapter III, on lines, curves and simple geometry.",
+   "anchor": "CHAPTER III. LINES AND CURVES. Explanation of simple geometrical terms;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter IV",
+   "new": "Contents: Chapter IV",
+   "anchor": "CHAPTER IV. SHADOW LINES AND LINE-SHADING. Section lining or cross-hatching"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 2,
+   "part_field": "note",
+   "old": "Cross-hatching and line shading to show cut pieces, edges, materials and relative distances.",
+   "new": "Contents entries for Chapter IV, on shadow lines and cross-hatching.",
+   "anchor": "CHAPTER IV. SHADOW LINES AND LINE-SHADING. Section lining or cross-hatching"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter VII",
+   "new": "Contents: Chapter VII",
+   "anchor": "CHAPTER VII. EXAMPLES IN BOLTS, NUTS AND POLYGONS. To represent"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 3,
+   "part_field": "note",
+   "old": "Bolts, nuts, hexagon and square heads, chamfers, studs, links and rod ends.",
+   "new": "Contents entries for Chapter VII, on bolts, nuts and polygons.",
+   "anchor": "CHAPTER VII. EXAMPLES IN BOLTS, NUTS AND POLYGONS. To represent"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter XI",
+   "new": "Contents: Chapter XI",
+   "anchor": "CHAPTER XI. DRAWING GEAR WHEELS. Names of the curves and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 4,
+   "part_field": "note",
+   "old": "Gear tooth names, tooth curves, bevel gears and oval gearing.",
+   "new": "Contents entries for Chapter XI, on drawing gear wheels.",
+   "anchor": "CHAPTER XI. DRAWING GEAR WHEELS. Names of the curves and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter XII",
+   "new": "Contents: Chapter XII",
+   "anchor": "CHAPTER XII. PLOTTING MECHANICAL MOTIONS. To find how much motion"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 5,
+   "part_field": "note",
+   "old": "Plotting the motion of eccentrics, levers, cams, crank motion and quick-return mechanisms.",
+   "new": "Contents entries for Chapter XII, on plotting mechanical motions.",
+   "anchor": "CHAPTER XII. PLOTTING MECHANICAL MOTIONS. To find how much motion"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents list, not the chapter itself",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter XV",
+   "new": "Contents: Chapter XV",
+   "anchor": "CHAPTER XV. EXAMPLES OF ENGINE WORK. Drawings of an automatic"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing",
+   "index": 6,
+   "part_field": "note",
+   "old": "Engine work: a high speed engine, valve motion, boiler, bed plate and connecting rod drawings.",
+   "new": "Contents entries for Chapter XV, on engine and boiler drawings.",
+   "anchor": "CHAPTER XV. EXAMPLES OF ENGINE WORK. Drawings of an automatic"
+  }
+ ],
+ "page": {
+  "hook": "A self-taught guide to mechanical drawing, from choosing instruments to drawing gears, screw threads and engines.",
+  "era": "Written 1883, New York, United States",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Plain, instructional and technical, with long step-by-step passages tied to numbered figures, ending in a dense index and catalogue.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "drawing",
+   "mechanics",
+   "geometry",
+   "instruments",
+   "engines"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the book's aim: teaching beginners mechanical drawing without an instructor, through numbered pencil lines.",
+    "anchor": "PREFACE. The object of this book is to enable the"
+   },
+   {
+    "i": 1,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Geometric terms, angles, triangles, polygons, ellipses, parabolas and the heart cam.",
+    "anchor": "CHAPTER III. LINES AND CURVES. Explanation of simple geometrical terms;"
+   },
+   {
+    "i": 2,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Cross-hatching and line shading to show cut pieces, edges, materials and relative distances.",
+    "anchor": "CHAPTER IV. SHADOW LINES AND LINE-SHADING. Section lining or cross-hatching"
+   },
+   {
+    "i": 3,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Bolts, nuts, hexagon and square heads, chamfers, studs, links and rod ends.",
+    "anchor": "CHAPTER VII. EXAMPLES IN BOLTS, NUTS AND POLYGONS. To represent"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Gear tooth names, tooth curves, bevel gears and oval gearing.",
+    "anchor": "CHAPTER XI. DRAWING GEAR WHEELS. Names of the curves and"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Plotting the motion of eccentrics, levers, cams, crank motion and quick-return mechanisms.",
+    "anchor": "CHAPTER XII. PLOTTING MECHANICAL MOTIONS. To find how much motion"
+   },
+   {
+    "i": 6,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Engine work: a high speed engine, valve motion, boiler, bed plate and connecting rod drawings.",
+    "anchor": "CHAPTER XV. EXAMPLES OF ENGINE WORK. Drawings of an automatic"
+   },
+   {
+    "i": 7,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The drawing board, T square, triangles, pencils, paper, tracing and India ink.",
+    "anchor": "CHAPTER I. _THE DRAWING BOARD._ A Drawing Board should be"
+   },
+   {
+    "i": 8,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Preparing and using lining pens, circle pens and bow instruments.",
+    "anchor": "CHAPTER II. _THE PREPARATION AND USE OF THE INSTRUMENTS._ The"
+   },
+   {
+    "i": 9,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Geometric terms, angle measurement, triangle and polygon construction, ellipse, parabola and heart cam.",
+    "anchor": "CHAPTER III. _LINES AND CURVES._ Although the beginner will find"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Cross-hatching and line shading to show cut pieces, edges and relative distances.",
+    "anchor": "CHAPTER IV. _SHADOW LINES AND LINE SHADING._ SECTION LINING OR CROSS-HATCHING. When the interior of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Marking dimensions in red ink, with figures placed so they can be read easily.",
+    "anchor": "CHAPTER V. _MARKING DIMENSIONS._ The dimensions of mechanical drawings are"
+   },
+   {
+    "i": 12,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Arranging views: elevation, plan, and projecting one view from another.",
+    "anchor": "CHAPTER VI. _THE ARRANGEMENT OF DIFFERENT VIEWS._ THE DIFFERENT VIEWS OF A MECHANICAL DRAWING. The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Drawing bolts, nuts and polygons: heads, chamfers and scales for polygon sides.",
+    "anchor": "CHAPTER VII. _EXAMPLES IN BOLTS, NUTS, AND POLYGONS._ [Illustration: Fig."
+   },
+   {
+    "i": 14,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Screw threads, V and square thread curves, and spiral springs.",
+    "anchor": "CHAPTER VIII. _SCREW THREADS AND SPIRALS._ [Illustration: Fig. 202.] [Illustration:"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Example drawings for practice, such as a spring, stuffing box and coupling rod, plus reducing scales.",
+    "anchor": "CHAPTER IX. _EXAMPLES FOR PRACTICE._ Figure 217 represents a simple"
+   },
+   {
+    "i": 16,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Projections of cylinders and cones meeting, spirals, and curves of intersection.",
+    "anchor": "CHAPTER X. _PROJECTIONS._ In projecting, the lines in one view"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Gear tooth construction, bevel gears, oval gearing and tooth curves by rolling circles.",
+    "anchor": "CHAPTER XI. _DRAWING GEAR WHEELS._ The names given to the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Plotting the motion of eccentrics, levers, cams, and crank and link motions.",
+    "anchor": "CHAPTER XII. _PLOTTING MECHANICAL MOTIONS._ [Illustration: Fig. 257.] Let it"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Line-shading in drawings, and the drawing requirements for photo-engraving, wood engraving and wax-process engraving.",
+    "anchor": "CHAPTER XIII. _EXAMPLES IN LINE-SHADING AND DRAWINGS FOR LINE-SHADED ENGRAVINGS._"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Shading and tinting drawings with color washes and brush work, with examples of pulleys, pumps and engine parts.",
+    "anchor": "CHAPTER XIV. _SHADING AND COLORING DRAWINGS._ The shading or coloring"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Examples of engine work: a high-speed engine, a 200 horse-power boiler and a 100 horse-power engine.",
+    "anchor": "CHAPTER XV. _EXAMPLES IN ENGINE WORK._ In the figures from"
+   }
+  ]
+ }
+}

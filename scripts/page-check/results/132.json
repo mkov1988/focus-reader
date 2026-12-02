@@ -1,0 +1,207 @@
+{
+ "id": "132",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described the translation. Moods misfit a treatise. The first two parts were mislabeled: one title was cut off and the notes did not match the text. One title had garbled capitals.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes the translation and its editor, not the book",
+   "old": "Sun Tzu's ancient guide to strategy, in a scholarly translation whose editor first explains why earlier versions failed.",
+   "new": "Sun Tzu's ancient guide to strategy, read alongside centuries of Chinese commentary on how wars are won and lost."
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a dense treatise with commentary is not thrilling",
+   "old": [
+    "philosophical",
+    "thrilling"
+   ],
+   "new": [
+    "philosophical",
+    "contemplative"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence lifted from the text",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — This, As Sun Hsing-Yen Points Out, Is Only A Modest Way Of",
+   "new": "Introduction",
+   "anchor": "preface. This, as Sun Hsing-yen points out, is only a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is the introduction's case for the book's authenticity, not a translator's preface",
+   "index": 0,
+   "part_field": "note",
+   "old": "The translator criticizes earlier English versions and explains how he made his own text and notes.",
+   "new": "Doubts about Sun Tzu's authorship, the history of the text, its commentators, and defenders of war.",
+   "anchor": "preface. This, as Sun Hsing-yen points out, is only a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is the introduction's numbered notes",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction",
+   "new": "Notes To The Introduction",
+   "anchor": "INTRODUCTION. 29. See Legge’s Classics, vol. V, Prolegomena p. 27."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is the introduction's numbered notes",
+   "index": 1,
+   "part_field": "note",
+   "old": "Sun Tzu's life, doubts about his existence, the text's history, its commentators, and defenders of war.",
+   "new": "Numbered notes giving the sources and references behind the introduction.",
+   "anchor": "INTRODUCTION. 29. See Legge’s Classics, vol. V, Prolegomena p. 27."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitalization",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter VII — ManœUvering",
+   "new": "Chapter VII — Manœuvering",
+   "anchor": "Chapter VII. MANŒUVERING 1. Sun Tzŭ said: In war, the"
+  }
+ ],
+ "page": {
+  "hook": "Sun Tzu's ancient guide to strategy, in a scholarly translation whose editor first explains why earlier versions failed.",
+  "era": "Ancient China, military strategy",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "thrilling"
+  ],
+  "pacing": "Dense and talky, built from short maxims each followed by long commentary, with occasional historical anecdotes that break the flow.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Strategy",
+   "War",
+   "Deception",
+   "Leadership",
+   "Discipline"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — This, As Sun Hsing-Yen Points Out, Is Only A Modest Way Of",
+    "recap": "",
+    "note": "The translator criticizes earlier English versions and explains how he made his own text and notes.",
+    "anchor": "preface. This, as Sun Hsing-yen points out, is only a"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sun Tzu's life, doubts about his existence, the text's history, its commentators, and defenders of war.",
+    "anchor": "INTRODUCTION. 29. See Legge’s Classics, vol. V, Prolegomena p. 27."
+   },
+   {
+    "i": 2,
+    "label": "Chapter I — Laying Plans",
+    "recap": "",
+    "note": "Five factors and seven comparisons for judging which side will win, and the use of deception.",
+    "anchor": "Chapter I. LAYING PLANS [Ts’ao Kung, in defining the meaning"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II — Waging War",
+    "recap": "",
+    "note": "The cost of campaigns, why speed matters, living off the enemy's land, and rewarding soldiers.",
+    "anchor": "Chapter II. WAGING WAR [Ts’ao Kung has the note: \"He"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III — Attack By Stratagem",
+    "recap": "",
+    "note": "Taking states whole, the ratios of forces, and three ways rulers harm their own armies.",
+    "anchor": "Chapter III. ATTACK BY STRATAGEM 1. Sun Tzŭ said: In"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV — Tactical Dispositions",
+    "recap": "",
+    "note": "Making oneself secure first, then seizing the chance to win, and the measures of war.",
+    "anchor": "Chapter IV. TACTICAL DISPOSITIONS [Ts’ao Kung explains the Chinese meaning"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V — Energy",
+    "recap": "",
+    "note": "Commanding large forces by signals, direct and indirect attack, and the force of momentum.",
+    "anchor": "Chapter V. ENERGY 1. Sun Tzŭ said: The control of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI — Weak Points And Strong",
+    "recap": "",
+    "note": "Choosing where to fight, concentrating forces, and why a strategy should flow like water.",
+    "anchor": "Chapter VI. WEAK POINTS AND STRONG [Chang Yu attempts to"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII — ManœUvering",
+    "recap": "",
+    "note": "The danger of forced marches, signals by drum and flag, and the moods of soldiers.",
+    "anchor": "Chapter VII. MANŒUVERING 1. Sun Tzŭ said: In war, the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII — Variation Of Tactics",
+    "recap": "",
+    "note": "Ground to avoid, five dangerous faults in a general, and the value of varying plans.",
+    "anchor": "Chapter VIII. VARIATION OF TACTICS [The heading means literally \"The"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX — The Army On The March",
+    "recap": "",
+    "note": "Camping near water and on high ground, reading the enemy's signs, and crossing rivers.",
+    "anchor": "Chapter IX. THE ARMY ON THE MARCH [The contents of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X — Terrain",
+    "recap": "",
+    "note": "Six kinds of ground, six ways a general brings defeat, and the principles of knowing terrain.",
+    "anchor": "Chapter X. TERRAIN [Only about a third of the chapter,"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI — The Nine Situations",
+    "recap": "",
+    "note": "Nine kinds of ground and the right action for each, including fighting when there is no retreat.",
+    "anchor": "Chapter XI. THE NINE SITUATIONS 1. Sun Tzŭ said: The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII — The Attack By Fire",
+    "recap": "",
+    "note": "Five ways to attack with fire, the weather and days that favor it, and why water only hinders.",
+    "anchor": "Chapter XII. THE ATTACK BY FIRE [Rather more than half"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII — The Use Of Spies",
+    "recap": "",
+    "note": "Why spies are essential, the five kinds of spy, and how to recruit, reward and guard them.",
+    "anchor": "Chapter XIII. THE USE OF SPIES 1. Sun Tzŭ said:"
+   }
+  ]
+ }
+}

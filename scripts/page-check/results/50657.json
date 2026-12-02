@@ -1,0 +1,129 @@
+{
+ "id": "50657",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook named only two satirists, and part 2's title and recap did not match its text about Virro's dinner.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the book covers four satirists, not two",
+   "old": "A literal prose rendering of two Roman satirists, with notes, chronological tables and chapter arguments.",
+   "new": "A literal prose rendering of Juvenal and Persius, with Sulpicia and fragments of Lucilius, plus notes, chronological tables and arguments."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Virro's dinner, not chastity",
+   "index": 2,
+   "part_field": "label",
+   "old": "Early Days of Chastity",
+   "new": "Virro's Dinner",
+   "anchor": "Before Virro himself is the liver of a huge goose"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Virro's dinner, not Postumus",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The poet looks back to an innocent age, then turns to warn his friend Postumus against marriage.",
+   "new": "The poet contrasts the rich dishes served to the patron Virro with the humiliating scraps given to his poor dependents.",
+   "anchor": "Before Virro himself is the liver of a huge goose"
+  }
+ ],
+ "page": {
+  "hook": "A literal prose rendering of two Roman satirists, with notes, chronological tables and chapter arguments.",
+  "era": "Ancient Rome, first-second century CE",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "funny"
+  ],
+  "pacing": "Learned and talky, with long notes and essays, though the satires themselves move briskly through quick examples of vice and folly.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Vice",
+   "Patronage",
+   "Hypocrisy",
+   "Wealth",
+   "Virtue"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Translator's Preface",
+    "recap": "The translator argues that no usable prose Juvenal exists and presents his own version as original.",
+    "note": "",
+    "anchor": "While the poetical versions of Juvenal deservedly hold a very high"
+   },
+   {
+    "i": 1,
+    "label": "The First Satire",
+    "recap": "Juvenal's speaker surveys the poets who bore their hearers and the vices that tempt him to write satire.",
+    "note": "",
+    "anchor": "No one knows his own house better than I do the grove of Mars"
+   },
+   {
+    "i": 2,
+    "label": "Early Days of Chastity",
+    "recap": "The poet looks back to an innocent age, then turns to warn his friend Postumus against marriage.",
+    "note": "",
+    "anchor": "Before Virro himself is the liver of a huge goose"
+   },
+   {
+    "i": 3,
+    "label": "Poets Seek Patronage",
+    "recap": "Writers who have won fame must still beg for money from rich patrons and the public.",
+    "note": "",
+    "anchor": "When poets, now become famous and men of"
+   },
+   {
+    "i": 4,
+    "label": "Dangerous Prayers",
+    "recap": "The poet argues that prayers for riches and fame often bring ruin upon those who win them.",
+    "note": "",
+    "anchor": "The prayers that are generally the first put up and best known in all"
+   },
+   {
+    "i": 5,
+    "label": "Sacrifices on a Birthday",
+    "recap": "The poet welcomes Corvinus's birthday and a friend's narrow escape from a violent sea storm.",
+    "note": "",
+    "anchor": "This day, Corvinus, is a more joyful one to me than even my own"
+   },
+   {
+    "i": 6,
+    "label": "A Tutor Rebukes Idlers",
+    "recap": "A tutor scolds idle young men who make feeble excuses for neglecting their studies and their own future.",
+    "note": "",
+    "anchor": "Whom are you deceiving? Why reiterate these paltry shifts? The stake"
+   },
+   {
+    "i": 7,
+    "label": "Book Six Argument",
+    "recap": "Book Six of Lucilius is introduced by one scholar's view of its subject, followed by broken fragments.",
+    "note": "",
+    "anchor": "Schoenbeck considers the subject of this book to have been an"
+   },
+   {
+    "i": 8,
+    "label": "Juvenal, Satire Two",
+    "recap": "Juvenal's second satire opens with a wish to fly away from Rome's hypocrites and their vices.",
+    "note": "",
+    "anchor": "O FOR an eagle's wings! that I might fly"
+   },
+   {
+    "i": 9,
+    "label": "A Humble Poet's Claim",
+    "recap": "Persius says he never drank from the poets' fountain, so he offers only plain verses to the Muses.",
+    "note": "",
+    "anchor": "'Twas never yet my luck, I ween, To drench my lips in Hippocrene"
+   }
+  ]
+ }
+}

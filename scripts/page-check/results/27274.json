@@ -1,0 +1,279 @@
+{
+ "id": "27274",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era misdated, and two part titles were garbled fragments, one with an empty note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book dates from the 1890s",
+   "old": "Early twentieth-century agricultural science",
+   "new": "Late nineteenth-century agricultural science"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title taken from a word in mid-sentence, not a real section",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Legumes and Free Nitrogen",
+   "anchor": "conclusion. Their conclusions may be briefly epitomised as follows:-- (_a_)"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note was empty",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "The historical account continues with how leguminous plants draw nitrogen from the air, and what makes it possible.",
+   "anchor": "conclusion. Their conclusions may be briefly epitomised as follows:-- (_a_)"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled run of opening words",
+   "index": 6,
+   "part_field": "label",
+   "old": "Introduction — In Order, However, To Have A Comprehensive View Of The",
+   "new": "Nitrogen in Air, Rain and Soil",
+   "anchor": "introduction. In order, however, to have a comprehensive view of"
+  }
+ ],
+ "page": {
+  "hook": "A concise guide to manures and soil fertility, explaining how artificial fertilizer transformed modern farming.",
+  "era": "Early twentieth-century agricultural science",
+  "voice": "other",
+  "moods": [
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Dense, plain and technical, with long paragraphs, analyses and tables; it reads steadily but slowly, built for reference and study.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Soil",
+   "Fertility",
+   "Manures",
+   "Nitrogen",
+   "Farming"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author aims at a concise, popular account of soil fertility and manures, dedicated to Lawes and Gilbert.",
+    "anchor": "PREFACE. When the present work was first undertaken there were"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "A history of agricultural chemistry, from early theories of plant growth through Liebig to the Rothamsted experiments.",
+    "anchor": "PART I. HISTORICAL INTRODUCTION MANURES AND THE PRINCIPLES OF MANURING."
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. Their conclusions may be briefly epitomised as follows:-- (_a_)"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "What makes soil fertile: its physical, chemical and living properties, including water, heat, gases and bacteria.",
+    "anchor": "CHAPTER I. FERTILITY OF THE SOIL. It is necessary to"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "What manures do, how a manure is defined, and the classes they fall into.",
+    "anchor": "CHAPTER II. FUNCTIONS PERFORMED BY MANURES. Having now considered the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Nitrogen: its forms in air, rain and soil, its build-up under pasture, and its loss by drainage.",
+    "anchor": "CHAPTER III. THE POSITION OF NITROGEN IN AGRICULTURE. Of manurial"
+   },
+   {
+    "i": 6,
+    "label": "Introduction — In Order, However, To Have A Comprehensive View Of The",
+    "recap": "",
+    "note": "A recap of the basic facts on nitrogen, its forms and its sources.",
+    "anchor": "introduction. In order, however, to have a comprehensive view of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Nitrification: how soil microbes turn nitrogen into nitrates, and the conditions they need.",
+    "anchor": "CHAPTER IV. NITRIFICATION. The most important compound of nitrogen for"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Phosphoric acid: where it occurs in rocks, soils, plants and animals, and how it is lost.",
+    "anchor": "CHAPTER V. THE POSITION OF PHOSPHORIC ACID. We now come"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Potash: its sources in soils, minerals and Stassfurt salts, and how it is lost from land.",
+    "anchor": "CHAPTER VI. THE POSITION OF POTASH IN AGRICULTURE. We may,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Farmyard manure: composition of dung and urine, litter, fermentation, and application to fields.",
+    "anchor": "CHAPTER VII. FARMYARD MANURE Farmyard manure is the oldest, and"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Guano: its history, influence on British farming, and its nitrogenous Peruvian deposits.",
+    "anchor": "CHAPTER VIII. GUANO. _Importance in Agriculture._ In the consideration of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Nitrate of soda: its Chilean deposits, its origin, its value, and how to apply it.",
+    "anchor": "CHAPTER IX. NITRATE OF SODA. Nitrate of soda,[202] or, as"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Sulphate of ammonia: its sources, its composition, and how it should be applied.",
+    "anchor": "CHAPTER X. SULPHATE OF AMMONIA. _Value of Ammonia as a Manure._ The value of ammonia"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Bones: their early use, their composition, forms of preparation, and slow action.",
+    "anchor": "CHAPTER XI. BONES _Early Use of Bones._ A most important"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Mineral phosphates: coprolites, Canadian and Spanish apatite, Carolina phosphate, and others.",
+    "anchor": "CHAPTER XII. MINERAL PHOSPHATES. In this chapter we shall give"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Superphosphates: how they are made, the chemistry of phosphates, and their action in soil.",
+    "anchor": "CHAPTER XIII. SUPERPHOSPHATES. As was mentioned in the chapter on"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Thomas-phosphate or basic slag: its origin as steelmaking waste, composition, and use.",
+    "anchor": "CHAPTER XIV. THOMAS-PHOSPHATE OR BASIC SLAG. In this substance we"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Potassic manures: Stassfurt potash salts, sulphate against muriate, and their application.",
+    "anchor": "CHAPTER XV. POTASSIC MANURES. _Relative Importance._ In Chapter VI. we"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Minor artificial manures: dried blood, horn, hoof, shoddy, leather, and soot.",
+    "anchor": "CHAPTER XVI. MINOR ARTIFICIAL MANURES. In addition to the manures"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Sewage as a manure: irrigation, chemical precipitation, and the value of sewage sludge.",
+    "anchor": "CHAPTER XVII. SEWAGE AS A MANURE. The value of sewage"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Liquid manure: its value and its drawbacks, and why it suits composts.",
+    "anchor": "CHAPTER XVIII. LIQUID MANURE. The adoption of irrigation as a"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Composts: mixing manure with peat, bones, and other refuse to speed fermentation.",
+    "anchor": "CHAPTER XIX. COMPOSTS. The use of composts is an old"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Lime as an indirect manure: its mechanical, chemical, and biological effects on soil.",
+    "anchor": "CHAPTER XX. INDIRECT MANURES. LIME. We now come to discuss"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Gypsum and salt as indirect manures: how each acts on soil and on crops.",
+    "anchor": "CHAPTER XXI. INDIRECT MANURES--GYPSUM, SALT, ETC. GYPSUM. In the previous"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Application of manures: timing and choice of manures for soils, previous manuring, and crops.",
+    "anchor": "CHAPTER XXII. THE APPLICATION OF MANURES. The conditions which regulate"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Manuring of common farm crops, from cereals and grass to roots, potatoes, beans, hops and cabbages.",
+    "anchor": "CHAPTER XXIII. MANURING OF THE COMMON FARM CROPS. In this"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "How manures are spread evenly, and how mixing manures causes loss of ammonia, nitric acid and phosphate.",
+    "anchor": "CHAPTER XXIV. ON THE METHOD OF APPLICATION AND ON THE MIXING OF MANURES. Having considered"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "How manures are valued by analysis, unit prices, field experiments and the unexhausted value left in soil.",
+    "anchor": "CHAPTER XXV. ON THE VALUATION AND ANALYSIS OF MANURES. _Value of Chemical Analysis._ The value"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The Rothamsted experiments: long trials on wheat, barley, oats, potatoes, mangels and turnips, with yield tables.",
+    "anchor": "CHAPTER XXVI THE ROTHAMSTED EXPERIMENTS. Reference has been so repeatedly"
+   }
+  ]
+ }
+}

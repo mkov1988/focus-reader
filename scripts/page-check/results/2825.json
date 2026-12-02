@@ -1,0 +1,151 @@
+{
+ "id": "2825",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three spoilers fixed: Kuhleborn's kinship in the cast, how the flood search ends, and the parentage revelation at the feast.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "his kinship with Undine is revealed only later",
+   "index": 3,
+   "old": "Kuhleborn — a tall nodding white figure glimpsed in the forest, who claims kinship with Undine.",
+   "new": "Kuhleborn — a tall, nodding white figure glimpsed in the haunted forest."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the search ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Huldbrand braves the swollen stream in the dark and finds the missing girl on a little island cut off by the water.",
+   "new": "Huldbrand braves the storm and the swollen stream in the dark, searching desperately for the vanished girl.",
+   "anchor": "The longer Huldbrand sought Undine beneath the shades of night, and failed"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the revelation that ends the feast",
+   "index": 7,
+   "part_field": "recap",
+   "old": "At a grand dinner Undine sings two ballads and then reveals what she has learned about a guest's parentage.",
+   "new": "At a grand dinner in Bertalda's honour, Undine sings ballads and prepares a surprise she has long been planning.",
+   "anchor": "The company were sitting at dinner. Bertalda, adorned with jewels and flowers without number"
+  }
+ ],
+ "page": {
+  "hook": "A knight shelters at a lakeside cottage and meets a laughing, wilful girl who is not quite what she seems.",
+  "era": "medieval Germany",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "romantic",
+   "tragic"
+  ],
+  "pacing": "Short and swift, told like a fairy tale, with the narrator stepping forward now and then to address the reader and skip ahead.",
+  "pace": 4,
+  "cast": [
+   "Undine — the fisherman's adopted daughter, eighteen, lovely, full of pranks and impossible to command.",
+   "The old fisherman — a pious, patient man who lives with his wife on a green strip between forest and lake.",
+   "Sir Huldbrand of Ringstetten — a young knight who rides out of the haunted wood asking for a night's shelter.",
+   "Kuhleborn — a tall nodding white figure glimpsed in the forest, who claims kinship with Undine.",
+   "Bertalda — a proud young beauty raised in a duke's household in the city.",
+   "Father Heilmann — a priest who arrives by water and stays to marry and counsel the household."
+  ],
+  "themes": [
+   "soul",
+   "faithfulness",
+   "nature",
+   "jealousy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The cottage on the tongue of land",
+    "recap": "A young knight rides out of a feared forest and asks shelter at an old fisherman's cottage by the lake.",
+    "note": "",
+    "anchor": "On a beautiful evening, many hundred years ago, a worthy old fisherman sat"
+   },
+   {
+    "i": 1,
+    "label": "The wayward girl",
+    "recap": "The fisherman's adopted daughter bursts in, demands the knight's story, and runs out into the night when she is refused.",
+    "note": "",
+    "anchor": "That instant the door flew open, and a fair girl, of wondrous beauty"
+   },
+   {
+    "i": 2,
+    "label": "How she came to them",
+    "recap": "The old man tells how he lost his own child and how a strange little girl appeared dripping at his door that same evening.",
+    "note": "",
+    "anchor": "It is now about fifteen years since I one day crossed the wild forest"
+   },
+   {
+    "i": 3,
+    "label": "Search in the flood",
+    "recap": "Huldbrand braves the swollen stream in the dark and finds the missing girl on a little island cut off by the water.",
+    "note": "",
+    "anchor": "The longer Huldbrand sought Undine beneath the shades of night, and failed"
+   },
+   {
+    "i": 4,
+    "label": "Days on the island",
+    "recap": "Cut off by the flood, the knight settles happily into the little household and begins to think of himself as betrothed.",
+    "note": "",
+    "anchor": "He frequently observed, with heartfelt satisfaction, that the forest stream continued every day"
+   },
+   {
+    "i": 5,
+    "label": "After the wedding",
+    "recap": "Her wild spirits return the morning after the marriage, and a gentle rebuke from the priest draws a strange confession from her.",
+    "note": "",
+    "anchor": "Before the nuptial ceremony, and during its performance, Undine had shown a modest gentleness"
+   },
+   {
+    "i": 6,
+    "label": "Riding through the wood",
+    "recap": "The married pair and the priest set out through the haunted forest toward the knight's castle.",
+    "note": "",
+    "anchor": "The three travellers had reached the thickest shades of the forest without"
+   },
+   {
+    "i": 7,
+    "label": "A song at the feast",
+    "recap": "At a grand dinner Undine sings two ballads and then reveals what she has learned about a guest's parentage.",
+    "note": "",
+    "anchor": "The company were sitting at dinner. Bertalda, adorned with jewels and flowers without number"
+   },
+   {
+    "i": 8,
+    "label": "Sealing the fountain",
+    "recap": "Undine has the castle's fountain covered with a great stone and will not fully explain her reasons.",
+    "note": "",
+    "anchor": "One day, a few moments after Huldbrand had ridden out, Undine called together"
+   },
+   {
+    "i": 9,
+    "label": "Down the Danube",
+    "recap": "A river voyage begins in high spirits but soon attracts unwelcome attention from the water itself.",
+    "note": "",
+    "anchor": "During the first days of their passage down the Danube they were unusually happy."
+   },
+   {
+    "i": 10,
+    "label": "A dream of the sea",
+    "recap": "Half asleep, Huldbrand seems to be carried over the sea and to overhear a conversation far below the waves.",
+    "note": "",
+    "anchor": "It was between night and dawn of day that Huldbrand was lying"
+   },
+   {
+    "i": 11,
+    "label": "The last procession",
+    "recap": "A funeral winds toward the churchyard, followed by a veiled figure that no one can turn away.",
+    "note": "",
+    "anchor": "He then assisted in arranging the funeral solemnities as suited the rank"
+   }
+  ]
+ }
+}

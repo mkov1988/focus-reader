@@ -1,0 +1,107 @@
+{
+ "id": "21811",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook mentioned the edition, the last part title was cut off, and three parts had no note.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "old": "Byron's tales, Hebrew Melodies and minor verse from the years his fame rose, collected in one edition.",
+   "new": "Byron's Eastern verse tales, Hebrew Melodies and shorter poems from the years his fame rose, with notes on how they were written."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on the manuscript additions and variant readings for The Bride of Abydos.",
+   "anchor": "Canto I. The \"additions\" in the bound volume consist of--"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "The lines Byron added to stanza xx of Canto II of The Bride of Abydos, with variants and notes.",
+   "anchor": "CANTO II. STANZA XX. After the completion of the fair"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-bracket",
+   "index": 3,
+   "part_field": "label",
+   "old": "Canto X — [Stanzas 1-27",
+   "new": "Canto X — Stanzas 1-27",
+   "anchor": "Canto X. [stanzas 1-27]. [hu] {244} _Oh! he could bear"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Variant readings and explanatory notes on the tales, including Greek coastal places and sea details.",
+   "anchor": "Canto X. [stanzas 1-27]. [hu] {244} _Oh! he could bear"
+  }
+ ],
+ "page": {
+  "hook": "Byron's tales, Hebrew Melodies and minor verse from the years his fame rose, collected in one edition.",
+  "era": "Regency England and Europe, 1809-1816",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Ornate verse tales and short lyrics, with dense editorial notes between them; the tales move steadily, with sudden violence, and the notes slow the reading.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "love",
+   "exile",
+   "guilt",
+   "war"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Third Volume",
+    "recap": "",
+    "note": "The editor's preface to the volume, covering how the poems were received, forgeries, and his acknowledgments.",
+    "anchor": "PREFACE TO THE THIRD VOLUME. The present volume contains the"
+   },
+   {
+    "i": 1,
+    "label": "Canto I",
+    "recap": "",
+    "note": "",
+    "anchor": "Canto I. The \"additions\" in the bound volume consist of--"
+   },
+   {
+    "i": 2,
+    "label": "Canto II — Stanza Xx",
+    "recap": "",
+    "note": "",
+    "anchor": "CANTO II. STANZA XX. After the completion of the fair"
+   },
+   {
+    "i": 3,
+    "label": "Canto X — [Stanzas 1-27",
+    "recap": "",
+    "note": "",
+    "anchor": "Canto X. [stanzas 1-27]. [hu] {244} _Oh! he could bear"
+   }
+  ]
+ }
+}

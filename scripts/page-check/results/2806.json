@@ -1,0 +1,143 @@
+{
+ "id": "2806",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Wrong word count for the message in part 6, and a part 11 recap that hinted at the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the message is seven words, not six",
+   "index": 6,
+   "part_field": "recap",
+   "old": "In a cheap carriage a stranger asks a fellow traveller to pass six words to a red-bearded man at a junction.",
+   "new": "In a cheap carriage a stranger asks a fellow traveller to pass a short message to a red-bearded man at a junction.",
+   "anchor": "The beginning of everything was in a railway-train upon the road to Mhow"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at how the story ends",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Charlie arrives glowing with news of a girl, and the older man's quiet plans rearrange themselves.",
+   "new": "Charlie arrives glowing with news of a girl, and the older man tries to steer him back to the galley-story.",
+   "anchor": "Charlie spoke on, and on, and on; while I, separated from him by"
+  }
+ ],
+ "page": {
+  "hook": "Five tales from the hot end of empire: a haunting no doctor can explain, a pit with no way out, and two men who decide to be kings.",
+  "era": "1880s British India",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "Dense late-Victorian prose with long digressive framing before each tale gets going; the middle stories run fast once they start, the openings do not.",
+  "pace": 3,
+  "cast": [
+   "Pansay: an English official in Simla, writing feverishly to prove he is not deluded",
+   "Dr. Heatherlegh: a brisk Simla doctor whose prescription for everything is lie low, go slow, keep cool",
+   "Morrowbie Jukes: a matter-of-fact civil engineer who rides out one fevered night and cannot ride back",
+   "Peachey Carnehan: a loafer with eyebrows that meet, and ambitions considerably larger than India",
+   "Daniel Dravot: his red-bearded partner, a natural commander who has slept on the notion half a year",
+   "Charlie Mears: a twenty-year-old London bank clerk who suffers from aspirations"
+  ],
+  "themes": [
+   "haunting",
+   "guilt",
+   "empire",
+   "ambition"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "How the papers came to me",
+    "recap": "A narrator explains how everyone in India knows everyone, and how a dying man's manuscript reached his hands.",
+    "note": "",
+    "anchor": "One of the few advantages that India has over England is a great"
+   },
+   {
+    "i": 1,
+    "label": "A shipboard attachment",
+    "recap": "The writer sets down without excuses how an affair began on a voyage out and how quickly it soured.",
+    "note": "",
+    "anchor": "Three years ago it was my fortune--my great misfortune--to sail"
+   },
+   {
+    "i": 2,
+    "label": "Simla in April",
+    "recap": "A season of complete happiness in the hills, an engagement, and an ordinary errand to a jeweller's shop.",
+    "note": "",
+    "anchor": "A week later Mrs. Wessington died, and the inexpressible burden of her"
+   },
+   {
+    "i": 3,
+    "label": "A night in a rest-house",
+    "recap": "After years of sleeping in roadside bungalows, the narrator arrives at the one where he heard something.",
+    "note": "",
+    "anchor": "In these dâk-bungalows, ghosts are most likely to be found, and when"
+   },
+   {
+    "i": 4,
+    "label": "A feverish midnight gallop",
+    "recap": "Sick with fever and maddened by barking dogs, an engineer takes horse and hog-spear out into the moonlight.",
+    "note": "",
+    "anchor": "On the 23d December, 1884, I felt a little feverish. There was a full"
+   },
+   {
+    "i": 5,
+    "label": "The crater described",
+    "recap": "He carefully measures the sand crater he has fallen into and counts the holes bored around its base.",
+    "note": "",
+    "anchor": "Imagine then, as I have said before, a horseshoe-shaped crater of sand"
+   },
+   {
+    "i": 6,
+    "label": "A message to carry",
+    "recap": "In a cheap carriage a stranger asks a fellow traveller to pass six words to a red-bearded man at a junction.",
+    "note": "",
+    "anchor": "The beginning of everything was in a railway-train upon the road to Mhow"
+   },
+   {
+    "i": 7,
+    "label": "Farewell at the caravanserai",
+    "recap": "Among camels and traders he goes down to see whether two acquaintances really mean to keep their word.",
+    "note": "",
+    "anchor": "The Kumharsen Serai is the great foursquare sink of humanity where the"
+   },
+   {
+    "i": 8,
+    "label": "Someone comes back",
+    "recap": "Two summers later, on another stifling night issue, a wrecked man crawls into the office begging for a drink.",
+    "note": "",
+    "anchor": "I passed over to the press-room, and went through just such a scene as"
+   },
+   {
+    "i": 9,
+    "label": "A bank clerk with ambitions",
+    "recap": "A young London clerk with literary hopes attaches himself to an older writer and reads him his poems.",
+    "note": "",
+    "anchor": "His name was Charlie Mears; he was the only son of his mother who was a"
+   },
+   {
+    "i": 10,
+    "label": "Details of a ship",
+    "recap": "Charlie describes with impossible confidence the food, the oars and the scratchings aboard a galley.",
+    "note": "",
+    "anchor": "He shook me by the shoulder to make me understand the passion that was"
+   },
+   {
+    "i": 11,
+    "label": "A photograph on the paper",
+    "recap": "Charlie arrives glowing with news of a girl, and the older man's quiet plans rearrange themselves.",
+    "note": "",
+    "anchor": "Charlie spoke on, and on, and on; while I, separated from him by"
+   }
+  ]
+ }
+}

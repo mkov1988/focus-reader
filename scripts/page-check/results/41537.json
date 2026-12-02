@@ -1,0 +1,139 @@
+{
+ "id": "41537",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing described the edition's footnotes, and one part title gave away how the poets descend; the rest is fine.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "describes this edition's footnotes, not the book",
+   "old": "Slow and dense. Rhymed tercets packed with allusion, and every page carries long explanatory footnotes you can read or skip.",
+   "new": "Slow and dense: rhymed tercets packed with allusion, long conversations with the damned, and vivid set-piece descriptions of each new torment."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that they ride the monster down",
+   "index": 7,
+   "part_field": "label",
+   "old": "Down on a monster",
+   "new": "A beast from the abyss",
+   "anchor": "Moving approached us with his head and chest,"
+  }
+ ],
+ "page": {
+  "hook": "A poet lost at midlife is led down through the circles of the underworld by the ghost of an older poet.",
+  "era": "Fourteenth-century Italy and the afterlife",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Slow and dense. Rhymed tercets packed with allusion, and every page carries long explanatory footnotes you can read or skip.",
+  "pace": 1,
+  "cast": [
+   "Dante: the poet who wakes at midlife lost in a dark wood and terrified of the way back.",
+   "Virgil: the shade of the Roman poet, sent to guide him and steady his nerve.",
+   "Minos: the snarling judge at the entrance who coils his tail to assign each arrival a circle.",
+   "Cerberus: a three-throated monster howling over souls in a cold and stinking rain.",
+   "Francesca: a shade swept along in the wind who tells how a book undid her."
+  ],
+  "themes": [
+   "justice",
+   "sin",
+   "pilgrimage",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The dark wood",
+    "recap": "At the midpoint of his life the poet finds himself lost in a wild wood, driven back by beasts until a shade offers to lead him another way.",
+    "note": "",
+    "anchor": "Ah me! how hard to make it understood"
+   },
+   {
+    "i": 1,
+    "label": "Through the gate",
+    "recap": "They pass an inscribed gateway into a starless air full of cries, where the guide explains who is held there.",
+    "note": "",
+    "anchor": "Through me to the city dolorous lies the way,"
+   },
+   {
+    "i": 2,
+    "label": "The first circle",
+    "recap": "Waking on the brink of the abyss, the poet is led down into a cloudy, sunless region and shown its inhabitants.",
+    "note": "",
+    "anchor": "Then rising up I cast a steady look,"
+   },
+   {
+    "i": 3,
+    "label": "The storm of lovers",
+    "recap": "In a lightless place a ceaseless wind drives shades before it, and two of them stop to tell how their love began.",
+    "note": "",
+    "anchor": "From the First Circle thus I downward went"
+   },
+   {
+    "i": 4,
+    "label": "The freezing rain",
+    "recap": "The travellers come to a circle of cold hail and stench guarded by a three-throated monster.",
+    "note": "",
+    "anchor": "New torments and a crowd of sufferers new"
+   },
+   {
+    "i": 5,
+    "label": "Among the tombs",
+    "recap": "Walking a narrow path between the ramparts and the torments, the poet asks about the open sepulchres and who lies in them.",
+    "note": "",
+    "anchor": "And now advance we by a narrow track"
+   },
+   {
+    "i": 6,
+    "label": "The twisted wood",
+    "recap": "They enter a pathless forest of gnarled and thorny trees where shrieking harpies nest.",
+    "note": "",
+    "anchor": "Not green the foliage, but of dusky hue;"
+   },
+   {
+    "i": 7,
+    "label": "Down on a monster",
+    "recap": "A creature with a benign human face and a serpent's body is summoned to the ledge.",
+    "note": "",
+    "anchor": "Moving approached us with his head and chest,"
+   },
+   {
+    "i": 8,
+    "label": "The boiling pitch",
+    "recap": "A pit of tar, compared to the shipyards of Venice, is discovered full of wonder and darkness.",
+    "note": "",
+    "anchor": "To caulk the ships with for repairs that call;"
+   },
+   {
+    "i": 9,
+    "label": "A word to Florence",
+    "recap": "The poet turns aside to rebuke his native city before climbing on with his guide.",
+    "note": "",
+    "anchor": "Thy wings thou beatest over land and sea,"
+   },
+   {
+    "i": 10,
+    "label": "Toward the last pit",
+    "recap": "They cross an encircling rampart in a strange half-light and hear a trumpet blast ahead.",
+    "note": "",
+    "anchor": "Here was it less than night and less than day,"
+   },
+   {
+    "i": 11,
+    "label": "The frozen centre",
+    "recap": "At the bottom of everything the shades lie sealed in ice like straws in glass, and something vast looms through the murk.",
+    "note": "",
+    "anchor": "Or when our hemisphere grows dark with night,"
+   }
+  ]
+ }
+}

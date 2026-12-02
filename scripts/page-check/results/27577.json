@@ -1,0 +1,166 @@
+{
+ "id": "27577",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a cut-off and wrong poem title in part 2, and the letter ranges of the two index parts.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off, and the poem that starts here is the Luddite song",
+   "index": 2,
+   "part_field": "label",
+   "old": "Ode to the Framers of the",
+   "new": "Song for the Luddites",
+   "anchor": "AS the Liberty lads o'er the sea Bought their freedom, and cheaply, with blood,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part runs to the end of F; the next part starts at G",
+   "index": 9,
+   "part_field": "label",
+   "old": "General Index, A to D",
+   "new": "General Index, A to F",
+   "anchor": "Ava, cava, or kava, a Tongan intoxicating drink, v. 600"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part runs through F, not D",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Index entries for names and works from A through D, each with volume and page references.",
+   "new": "Index entries for names and works from A through F, each with volume and page references.",
+   "anchor": "Ava, cava, or kava, a Tongan intoxicating drink, v. 600"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins at G",
+   "index": 10,
+   "part_field": "label",
+   "old": "General Index, F to Z",
+   "new": "General Index, G to Z",
+   "anchor": "Gabor, Bethlen, king of Hungary, iv. 331; _v. 349, 352_"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins at G",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Index entries from F onward, including long entries on Thomas Moore and Robert Southey, with volume and page references.",
+   "new": "Index entries from G onward, including long entries on Thomas Moore and Robert Southey, with volume and page references.",
+   "anchor": "Gabor, Bethlen, king of Hungary, iv. 331; _v. 349, 352_"
+  }
+ ],
+ "page": {
+  "hook": "Byron's epigrams, jeux d'esprit and the unfinished Devil's Drive, printed in full for the first time.",
+  "era": "Byron's Europe, early nineteenth century",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "philosophical"
+  ],
+  "pacing": "Short witty verses with long footnotes give way to a long, dry bibliography and index; it is a slow reference read, best dipped into.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "satire",
+   "bibliography",
+   "epigram",
+   "politics",
+   "fame"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface: Byron Abroad",
+    "recap": "The editor's preface asks why Byron has been read more widely abroad than at home, sets out the bibliography's aims, and thanks helpers.",
+    "note": "",
+    "anchor": "It is said, and with truth, that Byron's revolutionary politics"
+   },
+   {
+    "i": 1,
+    "label": "The Devil's Drive",
+    "recap": "An unfinished satirical poem in which Satan leaves Hell for a night ride to see how his favourites fare on earth.",
+    "note": "",
+    "anchor": "THE Devil returned to Hell by two, And he stayed at home till five;"
+   },
+   {
+    "i": 2,
+    "label": "Ode to the Framers of the",
+    "recap": "A song addressed to workers who break frames, urging them to fight tyrants and to die or live free.",
+    "note": "",
+    "anchor": "AS the Liberty lads o'er the sea Bought their freedom, and cheaply, with blood,"
+   },
+   {
+    "i": 3,
+    "label": "Late Poems, 1817-1824",
+    "recap": "Short late poems including epigrams on Castlereagh and Keats, and the lines written on Byron's thirty-sixth birthday.",
+    "note": "",
+    "anchor": "My days are in the yellow leaf; The flowers and fruits of Love"
+   },
+   {
+    "i": 4,
+    "label": "Collected Editions",
+    "recap": "Bibliographic entries describing the bindings, collation and contents of the early collected editions of Byron's works.",
+    "note": "",
+    "anchor": "The first edition was bound in brown cloth. Lord Byron's Coat of Arms,"
+   },
+   {
+    "i": 5,
+    "label": "Childe Harold Editions",
+    "recap": "Entries on the many editions of Childe Harold, with notes on their size, plates and contents.",
+    "note": "",
+    "anchor": "This edition is bound in green cloth, stamped with coat-of-arms, uniform"
+   },
+   {
+    "i": 6,
+    "label": "English Bards, Fifth Edition",
+    "recap": "Entries on the suppressed Fifth Edition of English Bards and Scotch Reviewers, including a copy with manuscript notes.",
+    "note": "",
+    "anchor": "Mr. Murray's copy of the Fifth Edition contains, on the fly-leaves at"
+   },
+   {
+    "i": 7,
+    "label": "Translations and Editions",
+    "recap": "Entries on translated and parallel-text editions, such as the Pisa Lament of Tasso and the Italian text of Morgante.",
+    "note": "",
+    "anchor": "The Italian translation is printed on opposite pages to the English Text."
+   },
+   {
+    "i": 8,
+    "label": "Annotated English Bards Copies",
+    "recap": "A comparison of two annotated copies of English Bards, listing the hand-written corrections in each.",
+    "note": "",
+    "anchor": "The Murray copy gives nine MS. emendations, of which six are identical with those"
+   },
+   {
+    "i": 9,
+    "label": "General Index, A to D",
+    "recap": "Index entries for names and works from A through D, each with volume and page references.",
+    "note": "",
+    "anchor": "Ava, cava, or kava, a Tongan intoxicating drink, v. 600"
+   },
+   {
+    "i": 10,
+    "label": "General Index, F to Z",
+    "recap": "Index entries from F onward, including long entries on Thomas Moore and Robert Southey, with volume and page references.",
+    "note": "",
+    "anchor": "Gabor, Bethlen, king of Hungary, iv. 331; _v. 349, 352_"
+   },
+   {
+    "i": 11,
+    "label": "Index of First Lines",
+    "recap": "An alphabetical index of poem openings, pairing each first line with its title, volume and page.",
+    "note": "",
+    "anchor": "A noble Lady of the Italian shore (_Poems 1816-1823_), iv."
+   }
+  ]
+ }
+}

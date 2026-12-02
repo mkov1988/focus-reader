@@ -1,0 +1,807 @@
+{
+ "id": "21006",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed parts only: edition page numbers and footnote fragments used as titles, missing notes on continuation parts, and one chapter note that did not match its text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — (P. Vii)",
+   "new": "Preface",
+   "anchor": "PREFACE (p. vii) It is a matter of common observation"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter II — (P. 034)",
+   "new": "Chapter II",
+   "anchor": "CHAPTER II (p. 034) THE CONSTITUTION SINCE THE SEVENTEENTH CENTURY"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter starts after the 1600s, not with the Stuart clash",
+   "index": 2,
+   "part_field": "note",
+   "old": "Covers the Stuart clash with Parliament, the cabinet and parties, the Scottish and Irish unions, and the constitution's nature.",
+   "new": "The constitution since the late 1600s: crown and parliament, cabinet and parties, the Scottish and Irish unions, and the constitution's nature.",
+   "anchor": "CHAPTER II (p. 034) THE CONSTITUTION SINCE THE SEVENTEENTH CENTURY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter III — (P. 048)",
+   "new": "Chapter III",
+   "anchor": "CHAPTER III (p. 048) THE CROWN AND THE MINISTRY I."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "footnote fragment, not a real title",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chap 3",
+   "new": "Chapter III, continued: The Executive Departments",
+   "anchor": "Chap. 3.] V. THE EXECUTIVE DEPARTMENTS In respect to both"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "The British executive departments and how they are organized and controlled.",
+   "anchor": "Chap. 3.] V. THE EXECUTIVE DEPARTMENTS In respect to both"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter IV — (P. 076)",
+   "new": "Chapter IV",
+   "anchor": "CHAPTER IV (p. 076) PARLIAMENT: THE HOUSE OF COMMONS *79."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter V — (P. 097)",
+   "new": "Chapter V",
+   "anchor": "CHAPTER V (p. 097) PARLIAMENT: THE HOUSE OF LORDS I."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter VI — (P. 117)",
+   "new": "Chapter VI",
+   "anchor": "CHAPTER VI (p. 117) PARLIAMENT: ORGANIZATION, FUNCTIONS, PROCEDURE I. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter VII — (P. 143)",
+   "new": "Chapter VII",
+   "anchor": "CHAPTER VII (p. 143) POLITICAL PARTIES I. PARLIAMENTARISM AND THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter VIII — (P. 167)",
+   "new": "Chapter VIII",
+   "anchor": "CHAPTER VIII (p. 167) JUSTICE AND LOCAL GOVERNMENT I. ENGLISH"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bibliography fragment",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chap 3 — (Full Bibliography, Pp. 395-402). There Are",
+   "new": "Chapter VIII: Further Reading",
+   "anchor": "Chap. 3 (full bibliography, pp. 395-402). There are good sketches"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Suggested reading on British local government.",
+   "anchor": "Chap. 3 (full bibliography, pp. 395-402). There are good sketches"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter X — (P. 210)",
+   "new": "Chapter X",
+   "anchor": "CHAPTER X (p. 210) THE IMPERIAL GOVERNMENT: EMPEROR, CHANCELLOR, AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter XI — (P. 223)",
+   "new": "Chapter XI",
+   "anchor": "CHAPTER XI (p. 223) THE IMPERIAL GOVERNMENT: REICHSTAG, PARTIES, JUDICIARY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter XII — (P. 245)",
+   "new": "Chapter XII",
+   "anchor": "CHAPTER XII (p. 245) THE CONSTITUTION OF PRUSSIA-THE CROWN AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter XIII — (P. 257)",
+   "new": "Chapter XIII",
+   "anchor": "CHAPTER XIII (p. 257) THE PRUSSIAN LANDTAG--LOCAL GOVERNMENT I. COMPOSITION"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 17,
+   "part_field": "label",
+   "old": "Chapter XIV — (P. 274)",
+   "new": "Chapter XIV",
+   "anchor": "CHAPTER XIV (p. 274) THE MINOR GERMAN STATES--ALSACE-LORRAINE *293. Essential"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter XVI — (P. 308)",
+   "new": "Chapter XVI",
+   "anchor": "CHAPTER XVI (p. 308) THE PRESIDENT, THE MINISTRY, AND PARLIAMENT"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 20,
+   "part_field": "label",
+   "old": "Chapter XVII — (P. 325)",
+   "new": "Chapter XVII",
+   "anchor": "CHAPTER XVII (p. 325) PARLIAMENTARY PROCEDURE--POLITICAL PARTIES I. ORGANIZATION AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chapter XVIII — (P. 335)",
+   "new": "Chapter XVIII",
+   "anchor": "CHAPTER XVIII (p. 335) JUSTICE AND LOCAL GOVERNMENT I. FRENCH"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "footnote fragment; this is part of Chapter XIX",
+   "index": 23,
+   "part_field": "label",
+   "old": "Chap 27",
+   "new": "Chapter XIX, continued",
+   "anchor": "Chap. 27.] The gain arising from the annexation of Lombardy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "Piedmont's gains from the Austrian war and the drive toward Italian unity.",
+   "anchor": "Chap. 27.] The gain arising from the annexation of Lombardy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 24,
+   "part_field": "label",
+   "old": "Chapter XX — (P. 368)",
+   "new": "Chapter XX",
+   "anchor": "CHAPTER XX (p. 368) THE ITALIAN GOVERNMENTAL SYSTEM I. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 25,
+   "part_field": "label",
+   "old": "Chapter XXI — (P. 387)",
+   "new": "Chapter XXI",
+   "anchor": "CHAPTER XXI (p. 387) STATE AND CHURCH--POLITICAL PARTIES I. QUIRINAL"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote fragment",
+   "index": 27,
+   "part_field": "label",
+   "old": "Chap 1 — There Is, However, Every Reason To Believe",
+   "new": "Chapter XXII, continued: The Landesgemeinde",
+   "anchor": "Chap. 1. There is, however, every reason to believe that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "The cantons' open-air citizen assemblies and cantonal government.",
+   "anchor": "Chap. 1. There is, however, every reason to believe that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 28,
+   "part_field": "label",
+   "old": "Chapter XXIII — (P. 423)",
+   "new": "Chapter XXIII",
+   "anchor": "CHAPTER XXIII (p. 423) THE FEDERAL GOVERNMENT I. THE EXECUTIVE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote fragment",
+   "index": 29,
+   "part_field": "label",
+   "old": "Chap 4 — An Excellent Account Is That In Dupriez,",
+   "new": "Chapter XXIII, continued: The Federal Assembly",
+   "anchor": "Chap. 4. An excellent account is that in Dupriez, Les"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "The Swiss Federal Assembly and how it makes law.",
+   "anchor": "Chap. 4. An excellent account is that in Dupriez, Les"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "footnote fragment; this is part of Chapter XXIII",
+   "index": 30,
+   "part_field": "label",
+   "old": "Chap 7",
+   "new": "Chapter XXIII, continued: The Judiciary",
+   "anchor": "Chap. 7.] V. THE JUDICIARY *482. The Federal Court: Civil"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "The Swiss Federal Court and its jurisdiction.",
+   "anchor": "Chap. 7.] V. THE JUDICIARY *482. The Federal Court: Civil"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 32,
+   "part_field": "label",
+   "old": "Chapter XXV — (P. 460)",
+   "new": "Chapter XXV",
+   "anchor": "CHAPTER XXV (p. 460) THE GOVERNMENT AND PARTIES OF AUSTRIA"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 33,
+   "part_field": "label",
+   "old": "Chapter XXVI — (P. 489)",
+   "new": "Chapter XXVI",
+   "anchor": "CHAPTER XXVI (p. 489) THE GOVERNMENT AND PARTIES OF HUNGARY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 34,
+   "part_field": "label",
+   "old": "Chapter XXVII — (P. 509)",
+   "new": "Chapter XXVII",
+   "anchor": "CHAPTER XXVII (p. 509) AUSTRIA-HUNGARY: THE JOINT GOVERNMENT *561. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 36,
+   "part_field": "label",
+   "old": "Chapter XXIX — (P. 534)",
+   "new": "Chapter XXIX",
+   "anchor": "CHAPTER XXIX (p. 534) THE GOVERNMENT OF BELGIUM I. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 38,
+   "part_field": "label",
+   "old": "Chapter XXXI — (P. 570)",
+   "new": "Chapter XXXI",
+   "anchor": "CHAPTER XXXI (p. 570) THE SWEDISH-NORWEGIAN UNION AND THE GOVERNMENT"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "footnote fragment; this is part of Chapter XXXI",
+   "index": 39,
+   "part_field": "label",
+   "old": "Chap 15",
+   "new": "Chapter XXXI, continued",
+   "anchor": "Chap. 15.] *629. Weakness of the Monarchy in the Eighteenth"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 39,
+   "part_field": "note",
+   "old": "",
+   "new": "Sweden's weakened monarchy after Charles XII, the union with Norway, and Norway's government.",
+   "anchor": "Chap. 15.] *629. Weakness of the Monarchy in the Eighteenth"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 40,
+   "part_field": "label",
+   "old": "Chapter XXXII — (P. 589)",
+   "new": "Chapter XXXII",
+   "anchor": "CHAPTER XXXII (p. 589) THE GOVERNMENT OF SWEDEN I. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bibliography fragment",
+   "index": 42,
+   "part_field": "label",
+   "old": "Chap 11 — (Bibliography, Pp. 851-853); Lavisse Et",
+   "new": "Chapter XXXIII, continued",
+   "anchor": "Chap. 11 (bibliography, pp. 851-853); Lavisse et Rambaud, Histoire Generale,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 42,
+   "part_field": "note",
+   "old": "",
+   "new": "Spain's constitutions, crown, Cortes, parties and government after the Napoleonic period.",
+   "anchor": "Chap. 11 (bibliography, pp. 851-853); Lavisse et Rambaud, Histoire Generale,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "page reference from the edition",
+   "index": 43,
+   "part_field": "label",
+   "old": "Chapter XXXIV — (P. 629)",
+   "new": "Chapter XXXIV",
+   "anchor": "CHAPTER XXXIV (p. 629) THE GOVERNMENT OF PORTUGAL I. A"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote fragment",
+   "index": 44,
+   "part_field": "label",
+   "old": "Chap 18 — A General Treatise Covering The Period Is",
+   "new": "Chapter XXXIV, continued",
+   "anchor": "Chap. 18. A general treatise covering the period is W."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 44,
+   "part_field": "note",
+   "old": "",
+   "new": "Portugal from Queen Maria's turbulent reign onward: factions, constitutions and government.",
+   "anchor": "Chap. 18. A general treatise covering the period is W."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "footnote fragment; this is part of Chapter VIII",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chap 5",
+   "new": "Chapter VIII, continued: Local and Central Government",
+   "anchor": "Chap. 5.] VI. LOCAL AND CENTRAL GOVERNMENT The system of"
+  }
+ ],
+ "page": {
+  "hook": "A college textbook describing how the governments of western and central Europe work, from Britain's constitutional roots onward.",
+  "era": "Western and central Europe, 1913",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, plain and formal, with long factual passages, dates and footnotes, moving country by country through constitutions, parliaments, parties and courts.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "government",
+   "constitutions",
+   "parliaments",
+   "parties",
+   "suffrage"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — (P. Vii)",
+    "recap": "",
+    "note": "The author states his aims: a comparative textbook covering history, parties, and local government.",
+    "anchor": "PREFACE (p. vii) It is a matter of common observation"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers Anglo-Saxon institutions, Norman centralization, Magna Carta, and the rise of Parliament.",
+    "anchor": "CHAPTER I THE FOUNDATIONS OF THE CONSTITUTION I. THE IMPORTANCE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — (P. 034)",
+    "recap": "",
+    "note": "Covers the Stuart clash with Parliament, the cabinet and parties, the Scottish and Irish unions, and the constitution's nature.",
+    "anchor": "CHAPTER II (p. 034) THE CONSTITUTION SINCE THE SEVENTEENTH CENTURY"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III — (P. 048)",
+    "recap": "",
+    "note": "Covers the crown's legal status and powers, the Privy Council, and the cabinet's makeup and conduct.",
+    "anchor": "CHAPTER III (p. 048) THE CROWN AND THE MINISTRY I."
+   },
+   {
+    "i": 4,
+    "label": "Chap 3",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 3.] V. THE EXECUTIVE DEPARTMENTS In respect to both"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV — (P. 076)",
+    "recap": "",
+    "note": "Begins the House of Commons, its growth, and its narrow electorate before the 1832 reform.",
+    "anchor": "CHAPTER IV (p. 076) PARLIAMENT: THE HOUSE OF COMMONS *79."
+   },
+   {
+    "i": 6,
+    "label": "Chapter V — (P. 097)",
+    "recap": "",
+    "note": "The House of Lords: its membership, its reform attempts, and the Parliament Act of 1911.",
+    "anchor": "CHAPTER V (p. 097) PARLIAMENT: THE HOUSE OF LORDS I."
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI — (P. 117)",
+    "recap": "",
+    "note": "How Parliament assembles, the Speaker and committees, privileges, and how bills and money bills pass.",
+    "anchor": "CHAPTER VI (p. 117) PARLIAMENT: ORGANIZATION, FUNCTIONS, PROCEDURE I. THE"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII — (P. 143)",
+    "recap": "",
+    "note": "The party system, from Whigs and Tories through Liberal and Conservative eras to 1912.",
+    "anchor": "CHAPTER VII (p. 143) POLITICAL PARTIES I. PARLIAMENTARISM AND THE"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII — (P. 167)",
+    "recap": "",
+    "note": "English law, the courts, and the rule of law in Britain, with their history.",
+    "anchor": "CHAPTER VIII (p. 167) JUSTICE AND LOCAL GOVERNMENT I. ENGLISH"
+   },
+   {
+    "i": 10,
+    "label": "Chap 5",
+    "recap": "",
+    "note": "Local government from 1832 to 1912: counties, parishes, boroughs, and London.",
+    "anchor": "Chap. 5.] VI. LOCAL AND CENTRAL GOVERNMENT The system of"
+   },
+   {
+    "i": 11,
+    "label": "Chap 3 — (Full Bibliography, Pp. 395-402). There Are",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 3 (full bibliography, pp. 395-402). There are good sketches"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Germany's path to unification, the 1871 Empire, and its federal constitution.",
+    "anchor": "CHAPTER IX THE EMPIRE AND ITS CONSTITUTION I. POLITICAL DEVELOPMENT"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X — (P. 210)",
+    "recap": "",
+    "note": "The Emperor, the Imperial Chancellor, and the Bundesrath and their powers.",
+    "anchor": "CHAPTER X (p. 210) THE IMPERIAL GOVERNMENT: EMPEROR, CHANCELLOR, AND"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI — (P. 223)",
+    "recap": "",
+    "note": "The Reichstag, its elections, the German parties, and the 1912 election.",
+    "anchor": "CHAPTER XI (p. 223) THE IMPERIAL GOVERNMENT: REICHSTAG, PARTIES, JUDICIARY"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII — (P. 245)",
+    "recap": "",
+    "note": "The German states, Prussia's 1850 constitution, the Prussian crown, and the Prussian ministry.",
+    "anchor": "CHAPTER XII (p. 245) THE CONSTITUTION OF PRUSSIA-THE CROWN AND"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII — (P. 257)",
+    "recap": "",
+    "note": "The Prussian Landtag, its electoral system, the reform movement, and Prussian local government.",
+    "anchor": "CHAPTER XIII (p. 257) THE PRUSSIAN LANDTAG--LOCAL GOVERNMENT I. COMPOSITION"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV — (P. 274)",
+    "recap": "",
+    "note": "The Bavarian, Saxon, Wuerttemberg and Baden governments, the lesser states, city republics, and Alsace-Lorraine.",
+    "anchor": "CHAPTER XIV (p. 274) THE MINOR GERMAN STATES--ALSACE-LORRAINE *293. Essential"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "French constitutions from 1789 through the founding of the Third Republic and its 1875 laws.",
+    "anchor": "CHAPTER XV CONSTITUTIONS SINCE 1789 I. A CENTURY OF POLITICAL"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI — (P. 308)",
+    "recap": "",
+    "note": "The French president, the ministry, the two chambers, and the struggle over electoral reform.",
+    "anchor": "CHAPTER XVI (p. 308) THE PRESIDENT, THE MINISTRY, AND PARLIAMENT"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII — (P. 325)",
+    "recap": "",
+    "note": "Sessions, officers, bureaus, and committees of the French Chamber of Deputies.",
+    "anchor": "CHAPTER XVII (p. 325) PARLIAMENTARY PROCEDURE--POLITICAL PARTIES I. ORGANIZATION AND"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII — (P. 335)",
+    "recap": "",
+    "note": "French courts, the Code Napoleon, and local government from 1789 to the Third Republic.",
+    "anchor": "CHAPTER XVIII (p. 335) JUSTICE AND LOCAL GOVERNMENT I. FRENCH"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Italy from the Napoleonic republics through the 1848 Statuto to unification and Rome in 1870.",
+    "anchor": "CHAPTER XIX CONSTITUTIONAL DEVELOPMENT IN THE NINETEENTH CENTURY I. THE"
+   },
+   {
+    "i": 23,
+    "label": "Chap 27",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 27.] The gain arising from the annexation of Lombardy"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XX — (P. 368)",
+    "recap": "",
+    "note": "The Italian crown and ministry, the Senate, the Chamber, the judiciary and local government.",
+    "anchor": "CHAPTER XX (p. 368) THE ITALIAN GOVERNMENTAL SYSTEM I. THE"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXI — (P. 387)",
+    "recap": "",
+    "note": "Church and state after 1870, and Italian party groups and ministries from 1861 to 1912.",
+    "anchor": "CHAPTER XXI (p. 387) STATE AND CHURCH--POLITICAL PARTIES I. QUIRINAL"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "The Swiss Confederation, its history from 1291, and the federal Constitution of 1848 and 1874.",
+    "anchor": "CHAPTER XXII THE CONSTITUTIONAL SYSTEM--THE CANTONS I. THE CONFEDERATION AND"
+   },
+   {
+    "i": 27,
+    "label": "Chap 1 — There Is, However, Every Reason To Believe",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 1. There is, however, every reason to believe that"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXIII — (P. 423)",
+    "recap": "",
+    "note": "The Swiss federal government: executive, federal assembly, referendum, initiative, parties and courts.",
+    "anchor": "CHAPTER XXIII (p. 423) THE FEDERAL GOVERNMENT I. THE EXECUTIVE"
+   },
+   {
+    "i": 29,
+    "label": "Chap 4 — An Excellent Account Is That In Dupriez,",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 4. An excellent account is that in Dupriez, Les"
+   },
+   {
+    "i": 30,
+    "label": "Chap 7",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 7.] V. THE JUDICIARY *482. The Federal Court: Civil"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Austria-Hungary before the 1867 Compromise: early history to 1815, then Metternich and the 1848 revolution.",
+    "anchor": "CHAPTER XXIV AUSTRIA-HUNGARY PRIOR TO THE AUSGLEICH *485. The Dual"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXV — (P. 460)",
+    "recap": "",
+    "note": "Austrian government and parties: constitution, Reichsrath, electoral reform to 1907, judiciary and local government.",
+    "anchor": "CHAPTER XXV (p. 460) THE GOVERNMENT AND PARTIES OF AUSTRIA"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXVI — (P. 489)",
+    "recap": "",
+    "note": "Hungarian government and parties: constitution, ministry, parliament and the disputed franchise bill of 1908.",
+    "anchor": "CHAPTER XXVI (p. 489) THE GOVERNMENT AND PARTIES OF HUNGARY"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXVII — (P. 509)",
+    "recap": "",
+    "note": "Austria-Hungary's joint government, the Ausgleich of 1867, the common ministries and the Delegations.",
+    "anchor": "CHAPTER XXVII (p. 509) AUSTRIA-HUNGARY: THE JOINT GOVERNMENT *561. The"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Holland's constitutional history from the French period, its crown, ministers, States-General, courts and local government.",
+    "anchor": "CHAPTER XXVIII THE GOVERNMENT OF HOLLAND I. A CENTURY OF"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXIX — (P. 534)",
+    "recap": "",
+    "note": "Belgium's constitution, crown and ministry, the two houses, the plural vote, proportional representation, and the courts.",
+    "anchor": "CHAPTER XXIX (p. 534) THE GOVERNMENT OF BELGIUM I. THE"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Denmark's government from the Union of Kalmar, the royal powers, the Rigsdag, the ministerial conflict and local counties.",
+    "anchor": "CHAPTER XXX THE GOVERNMENT OF DENMARK I. DEVELOPMENT PRIOR TO"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXI — (P. 570)",
+    "recap": "",
+    "note": "Sweden and Norway: the union, the 1905 separation, and Norway's crown, council and Storthing.",
+    "anchor": "CHAPTER XXXI (p. 570) THE SWEDISH-NORWEGIAN UNION AND THE GOVERNMENT"
+   },
+   {
+    "i": 39,
+    "label": "Chap 15",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 15.] *629. Weakness of the Monarchy in the Eighteenth"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXII — (P. 589)",
+    "recap": "",
+    "note": "Sweden's constitution, crown and ministry, Riksdag and its electoral fights, party history, courts, and local government.",
+    "anchor": "CHAPTER XXXII (p. 589) THE GOVERNMENT OF SWEDEN I. THE"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Spain from Napoleon's invasion to 1910: constitutions, the crown and ministry, the Cortes, parties, courts, and local government.",
+    "anchor": "CHAPTER XXXIII THE GOVERNMENT OF SPAIN I. THE BEGINNINGS OF"
+   },
+   {
+    "i": 42,
+    "label": "Chap 11 — (Bibliography, Pp. 851-853); Lavisse Et",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 11 (bibliography, pp. 851-853); Lavisse et Rambaud, Histoire Generale,"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XXXIV — (P. 629)",
+    "recap": "",
+    "note": "Portugal from 1820 to 1910: constitutions, party rivalry, Franco's dictatorship, and the monarchy's overthrow.",
+    "anchor": "CHAPTER XXXIV (p. 629) THE GOVERNMENT OF PORTUGAL I. A"
+   },
+   {
+    "i": 44,
+    "label": "Chap 18 — A General Treatise Covering The Period Is",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. 18. A general treatise covering the period is W."
+   }
+  ]
+ }
+}

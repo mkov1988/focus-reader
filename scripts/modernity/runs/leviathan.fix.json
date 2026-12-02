@@ -1,0 +1,67 @@
+{
+ "slug": "leviathan",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Round Quadrangle": [
+   "The opening claim ('error, the most prudent men get there') is real ('ERROR; to which even the most prudent men are subject') but sits just BEFORE the anchor. Move anchor back to 'this is called ERROR; to which even the most prudent men are subject.'"
+  ],
+  "The Privilege Of Absurdity": [
+   "Cicero attribution correct and quote verbatim. Two flags: the closing line (nobody begins from definitions) is the sentence AFTER the endAnchor; and spice:1 is wrong — no damn/hell-tier language anywhere in the beat, it's a spicy take not spicy words."
+  ],
+  "Why Bees Manage And We Don't": [
+   "FIX BEFORE SHIP: Hobbes gives SIX reasons, not five. The beat says 'five reasons' and the span stops at the fifth, silently dropping the sixth ('Lastly, the agreement of these creatures is Naturall; that of men, is by Covenant only') — which is the reason that actually sets up the whole social contract. Change 'five reasons' to 'six' and extend the endAnchor, or say 'a list' and leave the count out. The five reasons it does give are each accurate. Span 359 words, longest in the set."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Round Quadrangle",
+   "action": "fix",
+   "why": "The opening ERROR line sits just before the old anchor, so the anchor now starts at the top of that paragraph.",
+   "beat": {
+    "title": "Round Quadrangle",
+    "group": "Words Are The Whole Game",
+    "modern": "if you are wrong about a fact, fine, that is error, the most prudent men get there. but if you say round square, or immaterial substance, or free will, you have not said something false. you have made a noise. there is no thought under it to be right or wrong about. that is absurdity, and no creature on earth can do it except us.",
+    "anchor": "When a man reckons without the use of words, which may be done",
+    "endAnchor": "but that his words were without meaning; that is to say, Absurd.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Privilege Of Absurdity",
+   "action": "fix",
+   "why": "The closing line about definitions comes after the old endAnchor, so the span now runs to the end of the Geometry sentence. Spice is lowered to 0 because the beat has no damn-or-hell-level words.",
+   "beat": {
+    "title": "The Privilege Of Absurdity",
+    "group": "Words Are The Whole Game",
+    "modern": "humans got one bonus feature no animal has: we can be absurd. we can say things with zero meaning inside them and then defend them for forty years. and the world record holders, by a distance, are the professional philosophers. Cicero said it and he was one of them. cause of death is always the same: not one of them settles what his words mean before he starts reasoning with them.",
+    "quote": "there can be nothing so absurd, but may be found in the books of Philosophers",
+    "anchor": "this priviledge, is allayed by another; and that is, by the priviledge of Absurdity",
+    "endAnchor": "in Geometry; whose Conclusions have thereby been made indisputable.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Why Bees Manage And We Don't",
+   "action": "fix",
+   "why": "Hobbes gives six reasons, not five. The beat now adds the sixth (natural agreement versus covenant) and the span runs to the end of the list.",
+   "beat": {
+    "title": "Why Bees Manage And We Don't",
+    "group": "The Way Out Is A Contract",
+    "modern": "people keep asking why bees and ants run a functioning society with no coercion and we cannot. six reasons. bees do not compete for honour. a bee's private good IS the common good. no bee thinks it could run the hive better than management. no bee can dress good up as evil on a stream. man is most troublesome exactly when he is most at ease, that is when he starts correcting the government. and the big one: their agreement is natural, ours is a contract, and contracts need an enforcer.",
+    "anchor": "It is true, that certain living creatures, as Bees, and Ants, live sociably",
+    "endAnchor": "awe, and to direct their actions to the Common Benefit.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "24780",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 6 was mislabelled as 1844's Chapter XIII when it continues 1845, and the 'pastoral' mood did not fit.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text here is April 1845, a continuation of Chapter XIV, not Chapter XIII",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chap XIII",
+   "new": "Chapter XIV (continued)",
+   "anchor": "chap. xiii.] [Footnote 10: The purchase was suggested by Sir"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text here is 1845 letters, not 1844",
+   "index": 6,
+   "part_field": "note",
+   "old": "A second set of 1844 letters on the Emperor's visit, the French King and Ellenborough.",
+   "new": "More letters of 1845, beginning with the royal couple's delight in their new home at Osborne.",
+   "anchor": "chap. xiii.] [Footnote 10: The purchase was suggested by Sir"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "Pastoral does not fit political and court correspondence",
+   "old": [
+    "contemplative",
+    "pastoral"
+   ],
+   "new": [
+    "contemplative",
+    "grim"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "Queen Victoria's own letters from the 1840s reveal royal politics, family life and her sharp views on ministers and foreign courts.",
+  "era": "Victorian Britain, 1844 to 1853",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Talky and formal, mostly short letters and memoranda of court news and political argument in plain prose, with sharp judgments of ministers.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "monarchy",
+   "politics",
+   "diplomacy",
+   "revolution",
+   "family"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Letters of 1848: the French revolution, the royal exiles' arrival in England, and Chartist unrest.",
+    "anchor": "CHAPTER XVII 1848 Death of Madame Adélaïde--Grief of Queen Louise--The"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Letters of 1851: the ministerial crisis, Palmerston's dismissal, and the Great Exhibition.",
+    "anchor": "CHAPTER XX 1851 Life Peerages--Diplomatic arrangements--Peril of the Ministry--Negotiations with"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Letters of 1852: the change of ministry, the Duke of Wellington's death, and Louis Napoleon's rise.",
+    "anchor": "CHAPTER XXI 1852 Denmark--Possible fusion of parties--Orleans family--Draft of the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Letters of 1853: the Eastern Question, Russian demands on Turkey, and Palmerston's return to office.",
+    "anchor": "CHAPTER XXII 1853 The Emperor's annoyance--Headmastership of Eton--Marriage of Emperor"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Letters of 1844: Emperor Nicholas's visit, Louis Philippe's visit, and Lord Ellenborough's recall from India.",
+    "anchor": "CHAPTER XIII 1844 _Queen Victoria to the King of the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Letters of 1845: the Spanish marriage dispute, the Corn Law crisis, and the Maynooth grant.",
+    "anchor": "CHAPTER XIV 1845 _Queen Victoria to the King of the"
+   },
+   {
+    "i": 6,
+    "label": "Chap XIII",
+    "recap": "",
+    "note": "A second set of 1844 letters on the Emperor's visit, the French King and Ellenborough.",
+    "anchor": "chap. xiii.] [Footnote 10: The purchase was suggested by Sir"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Letters of 1846: Corn Law repeal, Peel's fall from office, and the Spanish marriage dispute.",
+    "anchor": "CHAPTER XV 1846 _Queen Victoria to Sir Robert Peel._ BUCKINGHAM"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Letters of 1847 on Portugal, Spain, Wellington's medal and statue, Irish peerages, Italy and a financial panic.",
+    "anchor": "CHAPTER XVI 1847 _Queen Victoria to Lord John Russell._ WINDSOR"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Letters of 1848 on the French revolution, the royal flight to England, Louise's grief, and the Prussian and Russian rulers.",
+    "anchor": "CHAPTER XVII 1848 _The King of the Belgians to Queen"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Letters of 1849 on Italy, the Pope's letter, the Sikh surrender, and disputes with Palmerston over despatches.",
+    "anchor": "CHAPTER XVIII 1849 _Memorandum on Matters connected with the Form"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Letters of 1850 on the Greek and Don Pacifico dispute, Peel's death, the Duke of Cambridge's death, and Palmerston.",
+    "anchor": "CHAPTER XIX 1850 _Queen Victoria to the King of the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Early 1851: the Government falls, and Stanley and Aberdeen fail to form a ministry.",
+    "anchor": "CHAPTER XX 1851 _Queen Victoria to Lord John Russell._ WINDSOR"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "The Derby ministry takes office in 1852; the Militia Bill and budget follow, and Wellington dies.",
+    "anchor": "CHAPTER XXI 1852 [Pageheading: ENGLAND AND DENMARK] _Queen Victoria to"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Opens 1853 with the new coalition Government and the Eastern Question moving toward war with Russia.",
+    "anchor": "CHAPTER XXII 1853 _Queen Victoria to the King of the"
+   }
+  ]
+ }
+}

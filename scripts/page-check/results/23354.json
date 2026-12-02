@@ -1,0 +1,427 @@
+{
+ "id": "23354",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two contents pages were labelled as chapters, two headings were garbled sentence fragments, and two notes described the file instead of the book.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter II",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Contents",
+   "anchor": "CHAPTER II. METAMORPHY OF FLORAL ORGANS 281 Sepalody of petals,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Adhesion",
+   "index": 0,
+   "part_field": "note",
+   "old": "Adhesion: unlike organs joined, such as leaves and stems fused to other parts, and flowers and fruits grown together.",
+   "new": "Table of contents, listing the chapters on floral metamorphy and the deformities of Part IV.",
+   "anchor": "CHAPTER II. METAMORPHY OF FLORAL ORGANS 281 Sepalody of petals,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the rest of the table of contents",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER II. DEGENERATION 470 Formation of scales, 470--Of hairs, 472--Of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Dialysis",
+   "index": 1,
+   "part_field": "note",
+   "old": "Dialysis: members of one whorl that normally join come apart, including sepals, petals, stamens and carpels.",
+   "new": "End of the table of contents, covering degeneration, general conclusions and the appendix on double flowers.",
+   "anchor": "CHAPTER II. DEGENERATION 470 Formation of scales, 470--Of hairs, 472--Of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled heading made from a sentence fragment",
+   "index": 7,
+   "part_field": "label",
+   "old": "Letter V — Such Divergence Is Of Frequent Occurrence Where Fruits Are",
+   "new": "Syncarpy",
+   "anchor": "letter V. Such divergence is of frequent occurrence where fruits"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled heading made from a sentence fragment",
+   "index": 36,
+   "part_field": "label",
+   "old": "Conclusion — This Is But Another Illustration Of The Fact That Conditions",
+   "new": "Closing Remarks on Suppression",
+   "anchor": "conclusion. This is but another illustration of the fact that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the segment instead of the book",
+   "index": 36,
+   "part_field": "note",
+   "old": "Concluding remarks under a heading about conditions; its opening text is not in this segment.",
+   "new": "Closing remarks on suppression: what is abnormal in one plant is the natural arrangement in another.",
+   "anchor": "conclusion. This is but another illustration of the fact that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the segment instead of the book",
+   "index": 39,
+   "part_field": "note",
+   "old": "Enlargement of organs; this segment ends at the chapter heading, so only the title appears here.",
+   "new": "Enlargement: swollen or thickened organs, as in cultivated carrots and turnips.",
+   "anchor": "CHAPTER I. ENLARGEMENT. A swollen or thickened condition (_renflement_) is"
+  }
+ ],
+ "page": {
+  "hook": "A botanist's illustrated survey of the odd ways plants depart from their usual shape and construction.",
+  "era": "Victorian England, 1869",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "Dense and dry, a catalogue of cases with long plant lists, footnotes and cited authorities, moving slowly from one kind of deviation to the next.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "botany",
+   "malformation",
+   "structure",
+   "variation",
+   "classification"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Adhesion: unlike organs joined, such as leaves and stems fused to other parts, and flowers and fruits grown together.",
+    "anchor": "CHAPTER II. METAMORPHY OF FLORAL ORGANS 281 Sepalody of petals,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Dialysis: members of one whorl that normally join come apart, including sepals, petals, stamens and carpels.",
+    "anchor": "CHAPTER II. DEGENERATION 470 Formation of scales, 470--Of hairs, 472--Of"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduction: why plant malformations matter, their link to morphology, sources used, and the plan of the book.",
+    "anchor": "INTRODUCTION. Till within a comparatively recent period but little study"
+   },
+   {
+    "i": 3,
+    "label": "Book I",
+    "recap": "",
+    "note": "Book I: deviations in the arrangement of organs, covering union, separation, displacement, and related changes.",
+    "anchor": "BOOK I. DEVIATIONS FROM THE ORDINARY ARRANGEMENT OF ORGANS. As"
+   },
+   {
+    "i": 4,
+    "label": "Part I",
+    "recap": "",
+    "note": "Part I: union of organs, split into cohesion of like parts and adhesion of unlike parts.",
+    "anchor": "PART I. UNION OF ORGANS. The union of parts, usually"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Cohesion: parts of one organ or one whorl joined, including fasciated stems, tubular leaves, and fused petals.",
+    "anchor": "CHAPTER I. COHESION. Following Augustin Pyranius De Candolle, botanists have"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Adhesion: unlike organs joined, including leaves fused face to face, petals stuck to stamens, and grafted stems.",
+    "anchor": "CHAPTER II. ADHESION. Adhesion, so called, occurs either from actual"
+   },
+   {
+    "i": 7,
+    "label": "Letter V — Such Divergence Is Of Frequent Occurrence Where Fruits Are",
+    "recap": "",
+    "note": "Syncarpy: fruits fused together, such as paired apples, cherries and cucumbers, and how their stalks diverge.",
+    "anchor": "letter V. Such divergence is of frequent occurrence where fruits"
+   },
+   {
+    "i": 8,
+    "label": "Part II",
+    "recap": "",
+    "note": "Part II: organs split or separated, covering fission of single organs, dialysis of whorls, and solution.",
+    "anchor": "PART II. INDEPENDENCE OR SEPARATION OF ORGANS. Under this head"
+   },
+   {
+    "i": 9,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Fission: one organ divides into two or more growing points, as in forked leaves, fronds and catkins.",
+    "anchor": "CHAPTER I. FISSION. When an organ becomes divided it receives"
+   },
+   {
+    "i": 10,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Dialysis: members of a whorl separate, such as free sepals, petals and carpels, with orange and tulip examples.",
+    "anchor": "CHAPTER II. DIALYSIS. This term is here made use of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Solution: whorls that normally join come apart, most often the calyx from the ovary, as in roses and apples.",
+    "anchor": "CHAPTER III. SOLUTION. The isolation or separation of different whorls"
+   },
+   {
+    "i": 12,
+    "label": "Part III",
+    "recap": "",
+    "note": "Part III: changes in position, covering displaced bulbs, leaves and flower parts, and altered placentation.",
+    "anchor": "PART III. ALTERATIONS OF POSITION. Necessarily connected with changes in"
+   },
+   {
+    "i": 13,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Displacement: organs moved from their usual place, such as bulbs, leaves, sepals, petals and ovules.",
+    "anchor": "CHAPTER I. DISPLACEMENT. Real or apparent displacement of organs from"
+   },
+   {
+    "i": 14,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Prolification: extra leaf or flower buds form in unusual places, on inflorescences, flowers and central axes.",
+    "anchor": "CHAPTER II. PROLIFICATION. Moquin-Tandon and other writers have classed the"
+   },
+   {
+    "i": 15,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Organs forming in unusual places, such as roots, buds, leaves and flowers, and where they appear.",
+    "anchor": "CHAPTER III. HETEROTAXY. Under this category are here included a"
+   },
+   {
+    "i": 16,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Male and female organs in unusual arrangements, including changes between one sex and both.",
+    "anchor": "CHAPTER IV. HETEROGAMY. This term is here intended to apply"
+   },
+   {
+    "i": 17,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Changes in the direction of roots, stems, leaves and flower parts.",
+    "anchor": "CHAPTER V. ALTERATIONS IN THE DIRECTION OF ORGANS. The deviations"
+   },
+   {
+    "i": 18,
+    "label": "Book II",
+    "recap": "",
+    "note": "Opening of the book on deviations in the form of organs, and how they are classed.",
+    "anchor": "BOOK II. DEVIATIONS FROM THE ORDINARY FORM OF ORGANS. In"
+   },
+   {
+    "i": 19,
+    "label": "Part I",
+    "recap": "",
+    "note": "Stasimorphy: juvenile forms kept, and parts whose development is arrested.",
+    "anchor": "PART I. STASIMORPHY.[219] Deviations from the ordinary form of organs"
+   },
+   {
+    "i": 20,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Juvenile leaf forms kept into adult life on conifers and a few other plants.",
+    "anchor": "CHAPTER I. PERSISTENCE OF JUVENILE FORMS. The retention in adult"
+   },
+   {
+    "i": 21,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Irregular flowers that turn regular through arrested growth of their uneven parts.",
+    "anchor": "CHAPTER II. REGULAR PELORIA. [Illustration: FIG. 116.--Regular Peloria, _Delphinium_.] [Illustration:"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Flowers that turn regular by repeating their uneven parts, with plant lists and sources.",
+    "anchor": "CHAPTER I. IRREGULAR PELORIA. The term peloria was originally given"
+   },
+   {
+    "i": 23,
+    "label": "Part III",
+    "recap": "",
+    "note": "Perverted development of organs, beginning with leaves that take the place of petals and sepals.",
+    "anchor": "PART III. METAMORPHY. Much of the objection with which Goethe's"
+   },
+   {
+    "i": 24,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Changes in the parts of the flower, such as petals becoming sepals, stamens becoming petals and pistils becoming stamens.",
+    "anchor": "CHAPTER II. METAMORPHY OF THE FLORAL ORGANS. One of the"
+   },
+   {
+    "i": 25,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Heteromorphy: malformations that fit none of the other groups, such as galls and other absolute deformities.",
+    "anchor": "PART IV. HETEROMORPHY. There are certain malformations that have little"
+   },
+   {
+    "i": 26,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Deformities: tubes, twisted stems and leaves, spiral twisting, and flattened stems and leaf stalks.",
+    "anchor": "CHAPTER I. DEFORMITIES. The special meaning here attached to the"
+   },
+   {
+    "i": 27,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Polymorphy: one plant bearing leaves or flowers of very different shapes, and how growing conditions change leaves.",
+    "anchor": "CHAPTER II. POLYMORPHY. Usually the several organs of the same"
+   },
+   {
+    "i": 28,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Alterations of colour: albinism, green flowers from virescence, and coloured organs that should be green.",
+    "anchor": "CHAPTER III. ALTERATIONS OF COLOUR.[372] Changes in the colour of"
+   },
+   {
+    "i": 29,
+    "label": "Book III",
+    "recap": "",
+    "note": "Book III: deviations from the ordinary number of organs, and the general rules on how those numbers are set.",
+    "anchor": "BOOK III. DEVIATIONS FROM THE ORDINARY NUMBER OF ORGANS. To"
+   },
+   {
+    "i": 30,
+    "label": "Part I",
+    "recap": "",
+    "note": "Increased number of organs, and how extra parts arise by repetition, splitting or change of form.",
+    "anchor": "PART I. INCREASED NUMBER OF ORGANS. An augmentation in the"
+   },
+   {
+    "i": 31,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Extra branches, flower stalks and inflorescences, including tufts of branches and bulbs placed on bulbs.",
+    "anchor": "CHAPTER I. MULTIPLICATION OF AXILE ORGANS, INFLORESCENCE, ETC. By Linne"
+   },
+   {
+    "i": 32,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Extra leaves, leaflets, stipules and bracts, including four-leaved clover and leaves growing from leaves.",
+    "anchor": "CHAPTER II. MULTIPLICATION OF FOLIAR ORGANS. The cases referrible to"
+   },
+   {
+    "i": 33,
+    "label": "Part II",
+    "recap": "",
+    "note": "Diminished number of organs, through suppression of whole whorls and of single parts.",
+    "anchor": "PART II. DIMINISHED NUMBER OF ORGANS. A diminution in the"
+   },
+   {
+    "i": 34,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Missing branches and stems, a double-flowered apple, and a theory on the calyx tube of the rose.",
+    "anchor": "CHAPTER I. SUPPRESSION OF AXILE ORGANS. Absolute suppression of the"
+   },
+   {
+    "i": 35,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Missing leaves, petals, sepals, stamens and carpels, with orchid flowers that lack parts.",
+    "anchor": "CHAPTER II. SUPPRESSION OF FOLIAR ORGANS. This subject may be"
+   },
+   {
+    "i": 36,
+    "label": "Conclusion — This Is But Another Illustration Of The Fact That Conditions",
+    "recap": "",
+    "note": "Concluding remarks under a heading about conditions; its opening text is not in this segment.",
+    "anchor": "conclusion. This is but another illustration of the fact that"
+   },
+   {
+    "i": 37,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Book IV: deviations in the size and firmness of organs, from enlarged and shrunken parts to woody or succulent tissue.",
+    "anchor": "BOOK IV. DEVIATIONS FROM THE ORDINARY SIZE AND CONSISTENCE OF"
+   },
+   {
+    "i": 38,
+    "label": "Part I",
+    "recap": "",
+    "note": "Hypertrophy: excessive growth of organs in size, thickness, length or flattening, and outgrowths.",
+    "anchor": "PART I. HYPERTROPHY. The term hypertrophy may serve as a"
+   },
+   {
+    "i": 39,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Enlargement of organs; this segment ends at the chapter heading, so only the title appears here.",
+    "anchor": "CHAPTER I. ENLARGEMENT. A swollen or thickened condition (_renflement_) is"
+   },
+   {
+    "i": 40,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Elongation: roots, stems, flower-stalks, leaves and floral parts that grow longer than usual.",
+    "anchor": "CHAPTER II. ELONGATION. The class of cases coming under this"
+   },
+   {
+    "i": 41,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Enation: new lobes, scales and outgrowths arising from leaves, petals, stamens and carpels.",
+    "anchor": "CHAPTER III. ENATION. Under the above heading are included certain"
+   },
+   {
+    "i": 42,
+    "label": "Part II",
+    "recap": "",
+    "note": "Atrophy: organs that are present but stunted, and how atrophy differs from suppression and nanism.",
+    "anchor": "PART II. ATROPHY. Under the head of atrophy are included"
+   },
+   {
+    "i": 43,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Abortion: organs that stop growing early, leaving them small and rudimentary, such as stamens and petals.",
+    "anchor": "CHAPTER I. ABORTION. The sense in which this term is"
+   },
+   {
+    "i": 44,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Degeneration: organs reduced in size and changed in form, such as scales and hairs replacing normal parts.",
+    "anchor": "CHAPTER II. DEGENERATION. While the terms atrophy and abortion apply"
+   }
+  ]
+ }
+}

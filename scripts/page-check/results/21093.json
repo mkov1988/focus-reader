@@ -1,0 +1,91 @@
+{
+ "id": "21093",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook wrongly called the volume a single essay, and the first part's note left out most of what that part covers.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the book is a full journal volume, not one essay",
+   "old": "A 1919 history essay argues that prejudice against Black Americans reaches back to ancient notions of who counts as kin.",
+   "new": "A full year of a pioneering journal of Black history, gathering essays, documents and reviews on slavery, migration, emancipation and the African trade."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part covers the January issue, not only contents",
+   "index": 0,
+   "part_field": "note",
+   "old": "Front matter: the table of contents for the four 1919 issues, January to October.",
+   "new": "The table of contents, then the January issue's essays and documents, from primitive law and Lincoln's colonization plan to the 1879 Exodus.",
+   "anchor": "Volume IV 1919 Table of Contents Vol IV--January, 1919--No. 1"
+  }
+ ],
+ "page": {
+  "hook": "A 1919 history essay argues that prejudice against Black Americans reaches back to ancient notions of who counts as kin.",
+  "era": "United States, 1919",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "philosophical"
+  ],
+  "pacing": "Dense, formal essays, reviews and documents with footnotes, broken up by short plain letters from Southern migrants; it reads slowly to steadily.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "slavery",
+   "migration",
+   "prejudice",
+   "emancipation",
+   "labor"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume IV",
+    "recap": "",
+    "note": "Front matter: the table of contents for the four 1919 issues, January to October.",
+    "anchor": "Volume IV 1919 Table of Contents Vol IV--January, 1919--No. 1"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Why the English African companies were neglected, and how the slave trade made them valuable.",
+    "anchor": "INTRODUCTION The English commercial companies trading to the west coast"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Early Dutch and English trade on the West African coast, with seizures of forts and ships.",
+    "anchor": "CHAPTER I EARLY DUTCH AND ENGLISH TRADE TO WEST AFRICA"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Royal Adventurers' founding, Gambia expedition, charters, subscriptions, and financial decline.",
+    "anchor": "CHAPTER II THE ROYAL ADVENTURERS IN ENGLAND On account of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Dutch and English clashes on the Gold Coast and Gambia, and the Anglo-Dutch war.",
+    "anchor": "CHAPTER III ON THE WEST COAST OF AFRICA In 1660"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The company's slave trade with Barbadoes, Jamaica and the Spanish colonies, and its disputes with planters.",
+    "anchor": "CHAPTER IV THE ROYAL ADVENTURERS AND THE PLANTATIONS The early"
+   }
+  ]
+ }
+}

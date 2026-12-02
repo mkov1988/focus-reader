@@ -1,0 +1,150 @@
+{
+ "id": "158",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a wrong part title about the note's origin and a final recap that gave away how the book ends.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Mr. Elton writes the note before leaving for Bath; it is not sent from Bath",
+   "index": 5,
+   "part_field": "label",
+   "old": "A note from Bath",
+   "new": "A ceremonious note",
+   "anchor": "Mr. and Mrs. John Knightley were not detained long at Hartfield"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part comes out, including the parentage reveal",
+   "index": 12,
+   "part_field": "recap",
+   "old": "Old anxieties about a friend are quietly resolved, and a long-hidden parentage is at last made known.",
+   "new": "Emma still wonders whether Harriet can truly get over her feelings and accept another man, as the party returns from London.",
+   "anchor": "If Emma had still, at intervals, an anxious feeling for Harriet"
+  }
+ ],
+ "page": {
+  "hook": "A young woman certain she understands everybody's heart but her own sets about arranging her neighbours' lives.",
+  "era": "Regency English village",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "cozy",
+   "romantic"
+  ],
+  "pacing": "Unhurried and conversational; almost nothing happens out of doors, and the pleasure lies in the dialogue and in seeing what the heroine cannot.",
+  "pace": 2,
+  "cast": [
+   "Emma Woodhouse: twenty-one, handsome and clever, mistress of her father's house and rather too sure of her own judgment.",
+   "Mr. Woodhouse: her fond, fretful father, convinced that whatever disagrees with him must disagree with everybody.",
+   "Mr. Knightley: a near neighbour and old family friend, the one person who tells Emma when she is wrong.",
+   "Harriet Smith: a pretty, sweet-tempered boarder of unknown parentage whom Emma decides to take up.",
+   "Mr. Elton: the young vicar of Highbury, agreeable and very willing to be admired.",
+   "Miss Bates: a poor, kind, unstoppably talkative spinster whom the whole village puts up with."
+  ],
+  "themes": [
+   "matchmaking",
+   "class",
+   "vanity",
+   "misjudgment"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A wedding and a quiet house",
+    "recap": "A young woman who has always had her own way loses her governess to marriage and feels the evenings go long.",
+    "note": "",
+    "anchor": "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and"
+   },
+   {
+    "i": 1,
+    "label": "The wedding-cake question",
+    "recap": "Her father's nerves are troubled by the existence of cake until the last of it is eaten.",
+    "note": "",
+    "anchor": "There was no recovering Miss Taylor"
+   },
+   {
+    "i": 2,
+    "label": "A friend adopted",
+    "recap": "Emma takes up a pretty, docile boarder of unknown parentage and starts improving her acquaintance.",
+    "note": "",
+    "anchor": "Harriet Smith’s intimacy at Hartfield was soon a settled thing"
+   },
+   {
+    "i": 3,
+    "label": "Unrepentant",
+    "recap": "A disagreement with an old friend leaves Emma sorry but entirely unconvinced, and a framed portrait arrives.",
+    "note": "",
+    "anchor": "Mr. Knightley might quarrel with her, but Emma could not quarrel with"
+   },
+   {
+    "i": 4,
+    "label": "An evening party",
+    "recap": "A gentleman in very good spirits arrives late and seats himself, barely invited, beside Emma.",
+    "note": "",
+    "anchor": "Mr. Woodhouse was soon ready for his tea; and when he had drank"
+   },
+   {
+    "i": 5,
+    "label": "A note from Bath",
+    "recap": "A ceremonious note announces a sudden departure, and Emma notices exactly whose name is missing from it.",
+    "note": "",
+    "anchor": "Mr. and Mrs. John Knightley were not detained long at Hartfield"
+   },
+   {
+    "i": 6,
+    "label": "Calling on the Bateses",
+    "recap": "To escape a subject she is tired of, Emma pays a long-overdue visit to two poor and grateful neighbours.",
+    "note": "",
+    "anchor": "Emma and Harriet had been walking together one morning"
+   },
+   {
+    "i": 7,
+    "label": "Back from London",
+    "recap": "A young man returns from a frivolous errand quite unashamed, and Emma decides that manner excuses folly.",
+    "note": "",
+    "anchor": "Frank Churchill came back again; and if he kept his father’s dinner"
+   },
+   {
+    "i": 8,
+    "label": "The new bride",
+    "recap": "A newcomer settles into Highbury convinced she has arrived to improve the neighbourhood.",
+    "note": "",
+    "anchor": "Emma was not required, by any subsequent discovery, to retract her ill"
+   },
+   {
+    "i": 9,
+    "label": "The ball at the Crown",
+    "recap": "After repeated delays the ball finally goes forward at the inn.",
+    "note": "",
+    "anchor": "No misfortune occurred, again to prevent the ball"
+   },
+   {
+    "i": 10,
+    "label": "The day at Box Hill",
+    "recap": "A fine day and a carefully arranged outing somehow refuse to become a happy one.",
+    "note": "",
+    "anchor": "They had a very fine day for Box Hill"
+   },
+   {
+    "i": 11,
+    "label": "After the storm",
+    "recap": "A change in the weather sends Emma out of doors in search of some calm.",
+    "note": "",
+    "anchor": "The weather continued much the same all the following morning"
+   },
+   {
+    "i": 12,
+    "label": "Everything settled",
+    "recap": "Old anxieties about a friend are quietly resolved, and a long-hidden parentage is at last made known.",
+    "note": "",
+    "anchor": "If Emma had still, at intervals, an anxious feeling for Harriet"
+   }
+  ]
+ }
+}

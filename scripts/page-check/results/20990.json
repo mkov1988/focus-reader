@@ -1,0 +1,143 @@
+{
+ "id": "20990",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era cut the volume's span short; the last part is the endnotes and was described as a single note.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume runs past the civil war to Queen Anne",
+   "old": "Records of loans, plots and quarrels between the City of London and the Stuart kings, from James I toward civil war.",
+   "new": "Records of loans, plots and quarrels between the City of London and the Crown, from James I to Queen Anne."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "covers the whole Stuart century, not just its start",
+   "old": "Stuart London, early seventeenth century",
+   "new": "Stuart London, 1603 to 1714"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is the endnotes, not a chapter",
+   "index": 10,
+   "part_field": "label",
+   "old": "James and the Elector",
+   "new": "Notes and Sources",
+   "anchor": "This was mere pretence on the part of James, for Lord Doncaster, who"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes a single note, not the section",
+   "index": 10,
+   "part_field": "recap",
+   "old": "A source note asks how sincere King James was in aiding the Elector Palatine.",
+   "new": "Source notes and margin summaries for the history, starting with James I's dealings over the Elector Palatine.",
+   "anchor": "This was mere pretence on the part of James, for Lord Doncaster, who"
+  }
+ ],
+ "page": {
+  "hook": "Records of loans, plots and quarrels between the City of London and the Stuart kings, from James I toward civil war.",
+  "era": "Stuart London, early seventeenth century",
+  "voice": "other",
+  "moods": [
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "Dense and plain, a long run of dated petitions, loans, orders and trials, with a few vivid scenes and many source notes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Monarchy",
+   "Loyalty",
+   "Money",
+   "Rebellion",
+   "Liberty"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Accession Proclamation Read",
+    "recap": "The City proclaims James VI of Scotland as the next English king, with the lord mayor leading the signers.",
+    "note": "",
+    "anchor": "The proclamation announcing James VI of Scotland to be"
+   },
+   {
+    "i": 1,
+    "label": "A Scheme for Water",
+    "recap": "A goldsmith's plan to bring fresh water into London meets objections in Parliament.",
+    "note": "",
+    "anchor": "At length a scheme was started at the opening of the seventeenth century"
+   },
+   {
+    "i": 2,
+    "label": "Arming for Parliament's Defence",
+    "recap": "The City and a committee of Parliament agree how to arm London's trained bands in a tense time.",
+    "note": "",
+    "anchor": "On Monday, the 10th January, a joint agreement for the future defence of"
+   },
+   {
+    "i": 3,
+    "label": "Struggle Over the Militia",
+    "recap": "The king and Parliament contend for control of the militia, and the Common Council must choose a side.",
+    "note": "",
+    "anchor": "Meanwhile the struggle that had been going on between the king and"
+   },
+   {
+    "i": 4,
+    "label": "A Reckoning for the City",
+    "recap": "The army stands over London, and the City is pressed to pay its overdue assessment.",
+    "note": "",
+    "anchor": "The City was now powerless. The day of reckoning had come"
+   },
+   {
+    "i": 5,
+    "label": "Taxes Weigh on Londoners",
+    "recap": "Heavily taxed citizens help pay the northern army and petition Parliament for fairer taxation.",
+    "note": "",
+    "anchor": "In the meantime, oppressed as the citizens were with constant demands on"
+   },
+   {
+    "i": 6,
+    "label": "Radicals Alarm the City",
+    "recap": "Armed Fifth Monarchy men gather near St. Paul's, and the lord mayor moves to put down the disorder.",
+    "note": "",
+    "anchor": "A small band of fanatics known by the name of Fifth Monarchy men, who"
+   },
+   {
+    "i": 7,
+    "label": "Royal Pressure on Guilds",
+    "recap": "Charles II presses the livery companies to give up their charters and take new ones under royal control.",
+    "note": "",
+    "anchor": "Having thus reduced the Corporation of the city to submission, Charles"
+   },
+   {
+    "i": 8,
+    "label": "Aftermath of the Rising",
+    "recap": "Rebels face harsh reprisals, and a former alderman is arrested and charged with treason.",
+    "note": "",
+    "anchor": "The utmost cruelty, both military and judicial, was inflicted on"
+   },
+   {
+    "i": 9,
+    "label": "Matters at Windsor",
+    "recap": "Queen Anne's health fails at Windsor, and the parties line up behind rival heirs.",
+    "note": "",
+    "anchor": "The days of Queen Anne were now fast drawing to a close."
+   },
+   {
+    "i": 10,
+    "label": "James and the Elector",
+    "recap": "A source note asks how sincere King James was in aiding the Elector Palatine.",
+    "note": "",
+    "anchor": "This was mere pretence on the part of James, for Lord Doncaster, who"
+   }
+  ]
+ }
+}

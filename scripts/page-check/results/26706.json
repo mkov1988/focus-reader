@@ -1,0 +1,311 @@
+{
+ "id": "26706",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part [3] was labeled and described as Part II on company command, but the text there continues the infantry drill regulations.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here continues infantry drill, not Part II",
+   "index": 3,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Steps and Marchings",
+   "anchor": "Part II.) Steps and Marchings =107. Steps and marchings begin"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is drill steps and marchings, not company command",
+   "index": 3,
+   "part_field": "note",
+   "old": "Company command: the duties of the captain, lieutenants and first sergeant, and company discipline.",
+   "new": "Infantry drill continued: steps and marchings, manual of arms, squad, company and battalion drill, combat, and ceremonies.",
+   "anchor": "Part II.) Steps and Marchings =107. Steps and marchings begin"
+  }
+ ],
+ "page": {
+  "hook": "A manual for company officers covering drill, rifle training, guard duty and map reading for the basic fighting unit.",
+  "era": "American military training, 1917",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Plain and instructional, built from numbered rules, short step lists and tables, so it reads slowly and in order.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Discipline",
+   "Drill",
+   "Tactics",
+   "Health",
+   "Fieldcraft"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I",
+    "recap": "",
+    "note": "Drills, exercises, ceremonies and inspections, starting with infantry drill definitions and general rules for formations.",
+    "anchor": "PART I CHAPTER I. =INFANTRY DRILL REGULATIONS=--Definitions-- 24-710 General Remarks--General"
+   },
+   {
+    "i": 1,
+    "label": "Part V",
+    "recap": "",
+    "note": "Care of health: germs, personal hygiene, and first aid to the sick and injured, as listed in the contents.",
+    "anchor": "PART V CARE OF HEALTH AND KINDRED SUBJECTS CHAPTER I."
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Infantry drill regulations: definitions, commands, signals, and the schools of the soldier, squad and company.",
+    "anchor": "CHAPTER I INFANTRY DRILL REGULATIONS (To include Changes No. 20,"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "Company command: the duties of the captain, lieutenants and first sergeant, and company discipline.",
+    "anchor": "Part II.) Steps and Marchings =107. Steps and marchings begin"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The bayonet manual: guard, attacks, parries, fencing rules, and lessons from the European war.",
+    "anchor": "CHAPTER II MANUAL OF THE BAYONET (The numbers following the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Physical training: methods, principles of exercise, commands, and the setting-up exercises.",
+    "anchor": "CHAPTER III MANUAL OF PHYSICAL TRAINING (EXTRACTS) METHODS =825.= In"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Signaling: Morse codes, flag wigwag, two-arm semaphore, heliograph and sound signals.",
+    "anchor": "CHAPTER IV SIGNALING Signals and Codes _General Service Code. (International"
+   },
+   {
+    "i": 7,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Company command: the captain, lieutenants, first sergeant and noncommissioned officers.",
+    "anchor": "CHAPTER I THE GOVERNMENT AND ADMINISTRATION OF A COMPANY =867."
+   },
+   {
+    "i": 8,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Discipline: its meaning, the methods of attaining it, and general principles of administering it.",
+    "anchor": "CHAPTER II DISCIPLINE =910. Definition.= Discipline is not merely preservation"
+   },
+   {
+    "i": 9,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "General principles of company training, interest, initiative, fear and courage.",
+    "anchor": "CHAPTER I GENERAL PRINCIPLES OF COMPANY TRAINING AND INSTRUCTION[10] =917."
+   },
+   {
+    "i": 10,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Applied minor tactics: common sense principles, estimating the situation and deciding.",
+    "anchor": "CHAPTER II GENERAL COMMON SENSE PRINCIPLES OF APPLIED MINOR TACTICS[11]"
+   },
+   {
+    "i": 11,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Map problems for noncommissioned officers and privates, and instruction in delivering messages.",
+    "anchor": "CHAPTER III GENERAL PLAN OF INSTRUCTION IN MAP PROBLEMS FOR"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Service of information: patrolling, patrol leading, messages, and model reports.",
+    "anchor": "CHAPTER IV THE SERVICE OF INFORMATION (Based on the Field"
+   },
+   {
+    "i": 13,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The service of security: advance, flank and rear guards, and outposts with their formation and duties.",
+    "anchor": "CHAPTER V THE SERVICE OF SECURITY (Based on the Field"
+   },
+   {
+    "i": 14,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "How a major and company commander set up an outpost with its outguards, supports and reserve.",
+    "anchor": "CHAPTER VI THE COMPANY ON OUTPOST (Establishing the Outpost) =1080.="
+   },
+   {
+    "i": 15,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Scouting and patrolling: training in observation, direction finding, concealment, tracking, and practice games.",
+    "anchor": "CHAPTER VII THE COMPANY IN SCOUTING[13] AND PATROLLING =1081.= The"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Night operations: training in darkness, night marches, sentries, outposts, and signals.",
+    "anchor": "CHAPTER VIII NIGHT OPERATIONS =1091. Importance.= Because of the long"
+   },
+   {
+    "i": 17,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Field engineering: bridges, corduroy roads, fascines, hurdles, gabions, revetments, and knots.",
+    "anchor": "CHAPTER IX FIELD ENGINEERING =1109.= The following, from the =Engineer"
+   },
+   {
+    "i": 18,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Field fortifications: trench types and parts, cover, dugouts, communication trenches, and siting.",
+    "anchor": "CHAPTER X FIELD FORTIFICATIONS =1140. Object.= The object of field"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Obstacles such as abatis, palisades, wire and pits, and where they go.",
+    "anchor": "CHAPTER XI OBSTACLES =1173. Object.= The main objects in placing"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Trench warfare: gases, grenades, bombs, tanks, helmets, masks, periscopes, and countermining.",
+    "anchor": "CHAPTER XII TRENCH AND MINE WARFARE[14] =1194. Asphyxiating gases.= The"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Preparing troops for marches: rate, halts, crossing bridges and fords, straggling, and night marches.",
+    "anchor": "CHAPTER XIII MARCHES (Based on Infantry Drill Regulations and Field"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Choosing camp sites, laying out a camp, and arranging regimental camps.",
+    "anchor": "CHAPTER XIV CAMPS =1230. Principles governing selection of camp sites.="
+   },
+   {
+    "i": 23,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Latrines, kitchens, water supply, drainage, and daily rules for keeping camp clean and healthy.",
+    "anchor": "CHAPTER XV CAMP SANITATION =1241. Definition.= By \"Camp Sanitation\" is"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Recipes for cooking meat, vegetables, bread, and drinks in the soldier's mess kit.",
+    "anchor": "CHAPTER XVI INDIVIDUAL COOKING =1256. Importance of individual cooking.= It"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Cleaning and repairing clothing, shoes, cloth and leather equipment, and mess gear.",
+    "anchor": "CHAPTER XVII CARE AND PRESERVATION OF CLOTHING AND EQUIPMENT =1276."
+   },
+   {
+    "i": 26,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Cleaning the bore, oiling, army rules on the rifle, and the rifle's sights and parts.",
+    "anchor": "CHAPTER XVIII CARE AND DESCRIPTION OF THE RIFLE Care =1321."
+   },
+   {
+    "i": 27,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Rifle training: sighting, aiming, trigger work, gallery and range practice, and group fire control.",
+    "anchor": "PART IV RIFLE TRAINING AND INSTRUCTION (Based on Small-Arms Firing"
+   },
+   {
+    "i": 28,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Diseases, how they spread, and the rules of camp health and personal hygiene.",
+    "anchor": "CHAPTER I CARE OF THE HEALTH =1451. Importance of good"
+   },
+   {
+    "i": 29,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Personal hygiene: seven rules for keeping the body clean, protected, fed, rested and free of waste.",
+    "anchor": "CHAPTER II PERSONAL HYGIENE =1470.= The knowledge of taking care"
+   },
+   {
+    "i": 30,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "First aid for bites, bleeding, fractures, burns, drowning, poisoning and wounds.",
+    "anchor": "CHAPTER III FIRST AID TO THE SICK AND INJURED =1478. Object of teaching first aid.="
+   },
+   {
+    "i": 31,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Soldier deportment, appearance, cleanliness, forms of speech, and how to deliver messages.",
+    "anchor": "CHAPTER I MILITARY DEPORTMENT AND APPEARANCE--PERSONAL CLEANLINESS--FORMS OF SPEECH--DELIVERY OF"
+   },
+   {
+    "i": 32,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Military courtesy: when and how to salute, and the respect due to the anthem and colors.",
+    "anchor": "CHAPTER II MILITARY COURTESY =1532. Its importance.= Some soldiers do"
+   },
+   {
+    "i": 33,
+    "label": "Part VII",
+    "recap": "",
+    "note": "Guard duty: guard classes, sentries' general orders, countersigns, guard mounting and relief.",
+    "anchor": "PART VII GUARD DUTY (To include Changes No. 1, February"
+   },
+   {
+    "i": 34,
+    "label": "Part VIII",
+    "recap": "",
+    "note": "Tables of how infantry, cavalry and field artillery units are organized, with their men and horses.",
+    "anchor": "PART VIII MILITARY ORGANIZATION =1858.= The tabulations that follow are"
+   },
+   {
+    "i": 35,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Map reading: scales, representative fractions, contours, slopes, meridians, signs and visibility.",
+    "anchor": "CHAPTER I MAP READING =1859. Definition of map.= A map"
+   },
+   {
+    "i": 36,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Military sketching: plotting points, contours, and position, outpost and road sketches with simple instruments.",
+    "anchor": "CHAPTER II MILITARY SKETCHING (While this chapter presents the principal"
+   }
+  ]
+ }
+}

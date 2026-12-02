@@ -1,0 +1,355 @@
+{
+ "id": "25525",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook misdescribed the book as only an index; filled the empty pacing and missing notes; fixed a cut-off title, a mismatched Pym note and a Pym spoiler.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the book holds the full works, not just an index",
+   "old": "An index to Poe's five-volume set, listing the tales, poems and essays that make up the collected works.",
+   "new": "Poe's collected works in five volumes: the tales of horror and detection, the Pym sea novel, the poems, and his essays on writing."
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Short contents lists give way to long stretches of complete tales, a novel, essays and poems, mostly in Poe's ornate, formal prose."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter opens with Augustus's account of events on deck",
+   "index": 9,
+   "part_field": "note",
+   "old": "Pym sleeps in the hold; Augustus finally visits him.",
+   "new": "Augustus's account of what happened on board after the brig put to sea.",
+   "anchor": "CHAPTER 4 The brig put to sea, as I had"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals what the islanders do to the ship",
+   "index": 27,
+   "part_field": "note",
+   "old": "The pair escape the fissure as savages overrun the ship.",
+   "new": "Trapped on the island, the pair weigh their chances against the islanders.",
+   "anchor": "CHAPTER 22 Our situation, as it now appeared, was scarcely"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "missing note",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Poe's preface to his collected poems.",
+   "anchor": "PREFACE These trifles are collected and republished chiefly with a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "missing note",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "Poe's 1831 letter introducing his poems, on poetry and its critics.",
+   "anchor": "INTRODUCTION TO POEMS—1831 _LETTER TO MR. B—._ “WEST POINT, 1831."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 4,
+   "part_field": "label",
+   "old": "Conclusion — It Might Have Been An Hour, Or Thereabout, After My",
+   "new": "A Descent into the Maelstrom — Conclusion",
+   "anchor": "conclusion. It might have been an hour, or thereabout, after"
+  }
+ ],
+ "page": {
+  "hook": "An index to Poe's five-volume set, listing the tales, poems and essays that make up the collected works.",
+  "era": "Written in 1830s-1840s America",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "horror",
+   "exploration",
+   "mystery",
+   "survival",
+   "reason"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume 2",
+    "recap": "",
+    "note": "Contents list of the second volume's stories.",
+    "anchor": "VOLUME 2. THE PURLOINED LETTER THE THOUSAND-AND-SECOND TALE OF SCHEHERAZADE"
+   },
+   {
+    "i": 1,
+    "label": "Volume 5",
+    "recap": "",
+    "note": "Contents list of the fifth volume: essays, tales and poems.",
+    "anchor": "VOLUME 5. PHILOSOPHY OF FURNITURE A TALE OF JERUSALEM THE"
+   },
+   {
+    "i": 2,
+    "label": "Volume 1",
+    "recap": "",
+    "note": "Poe's biography, opening with an appreciation of his life and work.",
+    "anchor": "VOLUME 1. EDGAR ALLAN POE AN APPRECIATION Caught from some"
+   },
+   {
+    "i": 3,
+    "label": "Volume 2",
+    "recap": "",
+    "note": "The Purloined Letter, a detective tale featuring Dupin.",
+    "anchor": "VOLUME 2. [Redactor’s Note—Some endnotes are by Poe and some"
+   },
+   {
+    "i": 4,
+    "label": "Conclusion — It Might Have Been An Hour, Or Thereabout, After My",
+    "recap": "",
+    "note": "Closing pages of the Maelstrom tale, told by a survivor.",
+    "anchor": "conclusion. It might have been an hour, or thereabout, after"
+   },
+   {
+    "i": 5,
+    "label": "Volume 3",
+    "recap": "",
+    "note": "Opening of the Narrative of A. Gordon Pym.",
+    "anchor": "VOLUME 3. NARRATIVE OF A. GORDON PYM INTRODUCTORY NOTE Upon"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Pym's childhood in Nantucket and his early love of sailing.",
+    "anchor": "CHAPTER 1 My name is Arthur Gordon Pym. My father"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Pym's longing for the sea; the brig Grampus is fitted out.",
+    "anchor": "CHAPTER 2 In no affairs of mere prejudice, pro or"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Pym, shut in the hold, searches for matches and a note.",
+    "anchor": "CHAPTER 3 The thought instantly occurred to me that the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Pym sleeps in the hold; Augustus finally visits him.",
+    "anchor": "CHAPTER 4 The brig put to sea, as I had"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Augustus plans a way to reach Pym through the main hold.",
+    "anchor": "CHAPTER 5 For some minutes after the cook had left"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Pym and Augustus rescue the dog Tiger from the box.",
+    "anchor": "CHAPTER 6 The leading particulars of this narration were all"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Mutiny on the Grampus; the men plot to retake the brig.",
+    "anchor": "CHAPTER 7 July 10. Spoke a brig from Rio, bound"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Pym and Peters spy on the mutineers in the cabin.",
+    "anchor": "CHAPTER 8 As I viewed myself in a fragment of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "A gale batters the brig; the crew lash themselves to the windlass.",
+    "anchor": "CHAPTER 9 Luckily, just before night, all four of us"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "The castaways sight a Dutch brig and hope for rescue.",
+    "anchor": "CHAPTER 10 Shortly afterward an incident occurred which I am"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "The castaways try to salvage food from the wreck.",
+    "anchor": "CHAPTER 11 We spent the remainder of the day in"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Parker proposes a grim solution to the hunger.",
+    "anchor": "CHAPTER 12 I had for some time past, dwelt upon"
+   },
+   {
+    "i": 18,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Rain, gales and continued suffering at sea.",
+    "anchor": "CHAPTER 13 July 24. This morning saw us wonderfully recruited"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "The Jane Guy schooner and its voyage south.",
+    "anchor": "CHAPTER 14 The _Jane Guy_ was a fine-looking topsail schooner"
+   },
+   {
+    "i": 20,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "The voyage past Tristan da Cunha and nearby islands.",
+    "anchor": "CHAPTER 15 On the twelfth we made sail from Christmas"
+   },
+   {
+    "i": 21,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "Antarctic exploration history, from Cook and earlier attempts.",
+    "anchor": "CHAPTER 16 It had been Captain Guy’s original intention, after"
+   },
+   {
+    "i": 22,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "Ice and cold; the Jane Guy pushes further south.",
+    "anchor": "CHAPTER 17 We kept our course southwardly for four days"
+   },
+   {
+    "i": 23,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "A strange animal is found; land is sighted in the far south.",
+    "anchor": "CHAPTER 18 January 18.—This morning {*4} we continued to the"
+   },
+   {
+    "i": 24,
+    "label": "Chapter 19",
+    "recap": "",
+    "note": "A journey inland to a village of the islanders.",
+    "anchor": "CHAPTER 19 We were nearly three hours in reaching the"
+   },
+   {
+    "i": 25,
+    "label": "Chapter 20",
+    "recap": "",
+    "note": "Trade and provisions with the islanders.",
+    "anchor": "CHAPTER 20 The chief was as good as his word,"
+   },
+   {
+    "i": 26,
+    "label": "Chapter 21",
+    "recap": "",
+    "note": "Pym and Peters are buried alive in a collapsing fissure.",
+    "anchor": "CHAPTER 21 As soon as I could collect my scattered"
+   },
+   {
+    "i": 27,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "The pair escape the fissure as savages overrun the ship.",
+    "anchor": "CHAPTER 22 Our situation, as it now appeared, was scarcely"
+   },
+   {
+    "i": 28,
+    "label": "Chapter 23",
+    "recap": "",
+    "note": "Hiding on a hill, living on birds and filberts.",
+    "anchor": "CHAPTER 23 During the six or seven days immediately following"
+   },
+   {
+    "i": 29,
+    "label": "Chapter 24",
+    "recap": "",
+    "note": "The descent of a cliff by cutting steps in the rock.",
+    "anchor": "CHAPTER 24 On the twentieth of the month, finding it"
+   },
+   {
+    "i": 30,
+    "label": "Chapter 25",
+    "recap": "",
+    "note": "A canoe voyage into the Antarctic sea.",
+    "anchor": "CHAPTER 25 We now found ourselves in the wide and"
+   },
+   {
+    "i": 31,
+    "label": "Volume 4",
+    "recap": "",
+    "note": "The Devil in the Belfry, a comic tale of a Dutch borough.",
+    "anchor": "VOLUME 4. THE DEVIL IN THE BELFRY What o’clock is"
+   },
+   {
+    "i": 32,
+    "label": "Volume 5",
+    "recap": "",
+    "note": "Philosophy of Furniture, an essay on interior decoration.",
+    "anchor": "VOLUME 5. PHILOSOPHY OF FURNITURE. In the internal decoration, if"
+   },
+   {
+    "i": 33,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE These trifles are collected and republished chiefly with a"
+   },
+   {
+    "i": 34,
+    "label": "Introduction — To Poems—1831",
+    "recap": "",
+    "note": "",
+    "anchor": "INTRODUCTION TO POEMS—1831 _LETTER TO MR. B—._ “WEST POINT, 1831."
+   },
+   {
+    "i": 35,
+    "label": "Part I",
+    "recap": "",
+    "note": "First part of the poem Al Aaraaf.",
+    "anchor": "PART I. O! nothing earthly save the ray (Thrown back"
+   },
+   {
+    "i": 36,
+    "label": "Part II",
+    "recap": "",
+    "note": "Second part of the poem Al Aaraaf.",
+    "anchor": "Part II. HIGH on a mountain of enamell’d head— Such"
+   }
+  ]
+ }
+}

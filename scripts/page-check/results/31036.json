@@ -1,0 +1,63 @@
+{
+ "id": "31036",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: the Book I note wrongly said it covers keeping a mistress, which belongs to Ovid's second book.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Book I covers finding and winning a mistress; keeping her is Ovid's Book II, which this paraphrase does not include",
+   "index": 2,
+   "part_field": "note",
+   "old": "Instructs a young man in finding, winning and keeping a mistress, with classical examples and footnotes.",
+   "new": "Instructs a young man in finding and winning a mistress, with classical examples and footnotes.",
+   "anchor": "BOOK I If in so learned an Age as this,"
+  }
+ ],
+ "page": {
+  "hook": "Fielding's comic prose version of Ovid's art of love, turned into eighteenth-century London and filled with mock-heroic wit.",
+  "era": "Ancient Rome and 18th-century England",
+  "voice": "other",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Talky and ornate, with long classical digressions and direct advice to the reader, moving slowly from one instruction to the next.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "seduction",
+   "courtship",
+   "satire",
+   "wit"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The editor's account of the translation's publishing history, and how Fielding's method compares with Dryden's three kinds of translation.",
+    "anchor": "INTRODUCTION The publishing history of this translation has been sketched"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Defends the work against charges of impurity and explains its purpose as a paraphrase of Ovid.",
+    "anchor": "PREFACE _This Work was begun many Years ago, though altered"
+   },
+   {
+    "i": 2,
+    "label": "Book I",
+    "recap": "",
+    "note": "Instructs a young man in finding, winning and keeping a mistress, with classical examples and footnotes.",
+    "anchor": "BOOK I If in so learned an Age as this,"
+   }
+  ]
+ }
+}

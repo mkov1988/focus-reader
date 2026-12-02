@@ -1,0 +1,136 @@
+{
+ "id": "47960",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition; one recap didn't match its scene and another gave away its own outcome.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions the edition's notes",
+   "old": "Fast and hot, compressed into a few days; dense wordplay and long lyrical speeches slow the middle of scenes. This edition adds heavy scholarly notes after the play.",
+   "new": "Fast and hot, compressed into a few days; dense wordplay and long lyrical speeches slow the middle of scenes."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "date already set; here the bride seems to agree and it is moved up",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A grieving household suddenly settles on a wedding day without consulting the bride.",
+   "new": "Back from the friar's cell, the daughter seems to submit, and her delighted father hurries the wedding forward to tomorrow.",
+   "anchor": "go tell him of this. I'll have this knot knit up to-morrow morning"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Left by herself at night, a young woman talks herself through every terror before she drinks.",
+   "new": "Left by herself at night, a young woman talks herself through every terror of what the vial might do.",
+   "anchor": "Ay, those attires are best; but, gentle nurse"
+  }
+ ],
+ "page": {
+  "hook": "Two children of feuding houses meet at a party and decide, within hours, to belong to each other.",
+  "era": "Renaissance Verona",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "romantic",
+   "thrilling"
+  ],
+  "pacing": "Fast and hot, compressed into a few days; dense wordplay and long lyrical speeches slow the middle of scenes. This edition adds heavy scholarly notes after the play.",
+  "pace": 3,
+  "cast": [
+   "Romeo, a Montague son who is lovesick before the play even begins",
+   "Juliet, a Capulet daughter not yet fourteen, quicker and braver than anyone expects",
+   "Mercutio, Romeo's friend, all wit, wordplay and dangerous nerve",
+   "Benvolio, the peacemaker who keeps trying to get everyone to go home",
+   "Tybalt, a Capulet cousin who takes offence as a hobby",
+   "The Nurse, Juliet's bawdy, doting, talkative servant"
+  ],
+  "themes": [
+   "love",
+   "feud",
+   "haste",
+   "fate"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The chorus sets the scene",
+    "recap": "A prologue announces two feuding households in Verona and the lovers born between them.",
+    "note": "",
+    "anchor": "Two households, both alike in dignity, In fair Verona, where we lay our scene"
+   },
+   {
+    "i": 1,
+    "label": "Servants pick a fight",
+    "recap": "Two swaggering servingmen trade jokes and then deliberately provoke men of the rival house in the street.",
+    "note": "",
+    "anchor": "Gregory, on my word, we'll not carry coals"
+   },
+   {
+    "i": 2,
+    "label": "Masked on the way to a feast",
+    "recap": "Young men in masks banter outside a party, and one of them spins a long fantasy about dreams.",
+    "note": "",
+    "anchor": "What, shall this speech be spoke for our excuse?"
+   },
+   {
+    "i": 3,
+    "label": "Under the window",
+    "recap": "Hidden in an orchard at night, a young man overhears the girl above him speak her mind.",
+    "note": "",
+    "anchor": "See, how she leans her cheek upon her hand"
+   },
+   {
+    "i": 4,
+    "label": "A hot day in the square",
+    "recap": "Friends argue about who is the more quarrelsome just as their rivals come down the street.",
+    "note": "",
+    "anchor": "Come, come, thou art as hot a Jack in thy mood as any"
+   },
+   {
+    "i": 5,
+    "label": "Parting at dawn",
+    "recap": "Two lovers argue over whether the bird they hear means night or morning.",
+    "note": "",
+    "anchor": "Wilt thou be gone? it is not yet near day"
+   },
+   {
+    "i": 6,
+    "label": "A father fixes a date",
+    "recap": "A grieving household suddenly settles on a wedding day without consulting the bride.",
+    "note": "",
+    "anchor": "go tell him of this. I'll have this knot knit up to-morrow morning"
+   },
+   {
+    "i": 7,
+    "label": "Alone with a vial",
+    "recap": "Left by herself at night, a young woman talks herself through every terror before she drinks.",
+    "note": "",
+    "anchor": "Ay, those attires are best; but, gentle nurse"
+   },
+   {
+    "i": 8,
+    "label": "News reaches Mantua",
+    "recap": "An exile wakes in good spirits and then receives word from home from his servant.",
+    "note": "",
+    "anchor": "If I may trust the flattering truth of sleep"
+   },
+   {
+    "i": 9,
+    "label": "Night in the churchyard",
+    "recap": "A mourner comes secretly to a tomb with flowers, and hears someone else approaching in the dark.",
+    "note": "",
+    "anchor": "Give me thy torch, boy; hence, and stand aloof"
+   }
+  ]
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "id": "4280",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "First part was labelled as the time section but is the table of contents; many part titles were cut off mid-phrase or garbled.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not the section on time",
+   "index": 0,
+   "part_field": "label",
+   "old": "Section II — Of Time",
+   "new": "Contents",
+   "anchor": "SECTION II. OF TIME § 5. Metaphysical Exposition of this"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents",
+   "index": 0,
+   "part_field": "note",
+   "old": "Argues that time is a pure form of inner intuition, not a property of things.",
+   "new": "Lists the book's divisions, chapters and sections.",
+   "anchor": "SECTION II. OF TIME § 5. Metaphysical Exposition of this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence, not a heading",
+   "index": 51,
+   "part_field": "label",
+   "old": "Conclusion — The Procedure Of Epicurus In His Sensual System, In Which",
+   "new": "Conclusion",
+   "anchor": "conclusion. The procedure of Epicurus in his sensual system, in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 8,
+   "part_field": "label",
+   "old": "Section III — Of The Pure Conceptions Of The Understanding, Or",
+   "new": "Section III — Of The Pure Conceptions Of The Understanding, Or Categories",
+   "anchor": "Section III. Of the Pure Conceptions of the Understanding, or Categories § 6 General logic,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 9,
+   "part_field": "label",
+   "old": "Section I — Of The Principles Of A Transcendental Deduction In General §",
+   "new": "Section I — Of The Principles Of A Transcendental Deduction In General",
+   "anchor": "Section I. Of the Principles of a Transcendental Deduction in general § 9 Teachers of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 10,
+   "part_field": "label",
+   "old": "Section II — Transcendental Deduction Of The Pure Conceptions Of The",
+   "new": "Section II — Transcendental Deduction Of The Pure Conceptions Of The Understanding",
+   "anchor": "Section II Transcendental Deduction of the pure Conceptions of the Understanding Of the Possibility of a Conjunction of the manifold representations given by Sense § 11. The manifold content in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled and cut off",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chapter I — Of The Schematism At Of The Pure Conceptions Of The",
+   "new": "Chapter I — Of The Schematism Of The Pure Conceptions Of The Understanding",
+   "anchor": "Chapter I. Of the Schematism at of the Pure Conceptions of the Understanding In all"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 16,
+   "part_field": "label",
+   "old": "Section III — Systematic Representation Of All Synthetical Principles Of",
+   "new": "Section III — Systematic Representation Of All Synthetical Principles Of The Pure Understanding",
+   "anchor": "Section III. Systematic Representation of all Synthetical Principles of the Pure Understanding That principles exist"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 31,
+   "part_field": "label",
+   "old": "Section VIII — Regulative Principle Of Pure Reason In Relation To The",
+   "new": "Section VIII — Regulative Principle Of Pure Reason In Relation To The Cosmological Ideas",
+   "anchor": "Section VIII. Regulative Principle of Pure Reason in relation to the Cosmological Ideas The cosmological"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 5,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter I — Of The Transcendental Clue To The Discovery Of All Pure Conceptions Of The Understanding"
+  },
+  {
+   "field": "part",
+   "index": 17,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter III — Of The Ground Of The Division Of All Objects Into Phenomena And Noumena"
+  },
+  {
+   "field": "part",
+   "index": 27,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section IV — Of The Necessity Imposed Upon Pure Reason Of Presenting A Solution Of Its Transcendental Problems"
+  },
+  {
+   "field": "part",
+   "index": 28,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section V — Sceptical Exposition Of The Cosmological Problems Presented In The Four Transcendental Ideas"
+  },
+  {
+   "field": "part",
+   "index": 29,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section VI — Transcendental Idealism As The Key To The Solution Of Pure Cosmological Dialectic"
+  },
+  {
+   "field": "part",
+   "index": 35,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section III — Of The Arguments Employed By Speculative Reason In Proof Of The Existence Of A Supreme Being"
+  },
+  {
+   "field": "part",
+   "index": 36,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section IV — Of The Impossibility Of An Ontological Proof Of The Existence Of God"
+  },
+  {
+   "field": "part",
+   "index": 37,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section V — Of The Impossibility Of A Cosmological Proof Of The Existence Of God"
+  },
+  {
+   "field": "part",
+   "index": 47,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section II — Of The Ideal Of The Summum Bonum As A Determining Ground Of The Ultimate End Of Pure Reason"
+  }
+ ],
+ "page": {
+  "hook": "Kant opens his critique of reason by asking what we can know before experience, and how such knowledge is possible at all.",
+  "era": "18th-century Konigsberg, philosophy",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and abstract, argued in long sentences with few examples, so it reads slowly and rewards patience over speed.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "reason",
+   "knowledge",
+   "experience",
+   "metaphysics",
+   "freedom"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Section II — Of Time",
+    "recap": "",
+    "note": "Argues that time is a pure form of inner intuition, not a property of things.",
+    "anchor": "SECTION II. OF TIME § 5. Metaphysical Exposition of this"
+   },
+   {
+    "i": 1,
+    "label": "Preface — To The Second Edition 1787",
+    "recap": "",
+    "note": "Restates the critical method, the Copernican turn, and the limits placed on speculative knowledge.",
+    "anchor": "PREFACE TO THE SECOND EDITION 1787 Whether the treatment of"
+   },
+   {
+    "i": 2,
+    "label": "Section I — Of Space",
+    "recap": "",
+    "note": "Argues that space is a pure a priori intuition, the form of all outer appearance.",
+    "anchor": "SECTION I. Of Space. § 2. Metaphysical Exposition of this Conception. By means of the"
+   },
+   {
+    "i": 3,
+    "label": "Section II — Of Time",
+    "recap": "",
+    "note": "Argues that time is a pure a priori intuition, the form of all appearance.",
+    "anchor": "SECTION II. Of Time. § 5. Metaphysical Exposition of this Conception. 1. Time is not"
+   },
+   {
+    "i": 4,
+    "label": "Book I — Analytic Of Conceptions. § 2",
+    "recap": "",
+    "note": "Opens the Analytic of Conceptions, which examines the understanding as the source of pure concepts.",
+    "anchor": "BOOK I. Analytic of Conceptions. § 2 By the term"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I — Of The Transcendental Clue To The Discovery Of All Pure",
+    "recap": "",
+    "note": "Derives the pure concepts from the forms of judgement and sets out the table of categories.",
+    "anchor": "Chapter I. Of the Transcendental Clue to the Discovery of all Pure Conceptions of the Understanding Introductory § 3 When"
+   },
+   {
+    "i": 6,
+    "label": "Section I — Of The Logical Use Of The Understanding In General § 4",
+    "recap": "",
+    "note": "Describes the understanding as a faculty that knows objects only through judgement.",
+    "anchor": "Section I. Of the Logical Use of the Understanding in General § 4 The understanding"
+   },
+   {
+    "i": 7,
+    "label": "Section II — Of The Logical Function Of The Understanding In Judgements",
+    "recap": "",
+    "note": "Lists the logical forms of judgement under quantity, quality, relation and modality.",
+    "anchor": "Section II. Of the Logical Function of the Understanding in Judgements § 5 If we"
+   },
+   {
+    "i": 8,
+    "label": "Section III — Of The Pure Conceptions Of The Understanding, Or",
+    "recap": "",
+    "note": "Explains synthesis and the table of categories, and why the list is complete.",
+    "anchor": "Section III. Of the Pure Conceptions of the Understanding, or Categories § 6 General logic,"
+   },
+   {
+    "i": 9,
+    "label": "Section I — Of The Principles Of A Transcendental Deduction In General §",
+    "recap": "",
+    "note": "Distinguishes the question of right from the question of fact, and why pure concepts need a deduction.",
+    "anchor": "Section I. Of the Principles of a Transcendental Deduction in general § 9 Teachers of"
+   },
+   {
+    "i": 10,
+    "label": "Section II — Transcendental Deduction Of The Pure Conceptions Of The",
+    "recap": "",
+    "note": "Asks how a manifold given by sense can be joined together, which the understanding alone must do.",
+    "anchor": "Section II Transcendental Deduction of the pure Conceptions of the Understanding Of the Possibility of a Conjunction of the manifold representations given by Sense § 11. The manifold content in"
+   },
+   {
+    "i": 11,
+    "label": "Book II — Analytic Of Principles",
+    "recap": "",
+    "note": "Opens the Analytic of Principles: why rules alone cannot teach judgement, and what the doctrine covers.",
+    "anchor": "BOOK II. Analytic of Principles General logic is constructed upon"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I — Of The Schematism At Of The Pure Conceptions Of The",
+    "recap": "",
+    "note": "Explains how pure concepts are applied to appearances through time, the schematism.",
+    "anchor": "Chapter I. Of the Schematism at of the Pure Conceptions of the Understanding In all"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II — System Of All Principles Of The Pure Understanding",
+    "recap": "",
+    "note": "Lists the principles the understanding produces a priori, following the order of the categories.",
+    "anchor": "Chapter II. System of all Principles of the Pure Understanding In the foregoing chapter we"
+   },
+   {
+    "i": 14,
+    "label": "Section I — Of The Supreme Principle Of All Analytical Judgements",
+    "recap": "",
+    "note": "States the supreme principle of analytic judgements, the principle of contradiction, and its limits.",
+    "anchor": "Section I. Of the Supreme Principle of all Analytical Judgements Whatever may be the content"
+   },
+   {
+    "i": 15,
+    "label": "Section II — Of The Supreme Principle Of All Synthetical Judgements",
+    "recap": "",
+    "note": "States the supreme principle of synthetic judgements: objects must fit the unity of possible experience.",
+    "anchor": "Section II. Of the Supreme Principle of all Synthetical Judgements The explanation of the possibility"
+   },
+   {
+    "i": 16,
+    "label": "Section III — Systematic Representation Of All Synthetical Principles Of",
+    "recap": "",
+    "note": "Presents the axioms, anticipations, analogies and postulates of experience.",
+    "anchor": "Section III. Systematic Representation of all Synthetical Principles of the Pure Understanding That principles exist"
+   },
+   {
+    "i": 17,
+    "label": "Chapter III — Of The Ground Of The Division Of All Objects Into Phenomena",
+    "recap": "",
+    "note": "Divides all objects into phenomena and noumena, and argues that the categories apply only to experience.",
+    "anchor": "Chapter III Of the Ground of the Division of all Objects into Phenomena and Noumena We have now not only"
+   },
+   {
+    "i": 18,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduces the Dialectic: the natural illusion of reason and how the dialectic will treat it.",
+    "anchor": "INTRODUCTION. I. Of Transcendental Illusory Appearance We termed dialectic in"
+   },
+   {
+    "i": 19,
+    "label": "Section I — Of Ideas In General",
+    "recap": "",
+    "note": "Defines representation, cognition, concept and idea, and reclaims Plato's word idea.",
+    "anchor": "Section I—Of Ideas in General Despite the great wealth of"
+   },
+   {
+    "i": 20,
+    "label": "Section II — Of Transcendental Ideas",
+    "recap": "",
+    "note": "Derives three transcendental ideas of reason from the three forms of syllogism.",
+    "anchor": "Section II. Of Transcendental Ideas Transcendental analytic showed us how"
+   },
+   {
+    "i": 21,
+    "label": "Section III — System Of Transcendental Ideas",
+    "recap": "",
+    "note": "Arranges the ideas into rational psychology, cosmology and theology as problems of reason.",
+    "anchor": "Section III. System of Transcendental Ideas We are not at"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I — Of The Paralogisms Of Pure Reason",
+    "recap": "",
+    "note": "Examines the proposition I think and rejects rational proof that the soul is simple.",
+    "anchor": "Chapter I. Of the Paralogisms of Pure Reason The logical"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II — The Antinomy Of Pure Reason",
+    "recap": "",
+    "note": "Opens the antinomy of pure reason, with its conflicts over the world and its causes.",
+    "anchor": "Chapter II. The Antinomy of Pure Reason We showed in"
+   },
+   {
+    "i": 24,
+    "label": "Section I — System Of Cosmological Ideas",
+    "recap": "",
+    "note": "Derives four cosmological ideas from the categories, each a regress of conditions.",
+    "anchor": "Section I. System of Cosmological Ideas That we may be"
+   },
+   {
+    "i": 25,
+    "label": "Section II — Antithetic Of Pure Reason",
+    "recap": "",
+    "note": "Sets thesis against antithesis on the world's beginning, simple parts, freedom and a necessary being.",
+    "anchor": "Section II. Antithetic of Pure Reason Thetic is the term"
+   },
+   {
+    "i": 26,
+    "label": "Section III — Of The Interest Of Reason In These Self-Contradictions",
+    "recap": "",
+    "note": "Asks why reason falls into these contradictions and what each side offers it.",
+    "anchor": "Section III. Of the Interest of Reason in these Self-contradictions We have thus completely before"
+   },
+   {
+    "i": 27,
+    "label": "Section IV — Of The Necessity Imposed Upon Pure Reason Of Presenting A",
+    "recap": "",
+    "note": "Argues that reason must answer every question within its own field, even when no experience can settle it.",
+    "anchor": "Section IV. Of the necessity imposed upon Pure Reason of presenting a Solution of its Transcendental Problems To avow an"
+   },
+   {
+    "i": 28,
+    "label": "Section V — Sceptical Exposition Of The Cosmological Problems Presented",
+    "recap": "",
+    "note": "Shows each cosmological idea to be either too large or too small for experience.",
+    "anchor": "Section V. Sceptical Exposition of the Cosmological Problems presented in the four Transcendental Ideas We"
+   },
+   {
+    "i": 29,
+    "label": "Section VI — Transcendental Idealism As The Key To The Solution Of Pure",
+    "recap": "",
+    "note": "Argues that appearances are representations and that objects of experience are not things in themselves.",
+    "anchor": "Section VI. Transcendental Idealism as the Key to the Solution of Pure Cosmological Dialectic In"
+   },
+   {
+    "i": 30,
+    "label": "Section VII — Critical Solution Of The Cosmological Problem",
+    "recap": "",
+    "note": "The antinomy dissolves once the conditioned is read as appearance, not a thing in itself.",
+    "anchor": "Section VII. Critical Solution of the Cosmological Problem The antinomy"
+   },
+   {
+    "i": 31,
+    "label": "Section VIII — Regulative Principle Of Pure Reason In Relation To The",
+    "recap": "",
+    "note": "The principle of totality is a rule for continuing the empirical regress, not a fact about the world.",
+    "anchor": "Section VIII. Regulative Principle of Pure Reason in relation to the Cosmological Ideas The cosmological"
+   },
+   {
+    "i": 32,
+    "label": "Section IX — Of The Empirical Use Of The Regulative Principle Of Reason",
+    "recap": "",
+    "note": "Applies the regulative rule to the size, divisibility, causes and dependence of the world.",
+    "anchor": "Section IX. Of the Empirical Use of the Regulative Principle of Reason with regard to the Cosmological Ideas We have"
+   },
+   {
+    "i": 33,
+    "label": "Section I — Of The Ideal In General",
+    "recap": "",
+    "note": "An ideal is a complete concept given by reason, unlike a mere idea or a sensuous image.",
+    "anchor": "Section I. Of the Ideal in General We have seen"
+   },
+   {
+    "i": 34,
+    "label": "Section II — Of The Transcendental Ideal (Prototypon Trancendentale)",
+    "recap": "",
+    "note": "The transcendental ideal is a thing fully determined by the sum of all reality.",
+    "anchor": "Section II. Of the Transcendental Ideal (Prototypon Trancendentale) Every conception"
+   },
+   {
+    "i": 35,
+    "label": "Section III — Of The Arguments Employed By Speculative Reason In Proof",
+    "recap": "",
+    "note": "Reason has three possible proofs of God, from experience or from concepts alone.",
+    "anchor": "Section III. Of the Arguments employed by Speculative Reason in Proof of the Existence of a Supreme Being Notwithstanding the"
+   },
+   {
+    "i": 36,
+    "label": "Section IV — Of The Impossibility Of An Ontological Proof Of The",
+    "recap": "",
+    "note": "The ontological proof fails because existence is not a predicate that adds to a concept.",
+    "anchor": "Section IV. Of the Impossibility of an Ontological Proof of the Existence of God It"
+   },
+   {
+    "i": 37,
+    "label": "Section V — Of The Impossibility Of A Cosmological Proof Of The",
+    "recap": "",
+    "note": "The cosmological proof is shown to rest on the ontological argument it claims to avoid.",
+    "anchor": "Section V. Of the Impossibility of a Cosmological Proof of the Existence of God It"
+   },
+   {
+    "i": 38,
+    "label": "Section VI — Of The Impossibility Of A Physico-Theological Proof",
+    "recap": "",
+    "note": "The physico-theological proof fails, and it too depends on the other two.",
+    "anchor": "Section VI. Of the Impossibility of a Physico-Theological Proof If,"
+   },
+   {
+    "i": 39,
+    "label": "Section VII — Critique Of All Theology Based Upon Speculative Principles",
+    "recap": "",
+    "note": "Speculative reason cannot prove God, though it can correct and clarify the concept of God.",
+    "anchor": "Section VII. Critique of all Theology based upon Speculative Principles of Reason If by the"
+   },
+   {
+    "i": 40,
+    "label": "Chapter I — The Discipline Of Pure Reason",
+    "recap": "",
+    "note": "The discipline of pure reason is a negative check that keeps reason from error beyond experience.",
+    "anchor": "Chapter I. The Discipline of Pure Reason Negative judgements—those which"
+   },
+   {
+    "i": 41,
+    "label": "Section I — The Discipline Of Pure Reason In The Sphere Of Dogmatism",
+    "recap": "",
+    "note": "Mathematics builds concepts by construction, while philosophy works only with concepts, so it cannot copy mathematics.",
+    "anchor": "Section I. The Discipline of Pure Reason in the Sphere of Dogmatism The science of"
+   },
+   {
+    "i": 42,
+    "label": "Section II — The Discipline Of Pure Reason In Polemics",
+    "recap": "",
+    "note": "Reason must submit to criticism, and disputes over God and the soul cannot be settled by either side's proofs.",
+    "anchor": "Section II. The Discipline of Pure Reason in Polemics Reason"
+   },
+   {
+    "i": 43,
+    "label": "Section III — The Discipline Of Pure Reason In Hypothesis",
+    "recap": "",
+    "note": "Hypotheses are allowed only as defences against an opponent, never as proofs of God or the soul.",
+    "anchor": "Section III. The Discipline of Pure Reason in Hypothesis This"
+   },
+   {
+    "i": 44,
+    "label": "Section IV — The Discipline Of Pure Reason In Relation To Proofs",
+    "recap": "",
+    "note": "Transcendental proofs must rest on one ground, be direct, and show how such knowledge is possible.",
+    "anchor": "Section IV. The Discipline of Pure Reason in Relation to Proofs It is a peculiarity,"
+   },
+   {
+    "i": 45,
+    "label": "Chapter II — The Canon Of Pure Reason",
+    "recap": "",
+    "note": "Speculation cannot reach truth, so any canon of reason concerns practical use, chiefly morality.",
+    "anchor": "Chapter II. The Canon of Pure Reason It is a"
+   },
+   {
+    "i": 46,
+    "label": "Section I — Of The Ultimate End Of The Pure Use Of Reason",
+    "recap": "",
+    "note": "Freedom, immortality and God matter more to practical reason than to speculation, where they stay unknowable.",
+    "anchor": "Section I. Of the Ultimate End of the Pure Use of Reason There exists in"
+   },
+   {
+    "i": 47,
+    "label": "Section II — Of The Ideal Of The Summum Bonum As A Determining Ground Of",
+    "recap": "",
+    "note": "Happiness must match moral worth, which needs a supreme author, so God and a future life become practical postulates.",
+    "anchor": "Section II. Of the Ideal of the Summum Bonum as a Determining Ground of the Ultimate End of Pure Reason Reason conducted us, in its"
+   },
+   {
+    "i": 48,
+    "label": "Section III — Of Opinion, Knowledge, And Belief",
+    "recap": "",
+    "note": "Opinion, belief and knowledge are degrees of holding something true; belief in God is doctrinal and moral.",
+    "anchor": "Section III. Of Opinion, Knowledge, and Belief The holding of"
+   },
+   {
+    "i": 49,
+    "label": "Chapter III — The Architectonic Of Pure Reason",
+    "recap": "",
+    "note": "A science must be a system built from one idea, not a heap of collected facts.",
+    "anchor": "Chapter III. The Architectonic of Pure Reason By the term"
+   },
+   {
+    "i": 50,
+    "label": "Chapter IV — The History Of Pure Reason",
+    "recap": "",
+    "note": "A brief survey of past metaphysics, whose edifice Kant judges to be in ruins.",
+    "anchor": "Chapter IV. The History of Pure Reason This title is"
+   },
+   {
+    "i": 51,
+    "label": "Conclusion — The Procedure Of Epicurus In His Sensual System, In Which",
+    "recap": "",
+    "note": "Sets Epicurus against Plato, Aristotle and Locke on the sources of knowledge, and sorts the methods of inquiry.",
+    "anchor": "conclusion. The procedure of Epicurus in his sensual system, in"
+   }
+  ]
+ }
+}

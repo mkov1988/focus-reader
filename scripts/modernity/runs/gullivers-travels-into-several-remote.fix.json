@@ -1,0 +1,122 @@
+{
+ "slug": "gullivers-travels-into-several-remote",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "They Found My Watch": [
+   "Span tightness only: the comb-as-palisade and pistols-as-hollow-iron-pillars details the beat opens with sit just BEFORE the anchor (both verified in the text at the inventory report). Consider starting the anchor at \"In the left there was a sort of engine, from the back of which were extended twenty long poles\"."
+  ],
+  "The Fire": [
+   "Two small things. (1) \"I did not think of that until just now\" inverts the text — Gulliver says he went straight home WITHOUT congratulating the emperor precisely because he knew how it might be resented. Comic framing, but it reverses his stated awareness. (2) spice:1 with zero profanity in the beat; the scale is a profanity tier, so this reads as 0."
+  ],
+  "The Merciful Option": [
+   "REAL MISATTRIBUTION, fix before shipping. The starve-him-quietly / cart-off-the-meat / keep-the-skeleton plan is proposed by the SECRETARY — Gulliver's friend, the same man who proposed the blinding — not by the treasurer. The treasurer only raised the cost objection and argued for outright death. As written the beat hands the friend's second atrocity to someone else, which blunts its own \"that's my fucking friend\" punchline. Changing \"the treasurer then costs it out\" to \"then my friend costs it out\" makes it both accurate and stronger. Span also 610 words."
+  ],
+  "Set Adrift": [
+   "Two small liberties: \"spends an hour\" is an invented duration (text says he \"often endeavoured in vain\"), and \"which is what started this\" overstates causation — the Dutchman had already sworn they should be thrown into the sea before Gulliver's heathen remark. The remark escalated it rather than started it."
+  ],
+  "An Island in the Sky": [
+   "Dimension error: \"two miles across\" misreads \"it seemed to be about two miles high,\" which is its altitude, not its width. The island's actual diameter is given later as 7,837 yards, roughly four and a half miles. A reader toggling to the original sees the mismatch immediately."
+  ],
+  "The Kindest Man Alive": [
+   "Three small slips, all fixable in a clause. Don Pedro LENT the twenty pounds (\"accompanied me to the ship, and lent me twenty pounds\"), so \"asks nothing back\" overstates. The cabin is \"a very clean cabin,\" not his own. And \"five voyages\" — the book is four voyages, four Parts. The chicken, the wine, the clothes that fitted because Don Pedro was almost his size, the leap for the sea, and the chaining are all exact."
+  ]
+ },
+ "beats": [
+  {
+   "title": "They Found My Watch",
+   "action": "fix",
+   "why": "anchor moved back to take in the comb and pistols; text unchanged",
+   "beat": {
+    "title": "They Found My Watch",
+    "modern": "the search team inventories my pockets and files a report to their emperor. my comb is a palisade fence. my pistols are hollow iron pillars. and my pocket watch, which ticks like a water mill, they conclude is either an unknown animal or THE GOD I WORSHIP, because I check with it before I do anything. chat. they are not wrong.",
+    "quote": "it pointed out the time for every action of his life",
+    "anchor": "there was a sort of engine, from the back of which were extended twenty",
+    "endAnchor": "it pointed out the time for every action of his life",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "The Fire",
+   "action": "fix",
+   "why": "he knew it was a capital crime and went home on purpose; no profanity so spice 0; endAnchor moved to include the law",
+   "beat": {
+    "title": "The Fire",
+    "modern": "empress's apartment is burning, their buckets are thimbles, my coat's at home. but I drank a LOT of a very diuretic wine last night and I have not gone since. three minutes. fire out. palace saved, chat. ...it is also a capital offence to make water inside the palace walls. so no victory lap. I go straight home and do NOT wait around for a thank-you.",
+    "quote": "in three minutes the fire was wholly extinguished",
+    "anchor": "I had, the evening before, drunk plentifully of a most delicious wine called",
+    "endAnchor": "of what quality soever, to make water within the precincts of the palace.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Merciful Option",
+   "action": "fix",
+   "why": "the secretary, not the treasurer, proposed the starvation plan; council first rejected the blinding",
+   "beat": {
+    "title": "The Merciful Option",
+    "modern": "my best friend at court stands up FOR me: don't kill him, just put out both his eyes. sharp arrows into the eyeballs, twenty surgeons attending, and it goes on the books as the gentle option. the treasurer whines about my food bill, so my friend costs it out: cut my rations quietly until I waste away, cart off the meat, keep the skeleton as a monument. that's the mercy here. that's my fucking friend.",
+    "anchor": "and only give orders to put out both your eyes",
+    "endAnchor": "leaving the skeleton as a monument of admiration to posterity",
+    "spice": 2,
+    "warnings": [
+     "violence",
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Set Adrift",
+   "action": "fix",
+   "why": "Dutchman wanted them drowned before the remark; invented hour cut; anchor moved back",
+   "beat": {
+    "title": "Set Adrift",
+    "modern": "pirates take my sloop. the DUTCHMAN, my fellow christian, wants me thrown into the sea. the Japanese captain hears me out and says I live. so I tell the Dutchman, out loud, that I found more mercy in a heathen than in a brother christian. he keeps lobbying to drown me, fails, and settles for having me set adrift alone in a canoe with four days of food. stood on the deck cursing me the whole way out. should've just said thanks.",
+    "anchor": "I observed among them a Dutchman, who seemed to be of some authority",
+    "endAnchor": "loaded me with all the curses and injurious terms his language could afford",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "An Island in the Sky",
+   "action": "fix",
+   "why": "two miles is its height not its width; he had food (eggs); endAnchor moved to include the waving",
+   "beat": {
+    "title": "An Island in the Sky",
+    "modern": "stranded on a rock. eating eggs, no plan. then the sun goes out and there's not a cloud in the sky. something solid, two miles up, flat and shining underneath, moving toward me. I get the glass out and there are PEOPLE on it. walking up and down the sides. an island. in the air. with a population. I am waving my handkerchief at a floating country.",
+    "anchor": "a vast opaque body between me and the sun moving forwards towards the island",
+    "endAnchor": "I beheld a crowd gather to that side which was most in my view.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Kindest Man Alive",
+   "action": "fix",
+   "why": "money was lent, cabin not his own, four voyages not five",
+   "beat": {
+    "title": "The Kindest Man Alive",
+    "modern": "a Portuguese captain picks me up. Don Pedro. gives me a clean cabin, chicken, good wine, clean shirts, passage home, lends me twenty pounds. the kindest person in four voyages. and I crept out of bed to throw myself into the sea rather than sit near him, because he smelled like my own species. he had me chained in the cabin for my own good.",
+    "anchor": "entreated me to give some account of myself, and desired to know what I would",
+    "endAnchor": "and having informed the captain, I was chained to my cabin",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "43936",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles gave away outcomes (the Witch's defeat, the return home), and the era named places instead of a time.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the Witch is defeated before the reader gets there",
+   "index": 8,
+   "part_field": "label",
+   "old": "The Winkies set free",
+   "new": "Among the Winkies",
+   "anchor": "The Cowardly Lion was much pleased to hear that the Wicked Witch had been"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Dorothy gets home",
+   "index": 11,
+   "part_field": "label",
+   "old": "Home again",
+   "new": "The cabbage patch",
+   "anchor": "Aunt Em had just come out of the house to water the cabbages"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives places, not a time",
+   "old": "Kansas and the Land of Oz",
+   "new": "Late 1800s Kansas, and Oz"
+  }
+ ],
+ "page": {
+  "hook": "A cyclone drops a Kansas girl into a land of witches, and the only road out of it is paved yellow.",
+  "era": "Kansas and the Land of Oz",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Fast and episodic. Short chapters, one new marvel or peril in each, plain sentences and almost no digression, so it moves quickly from start to finish.",
+  "pace": 4,
+  "cast": [
+   "Dorothy, an orphan living on the gray Kansas prairie with her aunt and uncle",
+   "Toto, her small black dog, the one thing on the farm that still makes her laugh",
+   "The Scarecrow, lifted off his pole in a cornfield, who says he has no brains at all",
+   "The Tin Woodman, rusted stiff in the forest, unfailingly polite and wanting a heart",
+   "The Cowardly Lion, as big as a small horse and thoroughly ashamed of how easily he is frightened",
+   "The Witch of the North, a tiny wrinkled woman in a white gown sprinkled with stars"
+  ],
+  "themes": [
+   "courage",
+   "home",
+   "friendship",
+   "self-belief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Gray Kansas",
+    "recap": "A little girl, her dog and a bare one-room prairie house are caught up by a cyclone.",
+    "note": "",
+    "anchor": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry"
+   },
+   {
+    "i": 1,
+    "label": "A soft landing",
+    "recap": "The house comes down in a country of astonishing beauty, where small people greet her with startling news.",
+    "note": "",
+    "anchor": "She was awakened by a shock, so sudden and severe that if Dorothy"
+   },
+   {
+    "i": 2,
+    "label": "A wink from a pole",
+    "recap": "On the road of yellow brick she finds a stuffed man on a pole who would very much like to come with her.",
+    "note": "",
+    "anchor": "Dorothy leaned her chin upon her hand and gazed thoughtfully at the Scarecrow"
+   },
+   {
+    "i": 3,
+    "label": "A groan in the wood",
+    "recap": "Groaning in the trees leads them to a man made of tin who has not been able to move for a year.",
+    "note": "",
+    "anchor": "When she had finished her meal, and was about to go back"
+   },
+   {
+    "i": 4,
+    "label": "The roaring beast",
+    "recap": "A lion springs into the road, and Dorothy tells him exactly what she thinks of him.",
+    "note": "",
+    "anchor": "Just as he spoke there came from the forest a terrible roar, and the"
+   },
+   {
+    "i": 5,
+    "label": "Two great ditches",
+    "recap": "Deep gulfs cut the road in two places, and something with the body of a bear and the head of a tiger comes after them.",
+    "note": "",
+    "anchor": "This was to be an eventful day for the travellers. They had hardly"
+   },
+   {
+    "i": 6,
+    "label": "The green city",
+    "recap": "Inside the walls everything glitters green, and each traveller is summoned before the great Oz alone.",
+    "note": "",
+    "anchor": "Even with eyes protected by the green spectacles Dorothy and her friends were"
+   },
+   {
+    "i": 7,
+    "label": "Westward",
+    "recap": "They set out across an empty country where a one-eyed witch is already watching them from her door.",
+    "note": "",
+    "anchor": "They thanked him and bade him good-bye, and turned toward the West"
+   },
+   {
+    "i": 8,
+    "label": "The Winkies set free",
+    "recap": "The yellow Winkies celebrate the end of their servitude and help go looking for the missing members of the party.",
+    "note": "",
+    "anchor": "The Cowardly Lion was much pleased to hear that the Wicked Witch had been"
+   },
+   {
+    "i": 9,
+    "label": "Back at the palace",
+    "recap": "They return to claim what was promised them, and are kept waiting outside the throne room for days.",
+    "note": "",
+    "anchor": "The four travellers walked up to the great gate of the Emerald City"
+   },
+   {
+    "i": 10,
+    "label": "The witch on the ruby throne",
+    "recap": "A kind red-haired witch listens to Dorothy's whole story and names her price for an answer.",
+    "note": "",
+    "anchor": "When they were all quite presentable they followed the soldier girl into a big"
+   },
+   {
+    "i": 11,
+    "label": "Home again",
+    "recap": "A very short reunion beside the cabbage patch.",
+    "note": "",
+    "anchor": "Aunt Em had just come out of the house to water the cabbages"
+   }
+  ]
+ }
+}

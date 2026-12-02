@@ -1,0 +1,70 @@
+{
+ "id": "5000",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: part 2's note named anatomy and astronomy, which come before it; the part covers water and physical geography.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens physical geography; anatomy and astronomy come earlier",
+   "index": 2,
+   "part_field": "note",
+   "old": "Editor's introduction and notes on anatomy, the sun and moon, and early studies of water and mountains.",
+   "new": "Leonardo's plans for a treatise on water, then notes on the sea, rivers, mountains and the changing earth.",
+   "anchor": "INTRODUCTION. Schemes for the arrangement of the materials (919-928). 919."
+  }
+ ],
+ "page": {
+  "hook": "Leonardo's scattered manuscripts, reassembled by the translator into a clearer order, reveal the range of his scientific curiosity.",
+  "era": "Renaissance Italy, notebooks",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, plain notebook entries, many only a line or two, with editor's commentary, so it reads slowly and in fragments.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Art",
+   "Science",
+   "Nature",
+   "Engineering",
+   "Water"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The translator's preface on the fate of Leonardo's manuscripts, their disorder, and how they were edited.",
+    "anchor": "PREFACE. A singular fatality has ruled the destiny of nearly"
+   },
+   {
+    "i": 1,
+    "label": "Volume 2",
+    "recap": "",
+    "note": "Sculpture notes on the Sforza horse, then architecture: church plans, domes, city layouts and wall cracks.",
+    "anchor": "Volume 2 Translated by Jean Paul Richter 1888 XI. The"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor's introduction and notes on anatomy, the sun and moon, and early studies of water and mountains.",
+    "anchor": "INTRODUCTION. Schemes for the arrangement of the materials (919-928). 919."
+   },
+   {
+    "i": 3,
+    "label": "Book 43 — Of The Movement Of Air Enclosed In Water",
+    "recap": "",
+    "note": "Notes on rivers, ships and flight, fables and letters, ending with violent winds and a visit to a dark cavern.",
+    "anchor": "BOOK 43. OF THE MOVEMENT OF AIR ENCLOSED IN WATER."
+   }
+  ]
+ }
+}

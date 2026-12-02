@@ -1,0 +1,326 @@
+{
+ "id": "23186",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing was empty. Several part titles were mislabeled or garbled: contents pages, the glossary and the middle of chapters were titled as other chapters.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "A steady, methodical reference read, plain and orderly, built from definitions, examples and numbered illustrations; best taken a chapter at a time or consulted as needed."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter I",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Contents",
+   "anchor": "CHAPTER I INTRODUCTORY-- Early Popularity of Heraldry in England-- Origin"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is still the table of contents",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter XIX",
+   "new": "Contents, continued",
+   "anchor": "CHAPTER XIX ORDERS OF KNIGHTHOOD AND INSIGNIA OF HONOUR:-- Feudal"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title cut from mid-sentence of Section V",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter X — They Include The _sun_, The _moon_, The _stars_; Also Such",
+   "new": "Section V, continued",
+   "anchor": "Chapter X. They include the _Sun_, the _Moon_, the _Stars_;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the glossary from O to P, not Chapter XV",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter XV",
+   "new": "Glossary, continued",
+   "anchor": "Chapter XV. _Over all_, or _Sur tout_. To denote some"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the glossary entries under S, not Chapter XVII",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter XVII",
+   "new": "Glossary, continued",
+   "anchor": "Chapter XVII. [Illustration: No. 302.--Sixfoil.] [Illustration: No. 304.--Stafford Knot.] [Illustration:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the glossary entries under T, not Chapter XV",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter XV",
+   "new": "Glossary, continued",
+   "anchor": "Chapter XV. _Templars_, _Knights_. See Chapter XIX. _Tenent_, _Tenant_. Used"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the middle of the Badges chapter, not Chapter XVIII",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chapter XVIII",
+   "new": "Badges, continued",
+   "anchor": "Chapter XVIII. The _Ostrich Feather Badge_. The popular tradition, that"
+  }
+ ],
+ "page": {
+  "hook": "A clear, illustrated handbook to English heraldry, its shields, emblems and rules, for students and general readers.",
+  "era": "England, medieval and modern heraldry",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "heraldry",
+   "armory",
+   "nobility",
+   "honours",
+   "precedence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE TO THE TENTH EDITION In the revision of this"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I INTRODUCTORY-- Early Popularity of Heraldry in England-- Origin"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX ORDERS OF KNIGHTHOOD AND INSIGNIA OF HONOUR:-- Feudal"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I INTRODUCTORY _Early Popularity of Heraldry in England-- Origin of English Heraldry; Definition; Characteristics; Developments; Early Uses; not connected"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II EARLY HERALDIC AUTHORITIES _Seals: Monumental Effigies, &c.: Rolls of Arms, Official Heraldic Records, &c.-- Earliest Heraldic Shields and Banners-- Allusive Quality of Early Armory-- Attributed Arms._ \"Let us"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III _The English Heraldry that is now in existence-- First Debasement of Heraldry-- Later Debasement-- Revival of English Heraldry-- Heraldic Art._ \"Sans changer.\" --MOTTO"
+   },
+   {
+    "i": 6,
+    "label": "Section I",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION I _The Language of Heraldry-- The Nomenclature-- Style and"
+   },
+   {
+    "i": 7,
+    "label": "Section II",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION II _The Tinctures' Metals-- Colours-- Furs-- Varied Fields-- Law"
+   },
+   {
+    "i": 8,
+    "label": "Section III",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION III _The Ordinaries:-- The Chief; Fesse; Bar; Pale; Cross,"
+   },
+   {
+    "i": 9,
+    "label": "Section IV",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION IV _The Subordinaries:-- The Canton or Quarter: The Inescutcheon:"
+   },
+   {
+    "i": 10,
+    "label": "Section V",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION V _Miscellaneous Charges:-- Human Beings-- Animals-- Birds-- Fish-- Reptiles and Insects-- Imaginary Beings-- Natural Objects-- Various Artificial Figures and Devices-- Appropriate Descriptive Epithets._ \"The"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X — They Include The _sun_, The _moon_, The _stars_; Also Such",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter X. They include the _Sun_, the _Moon_, the _Stars_;"
+   },
+   {
+    "i": 12,
+    "label": "Section VI",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION VI _The Lion and the Eagle in Heraldry_ \"The"
+   },
+   {
+    "i": 13,
+    "label": "Section VII",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION VII _Glossary of Titles, Names, and Terms_ \"The several"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XV. _Over all_, or _Sur tout_. To denote some"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XVII. [Illustration: No. 302.--Sixfoil.] [Illustration: No. 304.--Stafford Knot.] [Illustration:"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XV. _Templars_, _Knights_. See Chapter XIX. _Tenent_, _Tenant_. Used"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI MARSHALLING _Aggroupment-- Combination-- Quartering-- Dimidiation-- Impalement-- Escutcheon of Pretence-- Marshalling the Arms of Widowers, Widows, and others; Official Arms; and, the Accessories of Shields._ \"Marshalling is a conjoining"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII CADENCY _Marks of Cadency are temporary or permanent-- The Label-- The Bordure-- The Bendlet, Barrulet, and Canton-- Change of Tincture-- Secondary Charges-- Single Small Charges-- Differences of Illegitimacy-- Cadency of Crests, Badges, &c.-- Modern Cadency._ \"Merke ye wele"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII DIFFERENCING _Differencing to denote Feudal Alliance or Dependency: Differencing without any Alliance-- Augmentation-- Abatement._ \"Differencing, which comprises in"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV CRESTS \"On high their glittering crests they toss.\""
+   },
+   {
+    "i": 21,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV BADGES \"Might I but know thee by thy"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XVIII. The _Ostrich Feather Badge_. The popular tradition, that"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI SUPPORTERS \"Standing by the Shield In silence.\" --IDYLLS"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII FLAGS _The Pennon-- The Banner-- The Standard-- The Royal Standard-- The Union Jack-- Ensigns-- Military Standards and Colours-- Blazoning-- Hoisting and Displaying Flags._ \"Many a beautiful Pennon fixed"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII THE ROYAL HERALDRY OF ENGLAND AND SCOTLAND _Shields of Arms of the Reigning Sovereigns of England; of Scotland; of the United Kingdom of Great Britain and Ireland-- Crests-- Supporters-- Mottoes-- Crowns-- Banners-- Armorial Insignia of the late Prince Consort; of the Prince and Princess of Wales; of the other Princes and Princesses._ \"On"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX ORDERS OF KNIGHTHOOD AND INSIGNIA OF HONOUR _Feudal Knighthood-- Orders of Knighthood: Knights of St. John; Knights Templars; The Order of the Garter; of the Thistle; of St. Patrick; of the Bath; of St. Michael and St. George; of The Star of India-- Order of Merit-- Royal Victorian"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX PRECEDENCE. GENEALOGIES \"Orders and Degrees Jar not with"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI _The College of Arms-- The Lyon Office of Scotland-- Grants of Arms-- Tax on \"Armorial Bearings,\" and on \"Arms Found\"_ \"They were conspicuous"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII _MISCELLANEOUS:-- Coins-- Seals-- Heraldry in Architecture; in Monuments; in Illuminations; in Encaustic Tiles-- Heraldic Personal Ornaments, and various Heraldic Decorations-- Conclusion._ \"The Spandrels"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII PEERAGE DIGNITIES _The Dignity of Earl-- Of Baron-- The Parliament of 1295-- Landed Qualifications-- Creation of the Title Duke of Cornwall-- The Title of Marquis-- The Premier Baron of England-- The Peerage of Scotland-- Scottish remainders-- Daughter Inherits in her own right-- Determination of an Abeyance-- The Right to Create Peers of Ireland-- Rights and Privileges of a Peeress-- The Daughters of Peers-- Anomalies of the English Scale of Precedence._ Although the name of the dignity of Earl"
+   }
+  ]
+ }
+}

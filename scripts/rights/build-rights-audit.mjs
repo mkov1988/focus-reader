@@ -229,6 +229,38 @@ const summary = {
 writeFileSync(path.join(OUT, 'summary.json'), JSON.stringify(summary, null, 2) + '\n');
 console.log(JSON.stringify(summary, null, 1));
 
+// ── Leftovers: what the strip leaves in listed texts (LEGAL.md question 1) ──
+// The trademark phrase itself is stripped; these are links, "this etext"
+// notes and the "PG" abbreviation. A mention of Johannes Gutenberg the
+// printer is history, not a reference to the project: it is listed apart.
+const LEFT = [
+    ['url', /gutenberg\.(org|net)|\bpglaf\b/i],
+    ['etext', /\be-?texts?\b/i],
+    ['pg', /\bPG\b/],
+    ['gutenberg (other)', /gutenberg/i],
+];
+const leftovers = [];
+for (const id of listedIds) {
+    const file = path.join(ROOT, 'public', 'books', `${id}.txt`);
+    if (!existsSync(file)) continue;
+    const found = [];
+    readFileSync(file, 'utf8').split(/\r?\n/).forEach((line, i) => {
+        const kind = LEFT.find(([, re]) => re.test(line))?.[0];
+        if (kind) found.push({ kind, line: i + 1, text: line.trim().replace(/\s+/g, ' ').slice(0, 140) });
+    });
+    if (found.length) leftovers.push({ id, found });
+}
+const printer = (f) => f.kind === 'gutenberg (other)' && /johann|printer|printing|press|mainz|bible|type/i.test(f.text);
+writeFileSync(path.join(OUT, 'leftovers.csv'), [['id', 'title', 'surfaces', 'kinds', 'lines', 'first lines'].map(csv).join(','), ...leftovers.map(({ id, found }) => [
+    id, catalog[id]?.title ?? '', [...surfaces.get(id)].sort().join(' '),
+    [...new Set(found.map((f) => (printer(f) ? 'printer' : f.kind)))].join(' '), found.length,
+    found.slice(0, 3).map((f) => `L${f.line}: ${f.text}`).join(' | '),
+].map(csv).join(','))].join('\n') + '\n');
+const projectRefs = leftovers.filter(({ found }) => found.some((f) => !printer(f)));
+summary.listedLeftovers = { texts: projectRefs.length, urls: leftovers.filter(({ found }) => found.some((f) => f.kind === 'url')).length,
+    narrated: projectRefs.filter(({ id }) => surfaces.get(id).has('narrated')).length };
+writeFileSync(path.join(OUT, 'summary.json'), JSON.stringify(summary, null, 2) + '\n');
+
 // ── README.md: the page a lawyer opens first ───────────────────────────
 const md = [];
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
@@ -316,8 +348,12 @@ books would need a filter on this list or a US-only search.
 
 From LEGAL.md, still open:
 
-1. Do bare \`gutenberg.org\` URLs and phrases like "this eText" left in about
-   50 served texts count as references that must also be removed?
+1. Do bare \`gutenberg.org\` URLs and phrases like "this eText" left in
+   served texts count as references that must also be removed? In the listed
+   books: ${summary.listedLeftovers.texts} texts carry such a leftover (${summary.listedLeftovers.urls} of them a link),
+   ${summary.listedLeftovers.narrated} of them narrated (the narration gate keeps leftovers out of the audio
+   itself); every line is in \`leftovers.csv\`. Mentions of Johannes
+   Gutenberg the printer are marked "printer" there.
 2. International exposure (this audit is the list for it).
 3. The provenance of the Kokoro voice packs behind the narrators.
 
@@ -347,6 +383,8 @@ New from this audit:
   sources where researched, copyright and credit lines found in the served
   text, and the source link.
 - \`long-tail.csv\`: search-only books in tiers R, C and U.
+- \`leftovers.csv\`: listed texts that still carry a link, an "etext" note or
+  the "PG" abbreviation after the strip, with the lines.
 - \`summary.json\`: the counts above.
 
 To rebuild: download the mirror's catalogue records

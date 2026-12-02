@@ -1,0 +1,105 @@
+{
+ "id": "72679",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was empty, and part 3's note described only Asmoday's precautions rather than the run of spirits it covers.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Seventeenth-century grimoire"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part runs from Asmoday's last lines on through many later spirits, not his precautions",
+   "index": 3,
+   "part_field": "recap",
+   "old": "The spirit Asmoday is described, with the precautions the exorcist must take when calling him.",
+   "new": "The catalogue goes on from the end of Asmoday's entry through Gaap and the later spirits, each with rank, shape, powers and seal.",
+   "anchor": "He showeth the place where Treasures lie, and guardeth it. He, amongst"
+  }
+ ],
+ "page": {
+  "hook": "A grimoire opens with a formal invocation to the unnamed god who made the earth, the heavens, light and darkness.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "eerie",
+   "grim"
+  ],
+  "pacing": "Mostly catalogue-like and formal, with short entries for each spirit and long ornate invocations in archaic English and Latin.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Magic",
+   "Spirits",
+   "Ritual",
+   "Invocation",
+   "Occult"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Rational Reading",
+    "recap": "The editor proposes that seeing spirits is a brain event, and that ritual works on the brain.",
+    "note": "",
+    "anchor": "Now, this fact is our base. What is the cause of my illusion of"
+   },
+   {
+    "i": 1,
+    "label": "Defining the Art",
+    "recap": "Magic is defined as the highest natural philosophy, set apart from its corrupt, diabolical form.",
+    "note": "",
+    "anchor": "Magic is the Highest, most Absolute, and most Divine Knowledge of"
+   },
+   {
+    "i": 2,
+    "label": "The First Spirit",
+    "recap": "The first of the seventy-two spirits is described with his shape, his powers and his followers.",
+    "note": "",
+    "anchor": "called Bael. He maketh thee to go Invisible. He ruleth over 66 Legions"
+   },
+   {
+    "i": 3,
+    "label": "Asmoday and His Rank",
+    "recap": "The spirit Asmoday is described, with the precautions the exorcist must take when calling him.",
+    "note": "",
+    "anchor": "He showeth the place where Treasures lie, and guardeth it. He, amongst"
+   },
+   {
+    "i": 4,
+    "label": "Timing and Metals",
+    "recap": "Lunar days, metals for the seals, and the hours when each rank of spirit may be bound are set out.",
+    "note": "",
+    "anchor": "The best days be when the Moon Luna is 2, 4, 6, 8, 10,"
+   },
+   {
+    "i": 5,
+    "label": "The Secret Seal",
+    "recap": "The making of Solomon's secret seal is described, with the conditions and materials it requires.",
+    "note": "",
+    "anchor": "This is the Form of the Secret Seal of Solomon, wherewith he did bind"
+   },
+   {
+    "i": 6,
+    "label": "The First Conjuration",
+    "recap": "The exorcist's first formal words of command are given, calling the named spirit to appear in human form.",
+    "note": "",
+    "anchor": "I do invocate, conjure, and command thee, O thou Spirit N., to appear"
+   },
+   {
+    "i": 7,
+    "label": "Dismissal and Brass",
+    "recap": "The text closes the ritual by saying how spirits are sent back or confined, and how the exorcist must leave the circle.",
+    "note": "",
+    "anchor": "Also note! Thou mayest command these spirits into the Vessel of Brass in"
+   }
+  ]
+ }
+}

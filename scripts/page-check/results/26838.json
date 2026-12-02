@@ -1,0 +1,146 @@
+{
+ "id": "26838",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 6 was titled and summarised as a plot event rather than as criticism of Scudéry, and part 8 wrongly named Hamilton.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The title reads like a plot event, but this part is the critic discussing Scudéry's Grand Cyrus.",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Scythian Queen Appears",
+   "new": "Scudéry's Grand Cyrus",
+   "anchor": "As for Thomyris, she was so beautiful that day that there"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "It summarises the quoted romance as if it were this book, not the critic's discussion.",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Thomyris rides into the field in splendid dress, and her anger and charm both bear on Cyrus.",
+   "new": "The critic examines Madeleine de Scudéry's heroic romance Le Grand Cyrus through long quoted passages, such as Queen Thomyris's entrance.",
+   "anchor": "As for Thomyris, she was so beautiful that day that there"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The man Lesage is twenty years older than is Marivaux, not Hamilton, who was older than Lesage.",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The critic turns from Hamilton to Lesage, whose Gil Blas and Le Diable Boiteux are weighed as lasting classics.",
+   "new": "The critic takes Lesage before his younger rival, weighing Gil Blas and Le Diable Boiteux as lasting classics.",
+   "anchor": "But we must begin, not with him but with Lesage, not merely as"
+  }
+ ],
+ "page": {
+  "hook": "A literary historian sets out to trace how the French novel grew from medieval verse romance into the prose fiction of later ages.",
+  "era": "France, medieval to 1800",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Discursive and critical, with long essayistic passages broken by short quoted extracts from the novels, so it reads slowly but steadily from author to author.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Romance",
+   "Fiction",
+   "Criticism",
+   "France",
+   "Satire"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Plan of the Book",
+    "recap": "The author explains that his history of the French novel takes a different plan from earlier literary histories.",
+    "note": "",
+    "anchor": "In beginning what, if it ever gets finished, must in all probability be"
+   },
+   {
+    "i": 1,
+    "label": "The Oldest French Verse",
+    "recap": "The author praises the earliest surviving French poem, a saint's legend, and compares it with a Latin hymn.",
+    "note": "",
+    "anchor": "Now listen to the noble simplicity of the first French poet and"
+   },
+   {
+    "i": 2,
+    "label": "An Early Historical Novel",
+    "recap": "The author calls Foulques Fitzwarin the first historical novel and describes its outlaw adventures and mixed sources.",
+    "note": "",
+    "anchor": "For it is not only our first historical novel, but also the first, as"
+   },
+   {
+    "i": 3,
+    "label": "Rabelais and His Critics",
+    "recap": "The critic says Rabelais is the first great known French writer of fiction, and he defends that claim.",
+    "note": "",
+    "anchor": "There has always been a good deal of controversy about Rabelais, not all"
+   },
+   {
+    "i": 4,
+    "label": "Into Gargantua's Story",
+    "recap": "The critic sketches Gargantua's birth, schooling, and the war that follows the cake quarrel.",
+    "note": "",
+    "anchor": "Master Francis does not exactly plunge into the middle of things; but he"
+   },
+   {
+    "i": 5,
+    "label": "The Pastoral Form",
+    "recap": "The critic traces the pastoral from ancient poets to French prose before the Astree appeared.",
+    "note": "",
+    "anchor": "The Pastoral, as being of the most ancient and in a literary sense of"
+   },
+   {
+    "i": 6,
+    "label": "The Scythian Queen Appears",
+    "recap": "Thomyris rides into the field in splendid dress, and her anger and charm both bear on Cyrus.",
+    "note": "",
+    "anchor": "As for Thomyris, she was so beautiful that day that there"
+   },
+   {
+    "i": 7,
+    "label": "Turning to Other Writers",
+    "recap": "A new chapter takes up the French novel of ordinary life, starting with Sorel, Scarron and Furetière.",
+    "note": "",
+    "anchor": "Justice has, it is hoped, been done to the great classes of fictitious"
+   },
+   {
+    "i": 8,
+    "label": "Lesage and His Greatest Work",
+    "recap": "The critic turns from Hamilton to Lesage, whose Gil Blas and Le Diable Boiteux are weighed as lasting classics.",
+    "note": "",
+    "anchor": "But we must begin, not with him but with Lesage, not merely as"
+   },
+   {
+    "i": 9,
+    "label": "Crébillon's Defence",
+    "recap": "Crébillon's world of idle gallantry is defended as a real society that still shaped the novel that followed.",
+    "note": "",
+    "anchor": "The great excuse for him, from the non-literary point of view, is that"
+   },
+   {
+    "i": 10,
+    "label": "On Sensibility",
+    "recap": "The final chapter turns to a fashion of feeling that ran through the minor novelists of the century.",
+    "note": "",
+    "anchor": "Frequent reference has been made, in the last two chapters, to the"
+   },
+   {
+    "i": 11,
+    "label": "The French Novel in 1800",
+    "recap": "The author pauses to sum up where the French novel stood at the close of the eighteenth century.",
+    "note": "",
+    "anchor": "There are more reasons than the convenience of furnishing a separately"
+   }
+  ]
+ }
+}

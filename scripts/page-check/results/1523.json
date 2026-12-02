@@ -1,0 +1,150 @@
+{
+ "id": "1523",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era gave a place instead of a time, one part title spoiled its scene, and the last recap described events from before that part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time",
+   "old": "A French dukedom and forest",
+   "new": "Elizabethan comedy, legendary France"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that the scolding goes wrong",
+   "index": 9,
+   "part_field": "label",
+   "old": "A scolding backfires",
+   "new": "A proud shepherdess",
+   "anchor": "And why, I pray you? Who might be your mother, That you"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the disguises are undone before this part begins",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The tangle of disguises and promises is undone and news arrives that changes everyone's fortunes.",
+   "new": "As the forest weddings gather, a third son of Sir Rowland arrives with urgent news of Duke Frederick's march on Arden.",
+   "anchor": "Let me have audience for a word or two. I am the"
+  }
+ ],
+ "page": {
+  "hook": "Banished to a forest, a sharp-tongued heiress disguises herself as a boy and teaches her admirer how to woo.",
+  "era": "A French dukedom and forest",
+  "voice": "play",
+  "moods": [
+   "pastoral",
+   "funny",
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Loose and conversational; the plot pauses constantly for songs, wordplay and debate, and the forest scenes wander happily.",
+  "pace": 2,
+  "cast": [
+   "Orlando: a young gentleman kept poor and unschooled by his own brother.",
+   "Rosalind: quick-witted daughter of a banished duke, still living at the court that exiled him.",
+   "Celia: her cousin and closest friend, and daughter of the man who did the banishing.",
+   "Touchstone: a court jester who can argue both sides of anything.",
+   "Jaques: a traveller who has made a whole career out of being melancholy."
+  ],
+  "themes": [
+   "disguise",
+   "exile",
+   "courtship",
+   "nature"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A brother's grievance",
+    "recap": "A young gentleman complains that his elder brother keeps him unschooled and idle, and the two come to blows.",
+    "note": "",
+    "anchor": "As I remember, Adam, it was upon this fashion bequeathed me by will"
+   },
+   {
+    "i": 1,
+    "label": "The wrestling match",
+    "recap": "The court gathers to watch a bout everyone expects to end badly for the newcomer.",
+    "note": "",
+    "anchor": "Come, where is this young gallant that is so desirous to lie with his"
+   },
+   {
+    "i": 2,
+    "label": "Two cousins flee",
+    "recap": "Facing banishment, two young women plan to escape in disguise and take a jester with them.",
+    "note": "",
+    "anchor": "Therefore devise with me how we may fly,"
+   },
+   {
+    "i": 3,
+    "label": "Life in the forest",
+    "recap": "The banished duke praises the plain hardships of the greenwood over the flattery of the court.",
+    "note": "",
+    "anchor": "Now, my co-mates and brothers in exile, Hath not old custom made"
+   },
+   {
+    "i": 4,
+    "label": "Arrival in Arden",
+    "recap": "The travellers reach the forest footsore and hungry and overhear a shepherd complaining of love.",
+    "note": "",
+    "anchor": "I care not for my spirits, if my legs were not weary."
+   },
+   {
+    "i": 5,
+    "label": "A fool in the forest",
+    "recap": "A melancholy courtier delights in a jester he has met and begs to be given a motley coat of his own.",
+    "note": "",
+    "anchor": "A fool, a fool! I met a fool i’ th’ forest,"
+   },
+   {
+    "i": 6,
+    "label": "The seven ages",
+    "recap": "While a starving old servant is fed, the company hears a speech on the stages of a human life.",
+    "note": "",
+    "anchor": "All the world’s a stage, And all the men and women merely"
+   },
+   {
+    "i": 7,
+    "label": "Verses on the trees",
+    "recap": "Love poems start appearing pinned to the branches, and the forest sets about mocking them.",
+    "note": "",
+    "anchor": "Hang there, my verse, in witness of my love."
+   },
+   {
+    "i": 8,
+    "label": "A cure for love",
+    "recap": "In disguise, one of the travellers offers to cure a lovesick man by a distinctly odd arrangement.",
+    "note": "",
+    "anchor": "I will speak to him like a saucy lackey, and under that habit play the"
+   },
+   {
+    "i": 9,
+    "label": "A scolding backfires",
+    "recap": "A proud shepherdess is bluntly told to be kinder to the man who worships her.",
+    "note": "",
+    "anchor": "And why, I pray you? Who might be your mother, That you"
+   },
+   {
+    "i": 10,
+    "label": "A bloody handkerchief",
+    "recap": "A stranger arrives with a token and an account of something that happened under an oak tree.",
+    "note": "",
+    "anchor": "When last the young Orlando parted from you, He left a promise"
+   },
+   {
+    "i": 11,
+    "label": "All accounts settled",
+    "recap": "The tangle of disguises and promises is undone and news arrives that changes everyone's fortunes.",
+    "note": "",
+    "anchor": "Let me have audience for a word or two. I am the"
+   }
+  ]
+ }
+}

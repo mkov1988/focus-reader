@@ -1,0 +1,36 @@
+{
+ "slug": "a-room-with-a-view",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Everlasting Yes": [
+   "sequence flipped: in the text Lucy laughs FIRST ('Suddenly she laughed'), then suggests stamps; the beat reverses it. Also the stamp-collecting line sits ~45 words past the endAnchor, outside the span. Consider extending endAnchor to 'you ought to try the Alps or the Lakes'."
+  ],
+  "The Beethoven Report": [
+   "'over tea' is invented color; Beebe originally made the remark to a vicar at Tunbridge Wells years earlier and repeats it to Lucy's face now. Substance accurate."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Everlasting Yes",
+   "action": "fix",
+   "why": "Lucy laughs before the stamps advice; span extended to include it",
+   "beat": {
+    "title": "The Everlasting Yes",
+    "modern": "the old man cornered me with a side quest, chat. his son is sad because the things of the universe don't fit. he wants ME to help George realize that beside the everlasting Why there is a Yes. a man handed me his son's entire soul and I laughed. WHY did I laugh. then I panicked and suggested stamp collecting.",
+    "quote": "Make him realize that by the side of the everlasting Why there is a Yes—a transitory Yes if you like, but a Yes.",
+    "anchor": "Now don’t be stupid over this. I don’t require you",
+    "endAnchor": "Perhaps Italy bores him; you ought to try the Alps or the Lakes.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Beethoven Report",
+   "action": "keep",
+   "why": "'over tea' is harmless color; remark and quote are accurate"
+  }
+ ]
+}

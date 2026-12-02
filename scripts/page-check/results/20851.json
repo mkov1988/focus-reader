@@ -1,0 +1,87 @@
+{
+ "id": "20851",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era and pacing were empty, and two part titles were garbled fragments; no spoilers.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "left empty",
+   "old": "",
+   "new": "Late Victorian, 1892"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "left empty",
+   "old": "",
+   "new": "Slow, dip-in reference reading: short alphabetical entries mixing plot summaries, quotations and cross-references, in plain Victorian prose."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "a stray citation fragment, not a title",
+   "index": 1,
+   "part_field": "label",
+   "old": "Canto I — 16",
+   "new": "Minstrel",
+   "anchor": "Canto i. 16. _Minstrel_ (_Lay of the Last_). Ladye Margaret,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off mid-sentence from the entry text",
+   "index": 2,
+   "part_field": "label",
+   "old": "Book I — The Poem Opens In The Island Of Calypso, With A Complaint",
+   "new": "Odyssey",
+   "anchor": "Book I. The poem opens in the island of Calypso,"
+  }
+ ],
+ "page": {
+  "hook": "An alphabetical handbook of characters from romance, fiction and drama, written as a reader's guide to famous names.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "characters",
+   "fiction",
+   "drama",
+   "romance",
+   "literature"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume III",
+    "recap": "",
+    "note": "Front matter: title page, copyright and the list of illustrations for this volume.",
+    "anchor": "VOLUME III [Colophon] NEW YORK SELMAR HESS PUBLISHER MDCCCXCII Copyright,"
+   },
+   {
+    "i": 1,
+    "label": "Canto I — 16",
+    "recap": "",
+    "note": "Entries on minstrels, including a summary of Scott's Lay of the Last Minstrel.",
+    "anchor": "Canto i. 16. _Minstrel_ (_Lay of the Last_). Ladye Margaret,"
+   },
+   {
+    "i": 2,
+    "label": "Book I — The Poem Opens In The Island Of Calypso, With A Complaint",
+    "recap": "",
+    "note": "Summaries of the Odyssey's books, from the opening in Calypso's island onward.",
+    "anchor": "Book I. The poem opens in the island of Calypso,"
+   }
+  ]
+ }
+}

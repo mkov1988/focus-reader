@@ -1,0 +1,204 @@
+{
+ "id": "24950",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several recaps and the hook gave away outcomes (the first winter's deaths, how the escape, treaty, harvest, church debate and record end); the pacing line mentioned transcription marks.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "reveals the death toll of the first winter",
+   "old": "The Plymouth governor's own account of exile, a winter crossing, and the season that killed half his company.",
+   "new": "The Plymouth governor's own account of his congregation's exile, a hard Atlantic crossing, and the struggle to plant a colony in New England."
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions transcription marks, which are about the edition",
+   "old": "Slow and dense; seventeenth-century spelling and transcription marks slow every line, and long stretches are letters and accounts rather than story.",
+   "new": "Slow and dense; seventeenth-century spelling and long sentences slow every line, and long stretches are letters and accounts rather than story."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "tells that he survives the first winter",
+   "index": 2,
+   "old": "William Brewster: the congregation's reverend elder, steady through persecution, exile and the killing winter.",
+   "new": "William Brewster: the congregation's reverend elder, steady through persecution and exile."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the attempts to leave turn out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Two attempts to take ship end in betrayal and arrest, and one boatload of men is carried off without their families.",
+   "new": "The congregation tries to slip away by ship to Holland, at the mercy of shipmasters and of officers watching the coast.",
+   "anchor": "Being thus constrained to leave their native soyle and countrie, their lands"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how many die in the winter",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Before landing the company signs a covenant of government; within two or three months sickness carries off half of them.",
+   "new": "Before landing the company signs a covenant of government, then faces its first winter ashore with little shelter and spreading sickness.",
+   "anchor": "I shall a litle returne backe and begine with a combination made by them"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells the meeting ends in a treaty",
+   "index": 6,
+   "part_field": "recap",
+   "old": "An Indian walks in speaking English, brings back stolen tools, and opens the way to a treaty with the great sachem.",
+   "new": "An Indian walks boldly into the settlement speaking English, and the settlers' first real dealings with the native people begin.",
+   "anchor": "All this while y^e Indians came skulking about them, and would sometimes"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells the outcome of the new planting",
+   "index": 7,
+   "part_field": "recap",
+   "old": "With no relief ship and constant hunger, the governor assigns each family its own ground to plant, and the harvest improves.",
+   "new": "With no relief ship and constant hunger, the governor and chief men debate how to raise a better crop of corn.",
+   "anchor": "All this whille no supply was heard of, neither knew they when they"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the church's debate ends",
+   "index": 10,
+   "part_field": "recap",
+   "old": "So many members have moved away for better land that the church debates removing altogether, and is left thinned and elderly.",
+   "new": "So many members have moved away for better land that the church debates whether to remove altogether rather than be weakened further.",
+   "anchor": "Many having left this place (as is before noted) by reason of the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the book ends",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Three privateers put in with eighty unruly men aboard, and the record breaks off not long after.",
+   "new": "Three privateers just back from the West Indies put into the harbour with eighty unruly men aboard.",
+   "anchor": "About y^e midle of May, this year, came in 3. ships into"
+  }
+ ],
+ "page": {
+  "hook": "The Plymouth governor's own account of exile, a winter crossing, and the season that killed half his company.",
+  "era": "1600s England, Holland, New England",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Slow and dense; seventeenth-century spelling and transcription marks slow every line, and long stretches are letters and accounts rather than story.",
+  "pace": 1,
+  "cast": [
+   "William Bradford: the narrator, a young member of the Scrooby congregation who lives to govern the colony and write its history.",
+   "John Robinson: the pastor of the exiled church, who kneels on the quay as the first company sails without him.",
+   "William Brewster: the congregation's reverend elder, steady through persecution, exile and the killing winter.",
+   "Myles Standish: the company's captain and military commander, who leads the armed parties ashore.",
+   "Squanto: a native of the Plymouth place who had been in England and speaks better English than anyone expected."
+  ],
+  "themes": [
+   "faith",
+   "endurance",
+   "exile",
+   "community"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Hunted in England",
+    "recap": "The northern congregation is watched, imprisoned and driven from its houses, and resolves to try for the Low Countries.",
+    "note": "",
+    "anchor": "But after these things they could not long continue in any peaceable condition"
+   },
+   {
+    "i": 1,
+    "label": "Getting out of England",
+    "recap": "Two attempts to take ship end in betrayal and arrest, and one boatload of men is carried off without their families.",
+    "note": "",
+    "anchor": "Being thus constrained to leave their native soyle and countrie, their lands"
+   },
+   {
+    "i": 2,
+    "label": "Leaving Leyden",
+    "recap": "After a day of fasting the company sails from Delfshaven, parting from friends on the quay with prayers and tears.",
+    "note": "",
+    "anchor": "At length, after much travell and these debats, all things were got ready"
+   },
+   {
+    "i": 3,
+    "label": "The Atlantic crossing",
+    "recap": "The ship meets fierce storms, a main beam cracks, and the passengers argue with the mariners about turning back.",
+    "note": "",
+    "anchor": "These troubls being blowne over, and now all being compacte togeather in one shipe"
+   },
+   {
+    "i": 4,
+    "label": "Searching the cape",
+    "recap": "A small party takes the shallop along the winter coast, camps behind a barricade of logs, and hunts for a place to settle.",
+    "note": "",
+    "anchor": "The month of November being spente in these affairs"
+   },
+   {
+    "i": 5,
+    "label": "An agreement and a hard winter",
+    "recap": "Before landing the company signs a covenant of government; within two or three months sickness carries off half of them.",
+    "note": "",
+    "anchor": "I shall a litle returne backe and begine with a combination made by them"
+   },
+   {
+    "i": 6,
+    "label": "Samoset and Massasoit",
+    "recap": "An Indian walks in speaking English, brings back stolen tools, and opens the way to a treaty with the great sachem.",
+    "note": "",
+    "anchor": "All this while y^e Indians came skulking about them, and would sometimes"
+   },
+   {
+    "i": 7,
+    "label": "Corn for every family",
+    "recap": "With no relief ship and constant hunger, the governor assigns each family its own ground to plant, and the harvest improves.",
+    "note": "",
+    "anchor": "All this whille no supply was heard of, neither knew they when they"
+   },
+   {
+    "i": 8,
+    "label": "Merrymount",
+    "recap": "A crafty newcomer turns out his lieutenant, sets up a maypole, and makes his plantation a byword for riot.",
+    "note": "",
+    "anchor": "But this Morton abovesaid, haveing more craft then honestie"
+   },
+   {
+    "i": 9,
+    "label": "The Pequot war",
+    "recap": "Attacks on the Connecticut settlements draw the colonies and their native allies into a short and savage campaign.",
+    "note": "",
+    "anchor": "In y^e fore parte of this year, the Pequents fell openly upon"
+   },
+   {
+    "i": 10,
+    "label": "The church grows old",
+    "recap": "So many members have moved away for better land that the church debates removing altogether, and is left thinned and elderly.",
+    "note": "",
+    "anchor": "Many having left this place (as is before noted) by reason of the"
+   },
+   {
+    "i": 11,
+    "label": "Warships in the harbour",
+    "recap": "Three privateers put in with eighty unruly men aboard, and the record breaks off not long after.",
+    "note": "",
+    "anchor": "About y^e midle of May, this year, came in 3. ships into"
+   }
+  ]
+ }
+}

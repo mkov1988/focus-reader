@@ -1,0 +1,161 @@
+{
+ "id": "940",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed spoilers in Magua's cast line, two part titles and one recap.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "hints at the hidden grudge that drives the plot",
+   "index": 5,
+   "old": "Magua, the guide, a Huron with a grievance nobody in the party has bothered to learn",
+   "new": "Magua, the sullen native runner guiding the sisters by a private path"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the rescue before the reader sees it",
+   "index": 6,
+   "part_field": "label",
+   "old": "Help arrives at the hill",
+   "new": "The shot on the hill",
+   "anchor": "The Hurons stood aghast at this sudden visitation of death on one of their"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out for the sisters",
+   "index": 7,
+   "part_field": "recap",
+   "old": "As the garrison marches out under terms, the plain dissolves into slaughter, and the sisters are carried away from their father.",
+   "new": "As the garrison marches out under terms, the plain dissolves into slaughter, with the sisters caught in the middle of it.",
+   "anchor": "Then raising his voice to its highest tone, he poured out a strain"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals deaths before the reader reaches them",
+   "index": 11,
+   "part_field": "label",
+   "old": "A nation in mourning",
+   "new": "Sunrise over the Lenape",
+   "anchor": "The sun found the Lenape, on the succeeding day, a nation of mourners."
+  }
+ ],
+ "page": {
+  "hook": "Two sisters, a frontier scout and the last of a vanishing tribe cross a forest where any guide might be leading them wrong.",
+  "era": "1757 colonial New York frontier",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Slow and ornate between the action: long landscape set-pieces, longer speeches and antiquarian footnotes, broken by sudden bursts of chase and combat.",
+  "pace": 2,
+  "cast": [
+   "Hawkeye, a long-rifle scout who talks constantly about gifts, natur' and the right way to shoot",
+   "Chingachgook, a Mohican chief painted for war, grave and nearly wordless",
+   "Uncas, his son, young, quick and courteous beyond anything the travellers expect",
+   "Cora Munro, the elder sister, dark-eyed and steady, who asks why a man should be distrusted for his skin",
+   "Duncan Heyward, a Virginian major escorting the sisters and out of his depth in the woods",
+   "Magua, the guide, a Huron with a grievance nobody in the party has bothered to learn"
+  ],
+  "themes": [
+   "frontier",
+   "loyalty",
+   "vengeance",
+   "displacement"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A war fought through forest",
+    "recap": "The narrator sets out the country between the Hudson and the lakes, where armies had to beat the wilderness before they could reach each other.",
+    "note": "",
+    "anchor": "It was a feature peculiar to the colonial wars of North America"
+   },
+   {
+    "i": 1,
+    "label": "A shortcut through the woods",
+    "recap": "Two sisters ride for their father's fort with a young officer, leaving the column behind for a private path and a silent native guide.",
+    "note": "",
+    "anchor": "Are such specters frequent in the woods, Heyward, or is this sight an"
+   },
+   {
+    "i": 2,
+    "label": "A hunter and a Mohican",
+    "recap": "A white scout and his Mohican friend argue about whose fathers took the land, while they wait beside a stream for someone.",
+    "note": "",
+    "anchor": "On that day, two men were lingering on the banks of a small"
+   },
+   {
+    "i": 3,
+    "label": "The guide bolts",
+    "recap": "Their guide disappears into the trees and the travellers must decide, in gathering dark, where to shelter for the night.",
+    "note": "",
+    "anchor": "The suddenness of the flight of his guide, and the wild cries of the"
+   },
+   {
+    "i": 4,
+    "label": "Pinned on the rock",
+    "recap": "Besieged on a rock above the falls, the little party trades fire with enemies on both banks while their powder runs low.",
+    "note": "",
+    "anchor": "The warning call of the scout was not uttered without occasion."
+   },
+   {
+    "i": 5,
+    "label": "Camp on the hilltop",
+    "recap": "The captives are halted on a bare hill, and Heyward tries to talk their captor into taking a ransom instead of revenge.",
+    "note": "",
+    "anchor": "The Indian had selected for this desirable purpose one of those steep"
+   },
+   {
+    "i": 6,
+    "label": "Help arrives at the hill",
+    "recap": "A single shot breaks the standoff and a hand-to-hand fight sweeps across the little plain.",
+    "note": "",
+    "anchor": "The Hurons stood aghast at this sudden visitation of death on one of their"
+   },
+   {
+    "i": 7,
+    "label": "Outside the fort walls",
+    "recap": "As the garrison marches out under terms, the plain dissolves into slaughter, and the sisters are carried away from their father.",
+    "note": "",
+    "anchor": "Then raising his voice to its highest tone, he poured out a strain"
+   },
+   {
+    "i": 8,
+    "label": "Leaving by water",
+    "recap": "Before dawn the scout leads the party into a canoe, taking pains to leave no print on the sand behind them.",
+    "note": "",
+    "anchor": "The heavens were still studded with stars, when Hawkeye came to arouse the"
+   },
+   {
+    "i": 9,
+    "label": "A conjurer and a bear",
+    "recap": "Inside a Huron cavern Heyward plays healer to a sick woman under the watchful eye of a strangely behaved bear.",
+    "note": "",
+    "anchor": "There was a strange blending of the ridiculous with that which was solemn"
+   },
+   {
+    "i": 10,
+    "label": "Before the old sage",
+    "recap": "A prisoner is led into the ring and questioned by the ancient Delaware patriarch about his tongue and his blood.",
+    "note": "",
+    "anchor": "The silence continued unbroken by human sounds for many anxious minutes."
+   },
+   {
+    "i": 11,
+    "label": "A nation in mourning",
+    "recap": "With the fighting over, the whole tribe gathers in silence for the burial songs.",
+    "note": "",
+    "anchor": "The sun found the Lenape, on the succeeding day, a nation of mourners."
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "219",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era misstated the Congo's 1890s status, and one part title gave away the attack it contains.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "in the 1890s the Congo was Leopold II's personal Free State, not under Belgian rule",
+   "old": "1890s Congo under Belgian rule",
+   "new": "1890s Congo Free State"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the surprise attack in this part",
+   "index": 9,
+   "part_field": "label",
+   "old": "Arrows from the bank",
+   "new": "The sounding-pole",
+   "anchor": "I was looking down at the sounding-pole, and feeling much annoyed to see"
+  }
+ ],
+ "page": {
+  "hook": "A seaman's yarn about a battered steamboat crawling up an African river toward a famous ivory agent nobody can describe the same way twice.",
+  "era": "1890s Congo under Belgian rule",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Short but dense and digressive; Marlow circles his subject in long descriptive paragraphs with few scene breaks, so it reads far more slowly than its length suggests.",
+  "pace": 1,
+  "cast": [
+   "Marlow, a wandering seaman who prefers the meaning outside a story to the one inside it",
+   "The Director of Companies, their host and captain, watching the water from the bows",
+   "Marlow's aunt, a warm-hearted enthusiast whose connections get him his appointment",
+   "The chief accountant, immaculately dressed and devoted to his ledgers in the middle of chaos",
+   "The manager of the Central Station, a colourless man who inspires nothing but uneasiness",
+   "Kurtz, a celebrated ivory agent far upriver whom everyone describes differently"
+  ],
+  "themes": [
+   "colonialism",
+   "greed",
+   "isolation",
+   "complicity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Waiting for the tide",
+    "recap": "Four men sit on a yawl anchored in the Thames estuary at dusk, and one of them begins to talk about old darkness.",
+    "note": "",
+    "anchor": "The Nellie, a cruising yawl, swung to her anchor without a flutter"
+   },
+   {
+    "i": 1,
+    "label": "A blank space on the map",
+    "recap": "Marlow explains how a boyhood love of unmapped places drove him to beg relatives for command of a river steamboat.",
+    "note": "",
+    "anchor": "Now when I was a little chap I had a passion for maps"
+   },
+   {
+    "i": 2,
+    "label": "The company offices",
+    "recap": "He signs his contract in a hushed European city, passing two knitting women and a doctor with unusual questions.",
+    "note": "",
+    "anchor": "A narrow and deserted street in deep shadow, high houses, innumerable windows"
+   },
+   {
+    "i": 3,
+    "label": "The lower station",
+    "recap": "Landing at the coast station, he walks up past abandoned machinery, pointless blasting, and a chained work gang.",
+    "note": "",
+    "anchor": "I came upon a boiler wallowing in the grass, then found a path"
+   },
+   {
+    "i": 4,
+    "label": "The immaculate accountant",
+    "recap": "Amid general muddle he meets a perfectly dressed bookkeeper, from whom he first hears the name Kurtz.",
+    "note": "",
+    "anchor": "When near the buildings I met a white man, in such an unexpected"
+   },
+   {
+    "i": 5,
+    "label": "Meeting the manager",
+    "recap": "After a long overland tramp Marlow reaches the Central Station to find his steamer sunk and the manager oddly unhurried.",
+    "note": "",
+    "anchor": "My first interview with the manager was curious. He did not ask me"
+   },
+   {
+    "i": 6,
+    "label": "A painting by candlelight",
+    "recap": "A young agent tries to pump him for information, and a strange painting on the wall turns out to be Kurtz's work.",
+    "note": "",
+    "anchor": "Then I noticed a small sketch in oils, on a panel, representing a woman"
+   },
+   {
+    "i": 7,
+    "label": "Steaming upriver",
+    "recap": "The patched-up steamboat crawls between walls of forest while Marlow guesses at the channel and listens to distant drums.",
+    "note": "",
+    "anchor": "Going up that river was like traveling back to the earliest beginnings"
+   },
+   {
+    "i": 8,
+    "label": "Fog on the river",
+    "recap": "A blinding white fog stops the boat a few miles short of the Inner Station, and a great cry rises from the unseen banks.",
+    "note": "",
+    "anchor": "About three in the morning some large fish leaped, and the loud splash"
+   },
+   {
+    "i": 9,
+    "label": "Arrows from the bank",
+    "recap": "Steering through a narrow channel, the boat is met by a shower of arrows from the bushes and answering rifle fire.",
+    "note": "",
+    "anchor": "I was looking down at the sounding-pole, and feeling much annoyed to see"
+   },
+   {
+    "i": 10,
+    "label": "The man in patches",
+    "recap": "At the Inner Station a young Russian dressed like a harlequin comes aboard, talking without pause about the man upriver.",
+    "note": "",
+    "anchor": "His aspect reminded me of something I had seen"
+   },
+   {
+    "i": 11,
+    "label": "A stretcher in the grass",
+    "recap": "A stretcher is carried down toward the steamer as crowds pour out of the forest and then stand utterly still.",
+    "note": "",
+    "anchor": "Suddenly round the corner of the house a group of men appeared, as though"
+   },
+   {
+    "i": 12,
+    "label": "A call in the sepulchral city",
+    "recap": "Back in Europe, Marlow calls on a woman still in mourning to return a packet of letters, and the room darkens as she talks.",
+    "note": "",
+    "anchor": "The dusk was falling. I had to wait in a lofty drawing-room with three"
+   }
+  ]
+ }
+}

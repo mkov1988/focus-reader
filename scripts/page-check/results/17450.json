@@ -1,0 +1,93 @@
+{
+ "id": "17450",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part titles were a quoted source heading and a cut-off sentence, and two part notes did not match their text; fixed these.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "'Chap II' is a heading inside a quoted English source, not this book's chapter",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chap II",
+   "new": "Early Voyages: Documents",
+   "anchor": "Chap. II. Observations of Captaine Iohn Saris, of occurrents which"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is source extracts, not a survey",
+   "index": 1,
+   "part_field": "note",
+   "old": "A chronological survey of Dutch discoveries along the mainland coast of Australia.",
+   "new": "Extracts from journals, letters and reports on the earliest Dutch voyages, beginning with the 1605-1606 voyage to New Guinea.",
+   "anchor": "Chap. II. Observations of Captaine Iohn Saris, of occurrents which"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "a cut-off sentence fragment used as a title",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — On P. 95, Note 5 Of My \"Life Of Tasman\" In Fred. Muller'S",
+   "new": "Later Voyages: Documents",
+   "anchor": "conclusion. On p. 95, note 5 of my \"Life of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text opens with dating the discoveries of 1616-1620, not the aims of the voyages",
+   "index": 2,
+   "part_field": "note",
+   "old": "The aims of Dutch voyages, and why official interest in exploration faded after 1645.",
+   "new": "Documents and commentary on later voyages, opening with when the discoveries of Houtman, D'Edel and others were made.",
+   "anchor": "conclusion. On p. 95, note 5 of my \"Life of"
+  }
+ ],
+ "page": {
+  "hook": "A Dutch professor traces the voyages that charted Australia's coasts, from New Guinea to the western shores.",
+  "era": "Dutch voyages along Australia's coasts, 1606-1765",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Dense and plain: dated journal extracts, letters and reports of wind, course and depth, in short dry paragraphs with long lists of names and bearings.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "navigation",
+   "shipwreck",
+   "empire",
+   "discovery"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Heeres explains why he publishes the documents and surveys Dutch discoveries by coast region.",
+    "anchor": "INTRODUCTION. {Page i} I. OCCASION AND OBJECT OF THE PRESENT"
+   },
+   {
+    "i": 1,
+    "label": "Chap II",
+    "recap": "",
+    "note": "A chronological survey of Dutch discoveries along the mainland coast of Australia.",
+    "anchor": "Chap. II. Observations of Captaine Iohn Saris, of occurrents which"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — On P. 95, Note 5 Of My \"Life Of Tasman\" In Fred. Muller'S",
+    "recap": "",
+    "note": "The aims of Dutch voyages, and why official interest in exploration faded after 1645.",
+    "anchor": "conclusion. On p. 95, note 5 of my \"Life of"
+   }
+  ]
+ }
+}
