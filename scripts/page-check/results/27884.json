@@ -1,0 +1,137 @@
+{
+ "id": "27884",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a wrong era, a wrong cast detail, and two part titles that gave away banishment and crowning.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Story opens in 1664 in Norway, not 18th-century Denmark",
+   "old": "Eighteenth-century Denmark, underground journey",
+   "new": "1660s Norway and the underworld"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Palmka judges a case in Keba, not Klim's trial",
+   "index": 1,
+   "old": "Palmka, a virgin judge in the town of Keba who presides over his trial",
+   "new": "Palmka, a virgin who serves as a judge in the town of Keba"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title reveals Klim's banishment before the part",
+   "index": 5,
+   "part_field": "label",
+   "old": "Banishment by Bird",
+   "new": "The Post Birds",
+   "anchor": "Twice a year, some very large birds, called Kupakki or"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title reveals Klim becomes emperor",
+   "index": 7,
+   "part_field": "label",
+   "old": "Crowned by the Army",
+   "new": "The Army Speaks",
+   "anchor": "When my speech was ended, they all cried out with"
+  }
+ ],
+ "page": {
+  "hook": "A narrator tells of a wondrous descent beneath the ground, promising talking creatures and a satire of human customs.",
+  "era": "Eighteenth-century Denmark, underground journey",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "philosophical"
+  ],
+  "pacing": "The episodes move briskly through satirical set pieces, with comic reversals and a plain, sharp narration that keeps the pages turning.",
+  "pace": 4,
+  "cast": [
+   "Niels Klim, a young Norwegian graduate who goes into a cave and tells the story",
+   "Palmka, a virgin judge in the town of Keba who presides over his trial",
+   "Ptarnnsa, the president's wife in Martinia",
+   "Tomopoloko, a captive Tanaquite general who teaches Klim about his nation",
+   "Casba, the old emperor of Quama",
+   "Abelin, Klim's old friend in Bergen"
+  ],
+  "themes": [
+   "satire",
+   "travel",
+   "power",
+   "folly",
+   "reason"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Descent Into the Cave",
+    "recap": "A young Norwegian graduate ventures into a mountain cave on a rope, with only curiosity to guide him.",
+    "note": "",
+    "anchor": "In the year 1664, after graduating at the Academy of"
+   },
+   {
+    "i": 1,
+    "label": "Among the Walking Trees",
+    "recap": "Klim wakes on a strange new world and is seized by walking, speaking creatures who cannot decide what he is.",
+    "note": "",
+    "anchor": "My voyage through the air was now ended. I lay"
+   },
+   {
+    "i": 2,
+    "label": "Certificate From the Seminary",
+    "recap": "Klim is taken to a seminary in the town of Keba, where learned figures examine him and judge his worth.",
+    "note": "",
+    "anchor": "During the course of my education, my landlord frequently carried"
+   },
+   {
+    "i": 3,
+    "label": "Audience at Potu's Court",
+    "recap": "Brought before the king of Potu, Klim is given a humble post and begins to learn how this land works.",
+    "note": "",
+    "anchor": "At last, we entered the large and splendid capital of"
+   },
+   {
+    "i": 4,
+    "label": "Tour of the Planet",
+    "recap": "Sent on the king's business, Klim travels through the odd provinces of Nazar, meeting customs and thinkers that put him at risk.",
+    "note": "",
+    "anchor": "I had now performed the toilsome duties of a courier"
+   },
+   {
+    "i": 5,
+    "label": "Banishment by Bird",
+    "recap": "Klim is sent away from the land he has come to know and arrives among a new set of creatures who size him up.",
+    "note": "",
+    "anchor": "Twice a year, some very large birds, called Kupakki or"
+   },
+   {
+    "i": 6,
+    "label": "Ship and Storm",
+    "recap": "Klim goes to sea, passes strange lands and peoples, and faces the dangers of a hard voyage.",
+    "note": "",
+    "anchor": "Before I proceed to the description of this sea-voyage, I"
+   },
+   {
+    "i": 7,
+    "label": "Crowned by the Army",
+    "recap": "Klim finds himself raised to great power among a foreign people, and must decide how to use it.",
+    "note": "",
+    "anchor": "When my speech was ended, they all cried out with"
+   },
+   {
+    "i": 8,
+    "label": "Return to Bergen",
+    "recap": "Klim comes back to the mountain and his home town, and takes stock of where his travels have left him.",
+    "note": "",
+    "anchor": "Although perfectly sensible, my limbs were entirely benumbed; and I"
+   }
+  ]
+ }
+}

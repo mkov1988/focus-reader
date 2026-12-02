@@ -1,0 +1,115 @@
+{
+ "id": "23783",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part recaps fixed: one called a Saturday a weekday, and one described a visit that is already under way.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the text says it is a Saturday, not an ordinary weekday",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The narrator comes home to find the drawing-room fire lit on an ordinary weekday and has opinions about the visitor it was lit for.",
+   "new": "Home early from the office on a Saturday, the narrator finds the drawing-room fire lit and has opinions about the visitor it was lit for.",
+   "anchor": "On Saturdays I always get back from the office early."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the aristocratic friend is already there when the part begins",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A younger clerk with grand connections promises a visit from an aristocratic friend, and the narrator prepares to receive him.",
+   "new": "A younger clerk introduces the narrator to his titled friend, the Hon. Eugene Clerrimount, and the narrator is eager to make a good impression.",
+   "anchor": "The Hon. Eugene Clerrimount was a handsome young man, though"
+  }
+ ],
+ "page": {
+  "hook": "A wry narrator takes a sharp, affectionate look at himself, his wife Eliza, and the small vanities of respectable suburban life.",
+  "era": "Victorian London suburb, married life",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Brief, talky sketches in plain prose, each built on petty domestic bickering that the narrator thinks perfectly reasonable, make for an easy, steady read.",
+  "pace": 3,
+  "cast": [
+   "The narrator, a London office clerk who tells his story in a self-important voice",
+   "Eliza, his wife, sharp-tongued and practical",
+   "Eliza's mother, an elderly widow who sends gifts and loans",
+   "Miss Sakers, the vicar's daughter who visits the house",
+   "Perkins, a younger clerk with aristocratic connections",
+   "Figgis, the head clerk at the narrator's office"
+  ],
+  "themes": [
+   "marriage",
+   "vanity",
+   "respectability",
+   "money",
+   "humour"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cards and Quarrels",
+    "recap": "A self-important clerk insists on ordering visiting-cards for himself and his wife Eliza, who disagrees, and the matter touches her mother too.",
+    "note": "",
+    "anchor": "About a year ago Eliza and myself had a little"
+   },
+   {
+    "i": 1,
+    "label": "A Lean Christmas",
+    "recap": "Short of money, the couple hope Eliza's mother will help them, and the question of her gift sets pride against need.",
+    "note": "",
+    "anchor": "You see, early in last December I went over my"
+   },
+   {
+    "i": 2,
+    "label": "A Fire in the Drawing-Room",
+    "recap": "The narrator comes home to find the drawing-room fire lit on an ordinary weekday and has opinions about the visitor it was lit for.",
+    "note": "",
+    "anchor": "On Saturdays I always get back from the office early."
+   },
+   {
+    "i": 3,
+    "label": "The Sample Bottle",
+    "recap": "The narrator brings home a free sample of tonic port, and the household has to decide what to do with it.",
+    "note": "",
+    "anchor": "\"Eliza,\" I said, \"I have brought you a little present."
+   },
+   {
+    "i": 4,
+    "label": "A Friend of Quality",
+    "recap": "A younger clerk with grand connections promises a visit from an aristocratic friend, and the narrator prepares to receive him.",
+    "note": "",
+    "anchor": "The Hon. Eugene Clerrimount was a handsome young man, though"
+   },
+   {
+    "i": 5,
+    "label": "Evening with Macbeth",
+    "recap": "The narrator offers to read Shakespeare aloud to Eliza for an improving evening at home.",
+    "note": "",
+    "anchor": "I led up to it, saying to Eliza, not at"
+   },
+   {
+    "i": 6,
+    "label": "Holiday in the Country",
+    "recap": "With a day off from the office, the narrator and Eliza set out for a village outing.",
+    "note": "",
+    "anchor": "On the occasion of the marriage of our junior partner"
+   },
+   {
+    "i": 7,
+    "label": "Trouble at the Office",
+    "recap": "Word of a leak at the office unsettles the clerks and puts the head clerk's position in question.",
+    "note": "",
+    "anchor": "How true it is, as one of our English poets"
+   }
+  ]
+ }
+}

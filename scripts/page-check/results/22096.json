@@ -1,0 +1,98 @@
+{
+ "id": "22096",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: the last part's recap gave away how the orphan girl's story ends.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the orphan's story turns out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A sad orphan girl, cast out by her relatives, is taken in by the Little People.",
+   "new": "A sad orphan girl lives with relatives who do not want her and leave her only scraps to eat.",
+   "anchor": "Once a little Indian girl was very sad and unhappy."
+  }
+ ],
+ "page": {
+  "hook": "Iroquois legends retold for children, gathered from the lips of Iroquois storytellers, explain nature and the animals.",
+  "era": "Iroquois homelands, North America",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Formal front matter gives way to brisk, plain, lively tales with repetition, talking animals, and simple moral turns, each short enough to read in one sitting.",
+  "pace": 3,
+  "cast": [
+   "Yeh sen noh wehs, the writer, a white woman adopted into the Seneca nation as a storyteller",
+   "Great Spirit, the creator who makes birds, trees, and people and judges their conduct",
+   "Old Man Winter, a cold spirit who lives in an ice lodge in the North Sky",
+   "Greedy Fawn, a small boy whose hunger makes him disobey his parents",
+   "Spread Feather, a boastful Indian boy proud of his skill at ball",
+   "Gah gah go wah, the Turkey Buzzard, sent to fetch feathered suits for the birds"
+  ],
+  "themes": [
+   "nature",
+   "pride",
+   "greed",
+   "kindness",
+   "tradition"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Chiefs' Welcome",
+    "recap": "Iroquois chiefs speak of their lost lands and welcome a white woman who will write down their fathers' stories for both peoples.",
+    "note": "",
+    "anchor": "Once our fathers own these lands of New York State."
+   },
+   {
+    "i": 1,
+    "label": "The Great White Bird",
+    "recap": "A great White Bird comes to the Red Children and a White man asks for a small seat, while their land is at stake.",
+    "note": "",
+    "anchor": "Long, long before Columbus came to America, the Red Children"
+   },
+   {
+    "i": 2,
+    "label": "Suits for the Birds",
+    "recap": "The Great Spirit makes feathered suits for newly made birds and sends the Turkey Buzzard to choose one for each of them.",
+    "note": "",
+    "anchor": "It was a long, long time ago, when the earth"
+   },
+   {
+    "i": 3,
+    "label": "A Lean Winter",
+    "recap": "In a hungry winter the hunters go out, but one father stays by the fire, and the families are short of food.",
+    "note": "",
+    "anchor": "The land was lean and hungry. The Old Man of"
+   },
+   {
+    "i": 4,
+    "label": "The Peace Wigwam",
+    "recap": "A fierce tribe scorns the Peace Wigwam and its boasting warriors go off to war.",
+    "note": "",
+    "anchor": "These warriors thought only of the war dance. They forgot"
+   },
+   {
+    "i": 5,
+    "label": "The Ice Lodge",
+    "recap": "Old Man Winter stalks the land with his hammer, and a hungry hunter and his son must face the cold.",
+    "note": "",
+    "anchor": "Far away in the North Sky lives Old Man Winter."
+   },
+   {
+    "i": 6,
+    "label": "The Little People",
+    "recap": "A sad orphan girl, cast out by her relatives, is taken in by the Little People.",
+    "note": "",
+    "anchor": "Once a little Indian girl was very sad and unhappy."
+   }
+  ]
+ }
+}

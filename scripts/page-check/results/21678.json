@@ -1,0 +1,113 @@
+{
+ "id": "21678",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two spoilers fixed: a cast line gave away a marriage, and the last recap gave away how the riddle contest ends.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals who ends up marrying the princess",
+   "index": 2,
+   "old": "Sun Giant, a powerful giant who takes the Spring Princess as his wife",
+   "new": "Sun Giant, a mighty giant who rules the daytime sky"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the riddle contest comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A poor boy taught by a giant in the forest sets out to win a princess by posing a riddle she cannot guess.",
+   "new": "A poor boy taught by a giant in the forest sets out to win a princess by posing a riddle for her to guess.",
+   "anchor": "Long years ago there lived a little boy whose name"
+  }
+ ],
+ "page": {
+  "hook": "A Moon Giant's daughter, the Princess of the Springs, is courted by suitors who sing beneath her palace windows, and she favors none.",
+  "era": "Brazil, legendary past",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "romantic"
+  ],
+  "pacing": "Each tale moves briskly through a chain of events in plain, direct storytelling, with repeated formulas and few digressions, so the collection reads easily in short stretches.",
+  "pace": 3,
+  "cast": [
+   "Spring Princess, daughter of the Moon Giant and the Giantess of the Great River",
+   "Giantess of the Great River, mother of the princess and mistress of a palace of mother-of-pearl",
+   "Sun Giant, a powerful giant who takes the Spring Princess as his wife",
+   "Blind King, an old ruler who has lost his sight and sends his sons to find a fountain in Giantland",
+   "Boy with the violin, a poor orphan whose music draws animals and giants",
+   "Manoel, a poor boy taught by a giant in the forest"
+  ],
+  "themes": [
+   "giants",
+   "cleverness",
+   "journeys",
+   "fortune",
+   "magic"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Palace of Mother-of-Pearl",
+    "recap": "A giant wins the love of a river giantess, and their daughter is born with a destiny to rule all the springs and lakes.",
+    "note": "",
+    "anchor": "Once, long ago, the Moon Giant wooed the beautiful giantess"
+   },
+   {
+    "i": 1,
+    "label": "The Blind King's Quest",
+    "recap": "A blind king learns of a fountain that could restore his sight, and his sons are sent to climb a dangerous mountain for its water.",
+    "note": "",
+    "anchor": "Long ago there lived a king who was blind. He"
+   },
+   {
+    "i": 2,
+    "label": "The Boy and His Violin",
+    "recap": "An orphan whose only inheritance is a violin sets out to find work, and his music draws an unusual following into the forest.",
+    "note": "",
+    "anchor": "Once upon a time there was a man who had"
+   },
+   {
+    "i": 3,
+    "label": "The Hare and the Cave",
+    "recap": "A prince chases a hare to make broth for his sick father and follows it into a cave where a giant lives.",
+    "note": "",
+    "anchor": "Long ago there was a king who was very ill."
+   },
+   {
+    "i": 4,
+    "label": "Life in the Forest",
+    "recap": "A boy raised in a forest hut longs for the city his mother remembers, and the family sets out to return there.",
+    "note": "",
+    "anchor": "Once upon a time there was a man who took"
+   },
+   {
+    "i": 5,
+    "label": "The Bowl-Maker's Daughters",
+    "recap": "A poor bowl-maker is pressed by strangers to sell his beautiful daughters, and sudden wealth comes into his life.",
+    "note": "",
+    "anchor": "Once upon a time there was a man and his"
+   },
+   {
+    "i": 6,
+    "label": "The Unteachable Prince",
+    "recap": "A king's son whom his teachers have given up on is sent out to learn from the world, carrying a few odd purchases.",
+    "note": "",
+    "anchor": "Once long ago there lived a king who had a"
+   },
+   {
+    "i": 7,
+    "label": "The Giant's Pupil",
+    "recap": "A poor boy taught by a giant in the forest sets out to win a princess by posing a riddle she cannot guess.",
+    "note": "",
+    "anchor": "Long years ago there lived a little boy whose name"
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "6688",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice corrected to third-person; the last recap no longer gives away the flood.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Told by an omniscient narrator; the 'I' appears only in asides",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the coming flood",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Maggie, tempted by Stephen's letter, hesitates over calling him back as the river swells around her lodging at night.",
+   "new": "Alone past midnight in a storm, Maggie wrestles with Stephen's letter and the temptation to call him back.",
+   "anchor": "In the second week of September, Maggie was again sitting"
+  }
+ ],
+ "page": {
+  "hook": "A narrator pauses on a bridge above a mill on a February afternoon, watching the water, the wagons, and a little girl at the wheel.",
+  "era": "English river valley, early 1800s",
+  "voice": "first-person",
+  "moods": [
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "A steady, unhurried family chronicle of domestic scenes, talk and wry narratorial commentary, broken by a few intense confrontations and rising sharply toward the final chapters.",
+  "pace": 3,
+  "cast": [
+   "Maggie Tulliver, the impulsive, bookish dark-haired nine-year-old daughter of the miller",
+   "Tom Tulliver, her older brother, a stubborn, proud schoolboy",
+   "Mr Tulliver, the blunt, proud miller of Dorlcote Mill, fond of lawsuits",
+   "Mrs Tulliver, his mild, fretful wife, a Dodson by birth",
+   "Mrs Glegg, her sharp, domineering eldest sister, quick to quarrel over money",
+   "Philip Wakem, the sensitive, artistic son of the lawyer Wakem"
+  ],
+  "themes": [
+   "family",
+   "duty",
+   "class",
+   "memory",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "By the Mill",
+    "recap": "A narrator recalls a February afternoon at Dorlcote Mill, watching the river, the wagons and a little girl by the water.",
+    "note": "",
+    "anchor": "A wide plain, where the broadening Floss hurries on between"
+   },
+   {
+    "i": 1,
+    "label": "Tom Comes Home",
+    "recap": "Tom arrives home from school and Maggie hopes for his warmth, but his coldness over the rabbits threatens the reunion.",
+    "note": "",
+    "anchor": "Tom was to arrive early in the afternoon, and there"
+   },
+   {
+    "i": 2,
+    "label": "Among the Gypsies",
+    "recap": "Lost and hungry, Maggie sits among the gypsies and fears what they will do to her.",
+    "note": "",
+    "anchor": "“No,” said Maggie, “I’m only thinking that if she isn’t"
+   },
+   {
+    "i": 3,
+    "label": "News From Home",
+    "recap": "At school, Maggie brings Tom word that their father has lost his lawsuit and faces ruin.",
+    "note": "",
+    "anchor": "Tom had not heard anything from home for some weeks,—a"
+   },
+   {
+    "i": 4,
+    "label": "Tom Seeks Work",
+    "recap": "With the family in debt, Tom goes to St Ogg's to ask his uncle Deane for a situation.",
+    "note": "",
+    "anchor": "The next day, at ten o’clock, Tom was on his"
+   },
+   {
+    "i": 5,
+    "label": "In the Red Deeps",
+    "recap": "Maggie and Philip Wakem meet by chance in a wooded hollow, and both know such meetings must stay hidden.",
+    "note": "",
+    "anchor": "The family sitting-room was a long room with a window"
+   },
+   {
+    "i": 6,
+    "label": "A Spring Meeting",
+    "recap": "Maggie and Philip meet again in April, while she fears that their secret meetings may do harm.",
+    "note": "",
+    "anchor": "Early in the following April, nearly a year after that"
+   },
+   {
+    "i": 7,
+    "label": "A Meeting on the Road",
+    "recap": "Tulliver, flushed with triumph over his debts, meets his old enemy Wakem on the road.",
+    "note": "",
+    "anchor": "Mr Tulliver was an essentially sober man,—able to take his"
+   },
+   {
+    "i": 8,
+    "label": "The Ball",
+    "recap": "At a ball, Stephen Guest cannot keep his distance from Maggie, though he is courting her cousin Lucy.",
+    "note": "",
+    "anchor": "Stephen had not yet asked her to dance; had not"
+   },
+   {
+    "i": 9,
+    "label": "Midnight at St Ogg's",
+    "recap": "Maggie, tempted by Stephen's letter, hesitates over calling him back as the river swells around her lodging at night.",
+    "note": "",
+    "anchor": "In the second week of September, Maggie was again sitting"
+   }
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "22150",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The first two parts land on front matter: one had the wrong note and one had none. The era was also a decade late.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text here is the table of contents, not the chapter on the scientific theories",
+   "index": 0,
+   "part_field": "note",
+   "old": "Weighs the descent, evolution and selection theories against geology, embryology, geography, anthropology and philology.",
+   "new": "The table of contents, listing the book's parts, chapters and sections.",
+   "anchor": "CHAPTER III. PEACE BETWEEN RELIGION AND DARWINISM. Sec.1. Darwin. Wallace."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note is missing, and the text here is the end of the contents plus the list of authors cited",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The end of the contents and an index of the authors the book cites.",
+   "anchor": "CHAPTER IV. DARWINISM AND MORAL LIFE. Sec.1. Darwinistic Naturalism and"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "The original German work appeared in 1876",
+   "old": "Germany and Britain, 1880s",
+   "new": "Germany, 1870s"
+  }
+ ],
+ "page": {
+  "hook": "A German theologian's examination of how Darwin's theories bear on philosophy, religion and morality.",
+  "era": "Germany and Britain, 1880s",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense, ornate, argumentative treatise that moves by long citations and counter-arguments rather than events, slow going at first and somewhat more contemplative later.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Evolution",
+   "Religion",
+   "Morality",
+   "Design",
+   "Creation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Weighs the descent, evolution and selection theories against geology, embryology, geography, anthropology and philology.",
+    "anchor": "CHAPTER III. PEACE BETWEEN RELIGION AND DARWINISM. Sec.1. Darwin. Wallace."
+   },
+   {
+    "i": 1,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. DARWINISM AND MORAL LIFE. Sec.1. Darwinistic Naturalism and"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Frames Darwinism's stakes for religion, morality and science, and why its scientific claims must be separated from philosophical extensions.",
+    "anchor": "INTRODUCTION. With the appearance of Darwin's \"Origin of Species,\" on"
+   },
+   {
+    "i": 3,
+    "label": "Part I",
+    "recap": "",
+    "note": "Opens the scientific survey with the origin-of-species problem and the three linked theories of descent, evolution and selection.",
+    "anchor": "PART I. * * * * * THE THEORIES OF"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Lamarck's transmutation views and the indirect preparations from philosophy, comparative anatomy, geology and physics.",
+    "anchor": "CHAPTER I. RISE OF THE DARWINIAN THEORIES. Sec. 1. _Direct Predecessors.--Lamarck._ The first man who"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Darwin's selection theory, Haeckel's followers and pedigree of man, and the modifications proposed by Wagner and Wigand.",
+    "anchor": "CHAPTER II. HISTORY OF THE DARWINIAN THEORIES. Sec. 1. _Darwin._ In order to explain the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Weighs the descent, evolution and selection theories against geology, embryology, geography, anthropology and philology.",
+    "anchor": "CHAPTER III. PRESENT STATE OF THE DARWINIAN THEORIES. Sec. 1. _The Theory of Descent._ The"
+   },
+   {
+    "i": 7,
+    "label": "Book II",
+    "recap": "",
+    "note": "Philosophic problems: where science reaches its limits on the origins of species, self-consciousness, sensation, life and matter.",
+    "anchor": "BOOK II. THE PHILOSOPHIC SUPPLEMENTS AND CONSEQUENCES OF THE DARWINIAN"
+   },
+   {
+    "i": 8,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Supplements from the philosophy of nature on the origins of self-consciousness, moral self-determination, sensation, life and atoms, with critiques.",
+    "anchor": "CHAPTER I. THE NATURO-PHILOSOPHIC SUPPLEMENTS OF THE DARWINIAN THEORIES. Sec. 1. _The Origin of Self-Consciousness and of Free Moral Self-Determination._ If sensation, and its most"
+   },
+   {
+    "i": 9,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Monist rejection of design in nature, the author's reply that chance cannot explain order, and a critique of monism's name.",
+    "anchor": "CHAPTER II. METAPHYSICAL CONCLUSIONS DRAWN FROM THE DARWINIAN THEORIES. Sec. 1. _Elimination of the Idea of Design in the World.--Monism._ From this mechanical view of"
+   },
+   {
+    "i": 10,
+    "label": "Book I",
+    "recap": "",
+    "note": "A historical and critical review of how Darwinism has been received regarding religion and morality.",
+    "anchor": "BOOK I. HISTORICAL AND CRITICAL. * * * * * PLAN OF TREATMENT. In discussing"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Negative views of religion: Buechner's materialism, Strauss's worship of the cosmos, and the agnosticism of Spencer and Lange.",
+    "anchor": "CHAPTER I. MORE OR LESS NEGATIVE POSITION IN REFERENCE TO RELIGION. Sec. 1. _Extreme Negation. L. Buechner and Consistent Materialism._ The common point of beginning"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Attempts to reform religion through Darwinism by Lang, Vischer and Jaeger, with the author's critique.",
+    "anchor": "CHAPTER II. REFORM OF RELIGION, OR AT LEAST OF THE SCIENCE OF RELIGION, THROUGH DARWINISM. Sec. 1. _Heinrich Lang, Friedrich Vischer, Gustav Jaeger._ In passing"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Friendly views of Darwinism and faith from Darwin, Wallace, Owen, Asa Gray, Mivart and German authors.",
+    "anchor": "CHAPTER III. PEACE BETWEEN RELIGION AND DARWINISM. Sec. 1. _Darwin, Wallace, R. Owen, Asa Gray,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Objections that Darwinism undermines morality through egoism and determinism, with the author's assessment.",
+    "anchor": "CHAPTER IV. ANTAGONISM BETWEEN DARWINISM AND MORALITY. Sec. 1. _Objections to Darwinism from an Ethical Standpoint._ From what we said"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Claims that Darwinism reforms morality, from materialists, Haeckel, Strauss, Darwin and the utilitarians.",
+    "anchor": "CHAPTER V. REFORM OF MORALITY THROUGH DARWINISM. Sec. 1. _The Materialists and Monists. Darwin and the English Utilitarians. Gustav Jaeger._ Among those who ascribe to"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Neutral views of morality: Mivart's distinction of moral goods, and Alexander Braun on lordship and descent.",
+    "anchor": "CHAPTER VI. NEUTRALITY AND PEACE BETWEEN DARWINISM AND MORALITY. Sec. 1. _Mivart, Alex. Braun, and"
+   },
+   {
+    "i": 17,
+    "label": "Book II",
+    "recap": "",
+    "note": "The author's analysis, testing Darwin's theories against theism, religion and positive Christianity.",
+    "anchor": "BOOK II. ANALYTICAL. * * * * * PRELIMINARY VIEW. In treating the _religious_ question,"
+   },
+   {
+    "i": 18,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Theism and Darwinism: free inquiry, descent, evolution, selection and design shown to be reconcilable with theism.",
+    "anchor": "CHAPTER I. THE DARWINIAN THEORIES AND THE THEISTIC VIEW OF THE WORLD. A. THE POSITION OF PURELY SCIENTIFIC DARWINISM IN REFERENCE TO THEISM. Sec. 1. _Scientific Investigation and Theism. The Idea of Creation._ At the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Darwinism and Christianity on creation: the six days of Genesis read as divine days, and science's place.",
+    "anchor": "CHAPTER II. THE DARWINIAN THEORIES AND POSITIVE CHRISTIANITY. Sec. 1. _The Creation of the World._ Now that we have come"
+   },
+   {
+    "i": 20,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that naturalistic Darwinism cannot ground firm moral principles, while scientific Darwinism leaves ethics free.",
+    "anchor": "CHAPTER III. DARWINISM AND MORAL PRINCIPLES. Sec. 1. _Darwinistic Naturalism and Moral Principles._ If we"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues naturalism clashes with lived morality, lacking love, self-denial and humility; scientific Darwinism remains at peace with it.",
+    "anchor": "CHAPTER IV. DARWINISM AND MORAL LIFE. Sec. 1. _Darwinistic Naturalism and Moral Life._ Precisely the"
+   },
+   {
+    "i": 22,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Summarizes the gains: religion and morality rest on secure foundations, with free inquiry and harmony of faith and knowledge.",
+    "anchor": "CONCLUSION. If now, having reached our goal, we look back"
+   }
+  ]
+ }
+}

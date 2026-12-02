@@ -1,0 +1,128 @@
+{
+ "id": "23758",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 6 title and recap described a coming storm, but the part opens with the schooner already wrecked; cozy mood replaced with adventurous.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens after the schooner has struck rocks, not as a gale rises",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Rising Gale",
+   "new": "The Roebuck's Plight",
+   "anchor": "The Roebuck had been built, under the direction of Captain"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with the ship already holed on the rocks",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A storm bears down on the schooner, and Noddy must find a way to look after Mollie and himself.",
+   "new": "The Roebuck lies holed and stuck on the rocks, and Noddy must find a way to look after Mollie and himself.",
+   "anchor": "The Roebuck had been built, under the direction of Captain"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a runaway sea voyage with storm and wreck is not cozy",
+   "old": [
+    "contemplative",
+    "cozy"
+   ],
+   "new": [
+    "adventurous",
+    "contemplative"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "A careless boy is scolded by the boatman and must weigh his idle habits against a summons to a more earnest path.",
+  "era": "American river town, mid-1860s",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "cozy"
+  ],
+  "pacing": "Brisk and eventful, with fast action and dialogue-driven scenes that give way now and then to slower, reflective passages on moral lessons.",
+  "pace": 4,
+  "cast": [
+   "Noddy Newman, a restless fourteen-year-old orphan at Woodville, once a vagabond",
+   "Bertha Grant, the kind young mistress of Woodville who has been Noddy's teacher and guide",
+   "Fanny Grant, Bertha's wilful twelve-year-old sister",
+   "Ben, the old boatman at Woodville who sets Noddy his work",
+   "Mollie McClintock, a gentle eleven-year-old girl with a drinking father",
+   "Captain McClintock, a Maine schooner captain given to drink"
+  ],
+  "themes": [
+   "redemption",
+   "duty",
+   "honesty",
+   "adventure",
+   "guilt"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Boat-House Duty",
+    "recap": "Ordered to scrub the boat-house before nine, Noddy resents the chore and lets his temper show.",
+    "note": "",
+    "anchor": "\"Here, Noddy Newman! you haven't washed out the boat-house yet,\""
+   },
+   {
+    "i": 1,
+    "label": "A Locked Door",
+    "recap": "Bertha lectures Noddy on the value of honest work, then shuts him in; he overhears talk of a lawyer and plans to slip away.",
+    "note": "",
+    "anchor": "Bertha was deeply pained at the reckless wrong which her"
+   },
+   {
+    "i": 2,
+    "label": "Turning to the Circus",
+    "recap": "On the run, Noddy imagines making a living as a tumbler and goes looking for the circus head man at Whitestone.",
+    "note": "",
+    "anchor": "When Noddy reached the Glen, he had time to stop"
+   },
+   {
+    "i": 3,
+    "label": "Labor in Albany",
+    "recap": "Penniless in Albany, Noddy tries to earn his fare to Boston by carrying bags, aware that pursuers may be close behind.",
+    "note": "",
+    "anchor": "Boston was two hundred miles distant, and Noddy was principally"
+   },
+   {
+    "i": 4,
+    "label": "A Small Daughter",
+    "recap": "In Boston, Noddy steps in to protect a drunken captain's little girl from jeering street boys and is drawn into their lives.",
+    "note": "",
+    "anchor": "Noddy's duty on the journey to Brighton was to assist"
+   },
+   {
+    "i": 5,
+    "label": "Trouble on Deck",
+    "recap": "Seasick and ordered on deck by a captain who has been drinking, Noddy faces a sudden danger near the schooner.",
+    "note": "",
+    "anchor": "For two days Noddy suffered severely from seasickness, and Mollie"
+   },
+   {
+    "i": 6,
+    "label": "A Rising Gale",
+    "recap": "A storm bears down on the schooner, and Noddy must find a way to look after Mollie and himself.",
+    "note": "",
+    "anchor": "The Roebuck had been built, under the direction of Captain"
+   },
+   {
+    "i": 7,
+    "label": "Homeward",
+    "recap": "Noddy and Mollie return to Woodville, where Noddy expects to be punished for the boat-house fire.",
+    "note": "",
+    "anchor": "The captain of the whale ship very kindly took the"
+   }
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "verdicts": [
+  {
+   "title": "Happy Families",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: The Proposal",
+   "keep": true
+  },
+  {
+   "title": "Meet Cute On The Platform",
+   "keep": true,
+   "issue": "Accurate, but the punchline ('not a normal first meeting') is soft. Also, the text says they had met slightly before ('our acquaintance was so slight'), so this isn't strictly a first meeting."
+  },
+  {
+   "title": "The Omen",
+   "keep": true
+  },
+  {
+   "title": "Marriage Counselor Anna",
+   "keep": true
+  },
+  {
+   "title": "The Black Dress",
+   "keep": true,
+   "issue": "Minor: the setup about Kitty refusing five men comes from line ~4085, before the anchor at 4174. The span still holds the dog look and the quoted line."
+  },
+  {
+   "title": "The Snowstorm",
+   "keep": true
+  },
+  {
+   "title": "The Ears",
+   "keep": true
+  },
+  {
+   "title": "I Love You, Snore",
+   "keep": true,
+   "issue": "Minor: the 'joined by God' paraphrase comes from just before the anchor (line 7335). The span starts at 'for God's sake don't speak like that.'"
+  },
+  {
+   "title": "All Is Over",
+   "keep": true,
+   "issue": "Flag: spice should be 0. The modern text has no damn/hell-tier language. The sexual-content warning is fine."
+  },
+  {
+   "title": "Levin Cam: Snipe Interrupted",
+   "keep": true
+  },
+  {
+   "title": "The Leaf",
+   "keep": true
+  },
+  {
+   "title": "Frou-Frou",
+   "keep": true,
+   "issue": "Minor: 'I scream' overstates it. The text says Anna 'moaned aloud.'"
+  },
+  {
+   "title": "The Carriage Confession",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: Mowing Day",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: Dawn Carriage",
+   "keep": true
+  },
+  {
+   "title": "The Letter",
+   "keep": true
+  },
+  {
+   "title": "Your Lover's Letters",
+   "keep": true,
+   "issue": "Minor conflation: he pushes her back over the portfolio, and later grips her arm so the bracelet leaves red marks and forces her into the seat. Close enough."
+  },
+  {
+   "title": "Levin Cam: The Chalk",
+   "keep": true
+  },
+  {
+   "title": "Fever Forgiveness",
+   "keep": true,
+   "issue": "Minor: Anna demands it, but Karenin is the one who uncovers Vronsky's face and gives him his hand. 'I make Vronsky uncover his face and take his hand' is loose but not wrong in spirit."
+  },
+  {
+   "title": "Italy Arc Unlocked",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: The Shirt",
+   "keep": true
+  },
+  {
+   "title": "Boyfriend's Hobby Phase",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: Not Quite Soon",
+   "keep": true
+  },
+  {
+   "title": "The Birthday Visit",
+   "keep": true
+  },
+  {
+   "title": "The Opera",
+   "keep": true
+  },
+  {
+   "title": "Dolly Visits",
+   "keep": true,
+   "issue": "Order: the anchor is at line 31199 (Part 6, ch. 23), which comes AFTER the next beat, 'Levin Cam: The Stick' (line 29566, Part 6, ch. 15). Stream anchors must ascend, so swap these two. Flag: spice 1 is unjustified; it should be 0."
+  },
+  {
+   "title": "Levin Cam: The Stick",
+   "keep": true,
+   "issue": "Order: this anchor (line 29566) comes before 'Dolly Visits' (31199) in the book. Move this beat ahead of Dolly Visits."
+  },
+  {
+   "title": "The Sick Baby Excuse",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: Kitty Is Jealous",
+   "keep": true
+  },
+  {
+   "title": "The Rizz Check",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: The Birth",
+   "keep": true
+  },
+  {
+   "title": "Divorce By Seance",
+   "keep": true
+  },
+  {
+   "title": "Everything Looks Ugly",
+   "keep": true
+  },
+  {
+   "title": "Home At Ten",
+   "keep": true
+  },
+  {
+   "title": "Vronsky Cam: A Wreck",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: Live For Your Soul",
+   "keep": true,
+   "issue": "Minor: 'all spring' is loose. The fall of Levin's crisis runs into summer."
+  },
+  {
+   "title": "Levin Cam: The Oak",
+   "keep": true
+  },
+  {
+   "title": "Levin Cam: GG",
+   "keep": true
+  }
+ ],
+ "overall": {
+  "voiceOk": true,
+  "accuracyOk": true,
+  "notes": "EDITION: Complete. public/books/1399.txt has all eight Parts (Part One at line 27 through Part Eight at 37519) plus the ending, so no beat fails as 'not in this edition'. ANCHORS/QUOTES: I checked every anchor, endAnchor and quote against the file. All are present; some only match across line breaks, which the build normalizes. In every beat I read, the endAnchor comes after the anchor and the span is one continuous scene. ORDER BUG: 'Dolly Visits' (line 31199) comes before 'Levin Cam: The Stick' (line 29566) in the beat list, but the book has them the other way round. Swap them so anchors ascend. ACCURACY: Solid. The only issues are small: 'I scream' at the races (the text says she moaned), and in Fever Forgiveness, Karenin is the one who uncovers Vronsky's face and gives him his hand. FLAGS: spice is 1 on 'All Is Over' and 'Dolly Visits', but neither has any profanity, so both should be 0. Warnings make sense. Six beats are marked standalone (Happy Families, Ears, Mowing, Chalk, Shirt, Stick), which is a good number. VOICE: It holds. The present-tense first-person stream works, Levin and Vronsky cam tags are used for the other points of view, and the caps-versus-lowercase switching is there. Gamer idiom is used sparingly ('household server is down', 'patch notes just dropped', 'gg. stream's over'). It is tamer than the Hamlet originals: there's no profanity anywhere. That's defensible for this material, but it's lighter than full-send. No beat is flat enough to cut, though 'Meet Cute On The Platform' and 'Boyfriend's Hobby Phase' are the weakest. COVERAGE: Good across Parts 1–8 and the Levin thread. There is one MAJOR GAP: Anna's death is never shown. The stream jumps from 'Home At Ten' (Part 7, ch. 30) to 'Vronsky Cam: A Wreck' ('she's gone'). The station scene (Part 7, ch. 31, around line 37509, 'Lord, forgive me all!') is the book's climax and needs its own beat, probably with a death or self-harm warning and no joke, the way 'The Cup' works in the Hamlet examples. Smaller gaps: Vronsky's suicide attempt (Part 4) and Kitty and Levin's wedding ceremony itself are skipped, which is acceptable."
+ }
+}

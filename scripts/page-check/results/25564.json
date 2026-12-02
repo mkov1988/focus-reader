@@ -1,0 +1,148 @@
+{
+ "id": "25564",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed Ellie's first-met line, a reversed detail about the second fairy, and a part title and recap that gave away how Tom gets past Shiny Wall.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Ellie is asleep, not sick, when Tom first sees her",
+   "index": 2,
+   "old": "Ellie, a little girl in the great house, sick in bed",
+   "new": "Ellie, a little girl asleep in a white bed in the great house"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Tom turns to the gentler sister, not a stricter one",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Unhappy with his lot, Tom turns to the other, stricter-seeming fairy, hoping she will be gentler with him.",
+   "new": "Unhappy with his lot, Tom turns to the gentler of the two fairy sisters, hoping she will let him off more easily.",
+   "anchor": "So when Mrs. Doasyouwouldbedoneby came, Tom asked her; for he"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how Tom gets past the gate",
+   "index": 7,
+   "part_field": "label",
+   "old": "Under the White Gate",
+   "new": "Shiny Wall",
+   "anchor": "And now they came to the edge of the pack,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the part's puzzle is solved",
+   "index": 7,
+   "part_field": "recap",
+   "old": "At the edge of the ice, Tom learns there is no gate and must dive under the floe to reach Mother Carey's pool.",
+   "new": "At the edge of the grinding ice, Tom must find a way past Shiny Wall to reach Mother Carey's pool.",
+   "anchor": "And now they came to the edge of the pack,"
+  }
+ ],
+ "page": {
+  "hook": "A rough, cheerful chimney-sweep boy in a northern town is about to be swept up into a far stranger world.",
+  "era": "Victorian England",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "tragic"
+  ],
+  "pacing": "A brisk opening of flight and transformation gives way to a digressive, wry, episodic voice, full of lectures, comic lists and satire, with moral lessons threaded through the adventures.",
+  "pace": 3,
+  "cast": [
+   "Tom, a ragged, cunning ten-year-old chimney-sweep's boy",
+   "Mr. Grimes, Tom's brutal master, a chimney-sweep",
+   "Ellie, a little girl in the great house, sick in bed",
+   "Sir John Harthover, the hard-drinking, honest squire of Harthover Place",
+   "Mrs. Bedonebyasyoudid, a stern fairy who punishes cruelty",
+   "The Irishwoman, a tall, mysterious stranger who speaks to Tom on the road"
+  ],
+  "themes": [
+   "redemption",
+   "consequence",
+   "kindness",
+   "nature",
+   "growth"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Sweep's Hard Life",
+    "recap": "Tom is a neglected, half-wild chimney-sweep's boy in a northern town, working for the brutal Mr. Grimes and dreaming of something better.",
+    "note": "",
+    "anchor": "ONCE upon a time there was a little chimney-sweep, and"
+   },
+   {
+    "i": 1,
+    "label": "Hue and Cry",
+    "recap": "After a mishap in a grand house, Tom bolts, and the whole household, Sir John among them, chases him across the park.",
+    "note": "",
+    "anchor": "The under gardener, mowing, saw Tom, and threw down his"
+   },
+   {
+    "i": 2,
+    "label": "Waking by the Water",
+    "recap": "Exhausted and far from home, Tom lies down by a stream and wakes to find himself strangely altered.",
+    "note": "",
+    "anchor": "Ah, now comes the most wonderful part of this wonderful"
+   },
+   {
+    "i": 3,
+    "label": "A Moonlit Riverside",
+    "recap": "Drifting down the river by night, Tom watches a rough scene on the bank and sees a face he knows.",
+    "note": "",
+    "anchor": "And, as he went, he had a very strange adventure."
+   },
+   {
+    "i": 4,
+    "label": "The Cabinet of Sweets",
+    "recap": "Tom is set to lessons under a stern fairy and is tempted by a cabinet of sweets he has been told to leave alone.",
+    "note": "",
+    "anchor": "Now you may fancy that Tom was quite good, when"
+   },
+   {
+    "i": 5,
+    "label": "A Second Fairy",
+    "recap": "Unhappy with his lot, Tom turns to the other, stricter-seeming fairy, hoping she will be gentler with him.",
+    "note": "",
+    "anchor": "So when Mrs. Doasyouwouldbedoneby came, Tom asked her; for he"
+   },
+   {
+    "i": 6,
+    "label": "Setting Out Alone",
+    "recap": "Tom must now find his own way toward Shiny Wall, beginning a long and uncertain journey past the edge of the known world.",
+    "note": "",
+    "anchor": "\"Ah!\" said the fairy, \"that is a brave, good boy."
+   },
+   {
+    "i": 7,
+    "label": "Under the White Gate",
+    "recap": "At the edge of the ice, Tom learns there is no gate and must dive under the floe to reach Mother Carey's pool.",
+    "note": "",
+    "anchor": "And now they came to the edge of the pack,"
+   },
+   {
+    "i": 8,
+    "label": "Walking Backward",
+    "recap": "Mother Carey gives Tom a strange rule for his travels, while a crowd of voices urges him to do otherwise.",
+    "note": "",
+    "anchor": "For so it happened to Tom likewise. He was very"
+   },
+   {
+    "i": 9,
+    "label": "The Prison Chimney",
+    "recap": "At a chimney where a familiar, stubborn figure is stuck, Tom tries to help, but much depends on the man himself.",
+    "note": "",
+    "anchor": "So Tom pulled and tugged at the bricks: but he"
+   }
+  ]
+ }
+}

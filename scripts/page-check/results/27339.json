@@ -1,0 +1,133 @@
+{
+ "id": "27339",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing gave away the ending, voice should be third-person, and the last recap hinted at how the book resolves.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals how the book ends",
+   "old": "Brisk, eventful stretches alternate with long reflection and ornate, witty talk, so the story keeps moving despite its talky passages and ends in a quick brawl.",
+   "new": "Brisk, eventful stretches alternate with long reflection and ornate, witty talk, so the story keeps moving despite its talky passages."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "told by an outside narrator about the characters",
+   "old": "other",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at how the final part resolves",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Back in New York, the Cleighs wait for news of the stolen treasures until a delivery arrives at the house.",
+   "new": "Back in New York, the Cleighs wait in their library for news of the stolen treasures.",
+   "anchor": "The Cleigh library was long and wide. There was a"
+  }
+ ],
+ "page": {
+  "hook": "The narrator invites a comfortable reader to leave the humdrum behind and follow a bewildered Shanghai merchant swept into a game of chance.",
+  "era": "Shanghai, just after the Great War",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "Brisk, eventful stretches alternate with long reflection and ornate, witty talk, so the story keeps moving despite its talky passages and ends in a quick brawl.",
+  "pace": 4,
+  "cast": [
+   "Jane Norman, a restless former Red Cross nurse with copper-coloured hair, hungry for adventure",
+   "Cunningham, a limping, handsome rogue and art thief called Slue-Foot",
+   "Captain Dennison Cleigh, a poor American officer estranged from his wealthy father",
+   "Anthony Cleigh, a proud millionaire collector and owner of the yacht Wanderer II",
+   "Ling Foo, a Shanghai merchant of Woosung Road who sells furs, curios and pearls",
+   "Flint, a former beachcomber in the crew with a drinking problem"
+  ],
+  "themes": [
+   "adventure",
+   "chance",
+   "pride",
+   "reconciliation",
+   "piracy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Night in Shanghai",
+    "recap": "A Shanghai merchant is caught up in a strange, stormy night, after the narrator invites the reader to leave the humdrum behind.",
+    "note": "",
+    "anchor": "Humdrum isn't where you live; it's what you are. Perhaps"
+   },
+   {
+    "i": 1,
+    "label": "The Note and the Beads",
+    "recap": "Dennison finds his father's note to Jane, fears she has been lured into a trap, and confronts Cunningham over a string of glass beads.",
+    "note": "",
+    "anchor": "Jane had gone to meet his father. How to secrete"
+   },
+   {
+    "i": 2,
+    "label": "Command of the Yacht",
+    "recap": "Cleigh returns to his yacht to find his guard gone and Cunningham in charge, with a crew that answers to the rogue.",
+    "note": "",
+    "anchor": "Cleigh was not only a big and powerful man--he was"
+   },
+   {
+    "i": 3,
+    "label": "Questions in the Chart House",
+    "recap": "Jane goes to the chart house to learn about the Cleighs and is drawn into talk with Cunningham, whose intentions stay hidden.",
+    "note": "",
+    "anchor": "The third day out they were well below Formosa, which"
+   },
+   {
+    "i": 4,
+    "label": "Dark Thoughts at Sea",
+    "recap": "Furious and afraid for Jane, Dennison broods over Cunningham's power, while Cunningham wrestles with his own despair at the wheel.",
+    "note": "",
+    "anchor": "The space through which Jane had passed held Dennison's gaze"
+   },
+   {
+    "i": 5,
+    "label": "A Restless Crew",
+    "recap": "Cunningham admits the crew is growing restless and misses drink, while Cleigh presses him on the legality of his piracy.",
+    "note": "",
+    "anchor": "\"Oh, that? Well, a fellow ain't much of a pirate"
+   },
+   {
+    "i": 6,
+    "label": "Cunningham's Proposal",
+    "recap": "Cunningham sets out his plan to borrow Cleigh's treasures, while Jane and Dennison test how far his word can be trusted.",
+    "note": "",
+    "anchor": "Cunningham sat down. \"The spirit is willing, Cleigh, but the"
+   },
+   {
+    "i": 7,
+    "label": "After Dark Aboard",
+    "recap": "Drink and tempers run high on the yacht at night, and Jane and Dennison find themselves in danger.",
+    "note": "",
+    "anchor": "Jane and Dennison were alone. \"I wonder,\" he said, \"are"
+   },
+   {
+    "i": 8,
+    "label": "Changing Ships",
+    "recap": "The crew changes ship under tension, Cleigh and Dennison struggle with their pride, and Jane has a request to make of Cleigh.",
+    "note": "",
+    "anchor": "A good deal of orderly commotion took place the following"
+   },
+   {
+    "i": 9,
+    "label": "October at Home",
+    "recap": "Back in New York, the Cleighs wait for news of the stolen treasures until a delivery arrives at the house.",
+    "note": "",
+    "anchor": "The Cleigh library was long and wide. There was a"
+   }
+  ]
+ }
+}

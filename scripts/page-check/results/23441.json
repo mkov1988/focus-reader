@@ -1,0 +1,145 @@
+{
+ "id": "23441",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing named a late plot event, Mohunsleigh's relationship to Betty was wrong, and part 4's title and recap did not match where it begins.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names later plot events, including a flight",
+   "old": "A steady, chatty book of social comedy and detailed description of customs and places, quickening in the second half with a masquerade, a flight and a farm stay.",
+   "new": "A steady, chatty book of social comedy with detailed description of customs and places, growing livelier and more eventful in its second half."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Mohunsleigh (Stan) is Betty's brother, not her cousin",
+   "index": 5,
+   "old": "Mohunsleigh, Betty's eccentric cousin, an earl and big-game hunter",
+   "new": "Mohunsleigh (Stan), Betty's elder brother, a restless big-game hunter"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with meeting Jim in the park, not Sally's confidence",
+   "index": 4,
+   "part_field": "label",
+   "old": "Sally's Confidence",
+   "new": "A Meeting in the Park",
+   "anchor": "Vivace gave such a leap that his leash, which I'd"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the park encounter",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Sally confides a painful part of her past, and a walk in Central Park brings an unexpected encounter for the two friends.",
+   "new": "Walking her dog with Sally, Betty meets Jim Brett again and must manage how much her friend guesses.",
+   "anchor": "Vivace gave such a leap that his leash, which I'd"
+  }
+ ],
+ "page": {
+  "hook": "A spirited girl, newly sent across the ocean, keeps a lively diary of her excitable adventures.",
+  "era": "Early 1900s New York and England",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "A steady, chatty book of social comedy and detailed description of customs and places, quickening in the second half with a masquerade, a flight and a farm stay.",
+  "pace": 3,
+  "cast": [
+   "Lady Betty Bulkeley, spirited eighteen-year-old English girl who narrates, sent to visit America",
+   "Mrs. Stuyvesant-Knox (Mrs. Ess Kay), glittering widowed American hostess and Betty's chaperone",
+   "Sally Woodburn, soft-spoken Southern friend of Mrs. Ess Kay, sympathetic to Betty",
+   "Jim Brett, tall, brown-faced, rough-looking man Betty first sees travelling in the steerage",
+   "Potter Parker, Mrs. Ess Kay's brother, a brash army lieutenant and persistent suitor",
+   "Mohunsleigh, Betty's eccentric cousin, an earl and big-game hunter"
+  ],
+  "themes": [
+   "America",
+   "courtship",
+   "class",
+   "friendship",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Restless Opening at Battlemead",
+    "recap": "Eighteen-year-old Lady Betty feels unsettled after a letter arrives, and she overhears her mother wondering what is to be done with her.",
+    "note": "",
+    "anchor": "I don't know yet whether I'm pleased or not, but"
+   },
+   {
+    "i": 1,
+    "label": "Ten Days at Sea",
+    "recap": "Betty crosses the ocean for the first time, meeting new friends and facing social pressures under her chaperone Mrs. Stuyvesant-Knox's watchful eye.",
+    "note": "",
+    "anchor": "Only ten days have passed, but I feel as if"
+   },
+   {
+    "i": 2,
+    "label": "A Dancing Crowd",
+    "recap": "Betty watches dancing among the steerage passengers, and an alarming moment on deck draws a stranger into the action.",
+    "note": "",
+    "anchor": "But it was on the fourth day that the climax"
+   },
+   {
+    "i": 3,
+    "label": "Coney Island and West Point",
+    "recap": "Betty enjoys the noisy amusements of Coney Island, then the cadets at West Point, where admirers begin to gather around her.",
+    "note": "",
+    "anchor": "I could hardly have supposed that there were as many"
+   },
+   {
+    "i": 4,
+    "label": "Sally's Confidence",
+    "recap": "Sally confides a painful part of her past, and a walk in Central Park brings an unexpected encounter for the two friends.",
+    "note": "",
+    "anchor": "Vivace gave such a leap that his leash, which I'd"
+   },
+   {
+    "i": 5,
+    "label": "Lunch Before the Crowds",
+    "recap": "On the train to Newport, Potter hurries the party into the dining car to eat before the crowds of Americans fill it.",
+    "note": "",
+    "anchor": "\"Talking of eating, it's lunch-time,\" said Potter. \"There'll be a"
+   },
+   {
+    "i": 6,
+    "label": "Arrival at Newport",
+    "recap": "Betty finds the village quieter than she expected, until the carriages and motors of the Newport season gather at the station.",
+    "note": "",
+    "anchor": "I had heard so much that was dazzling about Newport,"
+   },
+   {
+    "i": 7,
+    "label": "The Masked Affair",
+    "recap": "Mrs. Ess Kay's mysterious fancy-dress party begins, and Betty, sheltering in a maze, is drawn into a strange entertainment.",
+    "note": "",
+    "anchor": "At last the night came. The invitations were for ten"
+   },
+   {
+    "i": 8,
+    "label": "Potter Presses His Suit",
+    "recap": "After a family wedding, Potter corners Betty and urges her to accept him, while her family's expectations weigh on her.",
+    "note": "",
+    "anchor": "It was then that my greatest troubles began. On a"
+   },
+   {
+    "i": 9,
+    "label": "Visitors Arrive",
+    "recap": "Stan and Mrs. Ess Kay arrive to fetch Betty home, and a daring ride on a wild horse draws everyone's attention.",
+    "note": "",
+    "anchor": "There was a sound in the distance; voices shouting, but"
+   }
+  ]
+ }
+}

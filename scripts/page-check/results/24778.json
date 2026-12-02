@@ -1,0 +1,88 @@
+{
+ "id": "24778",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named the publisher; removed it. Everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "names the publisher, which is edition detail",
+   "old": "Victorian England, Frederick Warne era",
+   "new": "Victorian England"
+  }
+ ],
+ "page": {
+  "hook": "Familiar nursery tales, from Red Riding-Hood to Jack and the Bean-stalk, illustrated for the youngest readers.",
+  "era": "Victorian England, Frederick Warne era",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "Quick and plain: brisk prose retellings of familiar tales, then light, singsong rhymes and short pieces on animal pets that can be read in any order.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "childhood",
+   "fairy-tales",
+   "rhymes",
+   "animals",
+   "mischief"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Red Riding-Hood",
+    "recap": "A prose retelling of the tale of the girl in the scarlet hood, sent to her grandmother's cottage through the forest, where she meets a wolf.",
+    "note": "",
+    "anchor": "Once upon a time there lived on the borders of"
+   },
+   {
+    "i": 1,
+    "label": "Puss in Boots",
+    "recap": "A retelling of the tale of a miller's youngest son, who inherits only a cat that asks for boots and a bag to win him a fortune.",
+    "note": "",
+    "anchor": "Once upon a time there was a miller who had"
+   },
+   {
+    "i": 2,
+    "label": "Old Mother Hubbard",
+    "recap": "The rhyme of a dame with a bare cupboard and her remarkable dog, who performs a string of tricks while she is out on errands.",
+    "note": "",
+    "anchor": "Old Mother Hubbard Went to the cupboard To get her"
+   },
+   {
+    "i": 3,
+    "label": "Jack and the Bean-Stalk",
+    "recap": "A retelling of the tale of a poor widow's son who trades the family cow for magic beans and climbs a great stalk to a giant's castle.",
+    "note": "",
+    "anchor": "Once upon a time there was a poor widow who"
+   },
+   {
+    "i": 4,
+    "label": "Tom Thumb's Adventures",
+    "recap": "A retelling of the tale of a tiny boy born to a childless couple, and of the mischief and dangers that follow him.",
+    "note": "",
+    "anchor": "In the days of good king Arthur there lived a"
+   },
+   {
+    "i": 5,
+    "label": "Cinderella",
+    "recap": "A retelling of the tale of a mistreated girl left at home when her sisters go to the king's ball, and of her fairy godmother.",
+    "note": "",
+    "anchor": "Cinderella's mother died while she was a very little child,"
+   },
+   {
+    "i": 6,
+    "label": "Punch and Judy",
+    "recap": "A short puppet-show piece in which the quarrelling Punch and Judy fight, with the baby caught up in their dispute.",
+    "note": "",
+    "anchor": "Mr. Punch and his wife Led a terrible life, Very"
+   }
+  ]
+ }
+}

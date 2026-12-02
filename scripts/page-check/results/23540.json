@@ -1,0 +1,122 @@
+{
+ "id": "23540",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook was misleading, and part 2's title and recap did not match where its text begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "makes the aunt and housekeeper two people and describes only the opening scene",
+   "old": "A lively girl begs her strict aunt for a party, and the fussy housekeeper finally agrees after a sharp lecture.",
+   "new": "A lively, willful little girl and her twin cousin tumble through mischief, homesick visits and small lessons in this gentle, funny story of childhood."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the lost girls being found",
+   "index": 1,
+   "part_field": "label",
+   "old": "Into the Woods",
+   "new": "Home Again",
+   "anchor": "But before the robins had had time to cover them"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the rescue, not the wandering off",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Flaxie and her twin cousin Milly wander off on an adventure, and the household grows anxious about where they have gone.",
+   "new": "Preston and the boys find the little wanderers and carry them home, and Flaxie must face her family after her adventure.",
+   "anchor": "But before the robins had had time to cover them"
+  }
+ ],
+ "page": {
+  "hook": "A lively girl begs her strict aunt for a party, and the fussy housekeeper finally agrees after a sharp lecture.",
+  "era": "American small town, 1880s",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Brisk, episodic scenes with lively dialogue and quick shifts of mood, plainly told with light humor.",
+  "pace": 4,
+  "cast": [
+   "Flaxie Frizzle, a lively, willful six-year-old and the daughter of Dr. Gray",
+   "Milly Allen, Flaxie's gentle twin cousin from Hilltop",
+   "Auntie Prim, the strict, spectacled aunt who keeps house for the Grays",
+   "Mrs. Gray, Flaxie's kind, patient mother",
+   "Preston Gray, Flaxie's thoughtful older brother",
+   "Miss Pike, the homely schoolteacher at Hilltop"
+  ],
+  "themes": [
+   "childhood",
+   "kindness",
+   "family",
+   "mischief",
+   "courage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Party Request",
+    "recap": "Flaxie begs her strict aunt for a birthday party, and the aunt agrees only on conditions that make the invitations awkward.",
+    "note": "",
+    "anchor": "\"O Auntie Prim, _may_ I have a party? I'll give"
+   },
+   {
+    "i": 1,
+    "label": "Into the Woods",
+    "recap": "Flaxie and her twin cousin Milly wander off on an adventure, and the household grows anxious about where they have gone.",
+    "note": "",
+    "anchor": "But before the robins had had time to cover them"
+   },
+   {
+    "i": 2,
+    "label": "A Lonesome Visit",
+    "recap": "Back at home, Flaxie is scolded by her mother and then sent to visit Hilltop without Milly, who is away.",
+    "note": "",
+    "anchor": "Flaxie came down to breakfast next morning feeling rather humble,"
+   },
+   {
+    "i": 3,
+    "label": "Trouble at Hilltop",
+    "recap": "Flaxie struggles with anger and homesickness during her stay at Hilltop, and a sick girl nearby needs someone's kindness.",
+    "note": "",
+    "anchor": "Aunt Charlotte ran to the door with the baby, calling"
+   },
+   {
+    "i": 4,
+    "label": "The House by the School",
+    "recap": "At school, Flaxie and Milly build a secret playhouse behind the schoolhouse, away from the teacher's notice.",
+    "note": "",
+    "anchor": "\"Well, darling,\" said Aunt Charlotte at noon, \"you said you"
+   },
+   {
+    "i": 5,
+    "label": "A Strange Christmas Night",
+    "recap": "Flaxie feels left out of the church Christmas trimming and goes out into the cold.",
+    "note": "",
+    "anchor": "\"You dear little thing,\" said Aunt Charlotte, coming into the"
+   },
+   {
+    "i": 6,
+    "label": "Troubles for Preston",
+    "recap": "Preston's failing eyesight is noticed, and the family faces a journey to New York while Flaxie and Milly try to cheer him.",
+    "note": "",
+    "anchor": "\"Oh, we had such an elegant time up there on"
+   },
+   {
+    "i": 7,
+    "label": "Toward the Picnic",
+    "recap": "On the way to a picnic, Flaxie and Milly are followed by the Proudfit children, and a baby is left near the river.",
+    "note": "",
+    "anchor": "\"Never saw such folks for jelly; they eat it by"
+   }
+  ]
+ }
+}

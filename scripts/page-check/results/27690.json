@@ -1,0 +1,143 @@
+{
+ "id": "27690",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One part title spoiled the mother's death, and the last recap did not match the text where that part begins.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Seen while reading part 1, 'Alone' gives away the mother's death",
+   "index": 2,
+   "part_field": "label",
+   "old": "Alone on the Road",
+   "new": "On the Road North",
+   "anchor": "She had not walked far before she saw in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text opens with grandfather and granddaughter together, not a gathering",
+   "index": 11,
+   "part_field": "recap",
+   "old": "On Vulfran's birthday, thousands of workers gather at the chateau to honour him.",
+   "new": "Grandfather and granddaughter at last, Vulfran and Perrine share a tender hour, while the household and workers prepare to celebrate at the chateau.",
+   "anchor": "Fabry had left the room, leaving the grandfather and his"
+  }
+ ],
+ "page": {
+  "hook": "A young girl takes a hard road into a strange life, and her quiet loyalty starts to shape the people around her.",
+  "era": "France, 19th century countryside",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "Eventful and plainly told, it moves briskly from city to country to factory, lingering on Perrine's hunger and worries, and grows more emotional toward the end.",
+  "pace": 4,
+  "cast": [
+   "Perrine, a girl of about thirteen travelling with her sick mother in a faded photographer's caravan",
+   "Vulfran Paindavoine, the blind, powerful master of the Maraucourt factories",
+   "Palikare, Perrine's stubborn Greek donkey, fond of thistles and wine",
+   "La Rouquerie, a rag-picker who buys and sells odds and ends",
+   "Rosalie, a cheerful young factory girl in Maraucourt",
+   "Talouel, the harsh foreman who bullies the workers"
+  ],
+  "themes": [
+   "loyalty",
+   "poverty",
+   "family",
+   "work",
+   "grief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Arrival at the Gates",
+    "recap": "Perrine and her sick mother reach Paris with a donkey and a battered caravan, hoping to find a cheap place to stay.",
+    "note": "",
+    "anchor": "It was Saturday afternoon about 3 o'clock. There was the"
+   },
+   {
+    "i": 1,
+    "label": "Searching for a Doctor",
+    "recap": "Perrine pays for a doctor and medicines, but the family's small savings are running low and hard choices loom.",
+    "note": "",
+    "anchor": "Many times that night Perrine, lying beside her mother, had"
+   },
+   {
+    "i": 2,
+    "label": "Alone on the Road",
+    "recap": "Penniless and on her own, Perrine walks the dusty roads toward Maraucourt, facing hunger, thirst and a violent storm.",
+    "note": "",
+    "anchor": "She had not walked far before she saw in the"
+   },
+   {
+    "i": 3,
+    "label": "Work at the Factory",
+    "recap": "Perrine takes a job pushing trucks at the Maraucourt works, where a harsh foreman and crowded lodgings test her.",
+    "note": "",
+    "anchor": "When she reached the road a loud whistle was heard,"
+   },
+   {
+    "i": 4,
+    "label": "An Interpreter's Chance",
+    "recap": "Summoned because she speaks English, Perrine is sent to help two machinists and must prove herself to the factory master.",
+    "note": "",
+    "anchor": "If Rosalie had not spoken to Perrine of the near"
+   },
+   {
+    "i": 5,
+    "label": "Money for New Clothes",
+    "recap": "Given money for clothes and a place in the offices, Perrine feels both joy and anxiety about what the blind master expects.",
+    "note": "",
+    "anchor": "She went to the counting house, and after the chief"
+   },
+   {
+    "i": 6,
+    "label": "Shopping in Maraucourt",
+    "recap": "Perrine, in ragged clothes, enters the finest shop in town with an order from the factory, and the shopkeepers treat her with contempt.",
+    "note": "",
+    "anchor": "Just near the church she found Mme. Lachaise's shop. It"
+   },
+   {
+    "i": 7,
+    "label": "Questions About Her Lodgings",
+    "recap": "Vulfran accuses Perrine of lying about where she has lived, and she offers to let Rosalie confirm her account.",
+    "note": "",
+    "anchor": "\"You told me that you lodged at Mother Françoise's house."
+   },
+   {
+    "i": 8,
+    "label": "A Letter From Dacca",
+    "recap": "A letter from India arrives, and Perrine is ordered to translate it in secret while others try to learn what it says.",
+    "note": "",
+    "anchor": "The first thing that M. Vulfran did upon reaching his"
+   },
+   {
+    "i": 9,
+    "label": "A Visitor Arrives",
+    "recap": "A banker comes from Amiens with word from Bosnia about Vulfran's son, and the old man must face what the news means.",
+    "note": "",
+    "anchor": "The next day the banker from Amiens called at the"
+   },
+   {
+    "i": 10,
+    "label": "A Call to Act",
+    "recap": "Vulfran is sunk in apathy, and Perrine urges him to do something for the workers and their families.",
+    "note": "",
+    "anchor": "As the days passed M. Vulfran became very weak. At"
+   },
+   {
+    "i": 11,
+    "label": "A Day at the Chateau",
+    "recap": "On Vulfran's birthday, thousands of workers gather at the chateau to honour him.",
+    "note": "",
+    "anchor": "Fabry had left the room, leaving the grandfather and his"
+   }
+  ]
+ }
+}

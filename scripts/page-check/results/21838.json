@@ -1,0 +1,153 @@
+{
+ "id": "21838",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing line revealed the prison scenes, part 5 recap told its outcome, and part 7 title and recap described the arrest instead of Coursegol's return.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the late imprisonment",
+   "old": "A vivid, eventful opening gives way to long passages of talk and inner conflict, then quickens through the Revolution into tense, emotional prison scenes and a dramatic climax.",
+   "new": "A vivid, eventful opening gives way to long passages of talk and inner conflict, then quickens through the Revolution into tense, emotional scenes and a dramatic climax."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the pursuit turns out",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Antoinette secretly leaves the Reeds to chase Philip to France, and Mr. Reed fails to catch her.",
+   "new": "Antoinette secretly leaves the Reeds' home to follow Philip to France, alone and with little money.",
+   "anchor": "This cry was upon her lips when she woke. She"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "arrest happens before this part, near eleven at night",
+   "index": 7,
+   "part_field": "label",
+   "old": "Arrested Before Dawn",
+   "new": "Coursegol Comes Home",
+   "anchor": "He uttered these words with great energy and enthusiasm as"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the previous part; this one follows Coursegol",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Philip is found hiding in Vauquelas's house, Dolores's claim of marriage is not believed, and both are taken away.",
+   "new": "Coursegol returns at midnight to find Dolores and Philip taken, and must discover where they are held and how to free them.",
+   "anchor": "He uttered these words with great energy and enthusiasm as"
+  }
+ ],
+ "page": {
+  "hook": "In 1770 a young woman hurries through a stormy dawn along a river in southern France, carrying her newborn infant to shelter.",
+  "era": "Southern France, 1770",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "thrilling"
+  ],
+  "pacing": "A vivid, eventful opening gives way to long passages of talk and inner conflict, then quickens through the Revolution into tense, emotional prison scenes and a dramatic climax.",
+  "pace": 3,
+  "cast": [
+   "Dolores, a gypsy foundling raised as the Marquis's adopted daughter",
+   "Philip de Chamondrin, the Marquis's son, an officer who loves Dolores",
+   "Antoinette de Mirandol, a wealthy orphaned heiress raised in Louisiana who loves Philip",
+   "Coursegol, the chateau servant and former cavalryman devoted to Dolores",
+   "Tiepoletta, a young Bohemian woman who flees her tribe with her infant daughter",
+   "Marquis Hector de Chamondrin, the impoverished noble who adopts Dolores"
+  ],
+  "themes": [
+   "sacrifice",
+   "love",
+   "revolution",
+   "loyalty",
+   "rivalry"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Flight Through Storm",
+    "recap": "A young Bohemian woman hurries through a gale toward the Pont du Gard with her newborn, having fled a tribe that meant to take the child.",
+    "note": "",
+    "anchor": "Early one morning in the month of March, 1770, a"
+   },
+   {
+    "i": 1,
+    "label": "Arrival at the Chateau",
+    "recap": "A stranger collapses at a chateau door with an infant beside her, and the household must decide what to do with them.",
+    "note": "",
+    "anchor": "The man who appeared at the door was young, and,"
+   },
+   {
+    "i": 2,
+    "label": "A Letter of Grief",
+    "recap": "Philip, posted at Versailles, receives news of his mother's death and a startling confession from Dolores about her true birth.",
+    "note": "",
+    "anchor": "A fortnight later, Philip, who was stationed at Versailles with"
+   },
+   {
+    "i": 3,
+    "label": "Paris Under Terror",
+    "recap": "In 1792 Coursegol and Dolores arrive in a Paris gripped by massacre, seeking shelter and hoping to find Philip alive.",
+    "note": "",
+    "anchor": "On the third of September, 1792, about eleven o'clock in"
+   },
+   {
+    "i": 4,
+    "label": "Reunion in London",
+    "recap": "In exile near London, Antoinette waits impatiently for Philip, whose visit brings news of a dangerous new mission.",
+    "note": "",
+    "anchor": "On the first Sunday in the month of September, 1793,"
+   },
+   {
+    "i": 5,
+    "label": "Antoinette Flees to Paris",
+    "recap": "Antoinette secretly leaves the Reeds to chase Philip to France, and Mr. Reed fails to catch her.",
+    "note": "",
+    "anchor": "This cry was upon her lips when she woke. She"
+   },
+   {
+    "i": 6,
+    "label": "Dolores in Hiding",
+    "recap": "Dolores lives lonely and anxious in Vauquelas's house while Coursegol works outside, until a stormy night brings an unexpected intruder.",
+    "note": "",
+    "anchor": "Several months had passed since Dolores and Coursegol had taken"
+   },
+   {
+    "i": 7,
+    "label": "Arrested Before Dawn",
+    "recap": "Philip is found hiding in Vauquelas's house, Dolores's claim of marriage is not believed, and both are taken away.",
+    "note": "",
+    "anchor": "He uttered these words with great energy and enthusiasm as"
+   },
+   {
+    "i": 8,
+    "label": "Coursegol Hunts the Prisons",
+    "recap": "Coursegol presses Vauquelas for a release order and searches the prisons to learn where the two are held.",
+    "note": "",
+    "anchor": "This plan delighted Coursegol. That same evening they made the"
+   },
+   {
+    "i": 9,
+    "label": "Antoinette Arrives in Prison",
+    "recap": "Antoinette turns up in the Conciergerie cell with Dolores, and Philip's divided heart is laid bare.",
+    "note": "",
+    "anchor": "A fortnight had elapsed since Dolores first entered the Conciergerie."
+   },
+   {
+    "i": 10,
+    "label": "The Name Called",
+    "recap": "Antoinette is summoned to the Tribunal, and Dolores secretly answers for her, risking her own life.",
+    "note": "",
+    "anchor": "And yielding to an irresistible impulse, she threw herself into"
+   }
+  ]
+ }
+}

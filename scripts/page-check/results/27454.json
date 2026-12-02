@@ -1,0 +1,140 @@
+{
+ "id": "27454",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a wrong hook and era, and removed spoilers from the pacing line and one part recap.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "Croyden himself is ruined; he is not a wealthy idler watching his friends' losses",
+   "old": "When a big brokerage house collapses, a wealthy idler learns that his friends have lost more than he expected.",
+   "new": "Ruined when a great brokerage fails, a society clubman retreats to an inherited Eastern Shore house and finds an old letter hinting at buried treasure."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the club is in Northumberland, not New York",
+   "old": "New York club society, early 1900s",
+   "new": "Eastern Shore, early 1900s"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names the late ransom plot",
+   "old": "Talky, ornate courtship and description give way to brisk banter, then a faster run of treasure hunting, threats and a ransom plot.",
+   "new": "Talky, ornate courtship and description give way to brisk banter, then a faster, more eventful final stretch."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the walk turns out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Elaine and Davila set out for a walk through town, and a stranger's polite approach turns the evening dangerous.",
+   "new": "Elaine and Davila set out for an evening walk through town, though Davila warns it is unwise to go beyond it unescorted.",
+   "anchor": "They went upstairs, changed quickly to street attire, and set"
+  }
+ ],
+ "page": {
+  "hook": "When a big brokerage house collapses, a wealthy idler learns that his friends have lost more than he expected.",
+  "era": "New York club society, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Talky, ornate courtship and description give way to brisk banter, then a faster run of treasure hunting, threats and a ransom plot.",
+  "pace": 3,
+  "cast": [
+   "Geoffrey Croyden, a ruined Northumberland clubman who inherits an old house, Clarendon",
+   "Colin Macloud, his blunt, loyal, teasing friend from the club",
+   "Elaine Cavendish, a wealthy Northumberland belle whom Croyden loves",
+   "Davila Carrington, the spirited Hampton granddaughter of Captain Carrington",
+   "Moses, the aged, devoted servant who keeps Clarendon",
+   "Montecute Mattison, a spiteful clubman and rich man's son"
+  ],
+  "themes": [
+   "fortune",
+   "ruin",
+   "love",
+   "treasure",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Bad News at the Club",
+    "recap": "At the Northumberland Club, word comes that a great brokerage house has failed, and Croyden and his friends hear how the ruin will touch them.",
+    "note": "",
+    "anchor": "\"The expected has happened, I see,\" said Macloud, laying aside"
+   },
+   {
+    "i": 1,
+    "label": "A Quiet Departure",
+    "recap": "Nearly penniless, Croyden decides to leave town quietly for a small Eastern Shore place rather than face his old set.",
+    "note": "",
+    "anchor": "\"There isn't going to be any dropping overboard by accident"
+   },
+   {
+    "i": 2,
+    "label": "Arriving at Clarendon",
+    "recap": "Croyden reaches sleepy Hampton, meets the old caretaker Moses, and learns that the shabby country house is now his.",
+    "note": "",
+    "anchor": "Croyden left Northumberland in the morning--and his economy began with"
+   },
+   {
+    "i": 3,
+    "label": "The Hidden Letter",
+    "recap": "In a secret drawer of an old desk, Croyden finds a faded letter that speaks of a fortune buried on a named point of land.",
+    "note": "",
+    "anchor": "It was yellow with age, and, when Croyden took it"
+   },
+   {
+    "i": 4,
+    "label": "A Stranger at the Gate",
+    "recap": "Returning from a visit, Croyden is stopped by a well-dressed stranger who seems to know more about his secret than he should.",
+    "note": "",
+    "anchor": "He strode quickly down the walk to the street and"
+   },
+   {
+    "i": 5,
+    "label": "Teasing at Carrington's",
+    "recap": "Croyden and Davila trade lively banter about their absent friend Macloud and whether he will soon return to Hampton.",
+    "note": "",
+    "anchor": "\"Probably on account of old Parmenter's restriction that it be"
+   },
+   {
+    "i": 6,
+    "label": "Mail from the City",
+    "recap": "Macloud arrives with a stack of letters, among them a broker's surprising offer for Croyden's bonds that makes him wary.",
+    "note": "",
+    "anchor": "Macloud arrived the next day, bringing for his host a"
+   },
+   {
+    "i": 7,
+    "label": "Elaine Waits Upstairs",
+    "recap": "Elaine has come to Hampton at Davila's invitation and waits to meet Croyden, unsure how he will greet her.",
+    "note": "",
+    "anchor": "Miss Cavendish was standing behind the curtains in the window"
+   },
+   {
+    "i": 8,
+    "label": "An Evening Walk",
+    "recap": "Elaine and Davila set out for a walk through town, and a stranger's polite approach turns the evening dangerous.",
+    "note": "",
+    "anchor": "They went upstairs, changed quickly to street attire, and set"
+   },
+   {
+    "i": 9,
+    "label": "Money Carried South",
+    "recap": "Macloud hurries to New York to turn Croyden's holdings into cash, while delays press hard on those waiting in Hampton.",
+    "note": "",
+    "anchor": "Macloud went to New York on the evening train. He"
+   }
+  ]
+ }
+}

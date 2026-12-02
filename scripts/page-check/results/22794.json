@@ -1,0 +1,156 @@
+{
+ "id": "22794",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Misleading hook, and outcome spoilers in parts 1, 6 and 7.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes the opening scene as if it were a story; the book is sketches of sailor life",
+   "old": "Young apprentices on a fleet of sailing ships wait for a fair wind, and their rivalries are ready to boil over.",
+   "new": "A shipowner who began as an apprentice recalls life aboard 19th-century sailing ships: storms, rotten brigs, forecastle hardships and coast villages."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals how the episode resolves",
+   "index": 1,
+   "part_field": "label",
+   "old": "A Hidden Leak Found",
+   "new": "The Leaking Brig",
+   "anchor": "Every man in a couple of minutes had put his"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Exhausted pumpers on a foundering brig search for the source of the water, and a young hand finds the hole in the deck.",
+   "new": "Exhausted crewmen pump a leaking brig as the water gains on them, and they signal passing vessels for help.",
+   "anchor": "Every man in a couple of minutes had put his"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals her fate",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A young woman wronged by her father's assistant is cast out by the squire and, dying, asks to be brought home.",
+   "new": "A beloved young woman is betrayed by her fiancé, her father's assistant, and sorrow falls on the village.",
+   "anchor": "Yet amid all the simple charm of the people and"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the sinking",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A squall sinks a companion barque, and news of the captain's family and the crew reaches home months later.",
+   "new": "Years later, Norman Burnside's full-rigged ship races a new, crank barque down the China seas through the night.",
+   "anchor": "Many years after, two vessels were racing down the China"
+  }
+ ],
+ "page": {
+  "hook": "Young apprentices on a fleet of sailing ships wait for a fair wind, and their rivalries are ready to boil over.",
+  "era": "Northeast English coast, 19th century",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "Brisk, anecdotal sea and village sketches alternate with long, ornate, moralising digressions on sailors' customs, food and grievances, so the book reads at an unhurried, steady rhythm.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "seafaring",
+   "hardship",
+   "faith",
+   "class",
+   "duty"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Rival Apprentices Meet",
+    "recap": "Apprentices from collier brigs and southern-bound ships settle a dispute over seamanship and status with a fistfight, then make peace before sailing.",
+    "note": "",
+    "anchor": "There was a large fleet of sailing brigs, barques and"
+   },
+   {
+    "i": 1,
+    "label": "A Hidden Leak Found",
+    "recap": "Exhausted pumpers on a foundering brig search for the source of the water, and a young hand finds the hole in the deck.",
+    "note": "",
+    "anchor": "Every man in a couple of minutes had put his"
+   },
+   {
+    "i": 2,
+    "label": "Old Brig and Her Captain",
+    "recap": "A rotten collier brig and her dignified, illiterate, parsimonious master are introduced, along with the crew's grievance over their food.",
+    "note": "",
+    "anchor": "The _Cauducas_ was a brig of 120 tons dead-weight. She"
+   },
+   {
+    "i": 3,
+    "label": "Macvie Leaves for Sea",
+    "recap": "A pious Scottish family opposes their clever son's choice of a sea career, but he goes anyway, hoping to rise to command and ownership.",
+    "note": "",
+    "anchor": "Archie Macvie's father, who was an elder of a Presbyterian"
+   },
+   {
+    "i": 4,
+    "label": "Waiting at Scutari Anchorage",
+    "recap": "Captain Macvie anchors at Scutari with war supplies, but official delay and the danger of brigands keep his ship idle during the Crimean campaign.",
+    "note": "",
+    "anchor": "The following night the wind had fallen away to a"
+   },
+   {
+    "i": 5,
+    "label": "A Quarrel with the Squire",
+    "recap": "The village preacher Burnside is told by the squire to stop his religious talk, and he refuses, with sketches of his family and village.",
+    "note": "",
+    "anchor": "When Burnside was having a stroll one morning with a"
+   },
+   {
+    "i": 6,
+    "label": "Grief on the Estate",
+    "recap": "A young woman wronged by her father's assistant is cast out by the squire and, dying, asks to be brought home.",
+    "note": "",
+    "anchor": "Yet amid all the simple charm of the people and"
+   },
+   {
+    "i": 7,
+    "label": "Reports from the China Seas",
+    "recap": "A squall sinks a companion barque, and news of the captain's family and the crew reaches home months later.",
+    "note": "",
+    "anchor": "Many years after, two vessels were racing down the China"
+   },
+   {
+    "i": 8,
+    "label": "Forecastle Life",
+    "recap": "The author describes cramped sailor quarters, the men's pride in kit and craft, and an old illiterate seaman he taught to read.",
+    "note": "",
+    "anchor": "The modern sailor can have no idea of the hardships"
+   },
+   {
+    "i": 9,
+    "label": "Grub",
+    "recap": "The author describes the crew's food, water rations, grumbling songs and the hardships of short provisions at sea.",
+    "note": "",
+    "anchor": "In the extreme end of the forecastle, above what is"
+   },
+   {
+    "i": 10,
+    "label": "Miscellaneous",
+    "recap": "Tidal harbour stories, a keelman's mishap and sailing-ship dangers on the St Lawrence and Atlantic are recalled, ending with a plea for the merchant service.",
+    "note": "",
+    "anchor": "Fifty or sixty years ago the N.E. coast ports were"
+   }
+  ]
+ }
+}

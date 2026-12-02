@@ -1,0 +1,109 @@
+{
+ "id": "27449",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named places instead of a time period, and voice was wrong because most tales are first-person.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names places, not a time",
+   "old": "Northumbrian borderlands, Roman Wall",
+   "new": "Roman times to nineteenth century"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "most tales are narrated in first person",
+   "old": "third-person",
+   "new": "first-person"
+  }
+ ],
+ "page": {
+  "hook": "Tales of ghosts and uncanny goings-on across the Northumbrian borderlands, each set in a real and recognisable place.",
+  "era": "Northumbrian borderlands, Roman Wall",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "pastoral"
+  ],
+  "pacing": "Each tale moves briskly through its eerie events, in plain or dialect speech, broken by interludes of antiquarian talk and ornate description.",
+  "pace": 3,
+  "cast": [
+   "Deacon Abercrombie, a sinister Edinburgh goldsmith and the narrator's uncle",
+   "Brownie, the mute orphan serving boy in the goldsmith's house",
+   "Sandie, a diver and Oxford undergraduate on a reading party",
+   "Reverend Alexander Macgregor, the stern, witty minister of Bleakhope",
+   "Castus, a Roman standard-bearer on Hadrian's Wall",
+   "Penchrysa, a proud moorland princess"
+  ],
+  "themes": [
+   "ghosts",
+   "murder",
+   "superstition",
+   "vengeance",
+   "borderlands"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Troubled Apprentice",
+    "recap": "A young Edinburgh apprentice distrusts his eccentric goldsmith uncle and fears for the mute serving boy in the man's power.",
+    "note": "",
+    "anchor": "'_'Twill be a black day for auld Scotland when she"
+   },
+   {
+    "i": 1,
+    "label": "Hounds on the Fell",
+    "recap": "A hunt loses its quarry on a Border fell, and an old shepherd tells the rider of a strange hunt he once overheard.",
+    "note": "",
+    "anchor": "The Border hounds had gone right away up Redewater after"
+   },
+   {
+    "i": 2,
+    "label": "The Reading Party",
+    "recap": "Oxford reading-party members make a disturbing discovery in a deep pool and are drawn toward a lonely moorland farmhouse.",
+    "note": "",
+    "anchor": "We--that is, the four members of our Oxford reading party--were"
+   },
+   {
+    "i": 3,
+    "label": "Cathedral Feast",
+    "recap": "At a rich dinner in Durham, a Minor Canon is unsettled by a vision bound up with the cathedral's faith and gallantry.",
+    "note": "",
+    "anchor": "A cloud hung over the bishopric--the ancient patrimony of Saint"
+   },
+   {
+    "i": 4,
+    "label": "The Rector's Hound",
+    "recap": "A young man visiting his uncle's rectory sets out to investigate strange sights said to haunt the old castle park.",
+    "note": "",
+    "anchor": "'When you saw the dog, my dear,' said my uncle,"
+   },
+   {
+    "i": 5,
+    "label": "Hoofprints on the Hills",
+    "recap": "A hunting gentleman pursues a notorious cattle thief across the Cleveland hills, following a trail of bloody hoofprints.",
+    "note": "",
+    "anchor": "The truth is, reverend sir, that being eventually designed for"
+   },
+   {
+    "i": 6,
+    "label": "The Border Inn",
+    "recap": "A Highlander tracks the men who killed his foster-brother and keeps watch on a border inn with an uneasy reputation.",
+    "note": "",
+    "anchor": "'_An eye for an eye, and a tooth for a"
+   },
+   {
+    "i": 7,
+    "label": "Roman Wall Passion",
+    "recap": "A Roman standard-bearer and his British comrade on the new wall are drawn into a tangle with a proud moorland girl.",
+    "note": "",
+    "anchor": "L. Sentius Castus--at one time an officer in the 'Domestici,'"
+   }
+  ]
+ }
+}

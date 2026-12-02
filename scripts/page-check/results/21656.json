@@ -1,0 +1,169 @@
+{
+ "id": "21656",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Parts 3, 8 and 9 had titles or recaps that did not match where they begin, and some gave away events.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title tells what happens to Carmel in this part",
+   "index": 3,
+   "part_field": "label",
+   "old": "Lost in the Fog",
+   "new": "A Foggy Evening",
+   "anchor": "The Blue Grotto entertainment was very successfully emulated by the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens at school with the charity collection, not on the road",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Sent home alone on foot after a shopping trip, Carmel loses her way in thick fog on a dark road.",
+   "new": "Back at school, Blue Grotto collections help an invalid child; later Carmel must walk home alone after a shopping trip as fog comes down.",
+   "anchor": "The Blue Grotto entertainment was very successfully emulated by the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "boat trip and papyrus belong to the previous chapter; this part opens a new chapter",
+   "index": 8,
+   "part_field": "label",
+   "old": "Papyrus and Rivalry",
+   "new": "A Night of Adventure",
+   "anchor": "\"Right-o!\" laughed Everard. \"Cousins by all manner of means let"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the previous chapter's events",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A boat trip to Proserpine's fountain stirs jealousy between Everard and Ernesto, and the cousins try making papyrus parchment together.",
+   "new": "Everard has taken a strong dislike to Carmel's cousin Ernesto as the Sicilian holiday carries the party further afield.",
+   "anchor": "\"Right-o!\" laughed Everard. \"Cousins by all manner of means let"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the party at Palermo, still in Sicily",
+   "index": 9,
+   "part_field": "label",
+   "old": "Return to the Chase",
+   "new": "At Palermo",
+   "anchor": "\"You may forget it, but I shan't! I shall always"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals a later discovery in the grandfather's desk and does not fit the opening",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Back in England, Carmel searches among her grandfather's papers and comes across something hidden in his desk.",
+   "new": "The party travels on to Palermo, the girls still smarting over Ernesto's part in their recent adventure.",
+   "anchor": "\"You may forget it, but I shan't! I shall always"
+  }
+ ],
+ "page": {
+  "hook": "On the last morning before the Christmas holidays, a boarding-school girl and her friends rush to catch their trains home.",
+  "era": "English boarding school, Christmas holidays",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "romantic"
+  ],
+  "pacing": "Light, chatty school and family scenes give way to brisk, eventful turns, then a lively sea voyage and Sicilian holiday told in plain prose and quick dialogue.",
+  "pace": 3,
+  "cast": [
+   "Lilias Ingleton, the eldest sister at Chilcombe Hall, proud and serious, with a strong sense of family tradition",
+   "Dulcie Ingleton, Lilias's fourteen-year-old sister, childish, sunny and outspoken",
+   "Everard Ingleton, their handsome, proud elder brother, who expects to inherit the Chase",
+   "Carmel, a dark-eyed, lively girl raised in Sicily, a cousin the family has never met",
+   "Cousin Clare, a calm, capable second cousin who manages the Chase household",
+   "Mr. Leslie Ingleton, their autocratic old grandfather, squire of Cheverley Chase"
+  ],
+  "themes": [
+   "inheritance",
+   "family",
+   "pride",
+   "friendship",
+   "generosity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Morning Departures",
+    "recap": "Chilcombe Hall's boarders leave early for Christmas, and two sisters set off on horseback for their grandfather's estate, Cheverley Chase.",
+    "note": "",
+    "anchor": "On a certain morning, just a week before Christmas, the"
+   },
+   {
+    "i": 1,
+    "label": "Summoned Home",
+    "recap": "Lilias and Dulcie are called back to the Chase, where the family gathers and the lawyer arrives with news about the estate's future.",
+    "note": "",
+    "anchor": "Valentine's Day had brought early flowers, and the song of"
+   },
+   {
+    "i": 2,
+    "label": "A New Arrival",
+    "recap": "A dark-eyed cousin raised in Sicily comes to the Chase and settles in among her relations, while one brother's whereabouts remain unknown.",
+    "note": "",
+    "anchor": "It was fortunate for Carmel that her first experience of"
+   },
+   {
+    "i": 3,
+    "label": "Lost in the Fog",
+    "recap": "Sent home alone on foot after a shopping trip, Carmel loses her way in thick fog on a dark road.",
+    "note": "",
+    "anchor": "The Blue Grotto entertainment was very successfully emulated by the"
+   },
+   {
+    "i": 4,
+    "label": "Voyage to Sicily",
+    "recap": "The family party boards the Clytie for a Mediterranean crossing, and the cramped cabins come as a shock to the girls.",
+    "note": "",
+    "anchor": "I will not describe the journey to Liverpool, or the"
+   },
+   {
+    "i": 5,
+    "label": "Storm in the Bay",
+    "recap": "A violent storm strikes the ship in the Bay of Biscay, leaving the girls seasick and frightened in their cabins.",
+    "note": "",
+    "anchor": "And he was right. Directly they entered the Bay of"
+   },
+   {
+    "i": 6,
+    "label": "Ports of Call",
+    "recap": "The ship stops at Tangiers, Algiers and Malta, and the English travellers glimpse unfamiliar cultures on the way to Sicily.",
+    "note": "",
+    "anchor": "On the following morning the passengers of the _Clytie_ woke"
+   },
+   {
+    "i": 7,
+    "label": "Welcome at Casa Bianca",
+    "recap": "The Ingletons reach Montalesso and are greeted by a large crowd of Carmel's Sicilian relations at her family home.",
+    "note": "",
+    "anchor": "Mr. Greville met them at Targia Vecchia, and after kissing"
+   },
+   {
+    "i": 8,
+    "label": "Papyrus and Rivalry",
+    "recap": "A boat trip to Proserpine's fountain stirs jealousy between Everard and Ernesto, and the cousins try making papyrus parchment together.",
+    "note": "",
+    "anchor": "\"Right-o!\" laughed Everard. \"Cousins by all manner of means let"
+   },
+   {
+    "i": 9,
+    "label": "Return to the Chase",
+    "recap": "Back in England, Carmel searches among her grandfather's papers and comes across something hidden in his desk.",
+    "note": "",
+    "anchor": "\"You may forget it, but I shan't! I shall always"
+   }
+  ]
+ }
+}

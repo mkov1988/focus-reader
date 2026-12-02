@@ -1,0 +1,127 @@
+{
+ "id": "25719",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook gave away the first battle's outcome, a cast line told the narrator's later rise, and one part title gave away the outcome of the search before it.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "gives away how the opening battle ends",
+   "old": "A former privateer's man writes to a respected lady, recounting a hard-fought capture of a rich French ship off Hispaniola.",
+   "new": "A former privateer's man writes to a respected lady, recounting his battles, captivities and escapes at sea and ashore in the age of privateers."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "tells what he becomes later",
+   "index": 0,
+   "old": "Elrington, a young privateer's-man who rises to captain and tells the story",
+   "new": "Elrington, a young privateer's-man who tells the story"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shows the search succeeds before the reader finds out",
+   "index": 3,
+   "part_field": "label",
+   "old": "The Rescued Youth",
+   "new": "A Story Told at Sea",
+   "anchor": "He then commenced, and you may imagine my surprise, my"
+  }
+ ],
+ "page": {
+  "hook": "A former privateer's man writes to a respected lady, recounting a hard-fought capture of a rich French ship off Hispaniola.",
+  "era": "Caribbean privateer waters, 1700s",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "Brisk and eventful, with vivid battles, captivities and escapes, broken by reflective passages on conscience, love and providence and by some long, ornate talk.",
+  "pace": 4,
+  "cast": [
+   "Elrington, a young privateer's-man who rises to captain and tells the story",
+   "Captain Weatherall, the brave commander of the privateer Revenge",
+   "Captain Levee, a dashing, free-spending privateer captain and the narrator's friend",
+   "Mr. Trevannion, a Liverpool merchant who owns privateers and trading vessels",
+   "Amy Trevannion, the owner's slight, intelligent daughter, newly home from school",
+   "Whyna, a young African queen who befriends the narrator in captivity"
+  ],
+  "themes": [
+   "adventure",
+   "conscience",
+   "captivity",
+   "providence",
+   "brotherhood"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cruise Off Hispaniola",
+    "recap": "The privateer Revenge chases a large, deeply laden French ship that turns out to be far better armed than it first looked.",
+    "note": "",
+    "anchor": "The Revenge mounted fourteen guns, and was commanded by Captain"
+   },
+   {
+    "i": 1,
+    "label": "Secret Passengers Aboard",
+    "recap": "Given a new schooner, the narrator is secretly charged with landing four fugitive Jacobites in France while the government watches.",
+    "note": "",
+    "anchor": "I am put in command of the Sparrow-Hawk--Am directed to"
+   },
+   {
+    "i": 2,
+    "label": "Faint Cry in the Night",
+    "recap": "Hearing a voice on the dark water, the narrator turns his schooner back and searches for its source at dawn.",
+    "note": "",
+    "anchor": "I remained on deck till the tide turned, and then,"
+   },
+   {
+    "i": 3,
+    "label": "The Rescued Youth",
+    "recap": "The youth pulled from the sea tells the narrator how he came to be there and why he left home.",
+    "note": "",
+    "anchor": "He then commenced, and you may imagine my surprise, my"
+   },
+   {
+    "i": 4,
+    "label": "Life at the Counting-House",
+    "recap": "The narrator settles into clerking for Mr. Trevannion, though his restless mind still dwells on the sea and on the owner's daughter.",
+    "note": "",
+    "anchor": "You may now behold me in a very different position,"
+   },
+   {
+    "i": 5,
+    "label": "Into the Diamond Mines",
+    "recap": "Now a prisoner, the narrator is marched to the Brazilian diamond mines with no means of making his innocence known.",
+    "note": "",
+    "anchor": "After remaining in the court about two hours, it being"
+   },
+   {
+    "i": 6,
+    "label": "Among the Massowomicks",
+    "recap": "Living among Indians, the narrator learns his new tribe's customs and begins to assert himself against the wife forced on him.",
+    "note": "",
+    "anchor": "As soon as she had completed my toilet I walked"
+   },
+   {
+    "i": 7,
+    "label": "Chained in the Cabin",
+    "recap": "After a failed escape attempt, the narrator is held in a lone settler's cabin and told to either marry her or serve as her slave.",
+    "note": "",
+    "anchor": "I did not go in till dark; my mistress was"
+   },
+   {
+    "i": 8,
+    "label": "Aboard the Pirate Schooner",
+    "recap": "Fleeing danger on shore, the narrator swims to a pirate schooner and is pressed into a crew that expects him to lead it.",
+    "note": "",
+    "anchor": "I was demurring. I had been perhaps two hours on"
+   }
+  ]
+ }
+}

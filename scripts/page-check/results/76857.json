@@ -1,0 +1,132 @@
+{
+ "id": "76857",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps did not match their text: part 6 says he fired on a tower, and part 9 has the timing and his mood wrong.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the next part says the towers are still untouched, so he did not fire on one",
+   "index": 6,
+   "part_field": "recap",
+   "old": "He drives into another town armed, trying to remember where the voices were hidden, and fires on a tower.",
+   "new": "He drives into another town armed with guns and dynamite, trying to remember where the voices were hidden so he can destroy them.",
+   "anchor": "In the midnight cold, the ancient automobile moved in deep valleys."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins at sunrise and runs to sundown; he is pleased and imagining a last call, not doubting or picturing a party",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Exhausted and doubting, he drives all night toward the landing field, imagining the party ahead.",
+   "new": "Exhausted and ailing, he drives on through the day toward the landing place, savoring the thought of one last call to his younger self.",
+   "anchor": "The sun rose. He was immensely tired, full of thorns and brambles of"
+  }
+ ],
+ "page": {
+  "hook": "An old man alone on a colonized Mars answers a telephone that has not rung in twenty years.",
+  "era": "Mars, 2097",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "Very short and fast, almost all telephone dialogue, read in a single sitting.",
+  "pace": 5,
+  "cast": [
+   "Emil Barton, an old man left behind on Mars, waiting sixty years for a rescue ship",
+   "Barton at twenty, the clever, careless young engineer who wired the planet with his own recorded voice",
+   "The Bartons of the tapes, arrogant younger selves who ring the old man and refuse to pity him"
+  ],
+  "themes": [
+   "loneliness",
+   "aging",
+   "memory"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The birthday call",
+    "recap": "On his eightieth birthday a long-silent telephone rings, and the voice on the line claims to be him.",
+    "note": "",
+    "anchor": "The old man felt his heart grow small and like a cool stone"
+   },
+   {
+    "i": 1,
+    "label": "Remembering the wiring",
+    "recap": "He recalls the cheerful early years when he built talking machines to keep himself company.",
+    "note": "",
+    "anchor": "Barton sat holding the silent phone a long while. His heart gave him"
+   },
+   {
+    "i": 2,
+    "label": "The sealed phones",
+    "recap": "Long ago he silenced the network and set it to wake only if he was still alive at eighty.",
+    "note": "",
+    "anchor": "But forty years had burned into smoke. Barton had muted the insidious"
+   },
+   {
+    "i": 3,
+    "label": "A younger voice",
+    "recap": "He answers again and hears himself at twenty-one describing the illusions he built to fill an empty town.",
+    "note": "",
+    "anchor": "He felt his hands crawl unconsciously toward the phone."
+   },
+   {
+    "i": 4,
+    "label": "The dark canal",
+    "recap": "He walks out through the unlit town to the water where the machines he once made now lie rusting.",
+    "note": "",
+    "anchor": "Swaying, he moved down the tower stairs to the streets of the town."
+   },
+   {
+    "i": 5,
+    "label": "Chased through town",
+    "recap": "Telephones ring house by house as he walks, until he answers one and quarrels with the voice.",
+    "note": "",
+    "anchor": "Another cottage ahead, as if it knew of his passing."
+   },
+   {
+    "i": 6,
+    "label": "Guns and dynamite",
+    "recap": "He drives into another town armed, trying to remember where the voices were hidden, and fires on a tower.",
+    "note": "",
+    "anchor": "In the midnight cold, the ancient automobile moved in deep valleys."
+   },
+   {
+    "i": 7,
+    "label": "Why the lines must stay open",
+    "recap": "He realizes he cannot pull down the towers, because a rescue might one day try to reach him through them.",
+    "note": "",
+    "anchor": "He stepped out of the phone booth slowly and moved into the street"
+   },
+   {
+    "i": 8,
+    "label": "A stranger on the line",
+    "recap": "A voice calling itself a rocket captain says it has landed across the planet and asks him to come.",
+    "note": "",
+    "anchor": "He turned dully. His eyes were blinking and not seeing. He shuffled"
+   },
+   {
+    "i": 9,
+    "label": "The long drive",
+    "recap": "Exhausted and doubting, he drives all night toward the landing field, imagining the party ahead.",
+    "note": "",
+    "anchor": "The sun rose. He was immensely tired, full of thorns and brambles of"
+   },
+   {
+    "i": 10,
+    "label": "The last connection",
+    "recap": "In the quiet office two surviving telephones ring and find only each other.",
+    "note": "",
+    "anchor": "After a long spell, the remaining two phones rang."
+   }
+  ]
+ }
+}

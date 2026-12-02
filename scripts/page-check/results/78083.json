@@ -1,0 +1,131 @@
+{
+ "id": "78083",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles and the last recap gave away events; fixed.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the shooting that happens in this part",
+   "index": 6,
+   "part_field": "label",
+   "old": "An arrow in the wood",
+   "new": "The prince in the forest",
+   "anchor": "The Prince slept badly, and as soon as it was morning"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the tale ends",
+   "index": 8,
+   "part_field": "label",
+   "old": "A double wedding",
+   "new": "The old woman's secret",
+   "anchor": "All this was brought about by the fairy Tulip."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how its own part ends",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The tale closes by explaining who the old woman was, and with two marriages celebrated at once.",
+   "new": "The tale turns to who has been quietly helping the princess, as her fifteenth birthday draws near.",
+   "anchor": "All this was brought about by the fairy Tulip."
+  }
+ ],
+ "page": {
+  "hook": "A princess who must never see daylight sets out in a sealed coach to meet the prince who loves her portrait.",
+  "era": "storybook once-upon-a-time",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "romantic",
+   "cozy"
+  ],
+  "pacing": "Very short and brisk, a picture-book retelling that covers fifteen years in a paragraph and never pauses for breath.",
+  "pace": 4,
+  "cast": [
+   "The Queen, childless and desperate enough to follow a talking crab into the woods",
+   "Princess Desired, the long-awaited daughter, raised by candlelight and never allowed to see daylight",
+   "Prince Warrior, a neighbouring prince who falls in love with her painted portrait",
+   "Clove-Flower, a lady-in-waiting who is genuinely devoted to her mistress",
+   "Long-Nails, the other lady-in-waiting, who wants the prince for herself",
+   "Lord Silvertongue, the eloquent nobleman sent between the two courts"
+  ],
+  "themes": [
+   "fate",
+   "jealousy",
+   "transformation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A crab's bargain",
+    "recap": "A childless queen follows a talking crab down a secret path to a palace of diamonds and is promised a daughter.",
+    "note": "",
+    "anchor": "Once upon a time, there lived a King and Queen, who were very"
+   },
+   {
+    "i": 1,
+    "label": "The fairies' gifts",
+    "recap": "The promised child is born and the fairies come to bless her, but one visitor has been forgotten and arrives angry.",
+    "note": "",
+    "anchor": "The happy Queen returned home, and in due time, a little"
+   },
+   {
+    "i": 2,
+    "label": "A portrait travels",
+    "recap": "The princess's picture is sent to every court, and one prince falls so deeply in love with it that he nearly loses his reason.",
+    "note": "",
+    "anchor": "All who saw this picture admired it, and many high and"
+   },
+   {
+    "i": 3,
+    "label": "The sealed coach",
+    "recap": "A windowless coach is built to carry the princess to her prince, with two ladies-in-waiting shut inside beside her.",
+    "note": "",
+    "anchor": "A coach was built, lined with pink and gold brocade, but without"
+   },
+   {
+    "i": 4,
+    "label": "Thunder on the road",
+    "recap": "A terrible storm scatters the escort, and the party that finally reaches the city is not received as it hoped.",
+    "note": "",
+    "anchor": "The wicked old Crab-Fairy, who had caused all this, seemed bent upon"
+   },
+   {
+    "i": 5,
+    "label": "A cottage in the woods",
+    "recap": "A kind old woman gives two weary travellers an inner room with two little beds.",
+    "note": "",
+    "anchor": "They followed her directions, and soon found the cottage, where a"
+   },
+   {
+    "i": 6,
+    "label": "An arrow in the wood",
+    "recap": "Wandering the forest, the prince falls asleep under a tree and wakes to a sound close by.",
+    "note": "",
+    "anchor": "The Prince slept badly, and as soon as it was morning"
+   },
+   {
+    "i": 7,
+    "label": "A hole in the wall",
+    "recap": "A small hole made in the cottage wall shows the prince who is really lodging on the other side of it.",
+    "note": "",
+    "anchor": "Silvertongue then told the Prince that he had seen Clove-Flower at"
+   },
+   {
+    "i": 8,
+    "label": "A double wedding",
+    "recap": "The tale closes by explaining who the old woman was, and with two marriages celebrated at once.",
+    "note": "",
+    "anchor": "All this was brought about by the fairy Tulip."
+   }
+  ]
+ }
+}

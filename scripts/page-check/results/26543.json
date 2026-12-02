@@ -1,0 +1,95 @@
+{
+ "id": "26543",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Moods wrongly listed 'tragic' for a gentle children's story; the rest is fine.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a gentle children's story with a hopeful ending, not tragic",
+   "old": [
+    "tragic",
+    "contemplative"
+   ],
+   "new": [
+    "cozy",
+    "pastoral",
+    "contemplative"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "A lost little girl in a shabby coat sits alone on a city sidewalk in early spring as strangers pass without knowing her.",
+  "era": "New York City, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "The book moves steadily through a series of episodes, mixing lively small incidents with quieter, tender moments and a few tense stretches.",
+  "pace": 3,
+  "cast": [
+   "Clematis, a lost, untaught little girl who loves her kitten and longs for the country",
+   "Deborah, Clematis's white kitten with a black spot over one eye",
+   "Miss Rose, the young teacher at the Children's Home who takes Clematis under her wing",
+   "Jim Cunneen, the kind policeman who finds Clematis on Chambers Street",
+   "Mrs. Snow, the strict housemother of the Children's Home",
+   "Mrs. Alder, the brisk farm wife in Tilton who takes Clematis in for the summer"
+  ],
+  "themes": [
+   "belonging",
+   "kindness",
+   "childhood",
+   "home",
+   "nature"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Girl on Chambers Street",
+    "recap": "A small, shabby girl sits alone on a city sidewalk, and a policeman notices she cannot say where she lives.",
+    "note": "",
+    "anchor": "It was early Spring. A warm sun shone down upon"
+   },
+   {
+    "i": 1,
+    "label": "Red Buds and Rules",
+    "recap": "At the Children's Home, Clematis must learn strict routines, and her longing for the outdoors gets her into trouble with the household.",
+    "note": "",
+    "anchor": "The bright sun was shining on the red buds of"
+   },
+   {
+    "i": 2,
+    "label": "A Long Illness",
+    "recap": "Clematis grows feverish and weak with a sickness the doctors cannot name, and Miss Rose worries for her.",
+    "note": "",
+    "anchor": "It was very late before Clematis fell asleep that night,"
+   },
+   {
+    "i": 3,
+    "label": "Off for Tilton",
+    "recap": "Clematis travels by train toward a summer in the country, carefully guarding her box and the secret it holds.",
+    "note": "",
+    "anchor": "The day that she had longed for came at last."
+   },
+   {
+    "i": 4,
+    "label": "The Search Begins",
+    "recap": "On the morning she is due to leave Tilton, Clematis is missing, and the Alders and their neighbors set out to look for her.",
+    "note": "",
+    "anchor": "Mr. Alder looked at Mr. Ladd. Mr. Ladd looked at"
+   },
+   {
+    "i": 5,
+    "label": "Miss Rose Returns",
+    "recap": "Miss Rose comes to Tilton to settle what will become of Clematis, and Mr. Brooks has something important to tell her.",
+    "note": "",
+    "anchor": "The next week they got Mr. Giles's horse, and drove"
+   }
+  ]
+ }
+}

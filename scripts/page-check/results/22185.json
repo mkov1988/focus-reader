@@ -1,0 +1,173 @@
+{
+ "id": "22185",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Spoilers in pacing and three later parts; era wrongly limited to Florida.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the final story's sea disaster",
+   "old": "A collection of talky, colloquial yarns, told in dialect and tall-tale style, with sudden bursts of action and oratory, ending in a graver, more dramatic sea disaster.",
+   "new": "A collection of talky, colloquial yarns, told in dialect and tall-tale style, with sudden bursts of action and oratory, turning graver and more dramatic toward the end."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "stories range far beyond Florida",
+   "old": "Florida naval coast, early 1900s",
+   "new": "Early 1900s, at sea"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away what the bales hold",
+   "index": 5,
+   "part_field": "label",
+   "old": "Tins Among the Bales",
+   "new": "Ripping Open the Bales",
+   "anchor": "\"It didn't take us more than a couple o' minutes"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells what the bales turn out to contain",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Gurney's crew unloads smuggled opium tins from the bales into their boats while a gunboat closes in.",
+   "new": "Gurney's crew has hauled the little bales aboard and must learn what they hold before trouble catches up with them.",
+   "anchor": "\"It didn't take us more than a couple o' minutes"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the theft",
+   "index": 7,
+   "part_field": "label",
+   "old": "Cargo Gone at Sea",
+   "new": "Out of Punta Arenas",
+   "anchor": "At this time I had drifted down South America way,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the stolen cargo and what follows",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A Norwegian whaling captain finds his valuable ambergris stolen and vows to recover it from the pirates responsible.",
+   "new": "A captain sailing a whaling and sealing steamer out of lawless Punta Arenas tells of his days in the Magellan Straits.",
+   "anchor": "At this time I had drifted down South America way,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A liner strikes ice in the night, and passengers scramble for the rafts as the ship goes down.",
+   "new": "After the liner meets an iceberg in the night, Cadogan goes deep below to learn what danger the ship is in.",
+   "anchor": "When Cadogan went forward he wished to see something other"
+  }
+ ],
+ "page": {
+  "hook": "A well-dressed stranger calls on a family at a Florida naval station, and a small boy has his own plans for the battleships.",
+  "era": "Florida naval coast, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "A collection of talky, colloquial yarns, told in dialect and tall-tale style, with sudden bursts of action and oratory, ending in a graver, more dramatic sea disaster.",
+  "pace": 3,
+  "cast": [
+   "Greg Welkie, an engineer building sea defenses at a Florida naval station, father of a small boy",
+   "Sonnie-Boy, Greg's young son, who dreams of big gun-ships",
+   "Marie Welkie, Greg's sister, sewing a flag on the veranda",
+   "Andie Balfe, a traveling government agent and Greg's old friend",
+   "Necker, a smooth company president offering Greg a fortune",
+   "Tim Riley, a brash Irish-American Republican campaign speaker"
+  ],
+  "themes": [
+   "duty",
+   "sea",
+   "loyalty",
+   "sacrifice",
+   "adventure"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Visitor on the Beach",
+    "recap": "A stranger with a gold-headed cane meets a small boy playing with a toy steamer and asks after the boy's father.",
+    "note": "",
+    "anchor": "The man with the gold-headed cane had been headed for"
+   },
+   {
+    "i": 1,
+    "label": "A New Man for the Party",
+    "recap": "A state party chairman sizes up a brash Irish-American speaker and plans to send him into a hopeless campaign.",
+    "note": "",
+    "anchor": "\"A man outside--says his name's Riley,\" announced the youth who"
+   },
+   {
+    "i": 2,
+    "label": "Sailors' Talk at the Hall",
+    "recap": "A stevedore challenges a lecturer's claims about sailors, then tells the story of two rival captains and their sister schooners.",
+    "note": "",
+    "anchor": "Hearing the boys in the office talking of a lecture"
+   },
+   {
+    "i": 3,
+    "label": "Curtains Drawn at Lowe's",
+    "recap": "In a gloomy house on Placentia Bay, a fisherman and his daughter hear that a trader plans to move against an American's vessel at dawn.",
+    "note": "",
+    "anchor": "It was a gloomy house, set in the shadow of"
+   },
+   {
+    "i": 4,
+    "label": "Alec Corning Returns",
+    "recap": "Back in Gloucester, a sealing captain begins telling old friends how he and his crew came to take the Hattie Rennish.",
+    "note": "",
+    "anchor": "On the word being passed that Alec Corning was back"
+   },
+   {
+    "i": 5,
+    "label": "Tins Among the Bales",
+    "recap": "Gurney's crew unloads smuggled opium tins from the bales into their boats while a gunboat closes in.",
+    "note": "",
+    "anchor": "\"It didn't take us more than a couple o' minutes"
+   },
+   {
+    "i": 6,
+    "label": "Killorin's Caribbean Days",
+    "recap": "Killorin recounts his years among Caribbean revolutions, beginning with a costly ham in Tangarine.",
+    "note": "",
+    "anchor": "Revolutions? These days? In those South American countries? Sh-h, boy,"
+   },
+   {
+    "i": 7,
+    "label": "Cargo Gone at Sea",
+    "recap": "A Norwegian whaling captain finds his valuable ambergris stolen and vows to recover it from the pirates responsible.",
+    "note": "",
+    "anchor": "At this time I had drifted down South America way,"
+   },
+   {
+    "i": 8,
+    "label": "Smoking Room Talk",
+    "recap": "Meade and Major Crupp gossip over cards, while Cadogan and the mysterious Lavis talk about adventure, death and the soul.",
+    "note": "",
+    "anchor": "Meade was having his coffee in the smoking-room. Major Crupp"
+   },
+   {
+    "i": 9,
+    "label": "Night Aboard the Liner",
+    "recap": "A liner strikes ice in the night, and passengers scramble for the rafts as the ship goes down.",
+    "note": "",
+    "anchor": "When Cadogan went forward he wished to see something other"
+   }
+  ]
+ }
+}

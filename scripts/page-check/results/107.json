@@ -1,0 +1,139 @@
+{
+ "id": "107",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 8's recap gave away its own climax, and part 9's title and recap described the party instead of the text that begins there.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says how the part comes out (she opens the coffin)",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Stung by village rumour, Bathsheba secretly opens a coffin at the farm to learn the truth about a woman her husband once knew.",
+   "new": "Fanny's coffin rests overnight at the farm, and village whispers leave Bathsheba fearing what her husband's past with Fanny might hide.",
+   "anchor": "“Do you want me any longer ma’am?” inquired Liddy, at"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after the party, with Boldwood walking to Casterbridge",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Christmas Party",
+   "new": "The Road to Casterbridge",
+   "anchor": "Boldwood passed into the high road and turned in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the party, which comes before this point",
+   "index": 9,
+   "part_field": "recap",
+   "old": "At Boldwood's Christmas party, tensions among the guests rise as Bathsheba's husband makes a claim on her in front of everyone.",
+   "new": "Late on Christmas Eve, Boldwood walks alone to Casterbridge, while Weatherbury reels from what happened at his party.",
+   "anchor": "Boldwood passed into the high road and turned in the"
+  }
+ ],
+ "page": {
+  "hook": "A good-natured farmer meets a spirited young woman on horseback, and their lives begin to tangle in rural Wessex.",
+  "era": "Victorian rural Wessex, 1870s",
+  "voice": "third-person",
+  "moods": [
+   "pastoral",
+   "romantic"
+  ],
+  "pacing": "Long, ornate passages of description and reflection alternate with lively rustic dialogue, and the book quickens through a run of dramatic reversals in its final third.",
+  "pace": 3,
+  "cast": [
+   "Gabriel Oak, a young sheep-farmer of steady temper and quiet goodness",
+   "Bathsheba Everdene, a proud, independent young woman who inherits a farm",
+   "William Boldwood, a reserved, wealthy bachelor farmer of about forty",
+   "Sergeant Troy, a dashing, charming soldier of uncertain character",
+   "Fanny Robin, a young servant at the farm, first met as a slim girl by the churchyard",
+   "Liddy Smallbury, Bathsheba's chatty young servant and companion"
+  ],
+  "themes": [
+   "love",
+   "pride",
+   "jealousy",
+   "fate",
+   "obsession"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Quiet Man",
+    "recap": "Gabriel Oak, a modest young farmer with plain, gentle habits, is easily overlooked, and he is about to meet a woman who will change his life.",
+    "note": "",
+    "anchor": "When Farmer Oak smiled, the corners of his mouth spread"
+   },
+   {
+    "i": 1,
+    "label": "The Night on the Hill",
+    "recap": "Gabriel's young flock is in danger on a hillside at night, and he has little saved and no insurance to fall back on.",
+    "note": "",
+    "anchor": "One night, when Farmer Oak had returned to his house,"
+   },
+   {
+    "i": 2,
+    "label": "A Valentine's Weight",
+    "recap": "Boldwood, a reserved and wealthy bachelor farmer, receives an unsigned valentine and cannot stop thinking about the words on it.",
+    "note": "",
+    "anchor": "At dusk, on the evening of St. Valentine’s Day, Boldwood"
+   },
+   {
+    "i": 3,
+    "label": "Weighing an Offer",
+    "recap": "Bathsheba considers a proposal of marriage from Boldwood, respecting him but unsure she loves him, while sensible reasons argue for accepting.",
+    "note": "",
+    "anchor": "“He is so disinterested and kind to offer me all"
+   },
+   {
+    "i": 4,
+    "label": "Sheep Fall Sick",
+    "recap": "Bathsheba's flock is poisoned by clover, and she must choose between her pride and the animals' survival.",
+    "note": "",
+    "anchor": "Gabriel Oak had ceased to feed the Weatherbury flock for"
+   },
+   {
+    "i": 5,
+    "label": "Lantern on the Path",
+    "recap": "Walking home through a dark fir plantation, Bathsheba meets a stranger whose spur has caught in her skirt, and the encounter unsettles her.",
+    "note": "",
+    "anchor": "This night the buildings were inspected as usual, and she"
+   },
+   {
+    "i": 6,
+    "label": "Under the Lightning",
+    "recap": "A storm breaks over the farm's unprotected ricks, and Gabriel and Bathsheba work together on the stack as lightning strikes nearby.",
+    "note": "",
+    "anchor": "A light flapped over the scene, as if reflected from"
+   },
+   {
+    "i": 7,
+    "label": "Quarrel on the Hill",
+    "recap": "Driving home from market, Bathsheba and her husband argue about money lost on horse races, and a woman at the roadside asks the way to the workhouse.",
+    "note": "",
+    "anchor": "On the turnpike road, between Casterbridge and Weatherbury, and about"
+   },
+   {
+    "i": 8,
+    "label": "Rumour at the Farm",
+    "recap": "Stung by village rumour, Bathsheba secretly opens a coffin at the farm to learn the truth about a woman her husband once knew.",
+    "note": "",
+    "anchor": "“Do you want me any longer ma’am?” inquired Liddy, at"
+   },
+   {
+    "i": 9,
+    "label": "The Christmas Party",
+    "recap": "At Boldwood's Christmas party, tensions among the guests rise as Bathsheba's husband makes a claim on her in front of everyone.",
+    "note": "",
+    "anchor": "Boldwood passed into the high road and turned in the"
+   }
+  ]
+ }
+}

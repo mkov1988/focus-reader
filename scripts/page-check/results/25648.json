@@ -1,0 +1,125 @@
+{
+ "id": "25648",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Christmas tree recap spoiled its outcome; the moving part's title and recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away how the tree problem turns out",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The family hides a tree that is too tall for the parlor and rebuilds the room around it before Christmas.",
+   "new": "The family secretly prepares a Christmas tree to surprise the neighbors, and getting it ready proves harder than anyone expected.",
+   "anchor": "Early in the autumn the Peterkins began to prepare for"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with Agamemnon wanting to move, not being forced",
+   "index": 6,
+   "part_field": "label",
+   "old": "Forced to Move House",
+   "new": "Talk of Moving",
+   "anchor": "Agamemnon had long felt it an impropriety to live in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the recap does not match how the part opens",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A new railroad route forces the family to leave their home, and the move becomes a muddle of furniture and keys.",
+   "new": "Agamemnon objects to living in a 'semi-detached' house with no other half, and the family debates whether to face a move.",
+   "anchor": "Agamemnon had long felt it an impropriety to live in"
+  }
+ ],
+ "page": {
+  "hook": "The Peterkin family asks a far-off lady whether their household adventures should be published, and the answer is yes.",
+  "era": "New England town, 1880s",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Short, episodic chapters move briskly through comic domestic mishaps, told in plain, light language that makes the book easy to dip into.",
+  "pace": 4,
+  "cast": [
+   "Mrs. Peterkin, the anxious matriarch who worries about nearly everything",
+   "Mr. Peterkin, the mild father who sets plans in motion and rarely sees the problems",
+   "Elizabeth Eliza, the only daughter, practical and quick to think of solutions",
+   "Agamemnon, the eldest son, a would-be scholar and inventor who loves his books",
+   "Solomon John, the second son, eager for schemes and clever at improvising",
+   "The lady from Philadelphia, the wise neighbor whose advice the family seeks"
+  ],
+  "themes": [
+   "family",
+   "muddle",
+   "advice",
+   "humor",
+   "home"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Salt in the Coffee",
+    "recap": "Mrs. Peterkin pours salt into her coffee, and the whole family gathers to decide what should be done about it.",
+    "note": "",
+    "anchor": "This was Mrs. Peterkin. It was a mistake. She had"
+   },
+   {
+    "i": 1,
+    "label": "The Piano by the Window",
+    "recap": "A new piano is placed where Elizabeth Eliza cannot reach its keys, and the family must work out what to do.",
+    "note": "",
+    "anchor": "Elizabeth Eliza had a present of a piano, and she"
+   },
+   {
+    "i": 2,
+    "label": "An Unwilling Horse",
+    "recap": "Mrs. Peterkin sets out for a drive, but the horse will not move, and the family considers one remedy after another.",
+    "note": "",
+    "anchor": "One morning Mrs. Peterkin was feeling very tired, as she"
+   },
+   {
+    "i": 3,
+    "label": "Snowed In at Home",
+    "recap": "A heavy storm buries the house and cuts the family off from food and water, so they must plan a way out.",
+    "note": "",
+    "anchor": "Mrs. Peterkin awoke one morning to find a heavy snow-storm"
+   },
+   {
+    "i": 4,
+    "label": "The Secret Christmas Tree",
+    "recap": "The family hides a tree that is too tall for the parlor and rebuilds the room around it before Christmas.",
+    "note": "",
+    "anchor": "Early in the autumn the Peterkins began to prepare for"
+   },
+   {
+    "i": 5,
+    "label": "A Picnic Plan",
+    "recap": "The family sets off for a picnic in confusion, with forgotten items, a missing guest and far too much luggage.",
+    "note": "",
+    "anchor": "There was some doubt about the weather. Solomon John looked"
+   },
+   {
+    "i": 6,
+    "label": "Forced to Move House",
+    "recap": "A new railroad route forces the family to leave their home, and the move becomes a muddle of furniture and keys.",
+    "note": "",
+    "anchor": "Agamemnon had long felt it an impropriety to live in"
+   },
+   {
+    "i": 7,
+    "label": "A Seaside Holiday",
+    "recap": "The family arrives at a seaside farm hoping for a pleasant summer, though the place has some surprising features.",
+    "note": "",
+    "anchor": "Yes, at last they had reached the seaside, after much"
+   }
+  ]
+ }
+}

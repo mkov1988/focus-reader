@@ -1,0 +1,172 @@
+{
+ "id": "49555",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era misdescribed the book as a sixteenth-century tale; the pacing line, Barclay's cast line, and part 3's title and recap gave away later events.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening legend, not the modern love story",
+   "old": "A storyteller in an Indian village recounts a queen's desperate bargain during a siege, by firelight.",
+   "new": "A ragged, idealistic English army doctor and a celebrated dancer meet in a gossiping Indian station, in a passionate romance of British India."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "set in modern British India, not the sixteenth century",
+   "old": "Rajputana, India, sixteenth century",
+   "new": "British India, early twentieth century"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names late events like the flood and mutiny climax",
+   "old": "Ornate, lyrical prose and talky social scenes build through violence and disaster toward a flood-and-mutiny climax, then slow into dreamlike description at the close.",
+   "new": "Ornate, lyrical prose alternates with talky social scenes of station gossip, moving between slow, atmospheric description and sudden bursts of drama."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals a family secret the book discloses later",
+   "index": 5,
+   "old": "James Barclay, a Eurasian land-speculator and Tristram's half-brother",
+   "new": "James Barclay, an ambitious Eurasian land-speculator rising in Gaya"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the violence and collapse",
+   "index": 3,
+   "part_field": "label",
+   "old": "Blows and a Collapse",
+   "new": "The Road Back",
+   "anchor": "In reality, he had not gone more than half a"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Tension between Tristram and the brutal Colonel Boucicault erupts into violence, and the exhausted doctor is taken in by the dancer.",
+   "new": "Worn out after Bjura, Tristram struggles back toward the station, where his quarrel with the brutal Colonel Boucicault is near breaking point.",
+   "anchor": "In reality, he had not gone more than half a"
+  }
+ ],
+ "page": {
+  "hook": "A storyteller in an Indian village recounts a queen's desperate bargain during a siege, by firelight.",
+  "era": "Rajputana, India, sixteenth century",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "adventurous"
+  ],
+  "pacing": "Ornate, lyrical prose and talky social scenes build through violence and disaster toward a flood-and-mutiny climax, then slow into dreamlike description at the close.",
+  "pace": 4,
+  "cast": [
+   "Tristram, army doctor known as the Hermit, a big, unkempt, idealistic Englishman who loves animals and tends the sick villages",
+   "Sigrid Fersen, a celebrated dancer, fearless and proud, newly arrived in Gaya",
+   "Ayeshi, Tristram's young Brahmin servant and gifted storyteller",
+   "Colonel Boucicault, the regiment's commander, a cruel, drinking tyrant",
+   "Anne Boucicault, his shy, devout daughter",
+   "James Barclay, a Eurasian land-speculator and Tristram's half-brother"
+  ],
+  "themes": [
+   "love",
+   "duty",
+   "pride",
+   "faith",
+   "rebellion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Storyteller's Fire",
+    "recap": "By a village fire, a storyteller tells an Englishman an old legend of a queen who sent a bracelet in desperate need.",
+    "note": "",
+    "anchor": "\"Thus it came about that, for her child's sake, the"
+   },
+   {
+    "i": 1,
+    "label": "Gossip at the Bungalow",
+    "recap": "Officers' wives in Gaya gossip about an expected famous dancer and worry over the wild, overworked doctor known as the Hermit.",
+    "note": "",
+    "anchor": "\"Of course, all that one can do is to hope,\""
+   },
+   {
+    "i": 2,
+    "label": "Cholera at Bjura",
+    "recap": "Tristram works alone among the dying in a plague village, with no help from the colonel who commands the station.",
+    "note": "",
+    "anchor": "He pitched his tent outside the village in a paradise"
+   },
+   {
+    "i": 3,
+    "label": "Blows and a Collapse",
+    "recap": "Tension between Tristram and the brutal Colonel Boucicault erupts into violence, and the exhausted doctor is taken in by the dancer.",
+    "note": "",
+    "anchor": "In reality, he had not gone more than half a"
+   },
+   {
+    "i": 4,
+    "label": "The Doctor's Verdict",
+    "recap": "As the Colonel lies helpless, the doctor brings the news to his wife, whose cold, cheerful response unsettles him.",
+    "note": "",
+    "anchor": "Dr. Martin from Lucknow had made his examination, and now"
+   },
+   {
+    "i": 5,
+    "label": "Barclay at the Temple",
+    "recap": "Barclay, a proud and ambitious man, goes to a ruined temple to test his power against an old fakir.",
+    "note": "",
+    "anchor": "Barclay rode past the Boucicaults' bungalow on the afternoon when"
+   },
+   {
+    "i": 6,
+    "label": "A Woman's Reckoning",
+    "recap": "Sigrid tells Tristram what she wants from life and what she has decided, forcing him to face a loss.",
+    "note": "",
+    "anchor": "\"I've never bothered about the price of things. It's been"
+   },
+   {
+    "i": 7,
+    "label": "Guarded Words",
+    "recap": "At a dance in Gaya, Tristram and Sigrid speak carefully to each other, with an old closeness and old hurt beneath.",
+    "note": "",
+    "anchor": "Sigrid stood still an instant. He heard her draw a"
+   },
+   {
+    "i": 8,
+    "label": "A Dinner to Force Acceptance",
+    "recap": "The Comptons host a dinner meant to make Gaya accept Barclay, while social tensions and personal grievances mount.",
+    "note": "",
+    "anchor": "The Comptons had rushed into debt with their eyes open"
+   },
+   {
+    "i": 9,
+    "label": "The Gathering at Heerut",
+    "recap": "Thousands of armed followers assemble on the plain as a flood threatens the village and unrest spreads.",
+    "note": "",
+    "anchor": "They had come from all the ends of the Province,"
+   },
+   {
+    "i": 10,
+    "label": "Dinner Interrupted",
+    "recap": "A gracious dinner party in Gaya is broken into by a servant frantic over a missing woman.",
+    "note": "",
+    "anchor": "Some one laughed, and Mrs. Brabazone glanced up perplexedly. \"My"
+   },
+   {
+    "i": 11,
+    "label": "Flight Before the Flood",
+    "recap": "As the waters rise, a small party follows a guide toward a jungle path, and their unity begins to fray.",
+    "note": "",
+    "anchor": "Vahana ran on ahead. Bent and twisted with age, his"
+   }
+  ]
+ }
+}

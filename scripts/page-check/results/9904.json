@@ -1,0 +1,154 @@
+{
+ "id": "9904",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook was about a side character, era was wrong, and the pacing line and one part title gave away later events.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes Foker, a side character, not the book's hero",
+   "old": "After one fatal night, a wealthy young dandy finds his amusements stale and his heart thrown into turmoil.",
+   "new": "Thackeray's sprawling social comedy follows young Arthur Pendennis through London's literary world, fashionable society, and his tangled loves."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "story is set before the 1850s, and not only in London",
+   "old": "Victorian London, 1850s",
+   "new": "Early Victorian England"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints at a revelation near the end",
+   "old": "Talky, ornate social comedy with long narrator asides, steady throughout, turning sharper and more dramatic in the sickroom confrontations and the closing exposure.",
+   "new": "Talky, ornate social comedy with long narrator asides, steady throughout, turning sharper and more dramatic in its later confrontations."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shown early gives away a death",
+   "index": 6,
+   "part_field": "label",
+   "old": "Mourning and Settling",
+   "new": "Mother and Son",
+   "anchor": "Laura screamed, and fell by the side of Helen. The"
+  }
+ ],
+ "page": {
+  "hook": "After one fatal night, a wealthy young dandy finds his amusements stale and his heart thrown into turmoil.",
+  "era": "Victorian London, 1850s",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "romantic"
+  ],
+  "pacing": "Talky, ornate social comedy with long narrator asides, steady throughout, turning sharper and more dramatic in the sickroom confrontations and the closing exposure.",
+  "pace": 3,
+  "cast": [
+   "Arthur Pendennis, a young London writer with a taste for fashion and flirtation",
+   "Laura Bell, the gentle, trusting adopted daughter of Pen's mother",
+   "Major Pendennis, Pen's worldly, fussing uncle and guardian",
+   "Blanche Amory, a witty, coquettish young woman with a mercenary streak",
+   "Harry Foker, a rich, foppish heir to a brewery, infatuated with Blanche",
+   "George Warrington, Pen's cynical, bluff roommate and critic"
+  ],
+  "themes": [
+   "ambition",
+   "love",
+   "class",
+   "deception",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Fop in Love",
+    "recap": "Harry Foker, a jaded young heir promised to his cousin, finds himself suddenly and helplessly smitten with the coquettish Blanche Amory.",
+    "note": "",
+    "anchor": "Since that fatal but delightful night in Grosvenor place, Mr."
+   },
+   {
+    "i": 1,
+    "label": "The Novel Goes to Market",
+    "recap": "Pen reads over his youthful novel with Warrington, who urges him to revise it, and the manuscript attracts rival publishers.",
+    "note": "",
+    "anchor": "Some account has been given in a former part of"
+   },
+   {
+    "i": 2,
+    "label": "A Night at Vauxhall",
+    "recap": "Pen goes out to Vauxhall, helps a hard-up captain's party, and ends up escorting a pretty, innocent young girl.",
+    "note": "",
+    "anchor": "The exertions of that last night at Gaunt House had"
+   },
+   {
+    "i": 3,
+    "label": "Gardens and Warnings",
+    "recap": "Pen keeps meeting the Boltons, and old Bows confronts him, begging him to leave the young girl alone.",
+    "note": "",
+    "anchor": "Perhaps it was solitude, then, which drove Pen into the"
+   },
+   {
+    "i": 4,
+    "label": "Fever in the Temple",
+    "recap": "Pen falls gravely ill in his chambers, and those around him must decide who will care for him and who will be admitted.",
+    "note": "",
+    "anchor": "Taking his supper at the Back-Kitchen on the Friday night,"
+   },
+   {
+    "i": 5,
+    "label": "The Kept Letter",
+    "recap": "Recovering, Pen discovers that a message addressed to him was withheld, and demands to know who interfered and why.",
+    "note": "",
+    "anchor": "Among the letters there was a little note addressed, as"
+   },
+   {
+    "i": 6,
+    "label": "Mourning and Settling",
+    "recap": "Pen and Laura grieve a family loss and begin the sad business of putting its affairs in order.",
+    "note": "",
+    "anchor": "Laura screamed, and fell by the side of Helen. The"
+   },
+   {
+    "i": 7,
+    "label": "Derby Day",
+    "recap": "At Epsom, a crowd of acquaintances mingles, old faces reappear, and tensions flare between Pen and others in the throng.",
+    "note": "",
+    "anchor": "It chanced at that great English festival, at which all"
+   },
+   {
+    "i": 8,
+    "label": "A Tempting Match",
+    "recap": "Urged by his uncle, Pen weighs a marriage and a political seat that would bring him money and standing, despite his unease.",
+    "note": "",
+    "anchor": "Easy and frank-spoken as Pendennis commonly was with Warrington, how"
+   },
+   {
+    "i": 9,
+    "label": "Cousins at Baymouth",
+    "recap": "Pen spends quiet days with Laura at Lady Rockminster's house while his engagement and his thoughts weigh on him.",
+    "note": "",
+    "anchor": "She did not receive a very numerous or brilliant society."
+   },
+   {
+    "i": 10,
+    "label": "Through the Wall",
+    "recap": "At an inn, a sly valet overhears a dangerous family secret that he means to turn to his own profit.",
+    "note": "",
+    "anchor": "Any gentleman who has frequented the Wheel of Fortune public-house,"
+   },
+   {
+    "i": 11,
+    "label": "Return to Clavering",
+    "recap": "The scattered characters gather again in the old town as the secret and the broken plans press toward a reckoning.",
+    "note": "",
+    "anchor": "Our characters are all a month older than they were"
+   }
+  ]
+ }
+}

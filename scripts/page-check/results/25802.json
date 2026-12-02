@@ -1,0 +1,113 @@
+{
+ "id": "25802",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing named later events, Chess Copley was paired with the wrong girl, and the last recap gave away its outcome.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "lists later events (abduction, cave) instead of describing how it reads",
+   "old": "Brisk action, from abduction to island mystery to cave confrontation, mixes with chatty teasing among the friends, so the book moves along quickly.",
+   "new": "Brisk and eventful, with plenty of chatty teasing among the friends between the adventures, so the book moves along quickly."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Chess Copley is Helen's admirer, not Ruth's",
+   "index": 3,
+   "old": "Chess Copley, a real estate man and former sergeant who admires Ruth",
+   "new": "Chess Copley, a real estate man and former sergeant, a friend of the Camerons"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the letter turns out for Helen and Chess",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A letter from Carrie Perrin explains an old prank and changes how Helen regards Chess Copley.",
+   "new": "A letter from Carrie Perrin brings Helen news about the mean joke the boys played on the girls last spring.",
+   "anchor": "\"And what do you think of this, Nell? I've wormed"
+  }
+ ],
+ "page": {
+  "hook": "A wedding in a grand church opens a summer adventure among the Thousand Islands for a lively group of girls.",
+  "era": "Thousand Islands, New York, 1920s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Brisk action, from abduction to island mystery to cave confrontation, mixes with chatty teasing among the friends, so the book moves along quickly.",
+  "pace": 4,
+  "cast": [
+   "Ruth Fielding, a young screen writer, practical and brave",
+   "Helen Cameron, Ruth's lively, spirited chum",
+   "Tom Cameron, Helen's twin brother and a restless former army captain",
+   "Chess Copley, a real estate man and former sergeant who admires Ruth",
+   "Wonota, an Osage girl becoming a screen actress",
+   "Horatio Bilby, a plump, flashy rival picture producer"
+  ],
+  "themes": [
+   "friendship",
+   "mystery",
+   "adventure",
+   "loyalty",
+   "jealousy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Wedding Morning",
+    "recap": "At a grand church wedding in New York, Ruth Fielding and her old schoolmates gather, and the reception brings both high spirits and some jealousy.",
+    "note": "",
+    "anchor": "The sudden joyous pealing of the organ could be heard"
+   },
+   {
+    "i": 1,
+    "label": "A Visitor at the Mill",
+    "recap": "At the Red Mill, Ruth prepares for a film trip while a flashy stranger arrives demanding that the Osage girl Wonota be handed over.",
+    "note": "",
+    "anchor": "The old, shingled Red Mill, which Jabez Potter had revamped"
+   },
+   {
+    "i": 2,
+    "label": "On the Open Road",
+    "recap": "Ruth, Helen and Aunt Alvirah set out by car, and Ruth grows uneasy about Wonota's safety as they near a roadside inn.",
+    "note": "",
+    "anchor": "The ride in Helen's car was enjoyable, especially for Aunt"
+   },
+   {
+    "i": 3,
+    "label": "A Strange Island Meeting",
+    "recap": "Exploring a wooded island, Ruth meets a wild-eyed old man who warns her off his land and claims to be a king.",
+    "note": "",
+    "anchor": "Ruth waved her hand, smiling, and, crossing the rock, parted"
+   },
+   {
+    "i": 4,
+    "label": "The Director's Counsel",
+    "recap": "With Wonota missing and the picture stalled, the director and Ruth argue over how to save the film while the rival producer keeps scheming.",
+    "note": "",
+    "anchor": "Naturally, Ruth went in search of Mr. Hammond the moment"
+   },
+   {
+    "i": 5,
+    "label": "Into the Dark",
+    "recap": "Held in a fitted-out cave by the old man and some Chinese men, Ruth must decide how to protect her hurt companion.",
+    "note": "",
+    "anchor": "It was several minutes before Ruth could accustom her sight"
+   },
+   {
+    "i": 6,
+    "label": "A Letter Arrives",
+    "recap": "A letter from Carrie Perrin explains an old prank and changes how Helen regards Chess Copley.",
+    "note": "",
+    "anchor": "\"And what do you think of this, Nell? I've wormed"
+   }
+  ]
+ }
+}

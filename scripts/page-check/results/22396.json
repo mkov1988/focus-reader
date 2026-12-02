@@ -1,0 +1,141 @@
+{
+ "id": "22396",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice should be third-person, and the Siege Perilous recap did not match its text.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the tales are told by a third-person narrator",
+   "old": "other",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text says Merlin foretold a realm of purer knights, not corruption; 'summons of three knights' isn't there",
+   "index": 6,
+   "part_field": "recap",
+   "old": "As Arthur's realm grows corrupt, Merlin's foretold time arrives and a summons of three good knights brings new peril to the court.",
+   "new": "The time Merlin foretold draws near, when Britain's knights should grow purer than any before, and the court awaits the marvel he promised.",
+   "anchor": "Now the time drew nigh which had been foretold by"
+  }
+ ],
+ "page": {
+  "hook": "Retold tales of King Arthur and his knights, with quests, enchantments and the code of chivalry for young readers.",
+  "era": "Legendary Arthurian Britain",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "tragic"
+  ],
+  "pacing": "Brisk and episodic, moving through a long chain of quests, duels and betrayals in plain, vigorous prose with touches of archaic courtly speech.",
+  "pace": 4,
+  "cast": [
+   "Arthur, a young king of Britain raised unknown, who draws the sword from the stone",
+   "Merlin, the ancient wizard who guards and guides Arthur",
+   "Lancelot, King Ban's son, a huge, gentle young knight of the court",
+   "Geraint, a proud young knight of Cornwall",
+   "Enid, the poor earl's daughter who rides with Geraint",
+   "Perceval, a wild youth raised in the wilderness by his mother"
+  ],
+  "themes": [
+   "chivalry",
+   "loyalty",
+   "betrayal",
+   "honour",
+   "quest"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A King Lies Dying",
+    "recap": "King Uther lies ill in London while pagan Saxons burn the land, and his restless barons wait to seize the crown.",
+    "note": "",
+    "anchor": "In the hall of his Roman palace at London, King"
+   },
+   {
+    "i": 1,
+    "label": "Sent for a Sword",
+    "recap": "Sent home to fetch his foster-brother's sword, young Arthur finds a blade set in a stone in a churchyard and carries it off.",
+    "note": "",
+    "anchor": "Now when the day was come, a certain lord, Sir"
+   },
+   {
+    "i": 2,
+    "label": "A Stranger at the Feast",
+    "recap": "Arthur refuses to dine until some marvel appears, and a tall, nameless youth asks the court for a year's keep in the kitchen.",
+    "note": "",
+    "anchor": "It was the feast of Pentecost, and King Arthur was"
+   },
+   {
+    "i": 3,
+    "label": "Through the Ruined Town",
+    "recap": "Sir Geraint rides silently through a deserted Roman city with Enid, who fears robbers and is torn between warning him and obeying his orders.",
+    "note": "",
+    "anchor": "When, late in the afternoon, their long shadows marched before"
+   },
+   {
+    "i": 4,
+    "label": "Raised in the Wilds",
+    "recap": "A widowed mother, having lost her husband and elder sons to war, raises her youngest boy far from weapons and knights.",
+    "note": "",
+    "anchor": "It befell upon a time when King Arthur was Pendragon,"
+   },
+   {
+    "i": 5,
+    "label": "A Token Worn",
+    "recap": "Lancelot, still wounded, rides to the jousts at Camelot in disguise and wears a lady's token, drawing a devoted young woman into his path.",
+    "note": "",
+    "anchor": "It befell on a time that King Arthur made proclamation"
+   },
+   {
+    "i": 6,
+    "label": "The Siege Perilous",
+    "recap": "As Arthur's realm grows corrupt, Merlin's foretold time arrives and a summons of three good knights brings new peril to the court.",
+    "note": "",
+    "anchor": "Now the time drew nigh which had been foretold by"
+   },
+   {
+    "i": 7,
+    "label": "Whispers at Court",
+    "recap": "Jealousy and slander against the queen and Lancelot spread through the court, and a poisoned feast puts the queen's life at risk.",
+    "note": "",
+    "anchor": "After the quest of the Sangreal was completed, and all"
+   },
+   {
+    "i": 8,
+    "label": "News Reaches the Hall",
+    "recap": "A squire brings Arthur word that Lancelot has taken Guinevere from the fire and that many knights, including Gareth and Gaheris, are dead.",
+    "note": "",
+    "anchor": "Suddenly there came the sound of running footsteps; a man"
+   },
+   {
+    "i": 9,
+    "label": "Before Joyous Gard",
+    "recap": "Arthur's host besieges Lancelot's castle while Guinevere watches her husband pace alone, troubled, from a window.",
+    "note": "",
+    "anchor": "One day, as Queen Gwenevere stood at a window of"
+   },
+   {
+    "i": 10,
+    "label": "The Down at Barham",
+    "recap": "Mordred's army flies Lancelot's banner at Barham Down, and Arthur must decide whether to call his old knight back.",
+    "note": "",
+    "anchor": "Three days after the battle upon the shore, the king's"
+   },
+   {
+    "i": 11,
+    "label": "Vigil at Glastonbury",
+    "recap": "Lancelot, grieving at Glastonbury after the ruin of Arthur's kingdom, turns away from worldly glory to serve God.",
+    "note": "",
+    "anchor": "Then did Sir Lancelot's heart almost burst with sorrow; and"
+   }
+  ]
+ }
+}

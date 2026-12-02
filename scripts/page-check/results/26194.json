@@ -1,0 +1,142 @@
+{
+ "id": "26194",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era did not fit the sea settings; two cast lines and one recap gave away later events.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "stories are set mostly at sea and in New York harbor, not the Western US",
+   "old": "Western United States, early 1900s",
+   "new": "Sailing-ship days, around 1900"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals the lawmen's later abduction",
+   "index": 3,
+   "old": "Bill Rogers, a fugitive helmsman aboard a ship carrying two abducted lawmen",
+   "new": "Bill Rogers, a fugitive sought by two lawmen"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals he is later drugged and shipped out",
+   "index": 4,
+   "old": "Quincy, a lawman drugged and shipped out against his will",
+   "new": "Quincy, a lawman after a wanted man"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells who wins the galley brawl",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Hunger and a brick-throwing brawl in the galley leave the crew in control, and the ship drives toward a lee shore.",
+   "new": "After three days of gale, with hunger aboard and a lee shore ahead, tension between the Irish crew and the officers reaches a breaking point.",
+   "anchor": "For three stormy days the ship had been charging along"
+  }
+ ],
+ "page": {
+  "hook": "Overhearing a retired commodore's tale of a deserted ship, a former sailor finds himself stirred by a memory he cannot place.",
+  "era": "Western United States, early 1900s",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "A string of brisk sea tales packed with violence, disease and oddity, with talkier dialect-heavy stretches in the later Murphy story before a quick comic closing log.",
+  "pace": 4,
+  "cast": [
+   "Commodore, a white-haired retired naval officer telling a tale of a deserted grain ship at a restaurant",
+   "Narrator, a former sailor and cow-camp line-rider who overhears the tale",
+   "Draper, a second mate who recounts a rat-plagued grain ship voyage",
+   "Bill Rogers, a fugitive helmsman aboard a ship carrying two abducted lawmen",
+   "Quincy, a lawman drugged and shipped out against his will",
+   "John Murphy, a boarding master nursing a grudge against a ship captain"
+  ],
+  "themes": [
+   "Sea",
+   "Mutiny",
+   "Disease",
+   "Greed",
+   "Fate"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Overheard at Dinner",
+    "recap": "A narrator overhears a retired commodore describing a grain ship found abandoned at sea, with every boat in place and dead rats everywhere.",
+    "note": "",
+    "anchor": "I could not help listening to the talk at the"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger's Account",
+    "recap": "A second mate recalls signing onto a grain ship where rats swarm aboard and a dog's bite starts a sickness among the crew.",
+    "note": "",
+    "anchor": "\"I shipped in her at 'Frisco,\" began Draper. \"She was"
+   },
+   {
+    "i": 2,
+    "label": "The Painter's Tale",
+    "recap": "A former sea officer turned artist describes an unseen creature he met during a sea disaster that followed a volcanic eruption.",
+    "note": "",
+    "anchor": "I had known him for a painter of renown--a master"
+   },
+   {
+    "i": 3,
+    "label": "The Waiter's Confession",
+    "recap": "A former schoolmate, now a waiter, tells of a schooner that found sunken gold and of crewmen dying in their sleep.",
+    "note": "",
+    "anchor": "A few months ago I attended a banquet and left"
+   },
+   {
+    "i": 4,
+    "label": "Two Men, One Claim",
+    "recap": "Two lookalike men leave a courthouse, and a third man confronts them, claiming each as his prisoner.",
+    "note": "",
+    "anchor": "Two men walked side by side down the steps of"
+   },
+   {
+    "i": 5,
+    "label": "Demands at Sea",
+    "recap": "Two lawmen aboard a ship say they were drugged and abducted, and they demand to be put ashore with their prisoner.",
+    "note": "",
+    "anchor": "\"Put us ashore!\" yelled Benson, insanely. \"Those fellows that hammered"
+   },
+   {
+    "i": 6,
+    "label": "The Deck Divided",
+    "recap": "Armed with smuggled revolvers, the two captives confront the mates and the captain, and control of the ship is in question.",
+    "note": "",
+    "anchor": "Billings had followed him aft, up on the poop, and"
+   },
+   {
+    "i": 7,
+    "label": "A Boarding Master's Grudge",
+    "recap": "A boarding master, humiliated by a ship captain, plots revenge by filling the captain's ship with a crew of unruly Irishmen.",
+    "note": "",
+    "anchor": "Mr. John Murphy, boarding master, was on bad terms with"
+   },
+   {
+    "i": 8,
+    "label": "Trouble in the Galley",
+    "recap": "Hunger and a brick-throwing brawl in the galley leave the crew in control, and the ship drives toward a lee shore.",
+    "note": "",
+    "anchor": "For three stormy days the ship had been charging along"
+   },
+   {
+    "i": 9,
+    "label": "Noah's Log",
+    "recap": "Noah records daily life aboard the ark, with rain, wash day, whiskey, pugs, and quarrels with his family and crew.",
+    "note": "",
+    "anchor": "_Mon., 7 days out._ Raining yet, very hard--A few sinners"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "25995",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles gave away outcomes (a death and the family's change of fortune); the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title reveals a character's death before the part is read",
+   "index": 6,
+   "part_field": "label",
+   "old": "Murray's Last Hours",
+   "new": "Homeward Bound with Despatches",
+   "anchor": "The battle is past and gone, a whole month has"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title gives away how the family's troubles end",
+   "index": 7,
+   "part_field": "label",
+   "old": "Fortunes Turned at Last",
+   "new": "News for the Mackenzies",
+   "anchor": "General Grant Mackenzie was lounging at breakfast one morning in"
+  }
+ ],
+ "page": {
+  "hook": "An old London solicitor and his partner worry over a debt-ridden Scottish family and a young sailor who has been gone two years.",
+  "era": "Late 1790s London and naval Britain",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "tragic"
+  ],
+  "pacing": "The book moves briskly through quick scenes of battle and adventure, though the narrator often pauses for chatty asides and ornate description.",
+  "pace": 3,
+  "cast": [
+   "Jack Mackenzie, young Highland sailor and son of a proud, indebted family",
+   "Gerty Keane, Mr. Keane's daughter and Jack's sweetheart",
+   "Mr. Richards, kindly old London solicitor and family friend",
+   "Mr. Keane, miserly senior law partner who holds the Mackenzie mortgage",
+   "General Grant Mackenzie, proud one-armed old soldier and owner of Grantley Hall",
+   "Tom Fairlie, Jack's loyal friend and fellow naval officer"
+  ],
+  "themes": [
+   "duty",
+   "loyalty",
+   "debt",
+   "courage",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Debt Discussed",
+    "recap": "Two partners in a London law firm worry over a Highland family's heavy debts and the young man whose father owes them.",
+    "note": "",
+    "anchor": "\"Just two years this very day since poor Jack Mackenzie"
+   },
+   {
+    "i": 1,
+    "label": "Frigate Against the Frenchman",
+    "recap": "Jack's ship, the Ocean Pride, meets a French frigate at sea in a sharp and risky duel.",
+    "note": "",
+    "anchor": "The good ship _Ocean Pride_ was a twenty-gun frigate, with"
+   },
+   {
+    "i": 2,
+    "label": "The Ruin Revealed",
+    "recap": "The old general admits to his family that the estate is in danger, while Jack hears troubling news about Gerty.",
+    "note": "",
+    "anchor": "Richards, the kindly old solicitor, with Jack and his sister"
+   },
+   {
+    "i": 3,
+    "label": "A Stormy Night Ambush",
+    "recap": "In a gale, a smuggler boasts of a daring landing on the coast while the navy plans to catch his sloop.",
+    "note": "",
+    "anchor": "It was near to the hour of sunset, on an"
+   },
+   {
+    "i": 4,
+    "label": "Trouble Among the Fleet",
+    "recap": "Discontent spreads through the navy and threatens the country, while Jack must deal with unrest among his own crew.",
+    "note": "",
+    "anchor": "It is terrible to think and to remember that about"
+   },
+   {
+    "i": 5,
+    "label": "Dream and Sudden Alarm",
+    "recap": "Jack dreams of Gerty and home, then wakes to a sighting that draws his ship toward a great fleet action.",
+    "note": "",
+    "anchor": "Having been up half the night, Jack Mackenzie was tired,"
+   },
+   {
+    "i": 6,
+    "label": "Murray's Last Hours",
+    "recap": "After a famous battle, the voyage home turns grievous as a beloved young officer lies badly hurt.",
+    "note": "",
+    "anchor": "The battle is past and gone, a whole month has"
+   },
+   {
+    "i": 7,
+    "label": "Fortunes Turned at Last",
+    "recap": "Richards brings the Mackenzies news that could change the family's fortunes, and long-parted friends meet again.",
+    "note": "",
+    "anchor": "General Grant Mackenzie was lounging at breakfast one morning in"
+   }
+  ]
+ }
+}

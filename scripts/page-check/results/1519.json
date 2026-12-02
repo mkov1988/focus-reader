@@ -1,0 +1,105 @@
+{
+ "id": "1519",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The last part's recap did not match the final wedding scene where that part begins; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part begins at the second wedding, after Hero's innocence is already known; the recap describes earlier events.",
+   "index": 7,
+   "part_field": "recap",
+   "old": "In the aftermath of the wedding, the friar's plan is put to the test and the question of Hero's innocence comes to a head.",
+   "new": "At a second wedding the veiled ladies unmask, and Benedick asks Beatrice outright whether she loves him.",
+   "anchor": "FRIAR. All this amazement can I qualify: When after that"
+  }
+ ],
+ "page": {
+  "hook": "News of a victory reaches Messina, and a quick-witted lady begins teasing a returning soldier she calls a jester.",
+  "era": "Renaissance Messina, Sicily",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic"
+  ],
+  "pacing": "Brisk and lively, driven by witty banter and quick plotting, with formal verse mixing in as the action moves between Leonato's house and the garden.",
+  "pace": 4,
+  "cast": [
+   "Beatrice, Leonato's niece, sharp-tongued and proud",
+   "Benedick, a witty young lord of Padua who scorns marriage",
+   "Claudio, a young lord of Florence who loves Hero",
+   "Hero, Leonato's gentle daughter",
+   "Don Pedro, Prince of Aragon, Claudio's friend and patron",
+   "Don John, the Prince's bitter bastard brother"
+  ],
+  "themes": [
+   "deception",
+   "love",
+   "honor",
+   "wit",
+   "slander"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Victory Returns",
+    "recap": "A messenger brings word of Don Pedro's victory to Messina, and Beatrice sharply teases Benedick over his return from the wars.",
+    "note": "",
+    "anchor": "LEONATO. A victory is twice itself when the achiever brings"
+   },
+   {
+    "i": 1,
+    "label": "Claudio's Question",
+    "recap": "Claudio asks Benedick about Leonato's daughter Hero, while Benedick mocks marriage and Claudio admits his growing interest.",
+    "note": "",
+    "anchor": "CLAUDIO. Benedick, didst thou note the daughter of Signior Leonato?"
+   },
+   {
+    "i": 2,
+    "label": "A Prince's Offer",
+    "recap": "Don Pedro promises to woo Hero on Claudio's behalf, and Don John, hearing of the plan, resolves to make trouble.",
+    "note": "",
+    "anchor": "DON PEDRO. No child but Hero; she’s his only heir."
+   },
+   {
+    "i": 3,
+    "label": "The Masked Revels",
+    "recap": "At a masked dance, Don John works on Claudio's trust in his friend, and Claudio is troubled by what he is told.",
+    "note": "",
+    "anchor": "CLAUDIO. Thus answer I in name of Benedick, But hear"
+   },
+   {
+    "i": 4,
+    "label": "Whispers in the Dark",
+    "recap": "Borachio proposes a scheme involving Hero's window, and Don John weighs how to use it against his brother's circle.",
+    "note": "",
+    "anchor": "BORACHIO. Go then; find me a meet hour to draw"
+   },
+   {
+    "i": 5,
+    "label": "The Night Before",
+    "recap": "Don John urges Claudio and Don Pedro to witness something that will supposedly prove Hero false on the eve of her wedding.",
+    "note": "",
+    "anchor": "DON JOHN. The word’s too good to paint out her"
+   },
+   {
+    "i": 6,
+    "label": "The Wedding Day",
+    "recap": "At the wedding, Claudio makes a public charge against Hero, and the gathering is thrown into turmoil.",
+    "note": "",
+    "anchor": "DON JOHN. Fie, fie! they are not to be nam’d,"
+   },
+   {
+    "i": 7,
+    "label": "The Final Gathering",
+    "recap": "In the aftermath of the wedding, the friar's plan is put to the test and the question of Hero's innocence comes to a head.",
+    "note": "",
+    "anchor": "FRIAR. All this amazement can I qualify: When after that"
+   }
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "25009",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook called this single volume a multi-volume anthology, and the era wrongly placed the compilation in America.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "this book is one volume of the anthology, not the whole set",
+   "old": "A multi-volume anthology of classic philosophy and economics, with short biographies of its famous authors.",
+   "new": "One volume of a classic anthology, condensing great works of philosophy and economics, from Plato to Adam Smith, with short biographies of their authors."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the anthology was compiled in Britain, not America",
+   "old": "Written in early 20th-century America",
+   "new": "Compiled in early 20th-century Britain"
+  }
+ ],
+ "page": {
+  "hook": "A multi-volume anthology of classic philosophy and economics, with short biographies of its famous authors.",
+  "era": "Written in early 20th-century America",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative excerpts read slowly and steadily, with occasional vivid examples or dialogue, such as the Bellamy and More passages, to lighten the going.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Government",
+   "Liberty",
+   "Knowledge",
+   "Economics",
+   "Society"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Philosophy of History",
+    "recap": "Hegel's life, university posts and lectures are sketched, leading into his account of the course of history.",
+    "note": "",
+    "anchor": "Georg Wilhelm Friedrich Hegel was born on August 27, 1770,"
+   },
+   {
+    "i": 1,
+    "label": "Critique of Pure Reason",
+    "recap": "Kant's life and reputation are introduced, along with his aim of separating necessary knowledge from what experience supplies.",
+    "note": "",
+    "anchor": "Immanuel Kant, the most celebrated of German metaphysicians, was born"
+   },
+   {
+    "i": 2,
+    "label": "Montaigne's Essays",
+    "recap": "Montaigne's family, upbringing and the dates of his essays are set out before the essays begin.",
+    "note": "",
+    "anchor": "Michel Eyquem, Seigneur de Montaigne, one of the greatest masters"
+   },
+   {
+    "i": 3,
+    "label": "The Republic",
+    "recap": "Plato's dialogues are praised, and The Republic is introduced as a debate about justice and the ideal state.",
+    "note": "",
+    "anchor": "The wonderful series of dialogues in which Socrates takes the"
+   },
+   {
+    "i": 4,
+    "label": "Spencer's Education",
+    "recap": "Spencer's career and the reach of his book on education are described, before its argument on how children should be taught.",
+    "note": "",
+    "anchor": "Herbert Spencer was born at Derby, in England, in 1820."
+   },
+   {
+    "i": 5,
+    "label": "Natural Discipline in Childhood",
+    "recap": "Spencer argues that children learn best from the consequences of their own actions rather than threats, and that moral rules should be few and firm.",
+    "note": "",
+    "anchor": "Our system of moral control must again be based upon"
+   },
+   {
+    "i": 6,
+    "label": "God as Necessary Being",
+    "recap": "Spinoza argues from the idea of an infinite being that God necessarily exists and acts only from the laws of His own nature.",
+    "note": "",
+    "anchor": "By God I understand absolutely infinite Being, that is, substance"
+   },
+   {
+    "i": 7,
+    "label": "Waking in a New Century",
+    "recap": "In an excerpt from Bellamy's Looking Backward, Julian West recounts his 1887 sleep and wakes in an unfamiliar Boston of the year 2000.",
+    "note": "",
+    "anchor": "I first saw the light in the city of Boston,"
+   },
+   {
+    "i": 8,
+    "label": "The State of War",
+    "recap": "Hobbes describes life without a common power as a war of every man against every man, and derives the laws of nature meant to escape it.",
+    "note": "",
+    "anchor": "Hence, while men live without a common power to keep"
+   },
+   {
+    "i": 9,
+    "label": "Population and Its Checks",
+    "recap": "Malthus argues that population tends to outrun food supply, and that moral restraint, vice and misery keep it in check.",
+    "note": "",
+    "anchor": "Since population is capable of doubling itself at least once"
+   },
+   {
+    "i": 10,
+    "label": "Meeting the Traveller Hythloday",
+    "recap": "In More's Utopia, the author, an envoy in Flanders, meets the sailor Raphael Hythloday, who has seen far lands and holds sharp views on kings.",
+    "note": "",
+    "anchor": "The most victorious and triumphant king of England, Henry VIII.,"
+   },
+   {
+    "i": 11,
+    "label": "Duties of the Sovereign",
+    "recap": "Adam Smith sets out the state's core duties of defence, justice and public works, and how they should be paid for.",
+    "note": "",
+    "anchor": "The first duty of the sovereign, that of protecting the"
+   }
+  ]
+ }
+}

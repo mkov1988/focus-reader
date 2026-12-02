@@ -1,0 +1,119 @@
+{
+ "id": "26232",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook gave away how the opening incident ends and missed the farm premise, the era named a city setting, and one recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "tells how the opening drum scrape ends, and misses the book's country-farm premise",
+   "old": "A cheerful little boy's drum bounces down the stairs and into a busy street, where a kind stranger rescues it.",
+   "new": "A cheerful five-year-old city boy spends a summer on his grandparents' farm, full of small adventures and gentle mishaps."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most of the book is set on a farm, not in a city",
+   "old": "Early 1920s American city, summer",
+   "new": "Early 1920s American countryside, summer"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with ducks, Jimmie and David, not baking",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Sunny Boy helps Grandma bake apple pies in the kitchen, and when Araminta leaves, he eyes his saucer pie in the pantry.",
+   "new": "After a tumble, Sunny Boy turns up among the ducks with Jimmie and David, and later helps Grandma with a day of pie baking.",
+   "anchor": "Sunny Boy continued to look at the ducks till David"
+  }
+ ],
+ "page": {
+  "hook": "A cheerful little boy's drum bounces down the stairs and into a busy street, where a kind stranger rescues it.",
+  "era": "Early 1920s American city, summer",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "whimsical"
+  ],
+  "pacing": "Light, episodic chapters move through small mishaps and cozy domestic details in a cheerful, plainly worded voice, making for an easy, gentle read.",
+  "pace": 3,
+  "cast": [
+   "Sunny Boy, a cheerful five-year-old whose real name is Arthur Bradford Horton",
+   "Mrs. Olive Horton, his mother, who patiently explains the world to him",
+   "Daddy (Harry Horton), his father, who travels and writes him letters",
+   "Grandpa Horton, a short, round farmer with white curls and a kind heart",
+   "Araminta, a red-haired farm girl who helps Grandma in the kitchen",
+   "Harriet, the family's housekeeper, who shops with Sunny Boy on Saturdays"
+  ],
+  "themes": [
+   "childhood",
+   "family",
+   "mischief",
+   "countryside",
+   "home"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Drum in the Street",
+    "recap": "Sunny Boy's drum rolls out into a street crowded with heavy traffic, and horses are drawing close.",
+    "note": "",
+    "anchor": "\"Rub-a-dub, dub! Bang! Rub-a-dub-dub--Bang! Bang!\" Sunny Boy thumped his drum"
+   },
+   {
+    "i": 1,
+    "label": "Big News",
+    "recap": "Sunny Boy tells his friends and neighbors about the coming country trip and learns that his father once lived at the farm.",
+    "note": "",
+    "anchor": "\"So you're going off to the country?\" said Daddy, as"
+   },
+   {
+    "i": 2,
+    "label": "Off for Brookside",
+    "recap": "The family sets out on their journey, but a mix-up over the packed trunk at the station threatens their departure.",
+    "note": "",
+    "anchor": "Perhaps the most fun of going on a journey is"
+   },
+   {
+    "i": 3,
+    "label": "Meeting the Farm",
+    "recap": "Sunny Boy meets his grandparents and the farm folk, and his first explorations of the farm lead him close to the brook.",
+    "note": "",
+    "anchor": "Sunny Boy found himself looking into two dark eyes so"
+   },
+   {
+    "i": 4,
+    "label": "A Day in the Hay",
+    "recap": "Sunny Boy finds baby rabbits in the hay field, then takes papers from Grandpa's desk to make a kite.",
+    "note": "",
+    "anchor": "When they reached the horses and the machine, the Something"
+   },
+   {
+    "i": 5,
+    "label": "Into the Woods",
+    "recap": "Grandpa and Sunny Boy search the woods for something missing, and Daddy arrives for a short visit.",
+    "note": "",
+    "anchor": "But though Grandpa and Sunny Boy hunted and hunted and"
+   },
+   {
+    "i": 6,
+    "label": "Baking Day",
+    "recap": "Sunny Boy helps Grandma bake apple pies in the kitchen, and when Araminta leaves, he eyes his saucer pie in the pantry.",
+    "note": "",
+    "anchor": "Sunny Boy continued to look at the ducks till David"
+   },
+   {
+    "i": 7,
+    "label": "Out for the Day",
+    "recap": "The family sets out for a picnic in the woods with Grandpa and Bruce, but a sudden storm threatens the day.",
+    "note": "",
+    "anchor": "\"There!\" Grandma, a pretty picture in her white dress that"
+   }
+  ]
+ }
+}

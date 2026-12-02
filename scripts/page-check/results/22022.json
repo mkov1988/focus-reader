@@ -1,0 +1,109 @@
+{
+ "id": "22022",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era wrongly gave the trip as a voyage to Sicily; the rest is ok.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the trip is not to Sicily; it covers France, Switzerland, Italy and England",
+   "old": "Three women set out on a winter voyage toward sunny Sicily, with one reluctant traveller and a great deal of luggage.",
+   "new": "Three American women tour Europe, from Brittany to Rome to London, with one reluctant traveller and a great deal of luggage."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the travels are around Europe, not a voyage to Sicily",
+   "old": "Transatlantic voyage to Sicily, 1870s",
+   "new": "European travels, early 1870s"
+  }
+ ],
+ "page": {
+  "hook": "Three women set out on a winter voyage toward sunny Sicily, with one reluctant traveller and a great deal of luggage.",
+  "era": "Transatlantic voyage to Sicily, 1870s",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "The book moves briskly through comic episodes with lively dialogue and quick scene changes, though its travel descriptions slow it in places.",
+  "pace": 3,
+  "cast": [
+   "Amanda, the capable, bossy eldest sister who plans the trip and speaks many languages",
+   "Matilda (Mat), the youngest sister, an artist who loves beauty and flirts easily",
+   "Lavinia (Livy), the older chaperone who claims poor health and dreads the voyage",
+   "Madame C., a warm, generous Breton hostess in Dinan",
+   "Pelagie, a shy young Breton bride-to-be who cares most about her shawl",
+   "Jules Clomadoc, a vain, theatrical French colonel who is her bridegroom"
+  ],
+  "themes": [
+   "travel",
+   "independence",
+   "friendship",
+   "marriage",
+   "humor"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Planning the Voyage",
+    "recap": "Three sisters plan a sea crossing to Europe, though Lavinia dreads the voyage and the ship's passenger list is already full.",
+    "note": "",
+    "anchor": "'On the first day of February we three will sail"
+   },
+   {
+    "i": 1,
+    "label": "Rough Water",
+    "recap": "Matilda and Lavinia suffer badly in rough weather aboard the steamer, while Amanda stays cheerful and unaffected.",
+    "note": "",
+    "anchor": "In the gray dawn she was awakened by sounds of"
+   },
+   {
+    "i": 2,
+    "label": "The Customs Shed",
+    "recap": "The travellers' trunks are held at the French customs shed, and the officials will not open them without permission.",
+    "note": "",
+    "anchor": "Each perched accordingly on her one big trunk, and tried"
+   },
+   {
+    "i": 3,
+    "label": "A Breton Household",
+    "recap": "At their lodgings in Dinan, the Americans learn that a young local woman is about to marry a man she has barely met.",
+    "note": "",
+    "anchor": "They had not been in the house half a day"
+   },
+   {
+    "i": 4,
+    "label": "Up the Pass",
+    "recap": "Matilda and a companion push through a violent mountain storm toward the Hospice on the pass, against their guides' warnings.",
+    "note": "",
+    "anchor": "While here Matilda, in company with a kindred soul, made"
+   },
+   {
+    "i": 5,
+    "label": "A Rainy Arrival",
+    "recap": "The sisters reach Rome on a rainy night, and Lavinia and Matilda react very differently to the city.",
+    "note": "",
+    "anchor": "'I don't wish to hurt your feelings, dear, but if"
+   },
+   {
+    "i": 6,
+    "label": "A Change of Command",
+    "recap": "In London, Amanda hands over command, and Lavinia, who loves England, takes charge of the group's arrangements.",
+    "note": "",
+    "anchor": "'From this moment I cease to be the commander-in-chief. Livy"
+   },
+   {
+    "i": 7,
+    "label": "Following Dickens",
+    "recap": "Lavinia and a professor tour London's Dickens landmarks in the rain, hunting for the home of Mrs. Gamp.",
+    "note": "",
+    "anchor": "Away they went in a pouring rain, and what people"
+   }
+  ]
+ }
+}

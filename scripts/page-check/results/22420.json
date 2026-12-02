@@ -1,0 +1,105 @@
+{
+ "id": "22420",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named only North America for a book with tales from many lands, and the first recap gave away what the glow was.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "tales also come from Greece and Japan",
+   "old": "North American woodlands, legendary",
+   "new": "Legendary times, many lands"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells what the glow is; hunters are far from home",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Two hunters see a strange glow in the western sky and find a mountain of fire burning near their village.",
+   "new": "Two hunters far from their village see a strange glow in the western sky and wonder what it can be.",
+   "anchor": "Long, long ago, when the earth was very young, two"
+  }
+ ],
+ "page": {
+  "hook": "Nature myths from many peoples, retold for children, explain why animals, plants and the seasons are as they are.",
+  "era": "North American woodlands, legendary",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Each tale is brief and plainly told, moving quickly from a simple situation to its explanation, so the collection keeps a steady, easy rhythm.",
+  "pace": 4,
+  "cast": [
+   "The two hunters, villagers who first spot the strange glow in the west",
+   "The two old women, watchful keepers of the fire the villagers lack",
+   "The two children, who run from their cruel father into the forest",
+   "The goddess, who loves a mortal hunter and wants him never to die",
+   "The cold boy, who has never seen summer and cries for it",
+   "The two Japanese wives, who must serve their father-in-law an impossible errand"
+  ],
+  "themes": [
+   "nature",
+   "fire",
+   "winter",
+   "kindness",
+   "origins"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Glow in the West",
+    "recap": "Two hunters see a strange glow in the western sky and find a mountain of fire burning near their village.",
+    "note": "",
+    "anchor": "Long, long ago, when the earth was very young, two"
+   },
+   {
+    "i": 1,
+    "label": "Fire Beyond Reach",
+    "recap": "Cold villagers are refused fire by two watchful old women, and they plan how to get a firebrand for themselves.",
+    "note": "",
+    "anchor": "Oh, it was so cold! The wind blew the leaves"
+   },
+   {
+    "i": 2,
+    "label": "Flight Into the Forest",
+    "recap": "Two children run from their cruel father into the forest as a hard winter closes in.",
+    "note": "",
+    "anchor": "Once upon a time there was a man who had"
+   },
+   {
+    "i": 3,
+    "label": "A Goddess's Wish",
+    "recap": "A goddess who loves a mortal hunter sets out to win him a life that does not end.",
+    "note": "",
+    "anchor": "In a country that is far away there once lived"
+   },
+   {
+    "i": 4,
+    "label": "Shelter for Winter",
+    "recap": "A bird with a broken wing asks several trees to shelter it through the cold, and not all of them answer kindly.",
+    "note": "",
+    "anchor": "Winter was coming, and the birds had flown far to"
+   },
+   {
+    "i": 5,
+    "label": "A Boy Who Wants Summer",
+    "recap": "A cold boy who has never seen summer cries for it, and his father vows to go and find it.",
+    "note": "",
+    "anchor": "There was once a boy on the earth who was"
+   },
+   {
+    "i": 6,
+    "label": "Fire and Wind in Paper",
+    "recap": "Two Japanese wives are told to bring their father-in-law fire and wind wrapped in paper, though no such paper exists.",
+    "note": "",
+    "anchor": "In a Japanese village there once lived a man who"
+   }
+  ]
+ }
+}

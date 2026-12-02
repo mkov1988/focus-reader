@@ -1,0 +1,122 @@
+{
+ "id": "22307",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing previewed later plot; part 5 title spoiled the search's outcome and its recap did not match the opening.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "previews later kidnappings, threats and the ending",
+   "old": "Brisk and lively, with schoolboy banter and a steady run of scrapes, pranks and kidnappings building toward the bully's threats and a cliffhanger finish.",
+   "new": "Brisk and lively, mixing schoolboy banter and classroom comedy with quick, eventful stretches of chases and scrapes."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals where and how the search for Greg ends",
+   "index": 5,
+   "part_field": "label",
+   "old": "Search Ends in a Cave",
+   "new": "What the Lantern Shows",
+   "anchor": "Greg lay on the floor, tightly bound hand and foot,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Greg already found, bound and gagged",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The town searches for the missing Greg Holmes, and the boys follow clues toward a hidden cave.",
+   "new": "Dick and Dave find Greg bound and gagged, and must free him and get him safely out.",
+   "anchor": "Greg lay on the floor, tightly bound hand and foot,"
+  }
+ ],
+ "page": {
+  "hook": "A schoolboy caught whispering is ordered to tell his story in front of the whole class, and the principal is waiting.",
+  "era": "American grammar school, 1900s",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Brisk and lively, with schoolboy banter and a steady run of scrapes, pranks and kidnappings building toward the bully's threats and a cliffhanger finish.",
+  "pace": 4,
+  "cast": [
+   "Dick Prescott, a bright, daring Grammar School boy and leader of Dick & Co.",
+   "Dave Darrin, Dick's dark-eyed, impulsive chum",
+   "Greg Holmes, Dick's stocky chum who often gets into scrapes",
+   "E. Dutton Jones (Old Dut), the strict, dryly witty principal of Central Grammar",
+   "Abner Dexter, Mrs. Dexter's shiftless, violent husband",
+   "Jennie Dexter, a young, kind-hearted wife with a fortune she fears losing"
+  ],
+  "themes": [
+   "friendship",
+   "football",
+   "bullying",
+   "courage",
+   "mischief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Whispered Schoolroom Scrape",
+    "recap": "Dick Prescott is caught whispering in class and the principal makes him retell his private story before everyone, leaving him smarting.",
+    "note": "",
+    "anchor": "The voice of Mr. E. Dutton Jones rasped out rather"
+   },
+   {
+    "i": 1,
+    "label": "Football Plans Take Shape",
+    "recap": "Dick proposes forming Grammar School football teams in Gridley, though the boys have no uniforms, no money and no referee.",
+    "note": "",
+    "anchor": "School was out for the day. Three quarters of the"
+   },
+   {
+    "i": 2,
+    "label": "Dragged Into the Grove",
+    "recap": "Abner Dexter, angry at being meddled with, seizes Dick behind a wall and drags him into a dark grove to threaten him.",
+    "note": "",
+    "anchor": "With that the man caught young Prescott up, starting across"
+   },
+   {
+    "i": 3,
+    "label": "A Child Goes Missing",
+    "recap": "Mrs. Dexter's little daughter vanishes from her bed, and the household scrambles to learn who took her and where.",
+    "note": "",
+    "anchor": "\"Oh, ma'am!\" she cried in dismay. \"Myra's gone--her bed's empty,"
+   },
+   {
+    "i": 4,
+    "label": "Chase Through the Streets",
+    "recap": "Three boys try to recover the child from a cab, while a driver and a disguised man give chase through town.",
+    "note": "",
+    "anchor": "\"Hustle, Dave--into the cab!\" shouted Dick Prescott lustily. Darrin obeyed"
+   },
+   {
+    "i": 5,
+    "label": "Search Ends in a Cave",
+    "recap": "The town searches for the missing Greg Holmes, and the boys follow clues toward a hidden cave.",
+    "note": "",
+    "anchor": "Greg lay on the floor, tightly bound hand and foot,"
+   },
+   {
+    "i": 6,
+    "label": "A Mischief Gone Wrong",
+    "recap": "A Hallowe'en prank at the railway turns serious as stones fly at the signal lights and an operator gives chase.",
+    "note": "",
+    "anchor": "Through the air whizzed a volley of stones. Crash! Both"
+   },
+   {
+    "i": 7,
+    "label": "Trapped on the Surrey Ride",
+    "recap": "Dexter and Driggs use a forged note to lure Dick into a rig, where a money demand is made of his mother.",
+    "note": "",
+    "anchor": "In a twinkling Dick was drawn over the back of"
+   }
+  ]
+ }
+}

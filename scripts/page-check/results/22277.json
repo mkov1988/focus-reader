@@ -1,0 +1,112 @@
+{
+ "id": "22277",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era wrongly named Naples, and the last recap gave away the part's attack and the reveal about Darry's past.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Story is set on the Atlantic coast, not Naples",
+   "old": "Sailing-ship era, Caribbean and Naples",
+   "new": "Life-Saving Service days, Atlantic coast"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the part's attack and the claim about Darry's past",
+   "index": 7,
+   "part_field": "recap",
+   "old": "After a hard rescue and a blow from a wrecker, Darry wakes at the station to a stranger's startling claim about his past.",
+   "new": "The lifeboat lands the steamer's women and children on the beach, but the stormy night's dangers for Darry are not over yet.",
+   "anchor": "As the boat shot forward and her keel grated on"
+  }
+ ],
+ "page": {
+  "hook": "A waif raised at sea aboard a battered brigantine is caught in a hurricane and longs to learn who he really is.",
+  "era": "Sailing-ship era, Caribbean and Naples",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "tragic"
+  ],
+  "pacing": "Fast and eventful, with vivid storm scenes, scrapes and fights, and one turn quickly following another in plain, direct prose.",
+  "pace": 4,
+  "cast": [
+   "Darry, a shipwrecked cabin boy raised at sea who longs to learn his true name",
+   "Abner Peake, a good-hearted surfman who takes Darry into his home",
+   "Nancy Peake, Abner's sharp-tongued wife, grieving for her lost son Joe",
+   "Jim Dilks, the village bully and son of a wrecker",
+   "Captain Harley, Darry's kindly skipper aboard the brigantine Falcon",
+   "Mr. Frazer, the keeper of the life-saving station"
+  ],
+  "themes": [
+   "belonging",
+   "courage",
+   "rescue",
+   "identity",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Adrift in the Storm",
+    "recap": "A boy lashed to the broken mast of a wrecked brigantine is driven by a hurricane toward a deadly reef.",
+    "note": "",
+    "anchor": "It was a half-grown lad who flung this despairing question"
+   },
+   {
+    "i": 1,
+    "label": "Surf and Shore Lights",
+    "recap": "Battered by the breakers, Darry glimpses a beacon fire and hopes the shore crew can reach him before the sea does.",
+    "note": "",
+    "anchor": "The line of reefs stood as a barrier to the"
+   },
+   {
+    "i": 2,
+    "label": "A Place to Stay",
+    "recap": "Grieving his captain, Darry considers a kind surfman's offer of a home, though the man's wife may not welcome him.",
+    "note": "",
+    "anchor": "Days passed. Darry had entirely given up hope of ever"
+   },
+   {
+    "i": 3,
+    "label": "Trouble After Dark",
+    "recap": "Uneasy after seeing a suspicious figure near the cabin, Darry wakes at midnight to strange sounds and the smell of smoke.",
+    "note": "",
+    "anchor": "Darry found himself greatly interested in the little diary left"
+   },
+   {
+    "i": 4,
+    "label": "Missing Traps",
+    "recap": "Darry's muskrat traps keep disappearing, and he follows the thieves toward a hidden shack deep in the swamp.",
+    "note": "",
+    "anchor": "In the morning Darry occupied himself repairing the damage done"
+   },
+   {
+    "i": 5,
+    "label": "A Debt Comes Due",
+    "recap": "Darry learns the Peakes may lose their home to a mortgage and sets out to raise the money before the deadline.",
+    "note": "",
+    "anchor": "During these weeks Darry had accomplished many little jobs around"
+   },
+   {
+    "i": 6,
+    "label": "Out to the Steamer",
+    "recap": "Darry joins the lifeboat crew heading for a stranded steamer, where women and children must be brought safely ashore.",
+    "note": "",
+    "anchor": "The boat was soon rolled out and placed where it"
+   },
+   {
+    "i": 7,
+    "label": "Dawn at the Station",
+    "recap": "After a hard rescue and a blow from a wrecker, Darry wakes at the station to a stranger's startling claim about his past.",
+    "note": "",
+    "anchor": "As the boat shot forward and her keel grated on"
+   }
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "id": "27537",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The cast line for Rosanette and the recaps for parts 3, 8 and 10 gave away outcomes, and so did the title of part 10.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "she is not yet his mistress when the book opens",
+   "index": 2,
+   "old": "Rosanette (the Maréchale), a lively courtesan who is Frederick's mistress",
+   "new": "Rosanette (the Maréchale), a lively courtesan whom Frederick has been courting"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how his pressing turns out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Frederick presses Madame Arnoux to meet him openly, and she agrees to a rendezvous in the Rue Tronchet.",
+   "new": "Frederick visits Madame Arnoux again, explains away his outing with Rosanette, and presses her for greater intimacy.",
+   "anchor": "On the following day he paid her another visit. She"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away later developments in the part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Frederick drifts between Rosanette and Madame Dambreuse, and his visit to Madame Arnoux turns into a confrontation over his lies.",
+   "new": "Frederick settles into living with Rosanette while still drawn to Madame Arnoux and courting favour at the Dambreuse house.",
+   "anchor": "When Rosanette's enthusiasm for the Gardes Mobiles had calmed down,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals that the Arnoux goods end up sold",
+   "index": 10,
+   "part_field": "label",
+   "old": "Auction Day",
+   "new": "Twelve Thousand Francs",
+   "anchor": "Twelve thousand francs should be procured, or, if not, he"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the rescue attempt comes out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Frederick tries to save Madame Arnoux's household from ruin, and his rivalry with Madame Dambreuse sharpens at a public sale.",
+   "new": "Frederick scrambles to raise twelve thousand francs to save Madame Arnoux from ruin, while his ties to Madame Dambreuse hold him.",
+   "anchor": "Twelve thousand francs should be procured, or, if not, he"
+  }
+ ],
+ "page": {
+  "hook": "A young man broods over humiliation and dreams of wealth and passion in a turbulent Paris.",
+  "era": "1848 Paris",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Brisk scenes of wit, duels and street fighting give way to slower political talk and languid forest descriptions, then quicken again through quarrels, sales and a long-delayed ending.",
+  "pace": 3,
+  "cast": [
+   "Frederick Moreau, a young man of modest means from Nogent, infatuated with Madame Arnoux",
+   "Madame Arnoux, the married woman Frederick loves, wife of an earthenware dealer",
+   "Rosanette (the Maréchale), a lively courtesan who is Frederick's mistress",
+   "Deslauriers, Frederick's sharp, ambitious friend, a law clerk with radical views",
+   "Jacques Arnoux, a charming, unreliable earthenware dealer and Frederick's friend",
+   "M. Dambreuse, a wealthy banker with influence over Frederick's prospects"
+  ],
+  "themes": [
+   "ambition",
+   "love",
+   "disillusion",
+   "revolution",
+   "money"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Wounded Pride and Plans",
+    "recap": "Humiliated by the Maréchale, Frederick broods and resolves to get rich, crush his rivals, and forget her.",
+    "note": "",
+    "anchor": "Frederick passed the whole of the next day in brooding"
+   },
+   {
+    "i": 1,
+    "label": "Deslauriers Makes His Move",
+    "recap": "Deslauriers, holding Frederick's power of attorney, decides to call on Madame Arnoux himself, claiming to act on his friend's behalf.",
+    "note": "",
+    "anchor": "Deslauriers had carried away from Frederick's house the copy of"
+   },
+   {
+    "i": 2,
+    "label": "Back in Paris",
+    "recap": "Frederick returns to the city, torn between a possible marriage in Nogent and his old passions, and receives news of Rosanette.",
+    "note": "",
+    "anchor": "His return to Paris gave him no pleasure. It was"
+   },
+   {
+    "i": 3,
+    "label": "A Secret Assignation",
+    "recap": "Frederick presses Madame Arnoux to meet him openly, and she agrees to a rendezvous in the Rue Tronchet.",
+    "note": "",
+    "anchor": "On the following day he paid her another visit. She"
+   },
+   {
+    "i": 4,
+    "label": "Into the Fighting",
+    "recap": "Roused by gunfire, Frederick goes out into a Paris in upheaval, to the Palais-Royal and the Tuileries.",
+    "note": "",
+    "anchor": "He was abruptly roused from sleep by the noise of"
+   },
+   {
+    "i": 5,
+    "label": "The Club Circuit",
+    "recap": "Urged on by Dambreuse, Frederick enters the political race and tours the clubs, facing mockery and rowdy meetings.",
+    "note": "",
+    "anchor": "Frederick arrived at Rosanette's house in a very self-complacent mood."
+   },
+   {
+    "i": 6,
+    "label": "Unrest and Departure",
+    "recap": "Paris is restless and tense, and Frederick leaves the capital with Rosanette for a quiet escape to Fontainebleau.",
+    "note": "",
+    "anchor": "They were indignant at the alternative thus put before them,"
+   },
+   {
+    "i": 7,
+    "label": "Dinner Among Old Acquaintances",
+    "recap": "At the Dambreuse house Frederick meets Madame Arnoux again, while Louise's hopes for him grow tense at a stiff, political dinner.",
+    "note": "",
+    "anchor": "Madame Dambreuse, in her boudoir, between her niece and Miss"
+   },
+   {
+    "i": 8,
+    "label": "A Strained Double Life",
+    "recap": "Frederick drifts between Rosanette and Madame Dambreuse, and his visit to Madame Arnoux turns into a confrontation over his lies.",
+    "note": "",
+    "anchor": "When Rosanette's enthusiasm for the Gardes Mobiles had calmed down,"
+   },
+   {
+    "i": 9,
+    "label": "A Question of Fortune",
+    "recap": "With M. Dambreuse in failing health, Frederick weighs the fortune Madame Dambreuse might bring, and the question of marriage is raised.",
+    "note": "",
+    "anchor": "M. Dambreuse, when Deslauriers presented himself at his house, was"
+   },
+   {
+    "i": 10,
+    "label": "Auction Day",
+    "recap": "Frederick tries to save Madame Arnoux's household from ruin, and his rivalry with Madame Dambreuse sharpens at a public sale.",
+    "note": "",
+    "anchor": "Twelve thousand francs should be procured, or, if not, he"
+   },
+   {
+    "i": 11,
+    "label": "A Winter Evening",
+    "recap": "Years on, Frederick's life feels empty, and an unexpected visitor comes to his study one winter evening.",
+    "note": "",
+    "anchor": "He realised the melancholy associated with packet-boats, the chill one"
+   }
+  ]
+ }
+}

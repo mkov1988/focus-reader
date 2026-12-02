@@ -1,0 +1,129 @@
+{
+ "id": "23286",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's title and recap did not match the text where that part begins; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens with Tom Rover discussing Nelson Martell, not a station prank",
+   "index": 2,
+   "part_field": "label",
+   "old": "A Trick at the Station",
+   "new": "A Talk with Tom Rover",
+   "anchor": "\"There may be a good deal in this, and there"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Recap describes a different scene than where the part begins",
+   "index": 2,
+   "part_field": "recap",
+   "old": "While waiting for a train connection, the Rovers play a prank on their old enemy Asa Lemm.",
+   "new": "Tom Rover hears the boys' story about Nelson Martell, a Wall Street man known for shady dealings, and weighs whether something is wrong.",
+   "anchor": "\"There may be a good deal in this, and there"
+  }
+ ],
+ "page": {
+  "hook": "The Rover boys head to a military encampment, and a mystery surrounding a wrecked submarine soon draws them into danger.",
+  "era": "Military academy, World War I era",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk and dialogue-heavy, with playful pranks and rivalries giving way to a steadily building wartime mystery and fast action in the final stretch.",
+  "pace": 4,
+  "cast": [
+   "Jack Rover, a Colby Hall cadet and steady leader who becomes captain of Company C",
+   "Fred Rover, Jack's cousin, a brave and impulsive cadet and boxer",
+   "Andy Rover, the fun-loving, slangy twin of Randy",
+   "Randy Rover, the fun-loving, quick twin of Andy",
+   "Gabe Werner, a resentful former lieutenant who blames the Rovers for his defeat",
+   "Bill Glutts, a butcher's son and Werner's sneaky crony"
+  ],
+  "themes": [
+   "war",
+   "rivalry",
+   "courage",
+   "friendship",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Rivalry Game",
+    "recap": "Colby Hall trails Hixley High late in a tense baseball game, and Jack Rover steps up to bat with the tying run in reach.",
+    "note": "",
+    "anchor": "\"Show the Hixley boys what we can do!\" \"Give him"
+   },
+   {
+    "i": 1,
+    "label": "Blasts Across the Lake",
+    "recap": "Explosions at the ammunition works send the cadets racing toward Clearwater Hall, where the girls may be in danger.",
+    "note": "",
+    "anchor": "\"Oh, I do hope Mary is safe!\" cried Martha Rover,"
+   },
+   {
+    "i": 2,
+    "label": "A Trick at the Station",
+    "recap": "While waiting for a train connection, the Rovers play a prank on their old enemy Asa Lemm.",
+    "note": "",
+    "anchor": "\"There may be a good deal in this, and there"
+   },
+   {
+    "i": 3,
+    "label": "Trouble in the Tents",
+    "recap": "Gabe Werner and Bill Glutts sneak into the officers' tent to spoil the Rovers' uniforms, but Jack wakes in the dark.",
+    "note": "",
+    "anchor": "Fred Rover was so tired that he closed his eyes"
+   },
+   {
+    "i": 4,
+    "label": "Sounds in the Dark",
+    "recap": "Randy stands guard at night, catches Werner taking his raincoat, and then hears odd clanking from the woods.",
+    "note": "",
+    "anchor": "Left to himself Randy tramped up and down slowly along"
+   },
+   {
+    "i": 5,
+    "label": "Missing Knapsacks",
+    "recap": "Fred goes back for May's coat and finds the knapsacks and wraps gone, so the cadets chase after Codfish and the others.",
+    "note": "",
+    "anchor": "Fred and May had gone up to the topmost point"
+   },
+   {
+    "i": 6,
+    "label": "A Sunday Walk",
+    "recap": "On a Sunday walk the cadets come upon a sea cave with strange noises, and later follow a man into the woods.",
+    "note": "",
+    "anchor": "The walk took the cadets to the foot of the"
+   },
+   {
+    "i": 7,
+    "label": "The Hidden Waterway",
+    "recap": "The cadets spot a half-submerged vessel and a repair workshop, and realize they have stumbled on a German U-boat hideout.",
+    "note": "",
+    "anchor": "He pointed to a spot beyond where the strange men"
+   },
+   {
+    "i": 8,
+    "label": "Caught Aboard",
+    "recap": "Aboard the vessel, the cadets are caught by a German with a pistol and must subdue him without raising an alarm.",
+    "note": "",
+    "anchor": "It must be admitted that Jack, Fred, and Gif were"
+   },
+   {
+    "i": 9,
+    "label": "The Cabin Trap",
+    "recap": "The Secret Service and soldiers prepare to trap Brown, Martell and their German associates at a cabin in the woods.",
+    "note": "",
+    "anchor": "Even though somewhat old and likewise rheumatic, Captain Dale was"
+   }
+  ]
+ }
+}

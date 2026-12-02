@@ -1,0 +1,153 @@
+{
+ "id": "26355",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Cast and the first recap gave away Tom's true identity and his link to James Grey, one cast line was wrong, and one part title spoiled its outcome.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "gives away Tom's real name, which the book reveals later",
+   "index": 0,
+   "old": "Tom Grey (Gilbert), a fifteen-year-old New York bootblack with a mysterious past",
+   "new": "Tom, a fifteen-year-old New York bootblack with a mysterious past"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals he is Tom's uncle; Cincinnati does not fit his Mississippi home",
+   "index": 2,
+   "old": "James Grey, Tom's scarred, scheming uncle and a Cincinnati merchant",
+   "new": "James Grey, a scarred, scheming man of wealth"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Maurice is a fellow clerk, not a cousin; also uses the hidden name",
+   "index": 3,
+   "old": "Maurice Walton, Gilbert's jealous cousin and fellow clerk",
+   "new": "Maurice Walton, a jealous fellow clerk"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the surname Grey ties Tom to his uncle too early",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Tom Grey, a fifteen-year-old New York bootblack, looks after the feeble old man Jacob and sets out to earn enough for their keep.",
+   "new": "Tom, a fifteen-year-old New York bootblack, looks after the feeble old man Jacob and sets out to earn enough for their keep.",
+   "anchor": "\"How do you feel this morning, Jacob?\" asked a boy"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title tells how the holdup turns out",
+   "index": 7,
+   "part_field": "label",
+   "old": "Gilbert Left Behind",
+   "new": "A Demand at Pistol Point",
+   "anchor": "\"What do you want, fellow?\" demanded James Grey, sternly, in"
+  }
+ ],
+ "page": {
+  "hook": "A proud street bootblack in New York cares for an old man who may not be his grandfather, and wonders about his own past.",
+  "era": "New York City, mid-1800s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A brisk, plain-spoken tale of coincidence and confrontation with short scene shifts, closing with two gentler, slower short pieces.",
+  "pace": 4,
+  "cast": [
+   "Tom Grey (Gilbert), a fifteen-year-old New York bootblack with a mysterious past",
+   "Jacob, a frail, miserly old man whom Tom cares for",
+   "James Grey, Tom's scarred, scheming uncle and a Cincinnati merchant",
+   "Maurice Walton, Gilbert's jealous cousin and fellow clerk",
+   "Jasper Grey, James's spoiled, deceitful son",
+   "Hugh Trimble, a tall, shambling backwoodsman and tenant"
+  ],
+  "themes": [
+   "inheritance",
+   "betrayal",
+   "perseverance",
+   "ambition",
+   "honesty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Bootblack's Morning",
+    "recap": "Tom Grey, a fifteen-year-old New York bootblack, looks after the feeble old man Jacob and sets out to earn enough for their keep.",
+    "note": "",
+    "anchor": "\"How do you feel this morning, Jacob?\" asked a boy"
+   },
+   {
+    "i": 1,
+    "label": "Jacob's Secret Hoard",
+    "recap": "Jacob counts the coins he has hidden under the floor, then slips out to beg for the last few cents he needs.",
+    "note": "",
+    "anchor": "No sooner had Tom left the room than the old"
+   },
+   {
+    "i": 2,
+    "label": "Years of Study",
+    "recap": "Years pass. Gilbert, now a clerk, studies hard and rises, while his jealous fellow clerk Maurice Walton falls behind.",
+    "note": "",
+    "anchor": "We are now about to pass over a space of"
+   },
+   {
+    "i": 3,
+    "label": "A Rival's Temptation",
+    "recap": "Envious and short of money, Maurice listens to James Grey's offer to take a confession from Gilbert's trunk.",
+    "note": "",
+    "anchor": "Had Maurice Walton been a youth of strict honor, he"
+   },
+   {
+    "i": 4,
+    "label": "An Unexpected Welcome",
+    "recap": "Gilbert reaches his uncle's Mississippi mansion and is warmly received as a guest, though the uncle has reason to fear him.",
+    "note": "",
+    "anchor": "While Pompey was gone to seek Gilbert and invite him"
+   },
+   {
+    "i": 5,
+    "label": "A Proposal for Trimble",
+    "recap": "James Grey and his son Jasper weigh how to deal with Gilbert, and Grey summons the backwoodsman Hugh Trimble with a proposal.",
+    "note": "",
+    "anchor": "\"So he mastered Bucephalus,\" said James Grey, when alone with"
+   },
+   {
+    "i": 6,
+    "label": "A Drive Through Woods",
+    "recap": "Grey invites Gilbert on a drive. The two ride deep into the forest, where a ruffian suddenly seizes the horse.",
+    "note": "",
+    "anchor": "The next morning, when the three were seated at the"
+   },
+   {
+    "i": 7,
+    "label": "Gilbert Left Behind",
+    "recap": "At pistol point Trimble demands money, and Grey leaves Gilbert in the ruffian's hands, with Gilbert's life at stake.",
+    "note": "",
+    "anchor": "\"What do you want, fellow?\" demanded James Grey, sternly, in"
+   },
+   {
+    "i": 8,
+    "label": "The Hut in the Woods",
+    "recap": "Trimble takes Gilbert through the woods to a deserted hut and tells him what Grey has hired him to do.",
+    "note": "",
+    "anchor": "Gilbert saw that resistance would be useless, and he obeyed."
+   },
+   {
+    "i": 9,
+    "label": "A Lawyer's Letter",
+    "recap": "A letter from a lawyer bears down on Grey's plot, and he must decide what to do about the estate.",
+    "note": "",
+    "anchor": "James Grey waited at home in anxious suspense to hear"
+   }
+  ]
+ }
+}

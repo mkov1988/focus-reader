@@ -1,0 +1,116 @@
+{
+ "id": "25016",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described the preface instead of the book, and the voice was wrong because most of the tales are in third person.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes the author's preface, not the book",
+   "old": "An author's prefatory reflection on how a half-remembered tale found its way into a book of uncanny stories.",
+   "new": "Machen's linked tales of quiet London and Welsh lives that brush against ancient, unspeakable mysteries lurking just beneath ordinary days."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the tales are mostly told in third person",
+   "old": "first-person",
+   "new": "third-person"
+  }
+ ],
+ "page": {
+  "hook": "An author's prefatory reflection on how a half-remembered tale found its way into a book of uncanny stories.",
+  "era": "Late Victorian London and Wales",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "Ornate and talkative, the book moves slowly through domestic detail and long conversations, then flares into sudden, vivid moments of horror and mystery.",
+  "pace": 2,
+  "cast": [
+   "Edward Darnell, a dreamy City clerk living in Shepherd's Bush",
+   "Mary Darnell, his practical, gentle wife",
+   "Ambrose, a recluse with occult interests and a green book",
+   "Cotgrave, Ambrose's visitor, drawn into his talk",
+   "Dr. Raymond, a gaunt physician pursuing a transcendental experiment",
+   "Dyson, a self-styled man of letters who chases London's mysteries"
+  ],
+  "themes": [
+   "Occult",
+   "Dread",
+   "Sin",
+   "Hidden",
+   "Dreams"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Clerk's Morning",
+    "recap": "Edward Darnell wakes from a dream of an ancient wood to his dull City routine, and he and his wife Mary dispute how to furnish the spare room.",
+    "note": "",
+    "anchor": "Edward Darnell awoke from a dream of an ancient wood,"
+   },
+   {
+    "i": 1,
+    "label": "Aunt Marian Calls",
+    "recap": "Mary's shabby, evasive aunt Mrs. Nixon visits the garden and leaves behind a strange leaflet that unsettles Darnell.",
+    "note": "",
+    "anchor": "The misdemeanours of Mr. Robert Nixon brought in their train"
+   },
+   {
+    "i": 2,
+    "label": "Sin and Sanctity",
+    "recap": "Ambrose argues to Cotgrave that real sin is a lonely, unnatural rapture, and shows him a green book he has kept.",
+    "note": "",
+    "anchor": "'Sorcery and sanctity,' said Ambrose, 'these are the only realities."
+   },
+   {
+    "i": 3,
+    "label": "The Green Book Opens",
+    "recap": "The diary's writer recalls childhood encounters with white people, secret rites, and a wood she must not describe.",
+    "note": "",
+    "anchor": "The morocco binding of the book was faded, and the"
+   },
+   {
+    "i": 4,
+    "label": "Questions for Ambrose",
+    "recap": "Cotgrave asks the recluse Ambrose about the green book's strange closing word, and Ambrose hints at hidden traditions.",
+    "note": "",
+    "anchor": "'That's a very queer story,' said Cotgrave, handing back the"
+   },
+   {
+    "i": 5,
+    "label": "Raymond's Laboratory",
+    "recap": "Dr. Raymond prepares a surgical procedure on a young woman, with his friend Clarke as witness, promising a vision beyond the veil.",
+    "note": "",
+    "anchor": "'I am glad you came, Clarke; very glad indeed. I"
+   },
+   {
+    "i": 6,
+    "label": "A Ruined Friend",
+    "recap": "Villiers meets a former college friend, now destitute, who blames his wife for destroying him body and soul.",
+    "note": "",
+    "anchor": "'Yes, my name's Herbert. I think I know your face"
+   },
+   {
+    "i": 7,
+    "label": "Dinner With Dyson",
+    "recap": "Salisbury meets his old acquaintance Dyson, who recounts a London case involving a doctor, his wife, and a face at a window.",
+    "note": "",
+    "anchor": "One evening in autumn, when the deformities of London were"
+   },
+   {
+    "i": 8,
+    "label": "Following the Jingle",
+    "recap": "Dyson traces a jingle to a shopkeeper in Soho and presses a frightened man to hand over a sealed parcel.",
+    "note": "",
+    "anchor": "A good many hours after Salisbury had returned to the"
+   }
+  ]
+ }
+}

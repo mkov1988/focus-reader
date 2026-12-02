@@ -1,0 +1,134 @@
+{
+ "id": "289",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named a place and season instead of a period, and the last recap described the approach rather than the attack that opens the part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a season, not an era; the book runs through all seasons",
+   "old": "English riverbank, springtime",
+   "new": "Edwardian English countryside"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens mid-attack in the hall, not on the approach",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The four friends make their way through the pantry toward the banquet hall, bent on driving the occupiers out of Toad Hall.",
+   "new": "The four friends burst in on the weasels' banquet, fighting to take Toad Hall back from its occupiers.",
+   "anchor": "What a squealing and a squeaking and a screeching filled"
+  }
+ ],
+ "page": {
+  "hook": "A mole leaves his spring cleaning to explore the riverbank, and a water rat introduces him to the pleasures of the river.",
+  "era": "English riverbank, springtime",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "cozy",
+   "pastoral"
+  ],
+  "pacing": "Leisurely and talky, with lush seasonal descriptions and brisk comic dialogue, then speeding into farcical mishaps and a lively plan-and-attack finish.",
+  "pace": 3,
+  "cast": [
+   "Mole, a timid, tidy underground animal who leaves his spring-cleaning to explore",
+   "Water Rat, a cheerful, generous river-dweller and Mole's new friend",
+   "Toad, a rich, boastful, fad-chasing animal of Toad Hall",
+   "Badger, a gruff, shy old recluse who lives deep in the Wild Wood",
+   "Otter, a lively, sociable river animal who vanishes into the water",
+   "Sea Rat, a travelling seafaring rat with tales of distant lands"
+  ],
+  "themes": [
+   "friendship",
+   "home",
+   "adventure",
+   "nature",
+   "folly"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Spring Cleaning Abandoned",
+    "recap": "Tired of whitewashing his underground home, Mole drops his brush and bursts up into a sunny meadow full of spring.",
+    "note": "",
+    "anchor": "The Mole had been working very hard all the morning,"
+   },
+   {
+    "i": 1,
+    "label": "First Sight of River",
+    "recap": "Mole finds a river for the first time and is bewitched by it, then notices someone watching from the far bank.",
+    "note": "",
+    "anchor": "He thought his happiness was complete when, as he meandered"
+   },
+   {
+    "i": 2,
+    "label": "On the Open Road",
+    "recap": "Toad's new gipsy caravan carries his friends along a dusty country road, with a fast motor-car coming up behind.",
+    "note": "",
+    "anchor": "They were strolling along the high-road easily, the Mole by"
+   },
+   {
+    "i": 3,
+    "label": "Into the Wild Wood",
+    "recap": "In winter, Mole goes alone into the bare, forbidding woods hoping to find the reclusive Badger, and the trees seem to watch him.",
+    "note": "",
+    "anchor": "It was a cold still afternoon with a hard steely"
+   },
+   {
+    "i": 4,
+    "label": "Toad Before the Bench",
+    "recap": "Toad stands in a court of magistrates charged with stealing a motor-car, while the court weighs his punishment.",
+    "note": "",
+    "anchor": "“To my mind,” observed the Chairman of the Bench of"
+   },
+   {
+    "i": 5,
+    "label": "A Restless Season",
+    "recap": "As autumn comes and other creatures prepare to leave for the south, the Water Rat grows restless and is drawn toward a stranger's tales.",
+    "note": "",
+    "anchor": "The Water Rat was restless, and he did not exactly"
+   },
+   {
+    "i": 6,
+    "label": "The Washing Task",
+    "recap": "A barge-woman hands Toad a tub and a pile of laundry while she steers, and Toad tries to bluff his way out.",
+    "note": "",
+    "anchor": "“I can’t fix my mind on anything but my washing,”"
+   },
+   {
+    "i": 7,
+    "label": "Along the Riverbank",
+    "recap": "Toad, exhausted and half-drowned, is helped by a familiar face on the riverbank, and is given a sound talking-to.",
+    "note": "",
+    "anchor": "The Rat put out a neat little brown paw, gripped"
+   },
+   {
+    "i": 8,
+    "label": "News of the Hall",
+    "recap": "The Rat tells Toad what has been happening at Toad Hall while he was away, and Toad rushes off to see for himself.",
+    "note": "",
+    "anchor": "“O, have they!” said Toad getting up and seizing a"
+   },
+   {
+    "i": 9,
+    "label": "Plan of the Passage",
+    "recap": "Badger tells the friends of a secret tunnel into Toad Hall and a coming banquet, and a plan takes shape.",
+    "note": "",
+    "anchor": "“I’ve found out a thing or two lately,” continued the"
+   },
+   {
+    "i": 10,
+    "label": "The Hour Is Come",
+    "recap": "The four friends make their way through the pantry toward the banquet hall, bent on driving the occupiers out of Toad Hall.",
+    "note": "",
+    "anchor": "What a squealing and a squeaking and a screeching filled"
+   }
+  ]
+ }
+}

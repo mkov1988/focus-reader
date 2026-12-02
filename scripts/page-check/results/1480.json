@@ -1,0 +1,130 @@
+{
+ "id": "1480",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice should be third-person, and the pacing line hinted at a late illness; the rest is ok.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "The narrator chats in his own voice, but the story is told about Tom in the third person.",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "Mentioning a sickroom gives away a late illness.",
+   "old": "Chatty and digressive in the narrator's moral asides, but the scrapes, sports and school scenes move briskly, with a slower, reflective stretch around the sickroom and faith.",
+   "new": "Chatty and digressive in the narrator's moral asides, but the scrapes, sports and school scenes move briskly, with a slower, more reflective stretch late in the book."
+  }
+ ],
+ "page": {
+  "hook": "A playful narrator introduces the stubborn, fighting Brown family of the Vale of White Horse before the story of a boy.",
+  "era": "Nineteenth-century Berkshire, English countryside",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "cozy"
+  ],
+  "pacing": "Chatty and digressive in the narrator's moral asides, but the scrapes, sports and school scenes move briskly, with a slower, reflective stretch around the sickroom and faith.",
+  "pace": 3,
+  "cast": [
+   "Tom Brown, the Squire's eldest son, a hearty village-reared boy newly arrived at Rugby",
+   "East, a cocky, good-natured School-house boy who takes Tom under his wing",
+   "Squire Brown, Tom's father, a Berkshire Tory justice who values men for their character",
+   "Arthur, a timid, delicate new boy placed in Tom's care",
+   "Flashman, a School-house bully who torments the smaller boys",
+   "The Doctor, the stern but fair headmaster of Rugby"
+  ],
+  "themes": [
+   "friendship",
+   "school",
+   "courage",
+   "faith",
+   "manliness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Browns Introduced",
+    "recap": "A playful narrator presents the Brown family as a sturdy, combative clan whose quiet service has gone unsung, and promises a true history.",
+    "note": "",
+    "anchor": "The Browns have become illustrious by the pen of Thackeray"
+   },
+   {
+    "i": 1,
+    "label": "A Country Wise Man",
+    "recap": "Old Benjy, crippled with rheumatism, drives young Tom across the common to consult a local healer about his ailments and Tom's wart.",
+    "note": "",
+    "anchor": "Of this latter sort was old Farmer Ives, as he"
+   },
+   {
+    "i": 2,
+    "label": "Coach Before Dawn",
+    "recap": "After his father's parting words, Tom sets off for Rugby on a cold November coach, nervous and eager.",
+    "note": "",
+    "anchor": "“Now, sir, time to get up, if you please. Tally-ho"
+   },
+   {
+    "i": 3,
+    "label": "Close and Football",
+    "recap": "Tom and his new friend East explore the school grounds and learn the rules of football, and Tom shows he can run.",
+    "note": "",
+    "anchor": "As soon as dinner was over, and Tom had been"
+   },
+   {
+    "i": 4,
+    "label": "Over the Fields",
+    "recap": "Tom joins East and little Tadpole in the long, grueling paper chase across country, hoping to reach the finish in time.",
+    "note": "",
+    "anchor": "The only incident worth recording here, however, was his first"
+   },
+   {
+    "i": 5,
+    "label": "Brooding Over Fagging",
+    "recap": "Tom and East resolve to resist the fifth-form boys' fagging, while a bully's new study sits at the end of their passage.",
+    "note": "",
+    "anchor": "While matters were in this state, East and Tom were"
+   },
+   {
+    "i": 6,
+    "label": "A New Term",
+    "recap": "Tom returns to Rugby, where the matron hands him a frail new boy, Arthur, to look after.",
+    "note": "",
+    "anchor": "The turning-point in our hero's school career had now come,"
+   },
+   {
+    "i": 7,
+    "label": "Sickness in the School",
+    "recap": "A fever breaks out at Rugby and Arthur falls ill, while Tom struggles with his growing care for his frail friend.",
+    "note": "",
+    "anchor": "Two years have passed since the events recorded in the"
+   },
+   {
+    "i": 8,
+    "label": "Giving Up the Crib",
+    "recap": "Tom tells his schoolfellows he will stop using cribs, and East and Gower argue against the change.",
+    "note": "",
+    "anchor": "“The Holy Supper is kept indeed, In whatso we share"
+   },
+   {
+    "i": 9,
+    "label": "The Cricket Match",
+    "recap": "Tom, now a senior and captain, plays his last match for the School against the Marylebone men.",
+    "note": "",
+    "anchor": "“Heaven grant the manlier heart, that timely ere Youth fly,"
+   },
+   {
+    "i": 10,
+    "label": "News from Home",
+    "recap": "Far away in Scotland, Tom receives news from Rugby that sends him hurrying back to the school.",
+    "note": "",
+    "anchor": "“Strange friend, past, present, and to be; Loved deeplier, darklier"
+   }
+  ]
+ }
+}

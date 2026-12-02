@@ -1,0 +1,150 @@
+{
+ "id": "25144",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was wrong; the pacing line and part 9's title and recap gave away the escape.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Mostly set in Cuba during the 1890s rising under Weyler, not the early 1900s",
+   "old": "Martha's Vineyard coast, early 1900s",
+   "new": "Cuba, 1890s war of independence"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "Gives away the escape and the homecoming",
+   "old": "Fast and eventful, with plain, brisk storytelling that moves from storm to ship to chase to jail, with a slower talky stretch before a lively escape and a warm homecoming.",
+   "new": "Fast and eventful, with plain, brisk storytelling that keeps moving between sea, ship and shore, slowing for a talky stretch of hearings and plans before picking up again."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title shows the rescue has already worked",
+   "index": 9,
+   "part_field": "label",
+   "old": "Across the Plain",
+   "new": "The General at the Door",
+   "anchor": "As General Serano stepped ever the threshold of the jail,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Recap tells how the jail rescue comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Once away from the prison, the party must race across open country, and a rider gallops off to undo their pass.",
+   "new": "O'Connor bars the jail door behind General Serano, and everything rides on whether this bold bluff can free the boys.",
+   "anchor": "As General Serano stepped ever the threshold of the jail,"
+  }
+ ],
+ "page": {
+  "hook": "A gale catches three boys sailing home off Martha's Vineyard, and a day of blue-fishing turns into a voyage nobody expected.",
+  "era": "Martha's Vineyard coast, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Fast and eventful, with plain, brisk storytelling that moves from storm to ship to chase to jail, with a slower talky stretch before a lively escape and a warm homecoming.",
+  "pace": 4,
+  "cast": [
+   "Harry Hamilton, a sixteen-year-old athlete who leads the sloop's crew",
+   "Bert Wilson, Harry's chum, quick to worry",
+   "Geoffrey \"Midget\" Mason, the youngest and most irrepressible of the three boys",
+   "Captain Dynamite (Michael O'Connor), a huge, flamboyant Cuban sympathizer who commands the steamer Mariella",
+   "Juanita, a captive Cuban woman and the captain's sweetheart",
+   "Consul Wyman, the American consul who prefers diplomacy to risk"
+  ],
+  "themes": [
+   "loyalty",
+   "courage",
+   "friendship",
+   "adventure",
+   "freedom"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Gale off the Vineyard",
+    "recap": "Three boys sailing home are caught by a sudden gale and fight to keep their small sloop afloat.",
+    "note": "",
+    "anchor": "\"Let go the jib halliards, Mason. Lay out there, Bert,"
+   },
+   {
+    "i": 1,
+    "label": "Out of the Dark",
+    "recap": "In the night a steamer looms over the struggling boys, and its commander leaves his ship in a lifeboat to search the water.",
+    "note": "",
+    "anchor": "As the big, black hull of the steamer crashed into"
+   },
+   {
+    "i": 2,
+    "label": "The Danger Zone",
+    "recap": "A Spanish gunboat closes in while the steamer's crew ready their hidden guns, and the boys realize their hosts are in real danger.",
+    "note": "",
+    "anchor": "Harry was awakened the next morning by the clanking of"
+   },
+   {
+    "i": 3,
+    "label": "Before the General",
+    "recap": "Held by Spanish soldiers, Harry and Bert face a hostile hearing, and Harry will not name the steamer or its captain.",
+    "note": "",
+    "anchor": "Harry and Bert had hardly time to inspect the bare"
+   },
+   {
+    "i": 4,
+    "label": "A Cell and a Bluff",
+    "recap": "Harry slips out of his cell in disguise, leaving Bert to hide his absence from an angry general and his interpreter.",
+    "note": "",
+    "anchor": "When Bert had somewhat recovered from his surprise, he rushed"
+   },
+   {
+    "i": 5,
+    "label": "Into the Mountains",
+    "recap": "Captain Dynamite leaves Cubitas with Mason at his side and pushes through the mountains toward the rebel rendezvous.",
+    "note": "",
+    "anchor": "While these events had been transpiring in the Spanish town,"
+   },
+   {
+    "i": 6,
+    "label": "The Hall of Justice",
+    "recap": "Consul Wyman argues that the evidence against Harry and Bert is only circumstantial, while the general presses his suspicions.",
+    "note": "",
+    "anchor": "\"I hold, sir, that there has been no connection shown"
+   },
+   {
+    "i": 7,
+    "label": "Visitor in the Garden",
+    "recap": "Wyman plans an appeal to General Weyler, then a masked stranger slips into his garden with a daring plan.",
+    "note": "",
+    "anchor": "Consul Wyman sat in his study in deep thought. His"
+   },
+   {
+    "i": 8,
+    "label": "Figures in the Night",
+    "recap": "Watching from their cell, the boys see shadowy figures creeping toward the jail as the hour of the general's deadline nears.",
+    "note": "",
+    "anchor": "The new cell in which the boys had been placed"
+   },
+   {
+    "i": 9,
+    "label": "Across the Plain",
+    "recap": "Once away from the prison, the party must race across open country, and a rider gallops off to undo their pass.",
+    "note": "",
+    "anchor": "As General Serano stepped ever the threshold of the jail,"
+   },
+   {
+    "i": 10,
+    "label": "Waiting by the Sea",
+    "recap": "Mrs. Hamilton waits anxiously by the shore for any sign of her son, long after the gale that took him.",
+    "note": "",
+    "anchor": "Mrs. Hamilton sat on the broad veranda of her cottage"
+   }
+  ]
+ }
+}

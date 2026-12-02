@@ -1,0 +1,168 @@
+{
+ "id": "284",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing hinted at the ending, Trenor's cast line gave away a later plot point, one recap misread Judy's note, and the 90% part's title and recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints at a doomed ending",
+   "old": "Witty social scenes and Lily's private anxieties alternate, with tension building steadily through each setback toward a quiet, inevitable close.",
+   "new": "Witty social scenes and Lily's private anxieties alternate, with tension building steadily through each setback."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "money dealings with Lily come later",
+   "index": 3,
+   "old": "Gus Trenor, a heavy, self-satisfied financier who handles money for Lily",
+   "new": "Gus Trenor, a heavy, self-satisfied financier, husband of Lily's hostess Judy"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Judy's note says she is coming to town",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Lily receives word that Judy is away and that Selden wants to see her, and she goes to the Trenor house.",
+   "new": "Lily wakes to two notes: Judy Trenor asks her to dine in town, and Selden asks to see her.",
+   "anchor": "Lily woke from happy dreams to find two notes at"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on a fine spring day",
+   "index": 10,
+   "part_field": "label",
+   "old": "Rain on the Way",
+   "new": "Spring on Fifth Avenue",
+   "anchor": "Lily, lingering for a moment on the corner, looked out"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on Fifth Avenue",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Dismissed from her millinery work and carrying a sealed packet, Lily walks through the spring rain toward Mrs. Dorset's house, her mind made up.",
+   "new": "Dismissed from her millinery work and nearly out of money, Lily lingers on Fifth Avenue on an April afternoon, unsure where to turn.",
+   "anchor": "Lily, lingering for a moment on the corner, looked out"
+  }
+ ],
+ "page": {
+  "hook": "A bachelor lawyer spots the glamorous Lily Bart in Grand Central Station and is drawn into a sudden intimacy she has planned.",
+  "era": "New York City, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Witty social scenes and Lily's private anxieties alternate, with tension building steadily through each setback toward a quiet, inevitable close.",
+  "pace": 3,
+  "cast": [
+   "Lily Bart, a beautiful, impoverished society woman of twenty-nine who depends on wealthy friends",
+   "Lawrence Selden, a lawyer and bachelor who is unimpressed by society and fond of Lily",
+   "Simon Rosedale, a rich, ambitious businessman eager to be accepted in society",
+   "Gus Trenor, a heavy, self-satisfied financier who handles money for Lily",
+   "Bertha Dorset, a restless, scheming married woman who is jealous of Lily",
+   "Gerty Farish, Selden's kind, modest cousin who lives in a small flat"
+  ],
+  "themes": [
+   "money",
+   "class",
+   "marriage",
+   "reputation",
+   "ruin"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Chance Meeting",
+    "recap": "Lawrence Selden spots Lily Bart alone in a crowded station and goes over to speak to her, beginning a charged afternoon.",
+    "note": "",
+    "anchor": "Selden paused in surprise. In the afternoon rush of the"
+   },
+   {
+    "i": 1,
+    "label": "The Cost of Cards",
+    "recap": "After a late night of bridge at Bellomont, Lily counts her losses and thinks about her poverty and her mother's ambitions for her.",
+    "note": "",
+    "anchor": "Bridge at Bellomont usually lasted till the small hours; and"
+   },
+   {
+    "i": 2,
+    "label": "Up into the Hills",
+    "recap": "Lily and Selden walk into the autumn hills, where their talk about success and money grows more personal.",
+    "note": "",
+    "anchor": "The afternoon was perfect. A deeper stillness possessed the air,"
+   },
+   {
+    "i": 3,
+    "label": "A Caller in Town",
+    "recap": "Back at her aunt's house in town, Lily gets an unexpected visitor bringing a troubling parcel and a demand she cannot easily refuse.",
+    "note": "",
+    "anchor": "In Mrs. Peniston’s youth, fashion had returned to town in"
+   },
+   {
+    "i": 4,
+    "label": "A Generous Impulse",
+    "recap": "Bored by her friend's charity work, Lily gives a sizeable sum to a struggling girls' lodging club and feels pleased with herself.",
+    "note": "",
+    "anchor": "Miss Farish, it appeared, had just left the committee-meeting of"
+   },
+   {
+    "i": 5,
+    "label": "Opening Night",
+    "recap": "At the opera, Gus Trenor presses Lily for a private outing, and she tries to put him off with teasing.",
+    "note": "",
+    "anchor": "It came to Lily therefore as a disagreeable surprise when,"
+   },
+   {
+    "i": 6,
+    "label": "Two Notes",
+    "recap": "Lily receives word that Judy is away and that Selden wants to see her, and she goes to the Trenor house.",
+    "note": "",
+    "anchor": "Lily woke from happy dreams to find two notes at"
+   },
+   {
+    "i": 7,
+    "label": "Holiday on the Riviera",
+    "recap": "Selden meets Lily at Monte Carlo among the Dorsets and the Brys, and sees how precarious her position with the Dorsets is.",
+    "note": "",
+    "anchor": "It came vividly to Selden on the Casino steps that"
+   },
+   {
+    "i": 8,
+    "label": "The Reading",
+    "recap": "Mrs. Peniston's relatives gather in her darkened drawing-room, each hoping for a share as the lawyer begins to read the will.",
+    "note": "",
+    "anchor": "The blinds of Mrs. Peniston’s drawing-room were drawn down against"
+   },
+   {
+    "i": 9,
+    "label": "Borrowed Pleasures",
+    "recap": "Weary of living on other people's hospitality, Lily meets George Dorset on a country lane, and his appeal to her tempts her.",
+    "note": "",
+    "anchor": "As became persons of their rising consequence, the Gormers were"
+   },
+   {
+    "i": 10,
+    "label": "Rain on the Way",
+    "recap": "Dismissed from her millinery work and carrying a sealed packet, Lily walks through the spring rain toward Mrs. Dorset's house, her mind made up.",
+    "note": "",
+    "anchor": "Lily, lingering for a moment on the corner, looked out"
+   },
+   {
+    "i": 11,
+    "label": "The Next Morning",
+    "recap": "Selden hurries to Lily's boarding-house, sure he has at last found the right words to say to her.",
+    "note": "",
+    "anchor": "The next morning rose mild and bright, with a promise"
+   }
+  ]
+ }
+}

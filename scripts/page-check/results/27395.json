@@ -1,0 +1,157 @@
+{
+ "id": "27395",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a wrong setting in one recap, a part title and three lines that gave away outcomes, and a cast line that may reveal the title's meaning.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the news comes at the reception, after the wedding, not at the altar",
+   "index": 1,
+   "part_field": "recap",
+   "old": "At the altar, Mark Ventmore bursts in with shocking news about Beatrice's father, and she must decide what her new marriage means.",
+   "new": "At the wedding reception, Mark Ventmore bursts in with shocking news about Beatrice's father, and she must decide what her new marriage means.",
+   "anchor": "Mark Ventmore repeated his statement three times before anybody seemed"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Berrington gets caught",
+   "index": 4,
+   "part_field": "label",
+   "old": "Caught in the Dining-Room",
+   "new": "A Cry from the Dining-Room",
+   "anchor": "To go back for a space to Berrington. Heedless of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends, with his capture",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Berrington forces his way in and is held captive, while the threat against him grows and the grey lady pleads for mercy.",
+   "new": "Hearing a cry, Berrington abandons his plan with Field and bursts into the dining-room, alone and unknown to anyone outside.",
+   "anchor": "To go back for a space to Berrington. Heedless of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away his answer",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Imprisoned by Sartoris, Berrington is told he must write a letter luring Beatrice Darryll to the house, and he refuses.",
+   "new": "Imprisoned by Sartoris, Berrington is ordered to write a letter that would lure Beatrice Darryll to the house.",
+   "anchor": "Sartoris sat in his chair without expressing any opinion or"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "the title's meaning is likely a later reveal",
+   "index": 5,
+   "old": "Mary Sartoris, the gentle grey lady, Carl's sister, known as the Slave of Silence",
+   "new": "Mary Sartoris, a gentle grey lady in Carl's household"
+  }
+ ],
+ "page": {
+  "hook": "A distressed young woman in a grand London hotel turns from the gaiety of the room, carrying a private misery.",
+  "era": "London hotel, late Victorian era",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "grim"
+  ],
+  "pacing": "Fast and eventful, with rapid reversals, disguises and cliffhanger chapter endings in plain melodramatic prose, though stretches of explanation in the middle slow the reveals a little.",
+  "pace": 4,
+  "cast": [
+   "Beatrice Darryll, a young woman pressed into marriage to save her father's name",
+   "Mark Ventmore, a struggling painter and Beatrice's former lover",
+   "Colonel Philip Berrington, a melancholy army officer and trusted friend of Mark",
+   "Stephen Richford, a heavy, sullen millionaire who buys Beatrice's hand",
+   "Carl Sartoris, a crippled, pale invalid who pulls the strings of a criminal gang",
+   "Mary Sartoris, the gentle grey lady, Carl's sister, known as the Slave of Silence"
+  ],
+  "themes": [
+   "deception",
+   "greed",
+   "loyalty",
+   "sacrifice",
+   "mystery"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Hotel Dinner",
+    "recap": "On the eve of her wedding, Beatrice Darryll sits grieving in a costly hotel while her scheming father shows her the danger he has put her in.",
+    "note": "",
+    "anchor": "The girl turned away from the splendour of it and"
+   },
+   {
+    "i": 1,
+    "label": "The Wedding Interrupted",
+    "recap": "At the altar, Mark Ventmore bursts in with shocking news about Beatrice's father, and she must decide what her new marriage means.",
+    "note": "",
+    "anchor": "Mark Ventmore repeated his statement three times before anybody seemed"
+   },
+   {
+    "i": 2,
+    "label": "Locked Door, Sealed Room",
+    "recap": "Beatrice confronts those who have wronged her, while a locked hotel room holds a baffling secret and a forged seal.",
+    "note": "",
+    "anchor": "It was with a sigh of relief that Beatrice found"
+   },
+   {
+    "i": 3,
+    "label": "The Lame Man's House",
+    "recap": "Colonel Berrington and Inspector Field spy on a sinister household where a crippled host and his accomplices prepare something dreadful behind a closed door.",
+    "note": "",
+    "anchor": "Cool and collected as he usually was, even Field was"
+   },
+   {
+    "i": 4,
+    "label": "Caught in the Dining-Room",
+    "recap": "Berrington forces his way in and is held captive, while the threat against him grows and the grey lady pleads for mercy.",
+    "note": "",
+    "anchor": "To go back for a space to Berrington. Heedless of"
+   },
+   {
+    "i": 5,
+    "label": "Locked In, Given a Task",
+    "recap": "Imprisoned by Sartoris, Berrington is told he must write a letter luring Beatrice Darryll to the house, and he refuses.",
+    "note": "",
+    "anchor": "Sartoris sat in his chair without expressing any opinion or"
+   },
+   {
+    "i": 6,
+    "label": "Overheard Quarrel Below",
+    "recap": "Berrington eavesdrops on Sartoris and Richford quarrelling over diamonds and a hidden fortune, then makes his bid to escape.",
+    "note": "",
+    "anchor": "Every word of the conversation was quite plain and distinct."
+   },
+   {
+    "i": 7,
+    "label": "Beatrice at the House",
+    "recap": "Lured to Audley Place, Beatrice begins to suspect that her host is the cripple from the hansom and that she is in danger.",
+    "note": "",
+    "anchor": "Meanwhile, absolutely unconscious of the dangers that were rapidly closing"
+   },
+   {
+    "i": 8,
+    "label": "Beneath the Dining-Room",
+    "recap": "In the dining room and the vault, Berrington finds telling clues that point to a hidden floor and the secret behind the plot.",
+    "note": "",
+    "anchor": "\"Do you know why they brought the body here?\" Field"
+   },
+   {
+    "i": 9,
+    "label": "The Last Reckoning",
+    "recap": "The gang's plot comes to a head, and the long search for Sir Charles nears its end as someone steps in to settle the affair.",
+    "note": "",
+    "anchor": "Therefore there was nothing to be done. Perhaps after the"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "21415",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 6's title and recap did not match the text that opens it; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with Bernard and Ethel at home, not Salteena at court",
+   "index": 5,
+   "part_field": "label",
+   "old": "Dressed for Court",
+   "new": "Ethel and Bernard Alone",
+   "anchor": "After Mr Salteena had departed Bernard Clark thourght he would"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap describes Salteena, but the part begins with Bernard and Ethel",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Salteena is fitted out in borrowed finery for a royal levee, where he must keep up a pretence in front of the Prince.",
+   "new": "With Mr Salteena away, Bernard shows Ethel over his house, and the two begin to enjoy each other's company.",
+   "anchor": "After Mr Salteena had departed Bernard Clark thourght he would"
+  }
+ ],
+ "page": {
+  "hook": "A child's comic novel of a fussy gentleman's social ambitions, full of charmingly misspelt manners and high-society romance.",
+  "era": "Edwardian England, high society",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Brisk and playful, with short sentences, comic misspellings and a steady run of incident that moves quickly from scene to scene.",
+  "pace": 4,
+  "cast": [
+   "Mr Alfred Salteena, a fussy 42-year-old bachelor who longs to become a gentleman",
+   "Ethel Monticue, a lively 17-year-old who comes to stay as Salteena's guest",
+   "Bernard Clark, a tall, lonely 29-year-old with a grand house and romantic hopes",
+   "The Earl of Clincham, a genial, worldly nobleman",
+   "Horace, a cheerful footman at Rickamere Hall",
+   "Francis Minnit, the solemn butler at Rickamere Hall"
+  ],
+  "themes": [
+   "class",
+   "ambition",
+   "romance",
+   "pretence",
+   "manners"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Letter of Invitation",
+    "recap": "Mr Salteena, a fussy elderly bachelor, receives an invitation to stay with his friend Bernard Clark and asks if he may bring a young lady.",
+    "note": "",
+    "anchor": "Mr Salteena was an elderly man of 42 and was"
+   },
+   {
+    "i": 1,
+    "label": "Journey to Rickamere",
+    "recap": "Salteena and young Ethel travel to Rickamere Hall, where a footman and a butler receive them and show them to their rooms.",
+    "note": "",
+    "anchor": "When the great morning came Mr Salteena did not have"
+   },
+   {
+    "i": 2,
+    "label": "Dinner and Portraits",
+    "recap": "The guests dine and admire the grand house, while Bernard shows off his portrait gallery and boasts of his noble connections.",
+    "note": "",
+    "anchor": "When they had unpacked Mr Salteena and Ethel went downstairs"
+   },
+   {
+    "i": 3,
+    "label": "A Gentleman's Ambition",
+    "recap": "Salteena, newly keen on social standing, decides he wants to become a proper gentleman and seeks an introduction to a nobleman.",
+    "note": "",
+    "anchor": "Mr Salteena woke up rarther early next day and was supprised and delighted to"
+   },
+   {
+    "i": 4,
+    "label": "Lessons in London",
+    "recap": "Salteena goes to London to meet the Earl of Clincham, who takes him in hand and begins teaching him the ways of nobility.",
+    "note": "",
+    "anchor": "Mr Salteena had to travel first class as active Horace"
+   },
+   {
+    "i": 5,
+    "label": "Dressed for Court",
+    "recap": "Salteena is fitted out in borrowed finery for a royal levee, where he must keep up a pretence in front of the Prince.",
+    "note": "",
+    "anchor": "After Mr Salteena had departed Bernard Clark thourght he would"
+   },
+   {
+    "i": 6,
+    "label": "A Picnic by the River",
+    "recap": "Bernard, in love with Ethel, plans to speak his heart to her and arranges an outing in the country.",
+    "note": "",
+    "anchor": "Next morning while imbibing his morning tea beneath his pink"
+   },
+   {
+    "i": 7,
+    "label": "Grand Arrangements",
+    "recap": "Invitations are sent and lavish preparations are ordered for a splendid event at Westminster Abbey.",
+    "note": "",
+    "anchor": "The next few days were indeed bussy for Ethel and"
+   }
+  ]
+ }
+}

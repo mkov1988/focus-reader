@@ -1,0 +1,98 @@
+{
+ "id": "4099",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One recap said Felix still doubts Honoria's feelings, but the text there already calls her his betrothed.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text calls Honoria his betrothed, so he no longer doubts her",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Felix hears Honoria singing his verses alone and is moved, though he still doubts how she feels about him.",
+   "new": "Felix, now engaged to Honoria, pauses at the door to hear her singing his verses, and is moved by her grace.",
+   "anchor": "Oh, beating heart of sweet alarm, Which stays the lover’s"
+  }
+ ],
+ "page": {
+  "hook": "A Victorian verse sequence celebrating married love and domestic life, opening in a quiet cathedral close.",
+  "era": "Mid-Victorian England, cathedral town",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Long, ornate stanzas and frequent reflection make this an unhurried, talky courtship, with occasional sharper turns of feeling.",
+  "pace": 2,
+  "cast": [
+   "Felix, a young Cambridge-educated poet and the narrator, newly returned to Salisbury",
+   "Honoria Churchill, the Dean's eldest daughter, proud, gentle and much admired",
+   "Mary Churchill, the middle daughter, earnest and once Felix's rival in argument",
+   "Mildred Churchill, the youngest sister, lively and playful",
+   "Dean Churchill, their widowed father, kind and benign",
+   "Frederick Graham, Honoria's cousin, a naval officer who loves her"
+  ],
+  "themes": [
+   "love",
+   "marriage",
+   "courtship",
+   "domesticity",
+   "devotion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Return to the Close",
+    "recap": "Felix comes back to Sarum Close and the Dean's house, where memories of the Dean's three daughters stir his feelings.",
+    "note": "",
+    "anchor": "Once more I came to Sarum Close, With joy half"
+   },
+   {
+    "i": 1,
+    "label": "A Walk with Mary",
+    "recap": "Walking with Mary, the sister he once argued with, Felix finds their old feud softening as she shares verses she wrote.",
+    "note": "",
+    "anchor": "One morning, after Church, I walk’d Alone with Mary on"
+   },
+   {
+    "i": 2,
+    "label": "Tea at the Deanery",
+    "recap": "At tea Felix finds Honoria's cousin Frederick Graham close beside her, and his own jealousy begins to stir.",
+    "note": "",
+    "anchor": "Grown weary with a week’s exile From those fair friends,"
+   },
+   {
+    "i": 3,
+    "label": "A Departure",
+    "recap": "Honoria leaves for London with her father, and Felix is left behind in a grief he cannot easily bear.",
+    "note": "",
+    "anchor": "I stood by Honor and the Dean, They seated in"
+   },
+   {
+    "i": 4,
+    "label": "Music in the House",
+    "recap": "Felix hears Honoria singing his verses alone and is moved, though he still doubts how she feels about him.",
+    "note": "",
+    "anchor": "Oh, beating heart of sweet alarm, Which stays the lover’s"
+   },
+   {
+    "i": 5,
+    "label": "Letters",
+    "recap": "Felix pours out a long declaration of love in writing, and Honoria answers with teasing and tenderness.",
+    "note": "",
+    "anchor": "‘You ask, Will admiration halt, Should spots appear within my"
+   },
+   {
+    "i": 6,
+    "label": "The Epilogue",
+    "recap": "The married couple walk through Sarum Close, and their domestic happiness is set against the poet's reflections on love.",
+    "note": "",
+    "anchor": "‘AH, dearest Wife, a fresh-lit fire Sends forth to heaven"
+   }
+  ]
+ }
+}

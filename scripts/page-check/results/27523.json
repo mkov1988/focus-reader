@@ -1,0 +1,126 @@
+{
+ "id": "27523",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era described only the first story, and one recap named Watson where Holmes is speaking.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "only fits the first story; the tales span many places and decades",
+   "old": "Paris, a nineteenth-century autumn",
+   "new": "Nineteenth and early twentieth centuries"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Holmes, not Watson, went to the mews",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Watson returns from the mews with local talk about Irene Adler and her visitor, while Holmes plans his next move to recover the photograph.",
+   "new": "Holmes returns from the mews with local talk about Irene Adler and her visitor, then plans his next move to recover the photograph.",
+   "anchor": "\"I then lounged down the street, and found, as I"
+  }
+ ],
+ "page": {
+  "hook": "Two friends sit in a smoke-filled Paris study, saying nothing for an hour while each turns over a baffling murder case.",
+  "era": "Paris, a nineteenth-century autumn",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "An anthology of short detective tales that move briskly through dialogue, letters and sudden turns, with a slower, reflective non-fiction stretch at the close.",
+  "pace": 4,
+  "cast": [
+   "Sherlock Holmes, a brilliant consulting detective in Baker Street, narrated by his friend Watson",
+   "C. Auguste Dupin, a clever Paris amateur sleuth",
+   "Craig Kennedy, a scientist-detective who aids a famous tenor",
+   "Violet Strange, a fashionable young female detective",
+   "Cleek, a Scotland Yard detective working under an assumed name",
+   "Irene Adler, a singer and former actress who holds a king's compromising photograph"
+  ],
+  "themes": [
+   "Detection",
+   "Deception",
+   "Blackmail",
+   "Crime",
+   "Wit"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Prefect's Visit",
+    "recap": "A Paris prefect calls on his friend Dupin for help with a stolen letter that gives a minister dangerous power over a royal personage.",
+    "note": "",
+    "anchor": "At Paris, just after dark one gusty evening in the"
+   },
+   {
+    "i": 1,
+    "label": "A Ransom Letter",
+    "recap": "A famous tenor receives a Black Hand letter demanding ten thousand dollars for his kidnapped little daughter and fears going to the police.",
+    "note": "",
+    "anchor": "Kennedy and I had been dining rather late one evening"
+   },
+   {
+    "i": 2,
+    "label": "The Newcomer's Assignment",
+    "recap": "A London inspector gives a banknote theft to a resented newcomer, who begins spying on the lodger next door through a hole in the wall.",
+    "note": "",
+    "anchor": "FROM CHIEF INSPECTOR THEAKSTONE, OF THE DETECTIVE POLICE, TO SERGEANT"
+   },
+   {
+    "i": 3,
+    "label": "Summoned From a Ball",
+    "recap": "Violet Strange is called away from a ball to a shadowed mansion where a vital formula page has gone missing before dawn.",
+    "note": "",
+    "anchor": "The scene invited alarm,--that is, for so young a girl"
+   },
+   {
+    "i": 4,
+    "label": "A Masked Visitor",
+    "recap": "Watson returns to Baker Street as Holmes takes on a masked royal client whose compromising photograph is held by a former opera singer.",
+    "note": "",
+    "anchor": "To Sherlock Holmes she is always _the_ woman. I have"
+   },
+   {
+    "i": 5,
+    "label": "Rumours Near the House",
+    "recap": "Watson returns from the mews with local talk about Irene Adler and her visitor, while Holmes plans his next move to recover the photograph.",
+    "note": "",
+    "anchor": "\"I then lounged down the street, and found, as I"
+   },
+   {
+    "i": 6,
+    "label": "Trouble at the Door",
+    "recap": "A brawl breaks out in the street as Irene arrives home, and Watson waits at the window with his instructions from Holmes.",
+    "note": "",
+    "anchor": "As he spoke, the gleam of the sidelights of a"
+   },
+   {
+    "i": 7,
+    "label": "The Bank Affair",
+    "recap": "A bank manager reports that a fortune in banknotes has vanished and his night watchman is dead, bringing Scotland Yard into the case.",
+    "note": "",
+    "anchor": "If you know anything of the country of Westmoreland, you"
+   },
+   {
+    "i": 8,
+    "label": "The Klausoff Estate Inquiry",
+    "recap": "A young agent reports his master murdered, and the local magistrate and his deputy begin a tangled inquiry into suspects, clues and a missing boot.",
+    "note": "",
+    "anchor": "On the morning of October 6, 1885, in the office"
+   },
+   {
+    "i": 9,
+    "label": "Scotland Yard Recollections",
+    "recap": "A former head of Scotland Yard's detective department sets out his view that great crimes come from a small set of skilled professional criminals.",
+    "note": "",
+    "anchor": "When I took charge of the Criminal Investigation Department I"
+   }
+  ]
+ }
+}

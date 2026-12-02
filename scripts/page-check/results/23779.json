@@ -1,0 +1,169 @@
+{
+ "id": "23779",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away how their own parts end (Boulle's suit, Savignon's price, the ending); one recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Rose opens the part delighted with the house; the recap tells a later outcome",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Ralph tells Rose of his plans, and she answers with hurt and anger at the changes coming to her home.",
+   "new": "Ralph shows Rose his fine new house and tells her that she and her friends are to live there with him.",
+   "anchor": "\"But what are you to do with this nice house?"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the proposal in this part",
+   "index": 5,
+   "part_field": "label",
+   "old": "A Suitor Speaks",
+   "new": "Boulle Lingers",
+   "anchor": "Eustache Boulle seemed in no hurry to return to Tadoussac."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the proposal comes out",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Boulle presses his suit, and Rose firmly refuses to be claimed as a wife, leaving him stung and her guardian uneasy.",
+   "new": "Eustache Boulle stays on at Quebec, wins over miladi, and turns his attentions to Rose.",
+   "anchor": "Eustache Boulle seemed in no hurry to return to Tadoussac."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Rose refuses Boulle before miladi and Destournier, and her defiance leaves her cast out and alone.",
+   "new": "Rose, growing lonely and longing for companions her own age, must answer to miladi and Destournier over Boulle's suit.",
+   "anchor": "Rose stood looking over the wide expanse of the river"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals Savignon's price, an event within the part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Rose and Savignon search for the captured men, and Savignon names a price for his help.",
+   "new": "Rose sets out with Savignon through the deep forest to find the captured men.",
+   "anchor": "The weather was splendid, the sky cloudless, the air scented"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "names the bargain and says how the story ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "After Rose's bargain, a long wait follows while the English press on Quebec, and the story closes on the town's later days.",
+   "new": "The weary party struggles home through sleet, carrying Destournier in a litter, while the English threat to Quebec grows.",
+   "anchor": "They ate their last crumbs for breakfast. A fine, cutting"
+  }
+ ],
+ "page": {
+  "hook": "A young Huguenot adventurer climbing the cliffs above a new settlement meets a wild, daring child singing in a leafy bower.",
+  "era": "Quebec, early 1600s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic"
+  ],
+  "pacing": "A steady, unhurried read of seasons, domestic talk and frontier scenes, with sudden quarrels, rescues and the dread of siege breaking up the quieter reflection.",
+  "pace": 3,
+  "cast": [
+   "Rose, a wild, quick-witted foundling girl raised among fur-traders and Indian children",
+   "Ralph Destournier, a young Frenchman of Huguenot descent who settles at Quebec",
+   "Madame Giffard, a fashionable Parisian wife who takes an interest in Rose",
+   "Eustache Boulle, Madame de Champlain's brother, a young artist",
+   "Lalotte Dubray, a stout, sharp-tongued woman who keeps Rose in her early years",
+   "Savignon, an Indian interpreter and guide, charming and ambitious"
+  ],
+  "themes": [
+   "Freedom",
+   "Belonging",
+   "Loyalty",
+   "Frontier",
+   "Faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Meeting on the Cliffs",
+    "recap": "Ralph, a young Huguenot exploring the cliffs above the new settlement, hears a girl singing high in a leafy bower and goes to find her.",
+    "note": "",
+    "anchor": "Ralph Destournier went gayly along, whistling a merry French song"
+   },
+   {
+    "i": 1,
+    "label": "A Husband Returns",
+    "recap": "Antoine Dubray comes back from the fur country with money and plans, and wants his wife Lalotte to go back with him.",
+    "note": "",
+    "anchor": "Lalotte Dubray had had the gala day of her life."
+   },
+   {
+    "i": 2,
+    "label": "Alarm in the Night",
+    "recap": "A night attack on the outlying settlement sets the fort's bell ringing, and the men go out to search for the missing Giffard.",
+    "note": "",
+    "anchor": "The colony passed a very fair winter. It was in"
+   },
+   {
+    "i": 3,
+    "label": "News for Rose",
+    "recap": "Ralph tells Rose of his plans, and she answers with hurt and anger at the changes coming to her home.",
+    "note": "",
+    "anchor": "\"But what are you to do with this nice house?"
+   },
+   {
+    "i": 4,
+    "label": "Among the Plum Trees",
+    "recap": "Rose climbs a plum tree in a quiet orchard, and Eustache, who has been looking for her, takes her by surprise.",
+    "note": "",
+    "anchor": "As if his eyes had summoned her, she turned toward"
+   },
+   {
+    "i": 5,
+    "label": "A Suitor Speaks",
+    "recap": "Boulle presses his suit, and Rose firmly refuses to be claimed as a wife, leaving him stung and her guardian uneasy.",
+    "note": "",
+    "anchor": "Eustache Boulle seemed in no hurry to return to Tadoussac."
+   },
+   {
+    "i": 6,
+    "label": "In the Parlor",
+    "recap": "Rose refuses Boulle before miladi and Destournier, and her defiance leaves her cast out and alone.",
+    "note": "",
+    "anchor": "Rose stood looking over the wide expanse of the river"
+   },
+   {
+    "i": 7,
+    "label": "A Hard Winter",
+    "recap": "Winter brings hardship to Quebec, and then the English fleet appears, threatening the settlement and its fragile hopes.",
+    "note": "",
+    "anchor": "Champlain found on his arrival five Jesuit priests, who had"
+   },
+   {
+    "i": 8,
+    "label": "Into the Wilderness",
+    "recap": "Rose and Savignon search for the captured men, and Savignon names a price for his help.",
+    "note": "",
+    "anchor": "The weather was splendid, the sky cloudless, the air scented"
+   },
+   {
+    "i": 9,
+    "label": "The Long Wait",
+    "recap": "After Rose's bargain, a long wait follows while the English press on Quebec, and the story closes on the town's later days.",
+    "note": "",
+    "anchor": "They ate their last crumbs for breakfast. A fine, cutting"
+   }
+  ]
+ }
+}

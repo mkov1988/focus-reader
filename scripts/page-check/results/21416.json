@@ -1,0 +1,115 @@
+{
+ "id": "21416",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part recaps described events before their parts begin; fixed them to match the opening text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Randy already beaten and unconscious, being cared for in a tenement",
+   "index": 4,
+   "part_field": "recap",
+   "old": "In New York, Randy is robbed and chases the thief toward a dangerous tenement.",
+   "new": "Left unconscious after Bill Hosker's attack, Randy is carried into a city tenement by a woman and her daughter Rose.",
+   "anchor": "\"I think so, Rose. But he has been badly misused.\""
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Randy already in the river, not at the rail",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Aboard the steamboat in a violent storm, Randy finds himself at the rail with the dishonest purser Peter Polk.",
+   "new": "Thrown from the steamboat into the dark river at night, Randy struggles to keep afloat, far from help.",
+   "anchor": "The shock came so suddenly that for the moment poor"
+  }
+ ],
+ "page": {
+  "hook": "A sturdy youth takes a job as a deckhand on a Hudson River steamboat and learns what honesty is worth.",
+  "era": "Hudson River steamboat, 1900s",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Fast and eventful, with plain, brisk dialogue and steady escalation from schoolboy quarrels to crime and danger on the river.",
+  "pace": 4,
+  "cast": [
+   "Randy Thompson, a bright, manly fourteen-year-old carpenter's son from Riverport",
+   "Jack Bartlett, Randy's loyal friend, a few months older",
+   "Bob Bangs, the rich, bullying son of the Riverport manufacturer",
+   "Louis Thompson, Randy's kind but rheumatic carpenter father",
+   "Amos Bangs, the wealthy, scheming iron works magnate",
+   "Peter Polk, the sour purser of the Helen Shalley"
+  ],
+  "themes": [
+   "honesty",
+   "courage",
+   "friendship",
+   "class",
+   "perseverance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Fishing Invitation",
+    "recap": "Randy, a carpenter's son in Riverport, plans a fishing trip with his friend Jack, but the town bully Bob Bangs picks a quarrel over a boat.",
+    "note": "",
+    "anchor": "\"I am going fishing, Randy. Do you want to go"
+   },
+   {
+    "i": 1,
+    "label": "Words with a Bully",
+    "recap": "Randy and Jack confront Bob Bangs over some fish, and Bob's arrogant threats sharpen the rivalry between the boys.",
+    "note": "",
+    "anchor": "When Bob Bangs saw the key ring his face changed"
+   },
+   {
+    "i": 2,
+    "label": "Trouble on the Road",
+    "recap": "After a spiteful trick with berries, Randy goes after Bob, and Mrs. Bangs arrives demanding that someone answer for it.",
+    "note": "",
+    "anchor": "If any boy was ever humiliated it was Bob Bangs."
+   },
+   {
+    "i": 3,
+    "label": "A Visit to Uncle",
+    "recap": "With money short at home, Randy visits his cold, proud uncle Peter in Deep Haven, hoping for advice about finding work.",
+    "note": "",
+    "anchor": "From his uncle's home Randy rode on his bicycle to"
+   },
+   {
+    "i": 4,
+    "label": "Lost in the City",
+    "recap": "In New York, Randy is robbed and chases the thief toward a dangerous tenement.",
+    "note": "",
+    "anchor": "\"I think so, Rose. But he has been badly misused.\""
+   },
+   {
+    "i": 5,
+    "label": "The Bartletts' Plan",
+    "recap": "Randy warns Jack's father about a plot by Amos Bangs, and Mr. Bartlett sets out to recover some missing papers.",
+    "note": "",
+    "anchor": "As soon as the boat had tied up at Albany,"
+   },
+   {
+    "i": 6,
+    "label": "A Night of Weather",
+    "recap": "Aboard the steamboat in a violent storm, Randy finds himself at the rail with the dishonest purser Peter Polk.",
+    "note": "",
+    "anchor": "The shock came so suddenly that for the moment poor"
+   },
+   {
+    "i": 7,
+    "label": "Following the Papers",
+    "recap": "Randy and Mr. Bartlett follow the trail of the missing papers to Oakdale, where the scheme against the Bartletts comes to a head.",
+    "note": "",
+    "anchor": "They had to make one change of cars and then"
+   }
+  ]
+ }
+}

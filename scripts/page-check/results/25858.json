@@ -1,0 +1,142 @@
+{
+ "id": "25858",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described the foreword; one recap misstated the recognition; part 3 title/recap and part 7 recap gave away outcomes.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes the foreword, not the book",
+   "old": "A foreword promises that radio can catch crooks and track forest fires, setting up a boys' wireless mystery.",
+   "new": "Bob Layton and his chums put their wireless know-how to work trailing a mysterious voice on the air in a brisk small-town mystery."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "boys recognize the voice at once as Cassey's",
+   "index": 2,
+   "part_field": "recap",
+   "old": "While testing their radio set, the boys pick up a stammering voice on the air that stirs a memory they cannot place.",
+   "new": "Over their radio the boys hear the stammering voice of Dan Cassey, the swindler they once exposed, and wonder what he is up to.",
+   "anchor": "Into the receiver was coming a succession of stuttering sounds"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the trap",
+   "index": 3,
+   "part_field": "label",
+   "old": "Trap in the Barn",
+   "new": "Cassey in the Woods",
+   "anchor": "It seemed that in the semi-darkness of the woods Cassey"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the hidden trap door",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Chasing a suspect through the woods, the boys follow him into an old barn, where a hidden trap door lies in wait.",
+   "new": "Meeting Cassey and his companions in the woods, the boys watch them flee and give chase, determined to learn what they are hiding.",
+   "anchor": "It seemed that in the semi-darkness of the woods Cassey"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells that they solve the voice mystery",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Hidden near Hicks Bridge with the police, the boys wait for the robbers and work out whose voice they have been hearing.",
+   "new": "Hidden near Hicks Bridge with the police, the boys wait for the robbers and puzzle over whose voice they have been hearing.",
+   "anchor": "\"Doesn't look as though there's going to be much monotony"
+  }
+ ],
+ "page": {
+  "hook": "A foreword promises that radio can catch crooks and track forest fires, setting up a boys' wireless mystery.",
+  "era": "Modern America, 1920s radio era",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Short, lively bursts of banter and snowball action give way to a brisk mystery of chases, coded messages and steadily building clues.",
+  "pace": 4,
+  "cast": [
+   "Bob Layton, the clear-headed leader of the radio boys",
+   "Joe Atwood, Bob's hot-tempered chum and fellow radio fan",
+   "Herb Fennington, the jokester of the group, son of a general storekeeper",
+   "Jimmy Plummer, the plump, food-loving member of the radio boys",
+   "Buck Looker, a bullying rich man's son who leads a rival gang",
+   "Frank Brandon, a government radio inspector and the boys' friend"
+  ],
+  "themes": [
+   "radio",
+   "friendship",
+   "mystery",
+   "justice",
+   "adventure"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Snowballs on Main Street",
+    "recap": "Talking over a radio concert, the boys are ambushed with snowballs by Buck Looker's rival gang on a Clintonia street.",
+    "note": "",
+    "anchor": "\"You fellows want to be sure to come round to"
+   },
+   {
+    "i": 1,
+    "label": "A Smashed Window",
+    "recap": "A snowball with a stone inside breaks a shop window, and the boys must face the furious storekeeper, who demands payment.",
+    "note": "",
+    "anchor": "There was a moment of stupor and paralysis as the"
+   },
+   {
+    "i": 2,
+    "label": "A Familiar Stutter",
+    "recap": "While testing their radio set, the boys pick up a stammering voice on the air that stirs a memory they cannot place.",
+    "note": "",
+    "anchor": "Into the receiver was coming a succession of stuttering sounds"
+   },
+   {
+    "i": 3,
+    "label": "Trap in the Barn",
+    "recap": "Chasing a suspect through the woods, the boys follow him into an old barn, where a hidden trap door lies in wait.",
+    "note": "",
+    "anchor": "It seemed that in the semi-darkness of the woods Cassey"
+   },
+   {
+    "i": 4,
+    "label": "Off to Braxton Woods",
+    "recap": "Herb's father plans a timber-land trip, and the boys set out on a holiday that promises fresh air and perhaps some trouble.",
+    "note": "",
+    "anchor": "For days the town hummed with the excitement that followed"
+   },
+   {
+    "i": 5,
+    "label": "A Startling Discovery",
+    "recap": "On a forest trail the boys spot a man wearing headphones beside a radio box strapped to a tree, and decide to follow him.",
+    "note": "",
+    "anchor": "The cook had supplied the radio boys with a lavish"
+   },
+   {
+    "i": 6,
+    "label": "Glimpse Through the Window",
+    "recap": "With Frank Brandon, the boys find a hidden cabin and watch the men inside through a window, hoping to learn their plan.",
+    "note": "",
+    "anchor": "The sun was just climbing above the treetops when the"
+   },
+   {
+    "i": 7,
+    "label": "Lying in Wait",
+    "recap": "Hidden near Hicks Bridge with the police, the boys wait for the robbers and work out whose voice they have been hearing.",
+    "note": "",
+    "anchor": "\"Doesn't look as though there's going to be much monotony"
+   }
+  ]
+ }
+}
