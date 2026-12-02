@@ -1,0 +1,246 @@
+{
+ "id": "25119",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and era overstated the volume's span; one footnote-fragment title; chapter notes IX–XV were shifted out of place, and the last two were missing.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "this volume ends in the 1690s, long before Quebec falls",
+   "old": "A sweeping history of the struggle between France and England for mastery of North America, from feudal New France to the fall of Quebec.",
+   "new": "A sweeping history of the rivalry between France and England in North America, from the first voyages to the wars of the 1690s."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "volume covers the 1490s to 1690s, not the 1700s",
+   "old": "Colonial North America, 1700s",
+   "new": "Early colonial North America, 1500s–1690s"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from a footnote",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — The Idea, However, Of An Intervening Continent Never Appears",
+   "new": "Notes to Chapter I",
+   "anchor": "conclusion. The idea, however, of an intervening continent never appears"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "lists colonies treated in a later chapter",
+   "index": 10,
+   "part_field": "note",
+   "old": "Growth of the English colonies: New England, Connecticut, New York, Maryland, Carolina, Georgia and Pennsylvania.",
+   "new": "How the English colonies began on the Atlantic coast, founded by private adventurers, starting with Virginia.",
+   "anchor": "CHAPTER IX. While the French were busied in establishing themselves"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the English Reformation and New England, not French Canada",
+   "index": 11,
+   "part_field": "note",
+   "old": "French Canada from Montmagny through Tracy: Iroquois wars, missions, the Huron collapse, and disease.",
+   "new": "The Reformation in England, the Puritans, and the settlement of Massachusetts and New England.",
+   "anchor": "CHAPTER X. The Protestant Reformation was eminently suited to the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers the remaining English colonies, not the Mississippi",
+   "index": 12,
+   "part_field": "note",
+   "old": "Marquette and Jolyet's Mississippi voyage, then La Salle's later journey down the river to its mouth.",
+   "new": "The other English colonies: Rhode Island and New England, New York, Maryland, Carolina, Pennsylvania and Georgia.",
+   "anchor": "CHAPTER XI. The principal characteristics of that colonization by which"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter returns to Canada under Montmagny",
+   "index": 13,
+   "part_field": "note",
+   "old": "Frontenac and Cheneau recalled; La Barre's failed campaign; Denonville's treachery and raid; Phipps's failed siege of Quebec.",
+   "new": "French Canada from Montmagny through Tracy: Iroquois wars, missions, the Huron collapse, and disease.",
+   "anchor": "CHAPTER XII. Having noticed the principal features of the origin"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Perrot's mission and the Mississippi voyages",
+   "index": 14,
+   "part_field": "note",
+   "old": "Iroquois raids, Frontenac's death, English invasions, Louisburg's fall, and quarrels with the English over Acadia.",
+   "new": "Perrot's mission to the western tribes, Marquette and Jolyet's Mississippi voyage, and La Salle's journey to its mouth.",
+   "anchor": "CHAPTER XIII. Taking advantage of the profound peace which now"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Frontenac and Cheneau recalled; La Barre's failed campaign; Denonville's treachery and raid; Phipps's failed siege of Quebec.",
+   "anchor": "CHAPTER XIV. An embittered disagreement between the governor general, Comte"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "Iroquois raids of 1691, Frontenac's later years and death, English invasions, and quarrels over Acadia.",
+   "anchor": "CHAPTER XV. In May, 1691, the Iroquois, to the number"
+  }
+ ],
+ "page": {
+  "hook": "A sweeping history of the struggle between France and England for mastery of North America, from feudal New France to the fall of Quebec.",
+  "era": "Colonial North America, 1700s",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "A learned, expository survey that starts slow and digressive, with heavy citation and few scenes, then quickens into a drier, summary-style run of campaigns and treaties.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "colonialism",
+   "war",
+   "exploration",
+   "empire",
+   "wilderness"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues New France was imposed by the state while New England was a self-governing people, and why the conquest mattered.",
+    "anchor": "INTRODUCTION. England and France started in a fair race for"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Ancient ideas of the globe, Norse and Welsh claims, Columbus, the Cabot and Verrazano voyages, and the naming of Canada.",
+    "anchor": "CHAPTER I. The philosophers of remote antiquity acquired the important"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — The Idea, However, Of An Intervening Continent Never Appears",
+    "recap": "",
+    "note": "Footnotes on ancient writers' views of the Atlantic, noting none imagined an intervening continent.",
+    "anchor": "conclusion. The idea, however, of an intervening continent never appears"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Cartier's three voyages, his winters at Stadacona, the seizure of Donnacona, and Roberval's failed settlement.",
+    "anchor": "CHAPTER II. In the year 1534, Philip Chabot, admiral of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The fur trade, Acadian ventures, Champlain's founding of Quebec, company rivalries, and the English capture of Quebec in 1629.",
+    "anchor": "CHAPTER III. Little or no effort was made to colonize"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Canada's geography: boundaries, the Great Lakes, Niagara, the St. Lawrence and Ottawa rivers, and the regions on both shores.",
+    "anchor": "CHAPTER IV. Having followed the course of discovery and settlement"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Canada's geology, soils, climate, seasons, plants and animals, with traces of ancient floods and mineral resources.",
+    "anchor": "CHAPTER V. Upon the surface of Canada are found manifest"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Origins of the Indigenous peoples, theories of ancestry, and the influence of climate on skin color.",
+    "anchor": "CHAPTER VI. Perhaps the saddest chapter in the history of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Indigenous senses, intellect, oratory, memory, religious beliefs, the afterlife, and funeral customs.",
+    "anchor": "CHAPTER VII. The Indian is endowed with a far greater"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Indigenous dress, dwellings, canoes, marriage, initiation ordeals, and warfare customs.",
+    "anchor": "CHAPTER VIII. In the warmer and milder climates of America,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Growth of the English colonies: New England, Connecticut, New York, Maryland, Carolina, Georgia and Pennsylvania.",
+    "anchor": "CHAPTER IX. While the French were busied in establishing themselves"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "French Canada from Montmagny through Tracy: Iroquois wars, missions, the Huron collapse, and disease.",
+    "anchor": "CHAPTER X. The Protestant Reformation was eminently suited to the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Marquette and Jolyet's Mississippi voyage, then La Salle's later journey down the river to its mouth.",
+    "anchor": "CHAPTER XI. The principal characteristics of that colonization by which"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Frontenac and Cheneau recalled; La Barre's failed campaign; Denonville's treachery and raid; Phipps's failed siege of Quebec.",
+    "anchor": "CHAPTER XII. Having noticed the principal features of the origin"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Iroquois raids, Frontenac's death, English invasions, Louisburg's fall, and quarrels with the English over Acadia.",
+    "anchor": "CHAPTER XIII. Taking advantage of the profound peace which now"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV. An embittered disagreement between the governor general, Comte"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV. In May, 1691, the Iroquois, to the number"
+   }
+  ]
+ }
+}
