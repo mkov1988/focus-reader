@@ -1,0 +1,618 @@
+{
+ "id": "21291",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, the foreword note mentioned the edition, and the notes for chapters LVII–LXVI were shifted one chapter out of place, leaving the last one blank.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Turn-of-the-century America"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "index": 0,
+   "part_field": "note",
+   "old": "The publishers explain why this enlarged edition exists and report the book's wide influence on readers and schools.",
+   "new": "An opening word on the book's purpose and its wide influence on readers and schools.",
+   "anchor": "FOREWORD This revised and greatly enlarged edition of \"Pushing to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not child-rearing",
+   "index": 57,
+   "part_field": "note",
+   "old": "The home as a school of good manners, courtesy, and an attractive personality, with one family as model.",
+   "new": "Bringing up children through encouragement and positive suggestion, starting from the example of a patiently trained horse.",
+   "anchor": "CHAPTER LVII A NEW WAY OF BRINGING UP CHILDREN \"Only"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not the home and manners",
+   "index": 58,
+   "part_field": "note",
+   "old": "Praise of mothers and their sacrifices, neglect by grown children, and calls to honor them.",
+   "new": "The home as a school of good manners, courtesy, and an attractive personality, with one family as model.",
+   "anchor": "CHAPTER LVIII THE HOME AS A SCHOOL OF GOOD MANNERS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not mothers",
+   "index": 59,
+   "part_field": "note",
+   "old": "Why many wives are held back by money dependence and stifled ambition, and how husbands can do better.",
+   "new": "Praise of mothers and their sacrifices, neglect by grown children, and calls to honor them.",
+   "anchor": "CHAPTER LIX MOTHER \"All that I am or hope to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not married women",
+   "index": 60,
+   "part_field": "note",
+   "old": "Thrift as the foundation of prosperity, with proverbs, famous savers, and advice on insurance and avoiding debt.",
+   "new": "Why many wives are held back by money dependence and stifled ambition, and how husbands can do better.",
+   "anchor": "CHAPTER LX WHY SO MANY MARRIED WOMEN DETERIORATE A woman"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not thrift",
+   "index": 61,
+   "part_field": "note",
+   "old": "A home with good books as a substitute for college, and how to read with purpose.",
+   "new": "Thrift as the foundation of prosperity, with proverbs, famous savers, and advice on insurance and avoiding debt.",
+   "anchor": "CHAPTER LXI THRIFT \"Mony a mickle makes a muckle.\"--SCOTCH PROVERB."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not college at home",
+   "index": 62,
+   "part_field": "note",
+   "old": "Choosing books wisely, avoiding corrupting reading, and defending fiction, with lists of recommended novels.",
+   "new": "A home with good books as a substitute for college, and how to read with purpose.",
+   "anchor": "CHAPTER LXII A COLLEGE EDUCATION AT HOME \"Tumbling around in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not discrimination in reading",
+   "index": 63,
+   "part_field": "note",
+   "old": "Reading as a spur to ambition, with lists of travel, nature, poetry, juvenile, and biography books.",
+   "new": "Choosing books wisely, avoiding corrupting reading, and defending fiction, with lists of recommended novels.",
+   "anchor": "CHAPTER LXIII DISCRIMINATION IN READING A few books well read,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not reading as a spur",
+   "index": 64,
+   "part_field": "note",
+   "old": "The causes of failure in business and life, what success really means, and its moral measure.",
+   "new": "Reading as a spur to ambition, with lists of travel, nature, poetry, juvenile, and biography books.",
+   "anchor": "CHAPTER LXIV READING A SPUR TO AMBITION The great use"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not causes of failure",
+   "index": 65,
+   "part_field": "note",
+   "old": "Being rich without money through contentment and character, with examples and quotations about wealth.",
+   "new": "The causes of failure in business and life, what success really means, and its moral measure.",
+   "anchor": "CHAPTER LXV WHY SOME SUCCEED AND OTHERS FAIL Life's highway"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 66,
+   "part_field": "note",
+   "old": "",
+   "new": "Being rich without money through contentment and character, with examples and quotations about wealth.",
+   "anchor": "CHAPTER LXVI RICH WITHOUT MONEY Let others plead for pensions;"
+  }
+ ],
+ "page": {
+  "hook": "A rousing collection of true stories arguing that ordinary people rise by sheer will and persistence.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Short, anecdote-packed essays built on quotations and exhortation, moving at an unhurried, talky pace from topic to topic rather than following any narrative thread.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "perseverance",
+   "character",
+   "opportunity",
+   "self-improvement",
+   "thrift"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "The publishers explain why this enlarged edition exists and report the book's wide influence on readers and schools.",
+    "anchor": "FOREWORD This revised and greatly enlarged edition of \"Pushing to"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that resolve, not luck, creates opportunity, using historic leaders and ordinary people who made their own chances.",
+    "anchor": "CHAPTER I THE MAN AND THE OPPORTUNITY No man is"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Calls for well-rounded, principled men whose character matters more than wealth, titles, or narrow specialties.",
+    "anchor": "CHAPTER II WANTED--A MAN \"Wanted; men: Not systems fit and"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Poor and disadvantaged people who rose through persistence and self-education despite early hardship.",
+    "anchor": "CHAPTER III BOYS WITH NO CHANCE In the blackest soils"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues that country-raised youth gain strength and self-reliance that city life tends to erode.",
+    "anchor": "CHAPTER IV THE COUNTRY BOY The Napoleonic wars so drained"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Opportunity lies close to home; the Ali Hafed diamond tale warns against chasing distant fortune.",
+    "anchor": "CHAPTER V OPPORTUNITIES WHERE YOU ARE To each man's life"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Making use of spare moments, with examples of people who studied in scraps of free time.",
+    "anchor": "CHAPTER VI POSSIBILITIES IN SPARE MOMENTS Dost thou love life?"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "How students paid their own way through college by working, with examples and expense figures.",
+    "anchor": "CHAPTER VII HOW POOR BOYS AND GIRLS GO TO COLLEGE"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Urges educated graduates to resist money-chasing and use their learning for character and service.",
+    "anchor": "CHAPTER VIII YOUR OPPORTUNITY CONFRONTS YOU--WHAT WILL YOU DO WITH"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "People struggle when pushed into callings that do not suit them; talents are found after being out of place.",
+    "anchor": "CHAPTER IX ROUND BOYS IN SQUARE HOLES The high prize"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Choosing a career by natural bent, warnings against unfit work, and the advice to master one's trade.",
+    "anchor": "CHAPTER X WHAT CAREER? Brutes find out where their talents"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Links choice of occupation to health and length of life.",
+    "anchor": "CHAPTER XI CHOOSING A VOCATION Be what nature intended you"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Focusing energy on a single aim produces success, with examples from Rothschild to Greeley.",
+    "anchor": "CHAPTER XII CONCENTRATED ENERGY This one thing I do.--ST. PAUL."
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Enthusiasm drives achievement in youth and old age, illustrated with artists, soldiers, and musicians.",
+    "anchor": "CHAPTER XIII THE TRIUMPHS OF ENTHUSIASM. The labor we delight"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Urges prompt action and punctuality, with examples of delay costing battles and promptness rewarded.",
+    "anchor": "CHAPTER XIV. \"ON TIME,\" OR THE TRIUMPH OF PROMPTNESS \"On"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Neat, clean, modest dress and grooming shape employment chances and self-respect.",
+    "anchor": "CHAPTER XV WHAT A GOOD APPEARANCE WILL DO Let thy"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Magnetic, sympathetic personality draws people and advances careers, with examples like Lincoln.",
+    "anchor": "CHAPTER XVI PERSONALITY AS A SUCCESS ASSET There is something"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Skillful conversation as a major asset, urging practice, listening, and good speech.",
+    "anchor": "CHAPTER XVII IF YOU CAN TALK WELL When Charles W."
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Good manners as a fortune, with anecdotes of courtesy bringing customers, wealth, and admiration.",
+    "anchor": "CHAPTER XVIII A FORTUNE IN GOOD MANNERS Give a boy"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Shyness and oversensitivity keep people from undertaking work and advancing.",
+    "anchor": "CHAPTER XIX SELF-CONSCIOUSNESS AND TIMIDITY FOES TO SUCCESS Timid, shy"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Tact and practical common sense outweigh talent, shown through anecdotes of shrewd, effective people.",
+    "anchor": "CHAPTER XX TACT OR COMMON SENSE \"Who is stronger than"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Accuracy and attention to detail build trust and success, with craftsmen and businesspeople as examples.",
+    "anchor": "CHAPTER XXI ENAMORED OF ACCURACY \"Antonio Stradivari has an eye"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Doing work thoroughly to a finish; carelessness and slipshod work harm both results and character.",
+    "anchor": "CHAPTER XXII DO IT TO A FINISH Years ago a"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Persistence rewarded: Cyrus Field's cable, Edison, Columbus, and others who kept trying through failure.",
+    "anchor": "CHAPTER XXIII THE REWARD OF PERSISTENCE Every noble work is"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Nerve and grip: determination in hard times and the value of pluck.",
+    "anchor": "CHAPTER XXIV NERVE--GRIP, PLUCK \"Never give up; for the wisest"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Clear grit: unbroken courage from Pizarro and Lincoln to Disraeli.",
+    "anchor": "CHAPTER XXV CLEAR GRIT Let fortune empty her whole quiver"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Success under difficulties: how hindrances and poverty shaped Vanderbilt, Curran, Livingstone, and others.",
+    "anchor": "CHAPTER XXVI SUCCESS UNDER DIFFICULTIES Victories that are easy are"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Difficulty and adversity develop strength, illustrated by acorns, quarried stone, and great lives.",
+    "anchor": "CHAPTER XXVII USES OF OBSTACLES Nature, when she adds difficulties,"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The value of prompt, firm choices, with examples from Caesar, Napoleon, and Grant.",
+    "anchor": "CHAPTER XXVIII DECISION Resolve, and thou art free.--LONGFELLOW. The heaviest"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Trained eyes and attention to people and things bring success, as shown by Beecher and Osler.",
+    "anchor": "CHAPTER XXIX OBSERVATION AS A SUCCESS FACTOR Henry Ward Beecher"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Self-made people and the case that one must make one's own way in life.",
+    "anchor": "CHAPTER XXX SELF-HELP I learned that no man in God's"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Using spare time to educate oneself, and the cost of neglecting it.",
+    "anchor": "CHAPTER XXXI THE SELF-IMPROVEMENT HABIT If you want knowledge you"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "An iron bar refined through successive stages shows how effort raises a person's worth.",
+    "anchor": "CHAPTER XXXII RAISING OF VALUES \"Destiny is not about thee,"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Training to think and speak on one's feet as a path to self-development.",
+    "anchor": "CHAPTER XXXIII SELF-IMPROVEMENT THROUGH PUBLIC SPEAKING It does not matter"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Common virtues like diligence and persistence, illustrated by Lincoln's honest, steady character.",
+    "anchor": "CHAPTER XXXIV THE TRIUMPHS OF THE COMMON VIRTUES The talent"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Environment arouses latent ambition, with Marshall Field's rise in Chicago as the central example.",
+    "anchor": "CHAPTER XXXV GETTING AROUSED \"How's the boy gittin' on, Davis?\""
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Men with one idea, from Elias Howe to Clara Barton, persist through ridicule to change the world.",
+    "anchor": "CHAPTER XXXVI THE MAN WITH AN IDEA He who wishes"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Courage in danger and moral courage in facing ridicule, with examples from Washington to Nelson.",
+    "anchor": "CHAPTER XXXVII DARE The Spartans did not inquire how many"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Will-power can overcome many obstacles, though circumstances still matter and must be weighed honestly.",
+    "anchor": "CHAPTER XXXVIII THE WILL AND THE WAY \"I will find"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Concentrating all energy on one purpose, illustrated by Napoleon, Gladstone, Hugo, and Webster.",
+    "anchor": "CHAPTER XXXIX ONE UNWAVERING AIM Life is an arrow--therefore you"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Thorough preparation and patient waiting, with artists, writers, and statesmen who labored long unseen.",
+    "anchor": "CHAPTER XL WORK AND WAIT What we do upon some"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Small things, from trifles to details, shape great outcomes in nature, history, and everyday life.",
+    "anchor": "CHAPTER XLI THE MIGHT OF LITTLE THINGS Think naught a"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Employees gain more from opportunity, skill, and reputation than from wages, with successful clerks as examples.",
+    "anchor": "CHAPTER XLII THE SALARY YOU DO NOT FIND IN YOUR"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Self-confidence sets the limit of achievement; people must expect great things of themselves.",
+    "anchor": "CHAPTER XLIII EXPECT GREAT THINGS OF YOURSELF \"Why,\" asked Mirabeau,"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Forget past failures, burn bridges behind you, and talk yourself into courage and self-faith.",
+    "anchor": "CHAPTER XLIV THE NEXT TIME YOU THINK YOU ARE A"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Keeping one's record clean and standing for principle outweigh wealth or cleverness.",
+    "anchor": "CHAPTER XLV STAND FOR SOMETHING The greatest thing that can"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Nature's penalties for violating health laws, from overwork and drink to foul air and poor diet.",
+    "anchor": "CHAPTER XLVI NATURE'S LITTLE BILL Though the mills of God"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Habit as servant or master: how habits form, their hold on character, and how to break them.",
+    "anchor": "CHAPTER XLVII HABIT--THE SERVANT,--THE MASTER Habit, if wisely and skilfully"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "The dangers of tobacco and cigarettes to boys' bodies, minds, and prospects, with cited evidence.",
+    "anchor": "CHAPTER XLVIII THE CIGARETTE We are so accustomed to the"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "Purity as the source of power, strength, and self-respect, and the harm done by impurity.",
+    "anchor": "CHAPTER XLIX THE POWER OF PURITY Blessed are the pure"
+   },
+   {
+    "i": 50,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Happiness comes from useful work and honest motives, not money, idleness, or selfish gain.",
+    "anchor": "CHAPTER L THE HABIT OF HAPPINESS The highest happiness must"
+   },
+   {
+    "i": 51,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "Beauty as essential to a full life, and how cultivating it shapes character and joy.",
+    "anchor": "CHAPTER LI PUT BEAUTY INTO YOUR LIFE When the barbarians"
+   },
+   {
+    "i": 52,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Self-education through observation, spare time, and study, even for those who missed schooling.",
+    "anchor": "CHAPTER LII EDUCATION BY ABSORPTION John Wanamaker was once asked"
+   },
+   {
+    "i": 53,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "How suggestion, harmful and helpful, shapes health, ambition, and behavior.",
+    "anchor": "CHAPTER LIII THE POWER OF SUGGESTION When plate-glass windows first"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "Worry as a destructive force, with practical ways to replace fear with courage and hope.",
+    "anchor": "CHAPTER LIV THE CURSE OF WORRY This monster dogs us"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "Clearing the mind before sleep, releasing grudges and worries so that rest refreshes.",
+    "anchor": "CHAPTER LV TAKE A PLEASANT THOUGHT TO BED WITH YOU"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "Prosperity begins in the mind; expecting success and a hopeful attitude come first.",
+    "anchor": "CHAPTER LVI THE CONQUEST OF POVERTY No one can become"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "The home as a school of good manners, courtesy, and an attractive personality, with one family as model.",
+    "anchor": "CHAPTER LVII A NEW WAY OF BRINGING UP CHILDREN \"Only"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Praise of mothers and their sacrifices, neglect by grown children, and calls to honor them.",
+    "anchor": "CHAPTER LVIII THE HOME AS A SCHOOL OF GOOD MANNERS"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Why many wives are held back by money dependence and stifled ambition, and how husbands can do better.",
+    "anchor": "CHAPTER LIX MOTHER \"All that I am or hope to"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Thrift as the foundation of prosperity, with proverbs, famous savers, and advice on insurance and avoiding debt.",
+    "anchor": "CHAPTER LX WHY SO MANY MARRIED WOMEN DETERIORATE A woman"
+   },
+   {
+    "i": 61,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "A home with good books as a substitute for college, and how to read with purpose.",
+    "anchor": "CHAPTER LXI THRIFT \"Mony a mickle makes a muckle.\"--SCOTCH PROVERB."
+   },
+   {
+    "i": 62,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "Choosing books wisely, avoiding corrupting reading, and defending fiction, with lists of recommended novels.",
+    "anchor": "CHAPTER LXII A COLLEGE EDUCATION AT HOME \"Tumbling around in"
+   },
+   {
+    "i": 63,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Reading as a spur to ambition, with lists of travel, nature, poetry, juvenile, and biography books.",
+    "anchor": "CHAPTER LXIII DISCRIMINATION IN READING A few books well read,"
+   },
+   {
+    "i": 64,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "The causes of failure in business and life, what success really means, and its moral measure.",
+    "anchor": "CHAPTER LXIV READING A SPUR TO AMBITION The great use"
+   },
+   {
+    "i": 65,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Being rich without money through contentment and character, with examples and quotations about wealth.",
+    "anchor": "CHAPTER LXV WHY SOME SUCCEED AND OTHERS FAIL Life's highway"
+   },
+   {
+    "i": 66,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXVI RICH WITHOUT MONEY Let others plead for pensions;"
+   }
+  ]
+ }
+}

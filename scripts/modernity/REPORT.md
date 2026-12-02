@@ -1529,3 +1529,151 @@ MECH
 - anne-of-green-gables / The Wrong Kid At Bright River: fixed (Span ended before the cherry-tree backup plan; endAnchor moved to cover it)
 - anne-of-green-gables / The White Way Of Delight: fixed (Avenue is four or five hundred yards, not half a mile; anchor moved back to include the Avenue description)
 - the-romance-of-tristan-and / Well Then, Come Death: fixed (The "nine steps" detail is made up and clashes with the later nine steps of the iron ordeal. Replaced it with neutral wording. The quote and anchors are checked against the text.)
+
+## Run merged 2026-12-02 (stitched-2026-12-02.json)
+
+- a-christmas-carol-in-prose: merged 26/26 beats
+  - note: Bah Humbug: Minor: the dinner invitation and 'good afternoon' come after the endAnchor (line 197), so the original-text toggle cuts off before the beat's last two sentences.
+  - note: More Gravy Than Grave: Minor: the bells ringing on their own (around lines 600-614) come before the anchor at the cellar door (line 622), so the span leaves that part out.
+  - note: Little Fan: Small attribution slip: the Ghost says Fan 'had, as I think, children'. It is Scrooge who corrects it with 'One child' (line 1376). The beat gives 'had one kid' to the Ghost. The core of the scene is still right; consider fixing the wording.
+  - note: Fezziwig Was Him: Span problem: the anchor 'When the clock struck eleven, this domestic ball broke up' (line 1504) is where the party ENDS. The closing at seven, the fiddler, the cake and the moon-like calves all come before the span. The quote and the punchline are inside it. Consider moving the anchor back to the start of the party.
+  - note: The Golden Idol: Belle's name is not used in this scene (it first appears at line 1730). Fine for the stream.
+  - note: Quite Alone: Minor: Scrooge falling into sleep comes just after the endAnchor.
+  - note: The Answer Is Me: Minor: Scrooge's correct guesses happen in the games before the anchor 'Here is a new game', and his inaudible toast back comes after the endAnchor.
+  - note: Good News, He's Dead: Light compression: the husband first answers 'Bad' before saying he is dead. Acceptable.
+  - verifier: Edition: public/books/46.txt is the complete text, with all five staves present (I Marley's Ghost at line 35, II at 981, III at 1781, IV at 2782, V at 3522). Nothing is abridged, so no beat is marked 'not in this edition'.
+
+Anchors and quotes: all 27 anchors and all 27 endAnchors were found verbatim
+- a-midsummer-nights-dream: merged 26/26 beats
+  - note: Worst Theater Kids in Athens: endAnchor spans a line break (591-592) but the words match
+  - note: Athenian Garments, That's It: span crosses from II.i into II.ii (Oberon's bank speech through the lullaby), but it reads as one continuous move
+  - note: Good Hay, Sweet Hay: 'ANY delicacy in fairyland' slightly inflates Titania's 'what thou desir'st to eat'; acceptable
+  - note: The Kid Swap: spice 1 for 'ass' is fine
+  - note: Punctuation Is Optional: 'the lovers roast him' includes Hippolyta's jab, so 'lovers' is loose but harmless
+  - note: The Wall's Hole: spice 1 is arguable; 0 would also be fine
+  - verifier: Edition: public/books/1514.txt is the complete play (Acts I to V plus Puck's epilogue). Nothing is abridged. Accuracy: every quote and every anchor/endAnchor was checked against the file and all were found. Some run across line breaks, such as 'sucking / dove' and 'I am / not afraid'. All anchors ar
+- anna-karenina: merged 39/39 beats
+  - note: Meet Cute On The Platform: Accurate, but the punchline ('not a normal first meeting') is soft. Also, the text says they had met slightly before ('our acquaintance was so slight'), so this isn't strictly a first meeting.
+  - note: The Black Dress: Minor: the setup about Kitty refusing five men comes from line ~4085, before the anchor at 4174. The span still holds the dog look and the quoted line.
+  - note: I Love You, Snore: Minor: the 'joined by God' paraphrase comes from just before the anchor (line 7335). The span starts at 'for God's sake don't speak like that.'
+  - note: All Is Over: Flag: spice should be 0. The modern text has no damn/hell-tier language. The sexual-content warning is fine.
+  - note: Frou-Frou: Minor: 'I scream' overstates it. The text says Anna 'moaned aloud.'
+  - note: Your Lover's Letters: Minor conflation: he pushes her back over the portfolio, and later grips her arm so the bracelet leaves red marks and forces her into the seat. Close enough.
+  - note: Fever Forgiveness: Minor: Anna demands it, but Karenin is the one who uncovers Vronsky's face and gives him his hand. 'I make Vronsky uncover his face and take his hand' is loose but not wrong in spirit.
+  - note: Dolly Visits: Order: the anchor is at line 31199 (Part 6, ch. 23), which comes AFTER the next beat, 'Levin Cam: The Stick' (line 29566, Part 6, ch. 15). Stream anchors must ascend, so swap these two. Flag: spice 1 is unjustified; it should be 0.
+  - note: Levin Cam: The Stick: Order: this anchor (line 29566) comes before 'Dolly Visits' (31199) in the book. Move this beat ahead of Dolly Visits.
+  - note: Levin Cam: Live For Your Soul: Minor: 'all spring' is loose. The fall of Levin's crisis runs into summer.
+  - verifier: EDITION: Complete. public/books/1399.txt has all eight Parts (Part One at line 27 through Part Eight at 37519) plus the ending, so no beat fails as 'not in this edition'. ANCHORS/QUOTES: I checked every anchor, endAnchor and quote against the file. All are present; some only match across line breaks
+- kidnapped: merged 35/35 beats
+  - note: The Sealed Letter: Nit: the text never says the letter is 'sealed'; it's a 'testamentary letter' addressed to Ebenezer. Harmless.
+  - note: Forty Pounds... Scots: Nit: 'his heart gives out' could read as a medical event. The text means his nerve failed ('his heart failed him there'). Wording could be tightened.
+  - note: The Stairs Are Grand: Nit: 'five floors up' is inferred. The house is five storeys, but the text doesn't say which height the stair breaks off at.
+  - note: Where Is My Uncle: Span nit: the mockingbird offer (L1609-1613) comes just before the anchor (L1617), so it's not in the toggled original. Also, it happens on the pier, not during the deck tour.
+  - note: Will Ye Stand With Me: Span nit: the captain's 'you shall have your fingers in it' (L2363-2364) sits just before the anchor (L2366).
+  - note: That's Him: Minor accuracy: the five men with the spare yard 'ran past' David's window to ram the DOOR. They don't charge his window. Consider 'five guys run past my window with a battering ram'.
+  - note: The Red Fox: spice 2 is correct (contains 'shit').
+  - note: Yeeted Overboard: Span nit: Hoseason's 'Ye have saved the brig' is at L3387, before the anchor at L3397. Moving the anchor up to 'Ye were right,” said Hoseason to Alan' would cover it.
+  - note: Daft at the Cartes: Nit: the reveal happens on 'the morning of the third day' / after forty-eight hours. 'two days later' is close enough.
+  - note: The Bagpipe Duel: Minor accuracy: Robin plays first (a short spring), then Alan takes the pipes and adds the grace-note variations. 'Alan goes first' is slightly off. The core beat, Robin replaying Alan's variations better and the Appin pibroch melting him, is accurate.
+  - note: Sad Boy Bait: Nit: she's the change-house maid ('the lass'), not the innkeeper. Also, the source says 'potato-bogle', which the beat paraphrases as scarecrow, outside the quote field. Fine.
+  - note: Killed or Kept: Span nit: 'I'm a man o' principle' (L8235) falls just after the endAnchor (L8231). Extending the endAnchor one paragraph would include it.
+  - verifier: EDITION: public/books/421.txt is the complete novel, chapters I-XXX through 'GOOD-BYE'. No beats are missing from this edition. ANCHORS/QUOTES: All 34 anchors and endAnchors are in the text, though several run across line breaks (e.g. 'crammed the change into / his pocket', 'like a man turned to / s
+- the-cask-of-amontillado: merged 22/22 beats
+  - note: Kidnapped to My Own Crime Scene: Minor: the arm-grab and the hurry to the palazzo happen at line 90, which is just past this beat's endAnchor (line 88) and at the start of the next beat's span. Small overlap; the retelling itself is accurate.
+  - note: That Cough: Minor: the line 'The pipe,' said he (line 110) falls between beat 8's endAnchor and this beat's anchor, so 'the cask' is not inside either span. Could start the anchor at line 110.
+  - note: I'm a Mason: Minor: marking this standalone is generous. 'it's a spoiler' only works if the reader already knows the ending.
+  - note: A Very Good Joke: Minor continuity problem: 'creeped out for the first time all night' contradicts the previous beat, where he hesitates and trembles at the screams. Suggest 'creeped out for real' or similar.
+  - verifier: The edition is complete: public/books/1063.txt has the whole story, from 'The thousand injuries' to 'In pace requiescat!', with nothing missing. I checked every anchor and endAnchor against the text. All of them are present, in ascending order, and each span covers one continuous moment. All quotes 
+- the-diary-of-samuel-pepys: merged 39/39 beats
+  - note: Roast the Rump: Minor: the 'walk on the far side of the street for heat' detail sits just after the endAnchor. Could extend the endAnchor one sentence.
+  - note: If Ever I Was Foxed: Minor span issue: the kneeling-on-a-faggot toast in Axe Yard comes just before the anchor ('At last I sent my wife...'), so that part isn't in the toggled original. Consider starting the anchor at 'to Axe-yard, in which at the further end'.
+  - note: We Routed the Dutch: Minor: 'one shot killed three lords' isn't quite right. The text says the Earl of Falmouth, Muskerry, and Mr. Richard Boyle, and Boyle is a 'Mr.', not a lord. Consider 'three men'.
+  - note: A Corpse on the Stairs: The span covers two consecutive diary days (15th corpse, 16th will and Exchange). They're linked, so this is acceptable.
+  - note: Tell the King: Flag: spice 1 but there's no profanity. Should be 0.
+  - note: Nelly in Her Doorway: Borderline flat: the closing 'this is the content I live for' barely lands. Consider a sharper punchline, e.g. that this is Nell Gwyn, the future royal mistress, just standing in her doorway.
+  - note: Gold in a Night-Bag: Flag: spice 1 but there's no profanity. Should be 0.
+  - note: Dig Up the Gold: Flag: spice 1 but there's no profanity. Should be 0.
+  - verifier: Edition: complete. public/books/4200.txt runs from January 1659-60 through May 1669 and ends with the final 'the good God prepare me!' entry, so no beats fall outside the edition. Anchors and endAnchors: every one was found, often across line breaks. Each endAnchor sits after its anchor, and the anc
+- the-history-of-don-quixote: merged 41/41 beats
+  - note: Castle Check: Minor: the silver turrets and moat are described just before the anchor. The horn, the maidens and the laughter are all inside the span.
+  - note: Quest Complete (Not Complete): Minor: the oath happens before the anchor. The span starts at the payoff, which is the point of the beat anyway.
+  - note: Golden Age TED Talk: Minor: Quixote picks up the acorns himself; nobody 'hands' them to him.
+  - note: I Was Born Free: Minor: the anchor starts mid-speech, so the 'didn't choose to be pretty' part comes before the span.
+  - note: Rocinante Shoots His Shot: Minor: the text says 'more than twenty' Yanguesans, not twenty. Spice 1 is a little high for this text.
+  - note: Knight Of The Rueful Countenance: Minor: Quixote takes the body for a wounded or slain knight, not a 'murder victim'. Close enough.
+  - note: Freed The Prisoners, Got Stoned: Spice 2 rests on 'son of a bitch', which is a direct translation from the source. Acceptable.
+  - note: Princess Micomicona: Minor: the usurper is the giant Pandafilando. 'Traitor' is loose but fine.
+  - note: Home On A Hay Cart: Weakest punchline in the set ('honestly, accurate'), but it still lands something. Keep it.
+  - note: GG, Third Sally TBA: Minor: the box found in a rebuilt hermitage is described before the anchor. The span covers the epitaphs and the closing Italian line.
+  - verifier: Edition: public/books/5921.txt has the complete Part I (all 52 chapters, plus the introduction), so no beat is missing from this edition. Anchors: I checked every anchor and endAnchor in the file, allowing for line wraps, and all of them are there. They run in ascending order, and the spans I spot-c
+- the-iliad: merged 50/50 beats
+  - note: The Hair Grab: Minor: 'he'll pay you triple' is Homer's number. In Pope, Minerva only promises a 'boundless store'. Fine to keep as a paraphrase.
+  - note: Reverse Psychology Speedrun: Minor: Pope's simile is wind over corn/harvest plus waves, so 'wheat in a windstorm' is close enough.
+  - note: He Stabbed a Goddess: Minor: Pope has her skin 'with crimson stain'd' even though the stream is 'unlike our... blood', so 'clear stuff' slightly overstates it. Borrowing Ares's chariot comes right after the endAnchor (lines 5994-6003), so the span stops just short of it.
+  - note: Worst Trade Ever: Minor: 'hug' is a stretch. The text has them join hands and pledge faith.
+  - note: Degenerate Days: Minor: the quote line also appears in Book V (line 5917) and Book XVI. The Book XII copy (line 12335) sits inside this span, so it resolves fine.
+  - note: Zeus Lists His Exes: Flag: spice 2 ('full send') is too high because the beat has no profanity. Use 0 or 1. Keeping the sexual-content warning is correct.
+  - note: Crying Like a Toddler: Flag: spice 1 isn't justified because there's no damn/hell-tier language. Should be 0.
+  - verifier: EDITION: public/books/6130.txt is the complete Pope translation, Books I–XXIV (headers at lines 2004–22126), ending with Hector's funeral. It isn't abridged, so no beats are lost to edition gaps. ANCHORS/QUOTES: I grepped every anchor, endAnchor and quote. All 50 resolve in Pope's wording and run in
+- the-innocence-of-father-brown: merged 36/36 beats
+  - note: Salt In The Coffee: Minor: the span is Valentin's point of view (he salts his own coffee, the proprietor describes the soup). That Brown swapped the salt and Flambeau kept quiet is only stated later, at line 749. The facts are correct.
+  - note: Run In Order To Walk: Minor: 'locked in' is invented. The text says it is his 'forgotten little room', not a locked one. Otherwise accurate.
+  - note: Coat Check Ambush: Minor embellishments: Brown never calls him 'Monsieur Flambeau' here, and 'coat bulging' is not in the text. The core exchange is accurate. Spice 1 is fine.
+  - note: The Green Coat Patch: Minor: green coats are the colonel's suggestion inside the span, not a confirmed 'fix'. The penny omnibus comes just after the endAnchor. Standalone true is borderline but works.
+  - note: Smythe Vanishes: Mostly setup. It lands on Flambeau's 'invisible murdered man' line, which is just enough.
+  - note: Nobody Notices Postmen: Standalone true is borderline: it needs the four witnesses and the vanished Smythe for context.
+  - note: Why Such A Small Hammer: Span: the blacksmith's alibi (lines 6115-6132) comes before the anchor at 6134. Consider moving the anchor back to 'The solid inspector for the first time looked at the blacksmith' so the original toggle includes it.
+  - note: Grow A Forest: The leaf/forest line appears twice (7411 and 7629). The anchor uses the 'Where would' form at 7629, which is unique and correct.
+  - verifier: EDITION: public/books/204.txt is the complete edition. All 12 stories are present (Blue Cross through Three Tools of Death), and every one is covered by at least one beat. Nothing is missing.
+
+ANCHORS/QUOTES: I grepped every anchor, endAnchor and quote. All of them resolve (several cross line breaks
+- the-merry-adventures-of-robin: merged 44/46 beats; dropped: Blackmailed By My Lieutenant (Misattributed line. ROBIN asks to keep it quiet ('Prythee, let us keep this day's doings among ourselves', line 3697). Little John agrees and then puts conditions on it. The beat gives the 'shall we keep this quiet, master?' line to Little John. Fix: 'I beg him to keep this quiet. he says sure... as quiet as you kept the jokes about my weight? and the rain?' Everything else is accurate.); Head In The Lion's Mouth (Wrong fact: Robin is not pardoned here. Sir Robert Lee says the King 'hath mitigated his wrath' and promised Robin may 'depart in peace and safety', with a page as escort in three days (9518-9522). The real pardon comes later from King Richard ('Hood Off'), so this beat contradicts it. Fix: change 'pardoned' to 'the King backed down. safe conduct home.')
+  - note: Pinned Server Rules: Minor: the text says the people 'felt him to be one of themselves', which is a little softer than 'calling me one of their own'. The lore drop still lands.
+  - note: Spiking The Tinker: Minor span problem: the 'bill him twice' instruction to the landlord is at lines 857-864, just after the endAnchor (855). Consider extending the endAnchor to '...that would not charge twice an he could."'
+  - note: The Golden Arrow: Minor ordering: the Sheriff calls Robin Hood a coward inside his job offer, before Robin refuses, not after.
+  - note: Receipts Via Window: Minor: the eyepatch reveal at camp (line 1385) comes before the anchor (1396).
+  - note: Never Again: Minor: 'half of chat wants a fight' is invented. In the text the band only grumbles privately after Robin decides. The rest is accurate.
+  - note: Kiss Pricing: Minor span problem: the 'prodigal who sold his father's land' chatter (1953-1959) is after the endAnchor.
+  - note: Reynold Greenleaf: Robin is not at the fair, so 'watching through my fingers' is a figure of speech. He reluctantly approved the fair trip but never approved the job, so the claim holds.
+  - note: What Are We Fighting For: Minor: 'six months into the Sheriff's job' is not in the text; it is unspecified.
+  - note: Duet For One: Minor span problem: the deep-voice/falsetto duet (4940-4956) is after the endAnchor (4933). Consider extending the endAnchor.
+  - note: Gold In The Clogs: Minor: Robin runs beside the corn engrosser's horse rather than riding with him.
+  - note: Trick Shot Mid-Sentence: Minor ordering: Gilbert says 'devil in blue' after the first shot, before the second and third.
+  - note: Slapped By A Friar: Minor span problem: the ill-feathered miss (10568-10577) comes before the anchor (10589).
+  - verifier: EDITION: complete. public/books/10148.txt runs from the Prologue through Part First onward to the Epilogue (Robin's death at Kirklees, line ~11100). It is not abridged, and every beat's source scene is in the file. ANCHORS/QUOTES: I checked every anchor, endAnchor and quote against the file, reading
+- the-phantom-of-the-opera: merged 36/36 beats
+  - note: Buquet Found Hanging: Minor: the span ends on 'no longer hanging from his rope'. The rope itself vanishing comes just after, so 'the rope is just gone' slightly runs ahead of the span.
+  - note: The Footstool Ghost: Minor: the inspector's forehead-tapping is at lines 1712-1716, just past the endAnchor. It's accurate, just outside the span.
+  - note: Barrels, Barrels: Minor flag: Raoul's suicide attempt is played straight ('for real'), not as a joke. self-harm-joke is the closest tag the schema allows, so it's acceptable.
+  - verifier: EDITION: public/books/175.txt is the complete novel: Chapters I-XXVI plus the Epilogue, with the Persian's narrative chapters and the closing history of Erik. Nothing is abridged, so no beat was rejected for a missing edition.
+
+ACCURACY: I grepped every anchor, endAnchor and quote. All of them resol
+- the-scarlet-letter: merged 35/36 beats; dropped: A Consecration of Its Own (Misattributed line. 'I have not forgotten' is Dimmesdale's reply (line 6454-6455). The beat sets it up with 'I say it out loud', so it reads as Hester's line. The reply also falls outside the span, which ends at 'Hast thou forgotten it?'. Also, 'blacker than our sin' should be 'my sin'. Fix: 'he says: "I have not forgotten."')
+  - note: Prison Door Fit Check: 'I made it in my cell' is inferred, not stated (the gossips only credit her needlework skill). Acceptable.
+  - note: Husband in the Crowd: The quote is the townsman's line, not Hester's or Chillingworth's. The modern text doesn't attribute it to anyone, so this is OK.
+  - note: Is This Poison: Spice 1 looks too high: there's no profanity, so it should be 0.
+  - note: Not Thy Soul: Small paraphrase drift: the text says 'I shall feel myself shudder', not 'feel him shudder'.
+  - note: No Heavenly Father: Pearl's age isn't given in ch. VI (she's 3 by ch. VII). The 'barely count' tag is a weak closer but OK.
+  - note: Catechism Speedrun Fail: 'Looks him dead in the eye' is embellished: in the text she puts her finger in her mouth and refuses several times first. The core facts (Wilson asks, wild rosebush answer, Governor's 'This is awful!') are correct.
+  - note: Forest Party Invite: Slight drift: Hibbins says she 'well-nigh promised the Black Man' Hester would come. He didn't ask for her.
+  - note: What's On His Chest: Hester couldn't witness this scene. It works only through the 'chat clip' framing device, which is acceptable.
+  - note: Two Faces: standalone:true is doubtful because it needs the escape-plan context ('he', 'the ship').
+  - note: Farewell: 'First time in her life' is a slight overreach: the text calls the tears a pledge of her humanity but never says it's the first time. OK.
+  - verifier: Edition: complete. All 24 chapters (I–XXIV) plus The Custom-House are present in 25344.txt, so no beats are lost to the edition. Anchors: I searched every anchor and endAnchor and all of them are in the text, in ascending order. The spans I spot-checked (beats 4, 5, 6, 7, 16, 22) are each one contin
+- the-woman-in-white: merged 39/39 beats
+  - note: The Lady Is Ugly: Minor exaggeration: the text says the down on her lip 'was almost a moustache'. 'a real one' overstates it. Suggest 'she basically has a moustache.' Quote and anchors verified.
+  - note: Nerves Speedrun: Minor: 'used me as a shelf twice'. Only one tray swap falls inside the span (the bell-ringing happens after it), so 'twice' is loose. Lines are accurate.
+  - note: Sign The Mystery Paper: Nitpick: the source says 'dog-cart', not carriage. Harmless.
+  - note: Five Star Diary Review: Minor: the bracketed editorial note isn't attributed to Walter in the text. Framing it as 'Walter here' is a liberty, but an acceptable one, since Walter assembles the narratives.
+  - note: Marian's Gone, Allegedly: Minor order swap: in the text Laura's whisper ('don't leave me, for God's sake') comes before she asks whether Marian looked fit to travel. Facts are correct.
+  - note: Same Dad: Flag: spice 1 isn't justified. The beat has no profanity, so it should be 0.
+  - note: Night At The Opera: Nitpick: Walter helps Pesca up onto the raised dais of the pit seats. The text doesn't say he climbs onto a bench, though the bench is right there. Fine.
+  - verifier: EDITION: public/books/583.txt is the complete novel. It has all three Epochs and every narrator section: Hartright, Gilmore, Marian (both parts), Fairlie, Michelson, the several short narratives (Hester Pinhorn etc.), Mrs. Catherick, Fosco's narrative, and Hartright's conclusion. No beats were dropp
+- twenty-thousand-leagues-under-the: merged 35/36 beats; dropped: I Am the Law (Misattributed line: 'I try to talk him down: I am the law, and I am the judge!...' attaches Nemo's reply to the narrator. In the text (11977-11983) Aronnax tries to mediate and Nemo cuts him off with this line. Fix: 'I try to talk him down. he cuts me off: ...')
+  - note: The Narwhal Hot Take: Minor: the text says 'fivefold or tenfold', so 'ten times bigger' is the top of Aronnax's range. Acceptable compression.
+  - note: Last Night Roast: Minor: the text doesn't say Ned shouts 'from the rigging'. Harmless embellishment.
+  - note: The Sea Is Everything: Minor: 'goes cold again' happens just after the endAnchor (lines 2358-2361), so it falls outside the span. Optionally extend the endAnchor.
+  - note: Cold Case Closed: Minor accuracy wobble: 'forty years' is not in the text, and the Vanikoro wrecks Nemo shows through the window had already been found by Dillon and Dumont d'Urville. What Nemo actually solves is where the LAST boat sank, which he proves with the tin box. Consider rewording.
+  - note: Drugged at Breakfast: Minor: 'a man who has never once been tired' is an embellishment. The text only says Aronnax was astonished that Conseil fell asleep.
+  - note: Two Tons of Gold: Minor: the diver doesn't knock. He presses his face to the glass and Nemo signs to him. 'More than 4,000 lbs' is roughly two tons, so that figure is fine.
+  - verifier: Edition: public/books/164.txt is complete. It has both parts, 23 chapters each, from the Scotia through the Conclusion, so no beat is lost to an edition gap. I grepped every anchor and endAnchor and all of them are in the text and in ascending order. All quotes match on wording; the only differences

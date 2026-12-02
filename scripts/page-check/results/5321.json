@@ -1,0 +1,94 @@
+{
+ "id": "5321",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "First part was mislabelled as Part II; era was empty; voice did not fit an essay; pacing mentioned the translator's preface.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is front matter, not Part II",
+   "index": 0,
+   "part_field": "label",
+   "old": "Part II — About Painting",
+   "new": "Contents and Introduction",
+   "anchor": "PART II. ABOUT PAINTING V. THE PSYCHOLOGICAL WORKING OF COLOUR"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Part II, not the opening pages",
+   "index": 0,
+   "part_field": "note",
+   "old": "Opens Part II: how colour affects the eye and then the soul, then the language of form and colour.",
+   "new": "The contents and an introductory essay before Kandinsky's own argument begins.",
+   "anchor": "PART II. ABOUT PAINTING V. THE PSYCHOLOGICAL WORKING OF COLOUR"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Munich, 1911"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an essay, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions the translator's preface",
+   "old": "Slow and talky, with long abstract argument and ornate diction, it moves steadily from a translator's preface through general aesthetics to a detailed theory of colour and form.",
+   "new": "Slow and talky, with long abstract argument and ornate diction, it moves steadily from general aesthetics to a detailed theory of colour and form."
+  }
+ ],
+ "page": {
+  "hook": "An artist argues that painting should express the inner soul rather than outer reality.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Slow and talky, with long abstract argument and ornate diction, it moves steadily from a translator's preface through general aesthetics to a detailed theory of colour and form.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "spirituality",
+   "art",
+   "colour",
+   "abstraction",
+   "necessity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II — About Painting",
+    "recap": "",
+    "note": "Opens Part II: how colour affects the eye and then the soul, then the language of form and colour.",
+    "anchor": "PART II. ABOUT PAINTING V. THE PSYCHOLOGICAL WORKING OF COLOUR"
+   },
+   {
+    "i": 1,
+    "label": "Part 1 — About General Aesthetic",
+    "recap": "",
+    "note": "Part I's general aesthetics: the spiritual triangle of progress, the era's spiritual unrest, and the arts' shared movement.",
+    "anchor": "PART 1: ABOUT GENERAL AESTHETIC I. INTRODUCTION Every work of"
+   },
+   {
+    "i": 2,
+    "label": "Part II — About Painting",
+    "recap": "",
+    "note": "Part II again: colour, form and theory, then art and artists, ending with melodic and symphonic composition.",
+    "anchor": "PART II. ABOUT PAINTING V. THE PSYCHOLOGICAL WORKING OF COLOUR"
+   }
+  ]
+ }
+}

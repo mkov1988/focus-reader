@@ -1,0 +1,191 @@
+{
+ "id": "42283",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Pacing and several recaps and one title gave away later events; two recaps did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the ending",
+   "old": "Leisurely, ornate description and talk give way to bursts of danger and a brisk second half, ending in sorrowful confession and loss.",
+   "new": "Leisurely, ornate description and talk give way to bursts of danger and a brisker, more emotional second half."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on the ranch breakfast, not Graham's ride",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Graham rides hard to the San Rosario Ranch and finds the house silent, with Millicent's blinds drawn.",
+   "new": "The morning after Millicent's 'magnetic exhibition,' breakfast at the ranch is subdued, and Galbraith marks a startling change in her.",
+   "anchor": "\"Most sacrilegious murder hath broke ope The Lord's anointed temple,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "they meet in the garden, not the redwoods",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Graham and Millicent meet in the redwood grove and speak of the dangers and secrets that lie between them.",
+   "new": "Graham finds Millicent early among the garden roses, and the two speak of the dangers and secrets that lie between them.",
+   "anchor": "It was early in the morning for Millicent, usually a"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Graham and Millicent part again, held apart by her pride and his devotion to his art, until a storm intervenes.",
+   "new": "Graham toils in a city garret on his great picture, having forsaken Millicent for his art, while pride keeps them apart.",
+   "anchor": "\"If we should part and pass to separate ways With"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the charge against Graham",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A rough man is arrested and brought to trial, where Galbraith presses the case and a charge is laid against Graham.",
+   "new": "Hal and Galbraith track down a ruffian and bring him to trial, where Galbraith presses the case.",
+   "anchor": "It was a long chase that brought Hal Deering and"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals she confesses",
+   "index": 9,
+   "part_field": "label",
+   "old": "A Confession by Lamplight",
+   "new": "Galbraith's Questions",
+   "anchor": "\"I cannot tell, I do not know; what man can"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals what happens to the painting",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Graham receives a letter from Millicent and then discovers a misfortune to his latest painting.",
+   "new": "Graham, painting against the failing light, receives a letter from Millicent but turns first to his easel.",
+   "anchor": "The burly landlady placed the missive on the small, unpainted"
+  }
+ ],
+ "page": {
+  "hook": "A young woman crosses the world to a sun-warmed California ranch, to kindred and suitors she has never met.",
+  "era": "1880s California",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Leisurely, ornate description and talk give way to bursts of danger and a brisk second half, ending in sorrowful confession and loss.",
+  "pace": 3,
+  "cast": [
+   "Millicent Almsford, a Venetian-raised heiress newly arrived at the ranch",
+   "John Graham, a reserved painter who lives in an old mission tower",
+   "Barbara Deering, the tall, kind daughter of the ranch household",
+   "Hal Deering, Barbara's jovial, boisterous brother and a rancher",
+   "Maurice Galbraith, a rising young lawyer and friend of the family",
+   "Ah Lam, the loyal Chinese servant of the house"
+  ],
+  "themes": [
+   "love",
+   "secrets",
+   "art",
+   "pride",
+   "loss"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Guest Is Expected",
+    "recap": "The Deering household prepares for a long-awaited visitor, and at dusk Barbara steps out to greet the arriving carriage.",
+    "note": "",
+    "anchor": "The house was a large square building, simple and hospitable"
+   },
+   {
+    "i": 1,
+    "label": "Card on the Antlers",
+    "recap": "At dawn Millicent sees a horseman leave a slain stag at the ranch, and she is piqued to learn who he is.",
+    "note": "",
+    "anchor": "One morning, about a week after her arrival, Millicent was"
+   },
+   {
+    "i": 2,
+    "label": "Race Through the Waves",
+    "recap": "At the seaside, a playful contest in the surf between Millicent and Graham grows more serious than either intended.",
+    "note": "",
+    "anchor": "The last day of their visit had come, and the"
+   },
+   {
+    "i": 3,
+    "label": "The Woodland Camp",
+    "recap": "The family drives to a friend's woodland camp, where a rattlesnake scare tests Millicent's composure.",
+    "note": "",
+    "anchor": "The happy summer weeks slipped all too rapidly away, and"
+   },
+   {
+    "i": 4,
+    "label": "Lamplight in the Tower",
+    "recap": "Back in his mission tower, Graham looks through the books Millicent gave him and finds a diary with a puzzling date.",
+    "note": "",
+    "anchor": "When Graham arrived at his lonely tower, after making his"
+   },
+   {
+    "i": 5,
+    "label": "The Shuttered House",
+    "recap": "Graham rides hard to the San Rosario Ranch and finds the house silent, with Millicent's blinds drawn.",
+    "note": "",
+    "anchor": "\"Most sacrilegious murder hath broke ope The Lord's anointed temple,"
+   },
+   {
+    "i": 6,
+    "label": "Among the Redwoods",
+    "recap": "Graham and Millicent meet in the redwood grove and speak of the dangers and secrets that lie between them.",
+    "note": "",
+    "anchor": "It was early in the morning for Millicent, usually a"
+   },
+   {
+    "i": 7,
+    "label": "Pride and Art",
+    "recap": "Graham and Millicent part again, held apart by her pride and his devotion to his art, until a storm intervenes.",
+    "note": "",
+    "anchor": "\"If we should part and pass to separate ways With"
+   },
+   {
+    "i": 8,
+    "label": "Horton Before the Court",
+    "recap": "A rough man is arrested and brought to trial, where Galbraith presses the case and a charge is laid against Graham.",
+    "note": "",
+    "anchor": "It was a long chase that brought Hal Deering and"
+   },
+   {
+    "i": 9,
+    "label": "A Confession by Lamplight",
+    "recap": "Galbraith questions Millicent about her breach with Graham, and she must decide whether to reveal her hidden past.",
+    "note": "",
+    "anchor": "\"I cannot tell, I do not know; what man can"
+   },
+   {
+    "i": 10,
+    "label": "A Letter Arrives",
+    "recap": "Graham receives a letter from Millicent and then discovers a misfortune to his latest painting.",
+    "note": "",
+    "anchor": "The burly landlady placed the missive on the small, unpainted"
+   },
+   {
+    "i": 11,
+    "label": "The Palazzo Fortunio",
+    "recap": "Galbraith visits the Palazzo Fortunio in Venice, where Millicent lies ill, and must find a way to send word to Graham.",
+    "note": "",
+    "anchor": "When Maurice Galbraith called at the Palazzo Fortunio early on"
+   }
+  ]
+ }
+}

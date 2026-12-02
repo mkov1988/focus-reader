@@ -1,0 +1,112 @@
+{
+ "id": "901",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Parts 4 and 5 described events that happen before those parts begin; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Ithamore was already bought before this part begins",
+   "index": 4,
+   "part_field": "label",
+   "old": "A New Servant",
+   "new": "Enmity Sown",
+   "anchor": "BARABAS. Away, then! [Exit ITHAMORE.] So; now will I go"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens after Ithamore is bought, with the plot against the suitors and Bellamira",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Barabas buys the slave Ithamore and turns his bitterness toward the nuns, setting a darker plan in motion.",
+   "new": "Barabas and his slave Ithamore scheme to set rival suitors Lodowick and Mathias against each other, while the courtesan Bellamira struggles in the besieged town.",
+   "anchor": "BARABAS. Away, then! [Exit ITHAMORE.] So; now will I go"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Malta is already in Turkish hands when this part begins",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Barabas plans to hand Malta to the Turks while secretly preparing to betray both sides at a feast.",
+   "new": "With Malta now in Turkish hands and Barabas its governor, he weighs whether to serve Calymath or Ferneze, and prepares a feast for the Turks.",
+   "anchor": "CALYMATH. Thus have we view'd the city, seen the sack,"
+  }
+ ],
+ "page": {
+  "hook": "A ruthless, wealthy Jew schemes revenge on the city that wronged him, and the plots spiral into carnage.",
+  "era": "Renaissance Malta",
+  "voice": "play",
+  "moods": [
+   "grim",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "The play opens with elaborate verse and lengthy speeches, then accelerates into intrigue and plotting, with rapid shifts between scenes and characters.",
+  "pace": 4,
+  "cast": [
+   "Barabas, a wealthy Jewish merchant of Malta",
+   "Abigail, Barabas's daughter",
+   "Ferneze, governor of Malta",
+   "Ithamore, a slave whom Barabas buys",
+   "Calymath, son of the Turkish emperor",
+   "Machiavel, a ghostly prologue speaker"
+  ],
+  "themes": [
+   "revenge",
+   "greed",
+   "religion",
+   "betrayal",
+   "hypocrisy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Machiavel's Prologue",
+    "recap": "Machiavel, a ghostly speaker, claims his spirit lives on and introduces a tragedy about a rich Jew of Malta.",
+    "note": "",
+    "anchor": "MACHIAVEL. Albeit the world think Machiavel is dead, Yet was"
+   },
+   {
+    "i": 1,
+    "label": "Tribute Demanded",
+    "recap": "A Turkish fleet nears Malta with a tribute demand, and Barabas, a wealthy merchant, worries more about his own fortune than the danger.",
+    "note": "",
+    "anchor": "FIRST JEW. Tush, tell not me; 'twas done of policy."
+   },
+   {
+    "i": 2,
+    "label": "The Governor's Decree",
+    "recap": "The governor orders each Jew to surrender half his estate, and Barabas, facing ruin, laments while his fellow Jews try to console him.",
+    "note": "",
+    "anchor": "BARABAS. Ay, I pray, leave me in my patience. You,"
+   },
+   {
+    "i": 3,
+    "label": "Two Rival Suitors",
+    "recap": "Barabas and his daughter Abigail plan to recover his hidden gold, while Lodowick and Mathias each resolve to court Abigail.",
+    "note": "",
+    "anchor": "BARABAS. Thus, like the sad-presaging raven, that tolls The sick"
+   },
+   {
+    "i": 4,
+    "label": "A New Servant",
+    "recap": "Barabas buys the slave Ithamore and turns his bitterness toward the nuns, setting a darker plan in motion.",
+    "note": "",
+    "anchor": "BARABAS. Away, then! [Exit ITHAMORE.] So; now will I go"
+   },
+   {
+    "i": 5,
+    "label": "The Feast Prepared",
+    "recap": "Barabas plans to hand Malta to the Turks while secretly preparing to betray both sides at a feast.",
+    "note": "",
+    "anchor": "CALYMATH. Thus have we view'd the city, seen the sack,"
+   }
+  ]
+ }
+}

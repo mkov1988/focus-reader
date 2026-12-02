@@ -1,0 +1,136 @@
+{
+ "id": "61614",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles were garbled fragments of the text; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut from the text",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter 26 — 2, 10b-13. Statute 39 = Chapter 27. Statute 40 Is A Long",
+   "new": "The Ethiopic Version and Its Statutes",
+   "anchor": "chapter 26. 2, 10b-13. Statute 39 = chapter 27. Statute"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off quotation fragment",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter 9 — (= Constitutions Ii, 26, 4-7): “Let The Bishop ... Be",
+   "new": "Deacons and the Clerical Orders",
+   "anchor": "chapter 9 (= Constitutions II, 26, 4-7): “Let the bishop"
+  }
+ ],
+ "page": {
+  "hook": "A scholarly translation recovering one of the earliest guides to Christian worship and order.",
+  "era": "early Christian church",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, plain and unhurried, it reads like reference material, with long lists of rules and scholarly commentary rather than a narrative thread.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "tradition",
+   "worship",
+   "ordination",
+   "baptism",
+   "authority"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Covers Church Orders, Hippolytus's life and conflict at Rome, and the textual history of the work's versions.",
+    "anchor": "INTRODUCTION I. CHURCH ORDERS The early Church Orders were systematic"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 26 — 2, 10b-13. Statute 39 = Chapter 27. Statute 40 Is A Long",
+    "recap": "",
+    "note": "Matches Ethiopic statutes to Hippolytus's chapters and weighs the evidence for the versions and their omissions.",
+    "anchor": "chapter 26. 2, 10b-13. Statute 39 = chapter 27. Statute"
+   },
+   {
+    "i": 2,
+    "label": "Part I",
+    "recap": "",
+    "note": "Rules for ordaining bishops, presbyters and deacons, with provisions for widows, readers, confessors, virgins and subdeacons.",
+    "anchor": "PART I 2. ¹Let the bishop be ordained after he"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "Admitting converts, restrictions on catechumens, and baptism with anointing, creed questions and the eucharist.",
+    "anchor": "PART II 16. ¹New[97] converts to the faith, who are"
+   },
+   {
+    "i": 4,
+    "label": "Part III",
+    "recap": "",
+    "note": "Agape meals, fasting, first-fruits, daily assemblies, burial, and the order of instruction and worship.",
+    "anchor": "PART III GRE[122]25.[123] ¹Widows and virgins shall fast frequently and"
+   },
+   {
+    "i": 5,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Prayer at set hours, washing, the sign of the cross, and the closing call to keep the tradition.",
+    "anchor": "PART IV 35. ¹Let all the faithful, whether men or"
+   },
+   {
+    "i": 6,
+    "label": "Part I",
+    "recap": "",
+    "note": "Commentary on the bishop's office, the ordination prayers and the early eucharistic thanksgiving.",
+    "anchor": "PART I 2. ¹Let the bishop be ordained after he"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 9 — (= Constitutions Ii, 26, 4-7): “Let The Bishop ... Be",
+    "recap": "",
+    "note": "Commentary on deacons and the clerical ranks, quoting the Didascalia on the status of each order.",
+    "anchor": "chapter 9 (= Constitutions II, 26, 4-7): “Let the bishop"
+   },
+   {
+    "i": 8,
+    "label": "Part II",
+    "recap": "",
+    "note": "Commentary on catechumens, exorcism, the baptismal ceremony, and the creed and milk-and-honey rites.",
+    "anchor": "PART II 16. ¹New[97] converts to the faith, who are"
+   },
+   {
+    "i": 9,
+    "label": "Part III",
+    "recap": "",
+    "note": "Commentary on the agape, fasting and first-fruits, compared with Jewish blessings and early Christian sources.",
+    "anchor": "PART III GRE[122]25.[123] ¹Widows and virgins shall fast frequently and"
+   },
+   {
+    "i": 10,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Commentary on the daily prayer hours and the sign of the cross, with their Jewish and Christian background.",
+    "anchor": "PART IV 35. ¹Let all the faithful, whether men or"
+   },
+   {
+    "i": 11,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "A short note on Hippolytus's closing exhortation to keep the tradition unchanged.",
+    "anchor": "CONCLUSION Hippolytus closes with a final adjuration to avoid all"
+   }
+  ]
+ }
+}

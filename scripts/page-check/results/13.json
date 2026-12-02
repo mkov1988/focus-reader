@@ -1,0 +1,114 @@
+{
+ "id": "13",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, removed hints about later events from the pacing line and the Butcher's cast line, and fixed a wrong recap for The Baker's Tale.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1876"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints that a crew member meets a fate at the end",
+   "old": "Short rhymed stanzas keep a steady comic rhythm, and each fit moves the nonsense hunt on toward the fate of one crew member.",
+   "new": "Short rhymed stanzas keep a steady comic rhythm, and each fit moves the nonsense hunt along with bright, brisk episodes."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "his friendship with the Beaver comes later; at first the Beaver fears him",
+   "index": 3,
+   "old": "The Butcher, crew member who can only kill Beavers and keeps close company with the Beaver",
+   "new": "The Butcher, crew member who can only kill Beavers, to the Beaver's alarm"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "he does tell his story; the recap also says how the part ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Roused from a faint, the Baker begins to tell his story, but he is cut off before he can explain his fear.",
+   "new": "Roused from a faint, the Baker begins his sad story and the strange warning his uncle once gave him.",
+   "anchor": "They roused him with muffins--they roused him with ice-- They"
+  }
+ ],
+ "page": {
+  "hook": "An absurd crew sets sail to hunt an impossible creature, armed with hope, forks, and railway shares.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Short rhymed stanzas keep a steady comic rhythm, and each fit moves the nonsense hunt on toward the fate of one crew member.",
+  "pace": 3,
+  "cast": [
+   "The Bellman, captain of the crew who lands them on the shore and insists on his rules",
+   "The Baker, crew member who has forgotten his own name and fears a Boojum",
+   "The Beaver, tame crew member who makes lace and counts poorly",
+   "The Butcher, crew member who can only kill Beavers and keeps close company with the Beaver",
+   "The Barrister, lawyer who argues over the Beaver's lace",
+   "The Banker, crew member who holds the crew's cash"
+  ],
+  "themes": [
+   "absurdity",
+   "folly",
+   "quest",
+   "identity",
+   "fear"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Landing on the Shore",
+    "recap": "The Bellman lands a crew of odd tradesmen, including a Baker who has forgotten his own name, to begin hunting the Snark.",
+    "note": "",
+    "anchor": "“Just the place for a Snark!” the Bellman cried, As"
+   },
+   {
+    "i": 1,
+    "label": "The Baker's Tale",
+    "recap": "Roused from a faint, the Baker begins to tell his story, but he is cut off before he can explain his fear.",
+    "note": "",
+    "anchor": "They roused him with muffins--they roused him with ice-- They"
+   },
+   {
+    "i": 2,
+    "label": "The Beaver's Lesson",
+    "recap": "In a dark valley the Butcher and the Beaver meet, and a song about a Jubjub turns into a long arithmetic lesson.",
+    "note": "",
+    "anchor": "They sought it with thimbles, they sought it with care;"
+   },
+   {
+    "i": 3,
+    "label": "The Barrister's Dream",
+    "recap": "The Barrister falls asleep and dreams of a strange courtroom trial of a pig accused of desertion.",
+    "note": "",
+    "anchor": "They sought it with thimbles, they sought it with care; They pursued it with forks and hope; They threatened its life with a railway-share; They charmed it with smiles and soap. But the Barrister,"
+   },
+   {
+    "i": 4,
+    "label": "Rushing Ahead",
+    "recap": "The Banker, impatient with the slow hunt, hurries ahead of the others on his own.",
+    "note": "",
+    "anchor": "They sought it with thimbles, they sought it with care; They pursued it with forks and hope; They threatened its life with a railway-share; They charmed it with smiles and soap. And the Banker,"
+   },
+   {
+    "i": 5,
+    "label": "The Last Chase",
+    "recap": "The Baker, hunting a Snark alone, climbs toward a crag as the long hunt nears its end.",
+    "note": "",
+    "anchor": "They sought it with thimbles, they sought it with care; They pursued it with forks and hope; They threatened its life with a railway-share; They charmed it with smiles and soap. They shuddered to"
+   }
+  ]
+ }
+}

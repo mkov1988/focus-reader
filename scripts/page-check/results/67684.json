@@ -1,0 +1,151 @@
+{
+ "id": "67684",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was a place and voice was wrong; two part recaps described text from before their part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a place, not a period",
+   "old": "tropical South America",
+   "new": "Early nineteenth century"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Humboldt narrates his own travels as I/we",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Caracas notes from before this part begins",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Notes on the Caracas coast, Lake Tacarigua and the Llanos, followed by surveys of North American and Asian mountain chains with measured heights and passes.",
+   "new": "Notes surveying the mountain chains of North America and Asia, with their measured heights and passes.",
+   "anchor": "In endeavouring by a few equally brief touches to give"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "plant surveys come before this part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A memoir on volcano forms, the 1822 Vesuvius eruption and theories of the earth's internal heat, after surveys of cacti, conifers and other plant distributions.",
+   "new": "A memoir on volcano forms, the 1822 Vesuvius eruption and theories of the earth's internal heat.",
+   "anchor": "Until towards the close of the eighteenth century all that"
+  }
+ ],
+ "page": {
+  "hook": "A restless naturalist carries you across boundless steppes, tropical forests, and Andean heights, tracing how landscape shapes the human spirit.",
+  "era": "tropical South America",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "pastoral",
+   "adventurous"
+  ],
+  "pacing": "Learned, ornate and digressive, mixing vivid landscape set pieces with dense lists, measurements and footnotes, so it reads slowly and rewards patience.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "landscape",
+   "exploration",
+   "science",
+   "wonder"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Steppes and Deserts",
+    "recap": "Humboldt leaves the lush Caracas valleys for the treeless South American plains, their wild herds and settlements, and contrasts them with African and Asian deserts.",
+    "note": "",
+    "anchor": "At the foot of the lofty granitic range which, in"
+   },
+   {
+    "i": 1,
+    "label": "Scientific Illustrations: Mountains",
+    "recap": "Notes on the Caracas coast, Lake Tacarigua and the Llanos, followed by surveys of North American and Asian mountain chains with measured heights and passes.",
+    "note": "",
+    "anchor": "In endeavouring by a few equally brief touches to give"
+   },
+   {
+    "i": 2,
+    "label": "The Sahara and the Atlas",
+    "recap": "Humboldt questions old geographic names and uses recent French observations to revise the Sahara's size, oases and salt.",
+    "note": "",
+    "anchor": "The northern boundaries of the extended low region of the"
+   },
+   {
+    "i": 3,
+    "label": "The Gulf Stream",
+    "recap": "He traces the warm Atlantic current northward, what it carries across the ocean, and how navigators and early voyagers used it.",
+    "note": "",
+    "anchor": "The waters of the northern part of the Atlantic between"
+   },
+   {
+    "i": 4,
+    "label": "The Orinoco Cataracts",
+    "recap": "Describes the clay-eating Otomac people and the Orinoco cataracts with their ancient carvings and burial caves.",
+    "note": "",
+    "anchor": "It is currently reported throughout the coasts of Cumana, New"
+   },
+   {
+    "i": 5,
+    "label": "Nocturnal Life in the Forest",
+    "recap": "A night camp on the Apure, with fires against jaguars, forest cries and river creatures, then the silent heat of noon at Baraguan.",
+    "note": "",
+    "anchor": "Below the mission of Santa Barbara de Arichuna we passed"
+   },
+   {
+    "i": 6,
+    "label": "Ideas for a Physiognomy of Plants",
+    "recap": "An essay arguing that life pervades air, soil and sea, surveying the principal tropical plant forms and estimating the number of plant species.",
+    "note": "",
+    "anchor": "When the active spirit of man is directed to the"
+   },
+   {
+    "i": 7,
+    "label": "Volcanoes and Inner Heat",
+    "recap": "A memoir on volcano forms, the 1822 Vesuvius eruption and theories of the earth's internal heat, after surveys of cacti, conifers and other plant distributions.",
+    "note": "",
+    "anchor": "Until towards the close of the eighteenth century all that"
+   },
+   {
+    "i": 8,
+    "label": "Vital Force: The Rhodian Genius",
+    "recap": "An allegorical tale in which the dying philosopher Epicharmus reads a mysterious painting as a symbol of life and death.",
+    "note": "",
+    "anchor": "The Syracusans, like the Athenians, had their Poecile,[RJ] where representations"
+   },
+   {
+    "i": 9,
+    "label": "Across the Andes to the Pacific",
+    "recap": "Humboldt's journey to Caxamarca, Inca roads and gold legends, ending with the first sight of the Pacific.",
+    "note": "",
+    "anchor": "After passing over many undulations of ground, on the rugged"
+   },
+   {
+    "i": 10,
+    "label": "Notes on the Andes Journey",
+    "recap": "Footnotes on longitude at Tomependa, marine fossils in the Andes, the captive Inca Atahuallpa and his comet, and Inca beliefs.",
+    "note": "",
+    "anchor": "My object was to connect chronometrically, Tomependa, (the starting-point of"
+   },
+   {
+    "i": 11,
+    "label": "Isthmus of Panama Canal Survey",
+    "recap": "A long argument on Columbus and the South Sea, and why the Isthmus of Panama needs a fuller survey before an oceanic canal.",
+    "note": "",
+    "anchor": "In the year 1828 and 1829, General Bolivar, at my"
+   }
+  ]
+ }
+}

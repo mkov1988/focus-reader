@@ -1,13 +1,13 @@
 # Modernity checklist
 
-**75 / 108 done (69%)**
+**89 / 108 done (82%)**
 
-`█████████████████████░░░░░░░░░`
+`█████████████████████████░░░░░`
 
 Do not edit by hand; the ledger is scripts/build-modernity-queue.mjs and
 the store is data-src/modernity-src.json. Rerun the script to refresh.
 
-## Streams (68/93)
+## Streams (82/93)
 
 - [x] #2701 **Moby Dick; Or, The Whale** — Herman Melville
 - [x] #1342 **Pride and Prejudice** — Jane Austen
@@ -76,25 +76,25 @@ the store is data-src/modernity-src.json. Rerun the script to refresh.
 - [x] #45 **Anne of Green Gables** — L. M. (Lucy Maud) Montgomery
 - [x] #135 **Les Misérables** — Victor Hugo
 - [x] #14244 **The Romance of Tristan and Iseult** — Joseph Bédier
-- [ ] #6130 **The Iliad** — Homer
+- [x] #6130 **The Iliad** — Homer
 - [ ] #69087 **The murder of Roger Ackroyd** — Agatha Christie
 - [ ] #863 **The Mysterious Affair at Styles** — Agatha Christie
-- [ ] #1514 **A Midsummer Night's Dream** — William Shakespeare
-- [ ] #10148 **The Merry Adventures of Robin Hood** — Howard Pyle
-- [ ] #4200 **The Diary of Samuel Pepys — Complete** — Samuel Pepys
-- [ ] #175 **The Phantom of the Opera** — Gaston Leroux
-- [ ] #1399 **Anna Karenina** — Tolstoy, Leo, graf
-- [ ] #583 **The Woman in White** — Wilkie Collins
-- [ ] #164 **Twenty Thousand Leagues under the Sea** — Jules Verne
-- [ ] #25344 **The Scarlet Letter** — Nathaniel Hawthorne
-- [ ] #5921 **The History of Don Quixote, Volume 1, Complete** — Miguel de Cervantes Saavedra
-- [ ] #204 **The innocence of Father Brown** — G. K. (Gilbert Keith) Chesterton
-- [ ] #46 **A Christmas Carol in Prose; Being a Ghost Story of Christmas** — Charles Dickens
+- [x] #1514 **A Midsummer Night's Dream** — William Shakespeare
+- [x] #10148 **The Merry Adventures of Robin Hood** — Howard Pyle
+- [x] #4200 **The Diary of Samuel Pepys — Complete** — Samuel Pepys
+- [x] #175 **The Phantom of the Opera** — Gaston Leroux
+- [x] #1399 **Anna Karenina** — Tolstoy, Leo, graf
+- [x] #583 **The Woman in White** — Wilkie Collins
+- [x] #164 **Twenty Thousand Leagues under the Sea** — Jules Verne
+- [x] #25344 **The Scarlet Letter** — Nathaniel Hawthorne
+- [x] #5921 **The History of Don Quixote, Volume 1, Complete** — Miguel de Cervantes Saavedra
+- [x] #204 **The innocence of Father Brown** — G. K. (Gilbert Keith) Chesterton
+- [x] #46 **A Christmas Carol in Prose; Being a Ghost Story of Christmas** — Charles Dickens
 - [ ] #766 **David Copperfield** — Charles Dickens
-- [ ] #421 **Kidnapped** — Robert Louis Stevenson
+- [x] #421 **Kidnapped** — Robert Louis Stevenson
 - [ ] #1608 **Camille (La Dame aux Camilias)** — Alexandre Dumas
 - [ ] #236 **The Jungle Book** — Rudyard Kipling
-- [ ] #1063 **The Cask of Amontillado** — Edgar Allan Poe
+- [x] #1063 **The Cask of Amontillado** — Edgar Allan Poe
 - [ ] #1257 **The three musketeers** — Alexandre Dumas
 - [ ] #215 **The call of the wild** — Jack London
 - [ ] #68283 **The call of Cthulhu** — H. P. (Howard Phillips) Lovecraft
