@@ -1,0 +1,98 @@
+{
+ "id": "43491",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 3's title was a garbled fragment with the wrong chapter number; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut from the text with a wrong chapter number",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter I — Writing In The Year 1565, Within 25 Years Of The Spanish",
+   "new": "Chapter II (continued) — Landa's Alphabet",
+   "anchor": "Chapter I. Writing in the year 1565, within 25 years"
+  }
+ ],
+ "page": {
+  "hook": "A patient primer that opens the door to reading the intricate glyphs of an ancient civilization.",
+  "era": "ancient Mesoamerica",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and methodical, moving from plain background on the Maya into step-by-step calendar arithmetic and worked monument dates, so it rewards slow, patient reading.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "writing",
+   "time",
+   "calendar",
+   "mathematics",
+   "civilization"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains why the author wrote a beginner's primer, following Bowditch's more advanced study.",
+    "anchor": "PREFACE With the great expansion of interest in American archeology"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I — The Maya",
+    "recap": "",
+    "note": "Surveys Maya lands, history, customs, government, and religion, from lowland geography to priesthood and deities.",
+    "anchor": "CHAPTER I. THE MAYA HABITAT Broadly speaking, the Maya were"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — The Maya Hieroglyphic Writing",
+    "recap": "",
+    "note": "Covers glyph materials, reading order, and the debate over whether the writing is phonetic or ideographic.",
+    "anchor": "CHAPTER II. THE MAYA HIEROGLYPHIC WRITING The inscriptions herein described"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I — Writing In The Year 1565, Within 25 Years Of The Spanish",
+    "recap": "",
+    "note": "Landa's 1565 alphabet and the failed attempts to read the glyphs by sound.",
+    "anchor": "Chapter I. Writing in the year 1565, within 25 years"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III — How The Maya Reckoned Time",
+    "recap": "",
+    "note": "Explains the 260-day round, the 365-day year, the Calendar Round, and the Long Count.",
+    "anchor": "CHAPTER III. HOW THE MAYA RECKONED TIME Among all peoples"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Explains Maya numerals, bar and dot forms, head variants, and the signs for zero and twenty.",
+    "anchor": "CHAPTER IV MAYA ARITHMETIC The present chapter will be devoted"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Reads Initial Series inscriptions step by step, checking calculated dates against the monuments.",
+    "anchor": "CHAPTER V THE INSCRIPTIONS The present chapter will be devoted"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Opens the codices, explaining tonalamatl day signs, red and black numbers, with Dresden and Tro-Cortesianus examples.",
+    "anchor": "CHAPTER VI THE CODICES The present chapter will treat of"
+   }
+  ]
+ }
+}

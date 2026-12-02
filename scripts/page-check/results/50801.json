@@ -1,0 +1,197 @@
+{
+ "id": "50801",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice corrected; several part notes described the wrong chapters; two part titles were cut off or garbled.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "multi-author scholarly essays, not first-person narration",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter V, not the prehistoric archaeology chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "Red Indian relations with the French and English: tribal feuds, captives, trade dependence, and Pontiac's 1763 conspiracy.",
+   "new": "Haynes on the prehistoric archaeology of North America, and Winsor on changing views of man's origin and antiquity in America.",
+   "anchor": "CHAPTER VI. THE PREHISTORIC ARCHÆOLOGY OF NORTH AMERICA. _Henry W."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 6,
+   "part_field": "label",
+   "old": "Part II — The Early Descriptions Of America And Collective Accounts Of",
+   "new": "Part II — Early Descriptions and Collected Voyages",
+   "anchor": "PART II. THE EARLY DESCRIPTIONS OF AMERICA AND COLLECTIVE ACCOUNTS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the Incas, not North American archaeology",
+   "index": 10,
+   "part_field": "note",
+   "old": "Prehistoric archaeology: Trenton gravels, claims of early man, and whether an older race preceded the Indians.",
+   "new": "Markham on Inca civilization in Peru: origins, Tiahuanacu ruins, myths, empire, religion, government and crafts.",
+   "anchor": "CHAPTER IV. THE INCA CIVILIZATION IN PERU. _Clements R. Markham_"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on Indian relations with French and English, not cliff dwellings",
+   "index": 11,
+   "part_field": "note",
+   "old": "Cliff dwellings, Pueblo ruins and the mound-builder controversy, with methods for dating mounds.",
+   "new": "Ellis on how North American tribes dealt with French and English settlers: tribal feuds, captives, trade and war.",
+   "anchor": "CHAPTER V. THE RED INDIAN OF NORTH AMERICA IN CONTACT WITH THE FRENCH AND ENGLISH. BY GEORGE E. ELLIS, D."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter opens on prehistoric archaeology, not linguistic bibliographies",
+   "index": 12,
+   "part_field": "note",
+   "old": "Bibliographies of American linguistics, myths and religions, and archaeological societies and museums, followed by the index.",
+   "new": "Haynes on North American prehistoric archaeology, including the Trenton gravels, mounds and cliff dwellings, then views on early man in America.",
+   "anchor": "CHAPTER VI. THE PREHISTORIC ARCHÆOLOGY OF NORTH AMERICA. _Henry W."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled fragment of the opening text",
+   "index": 13,
+   "part_field": "label",
+   "old": "Conclusion — A Little Book By John Mcintosh, _discovery Of America And",
+   "new": "Notes and References",
+   "anchor": "conclusion. A little book by John McIntosh, _Discovery of America"
+  }
+ ],
+ "page": {
+  "hook": "A scholarly retracing of America before Columbus and the earliest accounts of the New World.",
+  "era": "pre-Columbian America",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "Dense, citation-heavy and expository, moving slowly through bibliographies, arguments and notes rather than scenes, with brisker stretches in the Aztec and Inca histories.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "archaeology",
+   "origins",
+   "bibliography",
+   "civilization"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Opens the Americana survey with ancient geography and the question of what the ancients knew of lands beyond the Atlantic.",
+    "anchor": "CHAPTER I. THE GEOGRAPHICAL KNOWLEDGE OF THE ANCIENTS CONSIDERED IN"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Surveys claims of pre-Columbian contact by Asian, Irish, Welsh and Norse peoples, centred on Norse voyages to Greenland and Vinland.",
+    "anchor": "CHAPTER II. PRE-COLUMBIAN EXPLORATIONS. _Justin Winsor_ 59 ILLUSTRATIONS: Norse Ship,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Mexico and Central America: legendary migrations, Toltec, Chichimec and Aztec peoples, Aztec rulers and conquests, and Cortés's arrival in 1519.",
+    "anchor": "CHAPTER III. MEXICO AND CENTRAL AMERICA. _Justin Winsor_ 133 ILLUSTRATIONS:"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Inca civilization of Peru: origins, Tiahuanacu ruins, myths, empire, religion, administration, crafts, and a survey of Spanish and native sources.",
+    "anchor": "CHAPTER IV. THE INCA CIVILIZATION IN PERU. _Clements R. Markham_"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Red Indian relations with the French and English: tribal feuds, captives, trade dependence, and Pontiac's 1763 conspiracy.",
+    "anchor": "CHAPTER VI. THE PREHISTORIC ARCHÆOLOGY OF NORTH AMERICA. _Henry W."
+   },
+   {
+    "i": 5,
+    "label": "Part I — Americana In Libraries And Bibliographies",
+    "recap": "",
+    "note": "Winsor surveys bibliographies and libraries of Americana, from early catalogues to nineteenth-century private collectors and dealers.",
+    "anchor": "PART I. AMERICANA IN LIBRARIES AND BIBLIOGRAPHIES. HARRISSE, in the"
+   },
+   {
+    "i": 6,
+    "label": "Part II — The Early Descriptions Of America And Collective Accounts Of",
+    "recap": "",
+    "note": "Early printed collections of voyages to America, from Columbus-era letters and Peter Martyr through De Bry and later compilations.",
+    "anchor": "PART II. THE EARLY DESCRIPTIONS OF AMERICA AND COLLECTIVE ACCOUNTS"
+   },
+   {
+    "i": 7,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Tillinghast on what the ancients knew of the earth's shape and lands beyond the Atlantic, setting Atlantis aside as myth.",
+    "anchor": "CHAPTER I. THE GEOGRAPHICAL KNOWLEDGE OF THE ANCIENTS CONSIDERED IN"
+   },
+   {
+    "i": 8,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Norse Greenland's decline, Zeni, Madoc and Basque claims, and doubts about early visitors to America.",
+    "anchor": "CHAPTER II. PRE-COLUMBIAN EXPLORATIONS. _Justin Winsor_ 59 ILLUSTRATIONS: Norse Ship,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Mexican and Central American peoples, including picture-writing, Landa's alphabet and codices.",
+    "anchor": "CHAPTER III. MEXICO AND CENTRAL AMERICA. _Justin Winsor_ 133 ILLUSTRATIONS:"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Prehistoric archaeology: Trenton gravels, claims of early man, and whether an older race preceded the Indians.",
+    "anchor": "CHAPTER IV. THE INCA CIVILIZATION IN PERU. _Clements R. Markham_"
+   },
+   {
+    "i": 11,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Cliff dwellings, Pueblo ruins and the mound-builder controversy, with methods for dating mounds.",
+    "anchor": "CHAPTER V. THE RED INDIAN OF NORTH AMERICA IN CONTACT WITH THE FRENCH AND ENGLISH. BY GEORGE E. ELLIS, D."
+   },
+   {
+    "i": 12,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Bibliographies of American linguistics, myths and religions, and archaeological societies and museums, followed by the index.",
+    "anchor": "CHAPTER VI. THE PREHISTORIC ARCHÆOLOGY OF NORTH AMERICA. _Henry W."
+   },
+   {
+    "i": 13,
+    "label": "Conclusion — A Little Book By John Mcintosh, _discovery Of America And",
+    "recap": "",
+    "note": "Footnotes and bibliographic notes on sources, ancient geography, Maya and Inca matters, antiquity of man, and the Smithsonian.",
+    "anchor": "conclusion. A little book by John McIntosh, _Discovery of America"
+   }
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "16659",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Shakuntala part 1 claimed the whole play, and the Raghu part was labelled as opening cantos but starts at canto nine; fixed both.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part only holds the prologue and first three acts; Act Four starts a new part",
+   "index": 1,
+   "part_field": "recap",
+   "old": "The complete seven-act play, from its stage prologue through the king's meeting with a hermit-girl, their secret marriage, a curse, and a lost ring.",
+   "new": "The play's stage prologue and first three acts: a king hunting near a hermitage meets a hermit-girl, and the two fall in love.",
+   "anchor": "_The stage-director_. Enough of this! (_Turning toward the dressing-room_.) Madam,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at the ninth canto, not the opening cantos",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Dynasty of Raghu: Opening Cantos",
+   "new": "The Dynasty of Raghu: The Hunt",
+   "anchor": "_Ninth canto. The hunt_.--This canto introduces us to King Dasharatha,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers the ninth canto, not the first cantos",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The first cantos of the epic on a line of kings, including King Dasharatha's forest hunt, after the two minor dramas.",
+   "new": "A summary of the ninth canto, introducing King Dasharatha, his three queens, and his springtime hunting trip in the forest.",
+   "anchor": "_Ninth canto. The hunt_.--This canto introduces us to King Dasharatha,"
+  }
+ ],
+ "page": {
+  "hook": "The luminous verse and drama of India's greatest poet, love and longing in full bloom.",
+  "era": "ancient India",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Essayistic and reflective in the introductions and critical commentary, with brisker dramatic stretches and ornate verse excerpts, ending in a dry publisher's catalogue.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "longing",
+   "nature",
+   "duty",
+   "memory"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction: Kalidasa's Life",
+    "recap": "Arthur W. Ryder's introduction surveys what little is known of the poet's life, his date, his seven surviving works and his style.",
+    "note": "",
+    "anchor": "Kalidasa probably lived in the fifth century of the Christian"
+   },
+   {
+    "i": 1,
+    "label": "Shakuntala",
+    "recap": "The complete seven-act play, from its stage prologue through the king's meeting with a hermit-girl, their secret marriage, a curse, and a lost ring.",
+    "note": "",
+    "anchor": "_The stage-director_. Enough of this! (_Turning toward the dressing-room_.) Madam,"
+   },
+   {
+    "i": 2,
+    "label": "Shakuntala: Act Four",
+    "recap": "The act set in the hermitage, where two friends worry over Shakuntala's grief and her husband's absence, and an angry sage's curse is laid on her.",
+    "note": "",
+    "anchor": "_Anusuya_. Priyamvada, dear Shakuntala has been properly married by the"
+   },
+   {
+    "i": 3,
+    "label": "How the Play Departs",
+    "recap": "A prose summary of the old epic source tale, with Ryder's notes on how Kalidasa changed the king's conduct and the heroine's character.",
+    "note": "",
+    "anchor": "It is plain that this story contains the material for"
+   },
+   {
+    "i": 4,
+    "label": "The Dynasty of Raghu: Opening Cantos",
+    "recap": "The first cantos of the epic on a line of kings, including King Dasharatha's forest hunt, after the two minor dramas.",
+    "note": "",
+    "anchor": "_Ninth canto. The hunt_.--This canto introduces us to King Dasharatha,"
+   },
+   {
+    "i": 5,
+    "label": "The Dynasty of Raghu: The Rama",
+    "recap": "The critic summarizes the central cantos retelling the story of Rama in compressed form, and weighs the poem's unity, style and lost ending.",
+    "note": "",
+    "anchor": "Cantos ten to fifteen form the kernel of the epic,"
+   },
+   {
+    "i": 6,
+    "label": "The Birth of the War-god",
+    "recap": "The argument and selected verses of the epic on Shiva's marriage, the birth of his son Kumara, and the war on the demon Taraka, with an assessment.",
+    "note": "",
+    "anchor": "_The Birth of the War-god_ is an epic poem in"
+   },
+   {
+    "i": 7,
+    "label": "The Cloud-Messenger",
+    "recap": "An introduction to this short lyric and its genre, then a stanza-by-stanza analysis of an exiled Yaksha's message sent to his wife.",
+    "note": "",
+    "anchor": "In _The Cloud-Messenger_ Kalidasa created a new _genre_ in Sanskrit"
+   },
+   {
+    "i": 8,
+    "label": "The Seasons",
+    "recap": "A brief note and selected verses from a short poem describing the six seasons through the feelings of young lovers.",
+    "note": "",
+    "anchor": "_The Seasons_ is an unpretentious poem, describing in six short"
+   },
+   {
+    "i": 9,
+    "label": "Everyman's Library Catalogue",
+    "recap": "The publisher's foreword and a long list of the series' titles by author, including a translation of Shakuntala.",
+    "note": "",
+    "anchor": "Kingsley's (Chas.) Westward Ho! 20 \" Heroes, 113 \" Hypatia,"
+   }
+  ]
+ }
+}

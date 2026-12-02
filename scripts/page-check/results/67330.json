@@ -1,0 +1,424 @@
+{
+ "id": "67330",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Mislabeled parts that hold the contents list or notes, two notes that did not match their chapters, a cut-off label, and missing notes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Book V",
+   "index": 0,
+   "part_field": "label",
+   "old": "Book V — The Thirteenth Century",
+   "new": "Contents",
+   "anchor": "BOOK V. THE THIRTEENTH CENTURY Foreword 305 51. Michael Scot"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The list of chapters in this volume, from the twelfth-century scholars to Albertus Magnus.",
+   "anchor": "BOOK V. THE THIRTEENTH CENTURY Foreword 305 51. Michael Scot"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is notes on Bernard Silvester, not a Chapter 30",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter 30",
+   "new": "Notes on Bernard Silvester",
+   "anchor": "Chapter 30. [308] See the preceding note. [309] Sloane 3554,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on Thomas Aquinas, not Albert",
+   "index": 28,
+   "part_field": "note",
+   "old": "Albert's mix of experiment and credulity, his shifting views on magic and astrology, and Aquinas on magic and the stars.",
+   "new": "Thomas Aquinas: his early life, ties to Albert, place as a scientist, and theological view of magic and the stars.",
+   "anchor": "CHAPTER LX THOMAS AQUINAS Bibliographical note--Precociousness of Aquinas--Early life according"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers his Art, alchemy, astrology, medicine, not travels or martyrdom",
+   "index": 37,
+   "part_field": "note",
+   "old": "Raymond Lull's life, conversion, missionary and educational aims, travels, and martyrdom.",
+   "new": "Raymond Lull's life and works, his Art, and his views on alchemy, astrology, medicine, and necromancy.",
+   "anchor": "CHAPTER LXIX RAYMOND LULL Life and works--Orthodoxy questioned--His natural science"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "label is a cut-off line of text",
+   "index": 39,
+   "part_field": "label",
+   "old": "Preface — Peter States That Its Method And Arrangement Will Be Similar",
+   "new": "Peter of Abano, continued",
+   "anchor": "preface Peter states that its method and arrangement will be"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes a sidenote rather than the content",
+   "index": 39,
+   "part_field": "note",
+   "old": "Sidenote on Peter's Lucidator, whose preface says its method will mirror the Conciliator's.",
+   "new": "Peter of Abano's astronomical works, the dating of his writings, and his later reputation.",
+   "anchor": "preface Peter states that its method and arrangement will be"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is notes on Cecco d'Ascoli, not a Chapter 12",
+   "index": 41,
+   "part_field": "label",
+   "old": "Chapter 12",
+   "new": "Notes on Cecco d'Ascoli",
+   "anchor": "chapter 12. [2951] For an account of this literature see"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 41,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on sources and editions bearing on Cecco d'Ascoli.",
+   "anchor": "chapter 12. [2951] For an account of this literature see"
+  }
+ ],
+ "page": {
+  "hook": "The tangled medieval history where magic, astrology, and early science grew side by side.",
+  "era": "medieval Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "A dense, learned survey that moves steadily from scholar to scholar through long quotations, manuscript notes, and footnotes, closing with a reflective essay on magic and science.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "magic",
+   "astrology",
+   "science",
+   "credulity",
+   "learning"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book V — The Thirteenth Century",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK V. THE THIRTEENTH CENTURY Foreword 305 51. Michael Scot"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Abelard and Hugh of St. Victor on stars, demons, the classification of sciences, and magic.",
+    "anchor": "CHAPTER XXXV THE EARLY SCHOLASTICS: PETER ABELARD AND HUGH OF"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Adelard of Bath's travels, his Natural Questions, and his views on nature, reason, and the stars.",
+    "anchor": "CHAPTER XXXVI ADELARD OF BATH Place in medieval learning--Some dates"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "William of Conches' natural philosophy, astrology, and his theological retraction and defense.",
+    "anchor": "CHAPTER XXXVII WILLIAM OF CONCHES His relation to his time--Early"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Twelfth-century translators of Arabic astrology in Spain, chiefly John of Seville and Gerard of Cremona.",
+    "anchor": "CHAPTER XXXVIII SOME TWELFTH CENTURY TRANSLATORS, CHIEFLY OF ASTROLOGY FROM"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Bernard Silvester's identity, works, and astrological views, including the poem Mathematicus; geomancy begins.",
+    "anchor": "CHAPTER XXXIX BERNARD SILVESTER: ASTROLOGY AND GEOMANCY Problem of his"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 30",
+    "recap": "",
+    "note": "Bernard Silvester's Experimentarius: its prologue, geomantic judges, and related divination manuscripts.",
+    "anchor": "Chapter 30. [308] See the preceding note. [309] Sloane 3554,"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Hildegard of Bingen: visions, natural science, and views on magic, herbs, gems, stars, and animals.",
+    "anchor": "CHAPTER XL SAINT HILDEGARD OF BINGEN: 1098-1179 Was Hildegard influenced"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "John of Salisbury's Polycraticus on magic, dreams, astrology, and the specularii, with his critique of each.",
+    "anchor": "CHAPTER XLI JOHN OF SALISBURY His picture of the learned"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Daniel of Morley's treatise and Roger of Hereford's astrological works in England.",
+    "anchor": "CHAPTER XLII DANIEL OF MORLEY AND ROGER OF HEREFORD: OR"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Alexander Neckam's De naturis rerum: natural science with moral lessons, animals, occult virtues, and astrology.",
+    "anchor": "CHAPTER XLIII ALEXANDER NECKAM ON THE NATURES OF THINGS Birth"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Maimonides on magic, empirical remedies, poisons, astrology, and divination.",
+    "anchor": "CHAPTER XLIV MOSES MAIMONIDES (MUSA IBN MAIMUN) 1135-1204 His life--His"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Hermetic alchemy: Morienus's book and Robert of Chester's preface open the medieval Hermetic literature.",
+    "anchor": "CHAPTER XLV HERMETIC BOOKS IN THE MIDDLE AGES Prince Khalid"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "The Kiranides: a medieval natural-virtues compendium, its prefaces, incantations, and related herb treatises.",
+    "anchor": "CHAPTER XLVI KIRANIDES Question of the origin of the work--Its"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Medieval legends of India's marvels, the letter of Prester John, and the papal envoy Philip.",
+    "anchor": "CHAPTER XLVII PRESTER JOHN AND THE MARVELS OF INDIA Medieval"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Spurious alchemical, astrological, and occult works ascribed to Aristotle, including the Secret of Secrets.",
+    "anchor": "CHAPTER XLVIII THE PSEUDO-ARISTOTLE Alexander and Aristotle--Spurious writings ascribed to"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "Magic books ascribed to Solomon, the Ars notoria, the Liber sacratus, and spirit-summoning rites.",
+    "anchor": "CHAPTER XLIX SOLOMON AND THE ARS NOTORIA Solomon as a"
+   },
+   {
+    "i": 17,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Ancient and medieval dream-books: Artemidorus, Achmet, Daniel-attributed lists, and later treatises.",
+    "anchor": "CHAPTER L ANCIENT AND MEDIEVAL DREAM-BOOKS _Oneirocritica_ of Artemidorus--Astrampsychos and"
+   },
+   {
+    "i": 18,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Introduces the thirteenth century: its writers, the rise of the friars, and growing interest in experiment.",
+    "anchor": "FOREWORD In our preceding book on the twelfth century we"
+   },
+   {
+    "i": 19,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "Michael Scot's career at Frederick II's court, his astrological and magical teaching, and his reputation.",
+    "anchor": "CHAPTER LI MICHAEL SCOT Bibliographical note--Michael Scot and Frederick II--Some"
+   },
+   {
+    "i": 20,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "William of Auvergne on magic, demons, natural magic, divination, and astrology.",
+    "anchor": "CHAPTER LII WILLIAM OF AUVERGNE The man and his writings--His"
+   },
+   {
+    "i": 21,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "Thomas of Cantimpré's De natura rerum: date, sources, credulous tone, a chapter on lions, gems and metals.",
+    "anchor": "CHAPTER LIII THOMAS OF CANTIMPRÉ _De natura rerum_; date, authorship,"
+   },
+   {
+    "i": 22,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "Bartholomew of England's De proprietatibus rerum: scope, authorities, domestic and geographical content, natural history.",
+    "anchor": "CHAPTER LIV BARTHOLOMEW OF ENGLAND Bartholomew on the character of"
+   },
+   {
+    "i": 23,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "Grosseteste's scholarship: optics and lenses, comet theory, and astrological views.",
+    "anchor": "CHAPTER LV ROBERT GROSSETESTE Chief sources for Robert Grosseteste--Reasons for"
+   },
+   {
+    "i": 24,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "Vincent of Beauvais's Speculum naturale: dating, compiling method, sources, and credulous and theological content.",
+    "anchor": "CHAPTER LVI VINCENT OF BEAUVAIS The _Speculum Maius_--Events of his"
+   },
+   {
+    "i": 25,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Gilbert of England's medical compendium and William of England's astrological treatise on judging illness.",
+    "anchor": "CHAPTER LVII EARLY THIRTEENTH CENTURY MEDICINE: GILBERT OF ENGLAND AND"
+   },
+   {
+    "i": 26,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Petrus Hispanus: his life, the Thesaurus pauperum, his Isaac commentaries, and John of St. Amand's rules.",
+    "anchor": "CHAPTER LVIII PETRUS HISPANUS Nationality: at Paris--Medical works and later"
+   },
+   {
+    "i": 27,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Albertus Magnus's life and early career, and his place in thirteenth-century natural science.",
+    "anchor": "CHAPTER LIX ALBERTUS MAGNUS _Bibliography_ His own writings--His life--His relations"
+   },
+   {
+    "i": 28,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Albert's mix of experiment and credulity, his shifting views on magic and astrology, and Aquinas on magic and the stars.",
+    "anchor": "CHAPTER LX THOMAS AQUINAS Bibliographical note--Precociousness of Aquinas--Early life according"
+   },
+   {
+    "i": 29,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "Roger Bacon's uncertain biography, the 1266 papal mandate, and the works sent to Clement IV.",
+    "anchor": "CHAPTER LXI ROGER BACON Bibliographical note--Our method of considering him."
+   },
+   {
+    "i": 30,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "Whether Albert or Bacon wrote the Speculum astronomiae, its astrological doctrine, and the 1277 Paris condemnations.",
+    "anchor": "CHAPTER LXII THE SPECULUM ASTRONOMIAE Who was its author?--Points in"
+   },
+   {
+    "i": 31,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Three popular magical and experimental treatises ascribed to Albert, including the Secrets of Women.",
+    "anchor": "CHAPTER LXIII THREE TREATISES ASCRIBED TO ALBERTUS MAGNUS BUT USUALLY"
+   },
+   {
+    "i": 32,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Medical books of experiments attributed to Galen and Rasis, with their confused manuscript history.",
+    "anchor": "CHAPTER LXIV EXPERIMENTS AND SECRETS OF GALEN, RASIS, AND OTHERS:"
+   },
+   {
+    "i": 33,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Galen and Rasis experiment books, then chemical and magical collections such as the Liber Vaccae.",
+    "anchor": "CHAPTER LXV EXPERIMENTS AND SECRETS OF GALEN, RASIS, AND OTHERS"
+   },
+   {
+    "i": 34,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "The Picatrix: uncertain date and authorship, and its contents on magic, astrological images, and rituals.",
+    "anchor": "CHAPTER LXVI PICATRIX Problem of date and authorship--Law of Alfonso"
+   },
+   {
+    "i": 35,
+    "label": "Chapter LXVII",
+    "recap": "",
+    "note": "Guido Bonatti's astrology and his defense of it against clerics, and Bartholomew of Parma's geomancy.",
+    "anchor": "CHAPTER LXVII GUIDO BONATTI AND BARTHOLOMEW OF PARMA: AN ASTROLOGER"
+   },
+   {
+    "i": 36,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "Arnald of Villanova's life, clashes with Paris theologians and the papacy, and views on medicine and magic.",
+    "anchor": "CHAPTER LXVIII ARNALD OF VILLANOVA Recent research into his life--His"
+   },
+   {
+    "i": 37,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Raymond Lull's life, conversion, missionary and educational aims, travels, and martyrdom.",
+    "anchor": "CHAPTER LXIX RAYMOND LULL Life and works--Orthodoxy questioned--His natural science"
+   },
+   {
+    "i": 38,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "Peter of Abano's life, works, astrology, and reputation for magic, with appendices.",
+    "anchor": "CHAPTER LXX PETER OF ABANO Plan of this chapter--Birth and"
+   },
+   {
+    "i": 39,
+    "label": "Preface — Peter States That Its Method And Arrangement Will Be Similar",
+    "recap": "",
+    "note": "Sidenote on Peter's Lucidator, whose preface says its method will mirror the Conciliator's.",
+    "anchor": "preface Peter states that its method and arrangement will be"
+   },
+   {
+    "i": 40,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "Cecco d'Ascoli's astrology, the Inquisition's sentence, his writings on magic, and the causes of his death.",
+    "anchor": "CHAPTER LXXI CECCO D’ASCOLI Reasons for his celebrity--An astrologer burned"
+   },
+   {
+    "i": 41,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "",
+    "anchor": "chapter 12. [2951] For an account of this literature see"
+   },
+   {
+    "i": 42,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Closing survey of medieval science: continuity with antiquity, religion's role, occult virtue, astrology, and defining magic.",
+    "anchor": "CONCLUSION The end of our period--Science not stagnant during it--Nor"
+   }
+  ]
+ }
+}

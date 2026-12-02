@@ -1,0 +1,81 @@
+{
+ "id": "57260",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong (not verse), and the first part was mislabeled as a Part II contents listing when it is the opening preface.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mostly prose essays and dialogues, with only a short verse fable",
+   "old": "verse",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the first part's preface, not Part II",
+   "index": 0,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Preface",
+   "anchor": "PART II. Preface, 261 The First Dialogue, 279 The Second"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the opening preface, not a contents listing",
+   "index": 0,
+   "part_field": "note",
+   "old": "Contents listing for Part II: a preface followed by six dialogues.",
+   "new": "The author likens laws and government to the anatomy of living bodies and explains the purpose of his verse fable.",
+   "anchor": "PART II. Preface, 261 The First Dialogue, 279 The Second"
+  }
+ ],
+ "page": {
+  "hook": "A buzzing hive becomes a sly parable that private vices breed public good.",
+  "era": "18th-century England",
+  "voice": "verse",
+  "moods": [
+   "philosophical",
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Unhurried and talky, moving from verse fable into dense essay, legal quotation and long philosophical dialogues, with ornate prose and flashes of satire.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "vice",
+   "pride",
+   "commerce",
+   "hypocrisy",
+   "society"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II",
+    "recap": "",
+    "note": "Contents listing for Part II: a preface followed by six dialogues.",
+    "anchor": "PART II. Preface, 261 The First Dialogue, 279 The Second"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The author explains that man is a compound of passions and says he will examine how virtue and vice are learned.",
+    "anchor": "INTRODUCTION. One of the greatest reasons why so few people"
+   },
+   {
+    "i": 2,
+    "label": "Preface",
+    "recap": "",
+    "note": "Mandeville defends the dialogue form of the second part, explains his character names, and rebuts a false report that he burned his book.",
+    "anchor": "PREFACE. Considering the manifold clamours, that have been raised from"
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "14868",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook gave away the mice's help, 'romantic' did not fit the moods, and the last part's title and recap did not match its text.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "reveals that the mice help finish the coat",
+   "old": "A poor Gloucester tailor, his cat, and some grateful mice race to finish the mayor's wedding coat.",
+   "new": "A poor old Gloucester tailor must finish the mayor's Christmas wedding coat, but he is out of money and one skein of silk."
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "the book has no romance; the wedding is only a backdrop",
+   "old": [
+    "cozy",
+    "whimsical",
+    "romantic"
+   ],
+   "new": [
+    "cozy",
+    "whimsical"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part starts after Christmas morning, with the tailor's later life",
+   "index": 6,
+   "part_field": "label",
+   "old": "Morning at the Shop",
+   "new": "Ever After",
+   "anchor": "And from then began the luck of the Tailor of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Christmas morning, which has already happened when this part begins",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Christmas morning arrives and the tailor returns to his workshop, with the mayor's wedding coat still on his mind.",
+   "new": "In the years after that Christmas, the tailor's fine waistcoats and tiny button-holes become the talk of Gloucester.",
+   "anchor": "And from then began the luck of the Tailor of"
+  }
+ ],
+ "page": {
+  "hook": "A poor Gloucester tailor, his cat, and some grateful mice race to finish the mayor's wedding coat.",
+  "era": "old Gloucester, England",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "whimsical",
+   "romantic"
+  ],
+  "pacing": "Plain, cosy prose builds a steady run of small domestic worries, then moves into a playful, rhythmic night before settling into a warm close.",
+  "pace": 3,
+  "cast": [
+   "The Tailor of Gloucester, a poor, ailing old tailor in spectacles who sews in a Westgate Street shop",
+   "Simpkin, the tailor's cat, who hunts mice and is sent out on an errand",
+   "The little brown mice, who live in the tailor's shop and keep out of sight",
+   "The Mayor of Gloucester, a wealthy man whose coat is being made for his Christmas wedding"
+  ],
+  "themes": [
+   "kindness",
+   "poverty",
+   "gratitude",
+   "Christmas",
+   "industry"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Tailor in Gloucester",
+    "recap": "A poor old tailor sews fine silks in his shop window for wealthy neighbours while he himself lives in want.",
+    "note": "",
+    "anchor": "In the time of swords and periwigs and full-skirted coats"
+   },
+   {
+    "i": 1,
+    "label": "One Skein Missing",
+    "recap": "The coat is cut and nearly ready, but the tailor has no money left to buy the one thing still lacking.",
+    "note": "",
+    "anchor": "There were twelve pieces for the coat and four pieces"
+   },
+   {
+    "i": 2,
+    "label": "Simpkin Sent Shopping",
+    "recap": "The tailor gives his cat the last of his money and sends him out with a stern warning not to lose it.",
+    "note": "",
+    "anchor": "The tailor replied--\"Simpkin, we shall make our fortune, but I"
+   },
+   {
+    "i": 3,
+    "label": "Mice on the Dresser",
+    "recap": "Strange tapping draws the tailor to some mice hidden among his teacups, who seem to listen to his worries.",
+    "note": "",
+    "anchor": "\"This is very peculiar,\" said the Tailor of Gloucester; and"
+   },
+   {
+    "i": 4,
+    "label": "Simpkin Returns",
+    "recap": "The cat comes home cold and sulky, the errand unfinished, and the tailor grows desperate with Christmas morning approaching.",
+    "note": "",
+    "anchor": "Simpkin opened the door and bounced in, with an angry"
+   },
+   {
+    "i": 5,
+    "label": "Christmas Eve Night",
+    "recap": "The tailor lies ill while the snowy town sleeps, and the night is full of strange sounds.",
+    "note": "",
+    "anchor": "The tailor lay ill for three days and nights; and"
+   },
+   {
+    "i": 6,
+    "label": "Morning at the Shop",
+    "recap": "Christmas morning arrives and the tailor returns to his workshop, with the mayor's wedding coat still on his mind.",
+    "note": "",
+    "anchor": "And from then began the luck of the Tailor of"
+   }
+  ]
+ }
+}

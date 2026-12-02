@@ -1,0 +1,138 @@
+{
+ "id": "28093",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One cast line and one recap gave away who dies or who is guilty; one recap wrongly called the wedding invitations false.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "hints the culprit is someone in her household",
+   "index": 4,
+   "old": "Jeanne Darcieux, a young heiress targeted by someone close to her household",
+   "new": "Jeanne Darcieux, a young woman whose life seems threatened by mysterious accidents"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'his widow' gives away Dugrival's death",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A stout racing-goer carrying his savings is pickpocketed at the track, and his widow is left hungry for revenge.",
+   "new": "Nicolas Dugrival leaves the races anxious about the money in his pocket, while his wife scolds his nerves about carrying it.",
+   "anchor": "When the race was over, a crowd of people, streaming"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "invitations are not false; the marriage is real",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Lupin sends out false wedding invitations, and the proud Duc de Sarzeau-Vendome erupts at the insult to his daughter.",
+   "new": "Lupin announces his marriage to Angelique de Sarzeau-Vendome, and her proud father the Duc erupts at the insult to his family.",
+   "anchor": "\"Monsieur Arsene Lupin has the honour to inform you of"
+  }
+ ],
+ "page": {
+  "hook": "The gentleman-thief himself dictates the untold stories behind his daring capers, coded messages and narrow escapes across belle epoque France.",
+  "era": "1900s France",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "adventurous",
+   "whimsical"
+  ],
+  "pacing": "The book moves briskly through a string of self-contained tricks, reversals and mysteries, with short scenes, ironic prose and fast dialogue that keep the pages turning.",
+  "pace": 4,
+  "cast": [
+   "Arsène Lupin, gentleman thief and master of disguise who mocks the police",
+   "The narrator, an unnamed writer and friend who recounts Lupin's adventures",
+   "Ganimard, a shrewd chief-inspector forever pursuing Lupin",
+   "Baron Repstein, a company-promoter and racehorse owner whose wife has vanished",
+   "Jeanne Darcieux, a young heiress targeted by someone close to her household",
+   "Duc de Sarzeau-Vendome, a proud, bitter old nobleman and father of Angelique"
+  ],
+  "themes": [
+   "cunning",
+   "disguise",
+   "pursuit",
+   "revenge",
+   "deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Puzzling Signal",
+    "recap": "Lupin dictates a string of numbers to his friend, a coded message whose meaning he refuses to explain.",
+    "note": "",
+    "anchor": "\"Lupin,\" I said, \"tell me something about yourself.\" \"Why, what"
+   },
+   {
+    "i": 1,
+    "label": "A Mother's Plight",
+    "recap": "A woman is seized and her young son taken from her, and she must find a way to free herself and recover him.",
+    "note": "",
+    "anchor": "Yvonne d'Origny kissed her son and told him to be"
+   },
+   {
+    "i": 2,
+    "label": "A Day at the Races",
+    "recap": "A stout racing-goer carrying his savings is pickpocketed at the track, and his widow is left hungry for revenge.",
+    "note": "",
+    "anchor": "When the race was over, a crowd of people, streaming"
+   },
+   {
+    "i": 3,
+    "label": "A Strange Trail",
+    "recap": "Ganimard follows a man marking pavements with orange peel and chalk, and the trail leads somewhere ominous.",
+    "note": "",
+    "anchor": "On leaving his house one morning, at his usual early"
+   },
+   {
+    "i": 4,
+    "label": "Sunday Morning Alarm",
+    "recap": "A speeding car carrying a bloodied woman tears through a village square and onto the forest road.",
+    "note": "",
+    "anchor": "It was on a Sunday morning. The peasants of Saint-Nicolas"
+   },
+   {
+    "i": 5,
+    "label": "A Hill-Road Accident",
+    "recap": "A limousine overturns on a hill road near Saint-Nicolas, leaving a crushed woman and a missing man in a goat-skin coat.",
+    "note": "",
+    "anchor": "The car, a limousine, had turned turtle and lay smashed,"
+   },
+   {
+    "i": 6,
+    "label": "Wedding Invitations",
+    "recap": "Lupin sends out false wedding invitations, and the proud Duc de Sarzeau-Vendome erupts at the insult to his daughter.",
+    "note": "",
+    "anchor": "\"Monsieur Arsene Lupin has the honour to inform you of"
+   },
+   {
+    "i": 7,
+    "label": "A Farm Robbery",
+    "recap": "A tramp robs the Goussot farm and vanishes inside the walled estate, leaving the grasping family baffled.",
+    "note": "",
+    "anchor": "One day, at about four o'clock, as evening was drawing"
+   },
+   {
+    "i": 8,
+    "label": "Tapestries and Talk",
+    "recap": "Lupin and Ganimard discuss the old chief-inspector, and the narrator begins the story of the stolen Edith Swan-Neck tapestries.",
+    "note": "",
+    "anchor": "\"Arsene Lupin, what's your real opinion of Inspector Ganimard?\" \"A"
+   },
+   {
+    "i": 9,
+    "label": "Ganimard's Reasoning",
+    "recap": "Ganimard lays out his reasoning to the chief, dismissing the obvious suspects and pointing toward a hidden inside man.",
+    "note": "",
+    "anchor": "\"No, chief,\" retorted the chief-inspector, \"it is essential that you"
+   }
+  ]
+ }
+}

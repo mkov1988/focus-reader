@@ -1,0 +1,140 @@
+{
+ "id": "25771",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 1 recap gave away its outcome; part 3 title and recap did not match where the part begins.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the discovery of the note ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Lavrétzky's past is traced back: in his wife's boudoir he finds a note that shatters his trust and sends him out of the house.",
+   "new": "Lavrétzky's married past is traced back: in his wife's boudoir he finds a folded note in French that was never meant for him.",
+   "anchor": "One day, on entering Varvára Pávlovna's boudoir in her absence,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens at Lavrétzky's own tea, with Lemm leaving",
+   "index": 3,
+   "part_field": "label",
+   "old": "Tea at the Kalítins'",
+   "new": "Back to Town",
+   "anchor": "On the following morning, at tea, Lemm requested Lavrétzky to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Lemm asking to return to town",
+   "index": 3,
+   "part_field": "recap",
+   "old": "At a crowded tea party, Lavrétzky has something he wants to tell Liza, but the suitor's presence and her mother's watchfulness get in the way.",
+   "new": "Old Lemm asks to return to town, and a preoccupied Lavrétzky goes with him, carrying something he wants to tell Liza.",
+   "anchor": "On the following morning, at tea, Lemm requested Lavrétzky to"
+  }
+ ],
+ "page": {
+  "hook": "In a quiet Russian provincial town, an aging household stirs with gossip, longing, and the ache of old passions returning.",
+  "era": "1840s provincial Russia",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "romantic",
+   "pastoral"
+  ],
+  "pacing": "Leisurely and talky at the start, rich in social detail and reflection, it gathers emotional force as Lavrétzky's history and his feelings for Liza come to the fore.",
+  "pace": 2,
+  "cast": [
+   "Feódor Lavrétzky, a reserved, disillusioned landowner just returned to his district",
+   "Liza (Lizavéta Mikhaílovna), Márya's nineteen-year-old daughter, serious, pious and thoughtful",
+   "Márya Dmítrievna Kalítin, a vain, fussy widow who runs the household",
+   "Márfa Timoféevna, her blunt, sharp-tongued aunt, fond of Lavrétzky",
+   "Pánshin, a polished Petersburg official courting Liza",
+   "Varvára Pávlovna, Lavrétzky's glamorous, fashionable wife, living apart from him"
+  ],
+  "themes": [
+   "love",
+   "duty",
+   "fate",
+   "regret",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Spring Evening Visit",
+    "recap": "In a provincial town, an elderly hostess and her sharp-tongued aunt trade gossip at a window and wait on news of a long-absent nephew.",
+    "note": "",
+    "anchor": "The brilliant, spring day was inclining toward the evening, tiny"
+   },
+   {
+    "i": 1,
+    "label": "A Folded Scrap",
+    "recap": "Lavrétzky's past is traced back: in his wife's boudoir he finds a note that shatters his trust and sends him out of the house.",
+    "note": "",
+    "anchor": "One day, on entering Varvára Pávlovna's boudoir in her absence,"
+   },
+   {
+    "i": 2,
+    "label": "A Day by the Pond",
+    "recap": "On a fishing outing, Lavrétzky and the serious young Liza fall into quiet talk while a Petersburg suitor's attentions to her hang in the air.",
+    "note": "",
+    "anchor": "Two days later, Márya Dmítrievna arrived with all her young"
+   },
+   {
+    "i": 3,
+    "label": "Tea at the Kalítins'",
+    "recap": "At a crowded tea party, Lavrétzky has something he wants to tell Liza, but the suitor's presence and her mother's watchfulness get in the way.",
+    "note": "",
+    "anchor": "On the following morning, at tea, Lemm requested Lavrétzky to"
+   },
+   {
+    "i": 4,
+    "label": "The Garden Gate",
+    "recap": "Restless at night, Lavrétzky wanders through the dark garden to the Kalítins' house and waits near Liza's window.",
+    "note": "",
+    "anchor": "The clock struck ten. Márfa Timoféevna went off to her"
+   },
+   {
+    "i": 5,
+    "label": "Night Under the Trees",
+    "recap": "Lavrétzky meets Liza outdoors at night and speaks plainly of his feelings, leaving her shaken.",
+    "note": "",
+    "anchor": "\"Liza!\"--burst from his lips, in barely audible tones. She started,"
+   },
+   {
+    "i": 6,
+    "label": "A Visitor Waiting",
+    "recap": "Lavrétzky returns home to an unexpected visitor waiting in his drawing-room, and must face what her arrival demands of him.",
+    "note": "",
+    "anchor": "The first thing which struck him on entering the anteroom"
+   },
+   {
+    "i": 7,
+    "label": "An Admired Newcomer",
+    "recap": "A fashionable guest wins over Márya Dmítrievna and the company with her manners and music, while Liza struggles to face her.",
+    "note": "",
+    "anchor": "Márya Dmítrievna was greatly perturbed when the arrival of Varvára"
+   },
+   {
+    "i": 8,
+    "label": "Terms and Pressure",
+    "recap": "Márya Dmítrievna urges Lavrétzky toward a family duty, and he must weigh what conditions, if any, he can accept.",
+    "note": "",
+    "anchor": "Márya Dmítrievna was sitting alone, in her boudoir, in a"
+   },
+   {
+    "i": 9,
+    "label": "Liza's Decision",
+    "recap": "Alone in her small room, Liza tells her aunt of a resolution that alarms the older woman and that Liza will not give up.",
+    "note": "",
+    "anchor": "Liza had a separate little room, on the second story"
+   }
+  ]
+ }
+}

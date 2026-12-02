@@ -1,0 +1,469 @@
+{
+ "id": "46063",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty. Parts 1–3 were table-of-contents pages mislabeled as chapters. Parts 1–3 and 20–30 had no notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Ancient Greek, Roman and Norse myth"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter II; title has a stray page number",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter II — The Gods Of Heaven 18",
+   "new": "Contents",
+   "anchor": "CHAPTER II. THE GODS OF HEAVEN 18 Olympus. The Great"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The table of contents, listing each chapter and its topics.",
+   "anchor": "CHAPTER II. THE GODS OF HEAVEN 18 Olympus. The Great"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents; title is cut off",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter XIV — Myths Of The Older Heroes: The House Of DanaüS, And",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER XIV. MYTHS OF THE OLDER HEROES: THE HOUSE OF"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "More of the table of contents, covering the chapters on the heroes.",
+   "anchor": "CHAPTER XIV. MYTHS OF THE OLDER HEROES: THE HOUSE OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents; title has a stray page number",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter XXVII — Myths Of The Norse Gods 373",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER XXVII. MYTHS OF THE NORSE GODS 373 The Creation."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "The end of the table of contents, covering the Norse chapters and the closing essays.",
+   "anchor": "CHAPTER XXVII. MYTHS OF THE NORSE GODS 373 The Creation."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "The family of Ætolus: Meleager, Atalanta, and the Calydonian Hunt.",
+   "anchor": "CHAPTER XVI THE FAMILY OF ÆTOLUS AND ITS CONNECTIONS =168."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of Minos of Crete and the tales that gather around it.",
+   "anchor": "CHAPTER XVII THE HOUSE OF MINOS =172. Minos of Crete="
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of Cecrops and Erichthonius: early Athens, Philomela, and Theseus.",
+   "anchor": "CHAPTER XVIII THE HOUSE OF CECROPS AND ERICHTHONIUS [Illustration: FIG."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of Labdacus: the misfortunes of Thebes and the story of Oedipus.",
+   "anchor": "CHAPTER XIX THE HOUSE OF LABDACUS [Illustration: FIG. 146. [OE]DIPUS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 24,
+   "part_field": "note",
+   "old": "",
+   "new": "The younger heroes and the war of the Seven against Thebes.",
+   "anchor": "CHAPTER XX MYTHS OF THE YOUNGER HEROES: THE SEVEN AGAINST THEBES =186. Their Exploits.= The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 25,
+   "part_field": "note",
+   "old": "",
+   "new": "The families of Peleus, Atreus, and Tyndareus, whose fortunes led to the Trojan War.",
+   "anchor": "CHAPTER XXI HOUSES CONCERNED IN THE TROJAN WAR =190. Three"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 26,
+   "part_field": "note",
+   "old": "",
+   "new": "The causes of the Trojan War and the events of the Iliad.",
+   "anchor": "CHAPTER XXII THE TROJAN WAR ... At length I saw"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "The last years of the siege after Hector and the fall of the city.",
+   "anchor": "CHAPTER XXIII THE FALL OF TROY [Illustration: FIG. 162. ACHILLES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "Ulysses' long voyage home from Troy, following the Odyssey.",
+   "anchor": "CHAPTER XXIV THE WANDERINGS OF ULYSSES [Illustration: FIG. 170. ULYSSES]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Æneas's flight from Troy and his wanderings, following Virgil's Aeneid.",
+   "anchor": "CHAPTER XXV ADVENTURES OF ÆNEAS Roman Virgil, thou that singest"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "Æneas in Italy and the war between the Trojans and the Latins.",
+   "anchor": "CHAPTER XXVI THE WAR BETWEEN TROJANS AND LATINS =258. The"
+  }
+ ],
+ "page": {
+  "hook": "The great Greek, Roman, and Norse myths retold and illuminated for lovers of art and verse.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Brisk, episodic retellings of myth in plain prose with inset verse, framed by dense introductory essays and followed by dry reference notes, tables and indexes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "myth",
+   "gods",
+   "heroes",
+   "poetry",
+   "art"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains how this edition revises Bulfinch's Age of Fable, its scope, and the sources consulted.",
+    "anchor": "PREFACE In this new edition of \"The Classic Myths in"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — The Gods Of Heaven 18",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. THE GODS OF HEAVEN 18 Olympus. The Great"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XIV — Myths Of The Older Heroes: The House Of DanaüS, And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV. MYTHS OF THE OLDER HEROES: THE HOUSE OF"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XXVII — Myths Of The Norse Gods 373",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII. MYTHS OF THE NORSE GODS 373 The Creation."
+   },
+   {
+    "i": 4,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues myth should be studied for its place in English poetry and art; gives teachers practical advice.",
+    "anchor": "INTRODUCTION THE STUDY OF MYTHOLOGY IN CONNECTION WITH ENGLISH POETRY"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Greek creation myths, the Titans, Prometheus and Pandora, the ages of man, and Deucalion's flood.",
+    "anchor": "CHAPTER I GREEK MYTHS OF THE CREATION =1. Purpose of the Study.= Interwoven with the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Olympus and the major Olympian gods, with their attributes and illustrative poems.",
+    "anchor": "CHAPTER II THE GODS OF HEAVEN[16] [Illustration: FIG. 6. TWO"
+   },
+   {
+    "i": 7,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The shape of the earth-world, Ceres, Gaea, Bacchus, and lesser earth deities such as Pan.",
+    "anchor": "CHAPTER III THE GODS OF EARTH[41] [Illustration: FIG. 29. DEMETER"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Underworld, its rivers and realms, Pluto and Proserpina, and the judges and spirits of the dead.",
+    "anchor": "CHAPTER IV THE GODS OF THE UNDERWORLD[44] =44. The Underworld="
+   },
+   {
+    "i": 9,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Older and younger dynasties of the sea, Neptune and Amphitrite, and lesser sea powers and monsters.",
+    "anchor": "CHAPTER V THE GODS OF THE WATERS[57] [Illustration: FIG. 40."
+   },
+   {
+    "i": 10,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Gods shared by Greece and Italy, and native Roman divinities such as Saturn, Janus, and household spirits.",
+    "anchor": "CHAPTER VI THE ROMAN DIVINITIES =53. Gods Common to Greece"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Myths of Jupiter, Juno, Minerva, Mars, Vulcan, and Apollo, including Io, Semele, Arachne, and Baucis.",
+    "anchor": "CHAPTER VII MYTHS OF THE GREAT DIVINITIES OF HEAVEN =55."
+   },
+   {
+    "i": 12,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Myths of Bacchus: his wanderings, Pentheus, the pilot Acetes, and Midas's golden touch.",
+    "anchor": "CHAPTER VIII MYTHS OF THE GREAT DIVINITIES OF EARTH =110."
+   },
+   {
+    "i": 13,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Proserpine's abduction, Ceres's search, Triptolemus, and Orpheus's failed attempt to retrieve Eurydice.",
+    "anchor": "CHAPTER IX FROM THE EARTH TO THE UNDERWORLD =114. Myths"
+   },
+   {
+    "i": 14,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Neptune's sea and river powers, the rescue of Hesione, and Pelops winning Hippodamia in a chariot race.",
+    "anchor": "CHAPTER X MYTHS OF NEPTUNE, RULER OF THE WATERS [Illustration:"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Lesser heavenly powers: Cephalus and Procris, Ceyx and Halcyone, Tithonus, and the death of Memnon.",
+    "anchor": "CHAPTER XI MYTHS OF THE LESSER DIVINITIES OF HEAVEN =122."
+   },
+   {
+    "i": 16,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Lesser earth divinities: Pan, Echo and Narcissus, dryads, Rhoecus, Pomona and Vertumnus, and the Furies.",
+    "anchor": "CHAPTER XII MYTHS OF THE LESSER DIVINITIES OF EARTH, ETC. =129. Pan, and the Personification"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Sea and river deities: Galatea and Polyphemus, Glaucus and Scylla, Proteus, Acheloüs, and Milton's Sabrina.",
+    "anchor": "CHAPTER XIII MYTHS OF LESSER DIVINITIES OF THE WATERS =141."
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Older heroes: the house of Danaüs, Perseus and Medusa, Bellerophon, and the labors and death of Hercules.",
+    "anchor": "CHAPTER XIV MYTHS OF THE OLDER HEROES: THE HOUSE OF DANAÜS, AND ITS CONNECTIONS =148."
+   },
+   {
+    "i": 19,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The house of Æolus: the golden ram, Jason's quest for the fleece, Medea's help, and the Argonauts' voyage home.",
+    "anchor": "CHAPTER XV THE FAMILY OF ÆOLUS =163. Descendants of Deucalion.="
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI THE FAMILY OF ÆTOLUS AND ITS CONNECTIONS =168."
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII THE HOUSE OF MINOS =172. Minos of Crete="
+   },
+   {
+    "i": 22,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII THE HOUSE OF CECROPS AND ERICHTHONIUS [Illustration: FIG."
+   },
+   {
+    "i": 23,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX THE HOUSE OF LABDACUS [Illustration: FIG. 146. [OE]DIPUS"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX MYTHS OF THE YOUNGER HEROES: THE SEVEN AGAINST THEBES =186. Their Exploits.= The"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI HOUSES CONCERNED IN THE TROJAN WAR =190. Three"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII THE TROJAN WAR ... At length I saw"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII THE FALL OF TROY [Illustration: FIG. 162. ACHILLES"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIV THE WANDERINGS OF ULYSSES [Illustration: FIG. 170. ULYSSES]"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXV ADVENTURES OF ÆNEAS Roman Virgil, thou that singest"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI THE WAR BETWEEN TROJANS AND LATINS =258. The"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Norse gods, creation, Valhalla, Loki's crimes, Balder's death, and the coming end of the world.",
+    "anchor": "CHAPTER XXVII MYTHS OF THE NORSE GODS[364] =268. The Creation.="
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Volsung and Nibelung heroes: Sigmund, Sigurd, Brynhild, and Kriemhild's vengeance.",
+    "anchor": "CHAPTER XXVIII MYTHS OF NORSE AND OLD GERMAN HEROES =282."
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Wagner's Ring operas, retelling the cursed gold from the Rhine to the twilight of the gods.",
+    "anchor": "CHAPTER XXIX THE RING OF THE NIBELUNG =284. Wagner's Tetralogy.="
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Explanatory and aesthetic myths, theories of how myths arose, and the role of survival and psychology.",
+    "anchor": "CHAPTER XXX THE ORIGIN AND ELEMENTS OF MYTH =289. Kinds"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Theories of how similar myths spread across distant lands, from borrowing to shared human thought.",
+    "anchor": "CHAPTER XXXI THE DISTRIBUTION OF MYTHS =296. Theories of Resemblance.="
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Sources that preserved myths: prophets, poets, Homer, Ovid, the Eddas and sagas, and Oriental records.",
+    "anchor": "CHAPTER XXXII THE PRESERVATION OF MYTHS =297. Traditional History.= Before"
+   }
+  ]
+ }
+}

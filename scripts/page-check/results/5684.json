@@ -1,0 +1,281 @@
+{
+ "id": "5684",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, six part titles were cut off, and the notes from part 9 onward were each shifted to the wrong part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 18th-century Germany"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "VI. Ethics Does Not Supply Laws For Actions (Which Is Done By",
+   "new": "VI. Ethics Gives Laws Not For Actions But For Maxims",
+   "anchor": "VI. Ethics does not supply Laws for Actions (which is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 6,
+   "part_field": "label",
+   "old": "VII. Ethical Duties Are Of Indeterminate, Juridical Duties Of",
+   "new": "VII. Ethical Duties Are Of Indeterminate, Juridical Duties Of Strict, Obligation",
+   "anchor": "VII. Ethical Duties are of indeterminate, Juridical Duties of strict,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 9,
+   "part_field": "label",
+   "old": "XII. Preliminary Notions Of The Susceptibility Of The Mind For",
+   "new": "XII. Preliminary Notions Of The Mind's Susceptibility To Duty",
+   "anchor": "XII. Preliminary Notions of the Susceptibility of the Mind for"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes an earlier section",
+   "index": 9,
+   "part_field": "note",
+   "old": "Argues that the supreme principle of ethics is synthetic, while that of jurisprudence is analytic.",
+   "new": "Names moral feeling, conscience, love of one's neighbour and self-respect as the mind's natural susceptibilities to duty.",
+   "anchor": "XII. Preliminary Notions of the Susceptibility of the Mind for"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 10,
+   "part_field": "note",
+   "old": "Discusses the mind's susceptibility to duty: moral feeling, conscience, love and respect.",
+   "new": "Explains that love cannot be commanded, though benevolence as a way of acting can be a duty.",
+   "anchor": "C. OF LOVE TO MEN {INTRODUCTION ^paragraph 150} Love is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 11,
+   "part_field": "label",
+   "old": "XIII. General Principles Of The Metaphysics Of Morals In The",
+   "new": "XIII. General Principles Of The Metaphysics Of Morals In Pure Ethics",
+   "anchor": "XIII. General Principles of the Metaphysics of Morals in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 11,
+   "part_field": "note",
+   "old": "Explains that love cannot be commanded, though beneficence is a duty that may bring love in time.",
+   "new": "Sets out general principles for pure ethics, including the single ground of a duty and the error of the mean.",
+   "anchor": "XIII. General Principles of the Metaphysics of Morals in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 12,
+   "part_field": "note",
+   "old": "Sets out general principles for pure ethics, including the single ground of duty and the error of the mean.",
+   "new": "Defines virtue as the moral strength of a man's will in obeying duty, and treats virtue as its own reward.",
+   "anchor": "XIV. Of Virtue in General {INTRODUCTION ^paragraph 175} Virtue signifies"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 13,
+   "part_field": "label",
+   "old": "XV. Of The Principle On Which Ethics Is Separated From",
+   "new": "XV. Of The Principle On Which Ethics Is Separated From Jurisprudence",
+   "anchor": "XV. Of the Principle on which Ethics is separated from"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 13,
+   "part_field": "note",
+   "old": "Defines virtue as moral strength in obeying duty, and treats virtue as its own reward.",
+   "new": "Explains that internal freedom, the condition of all ethical duty, is what separates ethics from jurisprudence.",
+   "anchor": "XV. Of the Principle on which Ethics is separated from"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 14,
+   "part_field": "note",
+   "old": "Explains that internal freedom, the condition of all ethical duty, is what separates ethics from jurisprudence.",
+   "new": "Argues that virtue requires command over oneself, distinguishing emotions from passions.",
+   "anchor": "XVI. Virtue requires, first of all, Command over Oneself Emotions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 15,
+   "part_field": "label",
+   "old": "XVII. Virtue Necessarily Presupposes Apathy (Considered As",
+   "new": "XVII. Virtue Necessarily Presupposes Apathy (As Strength)",
+   "anchor": "XVII. Virtue necessarily presupposes Apathy (considered as Strength) This word"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous part",
+   "index": 15,
+   "part_field": "note",
+   "old": "Argues that virtue requires command over oneself, distinguishing emotion from passion and their vices.",
+   "new": "Explains moral apathy as a strength of mind free from emotion, not as indifference.",
+   "anchor": "XVII. Virtue necessarily presupposes Apathy (considered as Strength) This word"
+  }
+ ],
+ "page": {
+  "hook": "Kant grounds duty and virtue in pure reason rather than fleeting feeling.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract and argumentative, with long sentences, numbered definitions and occasional Latin, it moves slowly and stays among concepts rather than examples.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "duty",
+   "virtue",
+   "reason",
+   "freedom",
+   "conscience"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Exposition Of The Conception Of Ethics",
+    "recap": "",
+    "note": "Defines ethics as the doctrine of duties not subject to external law, with duty understood as self-constraint.",
+    "anchor": "I. Exposition of the Conception of Ethics The notion of"
+   },
+   {
+    "i": 1,
+    "label": "II. Exposition Of The Notion Of An End Which Is Also A Duty",
+    "recap": "",
+    "note": "Ethics concerns ends that are also duties, in contrast to jurisprudence, which governs external constraint.",
+    "anchor": "II. Exposition of the Notion of an End which is"
+   },
+   {
+    "i": 2,
+    "label": "III. Of The Reason For Conceiving An End Which Is Also A Duty",
+    "recap": "",
+    "note": "Explains why an end that is also a duty must be conceived, and why ethics needs a categorical imperative for ends.",
+    "anchor": "III. Of the Reason for conceiving an End which is"
+   },
+   {
+    "i": 3,
+    "label": "IV. What Are The Ends Which Are Also Duties?",
+    "recap": "",
+    "note": "Names the two ends that are also duties: one's own perfection and the happiness of others.",
+    "anchor": "IV. What are the Ends which are also Duties? They"
+   },
+   {
+    "i": 4,
+    "label": "V. Explanation Of These Two Notions",
+    "recap": "",
+    "note": "Explains perfection as cultivating one's understanding and will, and why others' happiness is a duty.",
+    "anchor": "V. Explanation of these two Notions {INTRODUCTION ^paragraph 45} A."
+   },
+   {
+    "i": 5,
+    "label": "VI. Ethics Does Not Supply Laws For Actions (Which Is Done By",
+    "recap": "",
+    "note": "Argues that ethics gives laws for maxims, not for actions, which belong to jurisprudence.",
+    "anchor": "VI. Ethics does not supply Laws for Actions (which is"
+   },
+   {
+    "i": 6,
+    "label": "VII. Ethical Duties Are Of Indeterminate, Juridical Duties Of",
+    "recap": "",
+    "note": "Shows that ethical duties are indeterminate in scope, while juridical duties are strict in obligation.",
+    "anchor": "VII. Ethical Duties are of indeterminate, Juridical Duties of strict,"
+   },
+   {
+    "i": 7,
+    "label": "VIII. Exposition Of The Duties Of Virtue As Intermediate Duties",
+    "recap": "",
+    "note": "Presents one's own perfection and others' happiness as intermediate duties of virtue, with examples.",
+    "anchor": "VIII. Exposition of the Duties of Virtue as Intermediate Duties"
+   },
+   {
+    "i": 8,
+    "label": "IX. What Is A Duty Of Virtue?",
+    "recap": "",
+    "note": "Defines a duty of virtue as an end that is also a duty, binding through free self-constraint.",
+    "anchor": "IX. What is a Duty of Virtue? {INTRODUCTION ^paragraph 85}"
+   },
+   {
+    "i": 9,
+    "label": "XII. Preliminary Notions Of The Susceptibility Of The Mind For",
+    "recap": "",
+    "note": "Argues that the supreme principle of ethics is synthetic, while that of jurisprudence is analytic.",
+    "anchor": "XII. Preliminary Notions of the Susceptibility of the Mind for"
+   },
+   {
+    "i": 10,
+    "label": "C. Of Love To Men",
+    "recap": "",
+    "note": "Discusses the mind's susceptibility to duty: moral feeling, conscience, love and respect.",
+    "anchor": "C. OF LOVE TO MEN {INTRODUCTION ^paragraph 150} Love is"
+   },
+   {
+    "i": 11,
+    "label": "XIII. General Principles Of The Metaphysics Of Morals In The",
+    "recap": "",
+    "note": "Explains that love cannot be commanded, though beneficence is a duty that may bring love in time.",
+    "anchor": "XIII. General Principles of the Metaphysics of Morals in the"
+   },
+   {
+    "i": 12,
+    "label": "XIV. Of Virtue In General",
+    "recap": "",
+    "note": "Sets out general principles for pure ethics, including the single ground of duty and the error of the mean.",
+    "anchor": "XIV. Of Virtue in General {INTRODUCTION ^paragraph 175} Virtue signifies"
+   },
+   {
+    "i": 13,
+    "label": "XV. Of The Principle On Which Ethics Is Separated From",
+    "recap": "",
+    "note": "Defines virtue as moral strength in obeying duty, and treats virtue as its own reward.",
+    "anchor": "XV. Of the Principle on which Ethics is separated from"
+   },
+   {
+    "i": 14,
+    "label": "XVI. Virtue Requires, First Of All, Command Over Oneself",
+    "recap": "",
+    "note": "Explains that internal freedom, the condition of all ethical duty, is what separates ethics from jurisprudence.",
+    "anchor": "XVI. Virtue requires, first of all, Command over Oneself Emotions"
+   },
+   {
+    "i": 15,
+    "label": "XVII. Virtue Necessarily Presupposes Apathy (Considered As",
+    "recap": "",
+    "note": "Argues that virtue requires command over oneself, distinguishing emotion from passion and their vices.",
+    "anchor": "XVII. Virtue necessarily presupposes Apathy (considered as Strength) This word"
+   }
+  ]
+ }
+}

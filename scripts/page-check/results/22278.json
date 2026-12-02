@@ -1,0 +1,113 @@
+{
+ "id": "22278",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook described only the first story of a story collection; last recap named the wrong servant.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book is a collection of cases, not one inn mystery",
+   "old": "A scientific investigator of hauntings takes on a baffling fatal mystery inside a lonely, supposedly cursed inn.",
+   "new": "A scientific investigator of hauntings takes on a run of baffling cases, from a cursed inn to a deadly railway tunnel."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Bell rouses an old lodge-keeper, not a housekeeper",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Bell reaches a sealed country house in the small hours, rouses the housekeeper, and must learn what is happening to Cressley.",
+   "new": "Bell reaches Cressley's hall in the small hours, rouses the wary old lodge-keeper, and must learn what is happening to Cressley.",
+   "anchor": "\"It is Mr. Bell, James,\" was the reply, \"the gentleman"
+  }
+ ],
+ "page": {
+  "hook": "A scientific investigator of hauntings takes on a baffling fatal mystery inside a lonely, supposedly cursed inn.",
+  "era": "1890s England",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Each tale opens slowly in conversation, then turns quickly into a frightening, physical struggle, so the book moves briskly and keeps its suspense from story to story.",
+  "pace": 4,
+  "cast": [
+   "John Bell, investigator of supernatural claims and the narrator",
+   "Edgcombe, Bell's old friend and lawyer in London",
+   "Allen Clinton, heir to Clinton Abbey and a nervous young man",
+   "Bindloss, the aggressive old landlord of the Castle Inn",
+   "Geoffrey Bainbridge, railway chairman who summons Bell to Felwyn",
+   "Arthur Cressley, returned Australian heir with a fearful family legacy"
+  ],
+  "themes": [
+   "Mystery",
+   "Superstition",
+   "Reason",
+   "Fear",
+   "Deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Lawyer's Urgent Summons",
+    "recap": "Bell's lawyer friend Edgcombe asks him to look into a suspicious death at a reputedly haunted inn on the Merran.",
+    "note": "",
+    "anchor": "One day in late September I received the following letter"
+   },
+   {
+    "i": 1,
+    "label": "A Room at the Inn",
+    "recap": "Bell takes a room at the lonely Castle Inn, where the odd circular walls and unusual bed make him wary.",
+    "note": "",
+    "anchor": "The girl left the room, and the woman, taking up"
+   },
+   {
+    "i": 2,
+    "label": "The Library Legend",
+    "recap": "In a dusty library, Allen Clinton shows Bell a centuries-old family curse about a coffin guarding a door, and both men are unsettled.",
+    "note": "",
+    "anchor": "\"If you don't believe it, you can read it for"
+   },
+   {
+    "i": 3,
+    "label": "A Visitor from Wales",
+    "recap": "Railway chairman Geoffrey Bainbridge urges Bell to come to Felwyn, where a signalman has died mysteriously at a tunnel mouth.",
+    "note": "",
+    "anchor": "I was making experiments of some interest at South Kensington,"
+   },
+   {
+    "i": 4,
+    "label": "The Houseboat Party",
+    "recap": "At a riverside houseboat party a valuable diamond bracelet vanishes overnight, and Bell grows suspicious of a guest with a secret debt.",
+    "note": "",
+    "anchor": "It was in the August of 1889, when I was"
+   },
+   {
+    "i": 5,
+    "label": "Dinner Conversation",
+    "recap": "Over dinner a doctor describes a wealthy patient who believes a wooden idol speaks to him, and worries about the man's niece.",
+    "note": "",
+    "anchor": "\"I assure you, Mr. Bell,\" he said, \"there is absolutely"
+   },
+   {
+    "i": 6,
+    "label": "Homeward Bound",
+    "recap": "Aboard a ship returning from Egypt, Bell befriends Arthur Cressley, who is going home to an old family hall with a dark reputation.",
+    "note": "",
+    "anchor": "I first met Arthur Cressley in the late spring of"
+   },
+   {
+    "i": 7,
+    "label": "Night at the Lodge",
+    "recap": "Bell reaches a sealed country house in the small hours, rouses the housekeeper, and must learn what is happening to Cressley.",
+    "note": "",
+    "anchor": "\"It is Mr. Bell, James,\" was the reply, \"the gentleman"
+   }
+  ]
+ }
+}

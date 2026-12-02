@@ -1,0 +1,154 @@
+{
+ "id": "61937",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three recaps fixed: two did not match where their parts begin, and one gave away how its part ends.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the elephant fight is already over when this part begins",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Krishna and Balarama enter the royal arena before the assembled court, where the king's elephant and champion wrestlers wait for them.",
+   "new": "Krishna and Balarama, bloodied from the king's elephant, enter the royal arena before the assembled court, where champion wrestlers wait for them.",
+   "anchor": "Vaishampayana said:—Shaking the earth with the sound of the slapping"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Krishna comes to Rukshmini's wedding and takes her from the temple, while her proud brother and the kings prepare to pursue him.",
+   "new": "Jarasandha arranges Rukshmini's marriage to Shishupala and rallies the kings for battle, while Krishna comes to the wedding.",
+   "anchor": "CHAPTER CXVVI. AN ACCOUNT OF RUKSHMI: KRISHNA TAKES AWAY RUKSHMINI. Vaishampāyana said:—In the meantime"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Chitralekha is already in Dwaraka seeking Aniruddha",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Usha, daughter of the Asura Vana, has dreamed of a hidden lover, and her friend Chitralekha sets out to find him.",
+   "new": "Usha, daughter of the Asura Vana, longs for Aniruddha, and her friend Chitralekha goes to Dwaraka to bring him to her.",
+   "anchor": "CHAPTER CCLXVI. CHITRALEKHA UNITES ANIRUDDHA WITH USHA: ANIRUDDHA’S FIGHT WITH VANA’S SOLDIERS. Vaishampāyana said:—Having"
+  }
+ ],
+ "page": {
+  "hook": "The epic lineage, birth and marvelous deeds of Krishna in Hindu legend.",
+  "era": "mythic ancient India",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "philosophical",
+   "whimsical"
+  ],
+  "pacing": "Long genealogies, cosmology and nested legends slow the telling, but the battles, abductions and divine feats move quickly, in an ornate, formal, repetitive style.",
+  "pace": 3,
+  "cast": [
+   "Krishna, the dark-hued boy raised among herdsmen, secretly Vishnu come to earth",
+   "Balarama, Krishna's elder brother, a strong and loyal warrior who wields the plough",
+   "Kansa, the cruel king of Mathura who fears a prophecy of his death",
+   "Narada, a wandering sage who carries messages between gods and men",
+   "Jarasandha, emperor of Magadha and Krishna's chief enemy",
+   "Satyabhama, Krishna's beloved wife, quick to jealousy"
+  ],
+  "themes": [
+   "divinity",
+   "duty",
+   "war",
+   "lineage",
+   "devotion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The World Begins",
+    "recap": "Sounaka asks the bard Souti to tell the history of the Vrishni line, and the account opens with Brahma creating the waters and the world.",
+    "note": "",
+    "anchor": "CHAPTER I. AN ACCOUNT OF THE PRIMEVAL CREATION Having saluted"
+   },
+   {
+    "i": 1,
+    "label": "An Old King's Request",
+    "recap": "The aged king Yayati asks his sons to take on his old age, and each must decide whether to accept the burden.",
+    "note": "",
+    "anchor": "Thus accosted by Yadu the king was filled with anger."
+   },
+   {
+    "i": 2,
+    "label": "A Sage's Urgent Plea",
+    "recap": "Narada tells Vishnu that the demons have returned to earth in human form and urges him to descend and deal with them.",
+    "note": "",
+    "anchor": "Vaishampayana said:—After Nārāyana, on his being successful, had repaired to"
+   },
+   {
+    "i": 3,
+    "label": "Into the Poisoned Lake",
+    "recap": "Krishna, a herdsman's boy, dives into a lake poisoned by a serpent king while the frightened villagers watch from the bank.",
+    "note": "",
+    "anchor": "Vaishampayana said:—Thinking thus Krishna repaired to the bank of the"
+   },
+   {
+    "i": 4,
+    "label": "The Arena at Mathura",
+    "recap": "Krishna and Balarama enter the royal arena before the assembled court, where the king's elephant and champion wrestlers wait for them.",
+    "note": "",
+    "anchor": "Vaishampayana said:—Shaking the earth with the sound of the slapping"
+   },
+   {
+    "i": 5,
+    "label": "The Siege Begins",
+    "recap": "Jarasandha's vast host gathers outside Mathura, and Krishna and Balarama take the field with the Yadavas against the allied kings.",
+    "note": "",
+    "anchor": "In the meantime, seated on a most excellent car, adorned"
+   },
+   {
+    "i": 6,
+    "label": "Before the Wedding",
+    "recap": "Krishna comes to Rukshmini's wedding and takes her from the temple, while her proud brother and the kings prepare to pursue him.",
+    "note": "",
+    "anchor": "CHAPTER CXVVI. AN ACCOUNT OF RUKSHMI: KRISHNA TAKES AWAY RUKSHMINI. Vaishampāyana said:—In the meantime"
+   },
+   {
+    "i": 7,
+    "label": "A Wife's Jealousy",
+    "recap": "Satyabhama, stung by a flower given to a rival wife, shuts herself away and reproaches Krishna for neglecting her.",
+    "note": "",
+    "anchor": "Vaishampāyana said:—Finding the sage (Narada) seated with Rukshmini, the high-souled"
+   },
+   {
+    "i": 8,
+    "label": "War Over a Tree",
+    "recap": "Krishna, Indra's son and their allies contend over the heavenly Parijata tree, drawing in Garuda and the elephant Airavata.",
+    "note": "",
+    "anchor": "Vaishampāyana said:—Here the highly energetic Vishnu, a moment after sun"
+   },
+   {
+    "i": 9,
+    "label": "Actors in the Enemy City",
+    "recap": "Pradyumna steals into the city of Vajra to meet Prabhavati while the Yadavas wait nearby, disguised as a troupe of actors.",
+    "note": "",
+    "anchor": "CHAPTER CCXLI. PRADYUMNA APPEARS BEFORE PRABHAVATI AND MARRIES HER. Vaishampāyana"
+   },
+   {
+    "i": 10,
+    "label": "A Dream of Love",
+    "recap": "Usha, daughter of the Asura Vana, has dreamed of a hidden lover, and her friend Chitralekha sets out to find him.",
+    "note": "",
+    "anchor": "CHAPTER CCLXVI. CHITRALEKHA UNITES ANIRUDDHA WITH USHA: ANIRUDDHA’S FIGHT WITH VANA’S SOLDIERS. Vaishampāyana said:—Having"
+   },
+   {
+    "i": 11,
+    "label": "Three Steps of Land",
+    "recap": "A dwarfish Brahmin visits the Asura king Bali's sacrifice, and Bali pledges him land despite warnings from his advisers.",
+    "note": "",
+    "anchor": "Vaishampāyana said:—Hearing those words of the Dwarf, Bali, the king"
+   }
+  ]
+ }
+}

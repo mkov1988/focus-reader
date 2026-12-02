@@ -1,0 +1,145 @@
+{
+ "id": "22052",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Standish's cast line spoiled Rose's death, and part 6's title and recap described the earlier proposal scene instead of where the part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Rose is alive when the book opens; her death comes later",
+   "index": 0,
+   "old": "Myles Standish, the Captain, a proud soldier-hero of the colony who has lost his wife Rose",
+   "new": "Myles Standish: the Captain, a proud, hot-tempered soldier and the colony's military leader"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens on the chapter 'The Mysterious Grave', after the message is delivered",
+   "index": 6,
+   "part_field": "label",
+   "old": "Message for Priscilla",
+   "new": "The Mysterious Grave",
+   "anchor": "\"Did he but know it, she's not ill inclined to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Recap describes the previous scene, not this part",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Alden brings Standish's proposal to the spirited Priscilla, whose reaction puts his own feelings under pressure.",
+   "new": "On a fair day Standish and Bradford go out together, watching the weather over Manomet, and a strange grave draws their attention.",
+   "anchor": "\"Did he but know it, she's not ill inclined to"
+  }
+ ],
+ "page": {
+  "hook": "A tender romance of the Pilgrims' first hard year at Plymouth, with the soldier Myles Standish at its heart.",
+  "era": "1620 Plymouth Colony",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "pastoral"
+  ],
+  "pacing": "Talky, ornate and rich in period detail, it moves steadily between domestic scenes, treaty-making and bursts of danger, then settles into a slower, emotional closing stretch.",
+  "pace": 3,
+  "cast": [
+   "Myles Standish, the Captain, a proud soldier-hero of the colony who has lost his wife Rose",
+   "John Alden, a young cooper and Standish's devoted companion",
+   "Priscilla Molines, a lively, quick-witted French-born girl",
+   "Mary Chilton, a gentle English girl and Priscilla's close friend",
+   "William Bradford, a young, thoughtful Pilgrim leader",
+   "Edward Winslow, a diplomat and trusted statesman of the colony"
+  ],
+  "themes": [
+   "love",
+   "duty",
+   "survival",
+   "faith",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Washing Day Ashore",
+    "recap": "The Pilgrim women insist on going ashore to wash clothes, despite the men's grumbling and the objections of the Mayflower's surly Captain Jones.",
+    "note": "",
+    "anchor": "It was also the twenty-third day of November in the"
+   },
+   {
+    "i": 1,
+    "label": "The Camp at Dawn",
+    "recap": "With the men scattered and unarmed, danger closes in on the camp, and the settlers' precious stores are at risk.",
+    "note": "",
+    "anchor": "Reaching the shore, Hopkins found the boat surrounded by a"
+   },
+   {
+    "i": 2,
+    "label": "Second Marriages",
+    "recap": "Standish and Winslow, both widowers, argue among the graves over whether a man owes the colony a new marriage.",
+    "note": "",
+    "anchor": "Doubtless the Indians lurking in the woods of Watson's Hill"
+   },
+   {
+    "i": 3,
+    "label": "A Visitor at the Door",
+    "recap": "During a council in the Common house, an unexpected stranger appears at the door and addresses the settlers in English.",
+    "note": "",
+    "anchor": "Once more the freemen of the colony were convened in"
+   },
+   {
+    "i": 4,
+    "label": "A Way Home",
+    "recap": "Captain Jones offers the weakened colonists free passage back to England, and they must weigh whether to stay in the new land.",
+    "note": "",
+    "anchor": "The next morning broke clear and lovely, and with the"
+   },
+   {
+    "i": 5,
+    "label": "The Captain's Errand",
+    "recap": "Standish, a lonely widower, asks young John Alden to carry a delicate message to Priscilla Molines, and Alden is troubled by it.",
+    "note": "",
+    "anchor": "\"I'll tell thee, boy,\" suddenly resumed the captain rising from"
+   },
+   {
+    "i": 6,
+    "label": "Message for Priscilla",
+    "recap": "Alden brings Standish's proposal to the spirited Priscilla, whose reaction puts his own feelings under pressure.",
+    "note": "",
+    "anchor": "\"Did he but know it, she's not ill inclined to"
+   },
+   {
+    "i": 7,
+    "label": "Ride for Sowams",
+    "recap": "News of the sachem Massasoit's grave illness sends Winslow north, while Standish is dispatched to seek corn and sound out local chiefs.",
+    "note": "",
+    "anchor": "And so it came to pass that the next morning's"
+   },
+   {
+    "i": 8,
+    "label": "Trouble at Weymouth",
+    "recap": "Standish reaches the struggling Weymouth settlement and finds it in disorder, with tension rising between its men and the Plymouth captain.",
+    "note": "",
+    "anchor": "At last all was ready, the men seated each at"
+   },
+   {
+    "i": 9,
+    "label": "A Parched Summer",
+    "recap": "Drought and hunger grip Plymouth, and the colonists wait anxiously for a ship while the elder calls them to prayer.",
+    "note": "",
+    "anchor": "Midsummer was upon the land, and the heat and drought"
+   },
+   {
+    "i": 10,
+    "label": "The Anne Arrives",
+    "recap": "New settlers arrive on the Anne, and Standish and Bradford begin planning marriages while tempers flare among the newcomers.",
+    "note": "",
+    "anchor": "\"Ay,\" returned Bradford musingly, and checking upon his lips the"
+   }
+  ]
+ }
+}

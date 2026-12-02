@@ -1,0 +1,304 @@
+{
+ "id": "1051",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled an empty part note and removed spoilers about the Blumine romance and the Professor's disappearance from three notes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing (empty recap on a non-story part)",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "A short, unsatisfying section on aprons and their many uses through history.",
+   "anchor": "CHAPTER VI. APRONS. One of the most unsatisfactory Sections in"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the love affair ends",
+   "index": 15,
+   "part_field": "note",
+   "old": "The Professor's passionate love for Blumine, which rises and then breaks apart.",
+   "new": "The Professor leaves his legal drudgery and falls passionately in love with Blumine.",
+   "anchor": "CHAPTER V. ROMANCE. \"For long years,\" writes Teufelsdrockh, \"had the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "confirms the romance was lost",
+   "index": 16,
+   "part_field": "note",
+   "old": "Wanderings and despair after the loss, with mountain travels and grim self-reflection.",
+   "new": "Restless wanderings, mountain travels and grim self-reflection.",
+   "anchor": "CHAPTER VI. SORROWS OF TEUFELSDROCKH. We have long felt that,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the Professor's final disappearance",
+   "index": 32,
+   "part_field": "note",
+   "old": "The editor bids farewell, weighs the Professor's worth, and reports the Hofrath's news of his disappearance.",
+   "new": "The editor bids farewell, weighs the Professor's worth, and shares last news from the Hofrath.",
+   "anchor": "CHAPTER XII. FAREWELL. So have we endeavored, from the enormous,"
+  }
+ ],
+ "page": {
+  "hook": "A wildly digressive philosophy of clothes, and the strange German thinker behind it.",
+  "era": "nineteenth-century Germany",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "funny",
+   "contemplative"
+  ],
+  "pacing": "Ornate, digressive and talky essays and sermon-like monologues make for slow, dense reading, relieved by a brisker biographical stretch in the middle book.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "clothing",
+   "faith",
+   "symbols",
+   "society",
+   "doubt"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Preliminary",
+    "recap": "",
+    "note": "The editor introduces the neglected Philosophy of Clothes and its German author.",
+    "anchor": "CHAPTER I. PRELIMINARY. Considering our present advanced state of culture,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — Editorial Difficulties",
+    "recap": "",
+    "note": "Publishing troubles, Heuschrecke's offer of documents, and the editor's decision to write a biography.",
+    "anchor": "CHAPTER II. EDITORIAL DIFFICULTIES. If for a speculative man, \"whose"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III — Reminiscences",
+    "recap": "",
+    "note": "The Professor's reclusive habits, his attic watch-tower, and his nightly speeches.",
+    "anchor": "CHAPTER III. REMINISCENCES. To the Author's private circle the appearance"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV — Characteristics",
+    "recap": "",
+    "note": "The editor weighs the Professor's merits and faults, including his style, humour and disorderly method.",
+    "anchor": "CHAPTER IV. CHARACTERISTICS. It were a piece of vain flattery"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V — The World In Clothes",
+    "recap": "",
+    "note": "A survey of the history of dress, with man called a tool-using animal.",
+    "anchor": "CHAPTER V. THE WORLD IN CLOTHES. \"As Montesquieu wrote a"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI — Aprons",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. APRONS. One of the most unsatisfactory Sections in"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII — Miscellaneous-Historical",
+    "recap": "",
+    "note": "Medieval and early modern fashions, with anecdotes of absurd garments and Bolivar's blanket.",
+    "anchor": "CHAPTER VII. MISCELLANEOUS-HISTORICAL. Happier is our Professor, and more purely"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII — The World Out Of Clothes",
+    "recap": "",
+    "note": "Society is founded on cloth, and clothing shapes how people see and treat one another.",
+    "anchor": "CHAPTER VIII. THE WORLD OUT OF CLOTHES. If in the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX — Adamitism",
+    "recap": "",
+    "note": "A defence against Adamite nakedness, including the image of dignitaries stripped of their robes.",
+    "anchor": "CHAPTER IX. ADAMITISM. Let no courteous reader take offence at"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X — Pure Reason",
+    "recap": "",
+    "note": "Satire of a naked society, and praise of mystery and wonder against mechanical logic.",
+    "anchor": "CHAPTER X. PURE REASON. It must now be apparent enough"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI — Prospective",
+    "recap": "",
+    "note": "The mystic doctrine that all things are garments, and the arrival of the biographical bags.",
+    "anchor": "CHAPTER XI. PROSPECTIVE. The Philosophy of Clothes is now to"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I — Genesis",
+    "recap": "",
+    "note": "The foundling arrives in a green silk basket and is taken in by the Futteral household.",
+    "anchor": "CHAPTER I. GENESIS. In a psychological point of view, it"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II — Idyllic",
+    "recap": "",
+    "note": "Village childhood in Entepfuhl, early lessons in obedience, and hopes for an ideal youth.",
+    "anchor": "CHAPTER II. IDYLLIC. \"HAPPY season of Childhood!\" exclaims Teufelsdrockh: \"Kind"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III — Pedagogy",
+    "recap": "",
+    "note": "Harsh schooling, poverty and doubt at university, and friendship with the Englishman Towgood.",
+    "anchor": "CHAPTER III. PEDAGOGY. Hitherto we see young Gneschen, in his"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV — Getting Under Way",
+    "recap": "",
+    "note": "Struggles to find a career, a failed legal post, and the Zahdarm household.",
+    "anchor": "CHAPTER IV. GETTING UNDER WAY. \"Thus nevertheless,\" writes our Autobiographer,"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V — Romance",
+    "recap": "",
+    "note": "The Professor's passionate love for Blumine, which rises and then breaks apart.",
+    "anchor": "CHAPTER V. ROMANCE. \"For long years,\" writes Teufelsdrockh, \"had the"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI — Sorrows Of Teufelsdrockh",
+    "recap": "",
+    "note": "Wanderings and despair after the loss, with mountain travels and grim self-reflection.",
+    "anchor": "CHAPTER VI. SORROWS OF TEUFELSDROCKH. We have long felt that,"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII — The Everlasting No",
+    "recap": "",
+    "note": "Despair deepens, then a sudden defiance in Paris turns misery into indignation against the Everlasting No.",
+    "anchor": "CHAPTER VII. THE EVERLASTING NO. Under the strange nebulous envelopment,"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VIII — Centre Of Indifference",
+    "recap": "",
+    "note": "A numb emptiness where feeling and purpose fall away, before a quiet footing returns.",
+    "anchor": "CHAPTER VIII. CENTRE OF INDIFFERENCE. Though, after this \"Baphometic Fire-baptism\""
+   },
+   {
+    "i": 19,
+    "label": "Chapter IX — The Everlasting Yea",
+    "recap": "",
+    "note": "Nature and sorrow reveal the Everlasting Yea: acceptance, duty, and work over pleasure.",
+    "anchor": "CHAPTER IX. THE EVERLASTING YEA. \"Temptations in the Wilderness!\" exclaims"
+   },
+   {
+    "i": 20,
+    "label": "Chapter X — Pause",
+    "recap": "",
+    "note": "The editor reflects on the Professor's conversion, his calling as a writer, and the doubtful Society of Property.",
+    "anchor": "CHAPTER X. PAUSE. Thus have we, as closely and perhaps"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I — Incident In Modern History",
+    "recap": "",
+    "note": "George Fox's leather suit is praised as an act of freedom, and the editor questions the point.",
+    "anchor": "CHAPTER I. INCIDENT IN MODERN HISTORY. As a wonder-loving and"
+   },
+   {
+    "i": 22,
+    "label": "Chapter II — Church-Clothes",
+    "recap": "",
+    "note": "Church-clothes are the religious vestures society weaves; religion is the living tissue holding society together.",
+    "anchor": "CHAPTER II. CHURCH-CLOTHES. Not less questionable is his Chapter on"
+   },
+   {
+    "i": 23,
+    "label": "Chapter III — Symbols",
+    "recap": "",
+    "note": "Silence, secrecy and symbols shape great things, until time makes symbols old and empty.",
+    "anchor": "CHAPTER III. SYMBOLS. Probably it will elucidate the drift of"
+   },
+   {
+    "i": 24,
+    "label": "Chapter IV — Helotage",
+    "recap": "",
+    "note": "Marginal notes on Heuschrecke's population tract argue for the dignity of the poor and their education.",
+    "anchor": "CHAPTER IV. HELOTAGE. At this point we determine on adverting"
+   },
+   {
+    "i": 25,
+    "label": "Chapter V — The Phoenix",
+    "recap": "",
+    "note": "Society is declared dead and its institutions dissolving, and a fiery Phoenix-like rebirth is welcomed.",
+    "anchor": "CHAPTER V. THE PHOENIX. Putting which four singular Chapters together,"
+   },
+   {
+    "i": 26,
+    "label": "Chapter VI — Old Clothes",
+    "recap": "",
+    "note": "Cast-off clothes become objects of reverence, and Monmouth Street is treated as a place of worship.",
+    "anchor": "CHAPTER VI. OLD CLOTHES. As mentioned above, Teufelsdrockh, though a"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VII — Organic Filaments",
+    "recap": "",
+    "note": "People are bound together through tradition, and new life spins itself from the ashes of old institutions.",
+    "anchor": "CHAPTER VII. ORGANIC FILAMENTS. For us, who happen to live"
+   },
+   {
+    "i": 28,
+    "label": "Chapter VIII — Natural Supernaturalism",
+    "recap": "",
+    "note": "Miracles, natural law, time, space and immortality are treated as garments hiding the wonder of existence.",
+    "anchor": "CHAPTER VIII. NATURAL SUPERNATURALISM. It is in his stupendous Section,"
+   },
+   {
+    "i": 29,
+    "label": "Chapter IX — Circumspective",
+    "recap": "",
+    "note": "The editor reviews the Clothes-Philosophy's progress and turns to dandies and tailors.",
+    "anchor": "CHAPTER IX. CIRCUMSPECTIVE. Here, then, arises the so momentous question:"
+   },
+   {
+    "i": 30,
+    "label": "Chapter X — The Dandiacal Body",
+    "recap": "",
+    "note": "A mock report on the Dandiacal and Drudge sects satirizes both, ending with an image of the land breaking apart.",
+    "anchor": "CHAPTER X. THE DANDIACAL BODY. First, touching Dandies, let us"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XI — Tailors",
+    "recap": "",
+    "note": "The Professor's last words praise tailors as men and creators, turning satire into affection.",
+    "anchor": "CHAPTER XI. TAILORS. Thus, however, has our first Practical Inference"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XII — Farewell",
+    "recap": "",
+    "note": "The editor bids farewell, weighs the Professor's worth, and reports the Hofrath's news of his disappearance.",
+    "anchor": "CHAPTER XII. FAREWELL. So have we endeavored, from the enormous,"
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "2302",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap wrongly put Makar in Barbara's memoir, one part title gave away its key moment, and the last recap hinted at Barbara's answer.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Makar is not in Barbara's memoir; it is Pokrovski's old father who also wants to give a present",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Barbara plans a birthday present for Pokrovski that she cannot afford, and Makar's shy gift complicates her plan.",
+   "new": "Barbara plans a birthday present for Pokrovski that she can barely afford, while his poor old father longs to give him something too.",
+   "anchor": "My lover’s birthday! Thenceforward, I could not rest by night"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the key moment in that part",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Loose Button",
+   "new": "Trouble at the Office",
+   "anchor": "I will tell you the whole story--simply, and as God"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at how Barbara answers",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Bwikov, a wealthy man from Barbara's past, calls on her with a proposal of marriage, and she feels she has little choice.",
+   "new": "Bwikov, a wealthy man from Barbara's past, calls on her unexpectedly with an offer that could change her life.",
+   "anchor": "Three days ago Bwikov came again to see me. At"
+  }
+ ],
+ "page": {
+  "hook": "Two poor souls pour out tenderness and hardship through letters across a St. Petersburg courtyard.",
+  "era": "1840s St. Petersburg",
+  "voice": "letters",
+  "moods": [
+   "tragic",
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Short, emotional letters alternate with a long reflective memoir, so the book reads ornate and talky, with its drama in inner feeling and small domestic events.",
+  "pace": 2,
+  "cast": [
+   "Makar Dievushkin, an aging, humble copyist in a government office who writes devoted letters to Barbara",
+   "Barbara Dobroselova, a young orphan in poor health who lives across the courtyard and writes back to Makar",
+   "Thedora, Barbara's loyal, grumbling old servant and companion",
+   "Pokrovski, a poor, sickly young tutor who was Barbara's early friend",
+   "Anna Thedorovna, a scheming relative who took Barbara and her mother in and treated them harshly",
+   "Bwikov, a wealthy landowner tied to Barbara's past"
+  ],
+  "themes": [
+   "poverty",
+   "devotion",
+   "shame",
+   "dignity",
+   "loneliness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Curtain Signals",
+    "recap": "Makar writes to Barbara about the curtain that signals whether she is awake, and describes his modest new lodging across the courtyard.",
+    "note": "",
+    "anchor": "MY DEAREST BARBARA ALEXIEVNA,--How happy I was last night--how immeasurably,"
+   },
+   {
+    "i": 1,
+    "label": "Barbara's Country Childhood",
+    "recap": "Barbara recounts her early years in the country and the move to the city that ended her family's contentment.",
+    "note": "",
+    "anchor": "UP to the age of fourteen, when my father died,"
+   },
+   {
+    "i": 2,
+    "label": "A Birthday Present",
+    "recap": "Barbara plans a birthday present for Pokrovski that she cannot afford, and Makar's shy gift complicates her plan.",
+    "note": "",
+    "anchor": "My lover’s birthday! Thenceforward, I could not rest by night"
+   },
+   {
+    "i": 3,
+    "label": "A Dismal Autumn",
+    "recap": "Pokrovski falls ill in a bleak autumn, and Barbara helps nurse him while his father looks on helplessly.",
+    "note": "",
+    "anchor": "My misfortunes began with the illness and death of Pokrovski,"
+   },
+   {
+    "i": 4,
+    "label": "Leaving or Staying",
+    "recap": "Barbara considers a governess position in a stranger's house, and Makar begs her not to leave him.",
+    "note": "",
+    "anchor": "MY DEAREST MAKAR ALEXIEVITCH--Thedora tells me that, should I wish,"
+   },
+   {
+    "i": 5,
+    "label": "Talk of the Tenement",
+    "recap": "Makar's private letter is read aloud among the lodgers, and he is mocked and given an insulting nickname.",
+    "note": "",
+    "anchor": "O Barbara Alexievna, I am undone--we are both of us"
+   },
+   {
+    "i": 6,
+    "label": "A Loose Button",
+    "recap": "Makar makes a clumsy error at the office and is brought before his superior, burdened by shame and debt.",
+    "note": "",
+    "anchor": "I will tell you the whole story--simply, and as God"
+   },
+   {
+    "i": 7,
+    "label": "A Visitor Calls",
+    "recap": "Bwikov, a wealthy man from Barbara's past, calls on her with a proposal of marriage, and she feels she has little choice.",
+    "note": "",
+    "anchor": "Three days ago Bwikov came again to see me. At"
+   }
+  ]
+ }
+}

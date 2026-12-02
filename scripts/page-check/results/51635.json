@@ -1,0 +1,107 @@
+{
+ "id": "51635",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The first two part titles were broken fragments; the first note and the Greek introduction's note did not match their text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The title was copied from a contents line, page number included, and does not name what this part holds.",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter II — First Period, Second Division 350",
+   "new": "Preface and General Introduction",
+   "anchor": "CHAPTER II.—FIRST PERIOD, SECOND DIVISION 350 A. The Sophists 352"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part opens the book with the contents, preface, general introduction and Oriental philosophy, not the Sophists and Socrates.",
+   "index": 0,
+   "part_field": "note",
+   "old": "Covers the Sophists, Socrates, and the Socratic schools of Megara, Cyrene, and the Cynics.",
+   "new": "Hegel's general introduction to the history of philosophy as reason's development, followed by Chinese and Indian thought.",
+   "anchor": "CHAPTER II.—FIRST PERIOD, SECOND DIVISION 350 A. The Sophists 352"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The title is a sentence fragment that breaks off mid-phrase.",
+   "index": 1,
+   "part_field": "label",
+   "old": "Conclusion — To Take Examples:—1. This Hill Is Burning; 2, Because It",
+   "new": "Indian Philosophy, Concluded",
+   "anchor": "conclusion. To take examples:—1. This hill is burning; 2, because"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This introduction is to Greek philosophy, not the general one about religion and earlier historians.",
+   "index": 2,
+   "part_field": "note",
+   "old": "Introduces the history of philosophy as rational development, and separates philosophy from religion, the East and earlier historians.",
+   "new": "Introduces Greek philosophy: the Greek spirit, its at-homeness in the world, and how the Greek period is divided.",
+   "anchor": "INTRODUCTION THE name of Greece strikes home to the hearts"
+  }
+ ],
+ "page": {
+  "hook": "Hegel traces philosophy from its earliest Greek sources through the shape of human thought.",
+  "era": "ancient Greece onward",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, discursive lecture prose that moves slowly through abstract argument, quotation and polemic, with occasional anecdotes about figures like Zeno, Empedocles and Socrates for relief.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "philosophy",
+   "reason",
+   "freedom",
+   "development",
+   "thought"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter II — First Period, Second Division 350",
+    "recap": "",
+    "note": "Covers the Sophists, Socrates, and the Socratic schools of Megara, Cyrene, and the Cynics.",
+    "anchor": "CHAPTER II.—FIRST PERIOD, SECOND DIVISION 350 A. The Sophists 352"
+   },
+   {
+    "i": 1,
+    "label": "Conclusion — To Take Examples:—1. This Hill Is Burning; 2, Because It",
+    "recap": "",
+    "note": "Closes the Indian section with the Nyaya syllogism example and remarks on Eastern substantiality and subjectivity.",
+    "anchor": "conclusion. To take examples:—1. This hill is burning; 2, because"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduces the history of philosophy as rational development, and separates philosophy from religion, the East and earlier historians.",
+    "anchor": "INTRODUCTION THE name of Greece strikes home to the hearts"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers sources for early Greek thought, the Ionic thinkers, Pythagoras, and the Eleatics.",
+    "anchor": "CHAPTER I PERIOD I.—DIVISION I.—THALES TO ANAXAGORAS SINCE we possess"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Opens the second division: the Sophists, Socrates, and the Socratics, and the turn toward subjective reflection in Athens.",
+    "anchor": "CHAPTER II FIRST PERIOD, SECOND DIVISION: FROM THE SOPHISTS TO"
+   }
+  ]
+ }
+}

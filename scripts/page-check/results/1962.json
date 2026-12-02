@@ -1,0 +1,122 @@
+{
+ "id": "1962",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Last part's title and recap described the poems but the part begins with the essay's conclusion.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part opens with the essay's closing appeal, not with poems",
+   "index": 9,
+   "part_field": "label",
+   "old": "Poems and Pastorals",
+   "new": "Conclusion and Poems",
+   "anchor": "But if (fie of such a but!) you be born"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part opens with the essay's ending before any poems",
+   "index": 9,
+   "part_field": "recap",
+   "old": "After the essay, the collection offers short poems, beginning with two pastorals written for Sidney's friends Dyer and Greville.",
+   "new": "Ends the essay with a mock curse on scorners of poetry, then gathers Sidney's poems, including pastorals for his friends Dyer and Greville.",
+   "anchor": "But if (fie of such a but!) you be born"
+  }
+ ],
+ "page": {
+  "hook": "Sidney's witty, impassioned defence of poetry as the noblest teacher of virtue.",
+  "era": "Elizabethan England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "The biographical introduction moves briskly through dated facts, while the essay is dense, ornate, and argumentative, and the closing poems range from plain to elaborate.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "poetry",
+   "virtue",
+   "imagination",
+   "learning",
+   "criticism"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Sidney's Early Life",
+    "recap": "The editor introduces Philip Sidney's birth at Penshurst, his family background, and his schooling at Ludlow and Shrewsbury.",
+    "note": "",
+    "anchor": "PHILIP SIDNEY was born at Penshurst, in Kent, on the"
+   },
+   {
+    "i": 1,
+    "label": "Continental Travels and Languet",
+    "recap": "Describes Sidney's youthful travels across Europe and his close friendship with the older Huguenot scholar Hubert Languet.",
+    "note": "",
+    "anchor": "From Paris Sidney travelled on by way of Heidelberg to"
+   },
+   {
+    "i": 2,
+    "label": "Why Sidney Wrote It",
+    "recap": "Explains how Stephen Gosson's Puritan attack on poets and players prompted Sidney to write his defence of poetry.",
+    "note": "",
+    "anchor": "The writing of this piece was probably suggested to him"
+   },
+   {
+    "i": 3,
+    "label": "Horsemanship and Self-Regard",
+    "recap": "Sidney opens the essay with an anecdote about a riding master's pride in horsemen, then turns to his own unchosen calling as a poet.",
+    "note": "",
+    "anchor": "WHEN the right virtuous Edward Wotton {1} and I were"
+   },
+   {
+    "i": 4,
+    "label": "Poetry, Learning's First Nurse",
+    "recap": "Argues that attackers of poetry are ungrateful, since poets were the first givers of light to learning in every nation.",
+    "note": "",
+    "anchor": "At first, truly, to all them that, professing learning, inveigh"
+   },
+   {
+    "i": 5,
+    "label": "Historian Against the Moralist",
+    "recap": "Weighs the historian's claim that examples teach virtue better than the philosopher's abstract precepts, and the poet's claim to surpass both.",
+    "note": "",
+    "anchor": "The historian {28} scarcely gives leisure to the moralist to"
+   },
+   {
+    "i": 6,
+    "label": "Comedy, Tragedy, and Lyric",
+    "recap": "Takes up satire, comedy, tragedy, lyric, and heroic verse in turn, defending each against its critics.",
+    "note": "",
+    "anchor": "No, perchance, it is the comic; {52} whom naughty play-makers"
+   },
+   {
+    "i": 7,
+    "label": "Plato and the Poets",
+    "recap": "Answers the charge that Plato banished poets from his republic, arguing that Plato in fact honoured poetry.",
+    "note": "",
+    "anchor": "But {70} now, indeed, my burthen is great, that Plato’s"
+   },
+   {
+    "i": 8,
+    "label": "English Poets and Drama",
+    "recap": "Turns from defence to criticism of English lyric, diction, and drama, and laments the neglect of poets in England.",
+    "note": "",
+    "anchor": "But, truly, many of such writings as come under the"
+   },
+   {
+    "i": 9,
+    "label": "Poems and Pastorals",
+    "recap": "After the essay, the collection offers short poems, beginning with two pastorals written for Sidney's friends Dyer and Greville.",
+    "note": "",
+    "anchor": "But if (fie of such a but!) you be born"
+   }
+  ]
+ }
+}

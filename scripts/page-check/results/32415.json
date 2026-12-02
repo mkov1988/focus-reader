@@ -1,0 +1,116 @@
+{
+ "id": "32415",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, took the edition out of the preface title, and corrected Catskin from prose to verse.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian collection of older rhymes"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title mentions the edition",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface to the Fifth Edition",
+   "new": "Preface",
+   "anchor": "The great encouragement which has been given by the public"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Catskin is a verse ballad, not prose",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A prose tale of a rejected daughter who disguises herself as a scullion and goes secretly to balls, hiding her identity from a young lord.",
+   "new": "A verse ballad of a rejected daughter who disguises herself as a scullion and goes secretly to balls, hiding her identity from a young lord.",
+   "anchor": "There once was a gentleman grand, Who lived at his"
+  }
+ ],
+ "page": {
+  "hook": "A cheerful gathering of England's best-loved nursery rhymes and nonsense verses.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "cozy",
+   "funny"
+  ],
+  "pacing": "Short rhythmic verses and brief prose tales run in a steady series of jingles, broken now and then by dense bracketed editorial notes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "childhood",
+   "rhyme",
+   "tradition",
+   "nonsense",
+   "play"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface to the Fifth Edition",
+    "recap": "The editor argues that nursery rhymes still hold children's affection and that their seeming nonsense has a meaning worth keeping.",
+    "note": "",
+    "anchor": "The great encouragement which has been given by the public"
+   },
+   {
+    "i": 1,
+    "label": "Old King Cole",
+    "recap": "The collection opens with the legendary King Cole and his fiddlers, followed by the editor's notes on the rhyme's supposed history.",
+    "note": "",
+    "anchor": "Old King Cole Was a merry old soul, And a"
+   },
+   {
+    "i": 2,
+    "label": "The Story of Catskin",
+    "recap": "A prose tale of a rejected daughter who disguises herself as a scullion and goes secretly to balls, hiding her identity from a young lord.",
+    "note": "",
+    "anchor": "There once was a gentleman grand, Who lived at his"
+   },
+   {
+    "i": 3,
+    "label": "The Three Little Pigs",
+    "recap": "A short tale of three pigs who build houses of straw, sticks and bricks, and a wolf who tries to blow each one down.",
+    "note": "",
+    "anchor": "Once upon a time there was an old sow with"
+   },
+   {
+    "i": 4,
+    "label": "Counting-Out Rhymes",
+    "recap": "Rhymes children use to choose who starts a game, with the chosen child dropping out before the next round.",
+    "note": "",
+    "anchor": "One-ery, two-ery, Ziccary zan; Hollow bone, crack a bone, Ninery,"
+   },
+   {
+    "i": 5,
+    "label": "Lullabies for Babies",
+    "recap": "Short soothing verses for infants, with bread, milk, dancing and a mother's comfort.",
+    "note": "",
+    "anchor": "Hushy baby, my doll, I pray you don't cry, And"
+   },
+   {
+    "i": 6,
+    "label": "The House That Jack Built",
+    "recap": "A cumulative verse that adds a new link to the chain with each stanza, from the malt to the rat, cat, dog and cow.",
+    "note": "",
+    "anchor": "1. This is the house that Jack built. 2. This"
+   },
+   {
+    "i": 7,
+    "label": "The Old Woman and Her Pig",
+    "recap": "A cumulative tale of an old woman with a stuck pig and a chain of helpers, each of whom must be persuaded by the next.",
+    "note": "",
+    "anchor": "\"An old woman was sweeping her house, and she found"
+   }
+  ]
+ }
+}

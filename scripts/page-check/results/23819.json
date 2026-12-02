@@ -1,0 +1,136 @@
+{
+ "id": "23819",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 5's title and recap did not match where it begins, Aude was wrongly called Charlemagne's sister, and the last recap gave away the poem's closing moment.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Baligant has already sailed and is landing in Spain here",
+   "index": 5,
+   "part_field": "label",
+   "old": "Baligant Sets Out",
+   "new": "The Emir Lands in Spain",
+   "anchor": "Clear is the day and bright the sun; descends The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text opens with Baligant landing and holding court, not swearing or sailing",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The Emir Baligant swears on his sword to march on France and avenge the Saracens, and his fleet heads for Spain.",
+   "new": "The Emir Baligant lands in Spain with seventeen kings and countless lords and holds court beneath a laurel, bent on avenging the Saracens.",
+   "anchor": "Clear is the day and bright the sun; descends The"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Aude is Oliver's sister and Roland's betrothed, not Charlemagne's sister",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Charlemagne returns home to Aix, where his sister Aude asks him for news of Roland.",
+   "new": "Charlemagne returns home to Aix, where Aude, Roland's betrothed, comes to ask him for news of Roland.",
+   "anchor": "From Spain at last the Emperor has returned To Aix,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Tells how the closing part ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "An angel tells Charlemagne to lead his hosts to the aid of a besieged king, and the aged emperor weeps at the burden.",
+   "new": "The angel Gabriel brings Charlemagne word from God to summon his hosts and march to the aid of a besieged king.",
+   "anchor": "But when the Emperor had made complete His justice and"
+  }
+ ],
+ "page": {
+  "hook": "The great medieval French epic of Roland, Charlemagne's knights, treachery at Roncevaux and a doomed rear-guard's last stand.",
+  "era": "Charlemagne's Spain, 8th century",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "grim",
+   "tragic"
+  ],
+  "pacing": "Long, formal laisses of speeches, battles and laments give the poem a ritual, repetitive rhythm, slowing for mourning and then surging into clashes of arms.",
+  "pace": 3,
+  "cast": [
+   "Roland (Rolland), Charlemagne's nephew and commander of his rear guard",
+   "Charlemagne (Carle), the aged Emperor of France, seven years into a campaign in Spain",
+   "Ganelon, a Frankish count and Roland's stepfather, chosen as envoy to Marsile",
+   "Oliver (Olivier), Roland's loyal comrade and fellow knight",
+   "Marsile, the Saracen King of Saragossa, who seeks to stop Charlemagne",
+   "Turpin, the Archbishop of Reims, a warrior-priest who fights beside the Franks"
+  ],
+  "themes": [
+   "loyalty",
+   "betrayal",
+   "honor",
+   "faith",
+   "vengeance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A King's Anxious Council",
+    "recap": "After seven years of Charlemagne's campaigning in Spain, King Marsile of Saragossa gathers his lords to find a way to stop him.",
+    "note": "",
+    "anchor": "Carle our most noble Emperor and King, Hath tarried now"
+   },
+   {
+    "i": 1,
+    "label": "The Envoy Rides Out",
+    "recap": "Ganelon rides toward Marsile's court and meets the Saracen messenger Blancandrin, and the two begin to speak warily together.",
+    "note": "",
+    "anchor": "The Count rides on beneath tall olive trees And joins"
+   },
+   {
+    "i": 2,
+    "label": "The Rear Guard Waits",
+    "recap": "Charlemagne turns toward France and leaves Roland's rear guard in the mountain passes, while a large Saracen force hides nearby.",
+    "note": "",
+    "anchor": "King Carle the Great has made a waste of Spain,"
+   },
+   {
+    "i": 3,
+    "label": "A Quarrel Over the Horn",
+    "recap": "Surrounded by the enemy, Roland and Oliver argue bitterly over whether Roland should sound his horn to summon the emperor.",
+    "note": "",
+    "anchor": "Rolland says;--\"I will blow mine olifant, And Carle will hear"
+   },
+   {
+    "i": 4,
+    "label": "Sword and Horn",
+    "recap": "Badly wounded and feeling his strength fail, Roland makes his last attempts to protect his sword and his horn.",
+    "note": "",
+    "anchor": "Rolland now feels his death is drawing nigh: From both"
+   },
+   {
+    "i": 5,
+    "label": "Baligant Sets Out",
+    "recap": "The Emir Baligant swears on his sword to march on France and avenge the Saracens, and his fleet heads for Spain.",
+    "note": "",
+    "anchor": "Clear is the day and bright the sun; descends The"
+   },
+   {
+    "i": 6,
+    "label": "Return to Aix",
+    "recap": "Charlemagne returns home to Aix, where his sister Aude asks him for news of Roland.",
+    "note": "",
+    "anchor": "From Spain at last the Emperor has returned To Aix,"
+   },
+   {
+    "i": 7,
+    "label": "A Summons Abroad",
+    "recap": "An angel tells Charlemagne to lead his hosts to the aid of a besieged king, and the aged emperor weeps at the burden.",
+    "note": "",
+    "anchor": "But when the Emperor had made complete His justice and"
+   }
+  ]
+ }
+}

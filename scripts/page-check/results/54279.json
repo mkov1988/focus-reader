@@ -1,0 +1,186 @@
+{
+ "id": "54279",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two contents-page parts were labelled as sections, one title was a broken footnote fragment, and two notes did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the table of contents, not Section X",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section X",
+   "new": "Contents",
+   "anchor": "SECTION X THE AUTUMN AND WINTER CAMPAIGN IN CATALONIA I."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens the Catalan campaign: the siege of Rosas and the French advance toward Barcelona.",
+   "new": "The list of the volume's sections and chapters, from the Catalan campaign onward.",
+   "anchor": "SECTION X THE AUTUMN AND WINTER CAMPAIGN IN CATALONIA I."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "still the table of contents, not Section XVI",
+   "index": 2,
+   "part_field": "label",
+   "old": "Section XVI",
+   "new": "Contents (continued)",
+   "anchor": "SECTION XVI THE TALAVERA CAMPAIGN (JULY-AUG. 1809) I. Wellesley at"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list",
+   "index": 2,
+   "part_field": "note",
+   "old": "The Talavera campaign of July-August 1809: Wellesley's entry into Spain, his dealings with Cuesta, and the battle.",
+   "new": "The rest of the contents list, covering the Talavera campaign's chapters.",
+   "anchor": "SECTION XVI THE TALAVERA CAMPAIGN (JULY-AUG. 1809) I. Wellesley at"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with the siege of Rosas, which the note leaves out",
+   "index": 4,
+   "part_field": "note",
+   "old": "St. Cyr's march to Barcelona, the Spanish defeat at Cardadeu, and the battle of Molins de Rey.",
+   "new": "The Catalan campaign: the siege of Rosas, St. Cyr's march to relieve Barcelona, and the battles that followed.",
+   "anchor": "SECTION X THE AUTUMN AND WINTER CAMPAIGN IN CATALONIA I."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "the title is a cut-off sentence from a footnote",
+   "index": 8,
+   "part_field": "label",
+   "old": "Conclusion — He Wrote To Castlereagh On April 27, ‘I Doubt Whether",
+   "new": "Section XIII (continued)",
+   "anchor": "conclusion. He wrote to Castlereagh on April 27, ‘I doubt"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Suchet's Aragon battles belong to the previous section",
+   "index": 11,
+   "part_field": "note",
+   "old": "The Talavera campaign, July 1809: Suchet's Aragon battles, Victor's Tagus retreat, Wellesley's march and Cuesta's quarrels.",
+   "new": "The Talavera campaign of July-August 1809: Wellesley's return to the Tagus, Victor leaving Estremadura, the dealings with Cuesta, and the battle.",
+   "anchor": "SECTION XVI THE TALAVERA CAMPAIGN (JULY-AUG. 1809) I. Wellesley at"
+  }
+ ],
+ "page": {
+  "hook": "A meticulous military history of the Peninsular War's decisive 1809 campaigns.",
+  "era": "1809 Spain and Portugal",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Dense, scholarly and detailed, alternating long logistical and tactical analysis with vivid set-piece battles, so it reads steadily but never quickly.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "command",
+   "strategy",
+   "siege",
+   "rivalry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the volume's size, the six fragmented campaigns of 1809, the Talavera focus, and thanks to correspondents and archives.",
+    "anchor": "PREFACE The second volume of this work has swelled to"
+   },
+   {
+    "i": 1,
+    "label": "Section X",
+    "recap": "",
+    "note": "Opens the Catalan campaign: the siege of Rosas and the French advance toward Barcelona.",
+    "anchor": "SECTION X THE AUTUMN AND WINTER CAMPAIGN IN CATALONIA I."
+   },
+   {
+    "i": 2,
+    "label": "Section XVI",
+    "recap": "",
+    "note": "The Talavera campaign of July-August 1809: Wellesley's entry into Spain, his dealings with Cuesta, and the battle.",
+    "anchor": "SECTION XVI THE TALAVERA CAMPAIGN (JULY-AUG. 1809) I. Wellesley at"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The French check on Moore's diversion, Lefebvre's disobedience, Spanish advances on Madrid, and Victor's rout of Venegas at Ucles.",
+    "anchor": "CHAPTER I THE CONSEQUENCES OF MOORE’S DIVERSION: RALLY OF THE"
+   },
+   {
+    "i": 4,
+    "label": "Section X",
+    "recap": "",
+    "note": "St. Cyr's march to Barcelona, the Spanish defeat at Cardadeu, and the battle of Molins de Rey.",
+    "anchor": "SECTION X THE AUTUMN AND WINTER CAMPAIGN IN CATALONIA I."
+   },
+   {
+    "i": 5,
+    "label": "Section XI",
+    "recap": "",
+    "note": "Opens the second siege of Saragossa: the French delay, Palafox's fortifications, and the city's defenses.",
+    "anchor": "SECTION XI THE SECOND SIEGE OF SARAGOSSA (DECEMBER 1808-FEBRUARY 1809)"
+   },
+   {
+    "i": 6,
+    "label": "Section XII",
+    "recap": "",
+    "note": "The spring campaign in La Mancha and Estremadura: Cartaojal routed at Ciudad Real, Cuesta defeated at Medellin.",
+    "anchor": "SECTION XII THE SPRING CAMPAIGN IN LA MANCHA AND ESTREMADURA CHAPTER I THE ROUT OF"
+   },
+   {
+    "i": 7,
+    "label": "Section XIII",
+    "recap": "",
+    "note": "Soult's march through Galicia toward Portugal, the weak Portuguese army, and Cradock's cautious conduct.",
+    "anchor": "SECTION XIII SOULT’S INVASION OF PORTUGAL CHAPTER I SOULT’S PRELIMINARY"
+   },
+   {
+    "i": 8,
+    "label": "Conclusion — He Wrote To Castlereagh On April 27, ‘I Doubt Whether",
+    "recap": "",
+    "note": "Concludes the Argenton plot: the conspirators' planned mutiny and why Wellesley doubted it would succeed.",
+    "anchor": "conclusion. He wrote to Castlereagh on April 27, ‘I doubt"
+   },
+   {
+    "i": 9,
+    "label": "Section XIV",
+    "recap": "",
+    "note": "Opens Wellesley's northern Portugal campaign: his arrival in Lisbon, his strategy, and an assessment of his character.",
+    "anchor": "SECTION XIV WELLESLEY’S CAMPAIGN IN NORTHERN PORTUGAL (MAY 1809) CHAPTER"
+   },
+   {
+    "i": 10,
+    "label": "Section XV",
+    "recap": "",
+    "note": "Ney and La Romana in Galicia and the Asturias, Soult's retreat through Galicia, and the Aragon campaigns after Saragossa.",
+    "anchor": "SECTION XV OPERATIONS IN NORTHERN SPAIN (MARCH-JUNE 1809) CHAPTER I"
+   },
+   {
+    "i": 11,
+    "label": "Section XVI",
+    "recap": "",
+    "note": "The Talavera campaign, July 1809: Suchet's Aragon battles, Victor's Tagus retreat, Wellesley's march and Cuesta's quarrels.",
+    "anchor": "SECTION XVI THE TALAVERA CAMPAIGN (JULY-AUG. 1809) I. Wellesley at"
+   }
+  ]
+ }
+}

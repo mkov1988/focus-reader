@@ -1,0 +1,77 @@
+{
+ "id": "2526",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the Book IV introduction title had a garbled numeral; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Roman numeral garbled as 'Iv'",
+   "index": 3,
+   "part_field": "label",
+   "old": "Introduction — To Book Iv",
+   "new": "Introduction to Book IV",
+   "anchor": "INTRODUCTION TO BOOK IV The third book of the Sutras"
+  }
+ ],
+ "page": {
+  "hook": "Patanjali's terse yoga aphorisms, interpreted as a path from the psychic to the spiritual self.",
+  "era": "ancient India",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, expository and ornate, the text moves through numbered aphorisms with long, reflective commentary that circles back on itself.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "yoga",
+   "meditation",
+   "liberation",
+   "karma",
+   "spirit"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Union with the Soul, the psychic nature and its activities, and the stages of meditation toward spiritual consciousness.",
+    "anchor": "BOOK I 1. OM: Here follows Instruction in Union. Union,"
+   },
+   {
+    "i": 1,
+    "label": "Book II",
+    "recap": "",
+    "note": "The hindrances, the Commandments and Rules, and the eight means of Yoga, with their psychological and moral meaning.",
+    "anchor": "BOOK II 1. The practices which make for union with"
+   },
+   {
+    "i": 2,
+    "label": "Book III",
+    "recap": "",
+    "note": "Attention, meditation and contemplation, the powers they bring, and the spiritual faculties that open as the Seer is freed.",
+    "anchor": "BOOK III 1. The binding of the perceiving consciousness to"
+   },
+   {
+    "i": 3,
+    "label": "Introduction — To Book Iv",
+    "recap": "",
+    "note": "Frames Book IV as the mechanism of salvation and warns that its sutras are brief and hard to follow.",
+    "anchor": "INTRODUCTION TO BOOK IV The third book of the Sutras"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "The origin of powers, the workings of Karma and mind-images, and the final liberation of the spiritual man.",
+    "anchor": "BOOK IV 1. Psychic and spiritual powers may be inborn,"
+   }
+  ]
+ }
+}

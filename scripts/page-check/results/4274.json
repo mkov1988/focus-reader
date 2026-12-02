@@ -1,0 +1,143 @@
+{
+ "id": "4274",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed Molly's age and a misleading word in the cast, and a recap that did not match its part.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Molly is a child of twelve when first met, not seventeen",
+   "index": 0,
+   "old": "Molly Gibson, a lively, sensitive seventeen-year-old and the country doctor's only daughter",
+   "new": "Molly Gibson, a lively, sensitive young girl and the country doctor's only daughter"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Cynthia is reserved and secretive, not unguarded",
+   "index": 1,
+   "old": "Cynthia Kirkpatrick, a beautiful, charming, unguarded young woman, daughter of Mrs. Kirkpatrick",
+   "new": "Cynthia Kirkpatrick, a beautiful, charming young woman, daughter of Mrs. Kirkpatrick"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Cynthia is already home and out shopping; the part opens with Mr. Preston's call",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A gentleman calls on the new Mrs. Gibson, and her daughter's sudden return from abroad puts the whole room on edge.",
+   "new": "Mr. Preston calls on Mrs. Gibson while Cynthia is out, and his visit causes a confusion Molly cannot account for.",
+   "anchor": "One day, to Molly's infinite surprise, Mr. Preston was announced"
+  }
+ ],
+ "page": {
+  "hook": "A country doctor's daughter navigates a new stepmother, tangled loves, and small-town secrets.",
+  "era": "19th-century English town",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "cozy",
+   "contemplative"
+  ],
+  "pacing": "An unhurried, richly observed domestic novel of talky social scenes and gossip, with tension building quietly until a more eventful and emotional final stretch.",
+  "pace": 3,
+  "cast": [
+   "Molly Gibson, a lively, sensitive seventeen-year-old and the country doctor's only daughter",
+   "Cynthia Kirkpatrick, a beautiful, charming, unguarded young woman, daughter of Mrs. Kirkpatrick",
+   "Mr. Gibson, a dry-witted Scottish country surgeon devoted to his daughter",
+   "Mrs. Kirkpatrick (Clare), a pretty, genteel widow and former governess to the Cumnor family",
+   "Roger Hamley, the Squire's clumsy, plain-spoken younger son and a student of natural history",
+   "Osborne Hamley, the Squire's handsome, languid elder son, the family's hope"
+  ],
+  "themes": [
+   "family",
+   "class",
+   "secrets",
+   "gossip",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Morning of the Festival",
+    "recap": "Molly Gibson, a young doctor's daughter in a small market town, wakes eager for a grand annual treat at the great house nearby.",
+    "note": "",
+    "anchor": "To begin with the old rigmarole of childhood. In a"
+   },
+   {
+    "i": 1,
+    "label": "Roger Comes Home",
+    "recap": "Staying at Hamley Hall, Molly finds the household troubled by the family's disappointment in the elder son and unsettled by the younger son's return.",
+    "note": "",
+    "anchor": "On Thursday, the quiet country household was stirred through all"
+   },
+   {
+    "i": 2,
+    "label": "News at Home",
+    "recap": "Mr. Gibson awkwardly tells his daughter of a plan that will change their household, and Molly grows wary and hurt.",
+    "note": "",
+    "anchor": "\"Don't I look well? That must be all your fancy,"
+   },
+   {
+    "i": 3,
+    "label": "Callers in the Parlour",
+    "recap": "A gentleman calls on the new Mrs. Gibson, and her daughter's sudden return from abroad puts the whole room on edge.",
+    "note": "",
+    "anchor": "One day, to Molly's infinite surprise, Mr. Preston was announced"
+   },
+   {
+    "i": 4,
+    "label": "Trouble at the Hall",
+    "recap": "At Hamley Hall, money worries and the Squire's fraying temper bring father and eldest son into a bitter quarrel.",
+    "note": "",
+    "anchor": "Affairs were going on worse at the Hall than Roger"
+   },
+   {
+    "i": 5,
+    "label": "Garden Talk",
+    "recap": "Osborne teases Cynthia and Molly in the garden until Molly lets slip a piece of news that unsettles Cynthia.",
+    "note": "",
+    "anchor": "Presently, Osborne came upstairs, and, after his old fashion, began"
+   },
+   {
+    "i": 6,
+    "label": "Afternoon Walk Home",
+    "recap": "Molly comes home from a country walk to find a conversation under way in the drawing-room that touches her own hopes.",
+    "note": "",
+    "anchor": "It was afternoon. Molly had gone out for a walk."
+   },
+   {
+    "i": 7,
+    "label": "A Cry in the Wood",
+    "recap": "Taking a shortcut home across the fields, Molly hears a woman in distress and discovers who is with her.",
+    "note": "",
+    "anchor": "The loneliest part of the road was the first--the lane,"
+   },
+   {
+    "i": 8,
+    "label": "Gossip Reaches Home",
+    "recap": "Rumours about Molly's private meetings spread through town, and a shaken Mr. Gibson demands to know the truth from her.",
+    "note": "",
+    "anchor": "But instead of allowing himself to seek for comfort from"
+   },
+   {
+    "i": 9,
+    "label": "A Night Summons",
+    "recap": "A messenger rides in at dusk with grave word from Hamley Hall, and Molly resolves to go to the Squire.",
+    "note": "",
+    "anchor": "\"Osborne Hamley dead!\" said Cynthia, in awed surprise. Molly was"
+   },
+   {
+    "i": 10,
+    "label": "Guests at the Towers",
+    "recap": "Molly, sent to stay at the great house, meets a returning acquaintance among the guests and finds their talk stirring feelings neither can name.",
+    "note": "",
+    "anchor": "So Molly made her appearance at dinner that day; and"
+   }
+  ]
+ }
+}

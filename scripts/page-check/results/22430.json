@@ -1,0 +1,118 @@
+{
+ "id": "22430",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles were cut-off fragments, the contents note did not match its text, the era was empty, and the voice did not fit an essay collection.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off line from the contents list",
+   "index": 0,
+   "part_field": "label",
+   "old": "C. Lloyd Morgan, Professor Of Psychology At University College,",
+   "new": "Contents",
+   "anchor": "C. Lloyd Morgan, Professor of Psychology at University College, Bristol"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents list of several essays, not just Morgan's",
+   "index": 0,
+   "part_field": "note",
+   "old": "Contents entry for Morgan's essay on mental factors in evolution; the essay itself comes later in the book.",
+   "new": "The table of contents, listing the essays and their authors.",
+   "anchor": "C. Lloyd Morgan, Professor of Psychology at University College, Bristol"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 5,
+   "part_field": "label",
+   "old": "II. While The Starting-Point Of Spencer Was Biological Or",
+   "new": "II. Evolution Starting from the Mind",
+   "anchor": "II. While the starting-point of Spencer was biological or cosmological,"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Darwin centenary, 1909"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "expository essays by several authors, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "Leading scientists assess Darwin's legacy across biology, philosophy, religion, and society.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned, and argumentative, this essay collection moves through long quotations, citations, and examples at an unhurried pace, from history and biology to philosophy, religion, and society.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "evolution",
+   "selection",
+   "heredity",
+   "mind",
+   "society"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "C. Lloyd Morgan, Professor Of Psychology At University College,",
+    "recap": "",
+    "note": "Contents entry for Morgan's essay on mental factors in evolution; the essay itself comes later in the book.",
+    "anchor": "C. Lloyd Morgan, Professor of Psychology at University College, Bristol"
+   },
+   {
+    "i": 1,
+    "label": "I. The Idea Of Selection",
+    "recap": "",
+    "note": "Weismann explains how selection replaces the breeder, using the struggle for existence to account for purposive adaptation.",
+    "anchor": "I. THE IDEA OF SELECTION Many and diverse were the"
+   },
+   {
+    "i": 2,
+    "label": "II. The Lamarckian Principle",
+    "recap": "",
+    "note": "Weismann argues that inherited use and disuse lacks proof and blocks deeper explanation.",
+    "anchor": "II. THE LAMARCKIAN PRINCIPLE Lamarck, as is well known, formulated"
+   },
+   {
+    "i": 3,
+    "label": "III. Objections To The Theory Of Selection",
+    "recap": "",
+    "note": "Weismann answers objections on sudden change, first steps, and coadaptation, offering germinal selection as his answer.",
+    "anchor": "III. OBJECTIONS TO THE THEORY OF SELECTION (_a_) _Saltatory evolution_"
+   },
+   {
+    "i": 4,
+    "label": "V. Arguments For The Reality Of The Processes Of Selection",
+    "recap": "",
+    "note": "Weismann presents sexual selection, camouflage, and mimicry as evidence that selection is real and powerful.",
+    "anchor": "V. ARGUMENTS FOR THE REALITY OF THE PROCESSES OF SELECTION"
+   },
+   {
+    "i": 5,
+    "label": "II. While The Starting-Point Of Spencer Was Biological Or",
+    "recap": "",
+    "note": "Hoeffding sorts post-Darwin philosophers, setting Spencer's biological starting point against the mental starting points of Wundt, Fouillée, Ardigò, and Bergson.",
+    "anchor": "II. While the starting-point of Spencer was biological or cosmological,"
+   }
+  ]
+ }
+}

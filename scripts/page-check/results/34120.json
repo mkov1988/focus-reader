@@ -1,0 +1,136 @@
+{
+ "id": "34120",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Removed a cast line that gave away the meeting with Jackson, corrected Pettersen's job, and fixed the last recap to match its text.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals the surprise meeting with Jackson late in the journey",
+   "index": 3,
+   "old": "Frederick Jackson, leader of the English expedition wintering on Franz Josef Land",
+   "new": ""
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Pettersen was the engineer and smith, not the cook",
+   "index": 5,
+   "old": "Pettersen, the Fram's cook and would-be bear hunter",
+   "new": "Pettersen, the Fram's second engineer and smith"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the crew already knows the two men are safe and is sailing to meet them",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The Fram approaches the Norwegian coast, and the crew wonders what news there will be of the two men who left her.",
+   "new": "The Fram, back on the Norwegian coast, sets off for Tromsö to meet Nansen and Johansen.",
+   "anchor": "At 10 A.M. we weighed anchor and set off to"
+  }
+ ],
+ "page": {
+  "hook": "A daring sledge journey across the frozen far north, hauling toward the pole through ice, hunger, and peril.",
+  "era": "1890s Arctic",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "A slow, diary-like record of long stretches of ice, hunger and winter routine, broken by sharp episodes of danger, bear and walrus fights, and a warm homecoming.",
+  "pace": 2,
+  "cast": [
+   "Fridtjof Nansen, leader of the expedition and diarist of the voyage",
+   "Hjalmar Johansen, stoker chosen as Nansen's companion on the sledge journey",
+   "Otto Sverdrup, captain of the Fram, left in command of the ship",
+   "Frederick Jackson, leader of the English expedition wintering on Franz Josef Land",
+   "Scott-Hansen, naval officer in charge of the Fram's magnetic and astronomical observations",
+   "Pettersen, the Fram's cook and would-be bear hunter"
+  ],
+  "themes": [
+   "endurance",
+   "ice",
+   "exploration",
+   "survival",
+   "companionship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Choosing a Companion",
+    "recap": "Nansen weighs who should make the sledge journey north and who should stay with the ship, and settles on a companion.",
+    "note": "",
+    "anchor": "Who are to be the two members of the expedition?"
+   },
+   {
+    "i": 1,
+    "label": "Leaving the Fram",
+    "recap": "The two travellers set out from the ship with dogs and heavy loads, while their comrades escort them and turn back one by one.",
+    "note": "",
+    "anchor": "At last by midday on March 14th we finally left"
+   },
+   {
+    "i": 2,
+    "label": "Blue Strip on the Horizon",
+    "recap": "Thick weather and poor ice slow the team as Nansen watches a patch of clear sky and hopes it means land lies ahead.",
+    "note": "",
+    "anchor": "\"The weather is still the same, overcast and thick; but"
+   },
+   {
+    "i": 3,
+    "label": "Something on the Horizon",
+    "recap": "After nearly two years on the drift-ice, Nansen spots a dark shape and a white arch ahead and cannot tell what they are.",
+    "note": "",
+    "anchor": "\"Wednesday, July 24th. At last the marvel has come to"
+   },
+   {
+    "i": 4,
+    "label": "Winter Turns Toward Spring",
+    "recap": "The two men settle into their finished winter hut and carry on through the dark months with rationed light and fuel.",
+    "note": "",
+    "anchor": "\"Wednesday, January 1, 1896. -41.5° C. (42.2° below zero, Fahr.)."
+   },
+   {
+    "i": 5,
+    "label": "Into the Fog",
+    "recap": "Sounds carry through the fog as the travellers press south, and Nansen goes ahead alone to find out what is there.",
+    "note": "",
+    "anchor": "\"It was with a strange mixture of feelings that I"
+   },
+   {
+    "i": 6,
+    "label": "Waiting at Hammerfest",
+    "recap": "Back in Norway, Nansen waits anxiously for word of his ship, which has been out of contact for three years.",
+    "note": "",
+    "anchor": "Just as I had turned out on the morning of"
+   },
+   {
+    "i": 7,
+    "label": "Seventeenth of May",
+    "recap": "On the drifting ship, the crew marks Norway's national day with a flag procession on the ice, a banquet, and toasts to home.",
+    "note": "",
+    "anchor": "The Seventeenth of May brought the finest weather that could"
+   },
+   {
+    "i": 8,
+    "label": "Third Spring",
+    "recap": "Another national day passes, and the crew tries blasting and steam to free the Fram from the ice that holds her.",
+    "note": "",
+    "anchor": "On the Seventeenth of May the Fram was in about"
+   },
+   {
+    "i": 9,
+    "label": "Nearing the Coast",
+    "recap": "The Fram approaches the Norwegian coast, and the crew wonders what news there will be of the two men who left her.",
+    "note": "",
+    "anchor": "At 10 A.M. we weighed anchor and set off to"
+   }
+  ]
+ }
+}

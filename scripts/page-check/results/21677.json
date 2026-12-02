@@ -1,0 +1,142 @@
+{
+ "id": "21677",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The first two parts were the contents pages mislabeled as chapters and had no notes; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This text is the summary of contents, not Chapter II itself",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Contents",
+   "anchor": "CHAPTER II The Prose Works Poets and politics; practical aim"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note is missing for a non-story part",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter-by-chapter outline of the book's topics.",
+   "anchor": "CHAPTER II The Prose Works Poets and politics; practical aim"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This text continues the contents, not Chapter VI itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter VI",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER VI The Style of Milton; and its Influence on"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note is missing for a non-story part",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The outline continues with the topics of the later chapters.",
+   "anchor": "CHAPTER VI The Style of Milton; and its Influence on"
+  }
+ ],
+ "page": {
+  "hook": "Sir Walter Raleigh's incisive study of John Milton, the poet's life, fierce character, and the making of Paradise Lost.",
+  "era": "17th-century England",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, discursive critical prose that moves at a measured pace through long quotations, close comparisons and sustained argument, leavened by occasional sharp wit.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Poetry",
+   "Style",
+   "Politics",
+   "Puritanism",
+   "Criticism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II The Prose Works Poets and politics; practical aim"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI The Style of Milton; and its Influence on"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Asks whether criticism of a great author can add anything, and considers Milton's self-regard.",
+    "anchor": "INTRODUCTION Francis Bacon, in one of his prose fragments, draws"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Milton's life: birth, schooling and reading, early poems, his turn to politics, and his later poetry and fate.",
+    "anchor": "CHAPTER I JOHN MILTON John Milton, the son of a"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "His prose tracts on politics, divorce and education, their personal motives, and his controversial manner.",
+    "anchor": "CHAPTER II The Prose Works Poets and politics; practical aim"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The epic's scheme: theme, cosmography, chronology, and the devices Milton uses to handle difficult material.",
+    "anchor": "CHAPTER III PARADISE LOST: THE SCHEME A prerogative place among"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The characters of Paradise Lost and the later poems, and the moral and theological tensions they carry.",
+    "anchor": "CHAPTER IV PARADISE LOST: THE ACTORS. THE LATER POEMS The"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Milton's metre and diction: his originality, his choice of blank verse and a sacred subject, and rival precedents.",
+    "anchor": "CHAPTER V THE STYLE OF MILTON: METRE AND DICTION To"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Milton's grand, classical style, its influence on eighteenth-century diction, and the faults of his imitators.",
+    "anchor": "CHAPTER VI The Style of Milton; and its Influence on"
+   },
+   {
+    "i": 9,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "Turns to the seventeenth-century lyric, mystical and courtly poets, then reflects on Milton's lasting stature.",
+    "anchor": "EPILOGUE In the meantime, while Dryden and Milton both had"
+   }
+  ]
+ }
+}

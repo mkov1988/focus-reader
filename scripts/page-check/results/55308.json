@@ -1,0 +1,496 @@
+{
+ "id": "55308",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice corrected to first-person. Part 1 was mislabeled as Book X. Two notes were missing, and eight notes described footnotes or other chapters; all were replaced to match their parts.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the author argues in his own voice, using 'I' throughout",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the end of the contents and the Introductory chapter, not Book X",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book X — The Law Of Human Progress",
+   "new": "Introductory — The Problem",
+   "anchor": "BOOK X.—THE LAW OF HUMAN PROGRESS. Chapter I.—The current theory"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book X instead of the introduction that begins here",
+   "index": 1,
+   "part_field": "note",
+   "old": "Heading for the closing book on the law of human progress; its argument appears near the end.",
+   "new": "Sets out the problem: why want increases alongside the great growth of wealth that modern progress brings.",
+   "anchor": "BOOK X.—THE LAW OF HUMAN PROGRESS. Chapter I.—The current theory"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a footnote, not the chapter",
+   "index": 26,
+   "part_field": "note",
+   "old": "Footnote on why speculative land prices stay high in new countries, as owners expect values to keep rising.",
+   "new": "Explains why poverty persists amid advancing wealth: rent absorbs the gains of progress and presses wages toward a bare minimum.",
+   "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a footnote, not the chapter",
+   "index": 27,
+   "part_field": "note",
+   "old": "Footnote noting that by July 1879 a new period of activity had begun, with New York and Chicago real estate recovering.",
+   "new": "Reviews and finds wanting the remedies currently advocated for poverty, such as economy in government, education, combinations and cooperation.",
+   "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for a non-story part",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "Names the true remedy for unequal distribution of wealth: making land common property.",
+   "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for a non-story part",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Argues that private property in land is unjust, since only labor gives a rightful title to property.",
+   "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 30,
+   "part_field": "note",
+   "old": "Claims the problem behind recurring depressions is solved, and states the core thesis.",
+   "new": "Argues that owning land means owning men, so private property in land ends in the enslavement of laborers.",
+   "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 31,
+   "part_field": "note",
+   "old": "States that wages tend toward a bare minimum because rent rises faster as productive power increases.",
+   "new": "Rejects the claim that landowners deserve compensation if private property in land is abolished.",
+   "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 32,
+   "part_field": "note",
+   "old": "Argues progress should relieve poverty, since its gains would reach all labor if they were not intercepted.",
+   "new": "Traces the history of property in land, from early common ownership to modern private ownership.",
+   "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 33,
+   "part_field": "note",
+   "old": "Explains that land ownership intercepts progress's gains, so wages cannot rise and may fall toward slave levels.",
+   "new": "Examines how land has been treated as property in the United States and the instinct for equal rights to it.",
+   "anchor": "CHAPTER V. THE REAL FUNCTIONS OF CAPITAL. It may now"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 34,
+   "part_field": "note",
+   "old": "Notes that progress brings evils like subdivided labor, which reduce free workers toward servitude without its benefits.",
+   "new": "Rejects the belief that private property in land is necessary for land to be used well.",
+   "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe this chapter",
+   "index": 35,
+   "part_field": "note",
+   "old": "Contrasts the self-sufficient savage with the civilized worker, who loses independence through specialized, dependent labor.",
+   "new": "Proposes securing equal rights to land by taxing land values and abolishing all other taxes.",
+   "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+  }
+ ],
+ "page": {
+  "hook": "A bold inquiry into why progress and poverty rise together, and what remedy might break the link.",
+  "era": "19th-century economy",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "Dense, ornate and argumentative, the book builds its case step by step through theory, historical examples and quoted authorities, so it reads slowly but with a clear sense of direction.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "poverty",
+   "land",
+   "wages",
+   "justice",
+   "taxation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To Fourth Edition",
+    "recap": "",
+    "note": "The author's preface to the fourth edition: the book's origins, its aims, and the scope of its argument.",
+    "anchor": "PREFACE TO FOURTH EDITION. The views herein set forth were"
+   },
+   {
+    "i": 1,
+    "label": "Book X — The Law Of Human Progress",
+    "recap": "",
+    "note": "Heading for the closing book on the law of human progress; its argument appears near the end.",
+    "anchor": "BOOK X.—THE LAW OF HUMAN PROGRESS. Chapter I.—The current theory"
+   },
+   {
+    "i": 2,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opens the book on wages and capital, framing the problem of poverty amid advancing wealth.",
+    "anchor": "BOOK I. WAGES AND CAPITAL. CHAPTER I.—THE CURRENT DOCTRINE—ITS INSUFFICIENCY."
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Defines wealth, capital, and wages, and surveys economists' conflicting definitions of capital.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that labor itself produces wages, with examples from self-employment to modern wage-paying.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues laborers need not be maintained from prior capital, since subsistence is produced at the same time.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Considers what capital actually does in production, and whether it truly limits industry or wages.",
+    "anchor": "CHAPTER V. THE REAL FUNCTIONS OF CAPITAL. It may now"
+   },
+   {
+    "i": 7,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Traces the Malthusian population theory, its origins, its influence, and its ties to the wage doctrine.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 8,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Tests the Malthusian theory against history and the causes of famine in India, China, and Ireland.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 9,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that analogies from plants and animals do not prove Malthus's theory, since man increases his own food.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Tests the population doctrine against facts and finds wealth per person grows with population in progressive societies.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 11,
+    "label": "Book III",
+    "recap": "",
+    "note": "Opens the laws of distribution, which the author says must be traced to find the cause of poverty.",
+    "anchor": "BOOK III. THE LAWS OF DISTRIBUTION. CHAPTER I.—THE INQUIRY NARROWED TO THE LAWS OF DISTRIBUTION—NECESSARY RELATION OF THESE LAWS. CHAPTER"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Shows current economics fails to explain distribution, and frames the inquiry around its laws.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Defines economic rent and states the law of rent, which fixes the landowners' share of produce.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 14,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Explores why interest is paid, arguing it arises from nature's reproductive power and from exchange.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Separates true interest from government debt, monopoly gains, and profits mistaken for interest.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 16,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "States the law of interest, showing it is set by the margin of cultivation and moves with wages.",
+    "anchor": "CHAPTER V. THE REAL FUNCTIONS OF CAPITAL. It may now"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Derives the law of wages from the margin of cultivation and examines wage differences between occupations.",
+    "anchor": "CHAPTER VI. WAGES AND THE LAW OF WAGES. We have"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Sets the laws of rent, wages, and interest side by side and shows how they correlate.",
+    "anchor": "CHAPTER VII. THE CORRELATION AND CO-ORDINATION OF THESE LAWS. The"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Summarizes the new theory of distribution and compares current economics' failure to Ptolemaic astronomy.",
+    "anchor": "CHAPTER VIII. THE STATICS OF THE PROBLEM THUS EXPLAINED. We"
+   },
+   {
+    "i": 20,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Opens Book IV on how material progress affects the distribution of wealth, with a Mill epigraph and a poem.",
+    "anchor": "BOOK IV. EFFECT OF MATERIAL PROGRESS UPON THE DISTRIBUTION OF WEALTH. CHAPTER I.—THE DYNAMICS OF THE PROBLEM YET TO SEEK. CHAPTER II.—EFFECT OF INCREASE OF"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that rent is what gains from progress, raising the question of what drives rent upward.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 22,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Shows population growth raises rent by lowering the margin of cultivation and localizing productive power in land.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 23,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues labor-saving improvements raise demand for land and rent without raising wages or interest.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 24,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Shows land speculation holds land out of use, pushing the margin down and squeezing wages and interest.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 25,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Names land speculation as the main cause of recurring depressions, rejecting overproduction and overconsumption theories.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 26,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Footnote on why speculative land prices stay high in new countries, as owners expect values to keep rising.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 27,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Footnote noting that by July 1879 a new period of activity had begun, with New York and Chicago real estate recovering.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 28,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 29,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 30,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Claims the problem behind recurring depressions is solved, and states the core thesis.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 31,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "States that wages tend toward a bare minimum because rent rises faster as productive power increases.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 32,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues progress should relieve poverty, since its gains would reach all labor if they were not intercepted.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 33,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Explains that land ownership intercepts progress's gains, so wages cannot rise and may fall toward slave levels.",
+    "anchor": "CHAPTER V. THE REAL FUNCTIONS OF CAPITAL. It may now"
+   },
+   {
+    "i": 34,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Notes that progress brings evils like subdivided labor, which reduce free workers toward servitude without its benefits.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 35,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Contrasts the self-sufficient savage with the civilized worker, who loses independence through specialized, dependent labor.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 36,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Tests the land-value tax against the canons of taxation: production, cost of collection, certainty, and equality.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 37,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Answers economists who endorsed the idea, and objections about separating land from improvements and political representation.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 38,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues land-value taxation would free production, open unused land, and raise wages.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 39,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues equal distribution would reduce poverty, raise labor's efficiency, and temper the pursuit of wealth.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 40,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Examines effects on landholders, homesteaders, farmers, and the wealthy, arguing none would be seriously injured.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 41,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Considers changes to government, justice, and social life, and how want corrupts character.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 42,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Critiques the evolutionary theory of progress, citing civilizations that stalled or collapsed after earlier advances.",
+    "anchor": "CHAPTER I. THE MALTHUSIAN THEORY, ITS GENESIS AND SUPPORT. Behind"
+   },
+   {
+    "i": 43,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues differences between civilizations come from social environment and association, not innate or hereditary differences.",
+    "anchor": "CHAPTER II. THE MEANING OF THE TERMS. Before proceeding further"
+   },
+   {
+    "i": 44,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Proposes the law of progress: association and equality advance civilization, while inequality and conflict halt it.",
+    "anchor": "CHAPTER III. WAGES NOT DRAWN FROM CAPITAL, BUT PRODUCED BY THE LABOR. The importance of"
+   },
+   {
+    "i": 45,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Warns modern civilization could decline as unequal wealth corrupts democracy, drawing on past collapses.",
+    "anchor": "CHAPTER IV. THE MAINTENANCE OF LABORERS NOT DRAWN FROM CAPITAL. But a stumbling block may"
+   },
+   {
+    "i": 46,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Presents liberty and justice as the central truth, linking land monopoly to poverty and social decline.",
+    "anchor": "CHAPTER V. THE REAL FUNCTIONS OF CAPITAL. It may now"
+   },
+   {
+    "i": 47,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Considers individual life, arguing the moral order implies hope for a life beyond death.",
+    "anchor": "CONCLUSION. THE PROBLEM OF INDIVIDUAL LIFE. My task is done."
+   }
+  ]
+ }
+}

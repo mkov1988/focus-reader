@@ -1,0 +1,134 @@
+{
+ "id": "66688",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook mentioned the edition's illustrations, the era was empty, and the recap for part 4 described the witch scene that comes before that part.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "'richly illustrated' describes the edition, not the book",
+   "old": "Beloved fairy tales of snow queens, mermaids and marsh kings, richly illustrated.",
+   "new": "Beloved fairy tales of snow queens, mermaids and marsh kings, full of wonder, wit and sorrow."
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Nineteenth-century Danish fairy tales"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens after the witch's bargain, as she drinks the potion at the prince's palace",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Longing for a prince and a human soul, the little mermaid goes to the sea-witch and asks for a way to live on land.",
+   "new": "Having traded her voice for legs, the little mermaid drinks the potion on the prince's steps, hoping to win his love and a soul.",
+   "anchor": "The sun had not yet risen when she arrived at"
+  }
+ ],
+ "page": {
+  "hook": "Beloved fairy tales of snow queens, mermaids and marsh kings, richly illustrated.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "eerie",
+   "romantic"
+  ],
+  "pacing": "Brisk, inventive tales of transformation, quest and rescue, with wry animal talk and some slower ornate passages, most notably in the long Wild Swans.",
+  "pace": 3,
+  "cast": [
+   "Gerda, a loyal little girl who sets out barefoot to find her friend",
+   "Kay, Gerda's neighbour, a boy whose heart and eye are struck by a mirror splinter",
+   "Snow Queen, a cold, beautiful woman who drives a white sledge",
+   "Little Mermaid, the youngest sea-king's daughter, who longs for the human world",
+   "Elise, a princess with eleven brothers and a cruel stepmother",
+   "Karen, a poor girl who dearly wants a pair of red shoes"
+  ],
+  "themes": [
+   "transformation",
+   "faith",
+   "love",
+   "sacrifice",
+   "pride"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Tale Told by Storks",
+    "recap": "Storks on a rooftop swap old stories, and one tells of a princess who vanished into the northern moor.",
+    "note": "",
+    "anchor": "The storks tell their young ones ever so many fairy"
+   },
+   {
+    "i": 1,
+    "label": "A Barley-Corn Bargain",
+    "recap": "A childless wife longs for a child and gets a strange seed from a witch, which brings a tiny girl into her home.",
+    "note": "",
+    "anchor": "Once upon a time there lived a young wife who"
+   },
+   {
+    "i": 2,
+    "label": "The Wicked Mirror",
+    "recap": "A magician's mirror twists everything it reflects, and when it breaks its splinters scatter across the world, with Kay and Gerda among those they touch.",
+    "note": "",
+    "anchor": "Listen! We are beginning our story! When we arrive at"
+   },
+   {
+    "i": 3,
+    "label": "Under the Sea",
+    "recap": "In a palace beneath the waves, the youngest sea-king's daughter waits her turn to rise to the surface and see the human world.",
+    "note": "",
+    "anchor": "Far out in the wide sea,--where the water is blue"
+   },
+   {
+    "i": 4,
+    "label": "A Price for Legs",
+    "recap": "Longing for a prince and a human soul, the little mermaid goes to the sea-witch and asks for a way to live on land.",
+    "note": "",
+    "anchor": "The sun had not yet risen when she arrived at"
+   },
+   {
+    "i": 5,
+    "label": "Storks on the Roof",
+    "recap": "A stork family nests above a town, and the children below begin singing a mocking rhyme about the young birds.",
+    "note": "",
+    "anchor": "On the roof of a house situated at the extremity"
+   },
+   {
+    "i": 6,
+    "label": "The Emperor's Nightingale",
+    "recap": "A Chinese emperor reads of a nightingale whose song is said to be the best in his realm, and his court cannot find her.",
+    "note": "",
+    "anchor": "[Illustration: ‘OH! HOW PRETTY THAT IS!’ HE WOULD SAY] THE"
+   },
+   {
+    "i": 7,
+    "label": "Silent Work with Nettles",
+    "recap": "Elise, bound to silence, gathers stinging nettles to weave shirts that might free her brothers from their spell.",
+    "note": "",
+    "anchor": "And at the same moment the fairy touched Elise’s hands"
+   },
+   {
+    "i": 8,
+    "label": "Dancing in Red Shoes",
+    "recap": "Karen, a poor girl, loves her fine red shoes too much, and they begin to bring her trouble she cannot stop.",
+    "note": "",
+    "anchor": "She was very much frightened, and tried to throw off"
+   },
+   {
+    "i": 9,
+    "label": "Trunk Among the Turks",
+    "recap": "A merchant's son, left with nothing, travels to Turkey in a magic trunk and tries to win a princess with a story.",
+    "note": "",
+    "anchor": "All the Turks jumped up to look, so hastily that"
+   }
+  ]
+ }
+}

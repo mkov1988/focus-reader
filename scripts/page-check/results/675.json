@@ -1,0 +1,236 @@
+{
+ "id": "675",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Notes for chapters I–VII were shifted one chapter off and chapter VII had no note; realigned them.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "crossing and Boston arrival come in the next chapter",
+   "index": 1,
+   "part_field": "note",
+   "old": "The voyage from Liverpool: a cramped stateroom, a rough crossing, seasickness, a grounding, and arrival at Boston.",
+   "new": "Leaving Liverpool: the cramped stateroom, the ship's saloon, and the departure.",
+   "anchor": "CHAPTER I GOING AWAY I SHALL never forget the one-fourth"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Boston, chapter is the crossing",
+   "index": 2,
+   "part_field": "note",
+   "old": "Boston's customs, churches and public charities, including the blind asylum, Laura Bridgman, and the South Boston institutions.",
+   "new": "The Atlantic crossing: shipboard dinners, a fierce storm, seasickness, a grounding near Halifax, and arrival at Boston.",
+   "anchor": "CHAPTER II THE PASSAGE OUT WE all dined together that"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Lowell, chapter is Boston",
+   "index": 3,
+   "part_field": "note",
+   "old": "A railroad journey to Lowell, its factories, the mill girls' lodgings, and their literary magazine.",
+   "new": "Boston's courteous officials, churches and public charities, including the blind asylum, Laura Bridgman, and the South Boston institutions.",
+   "anchor": "CHAPTER III BOSTON _In_ all the public establishments of America,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, this one is Lowell",
+   "index": 4,
+   "part_field": "note",
+   "old": "Worcester, Hartford's asylum and prison, New Haven, and the steamboat passage into New York harbour.",
+   "new": "A railroad journey to Lowell, its factories, the mill girls' lodgings, and their literary magazine.",
+   "anchor": "CHAPTER IV AN AMERICAN RAILROAD. LOWELL AND ITS FACTORY SYSTEM BEFORE leaving Boston, I devoted"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes New York, chapter is the New England journey",
+   "index": 5,
+   "part_field": "note",
+   "old": "New York's streets, the Tombs prison, the Five Points slums, asylums and theatres.",
+   "new": "Worcester, Hartford's asylum and prison, New Haven, and the steamboat passage into New York harbour.",
+   "anchor": "CHAPTER V WORCESTER. THE CONNECTICUT RIVER. HARTFORD. NEW HAVEN. TO NEW YORK LEAVING Boston on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Philadelphia, chapter is New York",
+   "index": 6,
+   "part_field": "note",
+   "old": "Journey to Philadelphia, its bank and character, and the Eastern Penitentiary's solitary system and prisoners.",
+   "new": "New York's streets, the Tombs prison, the Five Points slums, asylums and theatres.",
+   "anchor": "CHAPTER VI NEW YORK THE beautiful metropolis of America is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing (empty recap instead)",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "Journey to Philadelphia, its bank and character, and the Eastern Penitentiary's solitary system and prisoners.",
+   "anchor": "CHAPTER VII PHILADELPHIA, AND ITS SOLITARY PRISON THE journey from"
+  }
+ ],
+ "page": {
+  "hook": "Dickens crosses the Atlantic and journeys through 1840s America, recording its wonders, follies, and shames.",
+  "era": "1842 America",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "funny"
+  ],
+  "pacing": "Talky, ornate and digressive, mixing long reflective passages with brisk anecdotes and comic scenes, it reads at an unhurried pace, with the slavery chapter the most urgent.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "travel",
+   "slavery",
+   "democracy",
+   "institutions",
+   "manners"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The “Charles Dickens” Edition Of “American Notes”",
+    "recap": "",
+    "note": "Two prefaces to later editions restating Dickens's fondness for America and his right to frank criticism.",
+    "anchor": "PREFACE TO THE “CHARLES DICKENS” EDITION OF “AMERICAN NOTES” MY"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The voyage from Liverpool: a cramped stateroom, a rough crossing, seasickness, a grounding, and arrival at Boston.",
+    "anchor": "CHAPTER I GOING AWAY I SHALL never forget the one-fourth"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Boston's customs, churches and public charities, including the blind asylum, Laura Bridgman, and the South Boston institutions.",
+    "anchor": "CHAPTER II THE PASSAGE OUT WE all dined together that"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "A railroad journey to Lowell, its factories, the mill girls' lodgings, and their literary magazine.",
+    "anchor": "CHAPTER III BOSTON _In_ all the public establishments of America,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Worcester, Hartford's asylum and prison, New Haven, and the steamboat passage into New York harbour.",
+    "anchor": "CHAPTER IV AN AMERICAN RAILROAD. LOWELL AND ITS FACTORY SYSTEM BEFORE leaving Boston, I devoted"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "New York's streets, the Tombs prison, the Five Points slums, asylums and theatres.",
+    "anchor": "CHAPTER V WORCESTER. THE CONNECTICUT RIVER. HARTFORD. NEW HAVEN. TO NEW YORK LEAVING Boston on"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Journey to Philadelphia, its bank and character, and the Eastern Penitentiary's solitary system and prisoners.",
+    "anchor": "CHAPTER VI NEW YORK THE beautiful metropolis of America is"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII PHILADELPHIA, AND ITS SOLITARY PRISON THE journey from"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Washington's Capitol, Congress, the President's levee, and a warm farewell to Washington Irving.",
+    "anchor": "CHAPTER VIII WASHINGTON. THE LEGISLATURE. AND THE PRESIDENT’S HOUSE WE"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Night steamer, a rough Virginia coach ride, Richmond and slavery, then Baltimore and the Harrisburg mail.",
+    "anchor": "CHAPTER IX A NIGHT STEAMER ON THE POTOMAC RIVER. VIRGINIA ROAD, AND A BLACK DRIVER."
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Crowded canal boat life, rail over the Alleghanies, and arrival at Pittsburg.",
+    "anchor": "CHAPTER X SOME FURTHER ACCOUNT OF THE CANAL BOAT, ITS DOMESTIC ECONOMY, AND ITS PASSENGERS."
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Steamboat from Pittsburg to Cincinnati: river scenery, an emigrant family, a temperance parade, and free schools.",
+    "anchor": "CHAPTER XI FROM PITTSBURG TO CINCINNATI IN A WESTERN STEAMBOAT. CINCINNATI THE Messenger was one"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Steamboats to Louisville and St. Louis, a Choctaw chief, the muddy Mississippi at Cairo, and a Kentucky giant.",
+    "anchor": "CHAPTER XII FROM CINCINNATI TO LOUISVILLE IN ANOTHER WESTERN STEAMBOAT; AND FROM LOUISVILLE TO ST."
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "A jaunt across swampy country to the Looking-Glass Prairie, a phrenologist at an inn, and the return to St. Louis.",
+    "anchor": "CHAPTER XIII A JAUNT TO THE LOOKING-GLASS PRAIRIE AND BACK I MAY premise that the"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Back to Cincinnati, stagecoach travel through Ohio to Sandusky, a Lake Erie steamer, and arrival at Niagara.",
+    "anchor": "CHAPTER XIV RETURN TO CINCINNATI. A STAGE-COACH RIDE FROM THAT CITY TO COLUMBUS, AND THENCE"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Niagara's defaced visitor book and deserters, then Toronto, Kingston, Montreal, and a view from Quebec's citadel.",
+    "anchor": "CHAPTER XV IN CANADA; TORONTO; KINGSTON; MONTREAL; QUEBEC; ST. JOHN’S. IN THE UNITED STATES AGAIN;"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The voyage home: the long-awaited wind, shipboard diversions, steerage emigrants, and arrival at Liverpool.",
+    "anchor": "CHAPTER XVI THE PASSAGE HOME I NEVER had so much"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "An attack on American slavery: its defenders' arguments, runaway-slave notices, and newspaper reports of violence.",
+    "anchor": "CHAPTER XVII SLAVERY THE upholders of slavery in America—of the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Final reflections on Americans: warm but distrustful, prizing smartness, harmed by a corrupt press; also manners and public health.",
+    "anchor": "CHAPTER XVIII CONCLUDING REMARKS THERE are many passages in this"
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "1094",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: part 2's recap had Cosroe holding court, but the part opens with him marching to join Tamburlaine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Cosroe is marching to join Tamburlaine, not holding court",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Cosroe holds court at Persepolis while his brother Mycetes is in disarray, and Tamburlaine's friends press their own claims to kingship.",
+   "new": "Cosroe marches to join Tamburlaine against his brother Mycetes, while Tamburlaine's friends dream aloud of being kings themselves.",
+   "anchor": "Enter COSROE, MENAPHON, ORTYGIUS, and CENEUS, with SOLDIERS. COSROE. Thus"
+  }
+ ],
+ "page": {
+  "hook": "A Scythian shepherd rises by sword and terror to become the scourge of kings.",
+  "era": "ancient Scythia and Asia",
+  "voice": "play",
+  "moods": [
+   "thrilling",
+   "tragic",
+   "grim"
+  ],
+  "pacing": "The early scenes move briskly with plot and rhetoric, then the later stretches slow into long speeches and bloody spectacle.",
+  "pace": 4,
+  "cast": [
+   "Tamburlaine, a Scythian shepherd turned raider with vast ambitions",
+   "Zenocrate, daughter of the Soldan of Egypt",
+   "Theridamas, Persian captain sent to capture Tamburlaine",
+   "Mycetes, foolish and vain king of Persia",
+   "Cosroe, Mycetes's ambitious brother",
+   "Bajazeth, proud emperor of the Turks"
+  ],
+  "themes": [
+   "ambition",
+   "power",
+   "conquest",
+   "cruelty",
+   "glory"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A King's Complaint",
+    "recap": "Mycetes, the foolish king of Persia, frets over the Scythian raider Tamburlaine and sends his general Theridamas to bring him in.",
+    "note": "",
+    "anchor": "Enter MYCETES, COSROE, MEANDER, THERIDAMAS, ORTYGIUS, CENEUS, MENAPHON, with others."
+   },
+   {
+    "i": 1,
+    "label": "The Shepherd's Prize",
+    "recap": "Tamburlaine seizes treasure and the Egyptian princess Zenocrate, and declares his ambition to rise above all kings.",
+    "note": "",
+    "anchor": "Enter TAMBURLAINE leading ZENOCRATE, TECHELLES, USUMCASANE, AGYDAS, MAGNETES, LORDS, and"
+   },
+   {
+    "i": 2,
+    "label": "Ambition Among Brothers",
+    "recap": "Cosroe holds court at Persepolis while his brother Mycetes is in disarray, and Tamburlaine's friends press their own claims to kingship.",
+    "note": "",
+    "anchor": "Enter COSROE, MENAPHON, ORTYGIUS, and CENEUS, with SOLDIERS. COSROE. Thus"
+   },
+   {
+    "i": 3,
+    "label": "Battle for Persia",
+    "recap": "Persian forces and Tamburlaine's army meet in battle, with the crown of Persia at stake.",
+    "note": "",
+    "anchor": "TAMBURLAINE. The thirst of reign and sweetness of a crown,"
+   },
+   {
+    "i": 4,
+    "label": "The Turkish Siege",
+    "recap": "Bajazeth, emperor of the Turks, besieges Constantinople, hears of Tamburlaine's rise, and mocks the upstart while boasting of his forces.",
+    "note": "",
+    "anchor": "Enter BAJAZETH, the KINGS OF FEZ, MOROCCO, and ARGIER, with"
+   },
+   {
+    "i": 5,
+    "label": "Black Tents",
+    "recap": "Tamburlaine besieges Damascus, where the governor and the city's virgins plead for mercy, while he treats a captive rival with cruelty.",
+    "note": "",
+    "anchor": "Enter TAMBURLAINE, TECHELLES, THERIDAMAS, USUMCASANE, ZENOCRATE, ANIPPE, two MOORS drawing"
+   }
+  ]
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "id": "70079",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Many part titles came from cross-references inside the text (e.g. 'Chapter 15).'), so they named the wrong chapter or were sentence fragments. They are retitled as continuations of the right chapter, or as Notes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 1, not Chapter 3; title is a sentence fragment",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter 3 — In Association With Antonio De Simone, Leconte Also",
+   "new": "Chapter 1 (continued)",
+   "anchor": "Chapter 3). In association with Antonio de Simone, Leconte also"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 2, not Chapter 6; title is a sentence fragment",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter 6 — Deriving From The More Utilitarian Arcuated Models Provided",
+   "new": "Chapter 2 (continued)",
+   "anchor": "Chapter 6). Deriving from the more utilitarian arcuated models provided"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 2, not Chapter 20",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter 20",
+   "new": "Chapter 2 (continued)",
+   "anchor": "Chapter 20). The rapid deterioration of rationalist Grecian standards, which"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 4, not Chapter 9",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter 9",
+   "new": "Chapter 4 (continued)",
+   "anchor": "Chapter 9). Soane in his latest work seems at times"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 6, not Chapter 10",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chapter 10",
+   "new": "Chapter 6 (continued)",
+   "anchor": "Chapter 10). If early illustrations of the Picturesque point of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 6, not Chapter 8",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter 8",
+   "new": "Chapter 6 (continued)",
+   "anchor": "Chapter 8). In England the Picturesque and the Gothic Revival"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 8, not Chapter 11",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter 11",
+   "new": "Chapter 8 (continued)",
+   "anchor": "Chapter 11). Vaudremer’s work may have had some influence, around"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 9, not Chapter 10",
+   "index": 18,
+   "part_field": "label",
+   "old": "Chapter 10",
+   "new": "Chapter 9 (continued)",
+   "anchor": "Chapter 10). If early illustrations of the Picturesque point of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 9, not Chapter 15",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter 15",
+   "new": "Chapter 9 (continued)",
+   "anchor": "Chapter 15). The Second Empire episode in the United States"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 10, not Chapter 15; title is a sentence fragment",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chapter 15 — But The Solid, Compactly Planned, And Simply Detailed",
+   "new": "Chapter 10 (continued)",
+   "anchor": "Chapter 15). But the solid, compactly planned, and simply detailed"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 10, not Chapter 11; title is a sentence fragment",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chapter 11 — Moreover, The Detailing Is Of A Distinctly French",
+   "new": "Chapter 10 (continued)",
+   "anchor": "Chapter 11). Moreover, the detailing is of a distinctly French"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 10, not Chapter 15; title is a sentence fragment",
+   "index": 23,
+   "part_field": "label",
+   "old": "Chapter 15 — Here The Plain Row Of Small London Shops That He Built At",
+   "new": "Chapter 10 (continued)",
+   "anchor": "Chapter 15). Here the plain row of small London shops"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 10, not Chapter 14",
+   "index": 24,
+   "part_field": "label",
+   "old": "Chapter 14",
+   "new": "Chapter 10 (continued)",
+   "anchor": "Chapter 14). Godwin in two rather modest town halls, one"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 11, not Chapter 14",
+   "index": 26,
+   "part_field": "label",
+   "old": "Chapter 14",
+   "new": "Chapter 11 (continued)",
+   "anchor": "Chapter 14). Godwin in two rather modest town halls, one"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 14, not Chapter 22",
+   "index": 30,
+   "part_field": "label",
+   "old": "Chapter 22",
+   "new": "Chapter 14 (continued)",
+   "anchor": "Chapter 22). If in some technical respects the Chicago skyscraper"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 15, not Chapter 13; title is a sentence fragment",
+   "index": 32,
+   "part_field": "label",
+   "old": "Chapter 13 — But When Burnham At This Point Offered To Send Wright To",
+   "new": "Chapter 15 (continued)",
+   "anchor": "Chapter 13). But when Burnham at this point offered to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 15, not Chapter 24; title is a sentence fragment",
+   "index": 33,
+   "part_field": "label",
+   "old": "Chapter 24 — His Increasing Material Success After The Opening Years Of",
+   "new": "Chapter 15 (continued)",
+   "anchor": "Chapter 24). His increasing material success after the opening years"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 15, not Chapter 19; title is a sentence fragment",
+   "index": 34,
+   "part_field": "label",
+   "old": "Chapter 19 — Three Houses By Ashbee Side By Side In Cheyne Walk In",
+   "new": "Chapter 15 (continued)",
+   "anchor": "Chapter 19). Three houses by Ashbee side by side in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 17, not Chapter 20; title is a sentence fragment",
+   "index": 37,
+   "part_field": "label",
+   "old": "Chapter 20 — Only His Pavilion Of The Plastic Arts Of 1901 At Darmstadt",
+   "new": "Chapter 17 (continued)",
+   "anchor": "Chapter 20). Only his Pavilion of the Plastic Arts of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 18, not Chapter 21",
+   "index": 39,
+   "part_field": "label",
+   "old": "Chapter 21",
+   "new": "Chapter 18 (continued)",
+   "anchor": "Chapter 21). While some influence from their juniors can be"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 18, not Chapter 7",
+   "index": 40,
+   "part_field": "label",
+   "old": "Chapter 7",
+   "new": "Chapter 18 (continued)",
+   "anchor": "CHAPTER 7 BUILDING WITH IRON AND GLASS: 1790-1855 ARCHITECTURAL history"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 18, not Chapter 19; title is a sentence fragment",
+   "index": 41,
+   "part_field": "label",
+   "old": "Chapter 19 — When Perret Erected The Church Of Notre-Dame At Le Raincy,",
+   "new": "Chapter 18 (continued)",
+   "anchor": "Chapter 19). When Perret erected the church of Notre-Dame at"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter 20, not Chapter 17",
+   "index": 43,
+   "part_field": "label",
+   "old": "Chapter 17",
+   "new": "Chapter 20 (continued)",
+   "anchor": "CHAPTER 17 THE SPREAD OF THE ART NOUVEAU: THE WORK"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the endnotes, not Chapter 12",
+   "index": 50,
+   "part_field": "label",
+   "old": "Chapter 12",
+   "new": "Notes",
+   "anchor": "Chapter 12). The similarity to the Northern Renaissance mode of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part continues the endnotes, not Chapter 3",
+   "index": 51,
+   "part_field": "label",
+   "old": "Chapter 3",
+   "new": "Notes (continued)",
+   "anchor": "CHAPTER 3 FRANCE AND THE REST OF THE CONTINENT BEFORE"
+  }
+ ],
+ "page": {
+  "hook": "A sweeping survey of two centuries of architecture, tracing how buildings mirror the shifting spirit of their age.",
+  "era": "19th-20th century Europe and America",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A dense, expository survey moving steadily through named architects, buildings and dates with little narrative drive, followed by notes, bibliography and index.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "architecture",
+   "revival",
+   "modernism",
+   "style",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Second Edition",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE TO THE SECOND EDITION _THE present edition is no"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Traces Romantic Classicism from Rome and Paris through Soufflot, Ledoux and Boullée, set against the Picturesque counter-current.",
+    "anchor": "INTRODUCTION THE round numbers of chronology have no necessary significance"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Surveys building around 1800 in England, America, Russia and Napoleonic France, with Soane, Nash and Latrobe.",
+    "anchor": "CHAPTER 1 ROMANTIC CLASSICISM AROUND 1800 DESPITE the drastically reduced"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 3 — In Association With Antonio De Simone, Leconte Also",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 3). In association with Antonio de Simone, Leconte also"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Examines Durand's treatise and its influence in Germany, Denmark, Greece, Austria, Scandinavia and the Netherlands, with Klenze and Schinkel.",
+    "anchor": "CHAPTER 2 THE DOCTRINE OF J.-N.-L. DURAND AND ITS APPLICATION"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 6 — Deriving From The More Utilitarian Arcuated Models Provided",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 6). Deriving from the more utilitarian arcuated models provided"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 20",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 20). The rapid deterioration of rationalist Grecian standards, which"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "French architecture after Waterloo: Restoration churches, July Monarchy institutions, prisons and asylums, and Hittorff.",
+    "anchor": "CHAPTER 3 FRANCE AND THE REST OF THE CONTINENT BEFORE"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 4 GREAT BRITAIN IN English terminology, the most productive"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 9). Soane in his latest work seems at times"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 5 THE NEW WORLD IN varying degree Romantic Classicism"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 6 THE PICTURESQUE AND THE GOTHIC REVIVAL THE principal"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 10). If early illustrations of the Picturesque point of"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 8). In England the Picturesque and the Gothic Revival"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 7 BUILDING WITH IRON AND GLASS: 1790-1855 ARCHITECTURAL history"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 8). In England the Picturesque and the Gothic Revival"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 11). Vaudremer’s work may have had some influence, around"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 9). Soane in his latest work seems at times"
+   },
+   {
+    "i": 18,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 10). If early illustrations of the Picturesque point of"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 15). The Second Empire episode in the United States"
+   },
+   {
+    "i": 20,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 10). If early illustrations of the Picturesque point of"
+   },
+   {
+    "i": 21,
+    "label": "Chapter 15 — But The Solid, Compactly Planned, And Simply Detailed",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 15). But the solid, compactly planned, and simply detailed"
+   },
+   {
+    "i": 22,
+    "label": "Chapter 11 — Moreover, The Detailing Is Of A Distinctly French",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 11). Moreover, the detailing is of a distinctly French"
+   },
+   {
+    "i": 23,
+    "label": "Chapter 15 — Here The Plain Row Of Small London Shops That He Built At",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 15). Here the plain row of small London shops"
+   },
+   {
+    "i": 24,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 14). Godwin in two rather modest town halls, one"
+   },
+   {
+    "i": 25,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 11). Vaudremer’s work may have had some influence, around"
+   },
+   {
+    "i": 26,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 14). Godwin in two rather modest town halls, one"
+   },
+   {
+    "i": 27,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 12). The similarity to the Northern Renaissance mode of"
+   },
+   {
+    "i": 28,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 13 H. H. RICHARDSON AND McKIM, MEAD & WHITE"
+   },
+   {
+    "i": 29,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 14). Godwin in two rather modest town halls, one"
+   },
+   {
+    "i": 30,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 22). If in some technical respects the Chicago skyscraper"
+   },
+   {
+    "i": 31,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 15). The Second Empire episode in the United States"
+   },
+   {
+    "i": 32,
+    "label": "Chapter 13 — But When Burnham At This Point Offered To Send Wright To",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 13). But when Burnham at this point offered to"
+   },
+   {
+    "i": 33,
+    "label": "Chapter 24 — His Increasing Material Success After The Opening Years Of",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 24). His increasing material success after the opening years"
+   },
+   {
+    "i": 34,
+    "label": "Chapter 19 — Three Houses By Ashbee Side By Side In Cheyne Walk In",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 19). Three houses by Ashbee side by side in"
+   },
+   {
+    "i": 35,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 16 THE BEGINNINGS OF THE ART NOUVEAU: VICTOR HORTA"
+   },
+   {
+    "i": 36,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 17 THE SPREAD OF THE ART NOUVEAU: THE WORK"
+   },
+   {
+    "i": 37,
+    "label": "Chapter 20 — Only His Pavilion Of The Plastic Arts Of 1901 At Darmstadt",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 20). Only his Pavilion of the Plastic Arts of"
+   },
+   {
+    "i": 38,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 18 MODERN ARCHITECTS OF THE FIRST GENERATION IN FRANCE:"
+   },
+   {
+    "i": 39,
+    "label": "Chapter 21",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 21). While some influence from their juniors can be"
+   },
+   {
+    "i": 40,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 7 BUILDING WITH IRON AND GLASS: 1790-1855 ARCHITECTURAL history"
+   },
+   {
+    "i": 41,
+    "label": "Chapter 19 — When Perret Erected The Church Of Notre-Dame At Le Raincy,",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 19). When Perret erected the church of Notre-Dame at"
+   },
+   {
+    "i": 42,
+    "label": "Chapter 20",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 20). The rapid deterioration of rationalist Grecian standards, which"
+   },
+   {
+    "i": 43,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 17 THE SPREAD OF THE ART NOUVEAU: THE WORK"
+   },
+   {
+    "i": 44,
+    "label": "Chapter 21",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 21). While some influence from their juniors can be"
+   },
+   {
+    "i": 45,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "Early work of Gropius, Le Corbusier, Mies and the Dutch architects, from the 1922 Chicago project through the 1920s.",
+    "anchor": "Chapter 22). If in some technical respects the Chicago skyscraper"
+   },
+   {
+    "i": 46,
+    "label": "Chapter 23",
+    "recap": "",
+    "note": "Later work of the second-generation leaders, including exile, America, and Le Corbusier's late sculptural buildings.",
+    "anchor": "CHAPTER 23 LATER WORK OF THE LEADERS OF THE SECOND"
+   },
+   {
+    "i": 47,
+    "label": "Chapter 24",
+    "recap": "",
+    "note": "Traditional twentieth-century architecture surveyed by country, from Scandinavia and America to England and Italy, and its decline.",
+    "anchor": "CHAPTER 24 ARCHITECTURE CALLED TRADITIONAL IN THE TWENTIETH CENTURY THROUGH"
+   },
+   {
+    "i": 48,
+    "label": "Chapter 25",
+    "recap": "",
+    "note": "Mid-century building by type: cities, housing, skyscrapers, factories, schools, churches, airports and houses worldwide.",
+    "anchor": "CHAPTER 25 ARCHITECTURE AT THE MID CENTURY TO describe the"
+   },
+   {
+    "i": 49,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "Reviews architectural doctrine and taste since the first edition, noting new architects and a shift toward rough materials.",
+    "anchor": "EPILOGUE THE five years since the original edition of this"
+   },
+   {
+    "i": 50,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter 12). The similarity to the Northern Renaissance mode of"
+   },
+   {
+    "i": 51,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 3 FRANCE AND THE REST OF THE CONTINENT BEFORE"
+   }
+  ]
+ }
+}

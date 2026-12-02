@@ -1,0 +1,129 @@
+{
+ "id": "16927",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two parts had footnote fragments as titles and notes describing earlier sections; fixed both.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray footnote reference, not the section",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chap 81",
+   "new": "The Trial of Annius Faustus",
+   "anchor": "chap. 81. [217] Which dethroned Nero. [218] III Cyrenaica, XXII"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a Book I scene; text here is Book II",
+   "index": 3,
+   "part_field": "note",
+   "old": "Otho's dinner guests flee as soldiers riot, and Otho struggles to calm his troops and protect the senators.",
+   "new": "The informer Annius Faustus on trial in Rome, then Otho's preparations and the opening of the war against Vitellius.",
+   "anchor": "chap. 81. [217] Which dethroned Nero. [218] III Cyrenaica, XXII"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray footnote reference, not the section",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chap 57",
+   "new": "The Flavians Advance on Rome",
+   "anchor": "chap. 57). [211] Cp. chaps. 63 and 64. THE SACK"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes earlier Book III events, not this section",
+   "index": 5,
+   "part_field": "note",
+   "old": "Caecina's treachery, the Ravenna fleet's defection, and Valens' slow march toward the front.",
+   "new": "The Flavian army's halt at Ocriculum, the struggle for Rome, the burning of the Capitol and the last days of Vitellius.",
+   "anchor": "chap. 57). [211] Cp. chaps. 63 and 64. THE SACK"
+  }
+ ],
+ "page": {
+  "hook": "Tacitus turns his unsparing gaze on Rome's year of four emperors, when armies made and unmade rulers amid civil bloodshed.",
+  "era": "Rome, A.D. 69",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "Discursive prefaces give way to a brisk, eventful account of campaigns, betrayals and sieges, with sharp moral commentary and frequent speeches.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "power",
+   "betrayal",
+   "war",
+   "ambition",
+   "corruption"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Fyfe's introduction: Tacitus' career, moral purpose, view of the Empire and style, with the lost Annals and Agricola.",
+    "anchor": "INTRODUCTION Tacitus held the consulship under Nerva in the year"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Tacitus' preface: why he writes of Galba, Otho and Vitellius, and the disasters he will record.",
+    "anchor": "PREFACE [A.D. 69.] I propose to begin my narrative with"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "Opens with Vespasian and Titus in the East, and Titus' cautious journey toward Rome after Galba's murder.",
+    "anchor": "BOOK II VESPASIAN AND THE EAST Meanwhile, on the other"
+   },
+   {
+    "i": 3,
+    "label": "Chap 81",
+    "recap": "",
+    "note": "Otho's dinner guests flee as soldiers riot, and Otho struggles to calm his troops and protect the senators.",
+    "anchor": "chap. 81. [217] Which dethroned Nero. [218] III Cyrenaica, XXII"
+   },
+   {
+    "i": 4,
+    "label": "Book III",
+    "recap": "",
+    "note": "Flavian generals debate whether to wait for reinforcements or strike directly into Italy.",
+    "anchor": "BOOK III ANTONIUS' ADVANCE On the Flavian side the generals"
+   },
+   {
+    "i": 5,
+    "label": "Chap 57",
+    "recap": "",
+    "note": "Caecina's treachery, the Ravenna fleet's defection, and Valens' slow march toward the front.",
+    "anchor": "chap. 57). [211] Cp. chaps. 63 and 64. THE SACK"
+   },
+   {
+    "i": 6,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Rome after Vitellius' fall, its violence and greed, and the start of the Batavian rising.",
+    "anchor": "BOOK IV ROME AFTER THE FALL OF VITELLIUS (January-July, A.D."
+   },
+   {
+    "i": 7,
+    "label": "Book V",
+    "recap": "",
+    "note": "Titus' Judaean campaign, then Jewish origins, customs, geography and the defences of Jerusalem.",
+    "anchor": "BOOK V THE CONQUEST OF JUDAEA Early in this same"
+   }
+  ]
+ }
+}

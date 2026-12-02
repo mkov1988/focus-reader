@@ -1,0 +1,119 @@
+{
+ "id": "10219",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a period, and the Guilt and Sorrow recap gave away the sailor's confession.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a place, not an era",
+   "old": "English Lake District",
+   "new": "Late 18th-century England"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the sailor's later confession",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A homeless sailor crosses Salisbury Plain, meets a woman and hears her life story of loss, poverty and wandering, then reveals his own grief and guilt.",
+   "new": "A homeless former sailor crosses Salisbury Plain, meets a vagrant woman and hears her life story of loss, poverty and wandering.",
+   "anchor": "A traveller on the skirt of Sarum's Plain Pursued his"
+  }
+ ],
+ "page": {
+  "hook": "Wordsworth's early poems of childhood, nature, and memory among the English lakes.",
+  "era": "English Lake District",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "A dense, scholarly preface and variant readings give way to ornate blank verse, long narrative poems and plainer singsong ballads, so the pace varies but stays steady and unhurried.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "nature",
+   "memory",
+   "poverty",
+   "childhood",
+   "suffering"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface",
+    "recap": "William Knight describes his earlier Wordsworth editions and explains how this 1896 edition revises them, covering the chronological arrangement, the final text, variant readings and notes.",
+    "note": "",
+    "anchor": "During the decade between 1879 and 1889 I was engaged"
+   },
+   {
+    "i": 1,
+    "label": "An Evening Walk",
+    "recap": "The young Wordsworth addresses a friend and recalls the lake scenery of his boyhood, describing evening landscapes and the pleasures of wandering through them.",
+    "note": "",
+    "anchor": "Far from my dearest Friend, 'tis mine to rove Through"
+   },
+   {
+    "i": 2,
+    "label": "Descriptive Sketches",
+    "recap": "Variant readings show how Wordsworth rewrote the storm and bridge passages of this travel poem across several editions.",
+    "note": "",
+    "anchor": "When rueful moans along the forest swell Protracted, and the"
+   },
+   {
+    "i": 3,
+    "label": "Guilt and Sorrow",
+    "recap": "A homeless sailor crosses Salisbury Plain, meets a woman and hears her life story of loss, poverty and wandering, then reveals his own grief and guilt.",
+    "note": "",
+    "anchor": "A traveller on the skirt of Sarum's Plain Pursued his"
+   },
+   {
+    "i": 4,
+    "label": "The Borderers",
+    "recap": "A verse tragedy in which the Borderer captain Marmaduke is swayed by his companion Oswald over the fate of the blind old Herbert.",
+    "note": "",
+    "anchor": "LACY The Troop will be impatient; let us hie Back"
+   },
+   {
+    "i": 5,
+    "label": "Anecdote for Fathers",
+    "recap": "A father walks with his five-year-old son and questions him about which place he prefers and why, in a short ballad about a child's reasons.",
+    "note": "",
+    "anchor": "I have a boy of five years old; His face"
+   },
+   {
+    "i": 6,
+    "label": "The Thorn",
+    "recap": "A talkative narrator describes a twisted, moss-covered thorn, a mossy mound and a muddy pond, along with the local tales attached to them.",
+    "note": "",
+    "anchor": "I \"There is a Thorn--it looks so old, In truth,"
+   },
+   {
+    "i": 7,
+    "label": "Goody Blake and Harry Gill",
+    "recap": "A ballad about a prosperous farmer who lies in wait to catch a poor old woman taking sticks from his hedge, and about what follows.",
+    "note": "",
+    "anchor": "Oh! what's the matter? what's the matter? What is't that"
+   },
+   {
+    "i": 8,
+    "label": "The Idiot Boy",
+    "recap": "Betty Foy sends her simple-minded son Johnny on horseback to fetch a doctor for her sick neighbour Susan Gale, in a long comic ballad.",
+    "note": "",
+    "anchor": "'Tis eight o'clock,--a clear March night, The moon is up,--the"
+   },
+   {
+    "i": 9,
+    "label": "The Old Cumberland Beggar",
+    "recap": "The poet watches an aged beggar gather scraps along the highway and reflects on how the community treats him and what he gives it.",
+    "note": "",
+    "anchor": "I saw an aged Beggar in my walk; And he"
+   }
+  ]
+ }
+}

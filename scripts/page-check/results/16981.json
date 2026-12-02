@@ -1,0 +1,136 @@
+{
+ "id": "16981",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two recaps fixed: Misery's cunning brother does not help, and the lamb is the girl's enchanted brother, not a pet.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the cunning brother does not try to help; recap also runs ahead of the story",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A kind peasant gets stuck with a miserable companion who drains him of everything, and his cunning brother tries to help.",
+   "new": "A kind peasant sinks into poverty while his cunning brother grows rich in town and looks down on him.",
+   "anchor": "Once upon a time there were two brothers, peasants, and"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the lamb is her enchanted brother, not a pet",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A fine gentleman finds a weeping girl and her pet lamb on the plain and offers to take them home.",
+   "new": "A fine gentleman finds a weeping girl on the plain with a white lamb, her enchanted brother, and offers to take them home.",
+   "anchor": "Presently a fine gentleman came riding by on his big"
+  }
+ ],
+ "page": {
+  "hook": "In a snowbound hut deep in the forest, old Peter tells his grandchildren the fairy tales Russian peasants love best.",
+  "era": "Old Russia",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "whimsical"
+  ],
+  "pacing": "A string of short, self-contained tales in a warm, talkative storyteller's voice, with repetition and frequent asides from the children, quickening a little in the second half.",
+  "pace": 3,
+  "cast": [
+   "Old Peter, the grandfather who tells the tales in the forest hut",
+   "Vanya, his grandson, who loves stories and his cat Vladimir",
+   "Maroosia, his granddaughter, who asks sharp questions",
+   "Sadko, a poor dulcimer player of Novgorod",
+   "The Fool of the World, a simple youngest son who sets out to win the Tzar's daughter",
+   "Baba Yaga, the bony-legged witch with iron teeth"
+  ],
+  "themes": [
+   "kindness",
+   "cunning",
+   "magic",
+   "fortune",
+   "folly"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Winter Night in the Hut",
+    "recap": "Snow falls in the forest while Vanya and Maroosia wait by the stove for their grandfather to come home and tell them a story.",
+    "note": "",
+    "anchor": "Outside in the forest there was deep snow. The white"
+   },
+   {
+    "i": 1,
+    "label": "A Dulcimer by the River",
+    "recap": "A poor young musician who loves the river Volkhov is drawn out onto the lake by a strange sea-giant's offer.",
+    "note": "",
+    "anchor": "In Novgorod in the old days there was a young"
+   },
+   {
+    "i": 2,
+    "label": "The Fool's Flying Ship",
+    "recap": "A simple youngest son sets out to win the Tzar's daughter with a flying ship, gathering odd companions along the way.",
+    "note": "",
+    "anchor": "There were once upon a time an old peasant and"
+   },
+   {
+    "i": 3,
+    "label": "Baba Yaga's Kind Girl",
+    "recap": "A stepdaughter is sent to fetch a needle from the witch Baba Yaga and must rely on small kindnesses to get away.",
+    "note": "",
+    "anchor": "\"Yes,\" said Vanya, \"please, grandfather, and about the little hut"
+   },
+   {
+    "i": 4,
+    "label": "The Daughter of Snow",
+    "recap": "A childless old couple shape a girl out of snow, and she comes alive in their cottage.",
+    "note": "",
+    "anchor": "There were once an old man, as old as I"
+   },
+   {
+    "i": 5,
+    "label": "Little Master Misery",
+    "recap": "A kind peasant gets stuck with a miserable companion who drains him of everything, and his cunning brother tries to help.",
+    "note": "",
+    "anchor": "Once upon a time there were two brothers, peasants, and"
+   },
+   {
+    "i": 6,
+    "label": "A Girl by the Hayrick",
+    "recap": "A fine gentleman finds a weeping girl and her pet lamb on the plain and offers to take them home.",
+    "note": "",
+    "anchor": "Presently a fine gentleman came riding by on his big"
+   },
+   {
+    "i": 7,
+    "label": "The Fire-Bird Quest",
+    "recap": "A young archer and his horse of power set out after a golden feather, which the archer takes against the horse's warning.",
+    "note": "",
+    "anchor": "Once upon a time a strong and powerful Tzar ruled"
+   },
+   {
+    "i": 8,
+    "label": "Princesses Under the Earth",
+    "recap": "Three princesses raised underground are carried off by a whirlwind, and their father's men cannot find them.",
+    "note": "",
+    "anchor": "Long ago there lived a King, and he had three"
+   },
+   {
+    "i": 9,
+    "label": "Ivan and the Salt",
+    "recap": "The youngest of three brothers, given only a leaky old ship and a crew of aged sailors, sets out with a cargo of rubbish.",
+    "note": "",
+    "anchor": "Once upon a time there were three brothers, and their"
+   },
+   {
+    "i": 10,
+    "label": "Off to the Christening",
+    "recap": "Vanya and Maroosia ride to the village in old Peter's cart to see their newborn cousin christened.",
+    "note": "",
+    "anchor": "And so it was settled that Vanya and Maroosia were"
+   }
+  ]
+ }
+}

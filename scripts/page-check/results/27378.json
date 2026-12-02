@@ -1,0 +1,259 @@
+{
+ "id": "27378",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, set the voice to fit a non-narrative science book, and removed a stray page number from the Introduction title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late Victorian, 1880s"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "expository science book in the author's own 'we', not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray page number in title",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — 1",
+   "new": "Introduction",
+   "anchor": "INTRODUCTION 1 CHAPTER I. THE ASTRONOMICAL OBSERVATORY 9 II. THE"
+  }
+ ],
+ "page": {
+  "hook": "A grand Victorian tour of the sun, moon, planets, comets, and distant stars, telling the wonders of astronomy for the curious reader.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A measured, explanatory tour that moves from the sun and planets out to the stars, in long reasoned passages with occasional vivid illustrations.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "astronomy",
+   "gravitation",
+   "light",
+   "discovery",
+   "universe"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To Original Edition",
+    "recap": "",
+    "note": "Thanks the artists, observatories and astronomers who supplied plates, drawings and proofs for the book.",
+    "anchor": "PREFACE TO ORIGINAL EDITION. I have to acknowledge the kind"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — 1",
+    "recap": "",
+    "note": "Sets out the questions the book will answer and traces early astronomy through Ptolemy and Copernicus.",
+    "anchor": "INTRODUCTION 1 CHAPTER I. THE ASTRONOMICAL OBSERVATORY 9 II. THE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Telescopes, observatories and precision instruments, with advice for beginners observing with a simple opera-glass.",
+    "anchor": "CHAPTER I. THE ASTRONOMICAL OBSERVATORY. Early Astronomical Observations--The Observatory of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The sun's size, heat, spots, spectrum, prominences and corona, and its importance to life.",
+    "anchor": "CHAPTER II. THE SUN. The vast Size of the Sun--Hotter"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The moon's phases, tides, eclipses, craters, and why it has no air or water.",
+    "anchor": "CHAPTER III. THE MOON. The Moon and the Tides--The Use"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The earth, sun, moon and planets as one family, with their orbits, speeds and relative sizes.",
+    "anchor": "CHAPTER IV. THE SOLAR SYSTEM. Exceptional Importance of the Sun"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Opens the law of gravitation, using falling bodies and the moon to show how the earth's pull weakens with distance.",
+    "anchor": "CHAPTER V. THE LAW OF GRAVITATION. Gravitation--The Falling of a"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Whether a planet lies inside Mercury's orbit, and the failed searches, including Watson's 1878 eclipse observations.",
+    "anchor": "CHAPTER VI. THE PLANET OF ROMANCE. Outline of the Subject--Is"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Mercury's ancient discovery, orbit, appearance, temperature, transits and rotation.",
+    "anchor": "CHAPTER VII. MERCURY. The Ancient Astronomical Discoveries--How Mercury was first"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Venus's brilliance, its rotation, and the transits used to find the sun's distance.",
+    "anchor": "CHAPTER VIII. VENUS. Interest attaching to this Planet--The Unexpectedness of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The earth's shape, internal heat, and how its size and mass are measured.",
+    "anchor": "CHAPTER IX. THE EARTH. The Earth is a great Globe--How"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Mars: orbit, oppositions, distance, polar caps, canals, atmosphere and its two moons.",
+    "anchor": "CHAPTER X. MARS. Our nearer Neighbours in the Heavens--Surface of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The minor planets: Bode's law, Piazzi's discovery of Ceres, Gauss's recovery, and photographic searches.",
+    "anchor": "CHAPTER XI. THE MINOR PLANETS. The Lesser Members of our"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Jupiter's size, rotation, and mass found from its moons, with its low density explained.",
+    "anchor": "CHAPTER XII. JUPITER. The Great Size of Jupiter--Comparison of his"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Saturn's rings, its moons, and the long argument over what the rings are made of.",
+    "anchor": "CHAPTER XIII. SATURN. The Position of Saturn in the System--Saturn"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Uranus's discovery by William Herschel in 1781, and earlier unrecognised sightings.",
+    "anchor": "CHAPTER XIV URANUS. Contrast between Uranus and the other great"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Neptune found by Adams's and Le Verrier's predictions, then confirmed by telescope at Berlin.",
+    "anchor": "CHAPTER XV. NEPTUNE. Discovery of Neptune--A Mathematical Achievement--The Sun's Attraction--All"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Comets: structure, the orbits of Halley's and Encke's comets, their tails and small masses.",
+    "anchor": "CHAPTER XVI. COMETS. Comets contrasted with Planets in Nature as"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Meteors and shooting stars, a long step down in scale from the planets and comets.",
+    "anchor": "CHAPTER XVII. SHOOTING STARS. Small Bodies of our System--Their Numbers--How"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Guide to the northern constellations, using the Great Bear and Pole Star to find the rest.",
+    "anchor": "CHAPTER XVIII. THE STARRY HEAVENS. The Constellations--The Great Bear and"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Sirius and its companion, dark, variable and temporary stars, and the vast number of stars.",
+    "anchor": "CHAPTER XIX. THE DISTANT SUNS. Sirius Contrasted with the Sun--Stars"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Double stars, Herschel's binary pairs in elliptic orbits, and what they show about gravitation.",
+    "anchor": "CHAPTER XX. DOUBLE STARS. Interesting Stellar Objects--Stars Optically Double--The Great"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Star distances by parallax, the case of 61 Cygni, Nova Cygni, and the sun's motion through space.",
+    "anchor": "CHAPTER XXI. THE DISTANCES OF THE STARS. Sounding-line for Space--The"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Star clusters, the Milky Way, and nebulae, and whether they are gaseous or made of stars.",
+    "anchor": "CHAPTER XXII. STAR CLUSTERS AND NEBULÆ. Interesting Sidereal Objects--Stars not"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Stellar spectra and classes, motion in the line of sight, and spectroscopic binaries.",
+    "anchor": "CHAPTER XXIII. THE PHYSICAL NATURE OF THE STARS. Star Spectroscopes--Classification"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Precession and nutation of the earth's axis, caused by the sun and moon on the equatorial bulge.",
+    "anchor": "CHAPTER XXIV. THE PRECESSION AND NUTATION OF THE EARTH'S AXIS."
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The aberration of light, explained through Bradley's discovery and the finite speed of light.",
+    "anchor": "CHAPTER XXV. THE ABERRATION OF LIGHT. The Real and Apparent"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The sun's heat: why cooling, burning and meteors fail as sources, and how contraction may sustain it.",
+    "anchor": "CHAPTER XXVI. THE ASTRONOMICAL SIGNIFICANCE OF HEAT. Heat and Astronomy--Distribution"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Tidal friction slowing the earth's spin, lengthening the day and driving the moon away.",
+    "anchor": "CHAPTER XXVII. THE TIDES.[44] Mathematical Astronomy--Lagrange's Theories: how far they"
+   }
+  ]
+ }
+}

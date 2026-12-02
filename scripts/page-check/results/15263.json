@@ -1,0 +1,104 @@
+{
+ "id": "15263",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part titles were garbled name and sentence fragments; two notes did not describe their chapters.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off name fragment",
+   "index": 0,
+   "part_field": "label",
+   "old": "L. Chaplin.",
+   "new": "Seth Concklin",
+   "anchor": "L. Chaplin. _Such_ generosity! at _such_ a moment! The emotions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the text, not the chapter's subject",
+   "index": 0,
+   "part_field": "note",
+   "old": "Named in a letter praising Seth Concklin's willingness to help; William L. Chaplin appears only briefly.",
+   "new": "Seth Concklin's daring attempt to bring Peter Still's wife and children out of Alabama.",
+   "anchor": "L. Chaplin. _Such_ generosity! at _such_ a moment! The emotions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off name fragment",
+   "index": 1,
+   "part_field": "label",
+   "old": "I. Forman.",
+   "new": "Willis Redick and Other Arrivals",
+   "anchor": "I. FORMAN. WILLIS REDICK. He was owned by S.J. Wilson,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Willis Redick, not Isaac Forman",
+   "index": 1,
+   "part_field": "note",
+   "old": "Isaac Forman's escape from Norfolk and his anxious letters from Toronto about his wife still enslaved.",
+   "new": "Arrival records beginning with Willis Redick's flight from a harsh master in Portsmouth, Virginia.",
+   "anchor": "I. FORMAN. WILLIS REDICK. He was owned by S.J. Wilson,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 2,
+   "part_field": "label",
+   "old": "C. Miller, In West Nottingham, Where Rachel Was Living, And",
+   "new": "The Kidnapping of Rachel Parker",
+   "anchor": "C. Miller, in West Nottingham, where Rachel was living, and"
+  }
+ ],
+ "page": {
+  "hook": "First-hand records of enslaved people's daring flights to freedom, gathered by a man who helped run the secret escape network.",
+  "era": "antebellum American South",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Mostly plain, documentary prose of arrival records, letters and memorial sketches, enlivened by occasional vivid escape narratives such as the Concklin rescue, the Crafts and the box escape.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "slavery",
+   "courage",
+   "family",
+   "resistance"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "L. Chaplin.",
+    "recap": "",
+    "note": "Named in a letter praising Seth Concklin's willingness to help; William L. Chaplin appears only briefly.",
+    "anchor": "L. Chaplin. _Such_ generosity! at _such_ a moment! The emotions"
+   },
+   {
+    "i": 1,
+    "label": "I. Forman.",
+    "recap": "",
+    "note": "Isaac Forman's escape from Norfolk and his anxious letters from Toronto about his wife still enslaved.",
+    "anchor": "I. FORMAN. WILLIS REDICK. He was owned by S.J. Wilson,"
+   },
+   {
+    "i": 2,
+    "label": "C. Miller, In West Nottingham, Where Rachel Was Living, And",
+    "recap": "",
+    "note": "The kidnapping of Rachel and Elizabeth Parker in Chester County, Pennsylvania, and the death of Joseph C. Miller.",
+    "anchor": "C. Miller, in West Nottingham, where Rachel was living, and"
+   }
+  ]
+ }
+}

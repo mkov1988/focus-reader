@@ -1,0 +1,139 @@
+{
+ "id": "22155",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three recaps fixed: a wrong 'new wife', a reversed letter detail, and a final recap that contradicted the text; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens with Maroney meeting his longtime wife in city streets, shadowed by Rivers and Green; she is not a new wife",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Maroney reaches a New York wharf with his new wife, where Pinkerton's men have laid their plans for him.",
+   "new": "Maroney slips out for a roundabout meeting with his wife, while Rivers and Green shadow them and Pinkerton's men lay their plans.",
+   "anchor": "Saturday, the seventh of May, was a busy one for"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Rivers keeps the copy and reseals the original letter to put back",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Rivers, feigning drunkenness, slips a copy of Mrs. Maroney's letter into a barkeeper's pigeon-hole as the bar closes.",
+   "new": "Having secretly copied Mrs. Maroney's letter, Rivers, feigning drunkenness, must get the resealed original back into Stemples's bar before it closes.",
+   "anchor": "Rivers scribbled off a copy of the letter and then"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Text shows his old friends gone and him jailed; only his hope in White remains",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Maroney is brought back to Montgomery, confident in his old friends and in White, as the court session opens.",
+   "new": "Maroney is jailed in Montgomery with no friends to greet him, still trusting White to exchange the money as the court session nears.",
+   "anchor": "When they arrived in Montgomery, Maroney was not met and"
+  }
+ ],
+ "page": {
+  "hook": "A real detective pursues a huge express-company theft across the antebellum South.",
+  "era": "1850s American South",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Brisk, eventful jumps between cities, disguises and close pursuits, with some stretches of scheming and talk that slow the pace before the next turn.",
+  "pace": 4,
+  "cast": [
+   "Allan Pinkerton, Chicago detective who runs the case and narrates it",
+   "Nathan Maroney, popular Adams Express agent in Montgomery, suspected of the robbery",
+   "Mrs. Maroney, his worldly wife, who travels with her young daughter Flora",
+   "Roch, a disguised German operative who shadows Maroney tirelessly",
+   "Madam Imbert, Pinkerton's female detective, Kate Warne in disguise",
+   "Rivers, a Pinkerton operative who plays a rollicking village drinker"
+  ],
+  "themes": [
+   "deception",
+   "pursuit",
+   "justice",
+   "trust",
+   "greed"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Southern Trade Town",
+    "recap": "In prosperous cotton-trading Montgomery, Nathan Maroney manages the Adams Express office and is popular with everyone in town.",
+    "note": "",
+    "anchor": "Montgomery, Alabama, is beautifully situated on the Alabama river, near"
+   },
+   {
+    "i": 1,
+    "label": "Leaving by Rail",
+    "recap": "Maroney leaves Montgomery by train while the disguised German operative Roch follows him closely, unsure whether he has been noticed.",
+    "note": "",
+    "anchor": "On the fifth of April Maroney, having completed his preparations,"
+   },
+   {
+    "i": 2,
+    "label": "The Wharf",
+    "recap": "Maroney reaches a New York wharf with his new wife, where Pinkerton's men have laid their plans for him.",
+    "note": "",
+    "anchor": "Saturday, the seventh of May, was a busy one for"
+   },
+   {
+    "i": 3,
+    "label": "A Race in the Dark",
+    "recap": "Rivers chases Mrs. Maroney's wagon through the night toward Philadelphia, while Roch is sent to follow her by rail.",
+    "note": "",
+    "anchor": "In the afternoon Madam Imbert called on Mrs. Maroney, leaving"
+   },
+   {
+    "i": 4,
+    "label": "Back in Jenkintown",
+    "recap": "Mrs. Maroney confides in Madam Imbert and sends a letter to her husband, which the detectives plan to seize.",
+    "note": "",
+    "anchor": "When Mrs. Maroney left the cars at the corner of"
+   },
+   {
+    "i": 5,
+    "label": "Closing Time",
+    "recap": "Rivers, feigning drunkenness, slips a copy of Mrs. Maroney's letter into a barkeeper's pigeon-hole as the bar closes.",
+    "note": "",
+    "anchor": "Rivers scribbled off a copy of the letter and then"
+   },
+   {
+    "i": 6,
+    "label": "Left Alone",
+    "recap": "Maroney's friends and brother drop away one by one, leaving him to depend on White, whose intentions are unclear.",
+    "note": "",
+    "anchor": "White had weakened Maroney's confidence in his friends. I wanted"
+   },
+   {
+    "i": 7,
+    "label": "A Confidence",
+    "recap": "Pressed by White, Maroney describes how he first took ten thousand dollars from the company and what he did with it.",
+    "note": "",
+    "anchor": "Maroney was the first to break the silence. He said:"
+   },
+   {
+    "i": 8,
+    "label": "Waiting at Cox's",
+    "recap": "Mrs. Maroney is torn over giving up the money, while both sides wait at Cox's house for the book-peddler to arrive.",
+    "note": "",
+    "anchor": "At Jenkintown there was no lull in the fight. The"
+   },
+   {
+    "i": 9,
+    "label": "South for Trial",
+    "recap": "Maroney is brought back to Montgomery, confident in his old friends and in White, as the court session opens.",
+    "note": "",
+    "anchor": "When they arrived in Montgomery, Maroney was not met and"
+   }
+  ]
+ }
+}

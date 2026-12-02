@@ -1,0 +1,117 @@
+{
+ "id": "854",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a garbled cast line, a wrong detail in one recap, and a part title that revealed the hidden past between Illingworth and Mrs. Arbuthnot.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "reads as if he is her employee, not her son",
+   "index": 2,
+   "old": "Gerald Arbuthnot, her earnest young bank clerk",
+   "new": "Gerald Arbuthnot: her earnest young son, a bank clerk"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "she was invited by the hostess, not unannounced",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Gerald's mother arrives at the party unannounced and learns that Lord Illingworth has offered her son a position.",
+   "new": "Gerald's mother joins the party in the evening and learns that Lord Illingworth has offered her son a post as his secretary.",
+   "anchor": "MRS. ARBUTHNOT. But has Lord Illingworth really offered to make"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals their past connection before the part",
+   "index": 2,
+   "part_field": "label",
+   "old": "Two Old Acquaintances",
+   "new": "A Private Talk",
+   "anchor": "LORD ILLINGWORTH. So that is our son, Rachel! Well, I"
+  }
+ ],
+ "page": {
+  "hook": "Wilde's glittering wit skewers society as a house party hides a secret that could ruin reputations.",
+  "era": "Victorian English country house",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "The first two acts are talky and ornate, built from rapid epigrams at a country party, while the later acts turn tense and emotionally heavy.",
+  "pace": 3,
+  "cast": [
+   "Lord Illingworth, a wealthy, witty peer at the house party",
+   "Mrs. Arbuthnot, a proud, quiet widow in a country town",
+   "Gerald Arbuthnot, her earnest young bank clerk",
+   "Hester Worsley, a frank and idealistic young American heiress",
+   "Lady Hunstanton, the chatty hostess of the house party",
+   "Mrs. Allonby, a sharp-tongued society wit"
+  ],
+  "themes": [
+   "hypocrisy",
+   "class",
+   "shame",
+   "motherhood",
+   "morality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Country House Party",
+    "recap": "Hester, a young American visitor, meets the English guests at Hunstanton, and the talk turns to manners and class.",
+    "note": "",
+    "anchor": "LADY CAROLINE. I believe this is the first English country"
+   },
+   {
+    "i": 1,
+    "label": "An Unexpected Guest",
+    "recap": "Gerald's mother arrives at the party unannounced and learns that Lord Illingworth has offered her son a position.",
+    "note": "",
+    "anchor": "MRS. ARBUTHNOT. But has Lord Illingworth really offered to make"
+   },
+   {
+    "i": 2,
+    "label": "Two Old Acquaintances",
+    "recap": "Illingworth and Mrs. Arbuthnot meet alone and argue about the past, their son, and whether Gerald should go with him.",
+    "note": "",
+    "anchor": "LORD ILLINGWORTH. So that is our son, Rachel! Well, I"
+   },
+   {
+    "i": 3,
+    "label": "A Mentor's Lessons",
+    "recap": "Gerald, flattered by Illingworth's worldly attention, listens to his opinions about women and love.",
+    "note": "",
+    "anchor": "LORD ILLINGWORTH. Thoroughly sensible woman, your mother, Gerald. I knew"
+   },
+   {
+    "i": 4,
+    "label": "Hester Breaks In",
+    "recap": "Hester bursts in saying Illingworth has insulted her, and Gerald turns on him in fury while his mother urges restraint.",
+    "note": "",
+    "anchor": "HESTER. [_Outside_.] Let me go! Let me go! [_Enter_ HESTER"
+   },
+   {
+    "i": 5,
+    "label": "A Letter and a Demand",
+    "recap": "Gerald tells his mother he has written to Illingworth demanding that he marry her, and she must answer him.",
+    "note": "",
+    "anchor": "GERALD. I have written to Lord Illingworth to tell him"
+   },
+   {
+    "i": 6,
+    "label": "One Last Visit",
+    "recap": "Illingworth comes to the cottage to make a final offer of money and marriage to Mrs. Arbuthnot.",
+    "note": "",
+    "anchor": "[LORD ILLINGWORTH _enters_. MRS. ARBUTHNOT _sees him in the glass"
+   }
+  ]
+ }
+}

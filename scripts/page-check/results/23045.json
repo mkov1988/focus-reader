@@ -1,0 +1,103 @@
+{
+ "id": "23045",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era gave a place instead of a time period; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a period",
+   "old": "Vienna",
+   "new": "Renaissance Vienna, Jacobean stage"
+  }
+ ],
+ "page": {
+  "hook": "A duke tests his deputy by feigning absence, exposing hard questions of justice, mercy, and hidden desire.",
+  "era": "Vienna",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "philosophical",
+   "romantic"
+  ],
+  "pacing": "Brisk, gossipy opening scenes give way to tense, morally charged confrontations, with comic episodes alternating between them to keep the play moving at a quick pace.",
+  "pace": 4,
+  "cast": [
+   "Vincentio, the Duke of Vienna, who hands his power to a deputy and leaves the city",
+   "Angelo, the strict and respected deputy entrusted with the Duke's authority",
+   "Isabella, a novice nun and Claudio's sister",
+   "Claudio, a young gentleman arrested for getting his betrothed Juliet with child",
+   "Lucio, a talkative, fantastical idler and friend of Claudio",
+   "Escalus, an elderly lord and counsellor who favours mercy"
+  ],
+  "themes": [
+   "justice",
+   "mercy",
+   "hypocrisy",
+   "power",
+   "desire"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Duke Departs",
+    "recap": "Duke Vincentio entrusts the government of Vienna to the respected Angelo and announces that he will be away.",
+    "note": "",
+    "anchor": "_Duke._ Of government the properties to unfold, Would seem in"
+   },
+   {
+    "i": 1,
+    "label": "Idle Talk in Vienna",
+    "recap": "Gentlemen trade bawdy jests about war and the city, until word comes that Claudio has been arrested.",
+    "note": "",
+    "anchor": "_Lucio._ If the duke, with the other dukes, come not"
+   },
+   {
+    "i": 2,
+    "label": "Claudio Led Away",
+    "recap": "Shamed in public, Claudio is taken to prison and tells Lucio he stands condemned for his love of Juliet.",
+    "note": "",
+    "anchor": "_Claud._ Fellow, why dost thou show me thus to the"
+   },
+   {
+    "i": 3,
+    "label": "Law Against Mercy",
+    "recap": "Escalus urges leniency for Claudio, but Angelo insists that the law be enforced and orders the execution by morning.",
+    "note": "",
+    "anchor": "_Ang._ We must not make a scarecrow of the law,"
+   },
+   {
+    "i": 4,
+    "label": "Isabella Pleads",
+    "recap": "Isabella, a novice nun, begs Angelo to pardon her brother, and their exchange grows charged with questions of mercy and temptation.",
+    "note": "",
+    "anchor": "_Isab._ I am a woeful suitor to your honour, Please"
+   },
+   {
+    "i": 5,
+    "label": "A Sister's Counsel",
+    "recap": "Isabella brings Claudio the terms on which Angelo would spare him, and he is torn between his life and her honour.",
+    "note": "",
+    "anchor": "_Isab._ Why, As all comforts are; most good, most good"
+   },
+   {
+    "i": 6,
+    "label": "A Risky Scheme",
+    "recap": "The Provost and the disguised Duke weigh a dangerous plan to keep Claudio from the executioner.",
+    "note": "",
+    "anchor": "_Prov._ Here in the prison, father, 65 There died this"
+   },
+   {
+    "i": 7,
+    "label": "Before the Duke",
+    "recap": "The Duke confronts the wrongs done in his absence, and those responsible must answer to him in public.",
+    "note": "",
+    "anchor": "_Duke._ For this new-married man, approaching here, Whose salt imagination"
+   }
+  ]
+ }
+}

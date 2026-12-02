@@ -1,0 +1,64 @@
+{
+ "id": "44325",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 2's title was a fragment from a list of deaths; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a line from a list of names, not a chapter title",
+   "index": 2,
+   "part_field": "label",
+   "old": "C. Frank Henderson, Toledo, 0.; Dec. 13, 1903.",
+   "new": "Deaths from Headache Powders",
+   "anchor": "C. Frank Henderson, Toledo, 0.; Dec. 13, 1903. Jacob E."
+  }
+ ],
+ "page": {
+  "hook": "A blistering exposé of the fraud and poison hidden inside America's patent medicines.",
+  "era": "1900s America",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "A dense, factual exposé built from quoted documents, figures and examples, it reads at a steady pace with a sharp, indignant tone.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "fraud",
+   "deception",
+   "poison",
+   "advertising",
+   "addiction"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. The Great American Fraud.",
+    "recap": "",
+    "note": "Introduces the series on patent-medicine fraud: harmful drugs, fake testimonials, and newspapers bound by advertising contracts to stay silent.",
+    "anchor": "I. THE GREAT AMERICAN FRAUD. Reprinted from Collier's Weekly, Oct."
+   },
+   {
+    "i": 1,
+    "label": "II. Peruna And The Bracers.",
+    "recap": "",
+    "note": "Examines Peruna as a disguised alcohol product that causes drunkenness, and the government ban on its sale to Indians.",
+    "anchor": "II. PERUNA AND THE BRACERS. Reprinted from Collier's Weekly, Oct."
+   },
+   {
+    "i": 2,
+    "label": "C. Frank Henderson, Toledo, 0.; Dec. 13, 1903.",
+    "recap": "",
+    "note": "A list of deaths from acetanilid headache powders, as reported in newspapers from 1903 to 1905.",
+    "anchor": "C. Frank Henderson, Toledo, 0.; Dec. 13, 1903. Jacob E."
+   }
+  ]
+ }
+}

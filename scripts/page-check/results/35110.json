@@ -1,0 +1,314 @@
+{
+ "id": "35110",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, changed voice to other, and fixed a mislabelled mid-section part and one note that strayed into the next section.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1845"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Newman argues in his own voice as author, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Section I mid-argument; it is not the book's conclusion",
+   "index": 23,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Section I, continued",
+   "anchor": "conclusion. 23. At the end of three hundred years, a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues the account of the early Church and Roman law",
+   "index": 23,
+   "part_field": "note",
+   "old": "A closing comparison between the pagan view of early Christianity and a modern religion.",
+   "new": "More on how the early Church stood toward Roman law, closing with a comparison to the Church of today.",
+   "anchor": "conclusion. 23. At the end of three hundred years, a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "papal claims belong to the next section; misses the Incarnation",
+   "index": 11,
+   "part_field": "note",
+   "old": "Honour paid to the Virgin Mary and the saints, shaped by the Arian and Nestorian controversies and later papal claims.",
+   "new": "How the Arian and Nestorian controversies over the Incarnation led to honour for the Virgin Mary and the saints.",
+   "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+  }
+ ],
+ "page": {
+  "hook": "Newman's landmark argument that Christian doctrine grows and unfolds across the centuries.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Learned and discursive, this essay moves slowly by long argument, citation and quotation from the Fathers, working through principles before examples, with little sense of scene or movement.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "doctrine",
+   "development",
+   "tradition",
+   "authority",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Edition Of 1878",
+    "recap": "",
+    "note": "Newman explains the essay's aim: answering objections from Christian history's apparent inconsistencies, and conceding some historical points.",
+    "anchor": "PREFACE TO THE EDITION OF 1878. The following pages were"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues Christianity is a historical fact to be judged by its history, and answers views denying its continuity.",
+    "anchor": "INTRODUCTION. Christianity has been long enough in the world to"
+   },
+   {
+    "i": 2,
+    "label": "Section I",
+    "recap": "",
+    "note": "Ideas develop over time as aspects accumulate through thought, criticism and controversy until a fuller form emerges.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 3,
+    "label": "Section II",
+    "recap": "",
+    "note": "Sorts developments into kinds, such as political, logical, historical, ethical and metaphysical, with examples.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 4,
+    "label": "Section I",
+    "recap": "",
+    "note": "Argues that doctrinal development should be expected in a revelation meant for all times and places.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 5,
+    "label": "Section II",
+    "recap": "",
+    "note": "Argues that an infallible authority to decide developments is probable, and answers objections to it.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 6,
+    "label": "Section III",
+    "recap": "",
+    "note": "Claims the existing Catholic developments fit this expectation and hold together as one system.",
+    "anchor": "SECTION III. THE EXISTING DEVELOPMENTS OF DOCTRINE THE PROBABLE FULFILMENT"
+   },
+   {
+    "i": 7,
+    "label": "Section I",
+    "recap": "",
+    "note": "Sets out the method of proof: judging doctrines by their whole body of evidence, as in other inquiries.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 8,
+    "label": "Section II",
+    "recap": "",
+    "note": "Discusses the state of historical evidence, including why silences and omissions do not refute a doctrine.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Begins the illustrations, offering a method of converging evidence for later doctrines.",
+    "anchor": "CHAPTER IV. INSTANCES IN ILLUSTRATION. It follows now to inquire"
+   },
+   {
+    "i": 10,
+    "label": "Section I",
+    "recap": "",
+    "note": "Examines the New Testament canon, original sin, infant baptism, and communion in one kind.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 11,
+    "label": "Section II",
+    "recap": "",
+    "note": "Honour paid to the Virgin Mary and the saints, shaped by the Arian and Nestorian controversies and later papal claims.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 12,
+    "label": "Section III",
+    "recap": "",
+    "note": "Early evidence for the Roman See's authority, and how it fits a theory of a dormant papal power.",
+    "anchor": "SECTION III. THE EXISTING DEVELOPMENTS OF DOCTRINE THE PROBABLE FULFILMENT"
+   },
+   {
+    "i": 13,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "How genuine developments differ from corruptions, using analogies from living bodies.",
+    "anchor": "CHAPTER V. GENUINE DEVELOPMENTS CONTRASTED WITH CORRUPTIONS. I have been"
+   },
+   {
+    "i": 14,
+    "label": "Section I",
+    "recap": "",
+    "note": "The first note, preservation of type, illustrated with animals, offices and the Trinity.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 15,
+    "label": "Section II",
+    "recap": "",
+    "note": "The second note, continuity of principles, illustrated by mathematics, politics and Lutheranism.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 16,
+    "label": "Section III",
+    "recap": "",
+    "note": "The third note, power of assimilation, by which a living idea absorbs outside material.",
+    "anchor": "SECTION III. THE EXISTING DEVELOPMENTS OF DOCTRINE THE PROBABLE FULFILMENT"
+   },
+   {
+    "i": 17,
+    "label": "Section IV",
+    "recap": "",
+    "note": "The fourth note, logical sequence, and how a school's thought is organized after it forms.",
+    "anchor": "SECTION IV. FOURTH NOTE. LOGICAL SEQUENCE. Logic is the organization"
+   },
+   {
+    "i": 18,
+    "label": "Section V",
+    "recap": "",
+    "note": "The fifth note, early anticipation of later developments as a sign of faithfulness.",
+    "anchor": "SECTION V. FIFTH NOTE. ANTICIPATION OF ITS FUTURE. Since, when"
+   },
+   {
+    "i": 19,
+    "label": "Section VI",
+    "recap": "",
+    "note": "The sixth note, conservative action, where developments uphold rather than reverse earlier teaching.",
+    "anchor": "SECTION VI. SIXTH NOTE. CONSERVATIVE ACTION UPON ITS PAST. As"
+   },
+   {
+    "i": 20,
+    "label": "Section VII",
+    "recap": "",
+    "note": "The seventh note, chronic vigour, where corruption is brief and true growth endures.",
+    "anchor": "SECTION VII. SEVENTH NOTE. CHRONIC VIGOUR. Since the corruption of"
+   },
+   {
+    "i": 21,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Applies the seven notes to Christian doctrine, beginning with the question of its original type.",
+    "anchor": "CHAPTER VI. APPLICATION OF THE SEVEN NOTES TO THE EXISTING"
+   },
+   {
+    "i": 22,
+    "label": "Section I",
+    "recap": "",
+    "note": "How the early Church appeared to pagan observers, linked with oriental mysteries and magic.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 23,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "A closing comparison between the pagan view of early Christianity and a modern religion.",
+    "anchor": "conclusion. 23. At the end of three hundred years, a"
+   },
+   {
+    "i": 24,
+    "label": "Section II",
+    "recap": "",
+    "note": "The Church of the fourth century, its rival sects, and the force of the Catholic name.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 25,
+    "label": "Section III",
+    "recap": "",
+    "note": "The Church of the fifth and sixth centuries, with the Arian conversion of the Gothic peoples.",
+    "anchor": "SECTION III. THE EXISTING DEVELOPMENTS OF DOCTRINE THE PROBABLE FULFILMENT"
+   },
+   {
+    "i": 26,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Sets out the principles of Christianity, such as dogma, faith, theology and grace, as the continuous basis of its developments.",
+    "anchor": "CHAPTER VII. APPLICATION OF THE SECOND NOTE OF A TRUE"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Shows how Christianity assimilated pagan rites, philosophies and heresies while keeping its own type.",
+    "anchor": "CHAPTER VIII. APPLICATION OF THE THIRD NOTE Of A TRUE"
+   },
+   {
+    "i": 28,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Traces logical sequence from post-baptismal sin to penance, Purgatory, merit and the monastic rule.",
+    "anchor": "CHAPTER IX. APPLICATION OF THE FOURTH NOTE OF A TRUE"
+   },
+   {
+    "i": 29,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Argues that later doctrines such as relic veneration were anticipated in early belief about matter, the body and martyrdom.",
+    "anchor": "CHAPTER X. APPLICATION OF THE FIFTH NOTE OF A TRUE"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Applies the sixth test: whether developments conserve their origin, examined through Catholic doctrines and practices.",
+    "anchor": "CHAPTER XI. APPLICATION OF THE SIXTH NOTE OF A TRUE"
+   },
+   {
+    "i": 31,
+    "label": "Section I",
+    "recap": "",
+    "note": "Examples of development as latent growth: love from fear, the Cross in war, the Trinity, images, the Decalogue.",
+    "anchor": "SECTION I. ON THE PROCESS OF DEVELOPMENT IN IDEAS. It"
+   },
+   {
+    "i": 32,
+    "label": "Section II",
+    "recap": "",
+    "note": "Asks whether devotion to the Blessed Virgin weakens worship of God; argues from Catholic practice and popular books.",
+    "anchor": "SECTION II. ON THE KINDS OF DEVELOPMENT IN IDEAS. To"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Applies the seventh test, chronic vigour: Catholicism's long endurance argues against its being a corruption.",
+    "anchor": "CHAPTER XII. APPLICATION OF THE SEVENTH NOTE OF A TRUE"
+   }
+  ]
+ }
+}

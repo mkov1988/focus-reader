@@ -1,0 +1,162 @@
+{
+ "id": "1300",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "A cast line revealed the Masked Rider's identity, and two late parts gave away how they turn out; the rest is ok.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Reveals who the Masked Rider is, which the book holds back",
+   "index": 3,
+   "old": "Bess, a young woman who rides as Oldring's Masked Rider",
+   "new": "Oldring's Masked Rider, a mysterious figure who rides with the rustler band"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title gives away how the part's central request turns out",
+   "index": 9,
+   "part_field": "label",
+   "old": "A Plea Refused",
+   "new": "Jane's Choice",
+   "anchor": "Footprints told the story of little Fay’s abduction. In anguish"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Recap tells how its own part comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Jane offers a terrible bargain to protect a child she loves, and Lassiter refuses it and prepares for violence.",
+   "new": "Little Fay has been taken, and a despairing Jane must decide whether to give in to the church while Lassiter stands over her.",
+   "anchor": "Footprints told the story of little Fay’s abduction. In anguish"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Hints at the late revelation about Bess's identity",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Venters and Bess meet Jane and Lassiter unexpectedly at the Pass, and a locket changes what they believe about Bess.",
+   "new": "Venters and Bess pack to leave their hidden valley for good and set out on the long, dangerous trail out of Utah.",
+   "anchor": "The time had come for Venters and Bess to leave"
+  }
+ ],
+ "page": {
+  "hook": "A besieged rancher, a mysterious gunman, and a hidden valley in the wild Utah sage.",
+  "era": "1870s southern Utah",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "thrilling"
+  ],
+  "pacing": "Fast, tense and action-driven, with confrontations, rides and chases broken by long reflective talk, and a final stretch that grows breathless.",
+  "pace": 4,
+  "cast": [
+   "Jane Withersteen, a wealthy Mormon woman who owns Cottonwoods and its water and cattle",
+   "Lassiter, a gray-eyed gunman who rides a blind black horse and hunts Mormons",
+   "Venters (Bern), a young rider cast out for befriending Jane",
+   "Bess, a young woman who rides as Oldring's Masked Rider",
+   "Tull, a Mormon elder who is jealous of Jane and hostile to Venters",
+   "Bishop Dyer, Jane's church leader, quick to anger and threats"
+  ],
+  "themes": [
+   "faith",
+   "loyalty",
+   "revenge",
+   "freedom",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Trouble in the Village",
+    "recap": "Elder Tull's men seize the outcast rider Venters at Cottonwoods, and Jane Withersteen fears what the church will do to him.",
+    "note": "",
+    "anchor": "A sharp clip-clop of iron-shod hoofs deadened and died away,"
+   },
+   {
+    "i": 1,
+    "label": "A Guest for Supper",
+    "recap": "Jane invites the gray-eyed stranger Lassiter, who rides a blind horse, to her table, and he admits he came to Cottonwoods for a grave.",
+    "note": "",
+    "anchor": "Venters appeared too deeply moved to speak the gratitude his"
+   },
+   {
+    "i": 2,
+    "label": "Bad News from the Sage",
+    "recap": "Jane's wounded rider reports that rustlers have taken her red herd and her riders have vanished, so Venters rides out to look.",
+    "note": "",
+    "anchor": "The rider thundered up and almost threw his foam-flecked horse"
+   },
+   {
+    "i": 3,
+    "label": "Days in Surprise Valley",
+    "recap": "Venters waits out a wounded girl's recovery in a hidden valley, growing close to her while he quietly takes calves from Oldring's herd.",
+    "note": "",
+    "anchor": "During all these waiting days Venters, with the exception of"
+   },
+   {
+    "i": 4,
+    "label": "Calves and a Confession",
+    "recap": "Venters admits his secret nights of cattle theft, and the frightened Bess must decide what she wants from him.",
+    "note": "",
+    "anchor": "“I’ve done more than pack in that beef,” he said."
+   },
+   {
+    "i": 5,
+    "label": "Spies in the House",
+    "recap": "Jane finds her own women spying on her, while warnings from the church and from Lassiter show her faith and fortune under strain.",
+    "note": "",
+    "anchor": "Jane received a letter from Bishop Dyer, not in his"
+   },
+   {
+    "i": 6,
+    "label": "The Long Ride Out",
+    "recap": "Venters rides toward Cottonwoods for supplies and a horse, meets armed riders, and chases the man who stole Jane's prized horses.",
+    "note": "",
+    "anchor": "The plan eventually decided upon by the lovers was for"
+   },
+   {
+    "i": 7,
+    "label": "Fay's Questions",
+    "recap": "A small girl asks Lassiter and Jane about love and marriage, and Lassiter begins a story about a woman who vanished from Cottonwoods.",
+    "note": "",
+    "anchor": "At the home of Jane Withersteen Little Fay was climbing"
+   },
+   {
+    "i": 8,
+    "label": "Lassiter's Long Trail",
+    "recap": "Lassiter recounts the letters, the years of searching and the men he hunted, all for one unanswered question about Milly Erne.",
+    "note": "",
+    "anchor": "“It was to find I hadn’t any home, no more."
+   },
+   {
+    "i": 9,
+    "label": "A Plea Refused",
+    "recap": "Jane offers a terrible bargain to protect a child she loves, and Lassiter refuses it and prepares for violence.",
+    "note": "",
+    "anchor": "Footprints told the story of little Fay’s abduction. In anguish"
+   },
+   {
+    "i": 10,
+    "label": "Revelations at the Pass",
+    "recap": "Venters and Bess meet Jane and Lassiter unexpectedly at the Pass, and a locket changes what they believe about Bess.",
+    "note": "",
+    "anchor": "The time had come for Venters and Bess to leave"
+   },
+   {
+    "i": 11,
+    "label": "Last Ride Through the Pass",
+    "recap": "Jane follows Lassiter through the Pass with Fay while Tull's riders pursue, toward a final choice at the cliffs.",
+    "note": "",
+    "anchor": "Through tear-blurred sight Jane Withersteen watched Venters and Elizabeth Erne"
+   }
+  ]
+ }
+}

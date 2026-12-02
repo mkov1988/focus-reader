@@ -1,0 +1,161 @@
+{
+ "id": "11703",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was a setting, not an era; pacing and two recaps gave away the search's outcome; one recap did not match its part's opening.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a setting, not an era",
+   "old": "desert island",
+   "new": "Early nineteenth century"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals a late search and reunion",
+   "old": "Plain, earnest prose with long stretches of practical detail and moral instruction, broken by bursts of danger and discovery, and quickening toward the search and reunion at the end.",
+   "new": "Plain, earnest prose with long stretches of practical detail and moral instruction, broken by bursts of danger and discovery."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals what Fritz's tale discloses",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Fritz recounts his search, the island's features, and how his brother Jack was taken by savages.",
+   "new": "The grieving father listens as Fritz recounts his search across the island and what he learned of the family members who are missing.",
+   "anchor": "“But I have you, my dear son, to console your"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the search in this part turns out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Lost in the forest, the family meets a European missionary who knows where Elizabeth and Francis are but asks them to wait.",
+   "new": "Following faint traces through a dense wood, the searchers press on, anxious for any news of their missing family.",
+   "anchor": "After having traversed for some time a desert, sandy plain"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the reunion already made",
+   "index": 9,
+   "part_field": "recap",
+   "old": "After a long journey, the family makes for a grotto hiding place where they hope to find the missing members of their party.",
+   "new": "Reunited with his wife and Jack in a hidden grotto, the father meets the young girl sheltering with them, and plans must be made.",
+   "anchor": "We entered, and saw my dear wife seated on a"
+  }
+ ],
+ "page": {
+  "hook": "A shipwrecked family builds an ingenious new life on a bountiful tropical island.",
+  "era": "desert island",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "cozy",
+   "whimsical"
+  ],
+  "pacing": "Plain, earnest prose with long stretches of practical detail and moral instruction, broken by bursts of danger and discovery, and quickening toward the search and reunion at the end.",
+  "pace": 3,
+  "cast": [
+   "Father, a Swiss clergyman and the narrator who leads the family and devises their tools and plans",
+   "Elizabeth, his wife, pious, practical, and resourceful",
+   "Fritz, the eldest son, bold and skilled with guns",
+   "Ernest, the studious second son, fond of natural history",
+   "Jack, the impetuous third son, inventive and quick to boast",
+   "Francis, the youngest son, six years old, gentle and sweet-natured"
+  ],
+  "themes": [
+   "Family",
+   "Survival",
+   "Ingenuity",
+   "Faith",
+   "Nature"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Storm",
+    "recap": "A storm batters the family's ship off an unknown coast, and the father must calm his frightened children and plan how they might survive.",
+    "note": "",
+    "anchor": "The tempest had raged for six days, and on the"
+   },
+   {
+    "i": 1,
+    "label": "Tubs on the Waves",
+    "recap": "The family loads salvaged goods into improvised tub-boats and rows toward a distant shore through rough water.",
+    "note": "",
+    "anchor": "At break of day we were awake and ready, and"
+   },
+   {
+    "i": 2,
+    "label": "A Hidden Vessel",
+    "recap": "The father plans a risky way to free a pinnace trapped in the wreck, and the family must test whether it can be launched.",
+    "note": "",
+    "anchor": "The next morning I decided on returning to the wreck."
+   },
+   {
+    "i": 3,
+    "label": "Whiplashes and Thread",
+    "recap": "Francis and Fritz braid whiplashes from long leaves, and the father recognizes a useful fibre plant that sets his wife planning cloth.",
+    "note": "",
+    "anchor": "Francis had soon become tired of playing with the long"
+   },
+   {
+    "i": 4,
+    "label": "Trouble at Tent House",
+    "recap": "Returning to Tent House, the father finds his wife hurt and feverish while an unknown ship lies offshore.",
+    "note": "",
+    "anchor": "It will be remembered that I had left home alone,"
+   },
+   {
+    "i": 5,
+    "label": "Sounds in the Cliff",
+    "recap": "Strange knocking inside the cliff startles the father, and he must work out what is causing it.",
+    "note": "",
+    "anchor": "One day, having gone over with my younger sons to"
+   },
+   {
+    "i": 6,
+    "label": "Across the Valley",
+    "recap": "On an expedition to the far side of the island, the hunters come upon a cave and must camp by a river far from home.",
+    "note": "",
+    "anchor": "At this moment Jack uttered a piercing cry, and came"
+   },
+   {
+    "i": 7,
+    "label": "Fritz Tells His Tale",
+    "recap": "Fritz recounts his search, the island's features, and how his brother Jack was taken by savages.",
+    "note": "",
+    "anchor": "“But I have you, my dear son, to console your"
+   },
+   {
+    "i": 8,
+    "label": "Lost in the Forest",
+    "recap": "Lost in the forest, the family meets a European missionary who knows where Elizabeth and Francis are but asks them to wait.",
+    "note": "",
+    "anchor": "After having traversed for some time a desert, sandy plain"
+   },
+   {
+    "i": 9,
+    "label": "The Hidden Grotto",
+    "recap": "After a long journey, the family makes for a grotto hiding place where they hope to find the missing members of their party.",
+    "note": "",
+    "anchor": "We entered, and saw my dear wife seated on a"
+   },
+   {
+    "i": 10,
+    "label": "The Journal Closes",
+    "recap": "The narrator closes the journal, looking over the colony's prosperity, the sons' futures, and later family news.",
+    "note": "",
+    "anchor": "I must conclude my journal here. We can scarcely be"
+   }
+  ]
+ }
+}

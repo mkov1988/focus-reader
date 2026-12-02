@@ -1,0 +1,269 @@
+{
+ "id": "18590",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two fixes: one part title was cut off, and one part note described a contents entry instead of the book.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "index": 29,
+   "part_field": "label",
+   "old": "Letter 33 — It Is Concerned With A Princeps, Apparently The Princeps Of",
+   "new": "Letter 33",
+   "anchor": "Letter 33. It is concerned with a PRINCEPS, apparently the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes a contents entry rather than the book",
+   "index": 0,
+   "part_field": "note",
+   "old": "Contents entry for the chapter on the Praetorian Praefect's staff: its ranks, offices and sources.",
+   "new": "Outline of the chapters on the Praefect's staff, bibliography and chronology, and of the twelve books of letters.",
+   "anchor": "CHAPTER IV. ON THE OFFICIUM OF THE PRAEFECTUS PRAETORIO. Military"
+  }
+ ],
+ "page": {
+  "hook": "State letters of a Roman minister reveal the delicate workings of Ostrogothic Italy under Theodoric.",
+  "era": "6th-century Italy",
+  "voice": "letters",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal and ornate official prose, learned and digressive in the introduction, with brisk letters that jump between topics and occasional vivid passages.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Statecraft",
+   "Diplomacy",
+   "Law",
+   "Administration",
+   "Rome"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Contents entry for the chapter on the Praetorian Praefect's staff: its ranks, offices and sources.",
+    "anchor": "CHAPTER IV. ON THE OFFICIUM OF THE PRAEFECTUS PRAETORIO. Military"
+   },
+   {
+    "i": 1,
+    "label": "Book II",
+    "recap": "",
+    "note": "Forty-one letters in Theodoric's name on Gallic and Italian affairs, taxes, public works, and the Frankish harper.",
+    "anchor": "BOOK II. CONTAINING FORTY-ONE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 2,
+    "label": "Book III",
+    "recap": "",
+    "note": "Fifty-three letters in Theodoric's name on wars, marbles, appointments, Pannonian governance, and Roman public works.",
+    "anchor": "BOOK III. CONTAINING FIFTY-THREE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 3,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Fifty-one letters in Theodoric's name on marriages, provincial taxes, synagogues, Vesuvius, and the Theatre of Pompey.",
+    "anchor": "BOOK IV. CONTAINING FIFTY-ONE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 4,
+    "label": "Book V",
+    "recap": "",
+    "note": "Forty-four letters in Theodoric's name on Gothic settlements, naval levies, shipowner fraud, and provincial disputes.",
+    "anchor": "BOOK V. CONTAINING FORTY-FOUR LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 5,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Twenty-five formulae for conferring high offices and ranks, from the consulship to provincial and city governorships.",
+    "anchor": "BOOK VI. CONTAINING TWENTY-FIVE FORMULAE. 1. OF THE CONSULSHIP 294"
+   },
+   {
+    "i": 6,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Forty-seven formulae for appointing provincial and city officials, architects and armourers, and for granting legal rights.",
+    "anchor": "BOOK VII. CONTAINING FORTY-SEVEN FORMULAE. 1. OF THE COUNT OF"
+   },
+   {
+    "i": 7,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Thirty-three letters in Athalaric's name on his accession, the Roman and Gothic settlement, and Tulum's elevation.",
+    "anchor": "BOOK VIII. CONTAINING THIRTY-THREE LETTERS, ALL WRITTEN IN THE NAME"
+   },
+   {
+    "i": 8,
+    "label": "Book IX",
+    "recap": "",
+    "note": "Twenty-five letters in Athalaric's name on Amalafrida's murder, curiales' burdens, papal simony, and promotions.",
+    "anchor": "BOOK IX. CONTAINING TWENTY-FIVE LETTERS, WRITTEN IN THE NAME OF"
+   },
+   {
+    "i": 9,
+    "label": "Book X",
+    "recap": "",
+    "note": "Letters from Amalasuentha, Theodahad, Gudelina and Witigis on the crisis, negotiations with Justinian, and the war.",
+    "anchor": "BOOK X. CONTAINING THIRTY-FIVE LETTERS WRITTEN BY CASSIODORUS: FOUR IN"
+   },
+   {
+    "i": 10,
+    "label": "Book XI",
+    "recap": "",
+    "note": "Thirty-nine letters in Cassiodorus' own name as Praefect: edicts, price controls, promotions, and Senate supplications.",
+    "anchor": "BOOK XI. CONTAINING THIRTY-NINE LETTERS WRITTEN BY CASSIODORUS IN HIS"
+   },
+   {
+    "i": 11,
+    "label": "Book XII",
+    "recap": "",
+    "note": "Twenty-eight letters as Praefect on famine relief, provincial taxes, the first notice of Venice, and bridges.",
+    "anchor": "BOOK XII. CONTAINING TWENTY-EIGHT LETTERS WRITTEN BY CASSIODORUS IN HIS"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Life of Cassiodorus: ancestry, birthplace, education, rise under Theodoric, the Variae, and later retirement.",
+    "anchor": "CHAPTER I. LIFE OF CASSIODORUS. The interest of the life"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Anecdoton Holderi, a newly found fragment on Cassiodorus' family, Symmachus, and the writings of Boethius.",
+    "anchor": "CHAPTER II. THE ANECDOTON HOLDERI. A few pages must be"
+   },
+   {
+    "i": 14,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Gradations of official rank in the later Empire, from nobilissimi through illustres and clarissimi to egregii.",
+    "anchor": "CHAPTER III. THE GRADATIONS OF OFFICIAL RANK IN THE LATER"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Praetorian Praefect's staff: its ranks and offices, drawn from the Notitia, Lydus, and the Variae.",
+    "anchor": "CHAPTER IV. ON THE OFFICIUM OF THE PRAEFECTUS PRAETORIO. Military"
+   },
+   {
+    "i": 16,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Bibliography: early printed editions, scholarly commentary, and modern studies of Cassiodorus.",
+    "anchor": "CHAPTER V. BIBLIOGRAPHY. [Sidenote: Editiones Principes.] The Ecclesiastical History ('Historia"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Chronology: dating by consulships and indictions, with a year-by-year table of events from 480 to 575.",
+    "anchor": "CHAPTER VI. CHRONOLOGY. In the following chronological table of the"
+   },
+   {
+    "i": 18,
+    "label": "Book I",
+    "recap": "",
+    "note": "Forty-six letters in Theodoric's name, opening with a plea for peace to Emperor Anastasius.",
+    "anchor": "BOOK I. CONTAINING FORTY-SIX LETTERS WRITTEN BY CASSIODORUS IN THE NAME OF THEODORIC. 1. KING"
+   },
+   {
+    "i": 19,
+    "label": "Book II",
+    "recap": "",
+    "note": "Forty-one letters in Theodoric's name, opening with the consulship of Felix in 511.",
+    "anchor": "BOOK II. CONTAINING FORTY-ONE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 20,
+    "label": "Book III",
+    "recap": "",
+    "note": "Fifty-three letters in Theodoric's name, opening with a plea to Alaric against war with Clovis.",
+    "anchor": "BOOK III. CONTAINING FIFTY-THREE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 21,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Fifty-one letters in Theodoric's name on marriages, honours, tax relief, church disputes, and public buildings.",
+    "anchor": "BOOK IV. CONTAINING FIFTY-ONE LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 22,
+    "label": "Book V",
+    "recap": "",
+    "note": "Forty-four letters on foreign gifts, navy building, Goths summoned to court, appointments, and postal abuses.",
+    "anchor": "BOOK V. CONTAINING FORTY-FOUR LETTERS WRITTEN BY CASSIODORUS IN THE"
+   },
+   {
+    "i": 23,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Twenty-five formulae for offices, from the Consulship and Praetorian Prefecture down to provincial posts.",
+    "anchor": "BOOK VI. CONTAINING TWENTY-FIVE FORMULAE. 1. OF THE CONSULSHIP 294"
+   },
+   {
+    "i": 24,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Forty-seven formulae for provincial, city and palace posts, plus decrees on marriage, legitimacy and Curial property.",
+    "anchor": "BOOK VII. CONTAINING FORTY-SEVEN FORMULAE. 1. OF THE COUNT OF"
+   },
+   {
+    "i": 25,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Thirty-three letters in Athalaric's name: accession, Tulum's praise, Pope Felix's election, and Opilio's appointment.",
+    "anchor": "BOOK VIII. CONTAINING THIRTY-THREE LETTERS, ALL WRITTEN IN THE NAME"
+   },
+   {
+    "i": 26,
+    "label": "Book IX",
+    "recap": "",
+    "note": "Twenty-five letters in Athalaric's name on Vandal relations, Curiales, corn, edicts, and promotions.",
+    "anchor": "BOOK IX. CONTAINING TWENTY-FIVE LETTERS, WRITTEN IN THE NAME OF"
+   },
+   {
+    "i": 27,
+    "label": "Book X",
+    "recap": "",
+    "note": "Letters from Amalasuentha, Theodahad and Witigis on co-rule, embassies to Justinian, and gifts.",
+    "anchor": "BOOK X. CONTAINING THIRTY-FIVE LETTERS WRITTEN BY CASSIODORUS: FOUR IN"
+   },
+   {
+    "i": 28,
+    "label": "Preface",
+    "recap": "",
+    "note": "Cassiodorus explains why his letters are brief and polished, citing his busy office and colleague Felix.",
+    "anchor": "PREFACE. 'The necessity for a Preface often arises from some"
+   },
+   {
+    "i": 29,
+    "label": "Letter 33 — It Is Concerned With A Princeps, Apparently The Princeps Of",
+    "recap": "",
+    "note": "Letter on the Praetorian staff, its promotions, and a Princeps's delegated payment.",
+    "anchor": "Letter 33. It is concerned with a PRINCEPS, apparently the"
+   },
+   {
+    "i": 30,
+    "label": "Book XII",
+    "recap": "",
+    "note": "Twenty-eight letters by Cassiodorus as Praefect on provincial instructions, wine, tax relief, famine, and Venice.",
+    "anchor": "BOOK XII. CONTAINING TWENTY-EIGHT LETTERS WRITTEN BY CASSIODORUS IN HIS"
+   }
+  ]
+ }
+}

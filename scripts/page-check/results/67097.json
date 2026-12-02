@@ -1,0 +1,153 @@
+{
+ "id": "67097",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part notes described the wrong chapter contents, and one part title was a garbled sentence fragment.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Chapter II covers all of Pythagoras and Xenophanes, not just the start of Pythagoras",
+   "index": 3,
+   "part_field": "note",
+   "old": "Westward migrations, the Orphic religious revival, and the opening of the Pythagoras section.",
+   "new": "Westward migrations, the Orphic religious revival, Pythagoras and his school's mathematics and cosmology, and Xenophanes.",
+   "anchor": "CHAPTER II SCIENCE AND RELIGION [Sidenote: Migrations to the West.]"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Chapter III is only on Herakleitos",
+   "index": 4,
+   "part_field": "note",
+   "old": "Pythagorean mathematics and cosmology, then Xenophanes and Herakleitos: fire, flux, measure, soul and ethics.",
+   "new": "Herakleitos of Ephesos: his life and book, and his teaching on fire, flux, measure, soul and ethics.",
+   "anchor": "CHAPTER III HERAKLEITOS OF EPHESOS [Sidenote: Life of Herakleitos.] 63."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chap IV — It Is Unfortunate That The Account Of Plato’S Astronomy",
+   "new": "Chapter IV (continued)",
+   "anchor": "chap. iv. It is unfortunate that the account of Plato’s"
+  }
+ ],
+ "page": {
+  "hook": "How the first Greek thinkers began asking what the world is made of, and changed everything.",
+  "era": "ancient Greece",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, scholarly and talky, with long footnoted digressions on sources, though the quoted fragments and the Zeno and Leukippos sections give it some life.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "cosmology",
+   "matter",
+   "reason",
+   "change",
+   "science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The First Edition",
+    "recap": "",
+    "note": "Burnet explains the book's purpose, where he departs from Zeller, and his debts, with a note on the second edition.",
+    "anchor": "PREFACE TO THE FIRST EDITION No apology is needed for"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues early Greek philosophy began as cosmology, broke with myth, and owed less to the East than often claimed.",
+    "anchor": "INTRODUCTION [Sidenote: The cosmological character of early Greek philosophy.] I."
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The Milesian school: Thales, Anaximander and Anaximenes, their lives and their accounts of the world's origin.",
+    "anchor": "CHAPTER I THE MILESIAN SCHOOL [Sidenote: Miletos and Lydia.] 1."
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Westward migrations, the Orphic religious revival, and the opening of the Pythagoras section.",
+    "anchor": "CHAPTER II SCIENCE AND RELIGION [Sidenote: Migrations to the West.]"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Pythagorean mathematics and cosmology, then Xenophanes and Herakleitos: fire, flux, measure, soul and ethics.",
+    "anchor": "CHAPTER III HERAKLEITOS OF EPHESOS [Sidenote: Life of Herakleitos.] 63."
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Parmenides: his date, Pythagorean links, and the poem's Way of Truth and Way of Opinion.",
+    "anchor": "CHAPTER IV PARMENIDES OF ELEA [Sidenote: Life.] 84. Parmenides, son"
+   },
+   {
+    "i": 6,
+    "label": "Chap IV — It Is Unfortunate That The Account Of Plato’S Astronomy",
+    "recap": "",
+    "note": "Parmenides' cosmology, with the Pythagorean astronomy and a note on Plato's astronomy.",
+    "anchor": "chap. iv. It is unfortunate that the account of Plato’s"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Empedokles of Akragas: his pluralism as a reply to Parmenides, his career, and the doubt over his dates.",
+    "anchor": "CHAPTER V EMPEDOKLES OF AKRAGAS [Sidenote: Pluralism.] 97. The belief"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Anaxagoras: dates, life at Athens under Perikles, his trial, and his theory of Nous.",
+    "anchor": "CHAPTER VI ANAXAGORAS OF KLAZOMENAI [Sidenote: Date.] 120. All that"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Pythagoreans after Kroton: Philolaos, the doubtful books, numbers, and the soul as harmony.",
+    "anchor": "CHAPTER VII THE PYTHAGOREANS [Sidenote: The Pythagorean school.] 138. We"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Younger Eleatics: Zeno's paradoxes against pluralism and Melissos's case for an infinite, unchanging reality.",
+    "anchor": "CHAPTER VIII THE YOUNGER ELEATICS [Sidenote: Relation to predecessors.] 154."
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Leukippos and atomism: its Eleatic roots, the vortex cosmology, weight and perception.",
+    "anchor": "CHAPTER IX LEUKIPPOS OF MILETOS [Sidenote: Leukippos and Demokritos.] 171."
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The eclectic reaction after Leukippos: Hippon, Diogenes of Apollonia and Archelaos, with an appendix on sources.",
+    "anchor": "CHAPTER X ECLECTICISM AND REACTION [Sidenote: The “bankruptcy of science.”]"
+   }
+  ]
+ }
+}

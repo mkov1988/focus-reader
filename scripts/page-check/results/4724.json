@@ -1,0 +1,95 @@
+{
+ "id": "4724",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Mostly fine. Only the era field was empty.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty; the book dates from 1713",
+   "old": "",
+   "new": "Early 18th century"
+  }
+ ],
+ "page": {
+  "hook": "Two friends meet at dawn and argue, wittily and deeply, whether matter exists at all outside the mind.",
+  "era": "",
+  "voice": "play",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Long speeches alternate with quick questions and short answers in plain, formal prose, so the reading is steady but talky and rewards close attention.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "perception",
+   "matter",
+   "scepticism",
+   "God",
+   "reason"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Morning Walk in the Garden",
+    "recap": "Philonous meets Hylas in a garden at dawn, and Hylas offers to share his thoughts on the strange doctrines of sceptics and the reality of matter.",
+    "note": "",
+    "anchor": "PHILONOUS. Good morrow, Hylas: I did not expect to find"
+   },
+   {
+    "i": 1,
+    "label": "Testing the Senses",
+    "recap": "Philonous questions whether heat, taste, sound and colour exist in objects themselves, leading Hylas to concede that sensible qualities exist only as perceived.",
+    "note": "",
+    "anchor": "PHIL. Let us examine them in order. What think you"
+   },
+   {
+    "i": 2,
+    "label": "Turning to Motion",
+    "recap": "Having examined figure and extension, the two consider whether motion and other primary qualities can belong to external bodies apart from any mind.",
+    "note": "",
+    "anchor": "PHIL. That is a right you cannot be denied. Figures"
+   },
+   {
+    "i": 3,
+    "label": "Second Morning's Meeting",
+    "recap": "Hylas returns after searching for flaws in the previous day's reasoning, and the debate resumes with new attempts to defend unperceived matter.",
+    "note": "",
+    "anchor": "HYL. I beg your pardon, Philonous, for not meeting you"
+   },
+   {
+    "i": 4,
+    "label": "Doubts About Knowing Anything",
+    "recap": "Hylas retreats to the claim that nobody can know the real nature of anything, and Philonous presses him on whether that position holds.",
+    "note": "",
+    "anchor": "PHILONOUS. Tell me, Hylas, what are the fruits of yesterday's"
+   },
+   {
+    "i": 5,
+    "label": "Charge Against God",
+    "recap": "Hylas objects that making God the immediate cause of all motion would make God the author of sin, and Philonous answers with his spirit-based account.",
+    "note": "",
+    "anchor": "HYL. You are not aware, Philonous, that in making God"
+   },
+   {
+    "i": 6,
+    "label": "Weighing the Advantages",
+    "recap": "Philonous sets the benefits of his view for religion and learning against the common prejudice in favour of material substance.",
+    "note": "",
+    "anchor": "PHIL. As a balance, therefore, to this weight of prejudice,"
+   },
+   {
+    "i": 7,
+    "label": "Hylas Won Over",
+    "recap": "Hylas describes how his views have changed, and Philonous presents his position as common sense, closing with the image of a fountain.",
+    "note": "",
+    "anchor": "HYL. I have been a long time distrusting my senses:"
+   }
+  ]
+ }
+}

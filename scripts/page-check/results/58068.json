@@ -1,0 +1,121 @@
+{
+ "id": "58068",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two parts were mislabelled: a contents page titled Chapter III, and a garbled 'Chap XX' title on the endnotes to Chapter II.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter III",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Contents",
+   "anchor": "CHAPTER III THE ARTIST IN PRACTICE I. THE EARLY MISCELLANEOUS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing for a non-story part",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Lists the book's chapters and their sections.",
+   "anchor": "CHAPTER III THE ARTIST IN PRACTICE I. THE EARLY MISCELLANEOUS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title taken from a footnote fragment",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chap XX",
+   "new": "Notes to Chapter II",
+   "anchor": "chap. xx. [317] And of course the quality of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is endnotes, not an analysis of Opera and Drama",
+   "index": 5,
+   "part_field": "note",
+   "old": "Analyses Opera and Drama: the vowel theory, Beethoven's symphonic legacy, and Wagner's views on form, poetry and orchestra.",
+   "new": "Endnotes to Chapter II, giving sources, references and asides.",
+   "anchor": "chap. xx. [317] And of course the quality of the"
+  }
+ ],
+ "page": {
+  "hook": "An unsparing portrait of the composer's tangled character and towering genius.",
+  "era": "19th-century Germany",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, discursive and argumentative, moving slowly through biography, quotation and aesthetic theory, with livelier stretches where letters are read aloud.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "genius",
+   "character",
+   "music",
+   "opera",
+   "self-justification"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains why the author wrote another Wagner book, limits its scope, names sources and thanks contributors.",
+    "anchor": "PREFACE Some apology is perhaps needed from an author for"
+   },
+   {
+    "i": 1,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III THE ARTIST IN PRACTICE I. THE EARLY MISCELLANEOUS"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues Wagner's autobiography is an unreliable self-defence, testing it against the Hornstein, Lachner and Hanslick episodes.",
+    "anchor": "INTRODUCTION While there is at present no adequate Life of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers Wagner's boyhood, debts, quarrels, marriage to Minna, the Laussot affair and the Wesendonck affair.",
+    "anchor": "CHAPTER I THE MAN I From the autobiography and the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Wagner's youthful Italian enthusiasms, Paris years, turn to Beethoven, and the theory of the united art-work.",
+    "anchor": "CHAPTER II THE ARTIST IN THEORY I For a great"
+   },
+   {
+    "i": 5,
+    "label": "Chap XX",
+    "recap": "",
+    "note": "Analyses Opera and Drama: the vowel theory, Beethoven's symphonic legacy, and Wagner's views on form, poetry and orchestra.",
+    "anchor": "chap. xx. [317] And of course the quality of the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Surveys Wagner's early works and operas, from teenage sonatas through Die Feen and the Flying Dutchman to the Ring, Tristan and Parsifal.",
+    "anchor": "CHAPTER III THE ARTIST IN PRACTICE I. THE EARLY MISCELLANEOUS"
+   }
+  ]
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "id": "38194",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era and a voice that doesn't fit a treatise; several early parts are mislabelled, since the life of Smith and the work's outline were treated as Book I chapters.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Scottish Enlightenment, 1776"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a treatise in the author's own voice, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is a short life of Smith, not Chapter III",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chap III",
+   "new": "Life of Adam Smith",
+   "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is a biography of Smith, not division of labour",
+   "index": 1,
+   "part_field": "note",
+   "old": "Division of labour is limited by the extent of the market, so trade must widen for it to grow.",
+   "new": "A short account of Smith's life and writings, from his birth in Kirkcaldy in 1723.",
+   "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is an outline of the work, not Chapter VI",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chap VI",
+   "new": "Summary of the Work",
+   "anchor": "chap. vi. Upon the commerce of grain, and the laws"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text outlines the whole work's argument, not the parts of price",
+   "index": 2,
+   "part_field": "note",
+   "old": "Breaks the price of commodities into its component parts: wages, profit, and rent.",
+   "new": "An outline of the work's argument, book by book.",
+   "anchor": "chap. vi. Upon the commerce of grain, and the laws"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text summarizes fixed and circulating capital, not pin-making",
+   "index": 4,
+   "part_field": "note",
+   "old": "Introduces the division of labour, illustrated by pin manufacture and its large gains in productivity.",
+   "new": "Summarizes how stock divides into consumption, fixed capital, and circulating capital.",
+   "anchor": "chap. i. Capital is also of two kinds: 1. Fixed"
+  }
+ ],
+ "page": {
+  "hook": "Adam Smith's foundational inquiry into labour, markets, and the wealth of nations.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A long, dense, argumentative treatise that moves at an unhurried pace through historical examples, price data, and digressions, with occasional sharp irony toward merchants and monopolists.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "labour",
+   "trade",
+   "money",
+   "wealth",
+   "taxation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opens Book I on what improves labour's productive powers and how its produce is shared among ranks of people.",
+    "anchor": "BOOK I. OF THE CAUSES OF IMPROVEMENT IN THE PRODUCTIVE"
+   },
+   {
+    "i": 1,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Division of labour is limited by the extent of the market, so trade must widen for it to grow.",
+    "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+   },
+   {
+    "i": 2,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Breaks the price of commodities into its component parts: wages, profit, and rent.",
+    "anchor": "chap. vi. Upon the commerce of grain, and the laws"
+   },
+   {
+    "i": 3,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Distinguishes real price, measured in labour, from nominal price, measured in money, and says why the distinction matters.",
+    "anchor": "chap. v. The price in money, or _nominal_ price of"
+   },
+   {
+    "i": 4,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Introduces the division of labour, illustrated by pin manufacture and its large gains in productivity.",
+    "anchor": "chap. i. Capital is also of two kinds: 1. Fixed"
+   },
+   {
+    "i": 5,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Argues that the division of labour arises from the human propensity to truck, barter, and exchange.",
+    "anchor": "CHAP. II. OF THE PRINCIPLE WHICH GIVES OCCASION TO THE DIVISION OF LABOUR. This division"
+   },
+   {
+    "i": 6,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Shows that the division of labour is restricted by how far exchange can extend, which depends on the market.",
+    "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+   },
+   {
+    "i": 7,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Traces the origin of money as a common commodity that overcomes the difficulties of barter.",
+    "anchor": "CHAP. IV. OF THE ORIGIN AND USE OF MONEY. When"
+   },
+   {
+    "i": 8,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Sets out real and nominal price, and argues that labour is the true measure of value.",
+    "anchor": "chap. v. The price in money, or _nominal_ price of"
+   },
+   {
+    "i": 9,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Shows that wages, profit, and rent are the original sources of all revenue and exchangeable value.",
+    "anchor": "chap. vi. Upon the commerce of grain, and the laws"
+   },
+   {
+    "i": 10,
+    "label": "Chap VII",
+    "recap": "",
+    "note": "Explains natural and market price, and how supply and demand pull market prices toward the natural price.",
+    "anchor": "CHAP. VII. OF THE NATURAL AND MARKET PRICE OF COMMODITIES. There is in every society"
+   },
+   {
+    "i": 11,
+    "label": "Chap VIII",
+    "recap": "",
+    "note": "What fixes wages, why masters usually hold the advantage, and why wages rise with growing national wealth.",
+    "anchor": "CHAP. VIII. OF THE WAGES OF LABOUR. The produce of"
+   },
+   {
+    "i": 12,
+    "label": "Chap IX",
+    "recap": "",
+    "note": "Profits of stock, which tend to fall as capital grows, traced through interest rates and the state of trade.",
+    "anchor": "CHAP. IX. OF THE PROFITS OF STOCK. The rise and"
+   },
+   {
+    "i": 13,
+    "label": "Chap X",
+    "recap": "",
+    "note": "Why pay and profit differ between trades, and how corporations, apprenticeship, and settlement laws distort them.",
+    "anchor": "CHAP. X. OF WAGES AND PROFIT IN THE DIFFERENT EMPLOYMENTS OF LABOUR AND STOCK. The"
+   },
+   {
+    "i": 14,
+    "label": "Chap XI",
+    "recap": "",
+    "note": "Rent of land as the surplus a tenant can pay, and how crops and situation shape it.",
+    "anchor": "CHAP. XI. OF THE RENT OF LAND. Rent, considered as"
+   },
+   {
+    "i": 15,
+    "label": "Book II",
+    "recap": "",
+    "note": "Opens Book II: stock must be accumulated before labour can be divided and productivity can grow.",
+    "anchor": "BOOK II. OF THE NATURE, ACCUMULATION, AND EMPLOYMENT OF STOCK. INTRODUCTION. In that rude state"
+   },
+   {
+    "i": 16,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Divides stock into fixed and circulating capital and stock kept for immediate consumption.",
+    "anchor": "chap. i. Capital is also of two kinds: 1. Fixed"
+   },
+   {
+    "i": 17,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Treats money as one branch of the national stock, and the cost of maintaining it.",
+    "anchor": "CHAP. II. OF THE PRINCIPLE WHICH GIVES OCCASION TO THE DIVISION OF LABOUR. This division"
+   },
+   {
+    "i": 18,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Distinguishes labour that adds value from labour that does not, and links saving to capital accumulation.",
+    "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+   },
+   {
+    "i": 19,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Covers lending stock at interest, what determines the rate of interest, and the price of land.",
+    "anchor": "CHAP. IV. OF THE ORIGIN AND USE OF MONEY. When"
+   },
+   {
+    "i": 20,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Compares the four ways capital can be employed and how much productive labour each supports.",
+    "anchor": "chap. v. The price in money, or _nominal_ price of"
+   },
+   {
+    "i": 21,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Describes the natural order in which agriculture, manufactures, and foreign trade develop, and how Europe departed from it.",
+    "anchor": "chap. i. Capital is also of two kinds: 1. Fixed"
+   },
+   {
+    "i": 22,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Explains how primogeniture, entails, and serfdom after Rome hindered the improvement of land in Europe.",
+    "anchor": "CHAP. II. OF THE PRINCIPLE WHICH GIVES OCCASION TO THE DIVISION OF LABOUR. This division"
+   },
+   {
+    "i": 23,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Towns after Rome's fall: their servile origins, the charters that freed burghers, and the king's alliance with them.",
+    "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+   },
+   {
+    "i": 24,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "How town commerce and manufactures improved the countryside through markets, merchant landowners, and the spread of order.",
+    "anchor": "CHAP. IV. OF THE ORIGIN AND USE OF MONEY. When"
+   },
+   {
+    "i": 25,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduces the two systems of political economy, which aim to enrich both the people and the sovereign.",
+    "anchor": "INTRODUCTION. Political economy, considered as a branch of the science"
+   },
+   {
+    "i": 26,
+    "label": "Chap I",
+    "recap": "",
+    "note": "The mercantile belief that wealth is money, the balance-of-trade doctrine, and why Smith rejects it.",
+    "anchor": "chap. i. Capital is also of two kinds: 1. Fixed"
+   },
+   {
+    "i": 27,
+    "label": "Chap II",
+    "recap": "",
+    "note": "Restraints on imports of goods that can be made at home, and why such monopolies rarely help the nation.",
+    "anchor": "CHAP. II. OF THE PRINCIPLE WHICH GIVES OCCASION TO THE DIVISION OF LABOUR. This division"
+   },
+   {
+    "i": 28,
+    "label": "Chap III",
+    "recap": "",
+    "note": "Extraordinary restraints on imports from rival nations are shown to be unreasonable even by mercantile principles.",
+    "anchor": "CHAP. III. Of Public Debts 385 SHORT ACCOUNT OF THE"
+   },
+   {
+    "i": 29,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "Drawbacks on duties and exports seem reasonable, though exceptions favour tobacco, sugar, wine, and French goods.",
+    "anchor": "CHAP. IV. OF THE ORIGIN AND USE OF MONEY. When"
+   },
+   {
+    "i": 30,
+    "label": "Chap V",
+    "recap": "",
+    "note": "Bounties on exportation and production raise domestic prices and lower silver's real value, with herring and corn as cases.",
+    "anchor": "chap. v. The price in money, or _nominal_ price of"
+   },
+   {
+    "i": 31,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Treaties of commerce, the Methuen treaty with Portugal, and the economics of gold coinage and seignorage.",
+    "anchor": "chap. vi. Upon the commerce of grain, and the laws"
+   },
+   {
+    "i": 32,
+    "label": "Part I",
+    "recap": "",
+    "note": "Why European nations founded American colonies, contrasted with Greek and Roman ones, and the early Spanish hunt for gold.",
+    "anchor": "PART I. _Of the Motives for Establishing New Colonies._ The"
+   },
+   {
+    "i": 33,
+    "label": "Part II",
+    "recap": "",
+    "note": "Why new colonies prosper, with Greek, Roman, and European examples and a comparison of colonial policies.",
+    "anchor": "PART II. _Causes of the Prosperity of New Colonies._ The"
+   },
+   {
+    "i": 34,
+    "label": "Part III",
+    "recap": "",
+    "note": "What Europe gained from America and the Cape route, and how the colonial monopoly distorted capital and trade.",
+    "anchor": "PART III. _Of the Advantages which Europe has derived from the Discovery of America, and from that of a Passage to the East Indies by the Cape of Good Hope._ Such are the advantages which"
+   },
+   {
+    "i": 35,
+    "label": "Chap VIII",
+    "recap": "",
+    "note": "Lists the bounties, duties, and bans on exporting materials and tools that protect manufacturers at consumers' expense.",
+    "anchor": "CHAP. VIII. OF THE WAGES OF LABOUR. The produce of"
+   },
+   {
+    "i": 36,
+    "label": "Chap IX",
+    "recap": "",
+    "note": "Critiques the French agricultural system, which called farming alone productive; Smith argues manufacturing and trade add real value.",
+    "anchor": "CHAP. IX. OF THE PROFITS OF STOCK. The rise and"
+   }
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "id": "12145",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook misdescribed the collection; one part title mismatched; two recaps gave away how their poems end.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "Presents an 8-volume poetry collection as one tale, and the ass is not Peter's",
+   "old": "A wild rover and his long-suffering donkey wander into a strange tale of conscience and wonder.",
+   "new": "Wordsworth's poems of hill, lake and cottage, from Peter Bell and Tintern Abbey to Michael and the leech-gatherer, on nature, memory and ordinary lives."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text here is Peter Bell's Part Third, not the Prologue",
+   "index": 1,
+   "part_field": "label",
+   "old": "Prologue to Peter Bell",
+   "new": "Peter Bell, Part Third",
+   "anchor": "I've heard of one, a gentle Soul, Though given to"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Tells how the chase ends",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A knight rides hard after a hart with his hounds, and the chase ends at a spring where the stag lies dead.",
+   "new": "Sir Walter rides hard after a hart on a summer's day, wearing out horses and hounds in a chase that will mark a lonely place.",
+   "anchor": "The Knight had ridden down from Wensley Moor With the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the son's death, which the poem reveals at its close",
+   "index": 8,
+   "part_field": "recap",
+   "old": "On a raw winter road the narrator meets a dignified woman carrying a caged bird that belonged to her dead sailor son.",
+   "new": "On a raw winter road the narrator meets a tall, dignified woman carrying something beneath her cloak, and asks her story.",
+   "anchor": "One morning (raw it was and wet-- A foggy day"
+  }
+ ],
+ "page": {
+  "hook": "A wild rover and his long-suffering donkey wander into a strange tale of conscience and wonder.",
+  "era": "pastoral rural England",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "pastoral",
+   "philosophical"
+  ],
+  "pacing": "A collection of narrative poems, lyrics and sonnets that moves slowly and reflectively, with plain brisk narration in Peter Bell giving way to ornate, meditative verse.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "memory",
+   "childhood",
+   "solitude",
+   "liberty"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Dedication to Southey",
+    "recap": "Wordsworth dedicates Peter Bell to Robert Southey, reflecting on how long the tale has waited and on the value of serious poetry.",
+    "note": "",
+    "anchor": "MY DEAR FRIEND--The Tale of 'Peter Bell', which I now"
+   },
+   {
+    "i": 1,
+    "label": "Prologue to Peter Bell",
+    "recap": "The narrator recalls a gentle reader troubled by a ghostly word, then calls on spirits to test the hard heart of Peter Bell.",
+    "note": "",
+    "anchor": "I've heard of one, a gentle Soul, Though given to"
+   },
+   {
+    "i": 2,
+    "label": "Lines Above Tintern Abbey",
+    "recap": "Returning to the Wye after five years, the speaker reflects on how nature has shaped his mind and hopes his sister will remember.",
+    "note": "",
+    "anchor": "Five years have past; five summers, with the length Of"
+   },
+   {
+    "i": 3,
+    "label": "Nutting",
+    "recap": "A boy sets out alone to gather nuts from a hidden hazel grove and reflects on the gentle, damaging joy of the day.",
+    "note": "",
+    "anchor": "--It seems a day (I speak of one from many"
+   },
+   {
+    "i": 4,
+    "label": "Ruth",
+    "recap": "Ruth, left in a stepfather's house, roams the hills freely until a youth arrives with tales of distant lands.",
+    "note": "",
+    "anchor": "When Ruth was left half desolate, Her Father took another"
+   },
+   {
+    "i": 5,
+    "label": "Hart-Leap Well",
+    "recap": "A knight rides hard after a hart with his hounds, and the chase ends at a spring where the stag lies dead.",
+    "note": "",
+    "anchor": "The Knight had ridden down from Wensley Moor With the"
+   },
+   {
+    "i": 6,
+    "label": "Poems on the Naming of Places",
+    "recap": "A walker on a bright April morning hears a waterfall that lifts his spirits, and names the glen for a beloved.",
+    "note": "",
+    "anchor": "It was an April morning: fresh and clear The Rivulet,"
+   },
+   {
+    "i": 7,
+    "label": "Michael",
+    "recap": "A shepherd and his wife grow old together, and their son's future rests on a family debt and a half-built sheepfold.",
+    "note": "",
+    "anchor": "If from the public way you turn your steps Up"
+   },
+   {
+    "i": 8,
+    "label": "The Sailor's Mother",
+    "recap": "On a raw winter road the narrator meets a dignified woman carrying a caged bird that belonged to her dead sailor son.",
+    "note": "",
+    "anchor": "One morning (raw it was and wet-- A foggy day"
+   },
+   {
+    "i": 9,
+    "label": "Alice Fell",
+    "recap": "A post-chaise stops for a crying girl whose only cloak has caught in the wheel and been torn to rags.",
+    "note": "",
+    "anchor": "The post-boy drove with fierce career, For threatening clouds the"
+   },
+   {
+    "i": 10,
+    "label": "My Heart Leaps Up",
+    "recap": "A speaker reflects on the rainbow, the child as father of the man, and a wish to be bound to nature by natural piety.",
+    "note": "",
+    "anchor": "My heart leaps up when I behold A rainbow in"
+   },
+   {
+    "i": 11,
+    "label": "Resolution and Independence",
+    "recap": "A traveller on the moor, happy at first, is overtaken by fear and despondency before meeting an old leech-gatherer by a pool.",
+    "note": "",
+    "anchor": "I There was a roaring in the wind all night;"
+   }
+  ]
+ }
+}

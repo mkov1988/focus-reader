@@ -1,0 +1,87 @@
+{
+ "id": "37841",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "First part was mislabeled as the Wanderer dialogue but is the translator's introduction; era was empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the translator's introduction, not the Wanderer dialogue",
+   "index": 0,
+   "part_field": "label",
+   "old": "Part II — The Wanderer And His Shadow",
+   "new": "Translator's Introduction",
+   "anchor": "Part II. The Wanderer And His Shadow. Footnotes TRANSLATOR’S INTRODUCTION."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the Wanderer dialogue, but the text here is the translator's introduction",
+   "index": 0,
+   "part_field": "note",
+   "old": "Opens Part II, The Wanderer and His Shadow, a dialogue between a traveller and his shadow.",
+   "new": "The translator introduces the book, when its two divisions appeared, and its place in Nietzsche's early work.",
+   "anchor": "Part II. The Wanderer And His Shadow. Footnotes TRANSLATOR’S INTRODUCTION."
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 19th-century Europe"
+  }
+ ],
+ "page": {
+  "hook": "Nietzsche the free spirit, in sharp aphorisms ranging over art, religion, and the human soul.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Aphoristic and talky, the book moves in short self-contained bursts that shift quickly between topics, sharp epigrams and occasional lyrical passages, so it reads steadily rather than eventfully.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "morality",
+   "truth",
+   "art",
+   "freedom",
+   "justice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II — The Wanderer And His Shadow",
+    "recap": "",
+    "note": "Opens Part II, The Wanderer and His Shadow, a dialogue between a traveller and his shadow.",
+    "anchor": "Part II. The Wanderer And His Shadow. Footnotes TRANSLATOR’S INTRODUCTION."
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "The 1886 preface explains the book's origins in illness, recovery, and the author's break with romanticism.",
+    "anchor": "PREFACE. 1. One should only speak where one cannot remain"
+   },
+   {
+    "i": 2,
+    "label": "Part I — Miscellaneous Maxims And Opinions",
+    "recap": "",
+    "note": "Numbered aphorisms on truth, morality, art, science, religion, vanity, and social life, plus everyday matters, justice, style, and music.",
+    "anchor": "PART I. MISCELLANEOUS MAXIMS AND OPINIONS. 1. TO THE DISILLUSIONED"
+   },
+   {
+    "i": 3,
+    "label": "Part II — The Wanderer And His Shadow",
+    "recap": "",
+    "note": "The Wanderer and His Shadow begins, opening with an exchange on speech and understanding and ending at dusk.",
+    "anchor": "Part II. The Wanderer And His Shadow. Footnotes TRANSLATOR’S INTRODUCTION."
+   }
+  ]
+ }
+}

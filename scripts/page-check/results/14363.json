@@ -1,0 +1,161 @@
+{
+ "id": "14363",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong (first-person memoir); two recaps and one title gave away how their parts turn out.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Cherry-Garrard narrates his own memoir as 'I'",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals what they find at One Ton later in the part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Dimitri and the author start south with two dog-teams to carry food to One Ton, but the dog-food depôt they need is missing.",
+   "new": "Dimitri and the author take two dog-teams south to carry food to One Ton and meet the returning Polar Party.",
+   "anchor": "I was eager to start as soon as the team"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that the ship comes",
+   "index": 11,
+   "part_field": "label",
+   "old": "The Ship Returns",
+   "new": "Waiting for the Ship",
+   "anchor": "Nature was going to give us a bad time too"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the wait for relief ends",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Men expecting to face another winter sight the Terra Nova at last, and the author turns to what the expedition was for.",
+   "new": "With no sign of the ship and the coal nearly gone, the men prepare for another winter, and the author weighs what the expedition was for.",
+   "anchor": "Nature was going to give us a bad time too"
+  }
+ ],
+ "page": {
+  "hook": "A survivor's account of Scott's doomed Antarctic expedition, and one winter journey into the coldest dark on earth.",
+  "era": "Antarctic, 1910-1913",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "An unhurried expedition memoir that mixes natural history, quoted letters and diaries with tense sledging episodes, growing starker and more urgent as the southern journeys unfold.",
+  "pace": 3,
+  "cast": [
+   "Apsley Cherry-Garrard, the young narrator and assistant zoologist on the expedition",
+   "Robert Falcon Scott, the expedition's leader, who joins the ship in South Africa",
+   "Edward Wilson, chief scientist, doctor and artist, and the author's close friend",
+   "Henry Bowers, a cheerful, tireless naval officer in charge of stores",
+   "Lawrence Oates, the army captain in charge of the ponies, gloomy but practical",
+   "Edward Atkinson, the naval surgeon who looks after the men"
+  ],
+  "themes": [
+   "endurance",
+   "exploration",
+   "friendship",
+   "leadership",
+   "death"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Leaving Cardiff",
+    "recap": "The Terra Nova sails for the South, and the author describes the early voyage and the ship's crowded, informal life.",
+    "note": "",
+    "anchor": "Scott used to say that the worst part of an"
+   },
+   {
+    "i": 1,
+    "label": "Heavy Weather",
+    "recap": "Deck cargo breaks loose in a gale, and the overloaded ship takes water as the crew fights to keep her afloat.",
+    "note": "",
+    "anchor": "Thursday, December 1, we ran into a gale. We shortened"
+   },
+   {
+    "i": 2,
+    "label": "Slow Going in Pack",
+    "recap": "The ship stalls for weeks in heavy pack ice while coal runs low and Scott grows restless.",
+    "note": "",
+    "anchor": "We were early on the scene compared with previous expeditions,"
+   },
+   {
+    "i": 3,
+    "label": "Out on the Ice",
+    "recap": "Bowers and two companions, with ponies, find themselves on breaking sea-ice and must work their way toward the Barrier.",
+    "note": "",
+    "anchor": "\"On the night of February 28 I led off with"
+   },
+   {
+    "i": 4,
+    "label": "The Winter Journey",
+    "recap": "Three men prepare a midwinter sledge trip into the dark toward a distant penguin colony, with the risks clearly weighed.",
+    "note": "",
+    "anchor": "Ah, but a man's reach should exceed his grasp, Or"
+   },
+   {
+    "i": 5,
+    "label": "After the Rookery",
+    "recap": "Having reached the penguin colony, the exhausted men face a blizzard and must search the drift for their lost shelter.",
+    "note": "",
+    "anchor": "We decided to get out of our bags and make"
+   },
+   {
+    "i": 6,
+    "label": "Setting Out South",
+    "recap": "The southern party leaves Cape Evans with ponies, dogs and motors, though the motors and ponies soon begin to falter on the Barrier.",
+    "note": "",
+    "anchor": "The departure from Cape Evans at 11 P.M. on November"
+   },
+   {
+    "i": 7,
+    "label": "The Plateau March",
+    "recap": "Scott drives his teams hard across the plateau while the strain grows and the men begin to wear down.",
+    "note": "",
+    "anchor": "Scott's own diary of this first fortnight on the plateau"
+   },
+   {
+    "i": 8,
+    "label": "Dogs to One Ton",
+    "recap": "Dimitri and the author start south with two dog-teams to carry food to One Ton, but the dog-food depôt they need is missing.",
+    "note": "",
+    "anchor": "I was eager to start as soon as the team"
+   },
+   {
+    "i": 9,
+    "label": "Out Across the Barrier",
+    "recap": "The mules and dog-teams set out from Hut Point in late October to search the Barrier for the missing Polar Party.",
+    "note": "",
+    "anchor": "_October 28. Hut Point._ A beautiful day. We finished digging"
+   },
+   {
+    "i": 10,
+    "label": "Tracks in the Snow",
+    "recap": "The Polar Party loses its tracks and struggles to find the cairns and depots that mean survival, as cold and fatigue close in.",
+    "note": "",
+    "anchor": "A breeze suddenly came away from S.S.E., force 4 to"
+   },
+   {
+    "i": 11,
+    "label": "The Ship Returns",
+    "recap": "Men expecting to face another winter sight the Terra Nova at last, and the author turns to what the expedition was for.",
+    "note": "",
+    "anchor": "Nature was going to give us a bad time too"
+   }
+  ]
+ }
+}

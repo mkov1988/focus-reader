@@ -1,0 +1,152 @@
+{
+ "id": "27",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a cast line revealing Troy's secret and a part title and recap that gave away Gabriel's loss.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals his secret tie to a servant girl, which the book uncovers later",
+   "index": 3,
+   "old": "Sergeant Troy, a dashing soldier who courts a servant girl in secret",
+   "new": "Sergeant Troy, a dashing, smooth-talking young soldier"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the disaster in this part",
+   "index": 2,
+   "part_field": "label",
+   "old": "Losses on the Hill",
+   "new": "The Flock on Norcombe Hill",
+   "anchor": "The news which one day reached Gabriel, that Bathsheba Everdene"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Gabriel's whole flock, all his savings, is lost over a broken rail at the chalk-pit, leaving him nearly ruined.",
+   "new": "With Bathsheba gone, Gabriel tends his flock alone, his whole savings staked on the sheep and his young dogs.",
+   "anchor": "The news which one day reached Gabriel, that Bathsheba Everdene"
+  }
+ ],
+ "page": {
+  "hook": "A steadfast shepherd loves a spirited, independent woman whose choices draw three very different men into her orbit.",
+  "era": "rural Victorian England",
+  "voice": "third-person",
+  "moods": [
+   "pastoral",
+   "romantic",
+   "tragic"
+  ],
+  "pacing": "Distinct scenes, lively village talk and sudden turns carry the story, though long descriptive passages slow the early going before it quickens into storm, fair and party.",
+  "pace": 4,
+  "cast": [
+   "Bathsheba Everdene, a handsome, vain, independent young woman who inherits her uncle's farm",
+   "Gabriel Oak, a young sheep farmer of steady character who falls on hard times and becomes a shepherd",
+   "William Boldwood, a reserved, wealthy bachelor farmer of about forty",
+   "Sergeant Troy, a dashing soldier who courts a servant girl in secret",
+   "Fanny Robin, a timid servant girl at Bathsheba's farm",
+   "Liddy Smallbury, Bathsheba's lively servant and companion"
+  ],
+  "themes": [
+   "love",
+   "pride",
+   "loyalty",
+   "jealousy",
+   "fate"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Farmer and a Waggon",
+    "recap": "Gabriel Oak, a young sheep farmer, pays a toll for a vain, handsome young woman travelling on a yellow waggon.",
+    "note": "",
+    "anchor": "When Farmer Oak smiled, the corners of his mouth spread"
+   },
+   {
+    "i": 1,
+    "label": "A Bold Proposal",
+    "recap": "Gabriel calls on Bathsheba at her aunt's house to ask her to marry him, and she answers him bluntly.",
+    "note": "",
+    "anchor": "The only superiority in women that is tolerable to the"
+   },
+   {
+    "i": 2,
+    "label": "Losses on the Hill",
+    "recap": "Gabriel's whole flock, all his savings, is lost over a broken rail at the chalk-pit, leaving him nearly ruined.",
+    "note": "",
+    "anchor": "The news which one day reached Gabriel, that Bathsheba Everdene"
+   },
+   {
+    "i": 3,
+    "label": "Mistress and Her Men",
+    "recap": "Bathsheba, now mistress of the farm, dismisses her bailiff and questions her workmen about the missing servant girl Fanny Robin.",
+    "note": "",
+    "anchor": "Half-an-hour later Bathsheba, in finished dress, and followed by Liddy,"
+   },
+   {
+    "i": 4,
+    "label": "A Valentine's Effect",
+    "recap": "Boldwood, a reserved bachelor, receives an anonymous valentine sealed with the words \"Marry me\" and cannot stop brooding over it.",
+    "note": "",
+    "anchor": "At dusk, on the evening of St. Valentine’s Day, Boldwood"
+   },
+   {
+    "i": 5,
+    "label": "Sheep-Washing Pool",
+    "recap": "Bathsheba tries to slip away from the washing pool, but Boldwood follows her and begins to speak with unusual constraint.",
+    "note": "",
+    "anchor": "Boldwood came close and bid her good-morning, with such constraint"
+   },
+   {
+    "i": 6,
+    "label": "Shearing Supper",
+    "recap": "At the supper after shearing, Boldwood returns in new clothes and Bathsheba must face his renewed hopes while her own feelings remain unsettled.",
+    "note": "",
+    "anchor": "For the shearing-supper a long table was placed on the"
+   },
+   {
+    "i": 7,
+    "label": "Night Horse Chase",
+    "recap": "Maryann wakes to find the mare gone, and Gabriel and Coggan ride through the night after what they fear is a thief.",
+    "note": "",
+    "anchor": "The village of Weatherbury was quiet as the graveyard in"
+   },
+   {
+    "i": 8,
+    "label": "Storm Over the Ricks",
+    "recap": "As thunder rolls, Gabriel works alone on the unthatched ricks until Bathsheba comes out to help him in the dangerous lightning.",
+    "note": "",
+    "anchor": "A light flapped over the scene, as if reflected from"
+   },
+   {
+    "i": 9,
+    "label": "Walk by Night",
+    "recap": "Fanny, penniless and ill, drags herself along the road toward the Casterbridge Union, aided only by a stray dog.",
+    "note": "",
+    "anchor": "For a considerable time the woman walked on. Her steps"
+   },
+   {
+    "i": 10,
+    "label": "Night in the Chamber",
+    "recap": "Bathsheba goes alone by night to a coffin in her house, and a late visitor finds her there.",
+    "note": "",
+    "anchor": "Bathsheba in after times could never gauge the mood which"
+   },
+   {
+    "i": 11,
+    "label": "Sheep Fair Crowds",
+    "recap": "At Greenhill Fair, Boldwood presses his hopes on Bathsheba while another man, hidden in a travelling show, watches her.",
+    "note": "",
+    "anchor": "Greenhill was the Nijnii Novgorod of South Wessex; and the"
+   }
+  ]
+ }
+}

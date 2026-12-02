@@ -1,0 +1,140 @@
+{
+ "id": "22433",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 7's title and recap describe the channel race, which is already over where it begins; part 9's title gave away the sale of the school.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the channel escape is over when this part begins; it covers piloting home",
+   "index": 7,
+   "part_field": "label",
+   "old": "Escape Through the Channel",
+   "new": "Piloting Back to Parkville",
+   "anchor": "IN WHICH ERNEST PILOTS THE ADIENO TO PARKVILLE. The Champion"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the race through the channel is already won when this part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Ernest races a pursuing steamer and tries to draw her into the narrow Sisters Channel.",
+   "new": "Having shaken off the rival steamer, Ernest pilots the Adieno toward Parkville, where the students must face the town and the school.",
+   "anchor": "IN WHICH ERNEST PILOTS THE ADIENO TO PARKVILLE. The Champion"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the sale of the school",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Institute Changes Hands",
+   "new": "The Principal Addresses the School",
+   "anchor": "\"Young gentlemen, I appear before you now for the last"
+  }
+ ],
+ "page": {
+  "hook": "A poor day-scholar's clash with a tyrannical schoolmaster sparks a student rebellion at a New York lakeside academy.",
+  "era": "1860s New York",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "funny",
+   "thrilling"
+  ],
+  "pacing": "Fast and eventful, with quick confrontations, chases and reversals told in a plain, brisk voice, slowing into talk and confrontation near the end.",
+  "pace": 4,
+  "cast": [
+   "Ernest Thornton, a stubborn, principled fourteen-year-old day scholar who owns the sailboat Splash",
+   "Mr. Parasyte, the vain and vindictive principal of the Parkville Liberal Institute",
+   "Bob Hale, Ernest's close friend and fellow day scholar, son of the wealthiest man in Parkville",
+   "Henry Vallington, a steady, dignified student bound for the ministry",
+   "Uncle Amos Thornton, Ernest's silent, misanthropic guardian who lives in a cottage on the lake",
+   "Bill Poodles, a wealthy, lazy student who lies about the fight on the pier"
+  ],
+  "themes": [
+   "rebellion",
+   "justice",
+   "friendship",
+   "authority",
+   "honesty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Summoned Before the Principal",
+    "recap": "Ernest, a day scholar, is called to answer for a schoolyard fight and refuses to say he was in the wrong.",
+    "note": "",
+    "anchor": "\"Ernest Thornton!\" called Mr. Parasyte, the principal of the Parkville"
+   },
+   {
+    "i": 1,
+    "label": "Chase on the Lake",
+    "recap": "Ernest flees the school in his sailboat while the principal's rowing crew pursues him across the lake.",
+    "note": "",
+    "anchor": "There was not breeze enough to enable me to make"
+   },
+   {
+    "i": 2,
+    "label": "Students Hold a Trial",
+    "recap": "Ernest's classmates take over the school and hold their own inquiry into the quarrel, pressing the accused boys for the truth.",
+    "note": "",
+    "anchor": "I confess that I was appalled at the boldness and"
+   },
+   {
+    "i": 3,
+    "label": "Interview With the Uncle",
+    "recap": "Ernest goes to his silent guardian uncle, hoping for support, and wants to know more about his parents.",
+    "note": "",
+    "anchor": "With my resolution still at the highest pitch of firmness,"
+   },
+   {
+    "i": 4,
+    "label": "Standoff at the Landing",
+    "recap": "The principal comes back with men and a steamer, and the students on the island must decide whether to yield or resist.",
+    "note": "",
+    "anchor": "Matters had begun to assume a graver aspect. Mr. Parasyte"
+   },
+   {
+    "i": 5,
+    "label": "Freeing the Stranded Steamer",
+    "recap": "With their steamer stuck on a sandbar, the students rig a line and use the engine's power to try to free her.",
+    "note": "",
+    "anchor": "The boys looked at one another in blank dismay, and"
+   },
+   {
+    "i": 6,
+    "label": "Choosing the Way Home",
+    "recap": "The boys debate whether to return to Parkville, and a rival vessel appears on the lake.",
+    "note": "",
+    "anchor": "IN WHICH ERNEST ENGAGES IN AN EXCITING STEAMBOAT RACE. \"If"
+   },
+   {
+    "i": 7,
+    "label": "Escape Through the Channel",
+    "recap": "Ernest races a pursuing steamer and tries to draw her into the narrow Sisters Channel.",
+    "note": "",
+    "anchor": "IN WHICH ERNEST PILOTS THE ADIENO TO PARKVILLE. The Champion"
+   },
+   {
+    "i": 8,
+    "label": "Facing Mr. Hale",
+    "recap": "The students land at Parkville, where Bob's stern father confronts them and the principal insists the boys are liars.",
+    "note": "",
+    "anchor": "IN WHICH ERNEST FINDS A CHANGE IN THE MANAGEMENT OF THE INSTITUTE. Mr. Hale"
+   },
+   {
+    "i": 9,
+    "label": "The Institute Changes Hands",
+    "recap": "The morning after, the students wait to learn what will become of the school and their rebellion.",
+    "note": "",
+    "anchor": "\"Young gentlemen, I appear before you now for the last"
+   }
+  ]
+ }
+}

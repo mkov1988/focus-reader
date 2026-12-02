@@ -1,0 +1,150 @@
+{
+ "id": "17897",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, corrected the voice, and fixed two recaps that described text from before their parts begin.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "13th-century medieval scholasticism"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an argued treatise, not narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "sorrow and pain come before this part starts",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Covers sorrow and pain, then hope, despair, fear and daring, with the first points on anger, as movements of the appetite.",
+   "new": "Covers hope and despair, then fear and daring, and the first points on anger, as movements of the appetite.",
+   "anchor": "_I answer that,_ Since hope denotes a certain stretching out"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "moral precepts come before this part starts",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Explains the moral precepts of the Old Law, then the ceremonial precepts, their reasons, their figurative sense, and why they had to cease with Christ.",
+   "new": "Explains the ceremonial precepts of the Old Law, their reasons and figurative sense, then the judicial precepts and the New Law.",
+   "anchor": "Objection 1: It would seem that the nature of the"
+  }
+ ],
+ "page": {
+  "hook": "Aquinas maps the human path to happiness through will, passion, virtue, and habit.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense scholastic treatise built from objections, replies and citations, it reads slowly and formally, moving by argument rather than event, rewarding patient, section-by-section reading.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "happiness",
+   "virtue",
+   "law",
+   "sin",
+   "grace"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Man's Last End",
+    "recap": "Opens the inquiry into the final end of human life, why all human acts aim at an end, and how people advance toward it or stray.",
+    "note": "",
+    "anchor": "In this matter we shall consider first the last end"
+   },
+   {
+    "i": 1,
+    "label": "Happiness in God Alone",
+    "recap": "Argues that wealth, honors, power, pleasure and every created good fail to satisfy the will, which only God as the universal good can fulfil.",
+    "note": "",
+    "anchor": "_I answer that,_ It is impossible for any created good"
+   },
+   {
+    "i": 2,
+    "label": "The Will and Its Acts",
+    "recap": "Treats whether the will moves itself, whether it chooses freely, and the stages of enjoyment, intention, choice, consent, use and command.",
+    "note": "",
+    "anchor": "Objection 1: It would seem that the will does not"
+   },
+   {
+    "i": 3,
+    "label": "The Passions of the Soul",
+    "recap": "Opens the treatise on the passions, asking what passion is and then examining love, concupiscence, delight and the causes of pleasure.",
+    "note": "",
+    "anchor": "OF THE SUBJECT OF THE SOUL'S PASSIONS (In Three Articles)"
+   },
+   {
+    "i": 4,
+    "label": "Hope, Fear and Daring",
+    "recap": "Covers sorrow and pain, then hope, despair, fear and daring, with the first points on anger, as movements of the appetite.",
+    "note": "",
+    "anchor": "_I answer that,_ Since hope denotes a certain stretching out"
+   },
+   {
+    "i": 5,
+    "label": "Habits and Virtues",
+    "recap": "Defines habits, their formation, increase and loss, then virtue as an operative habit, with its intellectual and moral kinds.",
+    "note": "",
+    "anchor": "After treating of human acts and passions, we now pass"
+   },
+   {
+    "i": 6,
+    "label": "Cardinal and Theological Virtues",
+    "recap": "Examines the cardinal and theological virtues, the mean of virtue, their connection and equality, and the gifts of the Holy Ghost.",
+    "note": "",
+    "anchor": "_I answer that,_ As stated above (A. 2), these four"
+   },
+   {
+    "i": 7,
+    "label": "Vice and Sin",
+    "recap": "Treats sin as opposed to virtue, how sins differ and compare in gravity, and the causes of sin such as ignorance and passion.",
+    "note": "",
+    "anchor": "Objection 1: It would seem that spiritual sins are unfittingly"
+   },
+   {
+    "i": 8,
+    "label": "Original Sin and Its Effects",
+    "recap": "Covers original sin, its transmission and subject, the spread of vices, and sin's effects on nature, the soul's stain and punishment.",
+    "note": "",
+    "anchor": "Objection 1: It would seem that original sin is more"
+   },
+   {
+    "i": 9,
+    "label": "Treatise on Law",
+    "recap": "Defines law as an ordinance of reason for the common good and works through eternal, natural, human and divine law.",
+    "note": "",
+    "anchor": "Objection 1: It would seem that there is not a human law. For the"
+   },
+   {
+    "i": 10,
+    "label": "Ceremonial Precepts",
+    "recap": "Explains the moral precepts of the Old Law, then the ceremonial precepts, their reasons, their figurative sense, and why they had to cease with Christ.",
+    "note": "",
+    "anchor": "Objection 1: It would seem that the nature of the"
+   },
+   {
+    "i": 11,
+    "label": "Grace and Merit",
+    "recap": "Treats the divisions and cause of grace, the justification of the ungodly, and whether and how man can merit from God.",
+    "note": "",
+    "anchor": "_I answer that,_ As stated above (Q. 110, A. 2)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "id": "25029",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era too narrow, a stray index heading, and chapter notes XX-XXVII shifted out of line with their chapters (two missing).",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book runs well into James I's reign",
+   "old": "Elizabethan England",
+   "new": "Elizabethan and Jacobean England"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray page heading; the text is the list of sources",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part II — 386",
+   "new": "Bibliography",
+   "anchor": "Part II. 386]. P. PARSONS (or PERSONS), REV. ROBERT (alias"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the file, not the book",
+   "index": 1,
+   "part_field": "note",
+   "old": "Heading only, marked Part II at page 386; no separate text under it.",
+   "new": "An alphabetical list of the sources cited, with page references.",
+   "anchor": "Part II. 386]. P. PARSONS (or PERSONS), REV. ROBERT (alias"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the justice of the conviction",
+   "index": 21,
+   "part_field": "note",
+   "old": "Ralegh's stripped estate, Tower life, and the fight over Sherborne and his family's security.",
+   "new": "An assessment of how unjust Ralegh's conviction was, even by the legal standards of his age.",
+   "anchor": "CHAPTER XX. JUSTICE AND EQUITY OF THE CONVICTION. [Sidenote: _Exceptionally"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers the reprieve, not his writings",
+   "index": 22,
+   "part_field": "note",
+   "old": "His chemical work, treatises, and the History of the World, with its reception and rumours of suppression.",
+   "new": "Ralegh's humbled pleas for mercy after the verdict, and the reprieve at Winchester in December 1603.",
+   "anchor": "CHAPTER XXI. REPRIEVE (December 10, 1603). [Sidenote: _Bathos._] [Sidenote: _Ralegh's"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers his prison years, not his release",
+   "index": 23,
+   "part_field": "note",
+   "old": "Release from the Tower as Court interests and the promise of Guiana gold align.",
+   "new": "Ralegh's years in the Tower, rebuilding his fortune and fighting to keep Sherborne for his family.",
+   "anchor": "CHAPTER XXII. A PRISONER (1604-1612). On December 16, 1603, Ralegh,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers science and writing, not the Destiny",
+   "index": 24,
+   "part_field": "note",
+   "old": "Raising money, building the Destiny, gathering adventurers, and French and Spanish reactions.",
+   "new": "His chemical experiments, treatises, and the History of the World, written in the Tower.",
+   "anchor": "CHAPTER XXIII. SCIENCE AND LITERATURE (1604-1615). [Sidenote: _Chemical Researches._] In"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers his release, not the voyage",
+   "index": 25,
+   "part_field": "note",
+   "old": "The Guiana voyage, his son's death at San Thome, Keymis's failure and suicide, and the fleet's breakup.",
+   "new": "How changes at Court and the promise of Guiana gold brought about his release from the Tower.",
+   "anchor": "CHAPTER XXIV. THE RELEASE (March, 1616). [Sidenote: _How his Fetters"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers preparations for the voyage",
+   "index": 26,
+   "part_field": "note",
+   "old": "Bayley's slander, the Spanish protest over San Thome, Stukely's arrest, and the flight plan.",
+   "new": "Raising money, building the Destiny, gathering adventurers, and French and Spanish reactions to the plan.",
+   "anchor": "CHAPTER XXV. PREPARING FOR GUIANA (1616-1617). [Sidenote: _A Pilgrimage Round"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty, and recap used where a note belongs",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "The 1617-18 Guiana expedition, the attack on San Thome, Keymis's failure, and the fleet's breakup.",
+   "anchor": "CHAPTER XXVI. THE EXPEDITION (May, 1617-June, 1618). [Sidenote: _Orders to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty, and recap used where a note belongs",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "His return to Plymouth, Bayley's slanders, the Spanish protest, Stukely's custody, and the plan to flee to France.",
+   "anchor": "CHAPTER XXVII. RETURN TO THE TOWER (June-August, 1618). [Sidenote: _Bayley's"
+  }
+ ],
+ "page": {
+  "hook": "The many-sided life of Sir Walter Ralegh: poet, courtier, explorer, and prisoner of two reigns.",
+  "era": "Elizabethan England",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "A scholarly, unhurried biography with digressions on sources and dates, lifted by vivid episodes like the Winchester trial, the Guiana voyage and the scaffold.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "ambition",
+   "favour",
+   "rivalry",
+   "exploration",
+   "injustice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Stebbing on his sources, the difficulty of writing Ralegh's life, and his aim of a plain chronological narrative.",
+    "anchor": "PREFACE Students of Ralegh's career cannot complain of a dearth"
+   },
+   {
+    "i": 1,
+    "label": "Part II — 386",
+    "recap": "",
+    "note": "Heading only, marked Part II at page 386; no separate text under it.",
+    "anchor": "Part II. 386]. P. PARSONS (or PERSONS), REV. ROBERT (alias"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Ralegh's Devonshire ancestry, his parents, and the family's decline amid Reformation turmoil.",
+    "anchor": "CHAPTER I. GENEALOGY. The Raleghs were an old Devonshire family,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "His birthplace, Oxford and French years, Middle Temple, and early Court and maritime ventures.",
+    "anchor": "CHAPTER II. IN SEARCH OF A CAREER (1552-1581). [Sidenote: _Ralegh's"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "His Irish service, rise to the Queen's favour, and his character and appearance.",
+    "anchor": "CHAPTER III. ROYAL FAVOUR (1581-1582). [Sidenote: _Ralegh and Grey._] This"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "His offices, the farm of wines, Irish lands, and the wealth and luxury that followed.",
+    "anchor": "CHAPTER IV. OFFICES AND ENDOWMENTS (1582-1587). [Sidenote: _Employment._] [Sidenote: _Envoy"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Virginia colonization schemes, privateering, and other maritime enterprises.",
+    "anchor": "CHAPTER V. VIRGINIA (1583-1587). [Sidenote: _Gilbert and Ralegh._] Ralegh was"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Ralegh as patron of scholars and friends, and the hatred he drew at Court.",
+    "anchor": "CHAPTER VI. PATRON AND COURTIER (1583-1590). [Sidenote: _Hakluyt._] In social"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Rivalry with Essex, and Ralegh's part in the Armada crisis and the fighting after it.",
+    "anchor": "CHAPTER VII. ESSEX. THE ARMADA (1587-1589). [Sidenote: _Popularity of Essex._]"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The quarrel with Essex, retreat to Ireland, friendship with Spenser, and Ralegh's poetry.",
+    "anchor": "CHAPTER VIII. THE POET. (1589-1593). [Sidenote: _Out of Favour._] Ralegh"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Grenville's last fight in the Revenge and Ralegh's prose account indicting Spain.",
+    "anchor": "CHAPTER IX. THE REVENGE. (September, 1591). [Sidenote: _Sir Richard Grenville._]"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Imprisonment in the Tower over Elizabeth Throckmorton, and the capture of the great carack.",
+    "anchor": "CHAPTER X. IN THE TOWER. THE GREAT CARACK. (1592). [Sidenote:"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Return to Hayes, family life, and his attempt to buy the Devon farm.",
+    "anchor": "CHAPTER XI. AT HOME; AND IN PARLIAMENT. (1592-1594). [Sidenote: _Negotiation"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Disgrace, the Guiana project, and the 1595 voyage to the Orinoco, Trinidad and Berreo's capture.",
+    "anchor": "CHAPTER XII. GUIANA (1594-1595). [Sidenote: _Continuance of Disgrace._] [Sidenote: _A"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The 1596 Cadiz attack, its spoils and quarrels, and the 1597 Islands Voyage.",
+    "anchor": "CHAPTER XIII. CADIZ. THE ISLANDS VOYAGE. (1596-1597). [Sidenote: _A Policy"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Ralegh's busy public life, rivalry with Essex, and Essex's rising and execution.",
+    "anchor": "CHAPTER XIV. FINAL FEUD WITH ESSEX (1597-1601). [Sidenote: _A Busy"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "High Court standing under Elizabeth, the Jersey governorship, and Sherborne affairs.",
+    "anchor": "CHAPTER XV. THE ZENITH (1601-1603). [Sidenote: _Lord Oxford._] From Essex's"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Rivalry with Cecil and Cobham, and loss of standing with the incoming king.",
+    "anchor": "CHAPTER XVI. COBHAM AND CECIL (1601-1603). [Sidenote: _Impatience of Subordination._]"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Elizabeth's death, James's accession, lost posts, and the Cobham-Arenberg plotting.",
+    "anchor": "CHAPTER XVII. THE FALL (April-June, 1603). [Sidenote: _Death of the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The plots, Cobham's accusations, Ralegh's attempt to stab himself in the Tower, and the disputed farewell letter.",
+    "anchor": "CHAPTER XVIII. AWAITING TRIAL (July-November, 1603). [Sidenote: _The Plots._] We"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Winchester treason trial, the guilty verdict, and Popham's sentence.",
+    "anchor": "CHAPTER XIX. THE TRIAL (November 17). [Sidenote: _The Indictment._] On"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Ralegh's stripped estate, Tower life, and the fight over Sherborne and his family's security.",
+    "anchor": "CHAPTER XX. JUSTICE AND EQUITY OF THE CONVICTION. [Sidenote: _Exceptionally"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "His chemical work, treatises, and the History of the World, with its reception and rumours of suppression.",
+    "anchor": "CHAPTER XXI. REPRIEVE (December 10, 1603). [Sidenote: _Bathos._] [Sidenote: _Ralegh's"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Release from the Tower as Court interests and the promise of Guiana gold align.",
+    "anchor": "CHAPTER XXII. A PRISONER (1604-1612). On December 16, 1603, Ralegh,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Raising money, building the Destiny, gathering adventurers, and French and Spanish reactions.",
+    "anchor": "CHAPTER XXIII. SCIENCE AND LITERATURE (1604-1615). [Sidenote: _Chemical Researches._] In"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The Guiana voyage, his son's death at San Thome, Keymis's failure and suicide, and the fleet's breakup.",
+    "anchor": "CHAPTER XXIV. THE RELEASE (March, 1616). [Sidenote: _How his Fetters"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Bayley's slander, the Spanish protest over San Thome, Stukely's arrest, and the flight plan.",
+    "anchor": "CHAPTER XXV. PREPARING FOR GUIANA (1616-1617). [Sidenote: _A Pilgrimage Round"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI. THE EXPEDITION (May, 1617-June, 1618). [Sidenote: _Orders to"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII. RETURN TO THE TOWER (June-August, 1618). [Sidenote: _Bayley's"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Stripped of possessions and examined under Wilson's harsh watch, as the case stalls and Spanish pressure grows.",
+    "anchor": "CHAPTER XXVIII. A MORAL RACK (August 10-October 15). [Sidenote: _Ralegh's"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Commissioners weigh options; a closed inquiry follows and the old sentence is ordered executed as beheading.",
+    "anchor": "CHAPTER XXIX. A SUBSTITUTE FOR A TRIAL (October 22, 1618)."
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Farewell to his wife, his speech proclaiming innocence on the scaffold, and his beheading on 29 October 1618.",
+    "anchor": "CHAPTER XXX. RALEGH'S TRIUMPH (October 28-29, 1618). [Sidenote: _The Gate-house._]"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Disposal of his remains and family, the fates of Stukely and Manourie, and the Royal Declaration defending the Crown.",
+    "anchor": "CHAPTER XXXI. SPOILS AND PENALTIES. [Sidenote: _The Remains._] A shudder"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Public grief and anger over the execution, and an assessment of Ralegh's reputation and contradictory character.",
+    "anchor": "CHAPTER XXXII. CONTEMPORARY AND FINAL JUDGMENTS. [Sidenote: _Popular Indignation._] [Sidenote:"
+   }
+  ]
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "id": "2044",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Eight chapter notes were empty, two notes described the wrong chapter, and the preface note had a wrong date.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "private printing was 1907, not 1906; text opens with the author's preface",
+   "index": 0,
+   "part_field": "note",
+   "old": "Editor's note on the 1906 private printing, then the author's preface on self-education and the Ego.",
+   "new": "The author's preface, setting Rousseau's Confessions against his own aim of education and the Ego as a manikin.",
+   "anchor": "PREFACE JEAN JACQUES ROUSSEAU began his famous Confessions by a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "English eccentricity is the next chapter's subject",
+   "index": 11,
+   "part_field": "note",
+   "old": "Reflections on English eccentricity, the rebel agents' failures, and the public debates of 1863.",
+   "new": "1863: the Confederate rams building at Liverpool, Earl Russell's hesitations, and Minister Adams's firm stand.",
+   "anchor": "CHAPTER XI THE BATTLE OF THE RAMS (1863) MINISTER ADAMS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the return to New York begins the next chapter",
+   "index": 15,
+   "part_field": "note",
+   "old": "The family returns to New York in 1868 to an America remade by railways and industry.",
+   "new": "Darwin, Lyell and geology in London, as Adams searches for a unity in evolution before leaving England.",
+   "anchor": "CHAPTER XV DARWINISM (1867-1868) POLITICS, diplomacy, law, art, and history"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "Landing in New York in 1868, Adams settles in Washington to try a career as a political journalist.",
+   "anchor": "CHAPTER XVI THE PRESS (1868) AT ten o'clock of a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "Washington in 1869, Grant's new administration, and Adams's hopes for reform.",
+   "anchor": "CHAPTER XVII PRESIDENT GRANT (1869) THE first effect of this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "Washington springs with Sam Hoar, the rough politics of 1869-70, and the Erie and gold scandals.",
+   "anchor": "CHAPTER XVIII FREE FIGHT (1869-1870) THE old New Englander was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "London again in 1870, a family loss in Italy, the Franco-Prussian War, and an offer from Harvard.",
+   "anchor": "CHAPTER XIX CHAOS (1870) ONE fine May afternoon in 1870"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "Adams teaches history at Harvard and edits a review, and judges the results of his teaching.",
+   "anchor": "CHAPTER XX FAILURE (1871) FAR back in childhood, among its"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "Skipping twenty years, Adams returns in 1892 to his friends Hay and King and a changed world.",
+   "anchor": "CHAPTER XXI TWENTY YEARS AFTER (1892) ONCE more! this is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "The panic of 1893 and the Chicago Exposition as lessons in the new forces of America.",
+   "anchor": "CHAPTER XXII CHICAGO (1893) DRIFTING in the dead-water of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "Quiet years of travel from 1894 to 1898, the gold standard, and the coming of the Spanish War.",
+   "anchor": "CHAPTER XXIII SILENCE (1894-1898) The convulsion of 1893 left its"
+  }
+ ],
+ "page": {
+  "hook": "Henry Adams looks back on his education and a lifetime spent making sense of a rapidly changing world.",
+  "era": "nineteenth-century America",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A reflective, ironic and digressive memoir of ideas that moves slowly through long analytic passages, with brief livelier scenes in Civil War Washington and London and in the later chapters on Hay.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "education",
+   "history",
+   "politics",
+   "family",
+   "science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Editor's note on the 1906 private printing, then the author's preface on self-education and the Ego.",
+    "anchor": "PREFACE JEAN JACQUES ROUSSEAU began his famous Confessions by a"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Henry's birth in Boston, his Quincy childhood, and the grandfathers' legacy that shapes his divided sense of place.",
+    "anchor": "CHAPTER I QUINCY (1838-1848) UNDER the shadow of Boston State"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Boston politics and his father's anti-slavery circle, with early lessons in political corruption.",
+    "anchor": "CHAPTER II BOSTON (1848-1854) PETER CHARDON BROOKS, the other grandfather,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The boy's trip to Washington.",
+    "anchor": "CHAPTER III WASHINGTON (1850-1854) EXCEPT for politics, Mount Vernon Street"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Harvard's mild, socially focused education, his Virginian friendships, and his election as Class Orator.",
+    "anchor": "CHAPTER IV HARVARD COLLEGE (1854-1858) ONE day in June, 1854,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Berlin: a failed attempt at the Civil Law, a disheartening German school, and a discovery of music.",
+    "anchor": "CHAPTER V BERLIN (1858-1859) A FOURTH child has the strength"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Accidental education through Dresden, Italy, Sicily, and Paris, ending in a return home with little gained.",
+    "anchor": "CHAPTER VI ROME (1859-1860) THE tramp in Thuringen lasted four-and-twenty"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Winter 1860-61 in Washington as his father's secretary, amid secession, Seward, Sumner, and Lincoln's inauguration.",
+    "anchor": "CHAPTER VII TREASON (1860-1861) WHEN, forty years afterwards, Henry Adams"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Sailing to London as his father's secretary, facing isolation and Britain's pro-Confederate stance.",
+    "anchor": "CHAPTER VIII DIPLOMACY (1861) HARDLY a week passed when the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Adams's diplomatic work shrinks to copying papers, while Seward's new policy sends visitors to London.",
+    "anchor": "CHAPTER IX FOES OR FRIENDS (1862) OF the year 1862"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The Legation pursues Russell over the Alabama and the Liverpool rams, and the secretary weighs the campaign's outcome.",
+    "anchor": "CHAPTER X POLITICAL MORALITY (1862) ON Moran's promotion to be"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Reflections on English eccentricity, the rebel agents' failures, and the public debates of 1863.",
+    "anchor": "CHAPTER XI THE BATTLE OF THE RAMS (1863) MINISTER ADAMS"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Minister Adams's standing improves in London; the young secretary reflects on society and his Yorkshire friendships.",
+    "anchor": "CHAPTER XII ECCENTRICITY (1863) KNOWLEDGE of human nature is the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "After his father's 1864 success the Legation calms, and the secretary takes a winter trip to Italy.",
+    "anchor": "CHAPTER XIII THE PERFECTION OF HUMAN SOCIETY (1864) MINISTER ADAMS'S"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Adams tries to choose a career, turns to the press, and studies art and geology before publishing an article on Pocahontas.",
+    "anchor": "CHAPTER XIV DILETTANTISM (1865-1866) THE campaign of 1864 and the"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The family returns to New York in 1868 to an America remade by railways and industry.",
+    "anchor": "CHAPTER XV DARWINISM (1867-1868) POLITICS, diplomacy, law, art, and history"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI THE PRESS (1868) AT ten o'clock of a"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII PRESIDENT GRANT (1869) THE first effect of this"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII FREE FIGHT (1869-1870) THE old New Englander was"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX CHAOS (1870) ONE fine May afternoon in 1870"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX FAILURE (1871) FAR back in childhood, among its"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI TWENTY YEARS AFTER (1892) ONCE more! this is"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII CHICAGO (1893) DRIFTING in the dead-water of the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII SILENCE (1894-1898) The convulsion of 1893 left its"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Hay's triumph in London and Washington; Adams returns home and resumes his study of the twelfth century.",
+    "anchor": "CHAPTER XXIV INDIAN SUMMER (1898-1899) The summer of the Spanish"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "At the 1900 Exposition, Adams contrasts the dynamo's force with the Virgin's force and St. Gaudens's art.",
+    "anchor": "CHAPTER XXV THE DYNAMO AND THE VIRGIN (1900) UNTIL the"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Hay's China success and Senate struggles, King's illness, and Adams's sense of his fading direction.",
+    "anchor": "CHAPTER XXVI TWILIGHT (1901) WHILE the world that thought itself"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Adams's Paris stay, a Bayreuth visit, and a northern tour through Russia, Scandinavia, and Germany.",
+    "anchor": "CHAPTER XXVII TEUFELSDROCKH (1901) INEVITABLE Paris beckoned, and resistance became"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The tragedies of 1901, King's death, Roosevelt's arrival, and Hay's diplomacy at its height.",
+    "anchor": "CHAPTER XXVIII THE HEIGHT OF KNOWLEDGE (1902) AMERICA has always"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "A summer in Scotland, Pascal and Aquinas on unity, and Adams's plan for a study of unity and multiplicity.",
+    "anchor": "CHAPTER XXIX THE ABYSS OF IGNORANCE (1902) THE years hurried"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Hay's China policy, Russia's inertia, and Adams's reflections on the inertia of race and of sex.",
+    "anchor": "CHAPTER XXX VIS INERTIAE (1903) WASHINGTON was always amusing, but"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Karl Pearson, Poincaré, and Haeckel reshape Adams's sense of chaos and order in science.",
+    "anchor": "CHAPTER XXXI THE GRAMMAR OF SCIENCE (1903) OF all the"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "The Russo-Japanese war, the St. Louis Exposition, and the Virgin's glass at Chartres and Troyes.",
+    "anchor": "CHAPTER XXXII VIS NOVA (1903-1904) PARIS after midsummer is a"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Adams sketches a dynamic theory of history, tracing force through Rome, the Church, and the Cross.",
+    "anchor": "CHAPTER XXXIII A DYNAMIC THEORY OF HISTORY (1904) A DYNAMIC"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Doubling coal output as a measure of history, and a warning that the new century faces greater force.",
+    "anchor": "CHAPTER XXXIV A LAW OF ACCELERATION (1904) IMAGES are not"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Adams returns to America, Hay declines and dies, and Adams reflects on the end of education.",
+    "anchor": "CHAPTER XXXV NUNC AGE (1905) NEARLY forty years had passed"
+   }
+  ]
+ }
+}

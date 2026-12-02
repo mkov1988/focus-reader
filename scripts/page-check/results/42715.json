@@ -1,0 +1,1322 @@
+{
+ "id": "42715",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Moods had only one entry, most parts lacked the required note, and one title was cut off. Nothing was a spoiler.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "only one mood; two to four required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "philosophical"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents listing for Part I, on the Forum, temples, theatres, baths, and other public buildings.",
+   "anchor": "PART I PUBLIC PLACES AND BUILDINGS VII. THE FORUM 45"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents listing for Part II, on the Pompeian house and its rooms.",
+   "anchor": "PART II THE HOUSES XXXIII. THE POMPEIAN HOUSE 245 I."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "The Forum's layout, colonnades, pedestals, and its uses as the city's civic and commercial centre.",
+   "anchor": "CHAPTER VII _THE FORUM_ The Forum is usually approached from"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "How public buildings ringed the Forum, and the temple of Jupiter at its north end.",
+   "anchor": "CHAPTER VIII _GENERAL VIEW OF THE BUILDINGS ABOUT THE FORUM--THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "The Basilica: its plan, construction, pre-Roman date, and use for business and law.",
+   "anchor": "CHAPTER IX _THE BASILICA_ The Basilica, at the southwest corner"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "The temple of Apollo west of the Forum: court, altar, statues, and restoration after 63.",
+   "anchor": "CHAPTER X _THE TEMPLE OF APOLLO_ In some respects the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "The unfinished buildings at the Forum's northwest corner and the table of standard measures.",
+   "anchor": "CHAPTER XI _THE BUILDINGS AT THE NORTHWEST CORNER OF THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 14,
+   "part_field": "note",
+   "old": "",
+   "new": "The Macellum provision market: its plan, shops, central structure, and wall paintings.",
+   "anchor": "CHAPTER XII _THE MACELLUM_ The large building at the northeast"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "The richly built sanctuary of the city Lares on the Forum's east side.",
+   "anchor": "CHAPTER XIII _THE SANCTUARY OF THE CITY LARES_ In earlier"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "The temple of Vespasian: its court, altar reliefs, and cella.",
+   "anchor": "CHAPTER XIV _THE TEMPLE OF VESPASIAN_ South of the sanctuary"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "The building of Eumachia, a priestess's gift, with its portico, colonnades, and statues.",
+   "anchor": "CHAPTER XV _THE BUILDING OF EUMACHIA_ [Illustration: Fig. 47.--Plan of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "The Comitium, the voting place at the Forum's southeast corner, and its rebuilding.",
+   "anchor": "CHAPTER XVI _THE COMITIUM_ The last building on the east"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "The three municipal buildings at the south end of the Forum and their likely uses.",
+   "anchor": "CHAPTER XVII _THE MUNICIPAL BUILDINGS_ At the south end of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "The temple of Venus Pompeiana, excavated in 1898, and its court and colonnade.",
+   "anchor": "CHAPTER XVIII _THE TEMPLE OF VENUS POMPEIANA_ For some years"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "The small temple of Fortuna Augusta on Nola Street and its imperial cult.",
+   "anchor": "CHAPTER XIX _THE TEMPLE OF FORTUNA AUGUSTA_ Passing out from"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "The district near the Stabian Gate, the Forum Triangulare, and the ancient Doric temple.",
+   "anchor": "CHAPTER XX _GENERAL VIEW OF THE PUBLIC BUILDINGS NEAR THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "The history of Roman stage performance and the Large Theatre's seating, stage, and structure.",
+   "anchor": "CHAPTER XXI _THE LARGE THEATRE_ Performances upon the stage were"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 24,
+   "part_field": "note",
+   "old": "",
+   "new": "The roofed Small Theatre, its builders, plan, and seating.",
+   "anchor": "CHAPTER XXII _THE SMALL THEATRE_ The names of the builders"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 25,
+   "part_field": "note",
+   "old": "",
+   "new": "The colonnade behind the theatres, later turned into barracks for gladiators.",
+   "anchor": "CHAPTER XXIII _THE THEATRE COLONNADE, USED AS BARRACKS FOR GLADIATORS_"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 26,
+   "part_field": "note",
+   "old": "",
+   "new": "The Palaestra, an exercise court near the theatres.",
+   "anchor": "CHAPTER XXIV _THE PALAESTRA_ The oblong court north of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "The Isis cult's origins and spread, and the Pompeian temple's plan, rites, and finds.",
+   "anchor": "CHAPTER XXV _THE TEMPLE OF ISIS_ The loftiest and purest"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "The small temple of Zeus Milichius on Stabian Street.",
+   "anchor": "CHAPTER XXVI _THE TEMPLE OF ZEUS MILICHIUS_ The small temple"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Roman bathing customs and the Stabian Baths' rooms, heating, and history.",
+   "anchor": "CHAPTER XXVII _THE BATHS AT POMPEII.--THE STABIAN BATHS_ In comparison"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "The baths north of the Forum: men's and women's sections and their decoration.",
+   "anchor": "CHAPTER XXVIII _THE BATHS NEAR THE FORUM_ The bathing establishment"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "The Central Baths and the changes in bath design they show.",
+   "anchor": "CHAPTER XXIX _THE CENTRAL BATHS_ Seneca in an entertaining letter"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "The Amphitheatre: its builders, construction, seating, and gladiatorial shows.",
+   "anchor": "CHAPTER XXX _THE AMPHITHEATRE_ In the southeast corner of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Street widths and paving, the water supply, fountains, and wayside shrines.",
+   "anchor": "CHAPTER XXXI _STREETS, WATER SYSTEM, AND WAYSIDE SHRINES_ [Illustration: Fig."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "The city wall, towers, and gates, and their history.",
+   "anchor": "CHAPTER XXXII _THE DEFENCES OF THE CITY_ From the military"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 35,
+   "part_field": "note",
+   "old": "",
+   "new": "The parts of the Pompeian house, from vestibule and atrium to dining rooms and upper floors.",
+   "anchor": "CHAPTER XXXIII _THE POMPEIAN HOUSE_ Our chief sources of information"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 36,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of the Surgeon, the oldest house keeping its early plan.",
+   "anchor": "CHAPTER XXXIV _THE HOUSE OF THE SURGEON_ The house of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 37,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of Sallust, a Tufa Period atrium house.",
+   "anchor": "CHAPTER XXXV _THE HOUSE OF SALLUST_ The house of Sallust"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 38,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of the Faun, a grand early house famed for its mosaics.",
+   "anchor": "CHAPTER XXXVI _THE HOUSE OF THE FAUN_ The house of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 39,
+   "part_field": "note",
+   "old": "",
+   "new": "A Tufa Period house near the Porta Marina whose room heights can be measured.",
+   "anchor": "CHAPTER XXXVII _A HOUSE NEAR THE PORTA MARINA_ The height"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 40,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of the Silver Wedding, a large house excavated in the 1890s.",
+   "anchor": "CHAPTER XXXVIII _THE HOUSE OF THE SILVER WEDDING_ Among the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 41,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of Epidius Rufus, with its fine Corinthian atrium.",
+   "anchor": "CHAPTER XXXIX _THE HOUSE OF EPIDIUS RUFUS_ The house of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 42,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of the Tragic Poet, a small, richly decorated late house.",
+   "anchor": "CHAPTER XL _THE HOUSE OF THE TRAGIC POET_ In the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 43,
+   "part_field": "note",
+   "old": "",
+   "new": "The house of the Vettii, the chief house of the Roman period, and its paintings.",
+   "anchor": "CHAPTER XLI _THE HOUSE OF THE VETTII_ The house of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 44,
+   "part_field": "note",
+   "old": "",
+   "new": "Three houses departing from the usual plan, including one without an atrium.",
+   "anchor": "CHAPTER XLII _THREE HOUSES OF UNUSUAL PLAN_ In the houses"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 45,
+   "part_field": "note",
+   "old": "",
+   "new": "A survey of other noteworthy houses across the city.",
+   "anchor": "CHAPTER XLIII _OTHER NOTEWORTHY HOUSES_ The houses accorded a detailed"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 46,
+   "part_field": "note",
+   "old": "",
+   "new": "Types of Roman villas and the villa of Diomedes outside the Herculaneum Gate.",
+   "anchor": "CHAPTER XLIV _ROMAN VILLAS.--THE VILLA OF DIOMEDES_ Two classes of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 47,
+   "part_field": "note",
+   "old": "",
+   "new": "The farmhouse at Boscoreale and its rooms, presses, and equipment.",
+   "anchor": "CHAPTER XLV _THE VILLA RUSTICA AT BOSCOREALE_ Less than two"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 48,
+   "part_field": "note",
+   "old": "",
+   "new": "Beds, couches, tables, lamps, and other furnishings found at Pompeii.",
+   "anchor": "CHAPTER XLVI _HOUSEHOLD FURNITURE_ Much less large furniture has been"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 49,
+   "part_field": "note",
+   "old": "",
+   "new": "Roman views of trade and labour, and the bakeries with their mills and ovens.",
+   "anchor": "CHAPTER XLVII _THE TRADES AT POMPEII.--THE BAKERS_ In antiquity there"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 50,
+   "part_field": "note",
+   "old": "",
+   "new": "Fulleries and tanneries: cleaning cloth and working leather.",
+   "anchor": "CHAPTER XLVIII _THE FULLERS AND THE TANNERS_ The work of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 51,
+   "part_field": "note",
+   "old": "",
+   "new": "Wineshops and inns: their counters, rooms, and customers.",
+   "anchor": "CHAPTER XLIX _INNS AND WINESHOPS_ Wineshops, _cauponae_, were numerous in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 52,
+   "part_field": "note",
+   "old": "",
+   "new": "Roman burial customs and the tombs along the road from the Herculaneum Gate.",
+   "anchor": "CHAPTER L _POMPEIAN BURIAL PLACES.--THE STREET OF TOMBS_ The tombs"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 53,
+   "part_field": "note",
+   "old": "",
+   "new": "Tombs and graves near the Nola, Stabian, and Nocera gates.",
+   "anchor": "CHAPTER LI _BURIAL PLACES NEAR THE NOLA, STABIAN, AND NOCERA"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 54,
+   "part_field": "note",
+   "old": "",
+   "new": "General observations on Pompeian architecture across its periods.",
+   "anchor": "CHAPTER LII _ARCHITECTURE_ In the preceding pages the principal buildings"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 55,
+   "part_field": "note",
+   "old": "",
+   "new": "Statues in public places and houses, portrait busts, and bronzes.",
+   "anchor": "CHAPTER LIII _SCULPTURE_ The open squares and public buildings of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 56,
+   "part_field": "note",
+   "old": "",
+   "new": "Plaster and colour on walls, and the styles of Pompeian wall decoration.",
+   "anchor": "CHAPTER LIV _PAINTING.--WALL DECORATION_ The inner walls of houses and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 57,
+   "part_field": "note",
+   "old": "",
+   "new": "The paintings within the decoration: their subjects, sources, and quality.",
+   "anchor": "CHAPTER LV _THE PAINTINGS_ The hanging of pictures upon the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 58,
+   "part_field": "note",
+   "old": "",
+   "new": "The value of the inscriptions, monumental texts, and painted public notices.",
+   "anchor": "CHAPTER LVI _IMPORTANCE OF THE INSCRIPTIONS.--MONUMENTAL INSCRIPTIONS AND PUBLIC NOTICES_"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 59,
+   "part_field": "note",
+   "old": "",
+   "new": "The graffiti scratched on walls: verses, greetings, jests, and notes.",
+   "anchor": "CHAPTER LVII _THE GRAFFITI_ The graffiti form the largest division"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 60,
+   "part_field": "note",
+   "old": "",
+   "new": "Business records, especially the wax-tablet receipts of Caecilius Jucundus.",
+   "anchor": "CHAPTER LVIII _INSCRIPTIONS RELATING TO BUSINESS AFFAIRS_ The most important"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 61,
+   "part_field": "note",
+   "old": "",
+   "new": "What Pompeii's remains reveal about ancient culture and its legacy.",
+   "anchor": "CHAPTER LIX _SIGNIFICANCE OF THE POMPEIAN CULTURE_ The ideals of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 62,
+   "part_field": "note",
+   "old": "",
+   "new": "References for the chapter on Campania's geography and Vesuvius.",
+   "anchor": "CHAPTER I. THE SITUATION OF POMPEII _Physical geography of Campania,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 63,
+   "part_field": "note",
+   "old": "",
+   "new": "References on Pompeii's founding, name, and history before the eruption.",
+   "anchor": "CHAPTER II. POMPEII BEFORE THE ERUPTION _The founding of Pompeii_"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 64,
+   "part_field": "note",
+   "old": "",
+   "new": "References on Vesuvius and the eruption of 79.",
+   "anchor": "CHAPTER III. THE DESTRUCTION OF POMPEII The particulars of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 65,
+   "part_field": "note",
+   "old": "",
+   "new": "References on the excavations and their published reports.",
+   "anchor": "CHAPTER IV. THE UNEARTHING _Excavations at Pompeii_: FIORELLI, Pompeianarum antiquitatum"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 70,
+   "part_field": "label",
+   "old": "Chapter XI — The Buildings At The Northwest Corner Of The Forum--The",
+   "new": "Chapter XI — The Buildings At The Northwest Corner Of The Forum",
+   "anchor": "CHAPTER XI. THE BUILDINGS AT THE NORTHWEST CORNER OF THE FORUM--THE TABLE OF STANDARD MEASURES"
+  }
+ ],
+ "page": {
+  "hook": "A vivid reconstruction of Pompeii's streets, temples, and daily life beneath the shadow of Vesuvius.",
+  "era": "ancient Roman Pompeii",
+  "voice": "third-person",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Expository and steady, this is a dense, detailed survey of buildings, art, and inscriptions that moves slowly, with plain prose and little narrative momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Pompeii",
+   "architecture",
+   "daily life",
+   "art",
+   "inscriptions"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Second Edition",
+    "recap": "",
+    "note": "Kelsey's preface explains the work's origins, sources, acknowledgments, and the translator's changes to the original.",
+    "anchor": "PREFACE TO THE SECOND EDITION The author and the translator"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "PART I PUBLIC PLACES AND BUILDINGS VII. THE FORUM 45"
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "PART II THE HOUSES XXXIII. THE POMPEIAN HOUSE 245 I."
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The geography of the Campanian plain, its volcanic origins, and Pompeii's setting on the Sarno.",
+    "anchor": "CHAPTER I _THE SITUATION OF POMPEII_ From Gaeta, where the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Pompeii's Oscan founders, its name, Samnite and Roman rule, the Sullan colony, population, and cults.",
+    "anchor": "CHAPTER II _BEFORE 79_ When Pompeii was founded we do"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The earthquake of 63 and the eruption of 79 as told by Pliny, and how ash and pumice buried the city.",
+    "anchor": "CHAPTER III _THE CITY OVERWHELMED_ Previous to the terrible eruption"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Early tunnelling and later excavations, from first discoveries to Fiorelli's systematic digging and preservation.",
+    "anchor": "CHAPTER IV _THE UNEARTHING OF THE CITY_ The first excavations"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The city's outline, gates, street grid, and building groups, with the modern division into regions and insulae.",
+    "anchor": "CHAPTER V _A BIRD'S-EYE VIEW_ The outline of Pompeii, with"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Building materials, masonry types, and the periods of Pompeian architecture.",
+    "anchor": "CHAPTER VI _BUILDING MATERIALS, CONSTRUCTION, AND ARCHITECTURAL PERIODS_ Six centuries"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII _THE FORUM_ The Forum is usually approached from"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII _GENERAL VIEW OF THE BUILDINGS ABOUT THE FORUM--THE"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX _THE BASILICA_ The Basilica, at the southwest corner"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X _THE TEMPLE OF APOLLO_ In some respects the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI _THE BUILDINGS AT THE NORTHWEST CORNER OF THE"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII _THE MACELLUM_ The large building at the northeast"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII _THE SANCTUARY OF THE CITY LARES_ In earlier"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV _THE TEMPLE OF VESPASIAN_ South of the sanctuary"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV _THE BUILDING OF EUMACHIA_ [Illustration: Fig. 47.--Plan of"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI _THE COMITIUM_ The last building on the east"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII _THE MUNICIPAL BUILDINGS_ At the south end of"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII _THE TEMPLE OF VENUS POMPEIANA_ For some years"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX _THE TEMPLE OF FORTUNA AUGUSTA_ Passing out from"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX _GENERAL VIEW OF THE PUBLIC BUILDINGS NEAR THE"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI _THE LARGE THEATRE_ Performances upon the stage were"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII _THE SMALL THEATRE_ The names of the builders"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII _THE THEATRE COLONNADE, USED AS BARRACKS FOR GLADIATORS_"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIV _THE PALAESTRA_ The oblong court north of the"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXV _THE TEMPLE OF ISIS_ The loftiest and purest"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI _THE TEMPLE OF ZEUS MILICHIUS_ The small temple"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII _THE BATHS AT POMPEII.--THE STABIAN BATHS_ In comparison"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVIII _THE BATHS NEAR THE FORUM_ The bathing establishment"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIX _THE CENTRAL BATHS_ Seneca in an entertaining letter"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXX _THE AMPHITHEATRE_ In the southeast corner of the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXI _STREETS, WATER SYSTEM, AND WAYSIDE SHRINES_ [Illustration: Fig."
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXII _THE DEFENCES OF THE CITY_ From the military"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIII _THE POMPEIAN HOUSE_ Our chief sources of information"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIV _THE HOUSE OF THE SURGEON_ The house of"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXV _THE HOUSE OF SALLUST_ The house of Sallust"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVI _THE HOUSE OF THE FAUN_ The house of"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVII _A HOUSE NEAR THE PORTA MARINA_ The height"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVIII _THE HOUSE OF THE SILVER WEDDING_ Among the"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIX _THE HOUSE OF EPIDIUS RUFUS_ The house of"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XL _THE HOUSE OF THE TRAGIC POET_ In the"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLI _THE HOUSE OF THE VETTII_ The house of"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLII _THREE HOUSES OF UNUSUAL PLAN_ In the houses"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIII _OTHER NOTEWORTHY HOUSES_ The houses accorded a detailed"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIV _ROMAN VILLAS.--THE VILLA OF DIOMEDES_ Two classes of"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLV _THE VILLA RUSTICA AT BOSCOREALE_ Less than two"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVI _HOUSEHOLD FURNITURE_ Much less large furniture has been"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVII _THE TRADES AT POMPEII.--THE BAKERS_ In antiquity there"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVIII _THE FULLERS AND THE TANNERS_ The work of"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIX _INNS AND WINESHOPS_ Wineshops, _cauponae_, were numerous in"
+   },
+   {
+    "i": 52,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER L _POMPEIAN BURIAL PLACES.--THE STREET OF TOMBS_ The tombs"
+   },
+   {
+    "i": 53,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LI _BURIAL PLACES NEAR THE NOLA, STABIAN, AND NOCERA"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LII _ARCHITECTURE_ In the preceding pages the principal buildings"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIII _SCULPTURE_ The open squares and public buildings of"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIV _PAINTING.--WALL DECORATION_ The inner walls of houses and"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LV _THE PAINTINGS_ The hanging of pictures upon the"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVI _IMPORTANCE OF THE INSCRIPTIONS.--MONUMENTAL INSCRIPTIONS AND PUBLIC NOTICES_"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVII _THE GRAFFITI_ The graffiti form the largest division"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVIII _INSCRIPTIONS RELATING TO BUSINESS AFFAIRS_ The most important"
+   },
+   {
+    "i": 61,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIX _SIGNIFICANCE OF THE POMPEIAN CULTURE_ The ideals of"
+   },
+   {
+    "i": 62,
+    "label": "Chapter I — The Situation Of Pompeii",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I. THE SITUATION OF POMPEII _Physical geography of Campania,"
+   },
+   {
+    "i": 63,
+    "label": "Chapter II — Pompeii Before The Eruption",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. POMPEII BEFORE THE ERUPTION _The founding of Pompeii_"
+   },
+   {
+    "i": 64,
+    "label": "Chapter III — The Destruction Of Pompeii",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III. THE DESTRUCTION OF POMPEII The particulars of the"
+   },
+   {
+    "i": 65,
+    "label": "Chapter IV — The Unearthing",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. THE UNEARTHING _Excavations at Pompeii_: FIORELLI, Pompeianarum antiquitatum"
+   },
+   {
+    "i": 66,
+    "label": "Chapter VII — The Forum",
+    "recap": "",
+    "note": "The Forum's layout, colonnades, statues, development, and uses as market, promenade, and civic centre.",
+    "anchor": "CHAPTER VII. THE FORUM _Excavation_ (1813-1818), _plan, remains_: FIORELLI, Pomp."
+   },
+   {
+    "i": 67,
+    "label": "Chapter VIII — The Buildings Around The Forum--The Temple Of Jupiter",
+    "recap": "",
+    "note": "The temple of Jupiter on the Forum: its plan, decoration, and a sculpted head of the god.",
+    "anchor": "CHAPTER VIII. THE BUILDINGS AROUND THE FORUM--THE TEMPLE OF JUPITER"
+   },
+   {
+    "i": 68,
+    "label": "Chapter IX — The Basilica",
+    "recap": "",
+    "note": "The Basilica's plan, pre-Roman dating, structure and lighting, and its link to Christian churches.",
+    "anchor": "CHAPTER IX. THE BASILICA _Excavation_ (1813-1816): FIORELLI, Pomp. ant. hist.,"
+   },
+   {
+    "i": 69,
+    "label": "Chapter X — The Temple Of Apollo",
+    "recap": "",
+    "note": "The temple of Apollo: court statues, inscriptions, post-earthquake restoration, and cults of Mercury and Augustus.",
+    "anchor": "CHAPTER X. THE TEMPLE OF APOLLO _Excavation_ (1817-1818), _remains, restoration_:"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XI — The Buildings At The Northwest Corner Of The Forum--The",
+    "recap": "",
+    "note": "Buildings at the Forum's northwest corner, including the treasury, market hall, and table of standard measures.",
+    "anchor": "CHAPTER XI. THE BUILDINGS AT THE NORTHWEST CORNER OF THE FORUM--THE TABLE OF STANDARD MEASURES"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XII — The Macellum",
+    "recap": "",
+    "note": "The Macellum provision market: its plan, paintings, and imperial chapel with statues of Octavia and Marcellus.",
+    "anchor": "CHAPTER XII. THE MACELLUM _Excavation_ (in 1821-1822), _identification, reconstruction_: FIORELLI,"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XX — The Forum Triangulare And The Greek Temple",
+    "recap": "",
+    "note": "The Forum Triangulare and the old Doric temple, with colonnades, sundial, altars, and well house.",
+    "anchor": "CHAPTER XX. THE FORUM TRIANGULARE AND THE GREEK TEMPLE _Excavation"
+   },
+   {
+    "i": 73,
+    "label": "Chapter XXI — The Large Theatre",
+    "recap": "",
+    "note": "The Large Theatre: seating, stage, machinery, and the history of theatre building at Rome and Pompeii.",
+    "anchor": "CHAPTER XXI. THE LARGE THEATRE _Excavation of the two theatres"
+   },
+   {
+    "i": 74,
+    "label": "Chapter XXII — The Small Theatre",
+    "recap": "",
+    "note": "The Small Theatre: its roofed design, builders, tribunals, and the processions that once entered it.",
+    "anchor": "CHAPTER XXII. THE SMALL THEATRE _Excavation, remains_: see references to"
+   },
+   {
+    "i": 75,
+    "label": "Chapter XXV — The Temple Of Isis",
+    "recap": "",
+    "note": "The temple of Isis: the cult's history, rebuilding by a child-decurion, rites, and furnishings.",
+    "anchor": "CHAPTER XXV. THE TEMPLE OF ISIS _The worship of Isis"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XXVI — The Temple Of Zeus Milichius",
+    "recap": "",
+    "note": "The temple of Zeus Milichius: its court, cella, pilaster capitals, and link to the Capitoline gods.",
+    "anchor": "CHAPTER XXVI. THE TEMPLE OF ZEUS MILICHIUS _Excavation_ (September 27"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XXVII — The Stabian Baths",
+    "recap": "",
+    "note": "The Stabian Baths: rooms, heating methods, decoration, and inscriptions on the duumvirs who repaired them.",
+    "anchor": "CHAPTER XXVII. THE STABIAN BATHS _Roman baths in general_: MARQUARDT,"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XXX — The Amphitheatre",
+    "recap": "",
+    "note": "The Amphitheatre: size, seating, passages, the 59 A.D. riot with Nuceria, and gladiatorial notices.",
+    "anchor": "CHAPTER XXX. THE AMPHITHEATRE _Of amphitheatres in general, and gladiatorial"
+   },
+   {
+    "i": 79,
+    "label": "Chapter XXXI — Streets, Water System, And Wayside Shrines",
+    "recap": "",
+    "note": "Paving, drainage, fountains, water towers, reservoirs, and street altars.",
+    "anchor": "CHAPTER XXXI. STREETS, WATER SYSTEM, AND WAYSIDE SHRINES _The streets_"
+   },
+   {
+    "i": 80,
+    "label": "Chapter XXXII — The Defences Of The City",
+    "recap": "",
+    "note": "The city wall's construction, towers, and gates, and the surviving gateways with their courts and repairs.",
+    "anchor": "CHAPTER XXXII. THE DEFENCES OF THE CITY _Excavation of walls,"
+   },
+   {
+    "i": 81,
+    "label": "Chapter XXXIII — The Pompeian House",
+    "recap": "",
+    "note": "The Pompeian house: entrance, atrium, tablinum, alae, dining rooms, kitchen, baths, shrines, and upper floors.",
+    "anchor": "CHAPTER XXXIII. THE POMPEIAN HOUSE _Of the Pompeian and the"
+   },
+   {
+    "i": 82,
+    "label": "Chapter XXXIV — The House Of The Surgeon",
+    "recap": "",
+    "note": "An early Italic house later renovated and partly turned into an inn.",
+    "anchor": "CHAPTER XXXIV. THE HOUSE OF THE SURGEON _Excavation_ (1770): FIORELLI,"
+   },
+   {
+    "i": 83,
+    "label": "Chapter XL — The House Of The Tragic Poet",
+    "recap": "",
+    "note": "A small house with Trojan War paintings and the famous cave canem mosaic.",
+    "anchor": "CHAPTER XL. THE HOUSE OF THE TRAGIC POET _Excavation_ (1824-1825),"
+   },
+   {
+    "i": 84,
+    "label": "Chapter XLIII — Other Noteworthy Houses",
+    "recap": "",
+    "note": "Other notable houses, including Caecilius Jucundus, Pansa, Castor and Pollux, the Anchor, and the Citharist.",
+    "anchor": "CHAPTER XLIII. OTHER NOTEWORTHY HOUSES _House of Caecilius Jucundus_ (excavated"
+   },
+   {
+    "i": 85,
+    "label": "Chapter XLIV — Roman Villas. The Villa Of Diomedes",
+    "recap": "",
+    "note": "Roman villas, especially the villa of Diomedes with its baths, garden, and cellar where many sheltered.",
+    "anchor": "CHAPTER XLIV. ROMAN VILLAS. THE VILLA OF DIOMEDES _Of Roman"
+   },
+   {
+    "i": 86,
+    "label": "Chapter XLV — The Villa Rustica At Boscoreale",
+    "recap": "",
+    "note": "A working farmhouse with kitchen, bath, wine and oil presses, and a silver treasure.",
+    "anchor": "CHAPTER XLV. THE VILLA RUSTICA AT BOSCOREALE _Excavation, plan, remains_:"
+   },
+   {
+    "i": 87,
+    "label": "Chapter XLVI — Household Furniture",
+    "recap": "",
+    "note": "Couches, tables, tripods, and the variety of lamps, stands, and holders.",
+    "anchor": "CHAPTER XLVI. HOUSEHOLD FURNITURE Nearly all the articles of furniture"
+   },
+   {
+    "i": 88,
+    "label": "Chapter XLVII — The Trades At Pompeii. The Bakers",
+    "recap": "",
+    "note": "Roman attitudes to manual work, evidence of craftsmen, then bakers and their mills.",
+    "anchor": "CHAPTER XLVII. THE TRADES AT POMPEII. THE BAKERS _Of the"
+   },
+   {
+    "i": 89,
+    "label": "Chapter L — The Street Of Tombs",
+    "recap": "",
+    "note": "Tomb types, groups, bust stones, and inscriptions along the road from the Herculaneum Gate.",
+    "anchor": "CHAPTER L. THE STREET OF TOMBS _Of Roman tombs and"
+   },
+   {
+    "i": 90,
+    "label": "Chapter LI — Burial Places Near The Nola, Stabian, And Nocera Gates",
+    "recap": "",
+    "note": "Tombs near the Nola, Stabian, and Nocera gates, including poor cemeteries and tombs east of the Amphitheatre.",
+    "anchor": "CHAPTER LI. BURIAL PLACES NEAR THE NOLA, STABIAN, AND NOCERA GATES _Burial places near the"
+   },
+   {
+    "i": 91,
+    "label": "Chapter LIII — Sculpture",
+    "recap": "",
+    "note": "Public statues, portrait herms, garden and fountain figures, and bronzes such as the Dancing Faun.",
+    "anchor": "CHAPTER LIII. SCULPTURE _Of the sculptures found at Pompeii_: Very"
+   },
+   {
+    "i": 92,
+    "label": "Chapter LIV — Painting. Wall Decoration",
+    "recap": "",
+    "note": "Plastering and fresco technique, and the four styles of wall decoration.",
+    "anchor": "CHAPTER LIV. PAINTING. WALL DECORATION _Technique of Pompeian painting_: DONNER,"
+   },
+   {
+    "i": 93,
+    "label": "Chapter LV — The Paintings",
+    "recap": "",
+    "note": "The number of paintings and their subjects: myth, genre, landscape, and still life.",
+    "anchor": "CHAPTER LV. THE PAINTINGS _Of the paintings in general_: the"
+   },
+   {
+    "i": 94,
+    "label": "Chapter LVI — Monumental Inscriptions And Public Notices",
+    "recap": "",
+    "note": "Latin and Oscan monumental inscriptions, especially election notices and rental advertisements.",
+    "anchor": "CHAPTER LVI. MONUMENTAL INSCRIPTIONS AND PUBLIC NOTICES _Publication_: in the"
+   },
+   {
+    "i": 95,
+    "label": "Chapter LVII — The Graffiti",
+    "recap": "",
+    "note": "Love verses, political jibes, greetings, memoranda, and schoolroom echoes scratched on walls.",
+    "anchor": "CHAPTER LVII. THE GRAFFITI _Publication_: the graffiti are collected, C."
+   },
+   {
+    "i": 96,
+    "label": "Chapter LVIII — Inscriptions Relating To Business Affairs",
+    "recap": "",
+    "note": "Wax-tablet receipts of Caecilius Jucundus, amphora labels, fish sauce jars, and stamps.",
+    "anchor": "CHAPTER LVIII. INSCRIPTIONS RELATING TO BUSINESS AFFAIRS _Tablets of Caecilius"
+   }
+  ]
+ }
+}

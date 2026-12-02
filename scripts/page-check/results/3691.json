@@ -1,0 +1,95 @@
+{
+ "id": "3691",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles had formatting glitches; the rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray trailing dashes",
+   "index": 2,
+   "part_field": "label",
+   "old": "III. The Rules--",
+   "new": "III. The Rules",
+   "anchor": "III THE RULES HERE, then, are the rules of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capital S",
+   "index": 3,
+   "part_field": "label",
+   "old": "IV. The Battle Of Hook'S Farm",
+   "new": "IV. The Battle Of Hook's Farm",
+   "anchor": "IV THE BATTLE OF HOOK'S FARM AND now, having given"
+  }
+ ],
+ "page": {
+  "hook": "H. G. Wells lays out the rules for tabletop battles fought with toy soldiers and spring guns.",
+  "era": "early 20th-century England",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Discursive and warmly digressive, with a lively mock-heroic narrator, it moves gradually from anecdote and history to plain, practical rules and a worked example.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "games",
+   "war",
+   "play",
+   "strategy",
+   "boyhood"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Of The Legendary Past",
+    "recap": "",
+    "note": "Wells claims ancient roots for the game, citing a prehistoric toy-soldier fight and a Queen Anne garden game.",
+    "anchor": "I OF THE LEGENDARY PAST \"LITTLE WARS\" is the game"
+   },
+   {
+    "i": 1,
+    "label": "II. The Beginnings Of Modern Little Warfare",
+    "recap": "",
+    "note": "A spring gun and a Sandgate lunch spark the game, shaped through carpet trials, country-building and rule changes.",
+    "anchor": "II THE BEGINNINGS OF MODERN LITTLE WARFARE THE beginning of"
+   },
+   {
+    "i": 2,
+    "label": "III. The Rules--",
+    "recap": "",
+    "note": "The full rulebook: country, moves, arm mobility, hand-to-hand fighting, game varieties, force composition and figure sizes.",
+    "anchor": "III THE RULES HERE, then, are the rules of the"
+   },
+   {
+    "i": 3,
+    "label": "IV. The Battle Of Hook'S Farm",
+    "recap": "",
+    "note": "A narrated battle at Hook's Farm, followed by a move-by-move analysis with photographs and diagrams.",
+    "anchor": "IV THE BATTLE OF HOOK'S FARM AND now, having given"
+   },
+   {
+    "i": 4,
+    "label": "V. Extensions And Amplifications Of Little War",
+    "recap": "",
+    "note": "Ideas for larger battles: boxed troops, outdoor lawn play, supply wagons and a toy railway.",
+    "anchor": "V EXTENSIONS AND AMPLIFICATIONS OF LITTLE WAR Now that battle"
+   },
+   {
+    "i": 5,
+    "label": "VI. Ending With A Sort Of Challenge",
+    "recap": "",
+    "note": "Wells boasts of his victories, urges readers to play, and argues small war teaches what large war cannot.",
+    "anchor": "VI ENDING WITH A SORT OF CHALLENGE I COULD go"
+   }
+  ]
+ }
+}

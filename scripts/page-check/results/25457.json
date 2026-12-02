@@ -1,0 +1,243 @@
+{
+ "id": "25457",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes were shifted one chapter late, the front-matter part was mislabeled, era and one note were empty, and the appendix title was garbled.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Just after the First World War"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents and acknowledgement, not Chapter I",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I — Introduction",
+   "new": "Contents and Acknowledgement",
+   "anchor": "Chapter I. Introduction Chapter II. Childhood of Humanity Chapter III."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter I, which comes later",
+   "index": 0,
+   "part_field": "note",
+   "old": "Introduces Human Engineering, the book's aim, and the urgent need for scientific thinking about human nature.",
+   "new": "The table of contents and the author's acknowledgements.",
+   "anchor": "Chapter I. Introduction Chapter II. Childhood of Humanity Chapter III."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter II",
+   "index": 1,
+   "part_field": "note",
+   "old": "Argues the World War closed humanity's childhood, and surveys the history of ideas, law, and metaphysical speculation.",
+   "new": "The author's preface and introduction, presenting Human Engineering and the urgent need for scientific thinking about human nature.",
+   "anchor": "PREFACE This book is primarily a study of Man and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter III",
+   "index": 2,
+   "part_field": "note",
+   "old": "Sorts life into chemistry-binding plants, space-binding animals, and time-binding humans, defining humanity by its dimensional capacity.",
+   "new": "Argues the World War closed humanity's childhood, and surveys the history of ideas, law, and metaphysical speculation.",
+   "anchor": "Chapter II. Childhood of Humanity The conclusion of the World"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter IV",
+   "index": 3,
+   "part_field": "note",
+   "old": "Rejects animal and supernatural views of man and argues human progress follows a geometric, exponential law.",
+   "new": "Sorts life into chemistry-binding plants, space-binding animals, and time-binding humans, defining humanity by its dimensional capacity.",
+   "anchor": "Chapter III. Classes of Life The problems to be dealt"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter V",
+   "index": 4,
+   "part_field": "note",
+   "old": "Redefines wealth, capital, and money as the accumulated fruit of past generations' time-binding work, and classifies society by power-value.",
+   "new": "Rejects animal and supernatural views of man and argues human progress follows a geometric, exponential law.",
+   "anchor": "Chapter IV. What Is Man? Man has ever been the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter VI",
+   "index": 5,
+   "part_field": "note",
+   "old": "Asks who owns wealth inherited from the dead, and argues dimensional confusion drives economic injustice.",
+   "new": "Redefines wealth, capital, and money as the accumulated fruit of past generations' time-binding work, and classifies society by power-value.",
+   "anchor": "Chapter V. Wealth I beg the reader to allow me"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter VII",
+   "index": 6,
+   "part_field": "note",
+   "old": "Argues that applying animal standards like survival of the fittest to humans is harmful; humans should compete in excellence.",
+   "new": "Asks who owns wealth inherited from the dead, and argues dimensional confusion drives economic injustice.",
+   "anchor": "Chapter VI. Capitalistic Era The immortal work done by Descartes,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter VIII",
+   "index": 7,
+   "part_field": "note",
+   "old": "Analyzes Germany's wartime power as the product of scientific methods and a narrow collective aim, and argues for human-centered aims.",
+   "new": "Argues that applying animal standards like survival of the fittest to humans is harmful; humans should compete in excellence.",
+   "anchor": "Chapter VII. Survival of the Fittest Humanity is a dynamic"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to Chapter IX",
+   "index": 8,
+   "part_field": "note",
+   "old": "Reflects on the human past and its errors, and calls for humanity to enter a scientific manhood.",
+   "new": "Analyzes Germany's wartime power as the product of scientific methods and a narrow collective aim, and argues for human-centered aims.",
+   "anchor": "Chapter VIII. Elements Of Power In the World War Germany"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "missing note",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "Reflects on the human past and its errors, and calls for humanity to enter a scientific manhood.",
+   "anchor": "Chapter IX. Manhood Of Humanity In a previous chapter I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled run of a quoted contents list",
+   "index": 11,
+   "part_field": "label",
+   "old": "Introduction — A. Phenomena Of Development. B. Factors Of Development. Ii",
+   "new": "Appendix II — Biology And Time-Binding",
+   "anchor": "Introduction. A. Phenomena of Development. B. Factors of Development. II."
+  }
+ ],
+ "page": {
+  "hook": "A bold proposal to define humankind by its unique power to bind time, founding a new science of human engineering.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense, formal, argumentative treatise that moves through definitions, long digressions, quoted authorities, policy proposals and appendices, with few concrete events to carry the reader.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "humanity",
+   "time",
+   "science",
+   "economics",
+   "progress"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Introduction",
+    "recap": "",
+    "note": "Introduces Human Engineering, the book's aim, and the urgent need for scientific thinking about human nature.",
+    "anchor": "Chapter I. Introduction Chapter II. Childhood of Humanity Chapter III."
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Argues the World War closed humanity's childhood, and surveys the history of ideas, law, and metaphysical speculation.",
+    "anchor": "PREFACE This book is primarily a study of Man and"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — Childhood Of Humanity",
+    "recap": "",
+    "note": "Sorts life into chemistry-binding plants, space-binding animals, and time-binding humans, defining humanity by its dimensional capacity.",
+    "anchor": "Chapter II. Childhood of Humanity The conclusion of the World"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III — Classes Of Life",
+    "recap": "",
+    "note": "Rejects animal and supernatural views of man and argues human progress follows a geometric, exponential law.",
+    "anchor": "Chapter III. Classes of Life The problems to be dealt"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV — What Is Man?",
+    "recap": "",
+    "note": "Redefines wealth, capital, and money as the accumulated fruit of past generations' time-binding work, and classifies society by power-value.",
+    "anchor": "Chapter IV. What Is Man? Man has ever been the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V — Wealth",
+    "recap": "",
+    "note": "Asks who owns wealth inherited from the dead, and argues dimensional confusion drives economic injustice.",
+    "anchor": "Chapter V. Wealth I beg the reader to allow me"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI — Capitalistic Era",
+    "recap": "",
+    "note": "Argues that applying animal standards like survival of the fittest to humans is harmful; humans should compete in excellence.",
+    "anchor": "Chapter VI. Capitalistic Era The immortal work done by Descartes,"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII — Survival Of The Fittest",
+    "recap": "",
+    "note": "Analyzes Germany's wartime power as the product of scientific methods and a narrow collective aim, and argues for human-centered aims.",
+    "anchor": "Chapter VII. Survival of the Fittest Humanity is a dynamic"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII — Elements Of Power",
+    "recap": "",
+    "note": "Reflects on the human past and its errors, and calls for humanity to enter a scientific manhood.",
+    "anchor": "Chapter VIII. Elements Of Power In the World War Germany"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX — Manhood Of Humanity",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter IX. Manhood Of Humanity In a previous chapter I"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X — Conclusion",
+    "recap": "",
+    "note": "Closes the book as a sketch, hoping a true conception of human nature will guide a new civilization.",
+    "anchor": "Chapter X. Conclusion “In Europe we know that an age"
+   },
+   {
+    "i": 11,
+    "label": "Introduction — A. Phenomena Of Development. B. Factors Of Development. Ii",
+    "recap": "",
+    "note": "Appendix reading list on heredity and development, with quotations from Conklin on how mind and body grow.",
+    "anchor": "Introduction. A. Phenomena of Development. B. Factors of Development. II."
+   }
+  ]
+ }
+}

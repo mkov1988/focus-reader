@@ -1,0 +1,98 @@
+{
+ "id": "62364",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles were cut-off fragments, one part note described the wrong text, and the moods wrongly included thrilling.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a scholarly history is not thrilling",
+   "old": [
+    "philosophical",
+    "contemplative",
+    "thrilling"
+   ],
+   "new": [
+    "philosophical",
+    "contemplative"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter I — If, As There Maintained, His Exhortations Not To Be Won Over",
+   "new": "Chapter I — Megara and Miletus",
+   "anchor": "Chapter I. If, as there maintained, his exhortations not to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text covers Theagenes and Miletus, not Lydia and Gyges",
+   "index": 1,
+   "part_field": "note",
+   "old": "Early Lydian rulers as merchants and money men; first coins as private sealed pieces; the ring of Gyges read as financial power.",
+   "new": "Theagenes of Megara as a possible tyrant of wealth, then the trading factions and tyrants of Miletus.",
+   "anchor": "Chapter I. If, as there maintained, his exhortations not to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter X — (A) _capitalist Despots Of The Age Of Aristotle_, (B) _the",
+   "new": "Chapter X — Capitalist Despots, Pergamum, and Protogenes of Olbia",
+   "anchor": "Chapter X. (a) _Capitalist Despots of the Age of Aristotle_,"
+  }
+ ],
+ "page": {
+  "hook": "How new money, not noble blood, put the first tyrants on the thrones of the Greek world.",
+  "era": "Archaic Greece, 7th century BC",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative",
+   "thrilling"
+  ],
+  "pacing": "A scholarly, talky argument in plain prose, with long citation chains and dense appendices and footnotes that slow the reading but keep it moving toward its thesis.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "tyranny",
+   "wealth",
+   "coinage",
+   "commerce",
+   "power"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Author explains the origins of the chapters, aims at non-specialist readers, and thanks colleagues and his teacher Ridgeway.",
+    "anchor": "PREFACE The views expressed in the following chapters were first"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I — If, As There Maintained, His Exhortations Not To Be Won Over",
+    "recap": "",
+    "note": "Early Lydian rulers as merchants and money men; first coins as private sealed pieces; the ring of Gyges read as financial power.",
+    "anchor": "Chapter I. If, as there maintained, his exhortations not to"
+   },
+   {
+    "i": 2,
+    "label": "Chapter X — (A) _capitalist Despots Of The Age Of Aristotle_, (B) _the",
+    "recap": "",
+    "note": "Capitalist tyrants of Aristotle's age, such as Hermias of Atarneus, and the wealthy would-be rulers who followed them.",
+    "anchor": "Chapter X. (a) _Capitalist Despots of the Age of Aristotle_,"
+   }
+  ]
+ }
+}

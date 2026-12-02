@@ -1,0 +1,131 @@
+{
+ "id": "1549",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes for chapters 2 to 6 were shifted one chapter late, and the chapter 2 note was cut off. Each note now describes its own chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off mid-sentence and describes chapter 3 material",
+   "index": 2,
+   "part_field": "note",
+   "old": "Covers the dispute with Peter at Antioch, the Galatians' foolishness, Abraham, and the Law as exposer of sin, then its role as schoolmaster, and",
+   "new": "Paul's second visit to Jerusalem, his rebuke of Peter at Antioch, and justification by faith without the works of the Law.",
+   "anchor": "CHAPTER 2 VERSE 1. Then fourteen years after I went"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes chapter 4, not chapter 3",
+   "index": 3,
+   "part_field": "note",
+   "old": "Heirs under tutors, Christ made under the Law, the Spirit crying Abba, Paul's tenderness toward the Galatians, and the Hagar and Sarah allegory.",
+   "new": "The foolish Galatians, Abraham's faith, the Law as exposer of sin, and the Law as schoolmaster until Christ.",
+   "anchor": "CHAPTER 3 VERSE 1. 0 foolish Galatians. THE Apostle Paul"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes chapter 5, not chapter 4",
+   "index": 4,
+   "part_field": "note",
+   "old": "Christian liberty, the danger of circumcision and works, faith working through love, and the struggle between flesh and Spirit.",
+   "new": "Heirs under tutors, Christ made under the Law, the Spirit crying Abba, Paul's tenderness toward the Galatians, and the Hagar and Sarah allegory.",
+   "anchor": "CHAPTER 4 VERSE 1. Now I say, That the heir,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes chapter 6, not chapter 5",
+   "index": 5,
+   "part_field": "note",
+   "old": "Restoring the fallen gently, bearing burdens, supporting ministers, sowing to the Spirit, and glorying in the cross.",
+   "new": "Christian liberty, the danger of circumcision and works, faith working through love, and the struggle between flesh and Spirit.",
+   "anchor": "CHAPTER 5 IN this chapter the Apostle Paul presents the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for final chapter",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Restoring the fallen gently, bearing burdens, supporting ministers, sowing to the Spirit, and glorying in the cross.",
+   "anchor": "CHAPTER 6 VERSE 1. Brethren, if a man be overtaken"
+  }
+ ],
+ "page": {
+  "hook": "Luther's fiery commentary on Galatians, its central cry justification by faith alone.",
+  "era": "Reformation-era Germany",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, expository and talky, it moves slowly through the text verse by verse, with long doctrinal digressions, illustrations and pastoral exhortation in place of events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "grace",
+   "law",
+   "freedom",
+   "justification"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Translator's account of how the lectures were condensed and modernized for American readers, and why Luther's Galatians was chosen.",
+    "anchor": "PREFACE The preparation of this edition of Luther’s Commentary on"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Paul defends his apostolic call against false apostles and insists the Gospel came by Christ's revelation.",
+    "anchor": "CHAPTER 1 VERSE 1. Paul, an apostle, (not of men,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Covers the dispute with Peter at Antioch, the Galatians' foolishness, Abraham, and the Law as exposer of sin, then its role as schoolmaster, and",
+    "anchor": "CHAPTER 2 VERSE 1. Then fourteen years after I went"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Heirs under tutors, Christ made under the Law, the Spirit crying Abba, Paul's tenderness toward the Galatians, and the Hagar and Sarah allegory.",
+    "anchor": "CHAPTER 3 VERSE 1. 0 foolish Galatians. THE Apostle Paul"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Christian liberty, the danger of circumcision and works, faith working through love, and the struggle between flesh and Spirit.",
+    "anchor": "CHAPTER 4 VERSE 1. Now I say, That the heir,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Restoring the fallen gently, bearing burdens, supporting ministers, sowing to the Spirit, and glorying in the cross.",
+    "anchor": "CHAPTER 5 IN this chapter the Apostle Paul presents the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 6 VERSE 1. Brethren, if a man be overtaken"
+   }
+  ]
+ }
+}

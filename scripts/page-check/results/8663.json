@@ -1,0 +1,116 @@
+{
+ "id": "8663",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part recaps did not match the text where their parts begin; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens after the partnership has already ended",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Two Paris bank partners, one charming and one envious, drift toward a break over money and pride.",
+   "new": "Charles marvels at the lavish life his former partner Alphonse leads since they split, and wonders where the money comes from.",
+   "anchor": "No one could understand where he got his money from."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens in picture galleries, not a garden summer-house",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A young couple quarrels in a garden summer-house as autumn leaves gather around them.",
+   "new": "A visitor to the great picture galleries reflects on choosing a few paintings to return to every day.",
+   "anchor": "You _may_ tire of looking at a single painting, but"
+  }
+ ],
+ "page": {
+  "hook": "Sharp, ironic tales of Norwegian and European life, each with a quiet blade beneath its calm surface.",
+  "era": "19th-century Norway and Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic",
+   "romantic"
+  ],
+  "pacing": "Each tale unfolds in a measured, ornate style with sharp social observation, moving steadily from scene to scene rather than rushing toward action.",
+  "pace": 3,
+  "cast": [
+   "The heroine, a Paris waif rescued from the slums and married to a wealthy man",
+   "Rebecca, the eighteen-year-old daughter of a devout pastor",
+   "Alphonse, a handsome, careless Paris banker and charmer",
+   "Charles, Alphonse's envious, sensitive business partner",
+   "Mrs. Warden, a wealthy lady determined to act with a good conscience",
+   "Sören, a Sheriff's clerk worn down by poverty and a large family"
+  ],
+  "themes": [
+   "Class",
+   "Poverty",
+   "Hypocrisy",
+   "Charity",
+   "Love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Woman From the Depths",
+    "recap": "A Paris waif rescued from the slums is now a wealthy man's wife, and a grand ball stirs her buried past.",
+    "note": "",
+    "anchor": "She had mounted the shining marble steps with without mishap,"
+   },
+   {
+    "i": 1,
+    "label": "Spring Late at the Parsonage",
+    "recap": "At a quiet country parsonage, a devout pastor's daughter meets a visiting young man whose attentions unsettle her.",
+    "note": "",
+    "anchor": "It seemed as though the spring would never come. All"
+   },
+   {
+    "i": 2,
+    "label": "Hope Clad in Green",
+    "recap": "Cousin Hans sings sentimental songs and courts a girl, while his brother Ola quietly nurses his own attachment to her.",
+    "note": "",
+    "anchor": "“You’re kicking up the dust!” cried Cousin Hans. Ola did"
+   },
+   {
+    "i": 3,
+    "label": "A Fair at Saint-Germain",
+    "recap": "A newlywed couple wanders a country fair in high spirits and begins to notice the hardship behind its entertainments.",
+    "note": "",
+    "anchor": "It was by the merest chance that Monsieur and Madame"
+   },
+   {
+    "i": 4,
+    "label": "Two Friends Parted",
+    "recap": "Two Paris bank partners, one charming and one envious, drift toward a break over money and pride.",
+    "note": "",
+    "anchor": "No one could understand where he got his money from."
+   },
+   {
+    "i": 5,
+    "label": "A Good Conscience",
+    "recap": "A wealthy lady sets out to help the poor, and what she sees tests her ideas about virtue and charity.",
+    "note": "",
+    "anchor": "An elegant little carriage, with two sleek and well-fed horses,"
+   },
+   {
+    "i": 6,
+    "label": "Withered Leaves",
+    "recap": "A young couple quarrels in a garden summer-house as autumn leaves gather around them.",
+    "note": "",
+    "anchor": "You _may_ tire of looking at a single painting, but"
+   },
+   {
+    "i": 7,
+    "label": "The Battle of Waterloo",
+    "recap": "A lovesick student courts a captain's daughter by patiently attending her father's elaborate sand-table account of Waterloo.",
+    "note": "",
+    "anchor": "Since it is not only entertaining in itself, but also"
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "2429",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook and era described only the first story, not the whole collection; one recap hinted at its story's outcome.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "The book is a collection of stories, not one captive's tale. 'Ruse' also hints at the first story's twist.",
+   "old": "Facing torture in frozen Russian America, a captive gambles everything on one desperate ruse.",
+   "new": "Seven hard-edged stories of the far North, where killing cold, frontier justice and fierce pride test traders, prospectors and Native people alike."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Only the first story is set in Russian America; the rest are in the gold-rush Yukon.",
+   "old": "frontier Russian Alaska",
+   "new": "Russian America and Klondike frontier"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Hints how the story turns out for the judge.",
+   "index": 5,
+   "part_field": "recap",
+   "old": "In a rough Yukon camp, a hard-drinking judge who sentences killers as he pleases finds a joke turning on him.",
+   "new": "In a rough Yukon camp where offenders are set adrift down the river, a hard-drinking judge presides over a killing's trial.",
+   "anchor": "“It is the judgment of this court that you vamose"
+  }
+ ],
+ "page": {
+  "hook": "Facing torture in frozen Russian America, a captive gambles everything on one desperate ruse.",
+  "era": "frontier Russian Alaska",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "Taut and brisk in its opening captive scene, the collection moves through varied tales at a steady, plain-spoken clip, with some long descriptive stretches slowing it.",
+  "pace": 3,
+  "cast": [
+   "Subienkow, a Polish fur-trader held captive by the Nulato tribe",
+   "Makamuk, the Nulato chief who bargains with the prisoner",
+   "Churchill, a strong-shouldered pilgrim racing to catch a steamer",
+   "Spot, a thieving sled dog that keeps coming back",
+   "Lon McFane, a hired musher who knows the woman at the cabin",
+   "El-Soo, a Mission-raised chief's daughter"
+  ],
+  "themes": [
+   "survival",
+   "cunning",
+   "greed",
+   "fate",
+   "endurance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Captive's Bargain",
+    "recap": "A captured fur-trader, bound for torture among the Nulato, tries to bargain with their chief for his life.",
+    "note": "",
+    "anchor": "It was the end. Subienkow had travelled a long trail"
+   },
+   {
+    "i": 1,
+    "label": "A Message Forgotten",
+    "recap": "As a steamer leaves, a passenger shouts a last message about a gripsack left in a safe, and a friend is sent to fetch it.",
+    "note": "",
+    "anchor": "All lines had been cast off, and the _Seattle No._"
+   },
+   {
+    "i": 2,
+    "label": "Cold Trail Alone",
+    "recap": "A newcomer sets out alone through brutal cold toward his camp on Henderson Creek, with only his dog for company.",
+    "note": "",
+    "anchor": "Day had broken cold and grey, exceedingly cold and grey,"
+   },
+   {
+    "i": 3,
+    "label": "The Troublesome Dog",
+    "recap": "A partner recalls how he and a friend bought a dog that never worked and kept coming back however it was sold.",
+    "note": "",
+    "anchor": "I don’t think much of Stephen Mackaye any more, though"
+   },
+   {
+    "i": 4,
+    "label": "Cabin by the Lake",
+    "recap": "A trapper and his companion stop at a remote cabin by Surprise Lake, where a strange, beautiful woman seems to be waiting for someone.",
+    "note": "",
+    "anchor": "Lon McFane was a bit grumpy, what of losing his"
+   },
+   {
+    "i": 5,
+    "label": "Frontier Camp Justice",
+    "recap": "In a rough Yukon camp, a hard-drinking judge who sentences killers as he pleases finds a joke turning on him.",
+    "note": "",
+    "anchor": "“It is the judgment of this court that you vamose"
+   },
+   {
+    "i": 6,
+    "label": "The Large House",
+    "recap": "A mission-raised chief's daughter returns to her father's extravagant house, where he borrows heavily from a wealthy moneylender.",
+    "note": "",
+    "anchor": "El-Soo had been a Mission girl. Her mother had died"
+   },
+   {
+    "i": 7,
+    "label": "Auction at Tana-naw",
+    "recap": "A chief's daughter is put up for sale to settle her dying father's debts, and a rich moneylender presses his bid.",
+    "note": "",
+    "anchor": "The day of the auction came. Tana-naw Station was populous."
+   }
+  ]
+ }
+}

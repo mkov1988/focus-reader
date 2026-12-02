@@ -1,0 +1,158 @@
+{
+ "id": "55024",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and pacing gave away endings, era fit only one story, one recap mismatched its part, and the last recap foreshadowed the outcome.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "reveals how The Queen of Spades ends",
+   "old": "An officer's obsession with a countess's secret for winning at cards leads him toward ruin in imperial Petersburg.",
+   "new": "Pushkin's tales of an officer craving a countess's secret for winning at cards, a snowbound elopement, an undertaker's odd feast, and more."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "stories range from Peter's era to Moscow, provinces, Bessarabia",
+   "old": "imperial St Petersburg",
+   "new": "18th- and 19th-century imperial Russia"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints at a ghost after a death and a violent ending",
+   "old": "The biography is plain and factual, while the tales move quickly and eventfully, from card-table drama and ghostly visits to court scenes and a lyrical, violent closing poem.",
+   "new": "The biography is plain and factual, while the tales move quickly and eventfully, from card-table drama and country romances to court scenes and a lyrical closing poem."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Natasha found fainted, not listening",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The Rjevski family argues over the Tsar's proposal of Ibrahim as a husband for their daughter Natasha, who is listening nearby.",
+   "new": "Natasha is found fainted after overhearing the Tsar's plan to marry her to Ibrahim, and her family must face the proposed match.",
+   "anchor": "At that moment a noise was heard behind the door."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "foreshadows jealousy that drives the ending",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Aleko, a fugitive from the law, joins a wandering gypsy band and forms a jealous, uneasy bond with Zemphira.",
+   "new": "Aleko, a fugitive from the law, is brought by the young Zemphira to her father's wandering gypsy band and joins their free life.",
+   "anchor": "A noisy band of gypsies are wandering through. Bessarabia. To-day"
+  }
+ ],
+ "page": {
+  "hook": "An officer's obsession with a countess's secret for winning at cards leads him toward ruin in imperial Petersburg.",
+  "era": "imperial St Petersburg",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "The biography is plain and factual, while the tales move quickly and eventfully, from card-table drama and ghostly visits to court scenes and a lyrical, violent closing poem.",
+  "pace": 4,
+  "cast": [
+   "Hermann, a young Engineer officer who lives frugally and is fascinated by gambling",
+   "Lisaveta Ivanovna, the shy, overlooked companion of the old Countess",
+   "Countess Anna Fedotovna, an aged former society beauty rumoured to hold a secret",
+   "Tomski, a talkative young officer and the Countess's grandson",
+   "Ibrahim, Peter the Great's African-born godson, studying and moving in Paris society",
+   "Peter I, the Tsar, Ibrahim's godfather and patron"
+  ],
+  "themes": [
+   "obsession",
+   "fate",
+   "greed",
+   "love",
+   "ambition"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Card Party Gossip",
+    "recap": "Officers gamble through the night, and Tomski begins a tale about his grandmother's strange luck at cards.",
+    "note": "",
+    "anchor": "There was a card party at the rooms of Narumoff,"
+   },
+   {
+    "i": 1,
+    "label": "Winter Plans",
+    "recap": "A tall heiress and a poor ensign plan a secret elopement, despite her parents' disapproval and a worsening snowstorm.",
+    "note": "",
+    "anchor": "Towards the end of 1811, at a memorable period for"
+   },
+   {
+    "i": 2,
+    "label": "A New House",
+    "recap": "Adrian Prohoroff, an undertaker, settles into a new home and accepts a German neighbour's invitation.",
+    "note": "",
+    "anchor": "The last remaining goods of the undertaker, Adrian Prohoroff, were"
+   },
+   {
+    "i": 3,
+    "label": "Neighbours at Odds",
+    "recap": "Two landowners quarrel over farming methods, while their children begin meeting in secret.",
+    "note": "",
+    "anchor": "In one of our distant provinces was the estate of"
+   },
+   {
+    "i": 4,
+    "label": "A Stranger in Paris",
+    "recap": "Peter the Great's godson Ibrahim is dazzled by Parisian society and falls in love with a countess whose reputation is at risk.",
+    "note": "",
+    "anchor": "Amongst the young men sent abroad by Peter the Great"
+   },
+   {
+    "i": 5,
+    "label": "Years Pass",
+    "recap": "Ibrahim cannot bring himself to leave the Countess, though their affair is quieting and their son lives far away.",
+    "note": "",
+    "anchor": "Days and months passed, and love-sick Ibrahim could not resolve"
+   },
+   {
+    "i": 6,
+    "label": "Homecoming",
+    "recap": "Ibrahim reaches Russia and is met unexpectedly by Peter, who escorts him to St. Petersburg.",
+    "note": "",
+    "anchor": "There remained twenty-eight versts' journey to St. Petersburg. While the"
+   },
+   {
+    "i": 7,
+    "label": "A Letter Arrives",
+    "recap": "Korsakoff brings Ibrahim a letter from the Countess, and a court evening begins with tension among the guests.",
+    "note": "",
+    "anchor": "One morning he was sitting in his study amid official"
+   },
+   {
+    "i": 8,
+    "label": "The Rjevski Household",
+    "recap": "A family of traditionalists who despise foreign fashion sits down to a holiday dinner.",
+    "note": "",
+    "anchor": "I must introduce you, gracious reader, to Gavril Afanassievitch Rjevski."
+   },
+   {
+    "i": 9,
+    "label": "A Proposal Debated",
+    "recap": "The Rjevski family argues over the Tsar's proposal of Ibrahim as a husband for their daughter Natasha, who is listening nearby.",
+    "note": "",
+    "anchor": "At that moment a noise was heard behind the door."
+   },
+   {
+    "i": 10,
+    "label": "The Gypsy Camp",
+    "recap": "Aleko, a fugitive from the law, joins a wandering gypsy band and forms a jealous, uneasy bond with Zemphira.",
+    "note": "",
+    "anchor": "A noisy band of gypsies are wandering through. Bessarabia. To-day"
+   }
+  ]
+ }
+}

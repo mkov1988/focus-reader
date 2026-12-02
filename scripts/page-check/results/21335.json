@@ -1,0 +1,127 @@
+{
+ "id": "21335",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook hinted at tragic endings, the era fit only some tales, and one recap got a character's fortunes backwards.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "'doomed love' gives away how the love stories end",
+   "old": "Tales of the harsh Australian outback, where bushrangers, ghosts, and doomed love haunt the dusty midnight stock routes.",
+   "new": "Tales of the harsh Australian outback, where bushrangers, ghosts, and love stories unfold along the dusty midnight stock routes."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the tales span decades, not just the 1850s",
+   "old": "1850s outback Australia",
+   "new": "Nineteenth-century colonial Australia"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the text shows his cousin's new heir has cut him out, so he is not newly rich",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Two old mates ride across the Western Australian outback, one newly rich and the other uneasy about a half-caste hutkeeper.",
+   "new": "Two old mates meet unexpectedly in the outback, one cut out of an inheritance, and ride on together, one uneasy about a half-caste hutkeeper.",
+   "anchor": "“Hallo! Dick. You here! Why, I thought you were away"
+  }
+ ],
+ "page": {
+  "hook": "Tales of the harsh Australian outback, where bushrangers, ghosts, and doomed love haunt the dusty midnight stock routes.",
+  "era": "1850s outback Australia",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Each tale moves briskly through violence and sudden reversals, though the ornate prose lingers over sentiment and scenery, and the Christmas tale at the end settles into a leisurely pace.",
+  "pace": 4,
+  "cast": [
+   "Hope Forde, a young woman whose father jokingly bets her hand on a steeplechase",
+   "Paul Griffith, Hope's lover, a bushman who rides the grey Boatman",
+   "Gentleman Jim Newton, an escaped convict and bushranger on the plains",
+   "Nellie Durham, a simple, loving young woman living near Trotting Cob",
+   "Bessie Warner, a pretty squatter's eldest daughter at Warwingie",
+   "Susy Mackie, a devout Puritan girl on the southern coast"
+  ],
+  "themes": [
+   "love",
+   "fate",
+   "violence",
+   "loss",
+   "wagers"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Halt at Trotting Cob",
+    "recap": "A night coach stops at a lonely inn on the plains, and the driver offers to tell the story of its ghost.",
+    "note": "",
+    "anchor": "“Hi--hey--hold up there, mare, will you? What did you say,"
+   },
+   {
+    "i": 1,
+    "label": "Verandah on Christmas Eve",
+    "recap": "A rejected suitor lingers with Bessie Warner at her family's homestead, unaware that rough strangers are riding toward the yard.",
+    "note": "",
+    "anchor": "It was a comfortable place, the wide verandah at Warwingie,"
+   },
+   {
+    "i": 2,
+    "label": "Parting by the Sea",
+    "recap": "A sailor and a devout Puritan girl quarrel over his unbelief and part, while his ship is bound for a coast near her home.",
+    "note": "",
+    "anchor": "“You don’t care. Oh! Susy, you don’t care! “But I"
+   },
+   {
+    "i": 3,
+    "label": "Two Friends on the Plains",
+    "recap": "Two old mates ride across the Western Australian outback, one newly rich and the other uneasy about a half-caste hutkeeper.",
+    "note": "",
+    "anchor": "“Hallo! Dick. You here! Why, I thought you were away"
+   },
+   {
+    "i": 4,
+    "label": "An Old Maid Remembers",
+    "recap": "An aging woman tells a young girl about her long-lost love and a secret engagement threatened by a rival's bet.",
+    "note": "",
+    "anchor": "My dear, my dear, so you want to know why"
+   },
+   {
+    "i": 5,
+    "label": "A Wager in the Parlour",
+    "recap": "At a card game, Hope's father and Dick Stanton jest about staking her hand on a steeplechase, and she is sent to bed in tears.",
+    "note": "",
+    "anchor": "“Oh! trust me. Gently does it. Ride her with the"
+   },
+   {
+    "i": 6,
+    "label": "Strayed Milkers",
+    "recap": "Searching for stray cows, Hope and the stockman Ben come upon Dick Stanton's mare in a camp, and something about her care looks odd.",
+    "note": "",
+    "anchor": "One morning, a few days after Paul and I had"
+   },
+   {
+    "i": 7,
+    "label": "The Steeplechase Runs",
+    "recap": "Hope watches her lover Paul ride the difficult grey Boatman through the field on the day of the race.",
+    "note": "",
+    "anchor": "It was the race of the day, and there was"
+   },
+   {
+    "i": 8,
+    "label": "A Digger's Christmas",
+    "recap": "On the Tinpot Gully diggings in the early fifties, a young digger and his mate prepare Christmas dinner while a sick friend waits in the tent.",
+    "note": "",
+    "anchor": "It was on the Tinpot Gully diggings, now known to"
+   }
+  ]
+ }
+}

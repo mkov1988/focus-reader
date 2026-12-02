@@ -1,0 +1,147 @@
+{
+ "id": "895",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two chapter titles were cut off, and one note put the Catalans in the wrong chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Catalans belong to the previous chapter, not this one",
+   "index": 3,
+   "part_field": "note",
+   "old": "Covers the civil wars of the Andronici and John Cantacuzene, the Genoese at Galata, and the Catalan adventurers.",
+   "new": "Covers the civil wars of the Andronici and John Cantacuzene, and the Genoese colony at Galata and its wars with Constantinople.",
+   "anchor": "Chapter LXIII: Civil Wars And The Ruin Of The Greek"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of Eastern",
+   "new": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of Eastern Empire.--Part I",
+   "anchor": "Chapter LXVIII: Reign Of Mahomet The Second, Extinction Of Eastern"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth",
+   "new": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth Century.--Part I",
+   "anchor": "Chapter LXXI: Prospect Of The Ruins Of Rome In The"
+  }
+ ],
+ "page": {
+  "hook": "Gibbon marches through crusades, Saladin, and the slow fall of an empire.",
+  "era": "medieval Byzantium and Crusades",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Gibbon's ornate, survey-like narrative moves steadily through wars, councils and rulers, slowing into reflective essays on institutions, decline and ruin, with brisk episodes like the siege and Rienzi.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "decline",
+   "empire",
+   "conquest",
+   "faith",
+   "ruin"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter LIX — The Crusades.--Part I",
+    "recap": "",
+    "note": "Surveys the second and third crusades, Saladin's conquest of Jerusalem, Richard's campaigns, and the Latins' shrinking hold on the Holy Land.",
+    "anchor": "Chapter LIX: The Crusades.--Part I. Preservation Of The Greek Empire.--Numbers,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter LX — The Fourth Crusade.--Part I",
+    "recap": "",
+    "note": "Covers the Greek-Latin church schism, Byzantine decline, and the fourth crusade's diversion to Constantinople through the Venetian bargain.",
+    "anchor": "Chapter LX: The Fourth Crusade.--Part I. Schism Of The Greeks"
+   },
+   {
+    "i": 2,
+    "label": "Chapter LXII — Greek Emperors Of Nice And Constantinople.--Part I",
+    "recap": "",
+    "note": "Follows the Greek court at Nice, Michael Palaeologus's rise, his false union with Rome, and the Sicilian revolt.",
+    "anchor": "Chapter LXII: Greek Emperors Of Nice And Constantinople.--Part I. The"
+   },
+   {
+    "i": 3,
+    "label": "Chapter LXIII — Civil Wars And The Ruin Of The Greek Empire.--Part I",
+    "recap": "",
+    "note": "Covers the civil wars of the Andronici and John Cantacuzene, the Genoese at Galata, and the Catalan adventurers.",
+    "anchor": "Chapter LXIII: Civil Wars And The Ruin Of The Greek"
+   },
+   {
+    "i": 4,
+    "label": "Chapter LXIV — Moguls, Ottoman Turks.--Part I",
+    "recap": "",
+    "note": "Traces Zingis Khan's Mogul conquests, the Greeks' escape from them, and the early Ottoman Turks in Bithynia.",
+    "anchor": "Chapter LXIV: Moguls, Ottoman Turks.--Part I. Conquests Of Zingis Khan"
+   },
+   {
+    "i": 5,
+    "label": "Chapter LXV — Elevation Of Timour Or Tamerlane, And His Death.--Part I",
+    "recap": "",
+    "note": "Follows Timour's rise and conquests, his defeat of Bajazet, and the Ottoman civil wars that follow.",
+    "anchor": "Chapter LXV: Elevation Of Timour Or Tamerlane, And His Death.--Part"
+   },
+   {
+    "i": 6,
+    "label": "Chapter LXVI — Union Of The Greek And Latin Churches.--Part I",
+    "recap": "",
+    "note": "Covers the emperors' appeals to the pope, the Council of Basil, and the union councils at Ferrara and Florence.",
+    "anchor": "Chapter LXVI: Union Of The Greek And Latin Churches.--Part I."
+   },
+   {
+    "i": 7,
+    "label": "Chapter LXVII — Schism Of The Greeks And Latins.--Part I",
+    "recap": "",
+    "note": "Covers the Greek rejection of the union, Ladislaus's crusade and defeat at Varna, Huniades, Scanderbeg, and Constantine's accession.",
+    "anchor": "Chapter LXVII: Schism Of The Greeks And Latins.--Part I. Schism"
+   },
+   {
+    "i": 8,
+    "label": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of Eastern",
+    "recap": "",
+    "note": "Opens with Mahomet II's character, the Turkish preparations against Constantinople, and the siege that ends the eastern empire.",
+    "anchor": "Chapter LXVIII: Reign Of Mahomet The Second, Extinction Of Eastern"
+   },
+   {
+    "i": 9,
+    "label": "Chapter LXIX — State Of Rome From The Twelfth Century.--Part I",
+    "recap": "",
+    "note": "Surveys Rome from the twelfth century: papal rule, Arnold of Brescia, the revived senate, Brancaleone, and the move to Avignon.",
+    "anchor": "Chapter LXIX: State Of Rome From The Twelfth Century.--Part I."
+   },
+   {
+    "i": 10,
+    "label": "Chapter LXX — Final Settlement Of The Ecclesiastical State.--Part I",
+    "recap": "",
+    "note": "Covers Petrarch's coronation, Rienzi's rise and fall, the papal return from Avignon, and the Great Schism.",
+    "anchor": "Chapter LXX: Final Settlement Of The Ecclesiastical State.--Part I. Character"
+   },
+   {
+    "i": 11,
+    "label": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth",
+    "recap": "",
+    "note": "Poggius surveys Rome's ruins from the Capitol; Gibbon then examines the causes of decay: time, invaders, plunder, and feuds.",
+    "anchor": "Chapter LXXI: Prospect Of The Ruins Of Rome In The"
+   }
+  ]
+ }
+}

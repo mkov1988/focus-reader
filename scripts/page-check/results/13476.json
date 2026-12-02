@@ -1,0 +1,102 @@
+{
+ "id": "13476",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was blank, and the voice should be first-person because the book is mostly Tesla's own lecture.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early 1890s, London"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "most of the book is Tesla speaking as 'I' in his lecture",
+   "old": "third-person",
+   "new": "first-person"
+  }
+ ],
+ "page": {
+  "hook": "The life and daring high-frequency experiments of Nikola Tesla, delivered at the height of the electric age.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "The opening sketch moves briskly through a life of setbacks, while the lecture proceeds at a measured, detailed pace through apparatus descriptions and demonstrations.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "electricity",
+   "invention",
+   "light",
+   "frequency",
+   "wireless"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Ancestry and Birthplace",
+    "recap": "A biographical sketch places Tesla against Europe's Slavic frontier and records his birth in Smiljan in 1857 to a clergyman father.",
+    "note": "",
+    "anchor": "While a large portion of the European family has been"
+   },
+   {
+    "i": 1,
+    "label": "The Lecture Begins",
+    "recap": "Tesla thanks the London audience, honors Crookes, and promises a demonstration of experiments with alternating currents.",
+    "note": "",
+    "anchor": "EXPERIMENTS WITH ALTERNATE CURRENTS OF HIGH POTENTIAL AND HIGH FREQUENCY I cannot find words"
+   },
+   {
+    "i": 2,
+    "label": "Comparing Coil Discharges",
+    "recap": "Tesla sets the streaming discharge of a high-frequency coil against familiar sparks and suggests it could be mistaken for friction-machine sparks.",
+    "note": "",
+    "anchor": "Here is a coil which is operated by currents vibrating"
+   },
+   {
+    "i": 3,
+    "label": "Phantom Streams from Discs",
+    "recap": "At extreme frequency and potential, misty white streams leave metal discs and spread into the air, with no shock unless the hand comes close.",
+    "note": "",
+    "anchor": "A most curious form of discharge is observed with such"
+   },
+   {
+    "i": 4,
+    "label": "Single-Wire Motors",
+    "recap": "Tesla describes his induction motors and shows a coil on an iron core driving a disc on one connection, hinting at wireless power.",
+    "note": "",
+    "anchor": "In a type of alternate current motor invented by me"
+   },
+   {
+    "i": 5,
+    "label": "Carborundum and Ruby Drops",
+    "recap": "Tesla tests ruby, zirconia, and carborundum electrodes under bombardment, seeking materials that survive extreme heat in a bulb.",
+    "note": "",
+    "anchor": "When the potential of a body is rapidly alternated it"
+   },
+   {
+    "i": 6,
+    "label": "The Rigid Flame and Light",
+    "recap": "Tesla imagines a flame alternated so rapidly its gas stops moving, and argues that single-lead electrode lamps are the future of light.",
+    "note": "",
+    "anchor": "But by far the better way--the ideal way--would be to"
+   },
+   {
+    "i": 7,
+    "label": "Shielded Wires and Wireless Hopes",
+    "recap": "Tesla proposes screened cables for long-distance signals, then imagines intelligence sent through the earth without wires.",
+    "note": "",
+    "anchor": "If a wire were provided with a perfect electrostatic screen,"
+   }
+  ]
+ }
+}

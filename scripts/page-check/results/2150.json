@@ -1,0 +1,141 @@
+{
+ "id": "2150",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and era described only the first tale instead of the collection, and one part title was cut off.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first tale, not the whole collection",
+   "old": "A tidy, clock-obsessed Dutch village is thrown into chaos when a stranger arrives at noon.",
+   "new": "Poe in comic and cosmic mode: satires, swindles and hoaxes, a famous chess automaton examined, and visionary dialogues between spirits beyond death."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "fits only the first tale; the pieces range widely",
+   "old": "old Dutch village",
+   "new": "Nineteenth century, with excursions elsewhere"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off after the comma",
+   "new": "The Literary Life of Thingum Bob, Esq."
+  }
+ ],
+ "page": {
+  "hook": "A tidy, clock-obsessed Dutch village is thrown into chaos when a stranger arrives at noon.",
+  "era": "old Dutch village",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "eerie"
+  ],
+  "pacing": "A mixed collection of tales and essays that moves between brisk satire and slower, ornate philosophical dialogue, with comic set-pieces early and a more solemn, talky final stretch.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "satire",
+   "deception",
+   "death",
+   "folly",
+   "doom"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Devil in the Belfry",
+    "recap": "A Dutch borough that prides itself on its clock and its cabbages is described, with its strict routine and orderly townsfolk.",
+    "note": "",
+    "anchor": "Everybody knows, in a general way, that the finest place"
+   },
+   {
+    "i": 1,
+    "label": "The Literary Life of Thingum Bob,",
+    "recap": "A self-styled man of letters recounts his career from a barber's son writing verse to his feuds with rival magazines.",
+    "note": "",
+    "anchor": "I am now growing in years, and—since I understand that"
+   },
+   {
+    "i": 2,
+    "label": "Diddling",
+    "recap": "An essay defines diddling as the human talent for swindling and illustrates its forms with a series of small cons.",
+    "note": "",
+    "anchor": "Since the world began there have been two Jeremys. The"
+   },
+   {
+    "i": 3,
+    "label": "The Angel of the Odd",
+    "recap": "A dyspeptic diner scoffs at odd accidents until a drunken, bottle-armed visitor appears to punish his disbelief.",
+    "note": "",
+    "anchor": "It was a chilly November afternoon. I had just consummated"
+   },
+   {
+    "i": 4,
+    "label": "Mellonta Tauta",
+    "recap": "A traveler writes letters from an airship in the year 2848, mocking progress and the supposed follies of the ancients.",
+    "note": "",
+    "anchor": "Now, my dear friend—now, for your sins, you are to"
+   },
+   {
+    "i": 5,
+    "label": "The Oblong Box",
+    "recap": "A narrator on a packet ship grows suspicious of a fellow passenger's mysterious case and the artist's strange behavior.",
+    "note": "",
+    "anchor": "Some years ago, I engaged passage from Charleston, S. C.,"
+   },
+   {
+    "i": 6,
+    "label": "The Man That Was Used Up",
+    "recap": "A narrator tries to learn the true story of a striking general whose fame everyone repeats but no one can explain.",
+    "note": "",
+    "anchor": "I cannot just now remember when or where I first"
+   },
+   {
+    "i": 7,
+    "label": "Maelzel's Chess-Player",
+    "recap": "An essay examines the famous chess automaton's interior and argues that a hidden human operates it, citing mirrors, cupboards and staged effects.",
+    "note": "",
+    "anchor": "5. When the machine is rolled round to allow the"
+   },
+   {
+    "i": 8,
+    "label": "The Power of Words",
+    "recap": "Two spirits in heaven, Oinos and Agathos, debate whether God creates directly and whether knowledge can ever be complete.",
+    "note": "",
+    "anchor": "OINOS. Pardon, Agathos, the weakness of a spirit new-fledged with"
+   },
+   {
+    "i": 9,
+    "label": "The Colloquy of Monos and Una",
+    "recap": "Monos tells his beloved Una how he passed through death and what his senses perceived afterward.",
+    "note": "",
+    "anchor": "Monos._ Yes, fairest and best beloved Una, “born again.” These"
+   },
+   {
+    "i": 10,
+    "label": "The Conversation of Eiros and Charmion",
+    "recap": "Two spirits recall how astronomers announced a comet's approach and how disbelief turned to dread as it grew.",
+    "note": "",
+    "anchor": "The elements of the strange orb were immediately calculated, and"
+   },
+   {
+    "i": 11,
+    "label": "Shadow: A Parable",
+    "recap": "Seven companions drink in a sealed hall in Ptolemais beside a plague-dead youth, until a formless shadow appears.",
+    "note": "",
+    "anchor": "Over some flasks of the red Chian wine, within the"
+   }
+  ]
+ }
+}

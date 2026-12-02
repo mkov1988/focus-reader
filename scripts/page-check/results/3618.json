@@ -1,0 +1,106 @@
+{
+ "id": "3618",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the last part's recap had Bluntschli still seeking Raina's answer, but she has already given it there.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Raina has already given her answer when this part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Bluntschli finishes his business with the household and seeks an answer from Raina while Sergius reels.",
+   "new": "Bluntschli briskly wraps up his business with the household before leaving, while Sergius reels at what has happened.",
+   "anchor": "BLUNTSCHLI. (_with a boyish laugh of delight_). That’ll do. Thank"
+  }
+ ],
+ "page": {
+  "hook": "A romantic girl's illusions about war collide with a weary, chocolate-loving soldier.",
+  "era": "1885 wartime Bulgaria",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic",
+   "thrilling"
+  ],
+  "pacing": "Witty and brisk, mostly dialogue, the play moves quickly from scene to scene and mocks heroic ideals with a light, ironic touch.",
+  "pace": 4,
+  "cast": [
+   "Raina Petkoff, a romantic young woman engaged to the war hero Sergius",
+   "Bluntschli, a Swiss professional soldier fighting for Serbia, on the run and hiding in Raina's room",
+   "Sergius Saranoff, a dashing Bulgarian major celebrated as a war hero",
+   "Catherine Petkoff, Raina's ambitious mother, who prizes social standing",
+   "Louka, the proud, sharp-tongued Petkoff household maid",
+   "Major Petkoff, Raina's bluff, boastful father, newly home from the war"
+  ],
+  "themes": [
+   "war",
+   "romance",
+   "class",
+   "honor",
+   "illusion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Bedchamber in Bulgaria",
+    "recap": "After a battle, young Raina Petkoff delights in news of her fiancé's heroism and dreams of the gallant soldier she is to marry.",
+    "note": "",
+    "anchor": "Night. A lady’s bedchamber in Bulgaria, in a small town"
+   },
+   {
+    "i": 1,
+    "label": "Intruder at the Window",
+    "recap": "Soldiers flee through the town at night, and an armed stranger enters Raina's bedroom and demands her silence.",
+    "note": "",
+    "anchor": "(_A distant shot breaks the quiet of the night outside."
+   },
+   {
+    "i": 2,
+    "label": "Claiming Hospitality",
+    "recap": "Raina must decide how far to shelter the exhausted stranger, whose unheroic manner challenges her ideas about soldiers.",
+    "note": "",
+    "anchor": "RAINA. Come away from the window—please. (_She coaxes him back"
+   },
+   {
+    "i": 3,
+    "label": "Breakfast in the Garden",
+    "recap": "With the war over, the Petkoff household gathers as Sergius returns, while the servant Louka stirs up trouble among them.",
+    "note": "",
+    "anchor": "The sixth of March, 1886. In the garden of major"
+   },
+   {
+    "i": 4,
+    "label": "Library After Lunch",
+    "recap": "A professional soldier is busy with military paperwork as the family's private affairs tangle and a missing photograph puts Raina at risk.",
+    "note": "",
+    "anchor": "In the library after lunch. It is not much of"
+   },
+   {
+    "i": 5,
+    "label": "Tempers Rising",
+    "recap": "Jealousy and wounded pride push Sergius to take a stand, while Raina's reputation is caught up in the quarrel.",
+    "note": "",
+    "anchor": "SERGIUS. You have deceived me. You are my rival. I"
+   },
+   {
+    "i": 6,
+    "label": "Loose Ends",
+    "recap": "Secret attachments come to light, Catherine protests the upheaval in the household's engagements, and Bluntschli makes a surprising move.",
+    "note": "",
+    "anchor": "SERGIUS. Withdraw! Never! You belong to me! (_He puts his"
+   },
+   {
+    "i": 7,
+    "label": "Settling Accounts",
+    "recap": "Bluntschli finishes his business with the household and seeks an answer from Raina while Sergius reels.",
+    "note": "",
+    "anchor": "BLUNTSCHLI. (_with a boyish laugh of delight_). That’ll do. Thank"
+   }
+  ]
+ }
+}

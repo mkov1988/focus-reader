@@ -1,0 +1,99 @@
+{
+ "id": "10122",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part title named the wrong poem; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the poem that begins here is titled \"The Legion\"",
+   "index": 1,
+   "part_field": "label",
+   "old": "An Old Twenty-Third Man",
+   "new": "The Legion",
+   "anchor": "\"Is that the Three-and-Twentieth, Strabo mine, Marching below, and we"
+  }
+ ],
+ "page": {
+  "hook": "A soldier-poet answers his critics with trench songs, fairy tales, and gallows humor from the Great War.",
+  "era": "WWI Britain and France",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "grim",
+   "whimsical"
+  ],
+  "pacing": "Each poem is short and turns on a single image or argument, so the reading moves quickly between mock-epic, comic, grim and tender pieces.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "poetry",
+   "death",
+   "memory",
+   "humor"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "To an Ungentle Critic",
+    "recap": "The poet answers a critic who wants fresh subjects, insisting he will keep writing in his own old-fashioned way.",
+    "note": "",
+    "anchor": "_The great sun sinks behind the town Through a red"
+   },
+   {
+    "i": 1,
+    "label": "An Old Twenty-Third Man",
+    "recap": "A drunken Roman centurion mourns his legion's decline in camp, while his companion urges him to trust the new men.",
+    "note": "",
+    "anchor": "\"Is that the Three-and-Twentieth, Strabo mine, Marching below, and we"
+   },
+   {
+    "i": 2,
+    "label": "Goliath and David",
+    "recap": "A retelling of the old contest in which a shepherd boy goes out to fight the giant with sling and staff.",
+    "note": "",
+    "anchor": "Yet once an earlier David took Smooth pebbles from the"
+   },
+   {
+    "i": 3,
+    "label": "The Last Post",
+    "recap": "A bugler sounds lights-out for the dead, and a soldier prays he will be spared that same call in France.",
+    "note": "",
+    "anchor": "The bugler sent a call of high romance-- \"Lights out!"
+   },
+   {
+    "i": 4,
+    "label": "Letter from Mametz Wood",
+    "recap": "Writing from the battlefield, the poet imagines a joyful reunion and a long, wandering trip after the war ends.",
+    "note": "",
+    "anchor": "I never dreamed we'd meet that day In our old"
+   },
+   {
+    "i": 5,
+    "label": "The Next War",
+    "recap": "The poet warns that boys playing at soldiers will grow up to fight a worse war, with the same old cruelty and folly.",
+    "note": "",
+    "anchor": "You young friskies who today Jump and fight in Father's"
+   },
+   {
+    "i": 6,
+    "label": "Escape",
+    "recap": "Reported dead and then wounded, the poet tells how he woke on the way to the underworld and tricked the guard dog to get back.",
+    "note": "",
+    "anchor": "But I _was_ dead, an hour or more. I woke"
+   },
+   {
+    "i": 7,
+    "label": "The Assault Heroic",
+    "recap": "Exhausted after days in the mud, the poet dreams of storming a grim fortress manned by foes who jeer at his despair.",
+    "note": "",
+    "anchor": "Down in the mud I lay, Tired out by my"
+   }
+  ]
+ }
+}

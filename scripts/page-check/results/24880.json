@@ -1,0 +1,134 @@
+{
+ "id": "24880",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a setting instead of a time period, and the recap for part 4 gave away who ends up in charge.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a setting, not a time period",
+   "old": "Atlantic ocean liner",
+   "new": "Turn of the twentieth century"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells who wins the leadership the part is about",
+   "index": 4,
+   "part_field": "recap",
+   "old": "With Denman beaten and bound, Forsythe takes command of the escaped convicts, who must find oil and food or be caught.",
+   "new": "With Denman beaten and bound, the escaped convicts must settle who commands the destroyer and find oil and food before they are caught.",
+   "anchor": "Forsythe and Daniels ran forward, while Billings, the cook off"
+  }
+ ],
+ "page": {
+  "hook": "An unsinkable ocean liner races at full speed through the Atlantic night, straight toward an iceberg.",
+  "era": "Atlantic ocean liner",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "grim",
+   "tragic"
+  ],
+  "pacing": "Fast and eventful through the wreck and the destroyer's seizure, with talky stretches of philosophy and technical detail, and a slower, more ornate prologue and closing tales.",
+  "pace": 4,
+  "cast": [
+   "John Rowland, disgraced former naval officer working as a sailor aboard the Titan",
+   "Captain Bryce, the Titan's proud captain, who will do anything to protect his ship's record",
+   "William Denman, young navy officer left in charge of a new destroyer",
+   "Jack Forsythe, Denman's schoolmate and longtime rival",
+   "Florrie Fleming, Denman's childhood friend, now a grown woman",
+   "Jenkins, huge escaped prisoner who leads the breakout"
+  ],
+  "themes": [
+   "hubris",
+   "rivalry",
+   "mutiny",
+   "survival",
+   "war"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Floating City",
+    "recap": "The Titan, a vast liner billed as unsinkable, is readied to cross the Atlantic at full speed for her owners.",
+    "note": "",
+    "anchor": "She was the largest craft afloat and the greatest of"
+   },
+   {
+    "i": 1,
+    "label": "Fog and Ice",
+    "recap": "In fog the Titan drives on through the night, and passengers and crew soon face a desperate fight for survival.",
+    "note": "",
+    "anchor": "Seventy-five thousand tons--dead-weight--rushing through the fog at the rate of"
+   },
+   {
+    "i": 2,
+    "label": "Two Schoolmates Compete",
+    "recap": "Two boys rival for a Naval Academy appointment, and when the result comes, resentment between them turns physical.",
+    "note": "",
+    "anchor": "Two young men met in front of the post-office of"
+   },
+   {
+    "i": 3,
+    "label": "Destroyer at Dockside",
+    "recap": "Years later, Denman, a navy officer still stung by his old defeat, is left aboard a new destroyer with almost no crew.",
+    "note": "",
+    "anchor": "She was the largest, fastest, and latest thing in seagoing"
+   },
+   {
+    "i": 4,
+    "label": "Choosing a Leader",
+    "recap": "With Denman beaten and bound, Forsythe takes command of the escaped convicts, who must find oil and food or be caught.",
+    "note": "",
+    "anchor": "Forsythe and Daniels ran forward, while Billings, the cook off"
+   },
+   {
+    "i": 5,
+    "label": "Rope of Tablecloth",
+    "recap": "Denman goes overboard to save a drowning man, and Florrie rigs a makeshift line from the breakfast tablecloth to help.",
+    "note": "",
+    "anchor": "She came hurriedly, and peered over the rail with a"
+   },
+   {
+    "i": 6,
+    "label": "Storm Gathers",
+    "recap": "Denman readies signal lights and checks the engine as a gale builds, while seasick Florrie stays below.",
+    "note": "",
+    "anchor": "Florrie had proved herself a good cook, and they ate"
+   },
+   {
+    "i": 7,
+    "label": "Keys and Parole",
+    "recap": "Forsythe gives up the keys, and Sampson proposes restored parole for Denman and Florrie in exchange for the guns.",
+    "note": "",
+    "anchor": "\"That'll do, Forsythe,\" said Sampson, interrupting the flow of billingsgate."
+   },
+   {
+    "i": 8,
+    "label": "Message From the Shore",
+    "recap": "Munson hands Jenkins a wireless message, and the crew gathers on the bridge to hear something they are keeping secret.",
+    "note": "",
+    "anchor": "After supper about a week later, Denman and Florrie sat"
+   },
+   {
+    "i": 9,
+    "label": "A Nation on Edge",
+    "recap": "War with Japan looms, and a strange blinding illness strikes the navy's fighting crews, puzzling a surgeon with a grudge.",
+    "note": "",
+    "anchor": "The long-expected crisis was at hand, and the country was"
+   },
+   {
+    "i": 10,
+    "label": "Beside the Flagship",
+    "recap": "Lieutenant Ross shows Irene his moored submarine, while a jealous photographer's threats hang over the visit.",
+    "note": "",
+    "anchor": "There are few facilities for cooking aboard submarine torpedo-boats, and"
+   }
+  ]
+ }
+}

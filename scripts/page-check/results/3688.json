@@ -1,0 +1,114 @@
+{
+ "id": "3688",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Clovis was wrongly called the narrator, and one recap gave away the twist of the Brope story.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Clovis does not narrate; the tales are told in the third person",
+   "index": 0,
+   "old": "Clovis Sangrail, a witty, idle young man-about-town who narrates and stirs up many of the tales",
+   "new": "Clovis Sangrail, a witty, idle young man-about-town who stirs up many of the tales"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the twist about Mr. Brope's secret",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Clovis uncovers a fellow guest's hidden affair with a maid, and the guest's secret hints at an unexpected sideline.",
+   "new": "Clovis's aunt grows suspicious of a mysterious house guest, Mr. Brope, and Clovis sets out to learn what he is hiding.",
+   "anchor": "\"Who and what is Mr. Brope?\" demanded the aunt of"
+  }
+ ],
+ "page": {
+  "hook": "Witty, wicked tales of Edwardian drawing rooms where mischief, beasts, and dark comedy lurk.",
+  "era": "Edwardian England",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "A collection of short, brisk tales with crisp dialogue and pointed narration, though a few passages linger in ornate description before the sting arrives.",
+  "pace": 4,
+  "cast": [
+   "Clovis Sangrail, a witty, idle young man-about-town who narrates and stirs up many of the tales",
+   "The Baroness, a hunting enthusiast fond of telling a good story",
+   "Mrs. Packletide, a socialite who wants a tiger-skin to outshine a rival",
+   "Conradin, a sickly ten-year-old who worships a ferret in a tool-shed",
+   "Sylvia Seltoun, a newlywed who wants to bring her husband back to town",
+   "Groby Lington, a fussy middle-aged bachelor who keeps a parrot"
+  ],
+  "themes": [
+   "wit",
+   "mischief",
+   "vanity",
+   "satire",
+   "animals"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Hunting Stories Compared",
+    "recap": "Clovis and the Baroness trade hunting tales, and she begins one about a chase through the twilight.",
+    "note": "",
+    "anchor": "\"All hunting stories are the same,\" said Clovis; \"just as"
+   },
+   {
+    "i": 1,
+    "label": "A Tiger for Vanity",
+    "recap": "Mrs. Packletide, eager to outdo a social rival, arranges to shoot a tiger for prestige, with the village quietly helping.",
+    "note": "",
+    "anchor": "It was Mrs. Packletide's pleasure and intention that she should"
+   },
+   {
+    "i": 2,
+    "label": "Conradin's Secret Worship",
+    "recap": "A sickly boy living under a stern guardian worships a pet ferret in a forgotten tool-shed and prays for its power.",
+    "note": "",
+    "anchor": "Conradin was ten years old, and the doctor had pronounced"
+   },
+   {
+    "i": 3,
+    "label": "Honeymoon at Yessney",
+    "recap": "Sylvia tries to settle her reclusive husband at a wild country farm, where strange sounds and omens begin to unsettle her.",
+    "note": "",
+    "anchor": "Sylvia Seltoun ate her breakfast in the morning-room at Yessney"
+   },
+   {
+    "i": 4,
+    "label": "A Farm Retreat",
+    "recap": "A newcomer seeks peace at a farm, but a feud over witchcraft and a stubborn kettle strains his welcome.",
+    "note": "",
+    "anchor": "Crefton Lockyer sat at his ease, an ease alike of"
+   },
+   {
+    "i": 5,
+    "label": "Gossip Over Roses",
+    "recap": "Clovis uncovers a fellow guest's hidden affair with a maid, and the guest's secret hints at an unexpected sideline.",
+    "note": "",
+    "anchor": "\"Who and what is Mr. Brope?\" demanded the aunt of"
+   },
+   {
+    "i": 6,
+    "label": "A Duke's Strange Faith",
+    "recap": "A young duke with a mystical bent takes up an odd scheme to replace politicians with angelic stand-ins.",
+    "note": "",
+    "anchor": "Although he was scarcely yet out of his teens, the"
+   },
+   {
+    "i": 7,
+    "label": "A Parrot's Influence",
+    "recap": "Groby Lington, a fussy bachelor, fears he is growing like his parrot, while a pet monkey and a restless household complicate his life.",
+    "note": "",
+    "anchor": "\"A man is known by the company he keeps.\" In"
+   }
+  ]
+ }
+}

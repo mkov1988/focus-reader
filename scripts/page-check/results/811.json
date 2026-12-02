@@ -1,0 +1,99 @@
+{
+ "id": "811",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the last part's recap described the scholars' scene, but the part opens with Faustus's final soliloquy alone.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with Faustus alone, not with the scholars",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The agreed years are nearly spent, and Faustus spends his final hours among his fellow scholars, with a reckoning at hand.",
+   "new": "With one hour left before midnight and his bond falling due, Faustus, alone, pleads with time and heaven for a chance to repent.",
+   "anchor": "FAUSTUS. O Faustus, Now hast thou but one bare hour"
+  }
+ ],
+ "page": {
+  "hook": "A brilliant scholar bargains his soul away for magic, and the reckoning that follows.",
+  "era": "sixteenth-century Germany",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "The opening stretches are talky and ornate, while the middle scenes of pranks and conjuring move quickly before the play turns sharply toward its grim final night.",
+  "pace": 4,
+  "cast": [
+   "Faustus, a learned doctor of Wittenberg, proud and restless, drawn to magic",
+   "Mephistophilis, a devil who serves under Lucifer's command",
+   "Good Angel, a spirit urging Faustus to repent",
+   "Evil Angel, a spirit urging Faustus toward worldly pleasure",
+   "Wagner, Faustus's servant, who mocks the scholars",
+   "Valdes and Cornelius, magicians who encourage Faustus's ambitions"
+  ],
+  "themes": [
+   "ambition",
+   "damnation",
+   "pride",
+   "repentance",
+   "knowledge"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Chorus Speaks",
+    "recap": "A Chorus introduces Faustus, a proud and brilliant doctor of Wittenberg whose hunger for knowledge is pulling him toward forbidden ground.",
+    "note": "",
+    "anchor": "CHORUS. Not marching in the fields of Thrasymene, Where Mars"
+   },
+   {
+    "i": 1,
+    "label": "The Scholar's Discontent",
+    "recap": "Alone in his study, Faustus weighs logic, law, medicine and divinity, finds each too small for his ambition, and considers a darker art.",
+    "note": "",
+    "anchor": "FAUSTUS. Settle thy studies, Faustus, and begin To sound the"
+   },
+   {
+    "i": 2,
+    "label": "The Study at Night",
+    "recap": "Faustus attempts an incantation in his study, hoping to call up a spirit and bend it to his will.",
+    "note": "",
+    "anchor": "FAUSTUS. Now that the gloomy shadow of the night, Longing"
+   },
+   {
+    "i": 3,
+    "label": "A Deed Written",
+    "recap": "Faustus is offered a bargain: twenty-four years of power and service from Mephistophilis, in exchange for a signed bond promising his soul to Lucifer.",
+    "note": "",
+    "anchor": "FAUSTUS. What might the staying of my blood portend? Is"
+   },
+   {
+    "i": 4,
+    "label": "Two Voices",
+    "recap": "Pulled between a good and an evil angel, Faustus wavers over his choice while he questions Mephistophilis about the heavens.",
+    "note": "",
+    "anchor": "FAUSTUS. My heart is harden'd, I cannot repent; Scarce can"
+   },
+   {
+    "i": 5,
+    "label": "Rome and Its Court",
+    "recap": "Faustus travels to Rome with Mephistophilis and uses his new powers for mischief at the Pope's court.",
+    "note": "",
+    "anchor": "Enter the CARDINALS and BISHOPS, some bearing crosiers, some the"
+   },
+   {
+    "i": 6,
+    "label": "The Last Night",
+    "recap": "The agreed years are nearly spent, and Faustus spends his final hours among his fellow scholars, with a reckoning at hand.",
+    "note": "",
+    "anchor": "FAUSTUS. O Faustus, Now hast thou but one bare hour"
+   }
+  ]
+ }
+}

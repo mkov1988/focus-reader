@@ -1,0 +1,137 @@
+{
+ "id": "27755",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty, and part 8 had a cut-off title and a note that did not match where the part begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early twentieth century, 1914"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 8,
+   "part_field": "label",
+   "old": "Conclusion — He Points To The Vision Of Zosimos, Where, In The Hollow Of",
+   "new": "Section I (continued)",
+   "anchor": "conclusion. He points to the vision of Zosimos, where, in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Zosimos's vision, it doesn't end with it",
+   "index": 8,
+   "part_field": "note",
+   "old": "Reads the flood, lion, and homunculus motifs anagogically, ending with Zosimos's vision of boiling water and self-sacrifice.",
+   "new": "Continues reading the parable's motifs anagogically, starting from Zosimos's vision and the homunculus fantasy.",
+   "anchor": "conclusion. He points to the vision of Zosimos, where, in"
+  }
+ ],
+ "page": {
+  "hook": "An old alchemical parable is unlocked to reveal the hidden psychology behind mysticism.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, discursive, and learned, with long quotations and digressions that slow the reading, though the parable and Leade's visions bring moments of vivid narrative.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "alchemy",
+   "symbolism",
+   "mysticism",
+   "psychoanalysis",
+   "rebirth"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Section I",
+    "recap": "",
+    "note": "The parable of the wanderer: his forest journey, admission to the elders' college, and his struggle with the lion.",
+    "anchor": "Section I. The Parable. In an old book I discovered"
+   },
+   {
+    "i": 1,
+    "label": "Section II",
+    "recap": "",
+    "note": "Dream theory and its parallels with myth, drawing on Freud and others to explain dream symbolism.",
+    "anchor": "Section II. Dream And Myth Interpretation. [Readers versed in Freud’s"
+   },
+   {
+    "i": 2,
+    "label": "Section I",
+    "recap": "",
+    "note": "A psychoanalytic reading of the parable, interpreting its images as disguised incest wishes and sexual symbols.",
+    "anchor": "Section I. The Parable. In an old book I discovered"
+   },
+   {
+    "i": 3,
+    "label": "Section II",
+    "recap": "",
+    "note": "Alchemy's history, its metal-and-planet correspondences, the prima materia, and the stages of the Great Work.",
+    "anchor": "Section II. Dream And Myth Interpretation. [Readers versed in Freud’s"
+   },
+   {
+    "i": 4,
+    "label": "Section III",
+    "recap": "",
+    "note": "The religious and ethical aims of the hermetic masters, with the Smaragdine Tablet read as spiritual self-knowledge.",
+    "anchor": "Section III. The Hermetic Art. Any one that makes a"
+   },
+   {
+    "i": 5,
+    "label": "Section IV",
+    "recap": "",
+    "note": "Links alchemy with Rosicrucianism and Freemasonry through history, symbols, and the Summum Bonum writings.",
+    "anchor": "Section IV. Rosicrucianism And Freemasonry. The previous chapter has shown"
+   },
+   {
+    "i": 6,
+    "label": "Section V",
+    "recap": "",
+    "note": "Reads the parable and two Grimm tales in psychoanalytic, anagogic, and chemical terms.",
+    "anchor": "Section V. The Problem Of Multiple Interpretation. After what has"
+   },
+   {
+    "i": 7,
+    "label": "Section I",
+    "recap": "",
+    "note": "Treats introversion as a path to rebirth, with symbolic types, mystical death, and examples from myth and mysticism.",
+    "anchor": "Section I. The Parable. In an old book I discovered"
+   },
+   {
+    "i": 8,
+    "label": "Conclusion — He Points To The Vision Of Zosimos, Where, In The Hollow Of",
+    "recap": "",
+    "note": "Reads the flood, lion, and homunculus motifs anagogically, ending with Zosimos's vision of boiling water and self-sacrifice.",
+    "anchor": "conclusion. He points to the vision of Zosimos, where, in"
+   },
+   {
+    "i": 9,
+    "label": "Section II",
+    "recap": "",
+    "note": "The goal of the mystic work as union with God, reached through conscience, love, and surrender.",
+    "anchor": "Section II. Dream And Myth Interpretation. [Readers versed in Freud’s"
+   },
+   {
+    "i": 10,
+    "label": "Section III",
+    "recap": "",
+    "note": "The perfection of mankind as a royal art, illustrated by freemasonry and Jane Leade's visions.",
+    "anchor": "Section III. The Hermetic Art. Any one that makes a"
+   }
+  ]
+ }
+}

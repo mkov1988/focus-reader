@@ -1,0 +1,108 @@
+{
+ "id": "1571",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 1's title and recap described the request for indulgence, which comes in the part before; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Critias asks for indulgence in the previous part; this part starts the tale itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "A Request for Indulgence",
+   "new": "Nine Thousand Years Ago",
+   "anchor": "Let me begin by observing first of all, that nine"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Critias asks for leniency before this part begins",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Critias asks his listeners to be lenient, then introduces an old tale of a war between Athens and the island of Atlantis.",
+   "new": "Critias begins his tale of a war fought nine thousand years ago between Athens and the island kingdom of Atlantis.",
+   "anchor": "Let me begin by observing first of all, that nine"
+  }
+ ],
+ "page": {
+  "hook": "Plato's unfinished dialogue conjures the golden kingdom of Atlantis and its rise before the fall.",
+  "era": "ancient Athens and Atlantis",
+  "voice": "play",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "The book moves slowly through lists of geography, buildings and laws in an ornate register, with little action beyond the speakers' hand-offs and the gods' distant divisions.",
+  "pace": 2,
+  "cast": [
+   "Critias, the speaker, who retells a tale the Egyptian priests told Solon",
+   "Timaeus, a fellow speaker who has just finished his account of the gods",
+   "Socrates, the host who grants Critias the indulgence he asks",
+   "Poseidon, the sea god who receives the island of Atlantis as his portion",
+   "Cleito, a mortal woman whom Poseidon loves on the island",
+   "Atlas, the eldest of Poseidon's ten sons by Cleito"
+  ],
+  "themes": [
+   "virtue",
+   "power",
+   "memory",
+   "myth",
+   "decline"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Hand-Over",
+    "recap": "Timaeus has finished his account of the gods, and the company turns to Critias, who is next to speak as agreed.",
+    "note": "",
+    "anchor": "TIMAEUS: How thankful I am, Socrates, that I have arrived"
+   },
+   {
+    "i": 1,
+    "label": "A Request for Indulgence",
+    "recap": "Critias asks his listeners to be lenient, then introduces an old tale of a war between Athens and the island of Atlantis.",
+    "note": "",
+    "anchor": "Let me begin by observing first of all, that nine"
+   },
+   {
+    "i": 2,
+    "label": "The Lots of the Gods",
+    "recap": "The gods share out the earth by lot, and Hephaestus and Athena receive Attica, where they plant a people suited to their nature.",
+    "note": "",
+    "anchor": "In the days of old, the gods had the whole"
+   },
+   {
+    "i": 3,
+    "label": "An Island and a Maiden",
+    "recap": "Poseidon receives the island of Atlantis and falls in love with a mortal woman, whom he settles on a hill and encloses with rings of land and water.",
+    "note": "",
+    "anchor": "I have before remarked in speaking of the allotments of"
+   },
+   {
+    "i": 4,
+    "label": "The Ringed City",
+    "recap": "Poseidon's descendants build a royal city of bridged rings, a canal to the sea, coloured walls and a great temple.",
+    "note": "",
+    "anchor": "First of all they bridged over the zones of sea"
+   },
+   {
+    "i": 5,
+    "label": "The Kings' Assembly",
+    "recap": "The ten kings meet at intervals to judge disputes by Poseidon's laws, binding themselves with an oath over a sacrificed bull.",
+    "note": "",
+    "anchor": "As to offices and honours, the following was the arrangement"
+   },
+   {
+    "i": 6,
+    "label": "The Long Descent",
+    "recap": "Generations pass on Atlantis, and the divine inheritance of its people is tested as Zeus watches from among the gods.",
+    "note": "",
+    "anchor": "Such was the vast power which the god settled in"
+   }
+  ]
+ }
+}

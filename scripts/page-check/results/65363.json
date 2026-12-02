@@ -1,0 +1,432 @@
+{
+ "id": "65363",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Garbled or cut-off part titles from the contents list and footnotes were fixed, along with notes that described the contents list or a footnote instead of the part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled table-of-contents fragment with page number",
+   "index": 0,
+   "part_field": "label",
+   "old": "I. The Obligations Of The Warden Of A Lay-Fief. Ii. 246",
+   "new": "Contents: Chapters on Wardship, Widows and Debts",
+   "anchor": "I. The Obligations of the Warden of a Lay-fief. II."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not the chapter itself",
+   "index": 0,
+   "part_field": "note",
+   "old": "A guardian's duties over a lay fief during a ward's minority, and rules for wardship of vacant sees.",
+   "new": "Part of the contents list, naming the commentary chapters on wardship, marriage, widows and debts.",
+   "anchor": "I. The Obligations of the Warden of a Lay-fief. II."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "fragment of contents list, trailing comma",
+   "index": 1,
+   "part_field": "label",
+   "old": "II. The Influence Of Magna Carta Upon Later Practice,",
+   "new": "Contents: Chapters on Service and Common Pleas",
+   "anchor": "II. The influence of Magna Carta upon later practice, CHAPTER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not the chapter itself",
+   "index": 1,
+   "part_field": "note",
+   "old": "How Magna Carta shaped later practice, including limits on mesne lords taking aids from their tenants.",
+   "new": "Part of the contents list, naming the commentary chapters on services owed and the Court of Common Pleas.",
+   "anchor": "II. The influence of Magna Carta upon later practice, CHAPTER"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled contents fragment with page number",
+   "index": 2,
+   "part_field": "label",
+   "old": "I. Origin Of The Obligation To Make Bridges. Ii. The 352",
+   "new": "Contents: Chapters on Bridges, Crown Pleas and Local Officers",
+   "anchor": "I. Origin of the Obligation to make Bridges. II. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not the chapter itself",
+   "index": 2,
+   "part_field": "note",
+   "old": "Origins of the duty to build bridges, the king's falconry rights, and mistaken readings of the chapter.",
+   "new": "Part of the contents list, naming the commentary chapters on bridges, pleas of the Crown and local magistrates.",
+   "anchor": "I. Origin of the Obligation to make Bridges. II. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled contents fragment with page number",
+   "index": 3,
+   "part_field": "label",
+   "old": "I. The Royal Forests. Ii. Their Origin. Iii. Forest 482",
+   "new": "Contents: Chapters on Forests and Royal Officers",
+   "anchor": "I. The Royal Forests. II. Their Origin. III. Forest 482"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not the chapter itself",
+   "index": 3,
+   "part_field": "note",
+   "old": "The royal forests: origin, officials, courts, rights, grievances, and later history under forest law.",
+   "new": "Part of the contents list, naming the commentary chapters on royal forests, officials and evil customs.",
+   "anchor": "I. The Royal Forests. II. Their Origin. III. Forest 482"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a footnote citation",
+   "index": 23,
+   "part_field": "label",
+   "old": "C. Pearson, _hist. Of Engl._, I. 375, Note 2.",
+   "new": "The Commentary: Knight Service and the Charter's Chapters",
+   "anchor": "C. Pearson, _Hist. of Engl._, I. 375, note 2. Footnote"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes a footnote rather than the part",
+   "index": 23,
+   "part_field": "note",
+   "old": "Footnote on the knight's fee as a five-hide unit, citing Pearson's History of England.",
+   "new": "The chapter-by-chapter commentary on the Charter, starting here with how the Conqueror fixed knight service on estates.",
+   "anchor": "C. Pearson, _Hist. of Engl._, I. 375, note 2. Footnote"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 24,
+   "part_field": "label",
+   "old": "II. To Gain His Release He Ratified The Treaty Of Falaise On 8th",
+   "new": "William the Lion and the Treaty of Falaise",
+   "anchor": "II. To gain his release he ratified the Treaty of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 28,
+   "part_field": "label",
+   "old": "IV. The So-Called \"Unknown Charter Of",
+   "new": "IV. The So-Called \"Unknown Charter of Liberties\" of John",
+   "anchor": "IV. THE SO-CALLED \"UNKNOWN CHARTER OF LIBERTIES\" OF JOHN[1097] -----"
+  }
+ ],
+ "page": {
+  "hook": "A modern study of the crisis that forced King John to seal the Great Charter.",
+  "era": "medieval England",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A dense, scholarly work that moves clause by clause with heavy citation, livened only by the 1213 crisis, Runnymede and vivid cases of forest abuse.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "law",
+   "monarchy",
+   "liberty",
+   "feudalism",
+   "justice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. The Obligations Of The Warden Of A Lay-Fief. Ii. 246",
+    "recap": "",
+    "note": "A guardian's duties over a lay fief during a ward's minority, and rules for wardship of vacant sees.",
+    "anchor": "I. The Obligations of the Warden of a Lay-fief. II."
+   },
+   {
+    "i": 1,
+    "label": "II. The Influence Of Magna Carta Upon Later Practice,",
+    "recap": "",
+    "note": "How Magna Carta shaped later practice, including limits on mesne lords taking aids from their tenants.",
+    "anchor": "II. The influence of Magna Carta upon later practice, CHAPTER"
+   },
+   {
+    "i": 2,
+    "label": "I. Origin Of The Obligation To Make Bridges. Ii. The 352",
+    "recap": "",
+    "note": "Origins of the duty to build bridges, the king's falconry rights, and mistaken readings of the chapter.",
+    "anchor": "I. Origin of the Obligation to make Bridges. II. The"
+   },
+   {
+    "i": 3,
+    "label": "I. The Royal Forests. Ii. Their Origin. Iii. Forest 482",
+    "recap": "",
+    "note": "The royal forests: origin, officials, courts, rights, grievances, and later history under forest law.",
+    "anchor": "I. The Royal Forests. II. Their Origin. III. Forest 482"
+   },
+   {
+    "i": 4,
+    "label": "II. William I. To Henry Ii.—Problem Of Local Government.",
+    "recap": "",
+    "note": "How early Norman and Angevin kings tried to control local government and sheriffs, from Anglo-Saxon precedents.",
+    "anchor": "II. William I. to Henry II.—Problem of Local Government. It"
+   },
+   {
+    "i": 5,
+    "label": "III. William I. To Henry Ii.—Problem Of Church And State.",
+    "recap": "",
+    "note": "The contest between Church and Crown from William I to Henry II, including the Constitutions of Clarendon.",
+    "anchor": "III. William I. to Henry II.—Problem of Church and State."
+   },
+   {
+    "i": 6,
+    "label": "IV. Richard I. And John.",
+    "recap": "",
+    "note": "Richard I's heavy taxation and absence, and the early years of John's reign and growing discontent.",
+    "anchor": "IV. Richard I. and John. Henry II. before his death"
+   },
+   {
+    "i": 7,
+    "label": "V. The Years Of Crisis, 1213–15.",
+    "recap": "",
+    "note": "John's quarrel with Rome, his submission to the Pope, scutage disputes, and the barons' rising, 1213–1215.",
+    "anchor": "V. The Years of Crisis, 1213–15. For a brief season"
+   },
+   {
+    "i": 8,
+    "label": "VI. Runnymede, And After.",
+    "recap": "",
+    "note": "The sealing of the Charter at Runnymede, the papal annulment, civil war, and John's death.",
+    "anchor": "VI. Runnymede, and after. On 15th June the King and"
+   },
+   {
+    "i": 9,
+    "label": "I. The Immediate Causes Of The Crisis.",
+    "recap": "",
+    "note": "Why the crisis came in 1214–15: baronial and clerical grievances allied against John.",
+    "anchor": "I. The Immediate Causes of the Crisis. Many attempts have"
+   },
+   {
+    "i": 10,
+    "label": "II. The Crown And Feudal Obligations.",
+    "recap": "",
+    "note": "Feudal incidents, aids and military service, and the scutage disputes that burdened tenants.",
+    "anchor": "II. The Crown and Feudal Obligations. Among the many evils"
+   },
+   {
+    "i": 11,
+    "label": "III. Royal Justice And Feudal Justice.",
+    "recap": "",
+    "note": "Popular, feudal and royal courts, and legal procedure before Henry II's reforms.",
+    "anchor": "III. Royal Justice and Feudal Justice. A well-known aphorism of"
+   },
+   {
+    "i": 12,
+    "label": "I. Its Prototypes: Earlier Charters.",
+    "recap": "",
+    "note": "Earlier charters and coronation oaths that shaped the Great Charter's form and substance.",
+    "anchor": "I. Its Prototypes: Earlier Charters. However wide and scattered were"
+   },
+   {
+    "i": 13,
+    "label": "II. Magna Carta: Its Form And Juridical Nature.",
+    "recap": "",
+    "note": "Whether the Charter is a statute, treaty, contract or feudal grant, and why no category fits.",
+    "anchor": "II. Magna Carta: its Form and Juridical Nature. Much ingenuity"
+   },
+   {
+    "i": 14,
+    "label": "III. Magna Carta: Its Contents And Characteristics.",
+    "recap": "",
+    "note": "The Charter's provisions classified by royal prerogative, progressive or declaratory nature, and social class.",
+    "anchor": "III. Magna Carta: its Contents and Characteristics. The confirmation of"
+   },
+   {
+    "i": 15,
+    "label": "IV. Magna Carta: An Estimate Of Its Value.",
+    "recap": "",
+    "note": "The sources of the Charter's value and its growing reputation over the centuries.",
+    "anchor": "IV. Magna Carta: an Estimate of its Value. No evidence"
+   },
+   {
+    "i": 16,
+    "label": "V. Magna Carta. Its Defects.",
+    "recap": "",
+    "note": "The Charter's lack of enforcement machinery and its omission of basic constitutional principles.",
+    "anchor": "V. Magna Carta. Its defects. The great weakness of the"
+   },
+   {
+    "i": 17,
+    "label": "VI. Magna Carta: Value Of Traditional Interpretations.",
+    "recap": "",
+    "note": "How later writers read constitutional principles into the Charter, and why that mattered politically.",
+    "anchor": "VI. Magna Carta: Value of Traditional Interpretations. The Great Charter"
+   },
+   {
+    "i": 18,
+    "label": "VII. Magna Carta. Its Traditional Relation To Trial By Jury.",
+    "recap": "",
+    "note": "Why the Charter does not grant trial by jury, and how the jury grew from Henry II's reforms.",
+    "anchor": "VII. Magna Carta. Its traditional relation to Trial by Jury."
+   },
+   {
+    "i": 19,
+    "label": "I. Re-Issues And Confirmations Of The Great Charter.",
+    "recap": "",
+    "note": "The re-issues of 1216, 1217 and 1225, their changes, and later confirmations.",
+    "anchor": "I. Re-issues and Confirmations of the Great Charter. While King"
+   },
+   {
+    "i": 20,
+    "label": "II. Magna Carta And The Reforms Of Edward I.",
+    "recap": "",
+    "note": "How Edward I built frequent parliaments and responsible ministers, achieving what the barons had sought.",
+    "anchor": "II. Magna Carta and the Reforms of Edward I. The"
+   },
+   {
+    "i": 21,
+    "label": "I. Manuscripts Of Magna Carta And Relative Documents.",
+    "recap": "",
+    "note": "The four surviving original copies, the Articles of the Barons, and the disputed unknown charter.",
+    "anchor": "I. Manuscripts of Magna Carta and Relative Documents. The barons"
+   },
+   {
+    "i": 22,
+    "label": "II. Previous Editions And Commentaries.",
+    "recap": "",
+    "note": "Printed editions of the Charter and the major commentaries from Coke onward.",
+    "anchor": "II. Previous Editions and Commentaries. Every general history of England"
+   },
+   {
+    "i": 23,
+    "label": "C. Pearson, _hist. Of Engl._, I. 375, Note 2.",
+    "recap": "",
+    "note": "Footnote on the knight's fee as a five-hide unit, citing Pearson's History of England.",
+    "anchor": "C. Pearson, _Hist. of Engl._, I. 375, note 2. Footnote"
+   },
+   {
+    "i": 24,
+    "label": "II. To Gain His Release He Ratified The Treaty Of Falaise On 8th",
+    "recap": "",
+    "note": "William the Lion's capture at Alnwick in 1174 and his ratification of the Treaty of Falaise.",
+    "anchor": "II. To gain his release he ratified the Treaty of"
+   },
+   {
+    "i": 25,
+    "label": "I. The Charter Of Liberties Of Henry I.[1094]",
+    "recap": "",
+    "note": "Henry I's 1100 charter of liberties in Latin, with clauses on church, marriage, wardship and customs.",
+    "anchor": "I. THE CHARTER OF LIBERTIES OF HENRY I.[1094] ----- Footnote"
+   },
+   {
+    "i": 26,
+    "label": "II. The Second Or Oxford Charter Of Stephen.[1095]",
+    "recap": "",
+    "note": "Stephen's 1136 Oxford charter, granting church freedom and pledging justice, with its witnesses.",
+    "anchor": "II. THE SECOND OR OXFORD CHARTER OF STEPHEN.[1095] (1136.) -----"
+   },
+   {
+    "i": 27,
+    "label": "III. Charter Of Henry Ii.[1096]",
+    "recap": "",
+    "note": "Henry II's brief confirmation of his grandfather's liberties and removal of bad customs.",
+    "anchor": "III. CHARTER OF HENRY II.[1096] (CIRCA 1154.) Henricus Dei gracia"
+   },
+   {
+    "i": 28,
+    "label": "IV. The So-Called \"Unknown Charter Of",
+    "recap": "",
+    "note": "Twelve clauses of a supposed 1215 schedule of grievances, from a French archives copy.",
+    "anchor": "IV. THE SO-CALLED \"UNKNOWN CHARTER OF LIBERTIES\" OF JOHN[1097] -----"
+   },
+   {
+    "i": 29,
+    "label": "V. The Articles Of The Barons.[1098]",
+    "recap": "",
+    "note": "The barons' 1215 demands in numbered articles, ending with the twenty-five-baron security.",
+    "anchor": "V. THE ARTICLES OF THE BARONS.[1098] (1215.) ----- Footnote 1098:"
+   },
+   {
+    "i": 30,
+    "label": "VI. Writs Supplementary Of John’S Great Charter.",
+    "recap": "",
+    "note": "June 1215 writs announcing peace, releasing hostages, disbanding mercenaries, and ordering forest inquiries.",
+    "anchor": "VI. WRITS SUPPLEMENTARY OF JOHN’S GREAT CHARTER. (1) _Writ to"
+   },
+   {
+    "i": 31,
+    "label": "VII. The Great Charter Of Henry Iii.[1106]",
+    "recap": "",
+    "note": "The 1217 reissue of the Great Charter, restating the liberties with some changes from 1215.",
+    "anchor": "VII. THE GREAT CHARTER OF HENRY III.[1106] (SECOND REISSUE, 6TH"
+   },
+   {
+    "i": 32,
+    "label": "VIII. Carta De Foresta.[1107]",
+    "recap": "",
+    "note": "The 1217 Carta de Foresta, setting forest boundaries, hunting, grazing and liberties of free men.",
+    "anchor": "VIII. CARTA DE FORESTA.[1107] (6 NOVEMBER, 1217.) ----- Footnote 1107:"
+   },
+   {
+    "i": 33,
+    "label": "I. Commentaries And Other Works On Magna Carta",
+    "recap": "",
+    "note": "Chronological bibliography of commentaries on Magna Carta, from Coke and Blackstone onward.",
+    "anchor": "I. COMMENTARIES AND OTHER WORKS ON MAGNA CARTA (CHRONOLOGICALLY ARRANGED)."
+   },
+   {
+    "i": 34,
+    "label": "II. Chronicles And Annals.",
+    "recap": "",
+    "note": "Chronicles and annals used as sources, including Matthew Paris and Roger of Wendover.",
+    "anchor": "II. CHRONICLES AND ANNALS. 1. _Annals of Dunstable_, edited by"
+   },
+   {
+    "i": 35,
+    "label": "III. Collections Of Statutes, Charters, And Treaties.",
+    "recap": "",
+    "note": "Collections of statutes, charters, rolls and treaties, from the Statutes of the Realm to Stubbs.",
+    "anchor": "III. COLLECTIONS OF STATUTES, CHARTERS, AND TREATIES. 1. _Statutes of"
+   },
+   {
+    "i": 36,
+    "label": "IV. Collections Of Pleas, Trials, And Other Record Evidence.",
+    "recap": "",
+    "note": "Plea rolls, state trials, Selden Society volumes and Year Books of the medieval courts.",
+    "anchor": "IV. COLLECTIONS OF PLEAS, TRIALS, AND OTHER RECORD EVIDENCE. 1."
+   },
+   {
+    "i": 37,
+    "label": "VII. Legal And Constitutional Histories.",
+    "recap": "",
+    "note": "Histories of English law and the constitution, including Pollock and Maitland, Stubbs and Holdsworth.",
+    "anchor": "VII. LEGAL AND CONSTITUTIONAL HISTORIES. 1. Melville Madison Bigelow, _History"
+   },
+   {
+    "i": 38,
+    "label": "X. Miscellaneous.",
+    "recap": "",
+    "note": "A miscellany of works on London, taxation, trial by combat, Montesquieu and related topics.",
+    "anchor": "X. MISCELLANEOUS. 1. Robert Brady, _A Full and Clear Answer_;"
+   },
+   {
+    "i": 39,
+    "label": "XI. Contributions To Periodical Literature.",
+    "recap": "",
+    "note": "Journal articles on Magna Carta and English constitutional history, listed by author and year.",
+    "anchor": "XI. CONTRIBUTIONS TO PERIODICAL LITERATURE. 1. George B. Adams, _London"
+   }
+  ]
+ }
+}

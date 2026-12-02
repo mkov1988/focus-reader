@@ -1,0 +1,115 @@
+{
+ "id": "5348",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two recaps had facts wrong: who shows whom around the city, and who is suspected on the horse-car.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Dick is asked to show Frank the city, not the reverse",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Mr. Whitney asks his nephew Frank to show Dick around the city, and Frank offers the ragged boy clothes and a chance at a fresh start.",
+   "new": "Mr. Whitney asks Dick to show his nephew Frank around the city, and Frank offers the ragged boy a suit of clothes.",
+   "anchor": "“Now,” said Mr. Whitney to Dick, “my nephew here is"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the lady on the car accuses Dick, not Frank",
+   "index": 4,
+   "part_field": "recap",
+   "old": "On a crowded horse-car a purse goes missing, and Frank finds himself under suspicion with Dick close at hand.",
+   "new": "On a crowded Third Avenue horse-car a lady's purse goes missing, and she accuses Dick of taking it.",
+   "anchor": "The boys had turned into Third Avenue, a long street,"
+  }
+ ],
+ "page": {
+  "hook": "A ragged bootblack sleeps in a box yet dreams of rising, honest and bold, in the big city.",
+  "era": "1860s New York City",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Short, lively episodes full of street banter and easy humor keep the book moving quickly, and the tone warms as Dick's hopes grow.",
+  "pace": 4,
+  "cast": [
+   "Ragged Dick, a frank, quick-witted street bootblack of about fourteen who wants to better himself",
+   "Johnny Nolan, a lazy bootblack and runaway from a violent drunken father",
+   "Frank Whitney, a well-off boy visiting New York who takes an interest in Dick",
+   "Mr. Whitney, Frank's uncle, a kindly gentleman who was once poor himself",
+   "Henry Fosdick, a timid, studious boy who can read and write",
+   "Micky Maguire, a bullying bootblack from the Five Points"
+  ],
+  "themes": [
+   "ambition",
+   "honesty",
+   "poverty",
+   "friendship",
+   "education"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Rough Awakening",
+    "recap": "Dick wakes in his straw-filled box on a New York street and sets out to earn his living by shining boots.",
+    "note": "",
+    "anchor": "“Wake up there, youngster,” said a rough voice. Ragged Dick"
+   },
+   {
+    "i": 1,
+    "label": "Breakfast With Johnny",
+    "recap": "Dick treats his struggling friend Johnny Nolan to breakfast and hears how Johnny came to run away from a cruel, drunken father.",
+    "note": "",
+    "anchor": "After Dick had finished polishing Mr. Greyson’s boots he was"
+   },
+   {
+    "i": 2,
+    "label": "A Bad Bill",
+    "recap": "Dick tries to change a two-dollar bill for a customer, and a shop clerk suspects the money is counterfeit.",
+    "note": "",
+    "anchor": "Though Dick was somewhat startled at discovering that the bill"
+   },
+   {
+    "i": 3,
+    "label": "A New Acquaintance",
+    "recap": "Mr. Whitney asks his nephew Frank to show Dick around the city, and Frank offers the ragged boy clothes and a chance at a fresh start.",
+    "note": "",
+    "anchor": "“Now,” said Mr. Whitney to Dick, “my nephew here is"
+   },
+   {
+    "i": 4,
+    "label": "Trouble on the Car",
+    "recap": "On a crowded horse-car a purse goes missing, and Frank finds himself under suspicion with Dick close at hand.",
+    "note": "",
+    "anchor": "The boys had turned into Third Avenue, a long street,"
+   },
+   {
+    "i": 5,
+    "label": "A Bargain With Henry",
+    "recap": "Dick settles a debt, then proposes a trade to the poor, studious Henry Fosdick: a bed in exchange for lessons in reading and writing.",
+    "note": "",
+    "anchor": "The next morning Dick was unusually successful, having plenty to"
+   },
+   {
+    "i": 6,
+    "label": "Dick's Savings",
+    "recap": "Jim Travis, a bar-tender lodging nearby, learns about Dick's bank-book and plans to use it to fund a trip to California.",
+    "note": "",
+    "anchor": "Fosdick was right in supposing that Jim Travis had stolen"
+   },
+   {
+    "i": 7,
+    "label": "A Half-Holiday Outing",
+    "recap": "On a half-holiday trip to Brooklyn, Dick is aboard the ferry when a little boy tumbles from the deck into the river.",
+    "note": "",
+    "anchor": "The two boys walked down to the South Ferry, and,"
+   }
+  ]
+ }
+}

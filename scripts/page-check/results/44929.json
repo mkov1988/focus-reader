@@ -1,0 +1,247 @@
+{
+ "id": "44929",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era; first part mislabelled as Part IV with no note; part 17 mislabelled as Chapter III with a note that does not fit its text.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Germany, 1840"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents and translator's preface, not Part IV",
+   "index": 0,
+   "part_field": "label",
+   "old": "Part IV",
+   "new": "Translator's Preface",
+   "anchor": "PART IV. _ON THE METAPHYSICAL EXPLANATION OF THE PRIMAL ETHICAL"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The translator explains why this English version was made and who it is for.",
+   "anchor": "PART IV. _ON THE METAPHYSICAL EXPLANATION OF THE PRIMAL ETHICAL"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter V's statement of axioms, not Chapter III",
+   "index": 17,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Chapter V (continued)",
+   "anchor": "CHAPTER III. ON THE ASSUMPTION OF DUTIES TOWARDS OURSELVES IN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text sets out numbered axioms about motives, not egoism and ill-will",
+   "index": 17,
+   "part_field": "note",
+   "old": "Continues the discussion of egoism and ill-will.",
+   "new": "Sets out axioms on motives and the will, leading to the proof that compassion is the moral incentive.",
+   "anchor": "CHAPTER III. ON THE ASSUMPTION OF DUTIES TOWARDS OURSELVES IN"
+  }
+ ],
+ "page": {
+  "hook": "Schopenhauer digs beneath duty to find the true root of morality in compassion.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative and ornate, it moves steadily through successive critiques, first of Kant and then toward Schopenhauer's own case for compassion, in long, deliberate paragraphs.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "compassion",
+   "duty",
+   "egoism",
+   "justice",
+   "character"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part IV",
+    "recap": "",
+    "note": "",
+    "anchor": "PART IV. _ON THE METAPHYSICAL EXPLANATION OF THE PRIMAL ETHICAL"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The problem: why philosophers disagree on first principles of morals yet agree on duties, and the Society's question.",
+    "anchor": "CHAPTER I. THE PROBLEM. \"Why do philosophers differ so widely"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Theology and philosophy have failed to ground morality; Kant's work is singled out for criticism.",
+    "anchor": "CHAPTER II. GENERAL RETROSPECT. For the people morality comes through,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Preliminary remarks: Kant purified ethics of eudaemonism, but his basis rests on a fragile link between virtue and happiness.",
+    "anchor": "CHAPTER I. THE PROBLEM. \"Why do philosophers differ so widely"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Kant's imperative form is borrowed from theological morals; the ought rests on an unproven moral law.",
+    "anchor": "CHAPTER II. GENERAL RETROSPECT. For the people morality comes through,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Rejects duties toward ourselves, with discussion of suicide and sexual vices as questions for ethics.",
+    "anchor": "CHAPTER III. ON THE ASSUMPTION OF DUTIES TOWARDS OURSELVES IN"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues Kant's purely a priori moral law floats without empirical content or support.",
+    "anchor": "CHAPTER IV. ON THE BASIS OF THE KANTIAN ETHICS. With"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Kant's leading principle is shown to rest on egoism, reciprocity and a hidden hypothetical form.",
+    "anchor": "CHAPTER V. ON THE LEADING PRINCIPLE OF THE KANTIAN ETHICS."
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Criticises the derived forms: the end in itself, human dignity and autonomy of the will.",
+    "anchor": "CHAPTER VI. ON THE DERIVED FORMS OF THE LEADING PRINCIPLE"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Kant's doctrine of conscience is reduced to self-knowledge through one's deeds.",
+    "anchor": "CHAPTER VII. KANT'S DOCTRINE OF CONSCIENCE. The alleged Practical Reason"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Examines intelligible and empirical character, and freedom and necessity, partly endorsing Kant.",
+    "anchor": "CHAPTER VIII. KANT'S DOCTRINE OF THE INTELLIGIBLE[1] AND EMPIRICAL CHARACTER."
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Fichte's ethics serves as a magnifying glass exposing Kant's errors, and is shown to be absurd.",
+    "anchor": "CHAPTER IX. FICHTE'S ETHICS AS A MAGNIFYING GLASS FOR THE"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "A sound ethical incentive must be intuitive, simple and grounded in experience, not abstraction.",
+    "anchor": "CHAPTER I. THE PROBLEM. \"Why do philosophers differ so widely"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The sceptical view that morality may be merely conventional, examined before being answered.",
+    "anchor": "CHAPTER II. GENERAL RETROSPECT. For the people morality comes through,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Egoism is described as the chief human motive, a giant overtopping the world.",
+    "anchor": "CHAPTER III. ON THE ASSUMPTION OF DUTIES TOWARDS OURSELVES IN"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Asks whether truly unselfish acts occur; moral worth requires the absence of egoistic motives.",
+    "anchor": "CHAPTER IV. ON THE BASIS OF THE KANTIAN ETHICS. With"
+   },
+   {
+    "i": 16,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "States the axioms and argues compassion is the only non-egoistic incentive, using a murder thought experiment.",
+    "anchor": "CHAPTER V. ON THE LEADING PRINCIPLE OF THE KANTIAN ETHICS."
+   },
+   {
+    "i": 17,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Continues the discussion of egoism and ill-will.",
+    "anchor": "CHAPTER III. ON THE ASSUMPTION OF DUTIES TOWARDS OURSELVES IN"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Derives justice from compassion as a restraint on harm; covers legal duty, obligation and lying.",
+    "anchor": "CHAPTER VI. ON THE DERIVED FORMS OF THE LEADING PRINCIPLE"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Loving-kindness as the positive second degree of compassion, with Christian and Asian parallels.",
+    "anchor": "CHAPTER VII. KANT'S DOCTRINE OF CONSCIENCE. The alleged Practical Reason"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Tests the theory against experience, moral feeling, cruelty and attitudes to animals.",
+    "anchor": "CHAPTER VIII. KANT'S DOCTRINE OF THE INTELLIGIBLE[1] AND EMPIRICAL CHARACTER."
+   },
+   {
+    "i": 21,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Argues moral character is innate and unalterable, so education informs the head but not the heart.",
+    "anchor": "CHAPTER IX. FICHTE'S ETHICS AS A MAGNIFYING GLASS FOR THE"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Explains the limits of the metaphysical appendix and why ethics needs a metaphysical basis.",
+    "anchor": "CHAPTER I. THE PROBLEM. \"Why do philosophers differ so widely"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Sketches compassion's metaphysical ground as the identity of self and non-self, drawing on Indian philosophy.",
+    "anchor": "CHAPTER II. GENERAL RETROSPECT. For the people morality comes through,"
+   }
+  ]
+ }
+}

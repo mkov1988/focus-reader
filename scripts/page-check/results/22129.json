@@ -1,0 +1,116 @@
+{
+ "id": "22129",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a place instead of a period, one recap told how its part ends, and one part title gave away the outcome.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a place, not a period",
+   "old": "English countryside",
+   "new": "Edwardian England, early 1900s"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the caterpillar's story ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A sallow tree is visited by a butterfly, and her caterpillar grows, survives a parasite and later takes flight.",
+   "new": "A lonely sallow tree by a brook is visited by a butterfly, and watches over the caterpillar that hatches on her leaves.",
+   "anchor": "Down by the brookside the Sallow drooped her sunburnt leaves"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the rat's fate",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Black Rat's Last Stand",
+   "new": "The Black Rat",
+   "anchor": "(NOTE.--The old English black rat, for some three hundred years"
+  }
+ ],
+ "page": {
+  "hook": "Closely observed, tender tales of mice, voles and other small creatures surviving in the English fields.",
+  "era": "English countryside",
+  "voice": "third-person",
+  "moods": [
+   "pastoral",
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "The studies are plain and descriptive, moving slowly through natural detail and turning dramatic at moments of danger such as the reaping and the rat fight.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "survival",
+   "nature",
+   "predation",
+   "instinct",
+   "seasons"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Mus Ridiculus",
+    "recap": "A young house mouse recalls a field vole's taunt and the night his first wheat-stack refuge went wrong, then reflects on his fate.",
+    "note": "",
+    "anchor": "Mus ridiculus! The taunt had been flung at him by"
+   },
+   {
+    "i": 1,
+    "label": "A Field Vole's Youth",
+    "recap": "Follows a field vole growing up in an underground colony, learning to nest, forage and avoid predators before facing the wider world.",
+    "note": "",
+    "anchor": "His earliest recollections were somewhat confused, nor is this to"
+   },
+   {
+    "i": 2,
+    "label": "The Dormouse Wakes",
+    "recap": "A dormouse wakes from winter hibernation, finds spring around him, and meets a squirrel who tricks him over a hard nut.",
+    "note": "",
+    "anchor": "He lay face downwards--two tiny fists tight-clenched against his cheeks,"
+   },
+   {
+    "i": 3,
+    "label": "The Purple Emperor",
+    "recap": "A sallow tree is visited by a butterfly, and her caterpillar grows, survives a parasite and later takes flight.",
+    "note": "",
+    "anchor": "Down by the brookside the Sallow drooped her sunburnt leaves"
+   },
+   {
+    "i": 4,
+    "label": "The Harvest Mouse",
+    "recap": "A harvest mouse pairs with a mate and builds a nursery in the cornfield, while the coming reaping threatens them.",
+    "note": "",
+    "anchor": "Once upon a time, and not so very long ago"
+   },
+   {
+    "i": 5,
+    "label": "The Newt's Journey",
+    "recap": "Traces a newt from hatching in a ditch through growing legs and a tail, learning to hunt, and returning to the water.",
+    "note": "",
+    "anchor": "It was a bubble that launched him into a practical"
+   },
+   {
+    "i": 6,
+    "label": "The Black Rat's Last Stand",
+    "recap": "A lone black rat hears an unknown scratching in his cellar and must face a growing number of brown rats.",
+    "note": "",
+    "anchor": "(NOTE.--The old English black rat, for some three hundred years"
+   },
+   {
+    "i": 7,
+    "label": "Animals Debate Defence",
+    "recap": "On a rainy evening, riverbank animals gather to argue over which of them has the best means of defence.",
+    "note": "",
+    "anchor": "\"THE FOX'S TRICKS ARE MANY; ONE IS ENOUGH FOR THE URCHIN\" (_Old Greek Proverb_)."
+   }
+  ]
+ }
+}

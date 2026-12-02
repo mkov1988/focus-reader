@@ -1,0 +1,157 @@
+{
+ "id": "5998",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed Edward's regiment, a cast line and a pacing line that gave away later events, and a recap that did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "he joins an English dragoon regiment stationed in Scotland, not a Scottish regiment",
+   "index": 0,
+   "old": "Edward Waverley, a bookish young Englishman, nephew of a Tory baronet, who joins a Scottish regiment",
+   "new": "Edward Waverley, a bookish young Englishman, nephew of a Tory baronet, newly commissioned in a regiment of dragoons"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "says how his bond with Edward develops later",
+   "index": 5,
+   "old": "Colonel Talbot, an English officer and later a friend of Edward",
+   "new": "Colonel Talbot, an English officer and devoted friend of Edward's uncle"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names a plot event (an arrest) the reader should discover",
+   "old": "A leisurely, ornate and digressive book that starts slowly with long talk and description, then quickens into a vivid hunt, an arrest, a battle and a tense final stretch.",
+   "new": "A leisurely, ornate and digressive book that starts slowly with long talk and description, then quickens into vivid set pieces of action and a tense final stretch."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text there is Edward leaving home for his regiment, not mainly the brothers' quarrel",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Sir Everard Waverley, a Tory baronet, and his Whig brother Richard are estranged by politics, and young Edward's upbringing sits between them.",
+   "new": "Edward, heir to his Tory uncle Sir Everard but son of a Whig father, leaves Waverley-Honour to join his new regiment of dragoons.",
+   "anchor": "It is, then, sixty years since Edward Waverley, the hero"
+  }
+ ],
+ "page": {
+  "hook": "A young Englishman drawn into the 1745 Jacobite rising must choose between crown and Highland cause.",
+  "era": "1745 Jacobite Scotland",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "thrilling"
+  ],
+  "pacing": "A leisurely, ornate and digressive book that starts slowly with long talk and description, then quickens into a vivid hunt, an arrest, a battle and a tense final stretch.",
+  "pace": 3,
+  "cast": [
+   "Edward Waverley, a bookish young Englishman, nephew of a Tory baronet, who joins a Scottish regiment",
+   "Fergus Mac-Ivor, proud, theatrical Highland chief of Glennaquoich",
+   "Flora Mac-Ivor, Fergus's poetic and fervently loyal sister",
+   "Baron of Bradwardine, an old, pedantic Jacobite laird of Tully-Veolan",
+   "Rose Bradwardine, the Baron's warm-hearted young daughter",
+   "Colonel Talbot, an English officer and later a friend of Edward"
+  ],
+  "themes": [
+   "loyalty",
+   "rebellion",
+   "honor",
+   "romance",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Two Brothers, Two Parties",
+    "recap": "Sir Everard Waverley, a Tory baronet, and his Whig brother Richard are estranged by politics, and young Edward's upbringing sits between them.",
+    "note": "",
+    "anchor": "It is, then, sixty years since Edward Waverley, the hero"
+   },
+   {
+    "i": 1,
+    "label": "Rose and the Baron",
+    "recap": "Edward, newly posted to Scotland, is introduced to the Baron of Bradwardine and his daughter Rose amid a rowdy gathering of local gentlemen.",
+    "note": "",
+    "anchor": "Miss Bradwardine was but seventeen; yet, at the last races"
+   },
+   {
+    "i": 2,
+    "label": "The Chief's Mansion",
+    "recap": "Edward reaches Glennaquoich, where the Highland chief Fergus Mac-Ivor shows off his power, his clansmen and his own divided loyalties.",
+    "note": "",
+    "anchor": "The ingenious licentiate Francisco de Ubeda, when he commenced his"
+   },
+   {
+    "i": 3,
+    "label": "The Great Hunt",
+    "recap": "A grand Highland hunt turns dangerous when a herd stampedes toward the sportsmen, and Waverley is hurt and tended by a local healer.",
+    "note": "",
+    "anchor": "But now the main body of the deer appeared at"
+   },
+   {
+    "i": 4,
+    "label": "Trouble at Cairnvreckan",
+    "recap": "On his way back to the Lowlands, Waverley is caught up in a village quarrel and brought before a suspicious local magistrate.",
+    "note": "",
+    "anchor": "CHAPTER I. SHOWS THAT THE LOSS OF A HORSE’S SHOE"
+   },
+   {
+    "i": 5,
+    "label": "Offered a Commission",
+    "recap": "Caught up in the Prince's cause, Waverley is offered rank and asks instead to serve as a volunteer beside his friend Fergus.",
+    "note": "",
+    "anchor": "Waverley coloured high betwixt pleasure and modesty at the distinction"
+   },
+   {
+    "i": 6,
+    "label": "Two Armies Meet",
+    "recap": "The Highlanders and the government regulars take up positions facing each other, and Waverley sees his former commander across the lines.",
+    "note": "",
+    "anchor": "Although the Highlanders marched on very fast, the sun was"
+   },
+   {
+    "i": 7,
+    "label": "Retreat and Darkness",
+    "recap": "During the retreat from England the Highlanders skirmish in the dark at Clifton, and Fergus is troubled by an old omen of doom.",
+    "note": "",
+    "anchor": "The Highlanders did not long remain undisturbed in the defensive"
+   },
+   {
+    "i": 8,
+    "label": "Old Newspapers",
+    "recap": "Living quietly in hiding with a farming family, Edward is handed old newspapers containing news about his own family.",
+    "note": "",
+    "anchor": "The clergyman who had married the young couple was so"
+   },
+   {
+    "i": 9,
+    "label": "Return to Tully-Veolan",
+    "recap": "Edward approaches the Baron's estate in secret, anxious to learn what has become of his friends in the aftermath of the rising.",
+    "note": "",
+    "anchor": "As he approached the village he saw, with surprise and"
+   },
+   {
+    "i": 10,
+    "label": "The Carlisle Trial",
+    "recap": "Edward attends the treason trial of Fergus and Evan Dhu, where loyalty to their cause and to each other is tested.",
+    "note": "",
+    "anchor": "Edward, attended by his former servant Alick Polwarth, who had"
+   },
+   {
+    "i": 11,
+    "label": "A Small Gathering",
+    "recap": "With the pardons secured and the troubles behind them, Edward joins the Baron's family and friends for a quiet occasion.",
+    "note": "",
+    "anchor": "The marriage took place on the appointed day. The Reverend"
+   }
+  ]
+ }
+}
