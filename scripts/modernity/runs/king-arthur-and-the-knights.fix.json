@@ -1,0 +1,114 @@
+{
+ "slug": "king-arthur-and-the-knights",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Stone In The Churchyard": [
+   "minor: \"months of this\" overstates the text — the stone appears Christmas Eve and Arthur pulls it at the New Year's Eve tournament (\"for many days\"). Everything else exact including the ten guards and the open proclamation."
+  ],
+  "The Prophecy On The Road": [
+   "minor: \"no follow-up. no help\" is contradicted one sentence after the endAnchor — Merlin returns in disguise that night and leads the brothers to King Ryence. Also, the beat gives Merlin's reason as \"purely to read him his future\"; the text has him open with a rebuke about the lady who killed herself."
+  ],
+  "Gawain Takes The Wrong Head": [
+   "minor: the last line (the court of ladies sentencing him to fight on women's side forever) is real but sits after the endAnchor, so it will not appear in the original-toggle span."
+  ],
+  "Tribute, Paid In Bodies": [
+   "minor invention: \"at Christmas\" is not in the text (Arthur says only \"when I come I will pay them the rest\" / \"I will myself be shortly there\"), and \"asked me for tribute twice\" is not established. The seventeen kings, sixty senators, embalming, chariots and the note are all exact."
+  ],
+  "Turquine's Sixty-Four": [
+   "timing wrong twice: they lean on their swords and he makes the offer at TWO hours, not four; and after Lancelot names himself they fight two MORE hours, not \"about two minutes.\" The plot (three score and four prisoners, peace conditional on not being Lancelot, the beheading) is exact."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Stone In The Churchyard",
+   "action": "fix",
+   "why": "It lasts days, not months: the stone appears at Christmas and the sword is pulled at the New Year's tournament.",
+   "beat": {
+    "title": "The Stone In The Churchyard",
+    "modern": "a stone appears outside the church with a sword in it and gold letters on the blade. every lord in the country queues up. every single one yanks like he's starting a lawnmower. nobody shifts it a hair. so they post ten guards and open it to the entire realm. days of this. nothing. the sword is just sitting there insulting everybody.",
+    "quote": "Whoso pulleth out the sword from this stone is born the rightful King of England",
+    "anchor": "there was seen in the churchyard, set straight before the doorways of the church",
+    "endAnchor": "no man could ever move the sword a hair's breadth from its place.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Prophecy On The Road",
+   "action": "fix",
+   "why": "Merlin opens by blaming Balin for the lady's death, and he comes back that night in disguise. Span extended to cover it.",
+   "beat": {
+    "title": "The Prophecy On The Road",
+    "modern": "Merlin catches Balin on the road to tell him that lady who killed herself is on him, and here's the bill. you will strike the worst blow struck since the one struck at Christ. you will wound the best living knight and he will not heal for years. three kingdoms go to famine. and Balin says: if I believed you I'd kill myself right now just to make you a liar. Merlin vanishes. then he's back that night in disguise, giving directions like nothing happened.",
+    "quote": "thou shalt strike the most Dolorous Stroke that ever man struck, save he that smote our Lord",
+    "anchor": "Then as Sir Balin and Sir Balan rode away, Merlin met with them",
+    "endAnchor": "and told them he could lead them to King Ryence, whom they sought.",
+    "spice": 1,
+    "warnings": [
+     "self-harm-joke"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Gawain Takes The Wrong Head",
+   "action": "fix",
+   "why": "The court of ladies sentence sits after the old endAnchor, so I extended the span to the verdict.",
+   "beat": {
+    "title": "Gawain Takes The Wrong Head",
+    "modern": "Gawain's on his first quest and a beaten man asks for mercy. he says no. helmet's off, sword's up, and the man's lady throws herself over him. the blow lands on her. dead instantly. and it's his own brother who says it out loud: mercy is the entire job, that's what the title means. a court of ladies sentences him to fight on women's side forever. deserved.",
+    "quote": "Why give ye not your mercy unto them that ask it? a knight without mercy is without worship also.",
+    "anchor": "Then did they fight with each other savagely and madly, till the blood",
+    "endAnchor": "and swore him to it on the Holy Gospels.",
+    "spice": 1,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Tribute, Paid In Bodies",
+   "action": "fix",
+   "why": "\"At Christmas\" is invented. The note was wrong about \"twice\": Rome demands tribute at two separate points in the book. I also fixed the count (Egypt, Ethiopia plus seventeen others makes nineteen kings) and widened the span to take in the embalming and the chariots.",
+   "beat": {
+    "title": "Tribute, Paid In Bodies",
+    "modern": "Rome asked me for tribute twice. so after the field I have the emperor, nineteen kings and sixty senators embalmed, boxed, and driven home in chariots with a note. the note says: here's your tribute. if you want the rest, I'll bring it personally, shortly. chat I don't think they're going to ask a third time.",
+    "quote": "these dead bodies that I send them are for the tribute they have dared to ask of me",
+    "anchor": "Then returning to the field, King Arthur rode to the place where Lucius",
+    "endAnchor": "the bodies of the kings two and two in chariots following.",
+    "spice": 2,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Turquine's Sixty-Four",
+   "action": "fix",
+   "why": "It's two hours before the offer, not four, and they fight two more hours after the name drop, not two minutes.",
+   "beat": {
+    "title": "Turquine's Sixty-Four",
+    "modern": "the biggest man in the country has sixty-four knights in a hole, most of them mine. two hours in, both of them leaning on their swords to breathe, he offers peace and freedom for every prisoner, on one condition: as long as you're not Lancelot. it's Lancelot. and he tells him. he just tells him. Turquine gets two more hours after that. then he doesn't get a neck.",
+    "quote": "And to discover and destroy him I have slain a hundred knights, and crippled utterly as many more",
+    "anchor": "\"Now, comrade,\" said Sir Turquine, \"let us wait awhile, and answer me",
+    "endAnchor": "and then he tore his helmet off and smote his neck asunder.",
+    "spice": 1,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "a-tale-of-two-cities",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Cask In The Street": [
+   "span 404 words, over the 300 guide; \"lasts about nine minutes\" is an invented duration but reads as rhetorical hyperbole, not a plot claim"
+  ],
+  "The Honest Tradesman": [
+   "spice 1 with no profanity in the beat; should be 0 by the bible's scale"
+  ],
+  "The Bastille": [
+   "spice 1 with no profanity (should be 0); warnings has violence but not death though the assault kills; span 325 words"
+  ],
+  "He Came For The Cell": [
+   "span 698 words, the longest in the set - it merges the turnkey exchange, the cell inventory and the ransack; tightening to the cell itself would keep the punchline and halve it. Small slip: Defarge orders Jacques to rip the straw bed rather than doing it himself"
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Cask In The Street",
+   "action": "keep",
+   "why": "Matches the text. 'Nine minutes' is just a joke, and the span is under the 1600-word cap."
+  },
+  {
+   "title": "The Honest Tradesman",
+   "action": "fix",
+   "why": "The spice should be 0. The father's reaction comes after the old endAnchor, and in the book he isn't openly proud: he shakes his head, then privately says there's hope for the boy.",
+   "beat": {
+    "title": "The Honest Tradesman",
+    "modern": "the bank's messenger has a night job. his kid, walking at arm's length with a stool between them, asks: dad, what's a Resurrection-Man. 'he's a tradesman.' what's his goods. '...a branch of Scientific goods.' it's bodies, dad. it's people's bodies. and the boy says he wants to do that when he grows up and his father shakes his head all moral, then mutters to himself that there's hope for that boy yet.",
+    "quote": "What’s his goods, father?",
+    "anchor": "to keep at arm’s length and to have the stool well between them",
+    "endAnchor": "yet be a blessing to you, and a recompense to you for his mother!",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Bastille",
+   "action": "fix",
+   "why": "The book has two hours at the gun and then four in total, not four plus four. The wife's axe comes before the 'Bastille' cry and before the old anchor. The spice should be 0.",
+   "beat": {
+    "title": "The Bastille",
+    "modern": "July 1789. the whole quarter is arming itself with anything that has an edge and the wine shop is the eye of it. his wife is right there with an axe in her hand, a pistol and a knife in her belt. 'patriots and friends, we are ready! THE BASTILLE!' two hours at a cannon in the smoke, then two more. and she's shouting to me, women, we can kill as well as the men.",
+    "quote": "What! We can kill as well as the men when the place is taken!",
+    "anchor": "“Eh, well! Here you see me!” said madame, composed as ever, but not",
+    "endAnchor": "grown doubly hot by the service of Four fierce hours.",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "He Came For The Cell",
+   "action": "fix",
+   "why": "Defarge throws Jacques his knife to rip the bed open; he doesn't do it himself. The span covers the turnkey scene through the chimney search, so it stays.",
+   "beat": {
+    "title": "He Came For The Cell",
+    "modern": "fortress falls. everyone's looting, freeing prisoners, screaming. he grabs a turnkey by the shirt: show me the North Tower. one hundred and five. quick. and in the cell by torchlight, scratched into the stone: A. M. Alexandre Manette. a poor physician. a calendar. then he smashes the stool and the table to splinters, tosses Jacques a knife to rip the straw bed, and goes up the chimney with a crowbar. chat he did not come here for the revolution. he came for the paper.",
+    "quote": "What is the meaning of One Hundred and Five, North Tower?",
+    "anchor": "“Show me the North Tower!” said Defarge. “Quick!”",
+    "endAnchor": "his weapon had slipped or wrought itself, he groped with a cautious touch.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

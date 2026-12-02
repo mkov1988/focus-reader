@@ -1,0 +1,112 @@
+{
+ "slug": "sense-and-sensibility",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Will Reading": [
+   "Accurate (four-year-old heir, the articulation/own-way/noise list, £1000 apiece) and the span is one clean 248-word passage. Two nits: the text says the old man outweighed 'all the attention which, for years, he had received from his niece and her daughters' — 'ten years' is the gap since his sister died, not a stated span of care; and spice:1 is flagged with no profanity in the beat (should be 0)."
+  ],
+  "Introducing Edward": [
+   "Span ends at '...open, affectionate heart' but the parliament / barouche / 'all his wishes centered in domestic comfort' material the beat retells begins in the very next sentence — extend endAnchor to '...quiet of private life.' Also 'bad at talking until he's known you six months' is invented; the text only says 'his manners required intimacy to make them pleasing.'"
+  ],
+  "Goodbye To The Trees": [
+   "Light embellishment: 'could you know what I suffer' is addressed to the house, and the trees are addressed collectively ('ye well-known trees'), not individually; 'she's been out there an hour' is invented. The joke survives it and the span is a tidy 102 words."
+  ],
+  "The Landlord And His Mother": [
+   "Both halves are true but only one is in the span. The basket of fruit, the game, the daily newspaper sit ~6,000 characters BEFORE the anchor; the 69-word span holds only the Mrs. Jennings paragraph. Move the anchor back to 'His kindness was not confined to words' so the span covers what the beat actually retells."
+  ],
+  "The Girl In February": [
+   "Age is wrong: Brandon says he moved her at 'her fourteenth year' three years ago and she was two years under the new care before vanishing last February, so she was about sixteen, not fifteen. Everything else (the disappearance, the pregnancy, the Whitwell morning, the duel with both walking away) checks."
+  ],
+  "Three Hours": [
+   "Four o'clock, three hours, mother's consent, 'happiest of men' all verified verbatim. Nit: 'calm for eighteen months' overstates — Elinor has known since November, roughly a year at most."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Will Reading",
+   "action": "fix",
+   "why": "The beat has no swearing, so spice goes from 1 to 0. 'Ten years' is supported: his sister died ten years before him, and then the family moved in to care for him.",
+   "beat": {
+    "title": "The Will Reading",
+    "modern": "my great uncle dies and leaves the entire estate to my four year old nephew. a TODDLER outbid us, chat. his qualifications, and I quote the will's vibes: can't talk properly, insists on his own way, extremely loud. beat out ten years of my mother actually taking care of him. me and my two sisters get a thousand pounds each. that's the whole loot table.",
+    "anchor": "The old gentleman died: his will was read, and like almost every",
+    "endAnchor": "for the three girls, he left them a thousand pounds a-piece.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Introducing Edward",
+   "action": "fix",
+   "why": "'Six months' is invented, since the text only says his manners required intimacy. The span also stopped before the parliament and barouche lines.",
+   "beat": {
+    "title": "Introducing Edward",
+    "modern": "ok chat. Edward. not handsome. painfully shy until you actually get to know him. his mother wants him in parliament, his sister wants him driving a fancy carriage, and what he actually wants is a small quiet house and to be left alone forever. and I am completely gone on him. I know. I KNOW.",
+    "anchor": "This circumstance was a growing attachment between her eldest girl and",
+    "endAnchor": "All his wishes centered in domestic comfort and the quiet of private life.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Goodbye To The Trees",
+   "action": "keep",
+   "why": "The trees are addressed in the text. 'Individually' and 'an hour' are comic color that change no fact."
+  },
+  {
+   "title": "The Landlord And His Mother",
+   "action": "fix",
+   "why": "The fruit, game and newspaper come before the old anchor, so the anchor moves back to cover them. The span is now about 1,100 words, under the cap.",
+   "beat": {
+    "title": "The Landlord And His Mother",
+    "modern": "our landlord is a golden retriever in a hunting coat. sends baskets of fruit, sends game, sends his newspaper daily, will not stop inviting us to dinner. his mother in law's entire personality is shipping. one dinner in and she's already asking whether we left our hearts behind in Sussex and pretending she saw us blush. she is going to be a problem.",
+    "anchor": "His kindness was not confined to words; for within an hour",
+    "endAnchor": "pretended to see them blush whether they did or not.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Girl In February",
+   "action": "fix",
+   "why": "Her age is unclear ('just reached her fourteenth year' three years ago), so the exact 'fifteen' is dropped. The bet was that Brandon wrote the letter himself. The span now reaches the line that confirms the pregnancy.",
+   "beat": {
+    "title": "The Girl In February",
+    "modern": "there's a daughter. she was barely more than a kid. she vanished last February. Willoughby took her, left her pregnant, with no money, no home, no way to even write to him. THAT is where Brandon went the morning he cancelled the picnic. the morning Willoughby bet fifty guineas he'd faked the letter. and then the two of them met by appointment with pistols. both walked away. Willoughby never mentioned any of it.",
+    "anchor": "She left to my care her only child, a little girl",
+    "endAnchor": "I removed her and her child into the country, and there she remains.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "sexual-content"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Three Hours",
+   "action": "fix",
+   "why": "'Eighteen months' is wrong. Elinor has known for only months, since Lucy told her at Barton.",
+   "beat": {
+    "title": "Three Hours",
+    "modern": "he went out for a walk to work up the nerve, chat. came back. and by the time we sat down to dinner, about three hours after he arrived, he'd asked me, got my mother's blessing, and become the single happiest man in England. four years of Lucy Steele undone in one afternoon. I have been calm for months. I am done being calm.",
+    "anchor": "How soon he had walked himself into the proper resolution, however,",
+    "endAnchor": "as his friends had never witnessed in him before.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

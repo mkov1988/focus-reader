@@ -1,0 +1,45 @@
+{
+ "slug": "the-prince",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Armed Prophets Only": [
+   "\"Savonarola owned this whole city\" is a historical gloss, not stated in the text; the book only says he was ruined when the multitude stopped believing. Interpretive, not an invented event."
+  ],
+  "Learn How To Do Wrong": [
+   "Span 275 words, mostly the long catalogue of paired virtues and vices the beat does not retell; the toggle will read padded."
+  ],
+  "Italy Waits For A Banner": [
+   "Worst span mismatch in the set. More than half the beat (more enslaved than the Hebrews, more scattered than the Athenians, beaten/stripped/torn/overrun, and the one man fortune dropped at the height of his career) comes from the two paragraphs BEFORE the anchor. All accurate, but a reader toggling to original will not find any of it. Move the anchor back to \"that she should be more enslaved than the Hebrews\" or \"Although lately some spark may have been shown by one\"."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Armed Prophets Only",
+   "action": "keep",
+   "why": "Harmless gloss. The text says Savonarola held the multitude's belief and fell when it ended, and the span covers all of it."
+  },
+  {
+   "title": "Learn How To Do Wrong",
+   "action": "keep",
+   "why": "The span has to run that long. The triage point the beat ends on comes after the virtue/vice catalogue, so a shorter continuous span would cut it off. No factual error."
+  },
+  {
+   "title": "Italy Waits For A Banner",
+   "action": "fix",
+   "why": "Moved the anchor back to the start of the paragraph so the span takes in the Hebrews, Athenians and 'beaten, torn' lines. Text unchanged.",
+   "beat": {
+    "group": "Fortune And The Ask",
+    "title": "Italy Waits For A Banner",
+    "modern": "Italy is lying there without a pulse. more enslaved than the Hebrews, more scattered than the Athenians. beaten, stripped, torn, overrun, no head, no order, every sore left to fester. one man looked like the answer and fortune dropped him at the top of his run. and she is still standing ready to follow a banner. any banner. there is just nobody holding one up.",
+    "quote": "ready and willing to follow a banner if only someone will raise it.",
+    "anchor": "And if, as I said, it was necessary that the people of Israel should",
+    "endAnchor": "ready and willing to follow a banner if only someone will raise it.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

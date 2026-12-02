@@ -1,0 +1,77 @@
+{
+ "slug": "the-hound-of-the-baskervilles",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "He Covets My Friend's Skull": [
+   "minor: 'opens with' overstates. The parietal-fissure line comes after some stick talk, not as Mortimer's first words. Inside the span, harmless framing."
+  ],
+  "Hugo Sells His Soul": [
+   "minor flag: standalone should be true. This is the self-contained legend; the Goyal beat is the one that depends on it. Flags are inverted between the two."
+  ],
+  "The Mire Eats A Pony": [
+   "minor: 'I can walk to the heart of it' comes BEFORE the pony in the text, not after. Same continuous exchange, order flipped for the punchline."
+  ],
+  "The Convict Is Her Brother": [
+   "minor span: the beat opens with catching Barrymore mid-signal at the window, which happens BEFORE the anchor. The span starts at the wife's confession, so it misses the setup the beat retells."
+  ]
+ },
+ "beats": [
+  {
+   "title": "He Covets My Friend's Skull",
+   "action": "keep",
+   "why": "Note is harmless. Inside the span these are his first words to Holmes after the introduction, and the skull lines and quote are verbatim."
+  },
+  {
+   "title": "Hugo Sells His Soul",
+   "action": "fix",
+   "why": "The note is right that it is a self-contained legend, so standalone is now true. The anchor also started after the abduction, captivity and ivy escape the beat retells, so I moved it back to the Michaelmas raid.",
+   "beat": {
+    "title": "Hugo Sells His Soul",
+    "modern": "1742 lore drop, read to us off the actual manuscript. ancestor Hugo grabs a farmer's daughter, locks her upstairs, gets loud drunk with the lads below. she goes out the window down the ivy and runs three leagues home across the moor. Hugo finds the empty room, jumps on the dinner table scattering plates, and offers his body and soul to hell if he can catch her tonight. then he unkennels the pack.",
+    "anchor": "Michaelmas this Hugo, with five or six of his idle and",
+    "endAnchor": "and so off full cry in the moonlight over the moor.",
+    "spice": 1,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "The Mire Eats A Pony",
+   "action": "fix",
+   "why": "Order was flipped. In the book he brags that he can reach the heart of the mire before the pony goes in. It is now a callback, so the punchline stays.",
+   "beat": {
+    "title": "The Mire Eats A Pony",
+    "modern": "the naturalist neighbour points at the pretty green patches and explains that it is a bog which swallows anything that steps on it. mid sentence a pony wanders in. we watch the neck come craning up out of the mud, we hear it scream, and then the moor is quiet again. two in two days, he says, cheerful as anything. and this is the same man who told me a minute ago he can walk to the very heart of it and come back alive. hold that thought, chat.",
+    "quote": "A false step yonder means death to man or beast.",
+    "anchor": "Stapleton laughed. “That is the great Grimpen Mire,” said he.",
+    "endAnchor": "It’s a bad place, the great Grimpen Mire.",
+    "spice": 1,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Convict Is Her Brother",
+   "action": "fix",
+   "why": "The span missed catching Barrymore at the window. The anchor now starts where they walk in on him mid-signal (about 1,250 words, under the cap).",
+   "beat": {
+    "title": "The Convict Is Her Brother",
+    "modern": "the butler has been creeping to a window at two in the morning holding a candle against the glass, and we finally catch him mid signal. he will not talk. his wife does. the light is not a plot against anyone. the starving man out on the moor eating their leftovers is HER LITTLE BROTHER. the Notting Hill murderer is the housekeeper's curly headed baby brother and she will lose the job before she lets him starve.",
+    "quote": "The escaped convict, sir—Selden, the criminal.",
+    "anchor": "We had arranged no plan of campaign, but the baronet is a man",
+    "endAnchor": "but with me, for whose sake he has done all that he has.",
+    "spice": 1,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "the-adventures-of-tom-sawyer",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Worth The Switching": [
+   "Minor: \"exactly ONE empty seat in this building\" overstates the text, which says \"the only vacant place on the girls' side of the school-house.\" Quote verified."
+  ],
+  "Midnight In The Graveyard": [
+   "Minor: spice 1 with zero profanity in the beat text; per the spec spice is a profanity scale, so this should be 0. Plot verified (dead cat for warts, Hoss Williams, doctor fells Potter with the headboard, Joe uses Potter's own knife)."
+  ],
+  "The Wrong Man": [
+   "Minor: spice 1 with no profanity, should be 0. Plot verified, including Joe repeating the statement under oath at the inquest."
+  ],
+  "Painkiller": [
+   "Minor: the beat's closing punchline (\"then she found the spoon\") happens after the endAnchor, so the original-text span cuts off just before it. Push the endAnchor to the tea-spoon under the bed-valance."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Worth The Switching",
+   "action": "fix",
+   "why": "The book says the only empty seat on the girls' side, not in the whole building.",
+   "beat": {
+    "title": "Worth The Switching",
+    "modern": "master asks why I'm late. I scan the room and there is exactly ONE empty seat on the girls' side and it's next to the yellow braids. so I say it nice and loud: I STOPPED TO TALK WITH HUCKLEBERRY FINN. room stops breathing. he beats me until his arm gets tired and the switch supply runs low, and then he says now go and sit with the girls. chat. that was the play. that was ALWAYS the play.",
+    "quote": "I stopped to talk with Huckleberry Finn!",
+    "anchor": "Come up here. Now, sir, why are you late again, as usual?",
+    "endAnchor": "go and sit with the girls! And let this be a warning to you.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Midnight In The Graveyard",
+   "action": "fix",
+   "why": "No swearing in the text, so spice is 0.",
+   "beat": {
+    "title": "Midnight In The Graveyard",
+    "modern": "went to the graveyard at midnight with Huck and a dead cat to cure warts. that's it. that was the whole plan. then three men come up the hill with a lantern and start digging up Hoss Williams. the young doctor, Muff Potter, and Injun Joe. money argument turns into a fight, the doctor drops Muff with a headboard, and Joe picks up Muff's own knife and puts it in the doctor's chest. we ran. chat we ran and we did not stop.",
+    "anchor": "Potter and Injun Joe were carrying a handbarrow with a rope",
+    "endAnchor": "the two frightened boys went speeding away in the dark.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "death",
+     "era-racism"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Wrong Man",
+   "action": "fix",
+   "why": "No swearing in the text, so spice is 0.",
+   "beat": {
+    "title": "The Wrong Man",
+    "modern": "they marched Muff Potter up to the body and he's crying he never done it. and then Injun Joe stood there and told the whole town, calmly, word for word, that Muff did it. then said it again at the inquest. under oath. me and Huck are standing there WAITING for the sky to open on him. nothing. clear blue. so now we're pretty sure he's sold his soul, and telling on a man like that is just a slower way to die.",
+    "anchor": "The crowd fell apart, now, and the Sheriff came through, ostentatiously leading Potter",
+    "endAnchor": "to meddle with the property of such a power as that.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Painkiller",
+   "action": "fix",
+   "why": "The span ended before she finds the spoon, so the endAnchor now runs to the spoon under the bed-valance.",
+   "beat": {
+    "title": "Painkiller",
+    "modern": "aunt polly has been treating my sadness with cold water and mail-order miracle cures, so I've been quietly feeding the Painkiller to a crack in the floorboards. today the cat begged for a taste. I warned him. I warned him TWICE. he went two feet straight up, ran laps, threw a couple of somersaults and exited through the window taking every flowerpot with him. I was on the floor dying. then she found the spoon.",
+    "anchor": "So Tom pried his mouth open and poured down the Pain-killer.",
+    "endAnchor": "The handle of the telltale tea-spoon was visible under the bed-valance.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "war-and-peace",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Bring The Bear": [
+   "minor: \"four grown men flying\" invents a count — text says only \"everyone who touched him was sent flying\". Everything else (bottle, Anatole's redirect, Bruin, the dance, the Petersburg banishment) is exact."
+  ],
+  "The Arsenic": [
+   "flag gap: a suicide-attempt beat carrying zero warnings. The allowed vocabulary has no plain self-harm tag (only self-harm-joke), but leaving it bare is wrong — \"death\" is the closest available fit. Plot is verbatim-accurate (poisoned herself the night after being told Anatole was married, frightened, woke Sonya, antidotes in time, too weak to move, countess sent for)."
+  ],
+  "Bind Him": [
+   "standalone:true contradicts the beat's own last line, \"chat, hold that thought,\" which is an explicit forward reference to the Nikolai/Marya thread. Either drop the line or set standalone:false."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Bring The Bear",
+   "action": "fix",
+   "why": "\"four grown men\" is a made-up number. The text only says everyone who touched him was sent flying, so the count is gone.",
+   "beat": {
+    "title": "Bring The Bear",
+    "modern": "so obviously I announce I'm doing it too. no bet, no reason. they try to restrain me and everyone who grabs me goes flying. Anatole talks me down by promising a different party. fine. but the bear's coming. yes there's a bear. I pick up the bear and dance around the room with it. chat this is why I got exiled from Petersburg.",
+    "quote": "Come on!... And we’ll take Bruin with us.",
+    "anchor": "Gentlemen, who wishes to bet with me? I’ll do the same thing!",
+    "endAnchor": "lifted it from the ground, and began dancing round the room with it.",
+    "spice": 1,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "The Arsenic",
+   "action": "fix",
+   "why": "The plot matches the text, but a suicide attempt shouldn't go out with no warning. There's no plain self-harm tag, so I added \"death\", the closest one.",
+   "beat": {
+    "title": "The Arsenic",
+    "modern": "she found out he was already married. already MARRIED. and that night she took poison, then got frightened and woke Sónya and told her what she'd done. they got the antidotes in on time. she's alive. too weak to move. I'm standing in that house understanding that every man in it, me included, failed this girl.",
+    "anchor": "The whole house was in a state of alarm and commotion.",
+    "endAnchor": "and so the countess had been sent for.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Bind Him",
+   "action": "fix",
+   "why": "\"chat, hold that thought\" points ahead to the Nikolai and Marya storyline, so it doesn't work cold. Set standalone to false.",
+   "beat": {
+    "title": "Bind Him",
+    "modern": "the Boguchárovo peasants won't let Marya leave and the French are hours out. Nikolai rides in alone, knocks a man's cap off, screams bind him, and the entire mutiny folds in about ninety seconds. they end up tying each OTHER up and handing over their own belts. he walks her out. chat, hold that thought.",
+    "anchor": "Who is your Elder here? Hey?” shouted Rostóv, coming up to the crowd",
+    "endAnchor": "and the crowd began at once to disperse through the village.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

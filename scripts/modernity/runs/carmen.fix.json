@@ -1,0 +1,71 @@
+{
+ "slug": "carmen",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Wrong Bandit, Buddy": [
+   "\"he thinks I am him\" is inference, not stated (the narrator only thinks it: \"Supposing I should be riding along with Jose-Maria!\"), but Don Jose's grave reply supports the read"
+  ],
+  "Your Guide Sold Me Out": [
+   "\"while I slept two feet away\" overstates: Antonio muffled the horse's hooves and led it well away from the venta before mounting"
+  ],
+  "Wrong Door, My Guy": [
+   "\"months later\" is wrong (Chapter II follows the venta within days: \"we parted good friends at Cordova\" then \"I spent several days at Cordova\"); the months gap comes AFTER this scene. Also \"gold watch\" invented, the text says only \"splendid repeater\" / \"fine watch\""
+  ],
+  "Orange-Seller": [
+   "two translation gags merged out of order: the \"he's thirsty\" line translates his threat to scar her face; the mountain/maquila (\"stick each\") exchange comes AFTER and falls outside the endAnchor, so the beat's punchline pairing is wrong and its setup is not in the span"
+  ],
+  "Congrats, You're A Widow": [
+   "minor: \"take the Englishman apart\" is loose, the text says only that he handled him and that the Englishman would have killed him if Carmen hadn't jogged his elbow"
+  ]
+ },
+ "beats": [
+  {
+   "title": "Wrong Bandit, Buddy",
+   "action": "keep",
+   "why": "Note is wrong: narrator explicitly concludes 'Yes, this must be he' about Jose-Maria; read is supported."
+  },
+  {
+   "title": "Your Guide Sold Me Out",
+   "action": "keep",
+   "why": "'Two feet away' is harmless color; the betrayal while Jose slept is accurate."
+  },
+  {
+   "title": "Wrong Door, My Guy",
+   "action": "fix",
+   "why": "Scene is days after the venta, not months; watch is a repeater, never confirmed gold.",
+   "beat": {
+    "title": "Wrong Door, My Guy",
+    "modern": "a few days later I kick her door in ready to end whoever is in that room and it's HIM. ham guy. cigar guy. the one man in Spain I owe. meanwhile she's behind me doing the little throat-cut motion at me, over and over, do him, do him. I walked him to the bridge instead. she lifted his watch anyway.",
+    "quote": "The same as ever. There shall be an end to it!",
+    "anchor": "Unluckily we were soon disturbed. The door was suddenly burst open,",
+    "endAnchor": "when I undressed, I discovered my watch was missing.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Orange-Seller",
+   "action": "fix",
+   "why": "'Thirsty' translates the face-scarring threat, not the maquila line; span extended to the drink order.",
+   "beat": {
+    "title": "Orange-Seller",
+    "modern": "I go into Gibraltar undercover as a fruit guy and there she is on a balcony in silk beside an English officer with gold epaulettes. calls me up, tells me in Basque to act like I don't speak Spanish, then live-translates my threats to him as small talk. I told her I'd scar her face right there in front of her milord. she told him I said I was thirsty. he laughed and ordered me a drink.",
+    "quote": "He says he’s thirsty, and would like a drink",
+    "anchor": "I looked up, and on a balcony I saw Carmen looking out, beside a",
+    "endAnchor": "and ordered the servant to bring me something to drink.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Congrats, You're A Widow",
+   "action": "keep",
+   "why": "Fair compression: he handled the Englishman and won Carmen back that day."
+  }
+ ]
+}

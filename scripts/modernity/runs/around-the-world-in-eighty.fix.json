@@ -1,0 +1,73 @@
+{
+ "slug": "around-the-world-in-eighty",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "We Leave In Ten Minutes": [
+   "'four hours early' is really 4h35m (7:25pm vs midnight). The twenty-thousand-pounds-in-the-bag punchline happens after the endAnchor, so it is outside the span."
+  ],
+  "Is This Rabbit, Sir": [
+   "'good times. for the cats. possibly for travellers too.' is muddled; the closing 'then I finished the plate' is what actually lands."
+  ],
+  "Full Speed At The Broken Bridge": [
+   "'they called him a coward for it' compresses two adjacent moments. Proctor's 'Are you afraid?' comes before the suggestion (and before the anchor), and the text says no one even heard the walk-across idea. Same scene, same substance, but slightly overstated."
+  ],
+  "Burn Her For Fuel": [
+   "Anchor starts mid-sentence on a lowercase 'sir,' which reads rough at the top of the span. The dismantling and burning the beat ends on happens after the endAnchor."
+  ]
+ },
+ "beats": [
+  {
+   "title": "We Leave In Ten Minutes",
+   "action": "fix",
+   "why": "The beat ends on the £20,000 handoff, but the span stopped before it. I moved endAnchor to where Passepartout nearly drops the bag and changed 'four hours early' to 'four and a half', since 7:25 to midnight is 4h35m.",
+   "beat": {
+    "title": "We Leave In Ten Minutes",
+    "modern": "walked home four and a half hours early and told him we leave in ten minutes to go round the world. no trunks. one carpet bag, two shirts, three pairs of stockings each, we buy the rest on the way. his face did something I have never seen a face do. also there are twenty thousand pounds in the bag. he is carrying it.",
+    "quote": "We’ll have no trunks; only a carpet-bag, with two shirts and three pairs of stockings for me, and the same for you.",
+    "anchor": "I don’t blame you. We start for Dover and Calais in ten minutes.",
+    "endAnchor": "as if the twenty thousand pounds were in gold, and weighed him down.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Is This Rabbit, Sir",
+   "action": "keep",
+   "why": "The note is about style, not facts. 'good times. for the cats. possibly for travellers too.' closely follows Fogg's 'That was a good time' and the exchange right after it. Nothing is wrong."
+  },
+  {
+   "title": "Full Speed At The Broken Bridge",
+   "action": "fix",
+   "why": "Nobody heard the walk-across idea, and Proctor's 'Are you afraid?' came earlier, after the 'prudent' remark. I put them back in the right order and moved the anchor back so the span includes Proctor's question.",
+   "beat": {
+    "title": "Full Speed At The Broken Bridge",
+    "modern": "the bridge at Medicine Bow is falling apart, so the engineer's plan is to reverse a mile and hit it at a hundred miles an hour. my valet started saying something about prudent. Colonel Proctor asked if he was afraid. so he boarded, muttering that we should walk across first and let the empty train follow. nobody heard. we crossed so fast nobody saw the bridge. it fell into the rapids behind us.",
+    "anchor": "“Doubtless,” urged Passepartout, “we can pass, but perhaps it would be",
+    "endAnchor": "the bridge, completely ruined, fell with a crash into the rapids of Medicine Bow.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Burn Her For Fuel",
+   "action": "fix",
+   "why": "The span ended before the dismantling and burning, and the anchor began mid-sentence. The anchor now starts where Speedy is summoned, and endAnchor is where the Henrietta is a flat hulk. The text was kept as it was.",
+   "beat": {
+    "title": "Burn Her For Fuel",
+    "modern": "coal is gone. so I had the captain brought up on deck and offered to buy his ship. he called me a pirate. I explained that I would then have to burn her, at least the top half. he said she is worth fifty thousand dollars. I handed him sixty. we tore out the cabins, bunks, masts, railings and deck and fed the whole thing into the furnaces.",
+    "quote": "Captain Fogg, you’ve got something of the Yankee about you.",
+    "anchor": "Towards noon Phileas Fogg, having ascertained their position, called Passepartout, and ordered him",
+    "endAnchor": "disappeared on the 20th, and the “Henrietta” was now only a flat hulk.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

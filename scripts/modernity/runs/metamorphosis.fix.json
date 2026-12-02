@@ -1,0 +1,107 @@
+{
+ "slug": "metamorphosis",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Woke Up As A Bug": [
+   "spice is 1 but the beat has no damn/hell tier language, should be 0. \"about forty legs\" is invented specificity (text says only \"his many legs\"), acceptable as a joke but it is not in the text."
+  ],
+  "Astonished, Quite Astonished": [
+   "spice is 1 with no profanity in the beat, should be 0."
+  ],
+  "Driven Back With A Stick": [
+   "spice 1 with no profanity, should be 0 (the violence warning is correctly set). Span is 654 words, long, but it is a single unbroken chase so it does not read as two merged scenes."
+  ],
+  "The Apple": [
+   "spice 1 with no profanity, should be 0 (violence warning correctly set)."
+  ],
+  "The Tenants See Me": [
+   "\"no words, one finger\" overstates: the middle gentleman shouts \"Mr. Samsa!\" while pointing. The source phrase is \"without wasting any more words\", so it is close but not silent."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Woke Up As A Bug",
+   "action": "fix",
+   "why": "No damn/hell language, so spice goes to 0. 'About forty legs' is harmless joke color, so it stays.",
+   "beat": {
+    "title": "Woke Up As A Bug",
+    "modern": "chat. I woke up and I'm a bug. not a mood, not a metaphor. armour plate back, brown belly with ridges across it, about forty legs waving around doing their own thing. and my brain's first move is to check the room. same walls. same fabric samples on the table. it's not a dream. cool. cool cool cool.",
+    "quote": "What’s happened to me?",
+    "anchor": "One morning, when Gregor Samsa woke from troubled dreams, he found",
+    "endAnchor": "although a little too small, lay peacefully between its four familiar walls.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Astonished, Quite Astonished",
+   "action": "fix",
+   "why": "No profanity, so spice goes to 0. The facts match the text.",
+   "beat": {
+    "title": "Astonished, Quite Astonished",
+    "modern": "and now he's doing the manager voice through my bedroom door. my numbers are down. my position isn't secure. there's a little hint about money I was trusted with, said loud enough for my PARENTS to hear. bro I have an exoskeleton. I'm getting a performance review through a locked door from a man who has never once considered that a person could simply become a bug.",
+    "quote": "I am astonished, quite astonished.",
+    "anchor": "The chief clerk now raised his voice, “Mr. Samsa”, he called to him",
+    "endAnchor": "no business at all, Mr. Samsa, we cannot allow there to be.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Driven Back With A Stick",
+   "action": "fix",
+   "why": "No profanity, so spice goes to 0. The facts and the span are fine.",
+   "beat": {
+    "title": "Driven Back With A Stick",
+    "modern": "dad grabs the clerk's walking stick and a newspaper and starts herding me. hissing at me. actual hissing, like I'm a stray in the yard. I can't do reverse, and I'm too wide for the doorway, so one side of me scrapes open and leaves brown streaks on the white paint. then he SHOVES. I go flying in, bleeding. door slams. quiet. day one of the new me.",
+    "anchor": "Gregor’s father seized the chief clerk’s stick in his right hand",
+    "endAnchor": "The door was slammed shut with the stick, then, finally, all was quiet.",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Apple",
+   "action": "fix",
+   "why": "No profanity, so spice goes to 0. The facts match the text.",
+   "beat": {
+    "title": "The Apple",
+    "modern": "my dad has a JOB now. blue uniform, gold buttons, standing up straight. this is not the man who couldn't get out of his armchair to greet me. he chases me round the room, then starts throwing apples. actual apples out of the fruit bowl, no aim, and one lands IN my back and stays there. can't move. last thing I see is mom running at him with her skirts sliding off her, begging him not to kill me.",
+    "quote": "It was an apple; then another one immediately flew at him",
+    "anchor": "He was standing up straight enough now; dressed in a smart blue uniform",
+    "endAnchor": "her hands behind his father’s head begging him to spare Gregor’s life.",
+    "spice": 1,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Tenants See Me",
+   "action": "fix",
+   "why": "He shouts \"Mr. Samsa!\" while he points, so he isn't silent.",
+   "beat": {
+    "title": "The Tenants See Me",
+    "modern": "middle tenant yells MR. SAMSA and points. one finger, at me. and my dad's first instinct is to protect THEM, arms spread, walking three grown men backwards while blocking their view of his own son. the guy stamps his foot, gives notice on the spot, mentions damages given the conditions in this flat. the other two: and we also give immediate notice. door slam. we lost the rent because I wanted to hear my sister play.",
+    "quote": "And we also give immediate notice.",
+    "anchor": "shouted the middle gentleman to Gregor’s father, pointing, without wasting any more words",
+    "endAnchor": "With that, he took hold of the door handle and slammed the door.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

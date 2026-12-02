@@ -1,0 +1,76 @@
+{
+ "slug": "a-study-in-scarlet",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Flatmate Disclosure Round": [
+   "minor: 'we shook on it' is invented staging; the text just has them agree. Everything else (chemicals, strong tobacco, days without speaking, bull pup, ungodly hours, extremely lazy) is accurate."
+  ],
+  "The Brixton Letter": [
+   "span problem: endAnchor stops at 'if they are both put upon the scent', but both of the beat's closers land after it — 'Gregson, Lestrade, and Co. will pocket all the credit' and 'Get your hat' are ~20 lines further on. Extend endAnchor to '\"Get your hat,\" he said.' Also 'he's on the sofa' is invented staging."
+  ],
+  "The Face And The Ring": [
+   "minor: 'I've watched men die at Maiwand and none of them looked like this' stretches the text's 'I have seen death in many forms, but never has it appeared to me in a more fearsome aspect' — defensible, not wrong."
+  ],
+  "Two Continents": [
+   "weakest beat for voice: mostly itinerary (Cleveland arrest, St Petersburg, Paris, Copenhagen, London). All factually exact, and 'his black hair goes grey doing it' is what saves it from being pure summary. Borderline flat."
+  ],
+  "Choose And Eat": [
+   "flag: spice 1 with no profanity anywhere in the beat; should be 0. Warnings (death, violence) are right."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Flatmate Disclosure Round",
+   "action": "keep",
+   "why": "Every flaw matches the text. The handshake is harmless color."
+  },
+  {
+   "title": "The Brixton Letter",
+   "action": "fix",
+   "why": "The span stopped before 'pocket all the credit' and 'Get your hat'. Also cut the invented sofa.",
+   "beat": {
+    "title": "The Brixton Letter",
+    "modern": "letter comes in. empty house off the Brixton Road, dead American on the floorboards, blood in the room but not one wound on him, nothing stolen, no way to tell how he died. Scotland Yard is literally begging my flatmate for help and he's going, eh, they'll pocket the credit anyway. then he grabs his coat mid-sentence. get your hat.",
+    "quote": "There had been no robbery, nor is there any evidence as to how the man met his death.",
+    "anchor": "There has been a bad business during the night at 3, Lauriston",
+    "endAnchor": "later we were both in a hansom, driving furiously for the Brixton Road.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Face And The Ring",
+   "action": "keep",
+   "why": "Watson fought at Maiwand and says he has seen death in many forms. Fair reading."
+  },
+  {
+   "title": "Two Continents",
+   "action": "keep",
+   "why": "The facts are exact. The note is about voice, not a factual slip."
+  },
+  {
+   "title": "Choose And Eat",
+   "action": "fix",
+   "why": "No profanity, so spice should be 0.",
+   "beat": {
+    "title": "Choose And Eat",
+    "modern": "he drives a blind drunk Drebber to the empty house, lights a candle, holds it up to his own face and asks: who am I. watches it land. watches the man understand. then puts the box on the table. two pills. one kills, one is nothing. choose and eat, I'll take whichever you leave, let's see if there's justice on this earth or whether we're just ruled by chance. Drebber chose. Drebber lost.",
+    "quote": "Choose and eat. There is death in one and life in the other. I shall take what you leave.",
+    "anchor": "He gazed at me with bleared, drunken eyes for a moment",
+    "endAnchor": "and placed my hand upon his heart. There was no movement. He was dead!",
+    "spice": 0,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}

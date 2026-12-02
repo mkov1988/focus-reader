@@ -1,0 +1,104 @@
+{
+ "slug": "beowulf",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Something In The Swamp": [
+   "Verified. Cain's line and the giants who grappled with God are both in span. 'banned by the devs at patch zero, never actually deleted' is a real lore drop, not invention."
+  ],
+  "Unferth Opens His Mouth": [
+   "Verified, and Unferth does sit at the king's feet. Best joke in the set ('pulling up my VOD from when I was fifteen'). Note: spice:1 but there is no damn/hell-tier language — should be 0."
+  ],
+  "Brother Killer": [
+   "Verified. Kin-slaying accusation and the 'if thy mood were as ferocious as thou describest' turn are both in span. Note: spice:1 but no profanity — should be 0."
+  ],
+  "The Giant's Sword": [
+   "Verified: giant-work sword too large for any other man, neck struck through the bone-joints, blade brilliant 'Just as from heaven gemlike shineth The torch of the firmament.' Note: spice:1 with no profanity — should be 0."
+  ],
+  "They Ran": [
+   "Verified: 'they sped to the forest, Seeking for safety' and one man's kin-love unwavering. The eleven companions and the fleeing ten are both confirmed elsewhere in the text. 'one didn't' is the cleanest landing in the back half. Note: spice:1 with no profanity — should be 0. Flag note: standalone:true is weak, the eleven need setup."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Something In The Swamp",
+   "action": "fix",
+   "why": "Heorot is newly built; the text never says Grendel listened 'for years'",
+   "beat": {
+    "title": "Something In The Swamp",
+    "modern": "and there's a thing out in the marsh that can HEAR all of it. every night. laughter, harp, singing, drifting over the water to whatever is lying in the dark taking it personally. Cain's bloodline. banned by the devs at patch zero, never actually deleted. chat it has been listening since the day this hall opened.",
+    "anchor": "Bore it bitterly, he who bided in darkness",
+    "endAnchor": "and the giants that longtime Grappled with God; He gave them requital.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Unferth Opens His Mouth",
+   "action": "fix",
+   "why": "facts check out; spice should be 0, no damn/hell language",
+   "beat": {
+    "title": "Unferth Opens His Mouth",
+    "modern": "some guy sitting at the king's feet decides tonight's the night he tries me. opens with: aren't you the one who lost a swimming race as a kid? brother. you have had twelve years to walk out to that swamp yourself and your big move is pulling up my VOD from when I was fifteen.",
+    "anchor": "Art thou that Beowulf with Breca did struggle, On the wide sea-currents",
+    "endAnchor": "For the space of a night near-by to wait for!",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Brother Killer",
+   "action": "fix",
+   "why": "facts check out; the modern text has no profanity, so spice is 0",
+   "beat": {
+    "title": "Brother Killer",
+    "modern": "one more thing, since we're going through history. you killed your own brothers. your own blood. that's the guy giving me notes tonight. and here's the actual number: if your heart matched your mouth, that thing would never have gotten twelve free years in your king's hall.",
+    "anchor": "Though with cold-blooded cruelty thou killedst thy brothers, Thy nearest of kin",
+    "endAnchor": "Thy mood as ferocious as thou dost describe them.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Giant's Sword",
+   "action": "fix",
+   "why": "the sword is 'mid the war-gems', not on a wall; spice should be 0",
+   "beat": {
+    "title": "The Giant's Sword",
+    "modern": "and then I see it in the pile of war-gear. a sword from the giant age, too big for any man alive to carry into a fight. except. I get up, I grab it, and I put it through her neck, straight through the bone. she goes down and stays down, and the blade is lit up in my hand like the sun. chat I am SHAKING.",
+    "anchor": "Then he saw mid the war-gems a weapon of victory",
+    "endAnchor": "Just as from heaven gemlike shineth The torch of the firmament.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "death"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "They Ran",
+   "action": "fix",
+   "why": "Naegling has only failed to bite at this point and breaks later; spice should be 0. The beat names the eleven itself, so standalone stays true",
+   "beat": {
+    "title": "They Ran",
+    "modern": "chat. my eleven picked men. the ones I fed, armed, paid, and chose personally for this. they went to the TREES. left me in the fire with a sword that won't bite and an iron shield. one didn't.",
+    "anchor": "His companions by no means Were banded about him, bairns of the princes",
+    "endAnchor": "Aught in him waver who well doth consider.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}

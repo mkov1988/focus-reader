@@ -1,0 +1,51 @@
+{
+ "slug": "oedipus-king-of-thebes",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "I Solved The Case": [
+   "standalone:true is wrong; this beat is pure payoff and means nothing without the investigation."
+  ],
+  "She Was Hanging There": [
+   "'dead twenty years' is invented and clashes with the set's own 'ten years' elsewhere; the text only says 'Her Laius, long dead'. Everything else (bridal room, crashed doors, the bent oak door-bar, 'like a dead bird') is exact."
+  ]
+ },
+ "beats": [
+  {
+   "title": "I Solved The Case",
+   "action": "fix",
+   "why": "Note is right: 'the baby', 'the crossroads' and 'the woman inside' only make sense if you know the story. Changed standalone to false and left the text alone.",
+   "beat": {
+    "title": "I Solved The Case",
+    "modern": "the baby was Laïus's. the queen handed it to him herself and told him to destroy it, because of a prophecy that the child would kill his father. he felt sorry for it and passed it to a stranger instead. so. the old man at the crossroads was my father. the woman inside is my mother. I solved the case, chat. I did what nobody in this city could do for ten years and the answer is me. sky, put the lights out. I'm done being looked at.",
+    "quote": "Oh, on these eyes Shed light no more, ye everlasting skies That know my sin!",
+    "anchor": "Know then, they said 'twas Laïus' child. But she Within, thy wife",
+    "endAnchor": "I have sinned with Woman. I have sinned with Death.",
+    "spice": 0,
+    "warnings": [
+     "death",
+     "sexual-content"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "She Was Hanging There",
+   "action": "fix",
+   "why": "'dead twenty years' is made up. The text only says 'Her Laïus, long dead'.",
+   "beat": {
+    "title": "She Was Hanging There",
+    "modern": "she ran for the old bedroom and the doors slammed. we could hear her in there talking to Laïus, long dead, about that bed. then I came through with a sword screaming for her. the oak bar bent under me and gave. and she was hanging there. swinging. like a bird already dead.",
+    "anchor": "'Tis quickly said. Jocasta, our anointed queen, is dead.",
+    "endAnchor": "There we saw her first Hanged, swinging from a noose, like a dead bird.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

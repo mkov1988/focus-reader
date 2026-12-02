@@ -1,0 +1,112 @@
+{
+ "slug": "the-confessions-of-st-augustine",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Praying Not To Get Beaten": [
+   "two problems, both small. 'age seven' is invented, the text only says 'as a boy'. And the punchline material (elder folks' idleness called 'business', the boy beaten for playing ball) sits AFTER the endAnchor, so the span does not contain the joke the beat lands on. Extend endAnchor past 'was more embittered and jealous than I when beaten at ball by a play-fellow?'"
+  ],
+  "Let's Go, Let's Do It": [
+   "spice 1 with no profanity present; should be 0."
+  ],
+  "Chastity, But Not Yet": [
+   "'at nineteen' and 'twelve more years' are both drawn from the sentence immediately before the anchor ('some twelve... since my nineteenth'), which attaches the twelve years to the Cicero reading, not the prayer. Accurate to the book, slightly conflated, and the supporting line is outside the span. Also arguably wants a sexual-content warning."
+  ],
+  "The Old Habits Whisper": [
+   "spice 1 with no profanity present; should be 0."
+  ],
+  "He Swore He Wouldn't Look": [
+   "'within a week' is invented; the text gives no timeframe, only that he returned and drew in others. The drawing-in-others clause also falls after the endAnchor."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Praying Not To Get Beaten",
+   "action": "fix",
+   "why": "'age seven' is invented (the text only says 'as a boy'), and the idleness/ball punchline came after the old endAnchor. The endAnchor now runs to the play-fellow line.",
+   "beat": {
+    "group": "Receipts On Myself",
+    "title": "Praying Not To Get Beaten",
+    "modern": "first prayer of my life, still just a kid: please do not let them hit me at school today. not answered. got beaten anyway. and the adults LAUGHED about it. grown men call their own idleness business, then flog a boy for playing ball. same disease, bigger budget.",
+    "anchor": "For so I began, as a boy, to pray to Thee",
+    "endAnchor": "was more embittered and jealous than I when beaten at ball by a play-fellow?",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Let's Go, Let's Do It",
+   "action": "fix",
+   "why": "No swearing in the text, so spice should be 0.",
+   "beat": {
+    "group": "Receipts On Myself",
+    "title": "Let's Go, Let's Do It",
+    "modern": "deadliest sentence in any group chat: let us go, let us do it. nobody actually wants the thing. everybody is waiting for one guy to flinch so they can all go home. and we would rather commit the crime than be that guy. we are ashamed of not being shameless.",
+    "quote": "when it is said, \"Let's go, let's do it,\" we are ashamed not to be shameless.",
+    "anchor": "O friendship too unfriendly! thou incomprehensible inveigler of the soul",
+    "endAnchor": "\"Let's go, let's do it,\" we are ashamed not to be shameless.",
+    "spice": 1,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Chastity, But Not Yet",
+   "action": "fix",
+   "why": "The prayer was 'in the very commencement of my early youth', not at nineteen. Nineteen and the twelve years belong to the Hortensius reading. Removed both numbers and added a sexual-content warning, since the beat is about lust.",
+   "beat": {
+    "group": "The Divided Will",
+    "title": "Chastity, But Not Yet",
+    "modern": "prayed for purity back when I was barely out of boyhood, with an asterisk the size of a house. make me good. LATER. I was genuinely scared he would answer on schedule. I did not want the disease cured, I wanted it fed. most honest fucking prayer I ever prayed and it kept working for years.",
+    "quote": "Give me chastity and continency, only not yet.",
+    "anchor": "But I wretched, most wretched, in the very commencement of my early youth",
+    "endAnchor": "which I wished to have satisfied, rather than extinguished.",
+    "spice": 2,
+    "warnings": [
+     "sexual-content"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "The Old Habits Whisper",
+   "action": "fix",
+   "why": "No swearing in the text, so spice should be 0.",
+   "beat": {
+    "group": "The Divided Will",
+    "title": "The Old Habits Whisper",
+    "modern": "my old habits did not scream when I tried to leave. worse. they tugged my sleeve from behind and muttered, so that is it forever? never again, not once, not ever? half audible. and then one of them asked the question that nearly ended me: you really think you can live without us?",
+    "anchor": "The very toys of toys, and vanities of vanities, my ancient mistresses",
+    "endAnchor": "a violent habit saying to me, \"Thinkest thou, thou canst live without them?\"",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "He Swore He Wouldn't Look",
+   "action": "fix",
+   "why": "'within a week' is invented, so I removed it. The endAnchor now runs to 'draw in others', and the anchor starts earlier so the span includes his 'you can't make me watch' line.",
+   "beat": {
+    "group": "The Attention Economy",
+    "title": "He Swore He Wouldn't Look",
+    "modern": "my friend got dragged to the arena and said, you can move my body, you cannot make me watch. eyes shut. mind locked. then the crowd roared at a kill and he opened them for ONE second. that was it. he drank it down. shouting, hooked, and soon he was the one dragging others in.",
+    "anchor": "they with a familiar violence haled him, vehemently refusing and resisting",
+    "endAnchor": "but also before them, yea and to draw in others.",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

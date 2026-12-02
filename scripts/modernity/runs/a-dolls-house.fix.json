@@ -1,0 +1,47 @@
+{
+ "slug": "a-dolls-house",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Christmas Haul": [
+   "Anchors, endAnchor, quote all verbatim; span 158w and continuous. Plot correct (sixpence/shilling, macaroons hidden, bank job). Minor overstatement: 'eight years and this man has never once just said Nora' is false to the text, Helmer says 'Nora!' constantly, including in Act III. The pet-name point stands, but soften the absolute claim."
+  ],
+  "Like Being A Man": [
+   "Quote and anchors verbatim. Two smaller problems: the cheap-dress setup that opens the beat lives BEFORE the anchor ('I have always bought the simplest and cheapest'), so the toggle won't show it; and 'wrote until two in the morning' is invented, the text says 'until quite late at night'. Move the anchor back to the dress line and drop the clock."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Christmas Haul",
+   "action": "fix",
+   "why": "Helmer says 'Nora' often; absolute claim false",
+   "beat": {
+    "title": "The Christmas Haul",
+    "modern": "Christmas Eve stream. Porter wanted sixpence, I gave him a shilling and said keep it, because this year we are RICH, chat. Torvald got the bank job. Then I stood in my own hallway eating macaroons like a criminal and shoved the bag in my pocket before he could hear the paper. He's calling through the door. lark. squirrel. eight years married and this man still runs through the whole pet shop before he gets to Nora.",
+    "quote": "Is that my little lark twittering out there?",
+    "anchor": "Hide the Christmas Tree carefully, Helen. Be sure the children do not see it",
+    "endAnchor": "Puts the bag of macaroons into her pocket and wipes her mouth",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Like Being A Man",
+   "action": "fix",
+   "why": "anchor missed dress setup; '2am' invented",
+   "beat": {
+    "title": "Like Being A Man",
+    "modern": "how do you pay down a secret debt using money your husband hands you for dresses? you buy the cheap dress. every time. every year. and last winter I got copying work and locked the door and wrote every evening until late at night, exhausted, and chat, I loved it. sitting there earning. it was like being a man. that is the saddest sentence I have ever said out loud and I didn't hear it until just now.",
+    "quote": "It was like being a man.",
+    "anchor": "Whenever Torvald has given me money for new dresses and such things",
+    "endAnchor": "there working and earning money. It was like being a man.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "the-importance-of-being-earnest",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Death By Severe Chill": [
+   "'I'd be admitting a family defect to my future mother in law' is an added gloss; Wilde's Algernon only says apoplexy is 'hereditary... a sort of thing that runs in families.' Consistent inference, not a contradiction. Apoplexy exchange is inside the span."
+  ],
+  "He Is In The Dining-Room": [
+   "Flag only: spice 2 (full send) on a beat with zero profanity — should be 0 or 1. 'my ward is holding his hand' is accurate but ~10 words past the endAnchor ('[Enter Algernon and Cecily hand in hand.]')."
+  ]
+ },
+ "beats": [
+  {
+   "title": "Death By Severe Chill",
+   "action": "keep",
+   "why": "Family-defect line is fair inference from 'runs in families'; span and quote check out"
+  },
+  {
+   "title": "He Is In The Dining-Room",
+   "action": "fix",
+   "why": "No profanity so spice dropped to 0; endAnchor extended to the hand-in-hand entrance; 'this morning' dropped since the death was announced just now",
+   "beat": {
+    "title": "He Is In The Dining-Room",
+    "modern": "I'm standing in my own garden in FULL MOURNING and Cecily comes running out with a surprise for me. my brother is here. he arrived half an hour ago. he's in the dining room. chat the man I killed off in Paris is in my house and my ward is holding his hand.",
+    "quote": "Your brother Ernest. He arrived about half an hour ago.",
+    "anchor": "Who do you think is in the dining-room? Your brother!",
+    "endAnchor": "Enter Algernon and Cecily hand in hand. They come slowly up to Jack.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "treasure-island",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Crutch": [
+   "Scene and quote verify exactly (\"Kill me too, if you can. But I defies you\", the thrown crutch, the two knife blows, Silver panting). spice is set to 1 but the beat text contains no profanity at all, not even damn/hell tier - should be 0."
+  ],
+  "Cap'n Hawkins": [
+   "\"the two watchmen killed each other over the rum\" overstates by a hair - O'Brien is dead, Hands is wounded and survives - but the very next clause (\"one is still breathing\") corrects it, so it reads as intended. Everything else verifies including the flag overboard and \"God save the king!\""
+  ],
+  "Dead Men Don't Bite": [
+   "Scene verifies exactly. spice is 2 (full send) but the beat contains no profanity; should be 0."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Crutch",
+   "action": "fix",
+   "why": "No profanity in the beat, so spice should be 0. Scene, quote and anchors all check out.",
+   "beat": {
+    "title": "The Crutch",
+    "modern": "I stowed away in the pirates' boat and now I'm face down in a bush watching. an honest sailor tells Silver straight out: you killed Alan, kill me too, I defy you. turns his back and walks away. Silver grabs a branch, whips the crutch out from under his own arm and throws it like a spear. broke the man's back. then he was on top of him with a knife, twice, and I could hear him panting from where I lay.",
+    "quote": "If I die like a dog, I’ll die in my dooty.",
+    "anchor": "Then rest his soul for a true seaman! And as for you",
+    "endAnchor": "I could hear him pant aloud as he struck the blows.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Cap'n Hawkins",
+   "action": "keep",
+   "why": "Harmless compression: the next clause says one man is still alive. The brandy, the takeover line, the flag going overboard and 'God save the king' all match the text."
+  },
+  {
+   "title": "Dead Men Don't Bite",
+   "action": "fix",
+   "why": "No profanity in the beat, so spice should be 0. Scene, quote and anchors all check out.",
+   "beat": {
+    "title": "Dead Men Don't Bite",
+    "modern": "he came at me with the dirk so I went up the rigging and reloaded both pistols where he could watch me do it. one more step and I blow your brains out. dead men don't bite, I said, extremely pleased with myself. he says fine, you win, we'll sign articles, and while I'm grinning his hand goes back over his shoulder and I am nailed to the mast through the shoulder. both pistols went off on their own. he went into the water and stayed there.",
+    "quote": "Dead men don’t bite, you know",
+    "anchor": "and I’ll blow your brains out! Dead men don’t bite, you know",
+    "endAnchor": "loosed his grasp upon the shrouds and plunged head first into the water.",
+    "spice": 0,
+    "warnings": [
+     "violence",
+     "death"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "walden",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Quiet Desperation": [
+   "spice 1 is over-flagged; nothing here is even damn/hell tier, should be 0"
+  ],
+  "Twenty-Eight Dollars Twelve Cents": [
+   "every ledger figure verified exact (8.03½, 4.00, 1.25, 2.43, 4.00, 2.40 \"That was high\", 0.31 \"More than I needed\", 3.90, 0.01, 1.40, total 28.12½). But the quote is the closing brag about surpassing houses on the main street, which is not the line the beat translates; pick a line from the ledger passage or drop the quote"
+  ]
+ },
+ "beats": [
+  {
+   "title": "Quiet Desperation",
+   "action": "fix",
+   "why": "No damn/hell-tier language at all, so spice should be 0",
+   "beat": {
+    "title": "Quiet Desperation",
+    "group": "Quiet Desperation",
+    "modern": "chat I have to say the quiet part. most of you are not fine. you are not even sad. you are RESIGNED, and resignation is just despair that stopped filing complaints. and no, the hobbies don't count. there's no play in them because they come AFTER work. that's not fun, that's recovery.",
+    "quote": "The mass of men lead lives of quiet desperation.",
+    "anchor": "The mass of men lead lives of quiet desperation. What is called",
+    "endAnchor": "But it is a characteristic of wisdom not to do desperate things.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Twenty-Eight Dollars Twelve Cents",
+   "action": "fix",
+   "why": "Quote swapped for the ledger intro line the beat actually retells",
+   "beat": {
+    "title": "Twenty-Eight Dollars Twelve Cents",
+    "group": "The Receipts",
+    "modern": "full build cost, because nobody ever posts it. boards 8.03. refuse shingles 4.00. laths 1.25. two secondhand windows 2.43. a thousand old bricks 4.00. two casks of lime 2.40, that was high. hair 0.31, more than I needed. nails 3.90. chalk one cent. transport 1.40, I carried most of it on my back. total twenty-eight dollars and twelve and a half cents.",
+    "quote": "I give the details because very few are able to tell exactly what their houses cost",
+    "anchor": "The exact cost of my house, paying the usual price for such materials",
+    "endAnchor": "as much and will cost me no more than my present one.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

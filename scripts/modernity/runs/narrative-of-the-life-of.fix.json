@@ -1,0 +1,131 @@
+{
+ "slug": "narrative-of-the-life-of",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "What It Did To Her": [
+   "\"Within a year she is harder about it than her husband is\" invents a timeframe. The text says only \"She finally became even more violent in her opposition than her husband himself.\" Drop the year or say \"before long.\""
+  ],
+  "A Pit With No Ladder": [
+   "\"read it until I have it by heart\" overstates the source, which says \"I read them over and over again with unabated interest.\" Span is 402 words, slightly over guideline."
+  ],
+  "He Broke Me": [
+   "standalone:true is wrong. The beat opens on an unnamed \"He\" and \"Six months\" with no antecedent; it only works after the Covey setup. Should be false."
+  ],
+  "The Turning Point": [
+   "standalone:true is wrong. It opens \"That fight\" and depends entirely on the previous beat. Should be false. (The \"four more years\" figure is correct: \"though I remained a slave four years afterwards.\")"
+  ],
+  "Henry Won't Be Tied": [
+   "standalone:true is wrong. Opens on \"The constables come. They tie me. They tie John\" with no setup. Should be false. spice 1 for \"be damned\" is correctly flagged."
+  ],
+  "Own Nothing": [
+   "span 776 words, the longest in the set; it runs the road to St. Michael's, the jail, the traders, and the separation. Coherent as one sequence but should be tightened. All facts verified including \"scarcely twenty minutes\" and \"fifteen miles behind horses.\""
+  ],
+  "Choosing A Name": [
+   "\"He has been reading Walter Scott\" is true but not in the text, which names the poem: \"Mr. Johnson had just been reading the 'Lady of the Lake.'\" Naming the poem would be both more accurate and a better detail."
+  ]
+ },
+ "beats": [
+  {
+   "title": "What It Did To Her",
+   "action": "fix",
+   "why": "\"Within a year\" isn't in the text, which says only \"finally\"; changed it to \"before long\"",
+   "beat": {
+    "title": "What It Did To Her",
+    "modern": "Hers was the first white face I ever saw with kindness in it. She fed hungry people and cried over other people's grief. Then she learns what owning a person requires of her, and it takes her apart. Before long she is harder about it than her husband is. Nothing makes her angrier than catching me with a newspaper. She rushes me and tears it out of my hands. Slavery did that to her, and I watched it happen.",
+    "anchor": "My mistress was, as I have said, a kind and tender-hearted woman; and",
+    "endAnchor": "that education and slavery were incompatible with each other.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "A Pit With No Ladder",
+   "action": "fix",
+   "why": "\"By heart\" overstated \"over and over\". The span also stopped before the envy-the-beasts moment, so I moved the anchor to Sheridan and the endAnchor to \"get rid of thinking\"",
+   "beat": {
+    "title": "A Pit With No Ladder",
+    "modern": "I get hold of a book of speeches and read it over and over. It hands me words for everything I already felt, and then it ruins me. Now I can see precisely what has been done to me and to everyone I love, and there is nothing whatever I can do about it. For a stretch I want to stop thinking so badly that I envy the animals. Reading showed me the pit. It did not hand me a ladder.",
+    "anchor": "In the same book, I met with one of Sheridan’s mighty speeches",
+    "endAnchor": "Any thing, no matter what, to get rid of thinking!",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "He Broke Me",
+   "action": "fix",
+   "why": "The unnamed \"He\" needs the Covey setup, so standalone is now false",
+   "beat": {
+    "title": "He Broke Me",
+    "modern": "Six months. Worked in every weather, no hour too hot or too cold or too dark. He wanted me tamed and he got it. The reading stopped. The thinking stopped. Whatever light was behind my eyes went out. I want to be exact about this, because people speak of the spirit as though it cannot be reached. It can. He reached mine.",
+    "quote": "Mr. Covey succeeded in breaking me. I was broken in body, soul, and spirit.",
+    "anchor": "If at any one time of my life more than another, I was",
+    "endAnchor": "and behold a man transformed into a brute!",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Turning Point",
+   "action": "fix",
+   "why": "\"That fight\" depends on the previous beat, so standalone is now false",
+   "beat": {
+    "title": "The Turning Point",
+    "modern": "That fight is where my life turns over. I stayed a slave in form for four more years. I was never again a slave in fact. Only a man who has taken hold of the arm that was beating him knows what that morning felt like, and nobody else does. From then on I made sure it was understood: whoever intends to whip me had better intend to kill me.",
+    "quote": "It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom.",
+    "anchor": "This battle with Mr. Covey was the turning-point in my career as a",
+    "endAnchor": "I had several fights, but was never whipped.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Henry Won't Be Tied",
+   "action": "fix",
+   "why": "Standalone is now false. The anchor also started after Douglass is tied, so I moved it back to take that in",
+   "beat": {
+    "title": "Henry Won't Be Tied",
+    "modern": "The constables come. They tie me. They tie John. Then they tell Henry to cross his hands and he says no. Two of them cock pistols in his face and swear they will blow his heart out of him. He tells them to shoot, that they can only kill him once, and that he will not be tied. Then he knocks both pistols out of their hands in one motion. It takes every man there to put him down.",
+    "quote": "you can’t kill me but once. Shoot, shoot,—and be damned!",
+    "anchor": "I stepped to the door, and inquired what they wanted.",
+    "endAnchor": "after beating him some time, they finally overpowered him, and got him tied.",
+    "spice": 1,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Own Nothing",
+   "action": "keep",
+   "why": "Facts verified. The 776-word span is under the 1600 cap and is one continuous sequence the beat retells end to end, so cutting it would drop retold moments"
+  },
+  {
+   "title": "Choosing A Name",
+   "action": "fix",
+   "why": "The text names the poem, not Walter Scott, so the beat now says \"Lady of the Lake\"",
+   "beat": {
+    "title": "Choosing A Name",
+    "modern": "By now I have been Bailey, then Stanley, then Johnson, shedding names the way you shed a coat when men are hunting you. New Bedford already has too many Johnsons. At the breakfast table I tell my host he can name me, on one condition: the Frederick stays. That part is not theirs to take. He has just been reading The Lady of the Lake, and he suggests Douglass. That is the name I have gone by ever since.",
+    "quote": "I must hold on to that, to preserve a sense of my identity.",
+    "anchor": "On the morning after our arrival at New Bedford, while at the breakfast-table",
+    "endAnchor": "I shall continue to use it as my own.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "anne-of-green-gables",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "The Wrong Kid At Bright River": [
+   "Accurate (shingles, sidled past, ladies' waiting room declined, train gone half an hour) and the quote is verbatim. Minor span gap: the wild cherry-tree backup plan is told at line 435, which falls AFTER this beat's endAnchor and BEFORE beat 2's anchor, so that detail sits in no span. Harmless."
+  ],
+  "The White Way Of Delight": [
+   "Distance is wrong: the beat says 'half a mile of apple trees' but the text says the Avenue is 'a stretch of road four or five hundred yards long' (roughly a quarter mile). Everything else checks out exactly (arched over, canopy of snowy bloom, purple twilight, sunset like a great rose window, struck dumb). Fix the number since the reader sees the original in the toggle."
+  ],
+  "We Built The Haunted Wood": [
+   "Lore drop matches the text item for item: white lady wringing hands before a death in the family, ghost of a murdered child laying cold fingers, headless man, skeletons between the boughs, invented in April."
+  ]
+ },
+ "beats": [
+  {
+   "title": "The Wrong Kid At Bright River",
+   "action": "fix",
+   "why": "Span ended before the cherry-tree backup plan; endAnchor moved to cover it",
+   "beat": {
+    "title": "The Wrong Kid At Bright River",
+    "modern": "they ordered a boy from the orphanage and the shipment was me. stationmaster wanted to park me in the ladies' waiting room, chat. declined. outside has more scope for imagination. so I sat on a pile of shingles for half an hour building a backup plan involving sleeping in a wild cherry tree. and the old man they sent SIDLES PAST ME. doesn't look. bro I am the only human on this platform.",
+    "quote": "There was more scope for imagination",
+    "anchor": "The long platform was almost deserted; the only living creature in sight",
+    "endAnchor": "at the bend, and climb up into it to stay all night.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The White Way Of Delight",
+   "action": "fix",
+   "why": "Avenue is four or five hundred yards, not half a mile; anchor moved back to include the Avenue description",
+   "beat": {
+    "title": "The White Way Of Delight",
+    "modern": "we rounded a curve and there were five hundred yards of apple trees arched clean over the road, all white bloom, purple air underneath, sunset at the end like a rose window. chat I went SILENT. me. it is the first thing I have ever seen that my imagination could not improve. they call it \"the Avenue.\" absolutely not. renaming it live: the White Way of Delight.",
+    "quote": "It’s the first thing I ever saw that couldn’t be improved upon by imagination.",
+    "anchor": "They had simply rounded a curve in the road and found themselves",
+    "endAnchor": "but I shall always call it the White Way of Delight.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "We Built The Haunted Wood",
+   "action": "keep",
+   "why": "Note confirms accuracy; quote and anchors verified"
+  }
+ ]
+}

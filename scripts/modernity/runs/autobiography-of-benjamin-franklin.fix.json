@@ -1,0 +1,71 @@
+{
+ "slug": "autobiography-of-benjamin-franklin",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Day One Of The Grind": [
+   "\"I'm sixty-five\" is not stated in the narrative; it is arithmetic from the 1771 Twyford dateline plus the editor's footnote giving a Jan 6, 1706 birth. Defensible but inferred, not in the text."
+  ],
+  "Half Board, Full Library": [
+   "Anchor starts mid-sentence (\"about 16 years of age...\"), so the original toggle opens on a fragment. \"two hour dinner\" is invented; the text only says the others went from the printing-house to their meals and he had the rest of the time until their return."
+  ],
+  "The Letters Were Never Real": [
+   "\"I'm nineteen\" contradicts the text's own number: Franklin says he and Miss Read were \"both very young, only a little above eighteen\" at the time he sailed. Also a 494-word span, well over the 60-300 guidance."
+  ],
+  "Always On Horseback": [
+   "\"four packet boats\" overstates slightly: three were in port and detained, \"and, before we sail'd, a fourth was expected.\""
+  ]
+ },
+ "beats": [
+  {
+   "title": "Day One Of The Grind",
+   "action": "keep",
+   "why": "Born Jan 1706, writing at Twyford in 1771: sixty-five is correct and changes no fact"
+  },
+  {
+   "title": "Half Board, Full Library",
+   "action": "fix",
+   "why": "Invented 'two hour dinner'; anchor started mid-sentence",
+   "beat": {
+    "title": "Half Board, Full Library",
+    "modern": "read one book about not eating meat and went full vegetarian, and honestly it was the math. I ask my brother for half my board money in cash and feed myself. bread, raisins, a tart, water. everyone else leaves for their meals and I stay in the shop alone with the savings and a borrowed book till they're back. clearer head too. the whole strat was books.",
+    "anchor": "When about 16 years of age I happened to meet with a book,",
+    "endAnchor": "which usually attend temperance in eating and drinking.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "The Letters Were Never Real",
+   "action": "fix",
+   "why": "Text says he was a little above eighteen, not nineteen",
+   "beat": {
+    "title": "The Letters Were Never Real",
+    "modern": "the governor promised me letters of credit and introductions to buy a press in London. said they'd be in the ship's bag. we reach the Channel, I open the bag, and there is nothing in there with my name on it. one letter I try to deliver gets me told the sender is a known rascal. I'm eighteen, on the wrong continent, sponsored by a man who was never sponsoring anything. he wanted everyone happy and had nothing to give, so he gave expectations.",
+    "anchor": "When we came into the Channel, the captain kept his word with me, and",
+    "endAnchor": "and, having little to give, he gave expectations.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Always On Horseback",
+   "action": "fix",
+   "why": "Three packets were held, a fourth was only expected; anchor moved back to take in the packet boats",
+   "beat": {
+    "title": "Always On Horseback",
+    "modern": "Lord Loudoun is holding three packet boats in New York harbour, with a fourth on the way, because his letters will be ready tomorrow. every day. for months. I meet a messenger in his antechamber who has come by order every single morning for two weeks for one letter. I said how, the man is constantly at his desk with a pen in his hand? he said: he's like St George on the signs, always on horseback and never rides on. Pitt eventually removed him for precisely that.",
+    "anchor": "It was about the beginning of April that I came to New York,",
+    "endAnchor": "the minister never heard from him, and could not know what he was doing",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

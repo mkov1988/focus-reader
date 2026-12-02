@@ -1,0 +1,75 @@
+{
+ "slug": "a-connecticut-yankee-in-king",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Just Strip Him, Says Merlin": [
+   "flag: spice 1 but the beat has no profanity (non-sexual nudity only) - should be 0"
+  ],
+  "Sagramor Heard That Wrong": [
+   "span: the Dinadan lecturer joke the beat opens with sits just BEFORE the anchor, outside the toggled original; punchline is inside so it still works"
+  ],
+  "Nine Years, Fifty Feet Apart": [
+   "'twenty-seven' is derived (text says nine years in, eighteen when she entered) - correct arithmetic, not an invention"
+  ],
+  "I Hanged My Own Author": [
+   "flag: spice 1 but no profanity in the beat - should be 0"
+  ]
+ },
+ "beats": [
+  {
+   "title": "Just Strip Him, Says Merlin",
+   "action": "fix",
+   "why": "Spice measures profanity and the beat has none, so it should be 0. The text and quote match the book.",
+   "beat": {
+    "title": "Just Strip Him, Says Merlin",
+    "modern": "they've decided my clothes are enchanted and now they can't figure out how to execute me through the enchantment. big theological debate. then Merlin goes, guys. have you tried taking them off. so now I am naked in front of the entire Round Table, and I am the only person in the room who's embarrassed. they discuss me like produce. the queen's one review: she'd never seen legs quite like mine. thanks.",
+    "quote": "she had never seen anybody with legs just like mine before",
+    "anchor": "They were so troubled about my enchanted clothes that they were mightily relieved",
+    "endAnchor": "It was the only compliment I got--if it was a compliment.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "Sagramor Heard That Wrong",
+   "action": "fix",
+   "why": "The beat opens with the lecturer joke, which comes before the old anchor. Moved the anchor back so the span includes it.",
+   "beat": {
+    "title": "Sagramor Heard That Wrong",
+    "modern": "Sir Dinadan told me the single worst joke in human history, the exact one I've hated my whole life, and then went off to joust. I blacked out from it. came to just as Gareth cratered him, and I said out loud \"I hope to gracious he's killed.\" unfortunately Gareth ALSO cratered Sir Sagramor at that exact second, and Sagramor thinks I meant him. so that's a duel. in three or four years. he's got a grail run booked first.",
+    "anchor": "It was about a humorous lecturer who flooded an ignorant audience",
+    "endAnchor": "place of settlement, the lists where the offense had been given.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Nine Years, Fifty Feet Apart",
+   "action": "keep",
+   "why": "The note is right: eighteen plus nine years makes twenty-seven. Everything else matches the text."
+  },
+  {
+   "title": "I Hanged My Own Author",
+   "action": "fix",
+   "why": "Spice measures profanity and the beat has none, so it should be 0. The rest matches the book. The railway, telephone and duke details come from the paragraphs right after the span.",
+   "beat": {
+    "title": "I Hanged My Own Author",
+    "modern": "three years on and England is unrecognizable. schools, colleges, newspapers, railways, telephones, slavery abolished, dukes working as train conductors. we even got authorship started. Sir Dinadan the Humorist published first, a whole volume of jokes I'd known for thirteen centuries. I'd have let it slide. but he put the lecturer one in. so I suppressed the book and hanged the author.",
+    "quote": "I suppressed the book and hanged the author.",
+    "anchor": "authorship was taking a start; Sir Dinadan the Humorist was first in the field",
+    "endAnchor": "I suppressed the book and hanged the author.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}
