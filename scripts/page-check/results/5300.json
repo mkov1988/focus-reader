@@ -1,0 +1,179 @@
+{
+ "id": "5300",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a too-narrow era, the setup of Joconde's tale, a spoiler about Hispal, and the recaps of the Gyges and demon tales.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "only the first tale is set in Lombardy",
+   "old": "old Lombardy",
+   "new": "Classical, medieval and Renaissance tales"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Joconde lives in Rome and is fetched by his brother",
+   "index": 0,
+   "old": "Joconde, a handsome nobleman living quietly in the woods until a king's challenge draws him out",
+   "new": "Joconde, a handsome Roman gentleman whose brother praises his looks to the vain king of Lombardy"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the courtier offers his own brother as a rival, not a lookalike",
+   "index": 0,
+   "part_field": "recap",
+   "old": "A proud Lombard prince boasts that no man matches his beauty, and a Roman courtier is sent to find a lookalike named Joconde.",
+   "new": "A vain Lombard prince boasts no man matches his beauty, and a Roman courtier claims his brother Joconde surpasses him.",
+   "anchor": "IN Lombardy's fair land, in days of yore, Once dwelt"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Hispal is not her lover when the voyage starts",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Princess Alaciel sails toward her betrothal to the king of Garba, accompanied by her lover Hispal, while a pirate ship threatens.",
+   "new": "Princess Alaciel sails toward her betrothal to the king of Garba, escorted by the knight Hispal, while a pirate ship threatens.",
+   "anchor": "THE king of Alexandria, Zarus named, A daughter had, who"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the king told her a courtier had secretly seen her",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A queen is humiliated when her husband exposes a courtier, and she nurses her wounded pride and plans to get even.",
+   "new": "A queen learns her husband let the courtier Gyges secretly see her unclothed, and her wounded pride demands a reckoning.",
+   "anchor": "WHILE near the king, much caution Gyges showed; But soon"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the lover must set the demon tasks, not the reverse",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A lover trades his soul to a demon for the lady he wants, and the demon begins to set him tasks.",
+   "new": "A demon wins a coy lady for a lover, on condition that the lover keeps the demon endlessly busy with tasks.",
+   "anchor": "A DEMON, blacker in his skin than heart, So great"
+  }
+ ],
+ "page": {
+  "hook": "La Fontaine spins mischievous, worldly verse tales of lovers, tricksters, and wandering husbands across the courts of old Italy and France.",
+  "era": "old Lombardy",
+  "voice": "verse",
+  "moods": [
+   "funny",
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "Short verse tales, each racing from set-up to a sly comic turn in rhymed couplets, so the whole book reads quickly and lightly.",
+  "pace": 4,
+  "cast": [
+   "Joconde, a handsome nobleman living quietly in the woods until a king's challenge draws him out",
+   "Alaciel, a princess of Alexandria betrothed to the king of Garba",
+   "Damon, a jealous husband who tests his wife with a magic cup",
+   "The Ephesian widow, a grieving matron who vows to starve beside her husband's corpse",
+   "Belphegor, a devil sent from hell to find out whether marriage is as bad as souls claim",
+   "Richard Minutolo, a gallant Neapolitan lover who schemes against a lady and her husband"
+  ],
+  "themes": [
+   "infidelity",
+   "trickery",
+   "desire",
+   "jealousy",
+   "wit"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Prince's Bold Wager",
+    "recap": "A proud Lombard prince boasts that no man matches his beauty, and a Roman courtier is sent to find a lookalike named Joconde.",
+    "note": "",
+    "anchor": "IN Lombardy's fair land, in days of yore, Once dwelt"
+   },
+   {
+    "i": 1,
+    "label": "A Princess at Sea",
+    "recap": "Princess Alaciel sails toward her betrothal to the king of Garba, accompanied by her lover Hispal, while a pirate ship threatens.",
+    "note": "",
+    "anchor": "THE king of Alexandria, Zarus named, A daughter had, who"
+   },
+   {
+    "i": 2,
+    "label": "The Ephesian Widow",
+    "recap": "A widow of Ephesus vows to starve herself in her husband's tomb, while a soldier guarding a nearby gibbet takes an interest in her.",
+    "note": "",
+    "anchor": "IF there's a tale more common than the rest, The"
+   },
+   {
+    "i": 3,
+    "label": "A Widow's Vigil",
+    "recap": "A grieving widow keeps watch at her husband's grave, and a soldier guarding the corpses nearby has his own reasons to speak with her.",
+    "note": "",
+    "anchor": "THIS done, the slave no longer was inclined To follow"
+   },
+   {
+    "i": 4,
+    "label": "Satan Reviews the Dead",
+    "recap": "The devil hears wailing from the souls arriving in hell and asks what has caused their grief.",
+    "note": "",
+    "anchor": "ONE, day, old Satan, sov'reign dread of hell; Reviewed his"
+   },
+   {
+    "i": 5,
+    "label": "Intrigue in Naples",
+    "recap": "A Neapolitan gallant, scorned by a lady, plots against her with the help of a rival, and a jealous temper is stirred.",
+    "note": "",
+    "anchor": "IN ev'ry age, at Naples, we are told, Intrigue and"
+   },
+   {
+    "i": 6,
+    "label": "The Apprentice's Hour",
+    "recap": "An apprentice is promised a bride's first favour, and the appointed hour arrives with the bride growing restless.",
+    "note": "",
+    "anchor": "TO serve the shop as 'prentice was the lot; Of"
+   },
+   {
+    "i": 7,
+    "label": "A Queen's Hidden Anger",
+    "recap": "A queen is humiliated when her husband exposes a courtier, and she nurses her wounded pride and plans to get even.",
+    "note": "",
+    "anchor": "WHILE near the king, much caution Gyges showed; But soon"
+   },
+   {
+    "i": 8,
+    "label": "Hermit and the Maiden",
+    "recap": "A young woman sets out to become a saint and finds her way to a hermit's remote cell.",
+    "note": "",
+    "anchor": "HE surely must be wrong who loving fears; And does"
+   },
+   {
+    "i": 9,
+    "label": "The Demon's Bargain",
+    "recap": "A lover trades his soul to a demon for the lady he wants, and the demon begins to set him tasks.",
+    "note": "",
+    "anchor": "A DEMON, blacker in his skin than heart, So great"
+   },
+   {
+    "i": 10,
+    "label": "The Convent Sewing Ruse",
+    "recap": "A cloistered nun and her lover contrive a way to meet, and the abbess grows curious about the nun's excuses.",
+    "note": "",
+    "anchor": "A CLOISTERED nun had a lover Dwelling in the neighb'ring"
+   },
+   {
+    "i": 11,
+    "label": "Kitty and the Nightingale",
+    "recap": "A closely watched fourteen-year-old schemes to meet her sweetheart, while her parents quarrel over a nightingale.",
+    "note": "",
+    "anchor": "IN a small town in Italy, The name of which"
+   }
+  ]
+ }
+}

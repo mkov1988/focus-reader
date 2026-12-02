@@ -1,0 +1,112 @@
+{
+ "id": "15489",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled in the missing era and corrected Tridon's role in the introduction; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early twentieth-century Vienna"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Tridon was the translator and editor, not the publisher",
+   "index": 0,
+   "part_field": "recap",
+   "old": "A publisher's introduction praises Freud's dream psychology and argues the medical establishment has been too conservative and dismissive toward his discoveries.",
+   "new": "André Tridon's introduction praises Freud's dream psychology and argues the medical establishment has been too conservative and dismissive toward his discoveries.",
+   "anchor": "The medical profession is justly conservative. Human life should not"
+  }
+ ],
+ "page": {
+  "hook": "Freud's compact primer on why we dream, and how sleeping images disguise our deepest wishes.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, talky theoretical exposition that moves steadily from argument to case study and on to abstract theory, with sharp examples breaking up long stretches.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "dreams",
+   "unconscious",
+   "desire",
+   "repression",
+   "sexuality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction by Tridon",
+    "recap": "A publisher's introduction praises Freud's dream psychology and argues the medical establishment has been too conservative and dismissive toward his discoveries.",
+    "note": "",
+    "anchor": "The medical profession is justly conservative. Human life should not"
+   },
+   {
+    "i": 1,
+    "label": "Dreams Have a Meaning",
+    "recap": "Freud argues that dreams, once explained by myth, need a psychological account, and sets out the questions this raises about their hidden meaning.",
+    "note": "",
+    "anchor": "In what we may term \"prescientific days\" people were in"
+   },
+   {
+    "i": 2,
+    "label": "Dream Analysis",
+    "recap": "Freud takes up dreams that seem to contradict his wish theory, using patients' dreams and hidden motives to answer the objection.",
+    "note": "",
+    "anchor": "Perhaps we shall now begin to suspect that dream interpretation"
+   },
+   {
+    "i": 3,
+    "label": "Sex in Dreams",
+    "recap": "Freud argues that sexual wishes shape most adult dreams and shows how dream symbols stand in for them.",
+    "note": "",
+    "anchor": "The more one is occupied with the solution of dreams,"
+   },
+   {
+    "i": 4,
+    "label": "The Function of the Dream",
+    "recap": "Freud traces how unconscious wishes reach the dream and why the dream lets the sleeper keep sleeping.",
+    "note": "",
+    "anchor": "Since we know that the foreconscious is suspended during the"
+   },
+   {
+    "i": 5,
+    "label": "A Boy's Nightmares",
+    "recap": "Freud examines a case of a thirteen-year-old boy's devil nightmares, reading it through repressed sexuality rather than the medical author's physical explanation.",
+    "note": "",
+    "anchor": "I lack the necessary material to sustain these explanations from"
+   },
+   {
+    "i": 6,
+    "label": "Primary and Secondary Processes",
+    "recap": "Freud sets out two kinds of mental activity that shape dreams and neurotic symptoms, and how repression, condensation and displacement work.",
+    "note": "",
+    "anchor": "In venturing to attempt to penetrate more deeply into the"
+   },
+   {
+    "i": 7,
+    "label": "Consciousness Versus the Unconscious",
+    "recap": "Freud argues against equating the psychic with the conscious, insisting hidden mental processes are complex and effective, and dreams a road to them.",
+    "note": "",
+    "anchor": "Thus far we have made psychology on our own responsibility;"
+   },
+   {
+    "i": 8,
+    "label": "Freedom for Dreams",
+    "recap": "Freud urges that dreams not be punished, weighs the worth of unconscious wishes, and says action matters more than dreams in judging character.",
+    "note": "",
+    "anchor": "I do not feel justified in answering these questions. I"
+   }
+  ]
+ }
+}

@@ -30,8 +30,13 @@
  * (2026-12-01) carries the model's read of the most downloaded search-only
  * books (read-books.mjs --popular): for a story its parts, pacing and cast;
  * for a book that is not a story, its own chapters as parts (ownParts) with a
- * plain line each, and its themes ("What it covers" on the page). about-v1
- * and about-v2 stay on the site, untouched, for installs that ask for them.
+ * plain line each, and its themes ("What it covers" on the page). about-v4
+ * (2026-12-02) carries the page check (scripts/page-check/): hooks, cast,
+ * pacing, eras and part titles and recaps that gave a book away or got it
+ * wrong, rewritten by a stronger model and applied only where the field was
+ * unchanged; and the next books down the download ranking a model has read.
+ * about-v1 to about-v3 stay on the site, untouched, for installs that ask
+ * for them.
  *
  * LEGAL.md: nothing served may carry the word "Gutenberg". A hook or era
  * that does is left out (the book keeps its measures), and the build fails
@@ -42,7 +47,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const VERSION = 'about-v3';
+const VERSION = 'about-v4';
 const OUT = path.join(ROOT, 'public', VERSION);
 // about-v1 was cut at 500 ids a piece and about-v2 at 250. about-v3 carries the
 // parts of several hundred more books a model has read, most of them with low

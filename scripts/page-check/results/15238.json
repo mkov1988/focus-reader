@@ -1,0 +1,113 @@
+{
+ "id": "15238",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook revealed the father's forbidden love, and the last part's title described the previous part's events.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "'forbidden love' gives away the central secret revealed mid-book",
+   "old": "A young woman recounts the secret grief and forbidden love that drove her into lonely exile.",
+   "new": "A young woman, alone and dying on a winter heath, recounts the secret sorrow of her youth and her long-absent father."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the night in the rain is over; this part begins with her illness",
+   "index": 7,
+   "part_field": "label",
+   "old": "A Night in the Rain",
+   "new": "Failing Strength",
+   "anchor": "I was very ill for a long time, and when"
+  }
+ ],
+ "page": {
+  "hook": "A young woman recounts the secret grief and forbidden love that drove her into lonely exile.",
+  "era": "early nineteenth century",
+  "voice": "first-person",
+  "moods": [
+   "tragic",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Long, ornate passages of grief alternate with short, charged conversations, so the story moves steadily while lingering heavily on emotion and solitude.",
+  "pace": 3,
+  "cast": [
+   "Mathilda, narrator and heroine, a lonely young woman raised in Scotland who tells her own history",
+   "Her father, unnamed, a wealthy man long absent abroad and haunted by grief",
+   "Woodville, a gifted young poet who becomes Mathilda's friend and confidant",
+   "Mathilda's aunt, a cold and unaffectionate guardian who raises her in Scotland",
+   "Diana, the father's young first wife and Mathilda's mother",
+   "Gaspar, the old steward who accompanies Mathilda in her search"
+  ],
+  "themes": [
+   "grief",
+   "solitude",
+   "forbidden",
+   "guilt",
+   "death"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Writing Against Death",
+    "recap": "On a frozen heath, a woman who knows she is dying resolves to set down the story of her life for a friend.",
+    "note": "",
+    "anchor": "It is only four o’clock; but it is winter and"
+   },
+   {
+    "i": 1,
+    "label": "A Father Comes Home",
+    "recap": "On her sixteenth birthday, Mathilda learns that her father, long absent abroad, is returning, and she looks forward to knowing him at last.",
+    "note": "",
+    "anchor": "It was on my sixteenth birthday that my aunt received"
+   },
+   {
+    "i": 2,
+    "label": "A Question in the Wood",
+    "recap": "Troubled by her father's sudden change of manner, Mathilda presses him in a quiet wood to tell her what weighs on him.",
+    "note": "",
+    "anchor": "I chose therefore the evening of one of these days"
+   },
+   {
+    "i": 3,
+    "label": "A Sleepless Night",
+    "recap": "After a night of torment, Mathilda finds her father has secretly left the house, and she hurries after him toward the sea.",
+    "note": "",
+    "anchor": "At length the east began to brighten, and the comfortable"
+   },
+   {
+    "i": 4,
+    "label": "Alone on the Heath",
+    "recap": "Broken by what has happened, Mathilda cuts herself off from everyone and settles in a remote cottage on a bleak heath.",
+    "note": "",
+    "anchor": "In four days we arrived at the harbour to which"
+   },
+   {
+    "i": 5,
+    "label": "An Unexpected Friend",
+    "recap": "A poet named Woodville, grieving his own loss, becomes the one person Mathilda lets into her solitude.",
+    "note": "",
+    "anchor": "The name of my friend was Woodville.[51] I will briefly"
+   },
+   {
+    "i": 6,
+    "label": "A Dangerous Invitation",
+    "recap": "Doubting Woodville's loyalty and weary of living, Mathilda prepares a bitter offer and puts it to him.",
+    "note": "",
+    "anchor": "He had promised to spend some hours with me one"
+   },
+   {
+    "i": 7,
+    "label": "A Night in the Rain",
+    "recap": "After a long night out on the wet heath, Mathilda's health begins to fail and she faces what may lie ahead.",
+    "note": "",
+    "anchor": "I was very ill for a long time, and when"
+   }
+  ]
+ }
+}

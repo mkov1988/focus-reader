@@ -1,0 +1,136 @@
+{
+ "id": "16772",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The first part was titled Chapter I but begins with the contents list, and the Chapter XI note was cut off.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter I",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I — Earliest Memories",
+   "new": "Contents",
+   "anchor": "Chapter I. Earliest Memories \" II. A Catholic Household \""
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 11,
+   "part_field": "note",
+   "kind": "broken",
+   "why": "note is cut off mid-sentence",
+   "new": "She recounts her missionary brother-priest, a dream of Mother Anne, and her discovery that love is her vocation, ending in a prayer for little souls."
+  }
+ ],
+ "page": {
+  "hook": "A young Carmelite nun's luminous autobiography of her 'little way' to God.",
+  "era": "19th-century France",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Reflective and devotional throughout, with brisk, vivid childhood anecdotes early on, then slow, scripture-laced counsel, letters, prayers and poems that dwell on trust and love rather than events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Love",
+   "Trust",
+   "Humility",
+   "Suffering",
+   "Vocation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Earliest Memories",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter I. Earliest Memories \" II. A Catholic Household \""
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE As we become acquainted with the histories of those"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II A CATHOLIC HOUSEHOLD All the details of my"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III PAULINE ENTERS THE CARMEL I was eight and"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV FIRST COMMUNION AND CONFIRMATION While describing this visit"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V — Vocation Of Therese",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V VOCATION OF THERESE I was far from meriting"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI A PILGRIMAGE TO ROME Three days after the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII THE LITTLE FLOWER ENTERS THE CARMEL Monday, April"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII — Profession Of Soeur Therese",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII PROFESSION OF SOEUR THERESE Need I tell you,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX THE NIGHT OF THE SOUL Dear Mother, I"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Guiding novices teaches Thérèse charity, humility and patience, with everyday examples of living the New Commandment.",
+    "anchor": "CHAPTER X THE NEW COMMANDMENT Dear Mother, God in His"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI — A Canticle Of Love",
+    "recap": "",
+    "note": "She recounts her missionary brother-priest, a dream of Mother Anne, and her discovery that love is her vocation, ending in a prayer for little",
+    "anchor": "CHAPTER XI A CANTICLE OF LOVE It is not only"
+   }
+  ]
+ }
+}

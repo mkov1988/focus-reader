@@ -1,0 +1,106 @@
+{
+ "id": "220",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a time period, and the last part's title gave away a farewell.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time period",
+   "old": "Gulf of Siam, aboard ship",
+   "new": "1880s, age of sail"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away a final parting",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Last Handshake",
+   "new": "Close to the Land",
+   "anchor": "“Now,” I whispered, loudly, into the saloon--too loudly, perhaps, but"
+  }
+ ],
+ "page": {
+  "hook": "A new captain hides a hunted stranger aboard his ship, and stakes his command on the secret.",
+  "era": "Gulf of Siam, aboard ship",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Tense and unhurried at first, lingering on atmosphere and whispered talk, then tightening into quick, anxious scenes of near discovery and risky sailing.",
+  "pace": 4,
+  "cast": [
+   "Captain (narrator), a young man new to his first command and unsure of himself and his crew",
+   "Leggatt, a stranger who comes out of the night with a grave trouble",
+   "Chief mate, a fussy officer with huge whiskers who tries to explain everything",
+   "Second mate, a silent, round-cheeked young man",
+   "Steward, a nervous, harmless servant",
+   "Captain Archbold, a timid skipper of a nearby ship who hopes to avoid trouble"
+  ],
+  "themes": [
+   "identity",
+   "secrecy",
+   "loyalty",
+   "command",
+   "isolation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Anchored at Dusk",
+    "recap": "A young captain, new to his command, watches his ship settle at anchor as evening falls and takes an unfamiliar duty on himself.",
+    "note": "",
+    "anchor": "On my right hand there were lines of fishing stakes"
+   },
+   {
+    "i": 1,
+    "label": "Something in the Water",
+    "recap": "Alone on deck at night, the captain notices something wrong at the side of the ship and goes to see what it is.",
+    "note": "",
+    "anchor": "The side of the ship made an opaque belt of"
+   },
+   {
+    "i": 2,
+    "label": "A Confession at Night",
+    "recap": "A stranger gives the captain an account of his trouble, and the captain must decide how to respond to him.",
+    "note": "",
+    "anchor": "“Yes. Very wrong indeed. I’ve killed a man.” “What do"
+   },
+   {
+    "i": 3,
+    "label": "The Other Captain Calls",
+    "recap": "A visitor from a nearby ship comes aboard with a purpose of his own, while the captain has something to conceal.",
+    "note": "",
+    "anchor": "The skipper of the Sephora had a thin red whisker"
+   },
+   {
+    "i": 4,
+    "label": "Narrow Escapes Aboard",
+    "recap": "The captain tries to keep his secret from his own crew and steward, though small mishaps keep putting it at risk.",
+    "note": "",
+    "anchor": "And, besides, there were the scares. On the second day"
+   },
+   {
+    "i": 5,
+    "label": "Toward the Unknown Coast",
+    "recap": "Strained by the deception, the captain considers a bold and dangerous course for his ship that could settle matters.",
+    "note": "",
+    "anchor": "The east side of the gulf is fringed with islands,"
+   },
+   {
+    "i": 6,
+    "label": "The Last Handshake",
+    "recap": "As the ship nears land and the crew grows uneasy, the captain faces the final test of his command and his choice.",
+    "note": "",
+    "anchor": "“Now,” I whispered, loudly, into the saloon--too loudly, perhaps, but"
+   }
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "id": "12233",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Missing notes, two broken titles from endnotes, and several chapter notes that describe the wrong stretch of text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Chapter V covers Harper's Ferry before Bull Run, not Romney",
+   "index": 6,
+   "part_field": "note",
+   "old": "After Bull Run, McClellan's buildup and the Romney winter campaign; Jackson resigns over the Secretary's order, then withdraws it.",
+   "new": "Jackson offers his sword to Virginia, takes command at Harper's Ferry, and drills his raw brigade before Bull Run.",
+   "anchor": "Chapter V HARPER’S FERRY 1861 Immediately it became apparent that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "The march from the Valley to Manassas and the first battle of Bull Run.",
+   "anchor": "Chapter VI THE FIRST BATTLE OF MANASSAS OR BULL RUN July 19 At the first"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Jackson's autumn command in the Valley, the winter Romney expedition, and his dispute with the Secretary of War.",
+   "anchor": "Chapter VII ROMNEY While the Indian summer still held carnival"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title taken from a footnote fragment",
+   "index": 15,
+   "part_field": "label",
+   "old": "Part I",
+   "new": "Notes to Chapter XIII",
+   "anchor": "part i. [4] In one sense McClellan was not far"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the chapter's endnotes",
+   "index": 15,
+   "part_field": "note",
+   "old": "Lee's plan against McClellan, Stuart's ride round the Federal flank, and the first fights at Mechanicsville and Beaver Dam Creek.",
+   "new": "Endnotes to the Seven Days chapter, on the opposing numbers and Lee's cavalry.",
+   "anchor": "part i. [4] In one sense McClellan was not far"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins after Gaines' Mill",
+   "index": 16,
+   "part_field": "note",
+   "old": "The Seven Days: Gaines' Mill, Frayser's Farm, Malvern Hill, and McClellan's retreat to Harrison's Landing.",
+   "new": "The Seven Days continued: Frayser's Farm, Malvern Hill, and McClellan's retreat to Harrison's Landing.",
+   "anchor": "Chapter XIV THE SEVEN DAYS. FRAYSER’S FARM AND MALVERN HILL June 28, 1862 The battle"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter also covers the march round Pope and Groveton",
+   "index": 18,
+   "part_field": "note",
+   "old": "Lee's offensive against Pope, the march to Pisgah Church, and Pope's retreat across the Rappahannock.",
+   "new": "Lee's offensive against Pope, Jackson's march round the Federal flank, the raid on Manassas Junction, and Groveton.",
+   "anchor": "Chapter XVI GROVETON AND THE SECOND MANASSAS During the summer"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins on August 30, after the flank march",
+   "index": 19,
+   "part_field": "note",
+   "old": "Jackson's march round Pope, the raid on Manassas Junction, and the battles of Groveton and Second Manassas.",
+   "new": "The final day of Second Manassas, Pope's retreat, and the pursuit toward Washington.",
+   "anchor": "Chapter XVII THE SECOND MANASSAS _(continued)_ During the night of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "flank attack and wounding come in the next chapter",
+   "index": 25,
+   "part_field": "note",
+   "old": "Chancellorsville: Hooker's plan, Longstreet's detachment, Jackson's flank march, the rout of the Eleventh Corps, and Jackson's wounding.",
+   "new": "Chancellorsville: the strategic situation, Hooker's plan and crossing, Longstreet's detachment, and Lee's response.",
+   "anchor": "Chapter XXIII CHANCELLORSVILLE It has already been said that while"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title taken from an endnote fragment",
+   "index": 26,
+   "part_field": "label",
+   "old": "Conclusion — “He Could Reduce The Place,” He Wrote On April 17, “In Two",
+   "new": "Notes to Chapter XXIII",
+   "anchor": "conclusion. “He could reduce the place,” he wrote on April"
+  }
+ ],
+ "page": {
+  "hook": "The life and campaigns of a shy schoolmaster who became one of history's most revered generals.",
+  "era": "1860s American Civil War",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A measured, dense military biography that alternates between brisk campaign narrative and long analytical essays on strategy, discipline and character, slowing in its reflective stretches.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "generalship",
+   "duty",
+   "faith",
+   "strategy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Wolseley praises the book and draws lessons on standing armies and civilian interference with commanders.",
+    "anchor": "INTRODUCTION Before the great Republic of the West had completed"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Henderson explains his sources, including the Official Records and Jackson's associates, and argues for the importance of strategy.",
+    "anchor": "PREFACE To write the life of a great general, to"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Jackson's Ulster-Scots ancestry, poor western Virginia childhood, and hard-won admission to West Point.",
+    "anchor": "Chapter I WEST POINT[1] In the first quarter of the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Jackson's Mexican War service from Vera Cruz to Chapultepec, and his rise in rank.",
+    "anchor": "Chapter II MEXICO[1] 1846 On June 30, 1846, Jackson received"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Jackson's religious conversion, his professorship at the Virginia Military Institute, and his orderly home life.",
+    "anchor": "Chapter III LEXINGTON. 1851–1861 1848 Of Jackson’s life at Fort"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Causes of secession, Virginia's reluctance to leave the Union, and the Fort Sumter crisis.",
+    "anchor": "Chapter IV SECESSION. 1860–61 1861 Jackson spent ten years at"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "After Bull Run, McClellan's buildup and the Romney winter campaign; Jackson resigns over the Secretary's order, then withdraws it.",
+    "anchor": "Chapter V HARPER’S FERRY 1861 Immediately it became apparent that"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter VI THE FIRST BATTLE OF MANASSAS OR BULL RUN July 19 At the first"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter VII ROMNEY While the Indian summer still held carnival"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Jackson holds Winchester briefly, then fights the costly battle of Kernstown against Shields.",
+    "anchor": "Chapter VIII KERNSTOWN 1862. Feb. 27 By the end of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Banks's slow pursuit, Jackson's march to Staunton, and his victory at McDowell.",
+    "anchor": "Chapter IX M’DOWELL The stars were still shining when the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Jackson returns to the Valley and surprises the Federal post at Front Royal.",
+    "anchor": "Chapter X WINCHESTER 1862, May That week in May when"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Frémont and Shields pursue Jackson; Cross Keys, Port Republic, and Ashby's death.",
+    "anchor": "Chapter XI CROSS KEYS AND PORT REPUBLIC By the ignorant"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Review of the Valley campaign's strategy, numbers, marching feats, and Jackson's character and discipline.",
+    "anchor": "Chapter XII REVIEW OF THE VALLEY CAMPAIGN In March, 1862,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The setting of the Seven Days in the Virginia lowlands, with McClellan's army before Richmond.",
+    "anchor": "Chapter XIII THE SEVEN DAYS. GAINES’ MILL 1862 The region"
+   },
+   {
+    "i": 15,
+    "label": "Part I",
+    "recap": "",
+    "note": "Lee's plan against McClellan, Stuart's ride round the Federal flank, and the first fights at Mechanicsville and Beaver Dam Creek.",
+    "anchor": "part i. [4] In one sense McClellan was not far"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The Seven Days: Gaines' Mill, Frayser's Farm, Malvern Hill, and McClellan's retreat to Harrison's Landing.",
+    "anchor": "Chapter XIV THE SEVEN DAYS. FRAYSER’S FARM AND MALVERN HILL June 28, 1862 The battle"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Cedar Run: Jackson's clash with Banks, the Federal advance on Culpeper, and the Confederate withdrawal.",
+    "anchor": "Chapter XV CEDAR RUN The victories in the Valley, the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Lee's offensive against Pope, the march to Pisgah Church, and Pope's retreat across the Rappahannock.",
+    "anchor": "Chapter XVI GROVETON AND THE SECOND MANASSAS During the summer"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Jackson's march round Pope, the raid on Manassas Junction, and the battles of Groveton and Second Manassas.",
+    "anchor": "Chapter XVII THE SECOND MANASSAS _(continued)_ During the night of"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Lee's assessment of the Virginia campaign, the army's worn condition, and the plan to invade Maryland.",
+    "anchor": "Chapter XVIII HARPER’S FERRY Sept. 1862 The Confederate operations in"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Sharpsburg: the terrain, Federal assaults on Jackson's left, Confederate counterstrokes, and Lee's withdrawal.",
+    "anchor": "Chapter XIX SHARPSBURG 1862. Sept. 17 It is a curious"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Winter of 1862: Burnside replaces McClellan, Stuart's raid, and the Confederate victory at Fredericksburg.",
+    "anchor": "Chapter XX FREDERICKSBURG 1862. October While the Army of Northern"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "An essay on why the Army of Northern Virginia outfought its rival, and on its soldiers' character and habits.",
+    "anchor": "Chapter XXI THE ARMY OF NORTHERN VIRGINIA “In war men"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Winter quarters at Moss Neck: Jackson's family, headquarters life, and strategic thinking before spring.",
+    "anchor": "Chapter XXII WINTER QUARTERS 1863 During the long interval which"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Chancellorsville: Hooker's plan, Longstreet's detachment, Jackson's flank march, the rout of the Eleventh Corps, and Jackson's wounding.",
+    "anchor": "Chapter XXIII CHANCELLORSVILLE It has already been said that while"
+   },
+   {
+    "i": 26,
+    "label": "Conclusion — “He Could Reduce The Place,” He Wrote On April 17, “In Two",
+    "recap": "",
+    "note": "Longstreet's Suffolk operations, and the argument over why Lee did not pursue Hooker.",
+    "anchor": "conclusion. “He could reduce the place,” he wrote on April"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Chancellorsville continued: the night council, the flank attack, and Jackson's last hours.",
+    "anchor": "Chapter XXIV CHANCELLORSVILLE_ (continued)_ At a council of war held"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Jackson's funeral and public mourning, then an assessment of his generalship and character, compared with Lee and Wellington.",
+    "anchor": "Chapter XXV THE SOLDIER AND THE MAN[1] To the mourning"
+   }
+  ]
+ }
+}

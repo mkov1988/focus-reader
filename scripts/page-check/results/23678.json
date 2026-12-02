@@ -1,0 +1,105 @@
+{
+ "id": "23678",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and removed the riddle's solution from one recap.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late nineteenth-century America"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the riddle's answer",
+   "index": 4,
+   "part_field": "recap",
+   "old": "At a midnight birthday supper, four old friends hear a riddle about a grandmother who was denied her birthdays by quirks of the calendar.",
+   "new": "At a midnight birthday supper, four old friends hear a puzzling claim about a grandmother who went sixteen years without a birthday.",
+   "anchor": "While the journalist deftly dealt with the lobster _a la_"
+  }
+ ],
+ "page": {
+  "hook": "A dreamlike voyage through imaginary lands opens a set of clever tales blending the fantastic with everyday wit.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "The tales move briskly through dreams, visions and comic talk, though the closing postscript slows into plain, chatty reflection.",
+  "pace": 3,
+  "cast": [
+   "Uncle Larry, a seagoing storyteller who spins a ghost tale for steamer passengers",
+   "The melancholy captain, master of a ghostly ship touring legendary lands",
+   "The showman, a mysterious keeper of a circular house of peep-stand visions",
+   "The returned traveller, a man resting by his fire in a Japanese robe",
+   "The steel firm's partners, businessmen worried that rivals keep underbidding them"
+  ],
+  "themes": [
+   "dreams",
+   "imagination",
+   "ghosts",
+   "wit",
+   "mystery"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Primer of Imaginary Geography",
+    "recap": "A dreamer hears hails from a passing ship and finds himself aboard with a melancholy captain, touring legendary lands and talking of their wonders.",
+    "note": "",
+    "anchor": "There was an answer from our bark--for such it seemed"
+   },
+   {
+    "i": 1,
+    "label": "The Kinetoscope of Time",
+    "recap": "On a black night a man is drawn into a strange circular building, where a mysterious showman offers him visions through peep-stands.",
+    "note": "",
+    "anchor": "As the twelfth stroke of the bell in the tower"
+   },
+   {
+    "i": 2,
+    "label": "The Dream-Gown of the Japanese Ambassador",
+    "recap": "A traveller home from abroad rests by his fire in a borrowed Japanese robe, gazes into a crystal ball, and begins to drift.",
+    "note": "",
+    "anchor": "After arranging the Egyptian and Mexican pottery so as to"
+   },
+   {
+    "i": 3,
+    "label": "The Rival Ghosts",
+    "recap": "On a homeward steamer, passengers hear Uncle Larry tell of a Salem house haunted by a ghost at odds with the family spirit.",
+    "note": "",
+    "anchor": "The good ship sped on her way across the calm"
+   },
+   {
+    "i": 4,
+    "label": "Sixteen Years Without a Birthday",
+    "recap": "At a midnight birthday supper, four old friends hear a riddle about a grandmother who was denied her birthdays by quirks of the calendar.",
+    "note": "",
+    "anchor": "While the journalist deftly dealt with the lobster _a la_"
+   },
+   {
+    "i": 5,
+    "label": "The Twinkling of an Eye",
+    "recap": "A telegram warns a steel firm that rivals keep underbidding it, and the partners suspect a leak inside their own office.",
+    "note": "",
+    "anchor": "The telegraph messenger looked again at the address on the"
+   },
+   {
+    "i": 6,
+    "label": "A Confidential Postscript",
+    "recap": "In a closing chat with readers, the author reflects on his fantasies, a critic's charge of plagiarism, and a prize-winning detective tale.",
+    "note": "",
+    "anchor": "It was pithily said by one of old that a"
+   }
+  ]
+ }
+}
