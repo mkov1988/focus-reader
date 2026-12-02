@@ -1,0 +1,141 @@
+{
+ "id": "21690",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice should be third-person, and the pacing line and final recap gave away the violent ending.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mostly third-person narration with journal extracts",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "gives away a violent turn at the end",
+   "old": "Many short scenes of talk and banter, mixed with long reflective passages on the characters' inner lives, with a burst of action in the shipwreck night and a violent turn at the end.",
+   "new": "Many short scenes of talk and banter, mixed with long reflective passages on the characters' inner lives, broken by occasional bursts of action."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how its own part comes out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "On Thanksgiving Day, events at the Anstice house take a sudden, violent turn that leaves Flint and Winifred shaken.",
+   "new": "Thanksgiving morning at the Anstice house, where the unsettled affairs between Flint and Winifred come to a head.",
+   "anchor": "\"God's puppets best and worst are we, There is no"
+  }
+ ],
+ "page": {
+  "hook": "At a Bohemian New England summer colony, a house-party's tangled affections and small dramas quietly unfold.",
+  "era": "1890s New England seaside",
+  "voice": "first-person",
+  "moods": [
+   "cozy",
+   "contemplative",
+   "funny"
+  ],
+  "pacing": "Many short scenes of talk and banter, mixed with long reflective passages on the characters' inner lives, with a burst of action in the shipwreck night and a violent turn at the end.",
+  "pace": 3,
+  "cast": [
+   "Jonathan Flint, a fastidious, self-absorbed New York critic on holiday at Nepaug",
+   "Winifred Anstice, a lively, daring young woman who drives a wild colt and dislikes being pitied",
+   "Miss Susan Standish, a sharp, principled Boston aunt who keeps a journal",
+   "Nora Costello, a tender-hearted Scottish-born Salvation Army officer",
+   "Dr. Cricket, a fussy, near-sighted little physician who boards at the inn",
+   "Philip Brady, Flint's frank, energetic old college friend from the West"
+  ],
+  "themes": [
+   "pride",
+   "love",
+   "charity",
+   "class",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Fog at Nepaug",
+    "recap": "Miss Standish opens her journal at the Nepaug inn, where fog keeps the summer guests indoors, restless and cross.",
+    "note": "",
+    "anchor": "To be sure we find pinned to our cushions on"
+   },
+   {
+    "i": 1,
+    "label": "A Sick Room",
+    "recap": "Flint lies unwell at the inn after a chilling sail, quarrels with the doctor, and hears that his old friend Brady is coming.",
+    "note": "",
+    "anchor": "Flint was glad enough on reaching the inn to creep"
+   },
+   {
+    "i": 2,
+    "label": "A Borrowed Cape",
+    "recap": "Flint returns a borrowed cape to Winifred on the beach, and their talk becomes a contest of prickly remarks.",
+    "note": "",
+    "anchor": "The next morning dawned cloudless. Nature, radiant in her bountiful"
+   },
+   {
+    "i": 3,
+    "label": "Night by the Fire",
+    "recap": "A ship runs aground in the night, and the guests gather afterward to talk over the rescue while Flint bristles at the praise.",
+    "note": "",
+    "anchor": "The evening following the wreck of \"The Mary Ann\" found"
+   },
+   {
+    "i": 4,
+    "label": "Back to the City",
+    "recap": "Flint takes the train to New York, brooding over his quarrel with Winifred and the lonely city he returns to.",
+    "note": "",
+    "anchor": "The train for New York came along duly, and Flint"
+   },
+   {
+    "i": 5,
+    "label": "The Birthday Party",
+    "recap": "Miss Standish reports on a birthday party, where Flint returns a painting and Brady's feelings for Nora become clear.",
+    "note": "",
+    "anchor": "_An Extract from the Journal of Miss Susan Standish, New"
+   },
+   {
+    "i": 6,
+    "label": "A Question Asked",
+    "recap": "Flint calls on Winifred in the Anstice drawing-room, determined to put a question to her that he cannot take back.",
+    "note": "",
+    "anchor": "\"A man's homage may be delightful until he asks straight"
+   },
+   {
+    "i": 7,
+    "label": "Winifred's Doubts",
+    "recap": "Winifred, uneasy over her answer to Flint, confides in her father and asks his advice.",
+    "note": "",
+    "anchor": "\"A maiden's vow, old Calham spoke, Is lightly made and"
+   },
+   {
+    "i": 8,
+    "label": "Meeting in the Slums",
+    "recap": "Flint and Brady attend a Salvation Army meeting in a poor district, where a fire scare threatens a panic.",
+    "note": "",
+    "anchor": "Despair fells; suspense tortures. The forty odd hours which lay"
+   },
+   {
+    "i": 9,
+    "label": "A Face from Nepaug",
+    "recap": "Flint meets Tilly Marsden alone in the street, must find her shelter, and turns to Winifred for help.",
+    "note": "",
+    "anchor": "The ruling thought in Flint's mind as he emerged from"
+   },
+   {
+    "i": 10,
+    "label": "Thanksgiving Day",
+    "recap": "On Thanksgiving Day, events at the Anstice house take a sudden, violent turn that leaves Flint and Winifred shaken.",
+    "note": "",
+    "anchor": "\"God's puppets best and worst are we, There is no"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "5429",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era; two part recaps described material that comes earlier in the book.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1765, Georgian England"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "mixing comedy and tragedy is discussed earlier, not here",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Johnson defends mixing comedy and tragedy and setting aside the unities of time and place, arguing audiences accept stage fiction without being deceived.",
+   "new": "Johnson argues that Shakespeare's neglect of the unities of time and place is no fault, since audiences never mistake the stage for reality.",
+   "anchor": "The necessity of observing the unities of time and place"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Shakespeare's faults are listed earlier, before the unities",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Johnson weighs whether Shakespeare's knowledge came from scholarship or native powers, alongside his faults of loose plotting, moral indifference, and quibbling.",
+   "new": "Johnson weighs whether Shakespeare's knowledge came from books or native genius, and how far the rude age he wrote for shaped his work.",
+   "anchor": "There has always prevailed a tradition, that Shakespeare wanted learning,"
+  }
+ ],
+ "page": {
+  "hook": "Johnson weighs why Shakespeare's plays outlast every changing fashion of taste.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, ornate eighteenth-century argument in balanced periods, with pointed examples and sharp asides, that rewards slow and attentive reading.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "genius",
+   "nature",
+   "criticism",
+   "truth",
+   "tradition"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Honour for the Dead",
+    "recap": "Johnson asks whether praise for old writers is earned or merely reverence for age, and rests Shakespeare's fame on long-tested excellence and fidelity to human nature.",
+    "note": "",
+    "anchor": "That praises are without reason lavished on the dead, and"
+   },
+   {
+    "i": 1,
+    "label": "Credibility and the Unities",
+    "recap": "Johnson defends mixing comedy and tragedy and setting aside the unities of time and place, arguing audiences accept stage fiction without being deceived.",
+    "note": "",
+    "anchor": "The necessity of observing the unities of time and place"
+   },
+   {
+    "i": 2,
+    "label": "Shakespeare's Learning Debated",
+    "recap": "Johnson weighs whether Shakespeare's knowledge came from scholarship or native powers, alongside his faults of loose plotting, moral indifference, and quibbling.",
+    "note": "",
+    "anchor": "There has always prevailed a tradition, that Shakespeare wanted learning,"
+   },
+   {
+    "i": 3,
+    "label": "Pope's Editing of the Text",
+    "recap": "Johnson traces how Shakespeare's text was corrupted and how editors from Rowe to Warburton handled it, including Pope, and why conjectural emendation is risky.",
+    "note": "",
+    "anchor": "The nation had been for many years content enough with"
+   },
+   {
+    "i": 4,
+    "label": "Dividing Plays into Acts",
+    "recap": "Johnson argues the conventional five-act division was not Shakespeare's and should give way to the natural pauses of each play.",
+    "note": "",
+    "anchor": "I have preserved the common distribution of the plays into"
+   },
+   {
+    "i": 5,
+    "label": "Notes on Measure for Measure",
+    "recap": "The first of Johnson's annotations on individual plays, concerning a text he finds darkened by corruption and by its author's obscurity.",
+    "note": "",
+    "anchor": "There is perhaps not one of Shakespeare's plays more darkened"
+   },
+   {
+    "i": 6,
+    "label": "Notes on King Lear",
+    "recap": "Johnson's annotations consider the tragedy's power, its implausible cruelty, and the unhappy fate of the virtuous Cordelia.",
+    "note": "",
+    "anchor": "The Tragedy of Lear is deservedly celebrated among the dramas"
+   },
+   {
+    "i": 7,
+    "label": "Notes on Othello",
+    "recap": "Johnson praises the characters of Othello, Iago, and Desdemona, and closes with a passage he finds nearly unbearable.",
+    "note": "",
+    "anchor": "The beauties of this play impress themselves so strongly upon"
+   }
+  ]
+ }
+}

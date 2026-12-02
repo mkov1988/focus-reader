@@ -1,0 +1,152 @@
+{
+ "id": "15143",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and corrected the voice; removed spoiler hints from Ligeia's cast line and from two recaps.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1830s to 1910s"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "most of these tales are told by an 'I' narrator",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "'first wife' hints she dies and he remarries",
+   "index": 5,
+   "old": "Ligeia, the learned, passionate first wife of an unnamed narrator",
+   "new": "Ligeia, the learned, passionate wife of an unnamed narrator"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the Mass ends for her",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A sacristan tells of a lacemaker who sees a silent Mass attended by the dead and leaves something behind.",
+   "new": "A sacristan tells of a lacemaker who wakes in the night and finds a strange, silent Mass being said in the church.",
+   "anchor": "This tale the sacristan of the church of St. Eulalie"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at the story's ending",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The narrator recalls his learned, passionate wife Ligeia, whose will seems strong enough to outlast her dying.",
+   "new": "The narrator recalls his learned, passionate wife Ligeia and her fierce, almost frightening love of life.",
+   "anchor": "I cannot, for my soul, remember how, when, or even"
+  }
+ ],
+ "page": {
+  "hook": "A gathering of the finest modern ghost tales, chosen to make even skeptics glance over their shoulder.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "An essay and a slow, descriptive opening give way to tense, dialogue-driven tales that grow steadily eerier, with sudden horrors in brisk stretches and some ornate, talky passages.",
+  "pace": 3,
+  "cast": [
+   "Lazarus, a man raised from the dead who returns grave and silent",
+   "Eustace Borlsover, a naturalist who inherits his blind uncle's books",
+   "Dick Darrel, an American living in Brittany with his wife Lys",
+   "The Danube narrator, an Englishman canoeing the river with a Swedish friend",
+   "Caroline Glynn, an unmarried sister in a grieving household",
+   "Ligeia, the learned, passionate first wife of an unnamed narrator"
+  ],
+  "themes": [
+   "Haunting",
+   "Death",
+   "Fear",
+   "Grief",
+   "Supernatural"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Into the Willows",
+    "recap": "Two canoeists on the flooded Danube paddle into a vast swamp of willows, where the landscape feels strangely alive and unfriendly.",
+    "note": "",
+    "anchor": "After leaving Vienna, and long before you come to Buda-Pesth,"
+   },
+   {
+    "i": 1,
+    "label": "Moonlit Shapes",
+    "recap": "Waking after midnight, the narrator sees enormous shapes rising from the willows and must decide whether he can trust his senses.",
+    "note": "",
+    "anchor": "Suddenly I found myself lying awake, peering from my sandy"
+   },
+   {
+    "i": 2,
+    "label": "The Gravel Pit Skull",
+    "recap": "A chemist shows the narrator a bullet-holed skull dug from a pit of old soldiers' bones, linked to a Breton curse.",
+    "note": "",
+    "anchor": "\"The bullet entered here,\" said Max Fortin, and he placed"
+   },
+   {
+    "i": 3,
+    "label": "A Homecoming",
+    "recap": "A man raised from the grave returns to his family, whose joy turns to unease as his silent presence chills everyone near him.",
+    "note": "",
+    "anchor": "When Lazarus left the grave, where, for three days and"
+   },
+   {
+    "i": 4,
+    "label": "A Sculptor's Journey",
+    "recap": "A Roman sculptor, dissatisfied with his art, travels to Judea to meet Lazarus and test his own beliefs about life and death.",
+    "note": "",
+    "anchor": "At that time there lived in Rome a renowned sculptor."
+   },
+   {
+    "i": 5,
+    "label": "After Dark",
+    "recap": "A sculptor speaks in the dark with the man who rose from the dead, and a guest is taken into the house.",
+    "note": "",
+    "anchor": "\"In the darkness thou seemest still larger, Lazarus, as if"
+   },
+   {
+    "i": 6,
+    "label": "A Blind Man's Blessing",
+    "recap": "A boy and his father visit a blind old man, who lays a hand in blessing on the boy's head.",
+    "note": "",
+    "anchor": "When I was a little boy I once went with"
+   },
+   {
+    "i": 7,
+    "label": "The Sacristan's Tale",
+    "recap": "A sacristan tells of a lacemaker who sees a silent Mass attended by the dead and leaves something behind.",
+    "note": "",
+    "anchor": "This tale the sacristan of the church of St. Eulalie"
+   },
+   {
+    "i": 8,
+    "label": "The Keeper's Wife",
+    "recap": "A young assistant lighthouse keeper describes the keeper's quiet wife, who begins to watch him in a strange way.",
+    "note": "",
+    "anchor": "I tell you sir, I was innocent. I didn't know"
+   },
+   {
+    "i": 9,
+    "label": "A Lost Wife",
+    "recap": "The narrator recalls his learned, passionate wife Ligeia, whose will seems strong enough to outlast her dying.",
+    "note": "",
+    "anchor": "I cannot, for my soul, remember how, when, or even"
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "35225",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice should be first-person, and the part 8 recap described earlier sailing craft rather than the steamers that open the part.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the author narrates as 'we' throughout the walk",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins with 1820s steamers, not earlier sailing craft or 1813",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Early marine history of York harbour from newspapers: sailing vessels, wrecks, the 1813 attack, and the arrival of steam on Lake Ontario.",
+   "new": "Newspaper notices of York harbour's steamers from the 1820s, starting with the new Canada, and the captains who commanded them.",
+   "anchor": "Just as the _Richmond_ disappears, another favourite vessel, for some"
+  }
+ ],
+ "page": {
+  "hook": "A fond walking tour of early Toronto, its streets and people recalled from living memory.",
+  "era": "old Toronto",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "contemplative"
+  ],
+  "pacing": "A discursive, ornate antiquarian ramble through quoted documents, advertisements and anecdotes, moving slowly street by street, with livelier stretches of ship news near the end.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "memory",
+   "history",
+   "settlement",
+   "streets",
+   "change"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Origins of the Volume",
+    "recap": "The author explains how a short magazine article on early Toronto grew into a full book of local memories and traditions.",
+    "note": "",
+    "anchor": "It is singular that the elder Disraeli has not included"
+   },
+   {
+    "i": 1,
+    "label": "Toronto in French Records",
+    "recap": "French despatches from 1686 onward use the name Toronto and describe a post meant to guard the trade route against English traders.",
+    "note": "",
+    "anchor": "In French colonial documents of a very respectable antiquity, we"
+   },
+   {
+    "i": 2,
+    "label": "Front Street Inns and Shops",
+    "recap": "The walk along Front Street covers early inns, stagecoach offices, the harbour front, and curiosities that once drew visitors.",
+    "note": "",
+    "anchor": "The corner we approach after passing the Market Square, was"
+   },
+   {
+    "i": 3,
+    "label": "Enlarging St. James' Church",
+    "recap": "The history of St. James' Church, its congregation and clergy, and how successive enlargements were financed by loans repaid through pew sales.",
+    "note": "",
+    "anchor": "Before leaving St. James' Church and its precincts, it may"
+   },
+   {
+    "i": 4,
+    "label": "The Don Bridge Crossing",
+    "recap": "The Don valley's bridges, ferries and tolls, with Castle Frank, Simcoe's summer house, and the early York press.",
+    "note": "",
+    "anchor": "We now arrived at the Don bridge. The valley of"
+   },
+   {
+    "i": 5,
+    "label": "Elmsley and Osgoode Hall",
+    "recap": "Land exchanges among early officials, the origins of Osgoode Hall, and the first works of King's College on Queen Street's park-lots.",
+    "note": "",
+    "anchor": "Chief Justice Elmsley was the first possessor of the hundred"
+   },
+   {
+    "i": 6,
+    "label": "Freeing a Stuck Coach",
+    "recap": "The early history of Yonge Street, its surveys and condition, and the settlers, families and villages along the road north.",
+    "note": "",
+    "anchor": "The mode of extricating a vehicle from a slough or"
+   },
+   {
+    "i": 7,
+    "label": "Bouchette's Harbour Survey",
+    "recap": "Joseph Bouchette's 1793 survey of York harbour, Governor Simcoe's visit, and the early naming and founding of the town.",
+    "note": "",
+    "anchor": "The first formal survey of the harbour of Toronto was"
+   },
+   {
+    "i": 8,
+    "label": "Steamers Replace the Packet",
+    "recap": "Early marine history of York harbour from newspapers: sailing vessels, wrecks, the 1813 attack, and the arrival of steam on Lake Ontario.",
+    "note": "",
+    "anchor": "Just as the _Richmond_ disappears, another favourite vessel, for some"
+   },
+   {
+    "i": 9,
+    "label": "Later Lake Captains and Vessels",
+    "recap": "Lists of sailing craft, captains, and Toronto steamers of the 1830s, followed by the Pioneers' roll, index and errata.",
+    "note": "",
+    "anchor": "The _Fanny_ is noticeable as having been the first craft"
+   }
+  ]
+ }
+}

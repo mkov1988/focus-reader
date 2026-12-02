@@ -1,0 +1,150 @@
+{
+ "id": "19926",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong for a mixed anthology, era was empty, one recap spoiled a poem's reveal, and the Rip Van Winkle recap did not match its opening scene.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mixed anthology of speeches, prose, poems and plays, not all verse",
+   "old": "verse",
+   "new": "other"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late nineteenth century"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the poem's central confession",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A verse monologue in which a man confesses to his nephew how he killed his brother.",
+   "new": "A verse monologue in which a troubled man tells his young nephew a dark secret about the boy's parents.",
+   "anchor": "\"That lady was thy mother once-- Thou wert her only"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "scene opens at the inn with Von Beekman, and the recap told how it ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A dramatic scene in which Gretchen, tired of Rip's drinking, bars him from their home and sends him into a stormy night.",
+   "new": "A dramatic scene at the village inn, where the scheming Von Beekman tries to get the easygoing, hard-drinking Rip to sign away his property.",
+   "anchor": "CHARACTERS: Rip Van Winkle; Derrick Von Beekman, the villain of"
+  }
+ ],
+ "page": {
+  "hook": "A wide anthology of speeches, poems, and comic pieces gathered for reading aloud.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Each piece is self-contained, so the book reads steadily but in short bursts, shifting between stately oratory, lyrical verse, comic dialect and brisk stage scenes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "oratory",
+   "patriotism",
+   "drama",
+   "humor",
+   "faith"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Quo Vadis: The Arena",
+    "recap": "An introduction and scene from Sienkiewicz's novel set in Nero's Rome, where Christians face the cruelty of the arena and a degraded society.",
+    "note": "",
+    "anchor": "The Roman Empire in the first century presents the most"
+   },
+   {
+    "i": 1,
+    "label": "Glaucus and the Egyptian",
+    "recap": "An excerpt from Lytton's Last Days of Pompeii in which the Athenian Glaucus loves Ione while the Egyptian Arbaces schemes against him.",
+    "note": "",
+    "anchor": "In the eventful year of the eruption of Vesuvius, there"
+   },
+   {
+    "i": 2,
+    "label": "The Pilgrim Fathers",
+    "recap": "Hemans's poem on exiles bringing their ship ashore on a stormy, rock-bound New England coast at night.",
+    "note": "",
+    "anchor": "The breaking waves dashed high on a stern and rockbound"
+   },
+   {
+    "i": 3,
+    "label": "The Encroachments of Philip",
+    "recap": "Demosthenes urges the Athenians to recognise the danger in Philip of Macedon's growing power and his dealings with Thebes.",
+    "note": "",
+    "anchor": "Men of Athens, if any one regard without uneasiness the"
+   },
+   {
+    "i": 4,
+    "label": "Bunker Hill Monument",
+    "recap": "Webster addresses a vast crowd gathered to lay the foundation of a memorial to the early friends of American independence.",
+    "note": "",
+    "anchor": "This uncounted multitude before me and around me proves the"
+   },
+   {
+    "i": 5,
+    "label": "The Dedication of Gettysburg Cemetery",
+    "recap": "Lincoln's brief address at a battlefield set aside as a burial ground, asking what the living owe to the fallen.",
+    "note": "",
+    "anchor": "Four score and seven years ago our fathers brought forth"
+   },
+   {
+    "i": 6,
+    "label": "Second Inaugural Address",
+    "recap": "Lincoln reflects on four years of war, the unanswered prayers of both sides, and calls for charity and lasting peace.",
+    "note": "",
+    "anchor": "Fellow-countrymen: At this second appearing to take the oath of"
+   },
+   {
+    "i": 7,
+    "label": "The Good Bishop",
+    "recap": "A Victor Hugo excerpt in which a released convict, turned away from inns and refused a bed, seeks shelter in a provincial town.",
+    "note": "",
+    "anchor": "Early in the month of October, 1815, about an hour"
+   },
+   {
+    "i": 8,
+    "label": "Dark Ballad Confession",
+    "recap": "A verse monologue in which a man confesses to his nephew how he killed his brother.",
+    "note": "",
+    "anchor": "\"That lady was thy mother once-- Thou wert her only"
+   },
+   {
+    "i": 9,
+    "label": "Rip Van Winkle",
+    "recap": "A dramatic scene in which Gretchen, tired of Rip's drinking, bars him from their home and sends him into a stormy night.",
+    "note": "",
+    "anchor": "CHARACTERS: Rip Van Winkle; Derrick Von Beekman, the villain of"
+   },
+   {
+    "i": 10,
+    "label": "The Set of Turquoise",
+    "recap": "Aldrich's piece about a poor count who grows jealous of his wife's craving for jewels and rashly stakes a wager.",
+    "note": "",
+    "anchor": "CHARACTERS: Count of Lara, a poor nobleman; Beatrice, his wife"
+   },
+   {
+    "i": 11,
+    "label": "Pygmalion and Galatea",
+    "recap": "Gilbert's play in which a sculptor's statue comes to life and begins asking questions about the world.",
+    "note": "",
+    "anchor": "CHARACTERS: Pygmalion, an Athenian sculptor; Cynisca, his wife; Galatea, an"
+   }
+  ]
+ }
+}
