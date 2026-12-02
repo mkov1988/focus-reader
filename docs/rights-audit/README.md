@@ -24,15 +24,15 @@ Illustrators do not count: the app serves plain text without pictures.
 
 | Surface | Books | R | C | U | S | E | B | A |
 |---|---|---|---|---|---|---|---|---|
-| Listed (home screen and vibe shelves) | 1401 | 5 | 152 | 86 | 7 | 72 | 391 | 688 |
-| Home screen | 988 | 5 | 99 | 54 | 5 | 50 | 288 | 487 |
-| Vibe shelves | 692 | 4 | 84 | 44 | 4 | 32 | 186 | 338 |
-| Narrated (audio we generated) | 213 | 1 | 18 | 11 | 1 | 7 | 64 | 111 |
+| Listed (home screen and vibe shelves) | 1401 | 5 | 152 | 91 | 8 | 72 | 395 | 678 |
+| Home screen | 988 | 5 | 99 | 58 | 6 | 50 | 291 | 479 |
+| Vibe shelves | 692 | 4 | 84 | 46 | 4 | 32 | 187 | 335 |
+| Narrated (audio we generated) | 213 | 1 | 18 | 12 | 1 | 7 | 65 | 109 |
 | Modernity (retellings we wrote) | 86 | 1 | 4 | 2 | 1 | 1 | 27 | 50 |
 | Modernity, queued (not written yet) | 38 | 0 | 2 | 1 | 0 | 1 | 8 | 26 |
 | Search only (the long tail) | 54518 | 0 | 6906 | 10521 | 217 | 3457 | 11609 | 21808 |
 
-232 listed books the catalogue could not place were researched by a model with web
+248 listed books the catalogue could not place were researched by a model with web
 search (`research-unknowns.mjs`); their rows say so in `basis`, give the
 model's sources and its lowest confidence, and need a human check before
 anyone relies on them. 25 listed books carry a transcriber's note that the
