@@ -1,0 +1,136 @@
+{
+ "id": "22373",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 3's recap described the wrong tale, and part 5's recap called Vasilissa the prince's wife too early.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a different tale; the text opens with an old drunkard crossing a river",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A tale of a grieving son invited to visit the Devil after speaking up for him on the road.",
+   "new": "A tale of a hard-drinking old man staggering home across a river, opening a run of tales and notes about devils.",
+   "anchor": "Once there was an old man who was such an awful drunkard"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Vasilissa is the Water King's daughter here, not yet the prince's wife",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A tale of a prince set impossible tasks by the Water King, with his wife secretly helping him, followed by long scholarly notes.",
+   "new": "A tale of a prince set impossible tasks by the Water King, with the king's daughter Vasilissa the Wise secretly helping him, followed by long scholarly notes.",
+   "anchor": "The Prince went away from the Water King, and burst into a"
+  }
+ ],
+ "page": {
+  "hook": "Folk tales gathered from Russian storytellers, retold closely as they were heard in the villages.",
+  "era": "Nineteenth-century Russia, village folk storytelling",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "adventurous"
+  ],
+  "pacing": "Brisk, plainly told folk tales alternate with long scholarly notes and comparisons, so the reading speed changes from section to section.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "folklore",
+   "magic",
+   "devils",
+   "peasants",
+   "wit"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "The author names the Russian collections his tales come from and says he will translate them plainly.",
+    "note": "",
+    "anchor": "The stories contained in the following pages are taken from the"
+   },
+   {
+    "i": 1,
+    "label": "Introductory",
+    "recap": "An essay on how Russian folk-tales reflect village life and peasant character, though they borrow from other lands.",
+    "note": "",
+    "anchor": "There are but few among those inhabitants of Fairy-land of whom"
+   },
+   {
+    "i": 2,
+    "label": "The Fiend",
+    "recap": "A tale of a village girl who meets a handsome stranger at a gathering, with short commentary.",
+    "note": "",
+    "anchor": "In a certain country there lived an old couple who had a daughter"
+   },
+   {
+    "i": 3,
+    "label": "The Awful Drunkard",
+    "recap": "A tale of a grieving son invited to visit the Devil after speaking up for him on the road.",
+    "note": "",
+    "anchor": "Once there was an old man who was such an awful drunkard"
+   },
+   {
+    "i": 4,
+    "label": "Marya Morevna",
+    "recap": "A tale of a prince whose sisters are carried off by winged suitors and who later sets out to find his own wife.",
+    "note": "",
+    "anchor": "In a certain kingdom there lived a Prince Ivan. He had three"
+   },
+   {
+    "i": 5,
+    "label": "The Water King",
+    "recap": "A tale of a prince set impossible tasks by the Water King, with his wife secretly helping him, followed by long scholarly notes.",
+    "note": "",
+    "anchor": "The Prince went away from the Water King, and burst into a"
+   },
+   {
+    "i": 6,
+    "label": "Katoma",
+    "recap": "A tale of a tutor left sitting on a stump with no food while the prince is made to herd cows.",
+    "note": "",
+    "anchor": "Katoma remained sitting on the stump one day, two days, three days"
+   },
+   {
+    "i": 7,
+    "label": "Nikita and the Bride",
+    "recap": "A tale in which Nikita escorts a king to a palace where a warrior queen has prepared a fiery trap.",
+    "note": "",
+    "anchor": "Soon after this Nikita, attended by the king and his followers,"
+   },
+   {
+    "i": 8,
+    "label": "Princess Helena the Fair",
+    "recap": "A tale of a princess who will wed whichever youth can leap high enough on horseback to kiss her.",
+    "note": "",
+    "anchor": "There lived in a certain land an old man of this kind who instructed"
+   },
+   {
+    "i": 9,
+    "label": "Emilian the Fool",
+    "recap": "A tale of a foolish youngest brother sent to do chores, who ends up dealing with a talking pike.",
+    "note": "",
+    "anchor": "There were once three brothers, of whom two were sharp-witted,"
+   },
+   {
+    "i": 10,
+    "label": "The Soldier and the Vampire",
+    "recap": "A ghost story of a soldier on furlough who meets a warlock boasting of a murder, followed by a discussion of vampire belief.",
+    "note": "",
+    "anchor": "A certain soldier was allowed to go home on furlough."
+   },
+   {
+    "i": 11,
+    "label": "The Hasty Word",
+    "recap": "A tale from the section on demons, about a poor couple's son whose rash wish to marry anyone leads him into the devil's power.",
+    "note": "",
+    "anchor": "In a certain village there lived an old couple in great poverty,"
+   }
+  ]
+ }
+}

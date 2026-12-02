@@ -1,0 +1,80 @@
+{
+ "id": "23349",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were garbled text fragments; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a footnote fragment, not a chapter name",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section 63",
+   "new": "The Early Gods and Their Worship",
+   "anchor": "section 63. [201] \"St. George and the Parilia,\" in _Revue"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-text",
+   "index": 2,
+   "part_field": "label",
+   "old": "Introduction — I Should Be Inclined To Look On It As Coming In With The",
+   "new": "New Gods and the State Religion",
+   "anchor": "introduction. I should be inclined to look on it as"
+  }
+ ],
+ "page": {
+  "hook": "A scholar's lectures on the religious life of ancient Rome, from household rites to state worship.",
+  "era": "Ancient Rome, earliest times to Augustus",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned lectures in long footnoted paragraphs; the book moves slowly and discusses evidence far more than it narrates events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "religion",
+   "ritual",
+   "Rome",
+   "belief",
+   "duty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author's preface, then Lectures I to V on defining religion, taboo, magic, the family's worship and the calendar of Numa.",
+    "anchor": "PREFACE Lord Gifford in founding his lectureship directed that the"
+   },
+   {
+    "i": 1,
+    "label": "Section 63",
+    "recap": "",
+    "note": "Lectures VI to IX on the early gods, Roman worship without images, priestly law, sacrifice and purifying rites.",
+    "anchor": "section 63. [201] \"St. George and the Parilia,\" in _Revue"
+   },
+   {
+    "i": 2,
+    "label": "Introduction — I Should Be Inclined To Look On It As Coming In With The",
+    "recap": "",
+    "note": "Sacred boundaries, foreign gods arriving in Rome, the Capitoline temple, priestly formalism and the rites ordered in the Hannibalic war.",
+    "anchor": "introduction. I should be inclined to look on it as"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "The last lecture on what Roman religion left to early Christianity in words, forms and order, and how Christianity added morality.",
+    "anchor": "CONCLUSION \"A time of spiritual awakening, of a calling to"
+   }
+  ]
+ }
+}

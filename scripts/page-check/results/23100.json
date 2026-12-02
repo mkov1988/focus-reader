@@ -1,0 +1,93 @@
+{
+ "id": "23100",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part notes and the last title did not match where the parts begin; hook, era, voice, moods, pacing and themes are fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the first-edition preface, not the paradoxes",
+   "index": 0,
+   "part_field": "note",
+   "old": "The numbered paradoxes begin: Buridan's ass, Michael Scott's devils, early circle-squarers, and the author's reviews of odd books.",
+   "new": "Mrs. De Morgan's preface explaining how she came to edit her late husband's unfinished work.",
+   "anchor": "Volume I DOVER PUBLICATIONS, INC., NEW YORK * * *"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part runs from the preface through most of the paradoxes",
+   "index": 1,
+   "part_field": "note",
+   "old": "The editor's preface to the second edition: how the text, captions and notes were handled, with thanks to helpers.",
+   "new": "A later editor's preface, then the paradoxes begin: Buridan's ass, Michael Scott's devils, early circle-squarers and De Morgan's reviews of odd books.",
+   "anchor": "PREFACE TO THE SECOND EDITION. If Mrs. De Morgan felt"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is explanatory notes, not a conclusion",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Notes",
+   "anchor": "conclusion. [514] The full title is: _Nouvelle theorie des paralleles,"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "notes here start at 514, not 298",
+   "index": 2,
+   "part_field": "note",
+   "old": "Explanatory notes numbered 298 to 823, then a list of corrections to the printed original.",
+   "new": "The editor's explanatory notes on the people and books mentioned, continuing to the end.",
+   "anchor": "conclusion. [514] The full title is: _Nouvelle theorie des paralleles,"
+  }
+ ],
+ "page": {
+  "hook": "De Morgan's witty collection of paradoxes, quarrels and arguments drawn from his periodical writing.",
+  "era": "Victorian England, 1870s periodical writing",
+  "voice": "other",
+  "moods": [
+   "funny",
+   "philosophical"
+  ],
+  "pacing": "Short, witty notices that jump from one book, crank or anecdote to the next, with long quotations and a dry notes section at the end.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "paradox",
+   "mathematics",
+   "science",
+   "eccentrics",
+   "controversy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "The numbered paradoxes begin: Buridan's ass, Michael Scott's devils, early circle-squarers, and the author's reviews of odd books.",
+    "anchor": "Volume I DOVER PUBLICATIONS, INC., NEW YORK * * *"
+   },
+   {
+    "i": 1,
+    "label": "Preface — To The Second Edition",
+    "recap": "",
+    "note": "The editor's preface to the second edition: how the text, captions and notes were handled, with thanks to helpers.",
+    "anchor": "PREFACE TO THE SECOND EDITION. If Mrs. De Morgan felt"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Explanatory notes numbered 298 to 823, then a list of corrections to the printed original.",
+    "anchor": "conclusion. [514] The full title is: _Nouvelle theorie des paralleles,"
+   }
+  ]
+ }
+}

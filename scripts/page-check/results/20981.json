@@ -1,0 +1,134 @@
+{
+ "id": "20981",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described only the opening frame, era was wrong, Harry's cast line misstated what he knows, and one recap gave away the visitor's news.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the short opening frame, not the book about Harry and Blent",
+   "old": "An elderly editor of diaries must decide whether a passage from his late friend's journal should be printed at all.",
+   "new": "A witty society drama of a proud young heir, an inquisitive neighbour, and the ancient English house whose ownership may not be his."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "set in England, not continental Europe",
+   "old": "Victorian London and continental Europe",
+   "new": "Late-Victorian England"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Harry knows his position is not secure",
+   "index": 0,
+   "old": "Harry Tristram, young heir of Blent Hall who believes his title is secure",
+   "new": "Harry Tristram, proud young heir of Blent Hall"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says what the visitor's news is and what it means",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Colonel Edge calls on Harry with news about the death of Sir Randolph Edge, which bears on Harry's standing and his cousin's claim.",
+   "new": "Colonel Wilmot Edge, a cold, methodical stranger, calls on Harry about a matter from his family's past.",
+   "anchor": "There was nothing very remarkable about Colonel Wilmot Edge."
+  }
+ ],
+ "page": {
+  "hook": "An elderly editor of diaries must decide whether a passage from his late friend's journal should be printed at all.",
+  "era": "Victorian London and continental Europe",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "funny"
+  ],
+  "pacing": "Talky and witty, with long drawing-room dialogue and dry narration, punctuated by sharp quarrels and tense night scenes at Blent; steady and eventful rather than hurried.",
+  "pace": 3,
+  "cast": [
+   "Harry Tristram, young heir of Blent Hall who believes his title is secure",
+   "Cecily Gainsborough, a poor cousin from London who has never seen Blent",
+   "Mina Zabriska, a sharp young widow who rents Merrion Lodge across the river",
+   "Mr Jenkinson Neeld, elderly editor of a dead friend's diary",
+   "Major Duplay, Mina's uncle, a half-pay Swiss officer",
+   "William Iver, wealthy builder of Fairholme and father of Janie"
+  ],
+  "themes": [
+   "inheritance",
+   "secrecy",
+   "honour",
+   "class",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An Editor's Blue Pencil",
+    "recap": "An elderly editor reads a passage in his late friend's diary about a disputed birth and weighs whether it should be printed.",
+    "note": "",
+    "anchor": "Mr Jenkinson Neeld was an elderly man of comfortable private means; he"
+   },
+   {
+    "i": 1,
+    "label": "Words on the Hill Road",
+    "recap": "Stung by Harry's rudeness, Mina lets her uncle Major Duplay hear a suspicion that could threaten Harry's right to his title.",
+    "note": "",
+    "anchor": "Suppose he wasn't Tristram of Blent at all?"
+   },
+   {
+    "i": 2,
+    "label": "Cecily by the Pool",
+    "recap": "Cecily Gainsborough, a poor cousin who has never seen Blent, arrives for a funeral and walks alone by the Pool.",
+    "note": "",
+    "anchor": "Yet in her heart she was on fire with an excitement which Sloyd"
+   },
+   {
+    "i": 3,
+    "label": "The Long Gallery",
+    "recap": "Cecily asks to see the Long Gallery at Blent, and Harry hesitates before agreeing to take her there at night.",
+    "note": "",
+    "anchor": "On the evening of the day when Major Duplay went to Fairholme, the two"
+   },
+   {
+    "i": 4,
+    "label": "Mina Under Questioning",
+    "recap": "Iver and Duplay press Mina for what she knows about Harry, and she resists their threats of the law.",
+    "note": "",
+    "anchor": "My mother told it me just as a bit of gossip."
+   },
+   {
+    "i": 5,
+    "label": "Talk Over the Title",
+    "recap": "Friends of the family press Harry to accept a viscountcy that is meant to settle the question of the family name.",
+    "note": "",
+    "anchor": "Well, that did seem to be Mr Disney's view,"
+   },
+   {
+    "i": 6,
+    "label": "A Visitor With News",
+    "recap": "Colonel Edge calls on Harry with news about the death of Sir Randolph Edge, which bears on Harry's standing and his cousin's claim.",
+    "note": "",
+    "anchor": "There was nothing very remarkable about Colonel Wilmot Edge."
+   },
+   {
+    "i": 7,
+    "label": "A Hard Exchange",
+    "recap": "Harry and Cecily quarrel in the garden at Blent over what he has kept from her, and each lays blame on the other.",
+    "note": "",
+    "anchor": "In his most business-like tones, with no more gesture than a pointing of"
+   },
+   {
+    "i": 8,
+    "label": "Mina Looks Back",
+    "recap": "Mina talks with Lady Evenswood about the Tristrams and the next generation, with the future of Blent still to be settled.",
+    "note": "",
+    "anchor": "Major Duplay had taken a flat in town, and Mina had come up to"
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "23200",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook called the book a single essay on schools, but it is a journal volume; the first part's note covered only the January issue.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes one essay, but the book is a full year of a journal with many articles",
+   "old": "A historical essay on how schools for Black Americans were started, then blocked, in the early United States.",
+   "new": "A year of a scholarly journal on Black history: articles, documents and reviews on education, slavery, migration and freedom in America and Canada."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part runs to the halfway point and covers more than the January issue",
+   "index": 0,
+   "part_field": "note",
+   "old": "The January 1920 issue: articles on Black education, fugitives in Canada, Richard Hill, and Reconstruction officeholders.",
+   "new": "The journal's 1920 issues: articles on Black education, migration to Canada, Missouri schools, Nat Turner's aftermath, plus documents and reviews.",
+   "anchor": "Volume V 1920 Table of Contents Vol V--January, 1920--No. 1"
+  }
+ ],
+ "page": {
+  "hook": "A historical essay on how schools for Black Americans were started, then blocked, in the early United States.",
+  "era": "Colonial and antebellum America",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "Dense and documentary, with statistics, footnotes, printed letters and legal opinions, livened by vivid accounts of escapes, pursuits and court cases.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Slavery",
+   "Education",
+   "Freedom",
+   "Law",
+   "Reconstruction"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume V",
+    "recap": "",
+    "note": "The January 1920 issue: articles on Black education, fugitives in Canada, Richard Hill, and Reconstruction officeholders.",
+    "anchor": "Volume V 1920 Table of Contents Vol V--January, 1920--No. 1"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author explains how archive research in Ottawa grew into this study of slavery in Canada.",
+    "anchor": "PREFACE When engaged in a certain historical inquiry, I found"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Slavery before the British conquest: French law, the Panis, and early slave sales in Quebec.",
+    "anchor": "CHAPTER I BEFORE THE CONQUEST That slavery existed in Canada"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Early British rule: the Somerset case, slaves carried off in war, and runaways in Quebec.",
+    "anchor": "CHAPTER II THE EARLY BRITISH PERIOD When Canada passed under"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Slavery after the peace: arrivals from the United States, sales, marriages and advertisements.",
+    "anchor": "CHAPTER III AFTER THE PEACE Early in the summer of"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Lower Canada: failed bills to abolish slavery and court cases that freed escaped slaves.",
+    "anchor": "CHAPTER IV LOWER CANADA The Province of Lower Canada continued"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Upper Canada: the Chloe Cooley case and the 1793 Act that ended slave imports and slavery gradually.",
+    "anchor": "CHAPTER V UPPER CANADA--EARLY PERIOD The first Parliament of the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Fugitive slaves in Upper Canada: pursuit by owners, the Anderson case, and refugees settling.",
+    "anchor": "CHAPTER VI THE FUGITIVE SLAVE IN UPPER CANADA Before the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Slavery in Nova Scotia, New Brunswick and Prince Edward Island: owners, court cases and sales.",
+    "anchor": "CHAPTER VII SLAVERY IN THE MARITIME PROVINCES The French population"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "How slavery ended in each Canadian province, compared with the United States.",
+    "anchor": "CHAPTER VIII GENERAL OBSERVATIONS The curse of Negro slavery affected"
+   }
+  ]
+ }
+}

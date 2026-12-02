@@ -1,0 +1,56 @@
+{
+ "slug": "adventures-of-huckleberry-finn",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Wrong Boat To Board": [
+   "694-word span, over guidance but one continuous scene"
+  ],
+  "But The Books Say": [
+   "worst span in the set: the anchor lands ~280 words too late, so the loose board, 'infant-schooliest', sawing the bed-leg, swallowing the sawdust, the rope ladder to the battlements and the moat are ALL outside the span, and the passage opens mid-argument on a dangling 'it'. Move the anchor to 'Hain't we got to saw the leg of Jim's bed off'. Also two small drifts: Tom WISHES there were a moat rather than wanting to dig one, and 'out in nine seconds' is an invented number (text just has 'wrench off the board')"
+  ],
+  "Tom Was The Gladdest Of All": [
+   "the fifteen armed farmers are counted in the setting-room, not the shed; some of them are then locked into the cabin, so 'fifteen men with guns in the shed' is loose but not wrong"
+  ]
+ },
+ "beats": [
+  {
+   "title": "Wrong Boat To Board",
+   "action": "keep",
+   "why": "Note is only about length. It's one continuous scene, and the anchor, endAnchor and quote all match the text (lines 2918–2995). The upper berth, the two-hour wreck plan and 'good morals' are all in the book."
+  },
+  {
+   "title": "But The Books Say",
+   "action": "fix",
+   "why": "The anchor started ~280 words late, so I moved it to 'Hain't we got to saw the leg of Jim's bed off'. The loose window board is from an earlier chapter (34), and 'infant-schooliest' is Tom's answer to lifting the bed to slip the chain off, so I swapped the board line for that. I removed the invented 'nine seconds'. I kept 'wanted to dig a moat': the text says 'we'll dig one', so the note is wrong on that point.",
+   "beat": {
+    "title": "But The Books Say",
+    "modern": "Jim's chain is looped on a bed leg. you could literally lift the bed and slip it off. Tom says that's the infant-schooliest way of going at a thing. the correct method per the best authorities is: saw the bed-leg off, SWALLOW the sawdust, rope ladder to the battlements, break your leg in the moat. he wanted to dig a moat. he weighed sawing Jim's leg off, because some of the best authorities have done it, and ruled against it on grounds of insufficient necessity.",
+    "quote": "There ain’t necessity enough in this case",
+    "anchor": "Hain’t we got to saw the leg of Jim’s bed off, so",
+    "endAnchor": "in a pie; it’s mostly done that way. And I’ve et worse pies.",
+    "spice": 1,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Tom Was The Gladdest Of All",
+   "action": "fix",
+   "why": "The span started after the britches splinter and 'Answer, or I'll shoot!', so I moved the anchor back to where the men come into the cabin. The fifteen armed farmers are in the house's setting-room, not the shed, so I changed that line to say some of them came into the cabin.",
+   "beat": {
+    "title": "Tom Was The Gladdest Of All",
+    "modern": "fifteen farmers with guns in the house and some of them just walked into OUR cabin. we went out the hole and over the fence and Tom's britches caught a splinter and snapped it. somebody yelled answer or I'll shoot. we ran, they shot, the dogs turned out to be OUR dogs and just said howdy and kept going. got to the raft and told Jim he's a free man again. we were all glad as we could be. Tom was the gladdest of all, because he had a bullet in the calf of his leg.",
+    "anchor": "So in they come, but couldn’t see us in the dark, and most",
+    "endAnchor": "because he had a bullet in the calf of his leg.",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}

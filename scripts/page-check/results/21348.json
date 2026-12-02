@@ -1,0 +1,167 @@
+{
+ "id": "21348",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a cast line and two recaps that gave away outcomes, plus one garbled recap.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "tells how his promises turn out",
+   "index": 3,
+   "old": "Sir William Keith, the governor whose flattering promises turn out to be worth nothing.",
+   "new": "Sir William Keith, governor of the province, who takes a flattering interest in the young printer."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled sentence, a word is missing",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Back in Philadelphia he hopes for a quiet life of science and public affairs will not let him have it.",
+   "new": "Back in Philadelphia at fifty-six, he hopes for a quiet life of science, but public affairs keep pressing in.",
+   "anchor": "When Franklin came home he was fifty-six years old. By nature he was"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the episode comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Private letters he forwards to Boston are printed against his pledge, and the blame swings back toward him.",
+   "new": "Private letters from royal officials come into his hands, and he decides to send them to friends in Boston.",
+   "anchor": "The famous episode of the Hutchinson letters, occurring near the close"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the hearing goes",
+   "index": 8,
+   "part_field": "recap",
+   "old": "He stands through a hearing arranged as entertainment, listening to a solicitor-general abuse him.",
+   "new": "Called before the Privy Council over the letters, he arrives to find a hearing packed with hostile courtiers.",
+   "anchor": "Upon reflection Franklin was disposed to do without counsel, but Mr."
+  }
+ ],
+ "page": {
+  "hook": "The runaway printer's apprentice who talked back to Parliament, charmed France into an alliance, and rarely lost his temper in public.",
+  "era": "Revolutionary-era America and Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "adventurous"
+  ],
+  "pacing": "Deliberately quick over the famous boyhood, then dense and slow through the politics: long quotations from letters, footnotes, and pages of constitutional argument.",
+  "pace": 2,
+  "cast": [
+   "Benjamin Franklin, a printer's apprentice with an appetite for books, argument and self-improvement.",
+   "Josiah Franklin, his father, a Boston soap-boiler and candle-maker who first meant him for the pulpit.",
+   "James Franklin, his older brother and master, free with his fists and his newspaper.",
+   "Sir William Keith, the governor whose flattering promises turn out to be worth nothing.",
+   "Deborah Read, the girl who watches him walk up Market Street with a roll under each arm."
+  ],
+  "themes": [
+   "self-improvement",
+   "diplomacy",
+   "revolution",
+   "reputation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Boston boyhood",
+    "recap": "The family's arrival in Boston, and a restless boy taken out of school and bound apprentice to his brother.",
+    "note": "",
+    "anchor": "Franklin came from typical English stock. For three hundred years,"
+   },
+   {
+    "i": 1,
+    "label": "A stranger in Philadelphia",
+    "recap": "Arriving with almost nothing, he finds work as a printer and attracts the notice of the province's governor.",
+    "note": "",
+    "anchor": "In Philadelphia Franklin soon found opportunity to earn a living at his"
+   },
+   {
+    "i": 2,
+    "label": "The subscription library",
+    "recap": "He starts the long run of civic schemes that make him one of the town's foremost citizens.",
+    "note": "",
+    "anchor": "His first enterprise, of a quasi public nature, was the establishment of"
+   },
+   {
+    "i": 3,
+    "label": "Sent to London",
+    "recap": "The Assembly sends him across the Atlantic to argue a long-running quarrel over who should pay taxes.",
+    "note": "",
+    "anchor": "He was now selected by the Assembly to encounter the perils of crossing"
+   },
+   {
+    "i": 4,
+    "label": "Home at fifty-six",
+    "recap": "Back in Philadelphia he hopes for a quiet life of science and public affairs will not let him have it.",
+    "note": "",
+    "anchor": "When Franklin came home he was fifty-six years old. By nature he was"
+   },
+   {
+    "i": 5,
+    "label": "Back across the ocean",
+    "recap": "He sails for England again on a narrow errand that a new tax law quickly swallows whole.",
+    "note": "",
+    "anchor": "Franklin so hastened his preparations that he was ready to depart again"
+   },
+   {
+    "i": 6,
+    "label": "Questioned by Parliament",
+    "recap": "Summoned to the bar of the Commons, he is examined for days by friendly and hostile members alike.",
+    "note": "",
+    "anchor": "It was at this juncture that Franklin, who had been by no means idle"
+   },
+   {
+    "i": 7,
+    "label": "The Hutchinson letters",
+    "recap": "Private letters he forwards to Boston are printed against his pledge, and the blame swings back toward him.",
+    "note": "",
+    "anchor": "The famous episode of the Hutchinson letters, occurring near the close"
+   },
+   {
+    "i": 8,
+    "label": "The scene at the Cockpit",
+    "recap": "He stands through a hearing arranged as entertainment, listening to a solicitor-general abuse him.",
+    "note": "",
+    "anchor": "Upon reflection Franklin was disposed to do without counsel, but Mr."
+   },
+   {
+    "i": 9,
+    "label": "War at home",
+    "recap": "He lands to find fighting already begun and is at once loaded with more work than ever before.",
+    "note": "",
+    "anchor": "From the solitude of the ocean to the seething turmoil which Franklin"
+   },
+   {
+    "i": 10,
+    "label": "Minister in Paris",
+    "recap": "Fêted in France, he works toward an alliance while bad news and quarrelsome colleagues press on him.",
+    "note": "",
+    "anchor": "The enthusiastic reception of Franklin in France was responded to by him"
+   },
+   {
+    "i": 11,
+    "label": "Feeling out a peace",
+    "recap": "Quiet approaches from England begin arriving, nearly all of them addressed to him personally.",
+    "note": "",
+    "anchor": "The war had not been long waging before overtures and soundings"
+   },
+   {
+    "i": 12,
+    "label": "Last years at home",
+    "recap": "He returns to Philadelphia at seventy-nine, is immediately put back to work, and lives out his final years.",
+    "note": "",
+    "anchor": "On September 12, 1785, the ship brought Franklin into Delaware Bay, and"
+   }
+  ]
+ }
+}

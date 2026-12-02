@@ -1,0 +1,183 @@
+{
+ "id": "8419",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a too-narrow era, one spoiling title, and several part titles and recaps that did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the journals cover 1804 to 1806 across the whole West, not only spring 1804",
+   "old": "Missouri River, spring 1804",
+   "new": "American West, 1804–1806"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the title gives away Floyd's death before the part is read",
+   "index": 1,
+   "part_field": "label",
+   "old": "Floyd's Death and the Sioux",
+   "new": "Sergeant Floyd and the Sioux",
+   "anchor": "Sergeant Floyd much weaker and no better. Made Mr. Fauforn"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the fork decision comes before this part, which opens at the falls",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The captains choose the south fork as the true Missouri, Lewis reaches the Great Falls, and the party portages and builds new canoes.",
+   "new": "Lewis views the Great Falls, and the party faces a long, hard portage around them and must build new canoes above.",
+   "anchor": "I hurryed down the hill which was about 200"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Travellers Rest comes before the mountain crossing, not after it",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The party crosses the snowy mountains in hunger to Travellers Rest, then descends toward the Columbia by canoe through villages and rapids.",
+   "new": "From Travellers Rest the party crosses the snowy mountains in hunger, then descends toward the Columbia by canoe through villages and rapids.",
+   "anchor": "[Lewis, September 9, 1805] Monday September 9th 1805. Set out"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens after the party has reached the coast, as it looks for winter quarters",
+   "index": 7,
+   "part_field": "label",
+   "old": "Down the Columbia to the Sea",
+   "new": "Choosing Winter Quarters",
+   "anchor": "being now determined to go into Winter quarters as Soon"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the descent and the storms come before this part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The party descends the Columbia, is storm-bound on the shore, and chooses a winter site where Fort Clatsop is built.",
+   "new": "Short of food and worn by rain, the party looks for a winter site near the coast where game can sustain them.",
+   "anchor": "being now determined to go into Winter quarters as Soon"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens at the final arrival, after the events the recap lists",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Lewis is wounded and reunites with Clark; the combined party descends the Missouri through councils and a Teton standoff to St. Louis.",
+   "new": "On the last day, the party outfits a visiting chief, then sets out down the Mississippi toward St. Louis.",
+   "anchor": "[Clark, September 23, 1806] Thursday 23rd of Septr. 1806 we"
+  }
+ ],
+ "page": {
+  "hook": "Two explorers record each day's course, weather and company in plain journal entries as they ascend the river.",
+  "era": "Missouri River, spring 1804",
+  "voice": "diary",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Terse daily entries of course, weather and game alternate with long natural-history and ethnographic passages, enlivened by occasional councils, bear encounters and hardships.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "rivers",
+   "wilderness",
+   "diplomacy",
+   "survival"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Up the Missouri, 1804",
+    "recap": "The party leaves the River Dubois camp, rows up the Missouri past snags and sandbars, disciplines men at St. Charles, and meets the Otoe and Missouri chiefs at Council Bluff.",
+    "note": "",
+    "anchor": "Set out from Camp River a Dubois at 4 oClock P.M."
+   },
+   {
+    "i": 1,
+    "label": "Floyd's Death and the Sioux",
+    "recap": "Sergeant Floyd dies and is buried on a bluff, then the captains hold councils with Sioux chiefs and face a hostile standoff with the Tetons.",
+    "note": "",
+    "anchor": "Sergeant Floyd much weaker and no better. Made Mr. Fauforn"
+   },
+   {
+    "i": 2,
+    "label": "Fort Mandan Winter",
+    "recap": "The party meets the Mandan and Hidatsa, builds Fort Mandan, endures the winter, and leaves in April 1805 for the Yellowstone.",
+    "note": "",
+    "anchor": "This morning early we fixed on the site for our fortification"
+   },
+   {
+    "i": 3,
+    "label": "Past the Yellowstone",
+    "recap": "Lewis and Clark travel up the Missouri recording game and bear fights, nearly lose the white perogue, and reach the forks of the river.",
+    "note": "",
+    "anchor": "This morning I walked through the point formed by the junction of the"
+   },
+   {
+    "i": 4,
+    "label": "The Great Falls",
+    "recap": "The captains choose the south fork as the true Missouri, Lewis reaches the Great Falls, and the party portages and builds new canoes.",
+    "note": "",
+    "anchor": "I hurryed down the hill which was about 200"
+   },
+   {
+    "i": 5,
+    "label": "Seeking the Shoshone",
+    "recap": "Lewis goes ahead to find the Snake Indians, meets Cameahwait's band, and arranges horses to carry the baggage across the mountains.",
+    "note": "",
+    "anchor": "[Lewis, August 1, 1805] August 1st 1805 At half after"
+   },
+   {
+    "i": 6,
+    "label": "Over the Mountains",
+    "recap": "The party crosses the snowy mountains in hunger to Travellers Rest, then descends toward the Columbia by canoe through villages and rapids.",
+    "note": "",
+    "anchor": "[Lewis, September 9, 1805] Monday September 9th 1805. Set out"
+   },
+   {
+    "i": 7,
+    "label": "Down the Columbia to the Sea",
+    "recap": "The party descends the Columbia, is storm-bound on the shore, and chooses a winter site where Fort Clatsop is built.",
+    "note": "",
+    "anchor": "being now determined to go into Winter quarters as Soon"
+   },
+   {
+    "i": 8,
+    "label": "Winter at Fort Clatsop",
+    "recap": "Journals record camp life, a whale expedition, long notes on coastal peoples and wildlife, and Lewis's reasoning on the best route home.",
+    "note": "",
+    "anchor": "Capt Clark returned at to P.M. this evening with the"
+   },
+   {
+    "i": 9,
+    "label": "Up the Columbia, Spring 1806",
+    "recap": "The party leaves the fort, explores the Multnomah, struggles up the rapids, and buys horses for the overland journey.",
+    "note": "",
+    "anchor": "[Clark, March 26, 1806] Wednesday March 26th 1806 The wind"
+   },
+   {
+    "i": 10,
+    "label": "Recrossing the Bitterroots",
+    "recap": "After waiting for the snows, the party crosses the mountains with guides to Travellers Rest and divides into two parties.",
+    "note": "",
+    "anchor": "[Lewis, June 26, 1806] Thursday June 26th 1806. This morning"
+   },
+   {
+    "i": 11,
+    "label": "Home to St. Louis",
+    "recap": "Lewis is wounded and reunites with Clark; the combined party descends the Missouri through councils and a Teton standoff to St. Louis.",
+    "note": "",
+    "anchor": "[Clark, September 23, 1806] Thursday 23rd of Septr. 1806 we"
+   }
+  ]
+ }
+}

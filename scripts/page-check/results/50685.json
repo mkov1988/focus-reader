@@ -1,0 +1,230 @@
+{
+ "id": "50685",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing wrongly described the back matter as a rhyme index. Part 5's title gave away the sale and its recap did not fit the opening text. Parts 8–11 are word notes but were labeled as story events.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "the back matter is word notes, not a rhyme index",
+   "old": "A brisk, episodic verse retelling that covers many biblical events in short couplets, with moral asides and speeches, followed by a long rhyme index at the back.",
+   "new": "A brisk, episodic retelling in short rhyming couplets, covering many biblical events with moral asides and speeches."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the sale that happens in this part",
+   "index": 5,
+   "part_field": "label",
+   "old": "A Sale Among Brothers",
+   "new": "Reuben at the Pit",
+   "anchor": "Ioseph ſolde ðe breðere ten, for .xxx. plates to ðe chapmen"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens after the merchants have arrived",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Joseph's jealous brothers hold him in a pit, and Reuben tries to return to him while merchants approach.",
+   "new": "With Reuben away, the brothers decide what to do with Joseph, and Reuben hurries back to the pit to look for him.",
+   "anchor": "Ioseph ſolde ðe breðere ten, for .xxx. plates to ðe chapmen"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is line-by-line word notes, not the story",
+   "index": 8,
+   "part_field": "label",
+   "old": "Abram Musters His Men",
+   "new": "Notes: Abram's Rescue",
+   "anchor": "Abram caused himself to be well surrounded (well guarded)."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes on earlier lines",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Four kings have raided the land and carried off people and goods, and Abram arms his household to respond.",
+   "new": "Explanations of hard words and lines from the poem, here around Abram's pursuit of the four kings.",
+   "anchor": "Abram caused himself to be well surrounded (well guarded)."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes, not the story",
+   "index": 9,
+   "part_field": "label",
+   "old": "A Woman in the Desert",
+   "new": "Notes: Hagar in the Desert",
+   "anchor": "Knew her to be suffering sorely for thirst."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes on earlier lines",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Hagar and her son wander in the wilderness, weary and thirsty, with no water left.",
+   "new": "Explanations of hard words and lines from the poem, here around Hagar and her son in the wilderness.",
+   "anchor": "Knew her to be suffering sorely for thirst."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes, not the story",
+   "index": 10,
+   "part_field": "label",
+   "old": "Laban Comes After",
+   "new": "Notes: Jacob and Laban",
+   "anchor": "I was afraid it might occur to thee"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes on earlier lines",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Laban catches up with Jacob's household on the road and accuses him of theft.",
+   "new": "Explanations of hard words and lines from the poem, here around Laban's quarrel with Jacob.",
+   "anchor": "I was afraid it might occur to thee"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes, not the story",
+   "index": 11,
+   "part_field": "label",
+   "old": "Moses Grows Up",
+   "new": "Notes: Moses in Egypt",
+   "anchor": "The Ethiopian folk on Egypt came, And burnt, and slew, and vengeance took."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is word notes on earlier lines",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The grown Moses lives in Egypt while Ethiopian armies burn and slay across the land.",
+   "new": "Explanations of hard words and lines from the poem, here around Moses and the Ethiopian war.",
+   "anchor": "The Ethiopian folk on Egypt came, And burnt, and slew, and vengeance took."
+  }
+ ],
+ "page": {
+  "hook": "A rhyming Middle English poem retelling Genesis and Exodus, meant to teach ordinary listeners how to live as Christians.",
+  "era": "Biblical past, told in medieval England",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A brisk, episodic verse retelling that covers many biblical events in short couplets, with moral asides and speeches, followed by a long rhyme index at the back.",
+  "pace": 3,
+  "cast": [
+   "Adam, the first man, made from earth by God",
+   "Eve, Adam's wife, made from his side",
+   "Abram, a righteous man whom God calls from his homeland",
+   "Jacob, Isaac's younger son, a herdsman who serves Laban",
+   "Joseph, Jacob's son, whose dreams anger his brothers",
+   "Moses, a Hebrew raised in Egypt who will speak for God"
+  ],
+  "themes": [
+   "faith",
+   "obedience",
+   "exile",
+   "deliverance",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Poet's Plan",
+    "recap": "The poet announces a plain retelling of Genesis and Exodus for listeners who have never studied books.",
+    "note": "",
+    "anchor": "Then follows the Bible narrative of Genesis and Exodus, here and there"
+   },
+   {
+    "i": 1,
+    "label": "A Bright Angel",
+    "recap": "The proud angel Lucifer rebels against God in heaven, and others take his side.",
+    "note": "",
+    "anchor": "ðo wurð he drake ðat ear was knigt,"
+   },
+   {
+    "i": 2,
+    "label": "Crowd at the Door",
+    "recap": "Townsmen gather outside Lot's house at night, set on forcing their way in to reach his guests.",
+    "note": "",
+    "anchor": "Oc al ðat burgt folc ðat helde waſ on,"
+   },
+   {
+    "i": 3,
+    "label": "Laban's Bargain",
+    "recap": "Jacob has served Laban seven years for Rachel, and Laban now arranges the wedding night.",
+    "note": "",
+    "anchor": "Iacob wurð drunken, and euen cam, Laban bi nigt tog him liam;"
+   },
+   {
+    "i": 4,
+    "label": "Dinah Walks Abroad",
+    "recap": "Jacob's daughter Dinah goes out from home alone, and her outing brings trouble on the family.",
+    "note": "",
+    "anchor": "Hiſ dowter dina ðor miſ-dede, ghe nam leueles fro ðat ſtede"
+   },
+   {
+    "i": 5,
+    "label": "A Sale Among Brothers",
+    "recap": "Joseph's jealous brothers hold him in a pit, and Reuben tries to return to him while merchants approach.",
+    "note": "",
+    "anchor": "Ioseph ſolde ðe breðere ten, for .xxx. plates to ðe chapmen"
+   },
+   {
+    "i": 6,
+    "label": "Moses Faces the People",
+    "recap": "Pharaoh's new orders make the Hebrews' work harder, and the people turn on Moses, who prays to God.",
+    "note": "",
+    "anchor": "Ðo fleg ðiſ folc wið moyſen, And [he] to god made hiſe bimen"
+   },
+   {
+    "i": 7,
+    "label": "Snakes in the Wilderness",
+    "recap": "On the wilderness road the people are bitten by snakes, and Moses is given instructions by God.",
+    "note": "",
+    "anchor": "Moyſes ðor made a wirme of bras, And henget hege up-on a ſaft"
+   },
+   {
+    "i": 8,
+    "label": "Abram Musters His Men",
+    "recap": "Four kings have raided the land and carried off people and goods, and Abram arms his household to respond.",
+    "note": "",
+    "anchor": "Abram caused himself to be well surrounded (well guarded)."
+   },
+   {
+    "i": 9,
+    "label": "A Woman in the Desert",
+    "recap": "Hagar and her son wander in the wilderness, weary and thirsty, with no water left.",
+    "note": "",
+    "anchor": "Knew her to be suffering sorely for thirst."
+   },
+   {
+    "i": 10,
+    "label": "Laban Comes After",
+    "recap": "Laban catches up with Jacob's household on the road and accuses him of theft.",
+    "note": "",
+    "anchor": "I was afraid it might occur to thee"
+   },
+   {
+    "i": 11,
+    "label": "Moses Grows Up",
+    "recap": "The grown Moses lives in Egypt while Ethiopian armies burn and slay across the land.",
+    "note": "",
+    "anchor": "The Ethiopian folk on Egypt came, And burnt, and slew, and vengeance took."
+   }
+  ]
+ }
+}

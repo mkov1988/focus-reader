@@ -1,0 +1,151 @@
+{
+ "id": "25345",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook misdescribed the book; pacing and Philippina's cast line gave away later events; two recaps misdescribed their parts.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening, not the book's composer hero",
+   "old": "In a quiet German weaving town, a family's hopes for a child are worn down by hardship.",
+   "new": "A gifted, stubborn young composer from a small Franconian town struggles to make his music heard amid poverty, family strife and love."
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals later deaths, betrayals and a fire",
+   "old": "A long, talky, reflective novel of unhurried scenes that quickens through its later deaths, betrayals and fire, with slower stretches of interior thought and travelling.",
+   "new": "A long, talky, reflective novel of unhurried scenes, with slower stretches of interior thought and travelling, that gathers urgency as it goes."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals her secret thieving",
+   "index": 4,
+   "old": "Philippina Schimmelweis, Daniel's sly cousin, who steals and hides books",
+   "new": "Philippina Schimmelweis, Daniel's sly, watchful cousin"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text shows them avoiding each other, not drawn together",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Daniel and Eleanore are drawn together while Gertrude grows more distant and more worried.",
+   "new": "Daniel and Eleanore have fallen into a stubborn mutual silence, avoiding each other in the house Daniel shares with Gertrude.",
+   "anchor": "Daniel and Eleanore had reached a stage of mutual silence"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Philippina leaves the rat; Daniel comforts Eleanore",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Eleanore is frightened by a dead rat, and Daniel answers her coldly while Philippina listens outside.",
+   "new": "After eavesdropping at their door, Philippina leaves a dead rat that terrifies Eleanore, and Daniel tries to calm her.",
+   "anchor": "Philippina stood before the door, and listened to what they were saying."
+  }
+ ],
+ "page": {
+  "hook": "In a quiet German weaving town, a family's hopes for a child are worn down by hardship.",
+  "era": "Franconian weaving town, nineteenth century",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "A long, talky, reflective novel of unhurried scenes that quickens through its later deaths, betrayals and fire, with slower stretches of interior thought and travelling.",
+  "pace": 3,
+  "cast": [
+   "Daniel Nothafft, a gifted, headstrong young musician who clashes with his family",
+   "Jason Philip Schimmelweis, Daniel's uncle, an ambitious Nuremberg bookseller",
+   "Friedrich Benda, a scholar who befriends Daniel and lends him money",
+   "Eleanore Jordan, a quick, independent copyist and sister of Gertrude",
+   "Philippina Schimmelweis, Daniel's sly cousin, who steals and hides books",
+   "Eberhard von Auffenberg, a young baron who courts Eleanore and is in debt"
+  ],
+  "themes": [
+   "art",
+   "ambition",
+   "grief",
+   "betrayal",
+   "loneliness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Eschenbach, a Quiet Town",
+    "recap": "In a small walled town, a weaver and his wife long for a son while hard times press on the weaver's trade.",
+    "note": "",
+    "anchor": "The landscape shows many shades of green; deep forests, mostly"
+   },
+   {
+    "i": 1,
+    "label": "A Room Behind the Church",
+    "recap": "Daniel, now poor, takes a cheap room with a brush-maker's family in the old town.",
+    "note": "",
+    "anchor": "Daniel had rented a room of the brush-maker Hadebusch and his wife, who"
+   },
+   {
+    "i": 2,
+    "label": "Philippina's Hidden Store",
+    "recap": "Daniel's cousin Philippina secretly sells stolen books and hides the money in the attic while the family suspects others.",
+    "note": "",
+    "anchor": "For Philippina, who had been doing all the stealing, feared she might be"
+   },
+   {
+    "i": 3,
+    "label": "Life on the Road",
+    "recap": "A touring opera company struggles with debts, weak singers and a demanding impresario.",
+    "note": "",
+    "anchor": "The opera company made its rounds through the small cities that lie"
+   },
+   {
+    "i": 4,
+    "label": "Scorn for the Songs",
+    "recap": "Daniel's new songs meet a sneering review and a sharp rehearsal while money runs short at home.",
+    "note": "",
+    "anchor": "Wherever careworn Philistines and slothful materialists occupy the seats from which art"
+   },
+   {
+    "i": 5,
+    "label": "Silence Between Two",
+    "recap": "Daniel and Eleanore are drawn together while Gertrude grows more distant and more worried.",
+    "note": "",
+    "anchor": "Daniel and Eleanore had reached a stage of mutual silence"
+   },
+   {
+    "i": 6,
+    "label": "A Dead Rat at the Door",
+    "recap": "Eleanore is frightened by a dead rat, and Daniel answers her coldly while Philippina listens outside.",
+    "note": "",
+    "anchor": "Philippina stood before the door, and listened to what they were saying."
+   },
+   {
+    "i": 7,
+    "label": "A Silent Meeting",
+    "recap": "Eberhard goes to his father's room, and the two men face each other in tense silence.",
+    "note": "",
+    "anchor": "Eberhard walked over to him, and reached out his hand."
+   },
+   {
+    "i": 8,
+    "label": "Dorothea's Stories",
+    "recap": "Dorothea boasts to Philippina about past flirtations while Daniel tries to rein in her spending.",
+    "note": "",
+    "anchor": "Often she would tell stories of her life in Munich."
+   },
+   {
+    "i": 9,
+    "label": "Benda's Return",
+    "recap": "Benda returns from Africa and hesitates to visit his old friend Daniel, unsure what remains between them.",
+    "note": "",
+    "anchor": "Friedrich Benda was again in Europe. All the newspapers contained"
+   }
+  ]
+ }
+}

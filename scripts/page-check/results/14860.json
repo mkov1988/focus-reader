@@ -1,0 +1,137 @@
+{
+ "id": "14860",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three parts had false Prologue/Preface/Conclusion titles and no notes, and the Volume II note was cut off.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a prologue; mid-journal entries from April 1827",
+   "index": 1,
+   "part_field": "label",
+   "old": "Prologue — Some Of The Country Folks Assembled, And Our Party Was",
+   "new": "Journal, April 1827",
+   "anchor": "prologue. Some of the country folks assembled, and our party"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Journal entries from spring 1827, with Scott following the political news while working on his life of Napoleon.",
+   "anchor": "prologue. Some of the country folks assembled, and our party"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note cut off",
+   "index": 2,
+   "part_field": "note",
+   "old": "Journal from 1827 to 1832: debts and copyright sales, declining health, a voyage to Malta, and arrival in Naples and Rome, plus appendices and",
+   "new": "Journal from 1827 to 1832: debts and copyright sales, declining health, a voyage to Malta, and arrival in Naples and Rome, plus appendices.",
+   "anchor": "VOLUME II BURT FRANKLIN NEW YORK Published by BURT FRANKLIN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a preface; a journal entry mid-volume",
+   "index": 3,
+   "part_field": "label",
+   "old": "Preface — I Am In The Sentiments Towards The Public That The Buffoon",
+   "new": "Journal Continued",
+   "anchor": "Preface. I am in the sentiments towards the public that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Further journal entries, beginning with Scott's thoughts on adding notes to his novels for his readers.",
+   "anchor": "Preface. I am in the sentiments towards the public that"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a conclusion; a journal entry mid-volume",
+   "index": 4,
+   "part_field": "label",
+   "old": "Conclusion — For The Next, We Must First See How This Goes Off. In Fine,",
+   "new": "Journal, Mid-April Onward",
+   "anchor": "conclusion. For the next, we must first see how this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Further journal entries, beginning with Scott weighing a publishing bargain and his hopes of clearing his debts.",
+   "anchor": "conclusion. For the next, we must first see how this"
+  }
+ ],
+ "page": {
+  "hook": "Walter Scott's private journal, kept in his final years and written in candid, sometimes weary entries.",
+  "era": "Abbotsford, Scotland, 1825 to 1832",
+  "voice": "diary",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Short, dated diary entries that are plain, talky and reflective, moving between work, money worries, visits and grief, with occasional longer descriptive passages.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "debt",
+   "work",
+   "grief",
+   "illness",
+   "duty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Journal from November 1825 to early 1827: Scott's financial ruin, his wife's death, the Napoleon book, and his trip to Paris.",
+    "anchor": "VOLUME I BURT FRANKLIN NEW YORK Published by BURT FRANKLIN"
+   },
+   {
+    "i": 1,
+    "label": "Prologue — Some Of The Country Folks Assembled, And Our Party Was",
+    "recap": "",
+    "note": "",
+    "anchor": "prologue. Some of the country folks assembled, and our party"
+   },
+   {
+    "i": 2,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Journal from 1827 to 1832: debts and copyright sales, declining health, a voyage to Malta, and arrival in Naples and Rome, plus appendices and",
+    "anchor": "VOLUME II BURT FRANKLIN NEW YORK Published by BURT FRANKLIN"
+   },
+   {
+    "i": 3,
+    "label": "Preface — I Am In The Sentiments Towards The Public That The Buffoon",
+    "recap": "",
+    "note": "",
+    "anchor": "Preface. I am in the sentiments towards the public that"
+   },
+   {
+    "i": 4,
+    "label": "Conclusion — For The Next, We Must First See How This Goes Off. In Fine,",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. For the next, we must first see how this"
+   }
+  ]
+ }
+}

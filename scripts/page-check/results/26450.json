@@ -1,0 +1,289 @@
+{
+ "id": "26450",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Contents page was labeled Section VII with no note, the era skipped the Roman start, and 'whimsical' did not fit the book.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Section VII",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section VII",
+   "new": "Contents",
+   "anchor": "SECTION VII _The Ville (N. of the Rue St. Antoine)--Tour"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for this part",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "List of the history chapters and walking-tour sections, with page numbers.",
+   "anchor": "SECTION VII _The Ville (N. of the Rue St. Antoine)--Tour"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book starts with Roman Lutetia, not medieval times",
+   "old": "Paris, from medieval times onward",
+   "new": "Roman Lutetia to early 1900s"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "whimsical does not fit a serious history full of massacres and wars",
+   "old": [
+    "contemplative",
+    "whimsical"
+   ],
+   "new": [
+    "contemplative",
+    "grim"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "A guide-history of Paris, from its origins through the monuments, museums and streets that stand today.",
+  "era": "Paris, from medieval times onward",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Plain and factual, moving from slow early history to brisk reign-by-reign events, then a steady walking tour of buildings, dates and artists.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Monarchy",
+   "Revolution",
+   "Architecture",
+   "Religion",
+   "History"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Second Edition",
+    "recap": "",
+    "note": "Preface to the 1911 second edition: demolitions of old Paris and the revision of the book.",
+    "anchor": "PREFACE TO THE SECOND EDITION The demolition of Old Paris"
+   },
+   {
+    "i": 1,
+    "label": "Section VII",
+    "recap": "",
+    "note": "",
+    "anchor": "SECTION VII _The Ville (N. of the Rue St. Antoine)--Tour"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Why Paris is the story of the French monarchy, and how the city shaped French learning and taste.",
+    "anchor": "INTRODUCTION The History of Paris, says Michelet, is the history"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Lutetia under Rome, the Gallic baths, Julian's stay, and early Christian missionaries in Paris.",
+    "anchor": "CHAPTER I _Gallo-Roman Paris_ The mediaeval scribe in the fulness"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Frankish conquest, St. Genevieve's protection of the city, Clovis's conversion, and Merovingian family murders.",
+    "anchor": "CHAPTER II _The Barbarian Invasions--St. Genevieve--The Conversion of Clovis--The Merovingian Dynasty_ In the Prologue to"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Carolingian rulers, Charlemagne's Paris, and the Norman sieges that left the city in ruins.",
+    "anchor": "CHAPTER III _The Carlovingians--The Great Siege of Paris by the Normans--The Germs of Feudalism_ Chaos"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Capetian kings, church power in Paris, rebuilding after the year 1000, and early serfdom disputes.",
+    "anchor": "CHAPTER IV _The Rise of the Capetian Kings and the Growth of Feudal Paris_ From"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Philip Augustus's paving and walls, St. Louis's justice, the Sainte Chapelle, and the mendicant orders.",
+    "anchor": "CHAPTER V _Paris under Philip Augustus and St. Louis_ During"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Gothic architecture, the rise of the University of Paris, its colleges, and its students' disorders.",
+    "anchor": "CHAPTER VI _Art and Learning at Paris_ Two epoch-making developments--the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Clash with Boniface VIII, the first States-General, the Templars' destruction, and the Parlement.",
+    "anchor": "CHAPTER VII _Conflict with Boniface VIII.--The States-General--The Destruction of the Knights-Templars--The Parlement_ In 1302 the"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Etienne Marcel's revolt, the Jacquerie, the Maillotins, Orleans murdered, and the Armagnac-Burgundian feud.",
+    "anchor": "CHAPTER VIII _Etienne Marcel--the English Invasions--The Maillotins--Murder of the Duke of Orleans--Armagnacs and Burgundians_ With"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Jeanne d'Arc, Paris under English rule, and the end of the English occupation.",
+    "anchor": "CHAPTER IX _Jeanne d'Arc--Paris under the English--End of the English Occupation_ The occupation of Paris"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Louis XI's reign and his unpopular reception in Paris, and the first printing presses set up in the city.",
+    "anchor": "CHAPTER X _Louis XI. at Paris--The Introduction of Printing_ Paris"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Francis I, the Renaissance in Paris, Italian artists, the royal college, and burnings of Lutherans.",
+    "anchor": "CHAPTER XI _Francis I.--The Renaissance at Paris_ The advent of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The rise of the Guises, the Amboise executions, and the Saint Bartholomew massacre in Paris.",
+    "anchor": "CHAPTER XII _Rise of the Guises--Huguenot and Catholic--the Massacre of St. Bartholomew_ \"Beware of Montmorency"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Henry III and the League, Henry IV's siege and conversion, his building works, and his assassination.",
+    "anchor": "CHAPTER XIII _Henry III.--The League--Siege of Paris by Henry IV.--His Conversion, Reign and Assassination_ When"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Richelieu and Mazarin, Louis XIII's reign, the Academie Francaise, and the Fronde uprising.",
+    "anchor": "CHAPTER XIV _Paris under Richelieu and Mazarin_ Before Coryat left"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Louis XIV's court, Versailles and Marly, the revocation of the Edict of Nantes, and the Louvre's east front.",
+    "anchor": "CHAPTER XV _The Grand Monarque--Versailles and Paris_ The century of"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The Regency and Louis XV: Law's bank collapse, Pompadour's influence, and neglect of the Louvre.",
+    "anchor": "CHAPTER XVI _Paris under the Regency and Louis XV.--The brooding Storm_ Under the regency of"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Louis XVI's reign, hardship and privilege, the Bastille, the Champ de Mars oath, and the monarchy's fall.",
+    "anchor": "CHAPTER XVII _Louis XVI.--The Great Revolution--Fall of the Monarchy_ Crowned"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The king's trial and execution, the Terror, the Convention's reforms, Napoleon's rise, and the church's return.",
+    "anchor": "CHAPTER XVIII _Execution of the King--Paris under the First Republic--the Terror--Napoleon--Revolutionary and Modern Paris_ An"
+   },
+   {
+    "i": 21,
+    "label": "Section I",
+    "recap": "",
+    "note": "Walk through the Cite island: Notre Dame, the Sainte-Chapelle and the Palais de Justice.",
+    "anchor": "SECTION I _The Cite--Notre Dame--The Sainte-Chapelle[178]--The Palais de Justice_[179] [Footnote"
+   },
+   {
+    "i": 22,
+    "label": "Section II",
+    "recap": "",
+    "note": "Left Bank streets around the Petit Pont, St Severin and the Latin Quarter.",
+    "anchor": "SECTION II _St. Julien le Pauvre--St. Severin--The Quartier Latin._ As"
+   },
+   {
+    "i": 23,
+    "label": "Section III",
+    "recap": "",
+    "note": "Ecole des Beaux Arts, St Germain des Pres, the Luxembourg, Cluny, the Sorbonne and the Pantheon.",
+    "anchor": "SECTION III _Ecole des Beaux Arts_[187]--_St. Germain des Pres_--_Cour du"
+   },
+   {
+    "i": 24,
+    "label": "Section IV",
+    "recap": "",
+    "note": "The Louvre's sculpture galleries: ancient, medieval and renaissance, and modern.",
+    "anchor": "SECTION IV _The Louvre[193]--Sculpture: Ground Floor._ [Footnote 193: The Louvre"
+   },
+   {
+    "i": 25,
+    "label": "Section V",
+    "recap": "",
+    "note": "The Louvre's picture galleries, by school, from Italian and Dutch to French.",
+    "anchor": "SECTION V _The Louvre (continued)--Pictures: First Floor._ (_a_) FOREIGN SCHOOLS."
+   },
+   {
+    "i": 26,
+    "label": "Section VI",
+    "recap": "",
+    "note": "The Hotel de Ville, St Gervais, the Bastille site and mansions near the Arsenal library.",
+    "anchor": "SECTION VI _The Ville (S. of the Rue St. Antoine)--The Hotel de Ville[222]--St. Gervais--Hotel Beauvais--Hotel"
+   },
+   {
+    "i": 27,
+    "label": "Section VII",
+    "recap": "",
+    "note": "Rue St Martin, St Merri, the Carnavalet museum, Place Royale and the Hotel de Sully.",
+    "anchor": "SECTION VII _The Ville (N. of the Rue St. Antoine)--Tour St. Jacques--Rue St. Martin--St. Merri--Rue de Venise--Les Billettes--Hotels du Soubise,[228]"
+   },
+   {
+    "i": 28,
+    "label": "Section VIII",
+    "recap": "",
+    "note": "Les Halles, Rue St Denis, St Eustache, the Cour des Miracles and St Germain l'Auxerrois.",
+    "anchor": "SECTION VIII _Rue St. Denis--Fontaine des Innocents--Tower of Jean sans Peur--Cour des Miracles--St. Eustache--The Halles--St. Germain l'Auxerrois._ From the Chatelet"
+   },
+   {
+    "i": 29,
+    "label": "Section IX",
+    "recap": "",
+    "note": "Palais Royal, Theatre Francais, Tuileries, Place de la Concorde and the Champs Elysees.",
+    "anchor": "SECTION IX _Palais Royal--Theatre Francais--Gardens and Cafes of the Palais Royal--Palais Mazarin (Bibliotheque Nationale)_[235]_--St. Roch--Vendome"
+   },
+   {
+    "i": 30,
+    "label": "Section X",
+    "recap": "",
+    "note": "The basilica of St Denis and the royal tombs inside it.",
+    "anchor": "SECTION X _The Basilica of St. Denis and the Monuments of the Kings, Queens and Princes of France._ No historical"
+   }
+  ]
+ }
+}
