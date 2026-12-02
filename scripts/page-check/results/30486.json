@@ -1,0 +1,148 @@
+{
+ "id": "30486",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed Caroline wrongly called orphaned, and spoilers in the titles of parts 6 and 7 and the recap of part 7.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "her mother is alive, so she is not an orphan",
+   "index": 0,
+   "old": "Caroline Helstone, the rector's eighteen-year-old orphaned niece, who quietly admires her cousin Robert Moore",
+   "new": "Caroline Helstone, the rector's eighteen-year-old niece, raised by him, who quietly admires her cousin Robert Moore"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away Caroline's illness",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Fever Takes Hold",
+   "new": "The West Wind Blows",
+   "anchor": "The future sometimes seems to sob a low warning of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Shirley refuses",
+   "index": 7,
+   "part_field": "label",
+   "old": "Suitors and Refusals",
+   "new": "Uncle and Niece",
+   "anchor": "Miss Keeldar and her uncle had characters that would not"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the clash ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Shirley's uncle pushes a suitable marriage on her, and she stands firm with fierce pride, risking his anger.",
+   "new": "Shirley's worldly uncle has come to Yorkshire set on marrying her well, and his despotic temper meets her love of freedom.",
+   "anchor": "Miss Keeldar and her uncle had characters that would not"
+  }
+ ],
+ "page": {
+  "hook": "Amid the unrest of Yorkshire's mills, two very different women meet a world of thwarted love and hard change.",
+  "era": "1810s Yorkshire",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "funny"
+  ],
+  "pacing": "Talky, ornate and wryly narrated, with long domestic conversations broken by brisk set-pieces of riot, night marches and ambush; the whole is steady rather than urgent.",
+  "pace": 3,
+  "cast": [
+   "Caroline Helstone, the rector's eighteen-year-old orphaned niece, who quietly admires her cousin Robert Moore",
+   "Robert Moore, a thin, dark, foreign-born mill owner at Hollow's Mill, bent on installing new machinery",
+   "Shirley Keeldar, a rich, spirited young heiress who owns Fieldhead",
+   "Mr. Helstone, the stern, blunt rector of Briarfield with a soldier's manner",
+   "Louis Moore, Robert's quiet, proud brother, tutor at Fieldhead",
+   "Hiram Yorke, a proud, blunt Yorkshire gentleman and Moore's friend"
+  ],
+  "themes": [
+   "Class",
+   "Love",
+   "Industry",
+   "Independence",
+   "Womanhood"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Prelude to Curates",
+    "recap": "The narrator sets a plain, unromantic tone and introduces the curates of the north of England in an earlier era.",
+    "note": "",
+    "anchor": "Of late years an abundant shower of curates has fallen"
+   },
+   {
+    "i": 1,
+    "label": "Riding Out to Stilbro' Moor",
+    "recap": "Mill owner Moore and the rector Helstone set out with a small party to help men attacked on the road, quarrelling over politics.",
+    "note": "",
+    "anchor": "Cheerfulness, it would appear, is a matter which depends fully"
+   },
+   {
+    "i": 2,
+    "label": "The Deputation",
+    "recap": "Moore faces angry cloth-dressers in his mill yard, who demand that the new machinery be removed while a mocking tailor stirs them on.",
+    "note": "",
+    "anchor": "Moore went out, chuckling dryly. He advanced into the yard,"
+   },
+   {
+    "i": 3,
+    "label": "Fieldhead and the Heiress",
+    "recap": "Caroline, pining for Moore and wasting with longing, is introduced to Shirley Keeldar, the spirited young heiress of Fieldhead.",
+    "note": "",
+    "anchor": "Yet Caroline refused tamely to succumb. She had native strength"
+   },
+   {
+    "i": 4,
+    "label": "Royd Lane",
+    "recap": "At Whitsuntide the Briarfield school procession meets a rival Dissenting column in a narrow lane, and each side prepares to make the other give way.",
+    "note": "",
+    "anchor": "And into the straits of Royd Lane they accordingly defiled."
+   },
+   {
+    "i": 5,
+    "label": "Marchers in the Night",
+    "recap": "Armed men halt outside the rectory in the dark and discuss their plans, while Caroline and Shirley listen from the garden wall.",
+    "note": "",
+    "anchor": "Towards midnight the teasing, monotonous bark of the house-dog disturbed"
+   },
+   {
+    "i": 6,
+    "label": "A Fever Takes Hold",
+    "recap": "Caroline falls ill after a walk home, and her health slowly worsens despite the doctor's visits.",
+    "note": "",
+    "anchor": "The future sometimes seems to sob a low warning of"
+   },
+   {
+    "i": 7,
+    "label": "Suitors and Refusals",
+    "recap": "Shirley's uncle pushes a suitable marriage on her, and she stands firm with fierce pride, risking his anger.",
+    "note": "",
+    "anchor": "Miss Keeldar and her uncle had characters that would not"
+   },
+   {
+    "i": 8,
+    "label": "Return to Stilbro'",
+    "recap": "Moore comes back to Yorkshire after his business troubles, and Yorke rides home with him, teasing him about the fortune he let slip.",
+    "note": "",
+    "anchor": "Everybody said it was high time for Mr. Moore to"
+   },
+   {
+    "i": 9,
+    "label": "Guests Who Linger",
+    "recap": "Shirley's relatives stay on at Fieldhead, and Louis Moore, who has given up his post as tutor, endures the household's tensions.",
+    "note": "",
+    "anchor": "Louis Moore's doubts respecting the immediate evacuation of Fieldhead by"
+   }
+  ]
+ }
+}

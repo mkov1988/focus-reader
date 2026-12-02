@@ -1,0 +1,148 @@
+{
+ "id": "44385",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era too narrow, Kezia's birth order wrong, café recap misdescribes the memory, and part 4's title and recap don't match the doctor flashback.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "many stories are set in France, England and Germany",
+   "old": "early 1900s New Zealand",
+   "new": "early 1900s, New Zealand and Europe"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Kezia is the middle daughter; Lottie is the youngest",
+   "index": 1,
+   "old": "Kezia, the sharp, imaginative younger Burnell daughter",
+   "new": "Kezia, the sharp, imaginative middle Burnell daughter"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the memory is of an English friend and his companion, not the narrator's own affair",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A narrator sits in a shabby café, reflecting on his bohemian self-image and an old love affair he cannot quite put aside.",
+   "new": "A Parisian writer sits in a shabby café, musing on his bohemian self-image until a scrap of paper stirs an old memory.",
+   "anchor": "I do not know why I have such a fancy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is a doctor's consultation, not a night scene",
+   "index": 4,
+   "part_field": "label",
+   "old": "A Quiet Night",
+   "new": "The Doctor's Advice",
+   "anchor": "In his study. Late summer. The Virginia creeper just on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is a flashback to a doctor's warning, not a sleepless night",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A husband lies awake beside his ailing wife, who frets about the move abroad and her own fears.",
+   "new": "Back home, a doctor tells Robert his wife needs a warmer climate for two years, and he must decide what that means for him.",
+   "anchor": "In his study. Late summer. The Virginia creeper just on"
+  }
+ ],
+ "page": {
+  "hook": "Mansfield's luminous stories catch families, houses, and small moments trembling with hidden feeling.",
+  "era": "early 1900s New Zealand",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "Short, shifting vignettes alternate lush description with clipped dialogue and interior drift, so the collection reads more as mood and social observation than plot.",
+  "pace": 2,
+  "cast": [
+   "Linda Burnell, the delicate, restless mother of the Burnell girls",
+   "Kezia, the sharp, imaginative younger Burnell daughter",
+   "Stanley Burnell, the self-satisfied, bluffly ambitious father",
+   "Bertha Young, a thirty-year-old wife brimming with unexplained joy",
+   "Robert Salesby, the reserved husband of an invalid wife at a hotel",
+   "Reginald Peacock, a vain singing teacher adored by his pupils"
+  ],
+  "themes": [
+   "marriage",
+   "desire",
+   "family",
+   "isolation",
+   "illusion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Leaving the Old House",
+    "recap": "The Burnell family prepares to leave town for a new country house, and the children are left with a neighbour while their mother is overwhelmed.",
+    "note": "",
+    "anchor": "There was not an inch of room for Lottie and"
+   },
+   {
+    "i": 1,
+    "label": "Musings in a Café",
+    "recap": "A narrator sits in a shabby café, reflecting on his bohemian self-image and an old love affair he cannot quite put aside.",
+    "note": "",
+    "anchor": "I do not know why I have such a fancy"
+   },
+   {
+    "i": 2,
+    "label": "A Thirtieth Birthday Feeling",
+    "recap": "Bertha Young, thirty and comfortably well-off, is flooded with unexplained joy as she prepares for a dinner party.",
+    "note": "",
+    "anchor": "Although Bertha Young was thirty she still had moments like"
+   },
+   {
+    "i": 3,
+    "label": "Hotel Verandah Afternoon",
+    "recap": "At a continental hotel, Mr. Salesby and his invalid wife sit in the garden, where her illness and his reserve shape the afternoon.",
+    "note": "",
+    "anchor": "He stood at the hall door turning the ring, turning"
+   },
+   {
+    "i": 4,
+    "label": "A Quiet Night",
+    "recap": "A husband lies awake beside his ailing wife, who frets about the move abroad and her own fears.",
+    "note": "",
+    "anchor": "In his study. Late summer. The Virginia creeper just on"
+   },
+   {
+    "i": 5,
+    "label": "Reginald's Morning",
+    "recap": "A vain singing teacher resents his wife's early wake-up call and looks forward to the pupils who adore him.",
+    "note": "",
+    "anchor": "If there was one thing that he hated more than"
+   },
+   {
+    "i": 6,
+    "label": "The Shy Painter",
+    "recap": "A shy painter in Paris becomes fixated on a thin girl in the building across the way and finds himself drawn into contact with her.",
+    "note": "",
+    "anchor": "He really was an impossible person. Too shy altogether. With"
+   },
+   {
+    "i": 7,
+    "label": "The Night Train",
+    "recap": "A young governess travels alone overnight to Munich, fending off rude fellow passengers and hoping to reach her new post safely.",
+    "note": "",
+    "anchor": "Oh, dear, how she wished that it wasn’t night-time. She’d"
+   },
+   {
+    "i": 8,
+    "label": "Monica's Restless Morning",
+    "recap": "Unsettled by a call from her lover, a restless woman drives to her hairdresser's and finds the shop strangely cold.",
+    "note": "",
+    "anchor": "From eight o’clock in the morning until about half-past eleven"
+   }
+  ]
+ }
+}

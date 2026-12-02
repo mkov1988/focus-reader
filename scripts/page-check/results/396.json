@@ -1,0 +1,96 @@
+{
+ "id": "396",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook wrongly called the king jealous, and part 4's title gave away the princess learning the secret.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the king is never jealous; he is angry at his daughter's lover",
+   "old": "A jealous king's cruel arena forces an impossible choice between love and death.",
+   "new": "A semi-barbaric king's cruel arena forces an impossible choice between love and death."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that the princess gets the secret of the doors",
+   "index": 4,
+   "part_field": "label",
+   "old": "A Secret Bought",
+   "new": "Eyes on the Princess",
+   "anchor": "As the youth advanced into the arena he turned, as"
+  }
+ ],
+ "page": {
+  "hook": "A jealous king's cruel arena forces an impossible choice between love and death.",
+  "era": "half-barbaric ancient kingdom",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "romantic"
+  ],
+  "pacing": "Ornate, talkative exposition builds into a tightly focused, tense climax, then ends abruptly with a question put to the reader.",
+  "pace": 3,
+  "cast": [
+   "Princess, the king's fiery, imperious daughter, who loves a courtier of lower birth",
+   "Youth, a handsome, brave courtier of humble birth who loves the princess",
+   "King, a semi-barbaric ruler who treats justice as public entertainment",
+   "Lady, a fair courtier of the kingdom, whom the king has chosen as a possible bride for the youth"
+  ],
+  "themes": [
+   "jealousy",
+   "love",
+   "justice",
+   "fate",
+   "cruelty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Capricious Monarch",
+    "recap": "A semi-barbaric king who turns his whims into law rules his kingdom and loves order, ornament, and public spectacle.",
+    "note": "",
+    "anchor": "In the very olden time there lived a semi-barbaric king,"
+   },
+   {
+    "i": 1,
+    "label": "The Arena of Doors",
+    "recap": "The king's arena offers accused subjects a choice between two identical doors, and what waits behind each is unknown to them.",
+    "note": "",
+    "anchor": "When all the people had assembled in the galleries, and"
+   },
+   {
+    "i": 2,
+    "label": "A Forbidden Romance",
+    "recap": "The king discovers that his daughter loves a humble but worthy courtier, and the young man is imprisoned to await his trial.",
+    "note": "",
+    "anchor": "This semi-barbaric king had a daughter as blooming as his"
+   },
+   {
+    "i": 3,
+    "label": "The Day of Trial",
+    "recap": "The whole kingdom gathers in the arena to watch the young man face the twin doors, with everything at stake.",
+    "note": "",
+    "anchor": "The appointed day arrived. From far and near the people"
+   },
+   {
+    "i": 4,
+    "label": "A Secret Bought",
+    "recap": "The princess, determined to know the truth, learns what lies behind each door, and she has her own feelings about the lady and the tiger.",
+    "note": "",
+    "anchor": "As the youth advanced into the arena he turned, as"
+   },
+   {
+    "i": 5,
+    "label": "The Door Chosen",
+    "recap": "The youth looks to the princess for guidance, and the crowd holds its breath as he steps toward a door.",
+    "note": "",
+    "anchor": "He turned, and with a firm and rapid step he"
+   }
+  ]
+ }
+}

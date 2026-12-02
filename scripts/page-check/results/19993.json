@@ -1,0 +1,71 @@
+{
+ "id": "19993",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice said verse for a mixed anthology, and Part II's note gave away the poem's ending.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mixed anthology of prose tales and verse, not all verse",
+   "old": "verse",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how Mabel's poem ends",
+   "index": 2,
+   "part_field": "note",
+   "old": "Mabel does her errands, is rewarded by a fairy lady and a sky-blue bird, and comes home with three fairy blessings.",
+   "new": "Mabel reaches her grandmother's cottage and sets about the day's errands on midsummer day.",
+   "anchor": "PART II Away tripped little Mabel, With the wheaten cake"
+  }
+ ],
+ "page": {
+  "hook": "A treasury of fairy tales, verses, and legends gathered for the wondering years of childhood.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "cozy",
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Brisk and varied, moving quickly among short rhymes, poems, fables and fairy tales from many lands, in plain, direct wording with frequent repetition.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "Childhood",
+   "Fairy",
+   "Kindness",
+   "Cleverness",
+   "Fables"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The editors argue that books are household necessities and preview this volume's rhymes, tales, poems and fables.",
+    "anchor": "INTRODUCTION Since this series of books is intended for all"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "Mabel's mother sends her to her grandmother with food, listing chores and fairy warnings she must heed.",
+    "anchor": "PART I \"Arise, my maiden, Mabel,\" The mother said; \"arise,"
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "Mabel does her errands, is rewarded by a fairy lady and a sky-blue bird, and comes home with three fairy blessings.",
+    "anchor": "PART II Away tripped little Mabel, With the wheaten cake"
+   }
+  ]
+ }
+}

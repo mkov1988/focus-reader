@@ -1,0 +1,386 @@
+{
+ "id": "39272",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three fixes: a truncated part title, a missing Preface note, and a cut-off theme.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of the opening sentence",
+   "index": 28,
+   "part_field": "label",
+   "old": "Conclusion — When The Potential Of A Sphere, Instead Of Being Steady, Is",
+   "new": "Chapter XXVII (continued)",
+   "anchor": "conclusion. When the potential of a sphere, instead of being"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing for a non-story part",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Why new methods of power transmission and lighting matter, and what this record of Tesla's work covers.",
+   "anchor": "PREFACE. The electrical problems of the present day lie largely"
+  },
+  {
+   "field": "themes",
+   "kind": "broken",
+   "why": "'alternating' is a cut-off phrase",
+   "old": [
+    "electricity",
+    "invention",
+    "alternating",
+    "light",
+    "motors"
+   ],
+   "new": [
+    "electricity",
+    "invention",
+    "alternating current",
+    "light",
+    "motors"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "The life and pioneering electrical work of Nikola Tesla, master of polyphase currents.",
+  "era": "19th century",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Dense, technical and largely expository, with brief stretches of biography and lecture drama amid long descriptions of apparatus, experiments and theory.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "electricity",
+   "invention",
+   "alternating",
+   "light",
+   "motors"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. The electrical problems of the present day lie largely"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Tesla's birth, schooling, move to America and Edison work, arc lighting, and early polyphase efforts.",
+    "anchor": "CHAPTER I. BIOGRAPHICAL AND INTRODUCTORY. As an introduction to the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Overview of the rotating field principle, multiphase ideas, and early motor efficiency tests.",
+    "anchor": "CHAPTER II. A NEW SYSTEM OF ALTERNATING CURRENT MOTORS AND TRANSFORMERS. The present section of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Tesla's 1888 institute paper on the rotating magnetic field, synchronous motors, and transformers.",
+    "anchor": "CHAPTER III. THE TESLA ROTATING MAGNETIC FIELD.--MOTORS WITH CLOSED CONDUCTORS.--SYNCHRONIZING MOTORS.--ROTATING FIELD TRANSFORMERS. The best"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Modifications of polyphase systems, including series and parallel operation of motors.",
+    "anchor": "CHAPTER IV. MODIFICATIONS AND EXPANSIONS OF THE TESLA POLYPHASE SYSTEMS. In his earlier papers and"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Adapting continuous-current generators with collecting rings to produce polyphase currents.",
+    "anchor": "CHAPTER V. UTILIZING FAMILIAR TYPES OF GENERATOR OF THE CONTINUOUS"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Setting motor speed through pole counts and generator and exciter arrangements.",
+    "anchor": "CHAPTER VI. METHOD OF OBTAINING DESIRED SPEED OF MOTOR OR GENERATOR. With the object of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "A rotary regulator that varies induced current to control motor speed and reversal.",
+    "anchor": "CHAPTER VII. REGULATOR FOR ROTARY CURRENT MOTORS. An interesting device"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Self-starting synchronizing motors switched between starting and running connections.",
+    "anchor": "CHAPTER VIII. SINGLE CIRCUIT, SELF-STARTING SYNCHRONIZING MOTORS. In the first"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Converting a double-current motor to single-current operation once it reaches synchronous speed.",
+    "anchor": "CHAPTER IX. CHANGE FROM DOUBLE CURRENT TO SINGLE CURRENT MOTOR. A description is given elsewhere"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Motors using an artificially secured current lag through self-induction in their circuits.",
+    "anchor": "CHAPTER X. MOTOR WITH \"CURRENT LAG\" ARTIFICIALLY SECURED. One of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "A second method of turning a torque motor into a synchronizing motor, using shunts.",
+    "anchor": "CHAPTER XI. ANOTHER METHOD OF TRANSFORMATION FROM A TORQUE TO A SYNCHRONIZING MOTOR. In a"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "A motor that relies on magnetic lag, or hysteresis, to produce rotation.",
+    "anchor": "CHAPTER XII. \"MAGNETIC LAG\" MOTOR. The following description deals with"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Phase difference produced by magnetically shielding one set of field magnets.",
+    "anchor": "CHAPTER XIII. METHOD OF OBTAINING DIFFERENCE OF PHASE BY MAGNETIC SHIELDING. In that class of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "A single-phase motor using angular displacement of laminations to produce torque.",
+    "anchor": "CHAPTER XIV. TYPE OF TESLA SINGLE-PHASE MOTOR. Up to this"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Motors whose coils differ in self-induction and resistance to set the phase difference.",
+    "anchor": "CHAPTER XV. MOTORS WITH CIRCUITS OF DIFFERENT RESISTANCE. As has"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Equal magnetic energies in field and armature are argued to give the best efficiency.",
+    "anchor": "CHAPTER XVI. MOTOR WITH EQUAL MAGNETIC ENERGIES IN FIELD AND ARMATURE. Let it be assumed"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Arrangements using secondary poles to make armature and field magnetic maxima coincide.",
+    "anchor": "CHAPTER XVII. MOTORS WITH COINCIDING MAXIMA OF MAGNETIC EFFECT IN ARMATURE AND FIELD. In this"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "A motor exploiting delayed magnetization between the inner and outer parts of an iron core.",
+    "anchor": "CHAPTER XVIII. MOTOR BASED ON THE DIFFERENCE OF PHASE IN THE MAGNETIZATION OF THE INNER AND OUTER PARTS OF AN IRON CORE. It is well"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "An induction motor whose primary and secondary circuits differ in self-induction.",
+    "anchor": "CHAPTER XIX. ANOTHER TYPE OF TESLA INDUCTION MOTOR. It will"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Combined synchronizing and torque motors, with one bringing the other up to speed.",
+    "anchor": "CHAPTER XX. COMBINATIONS OF SYNCHRONIZING MOTOR AND TORQUE MOTOR. In"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "A motor with a condenser in the armature circuit to counter self-induction.",
+    "anchor": "CHAPTER XXI. MOTOR WITH A CONDENSER IN THE ARMATURE CIRCUIT. We now come to a"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "A condenser in a secondary field circuit, raising potential to produce a phase difference.",
+    "anchor": "CHAPTER XXII. MOTOR WITH CONDENSER IN ONE OF THE FIELD CIRCUITS. If the field or"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "A polyphase transformer with paired primary coils and a rotating field.",
+    "anchor": "CHAPTER XXIII. TESLA POLYPHASE TRANSFORMER. Applying the polyphase principle to"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "A constant current transformer using a magnetic shield between primary and secondary coils.",
+    "anchor": "CHAPTER XXIV. A CONSTANT CURRENT TRANSFORMER WITH MAGNETIC SHIELD BETWEEN COILS OF PRIMARY AND SECONDARY. Mr. Tesla has applied his"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Introduction to Tesla's three lectures on high-frequency and high-potential effects.",
+    "anchor": "CHAPTER XXV. INTRODUCTION.--THE SCOPE OF THE TESLA LECTURES. Before proceeding"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Columbia lecture on very high-frequency currents, discharge forms, coil construction, and artificial illumination.",
+    "anchor": "CHAPTER XXVI. EXPERIMENTS WITH ALTERNATE CURRENTS OF VERY HIGH FREQUENCY"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "London lecture on high-potential, high-frequency experiments: discharges, brush phenomena, single-wire motors, and bulb design.",
+    "anchor": "CHAPTER XXVII. EXPERIMENTS WITH ALTERNATE CURRENTS OF HIGH POTENTIAL AND"
+   },
+   {
+    "i": 28,
+    "label": "Conclusion — When The Potential Of A Sphere, Instead Of Being Steady, Is",
+    "recap": "",
+    "note": "Closing remarks on carborundum electrodes, bulb losses, and single-wire, high-frequency power transmission.",
+    "anchor": "conclusion. When the potential of a sphere, instead of being"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "1893 lecture on light and high-frequency phenomena: the eye, apparatus, electrostatic effects, motors, resonance, bulb lighting.",
+    "anchor": "CHAPTER XXVIII. ON LIGHT AND OTHER HIGH FREQUENCY PHENOMENA.[3] [3]"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "High-frequency alternators described in detail: poles, windings, arc behavior, and condenser effects.",
+    "anchor": "CHAPTER XXIX. TESLA ALTERNATING CURRENT GENERATORS FOR HIGH FREQUENCY, IN"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Electrostatic induction apparatus using rotating charged cylinders or plates to produce short-period alternating currents.",
+    "anchor": "CHAPTER XXX. ALTERNATE CURRENT ELECTROSTATIC INDUCTION APPARATUS.[6] [6] Article by"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Tesla's proposal that high-frequency currents passed through the body could heat the skin and aid treatment.",
+    "anchor": "CHAPTER XXXI. \"MASSAGE\" WITH CURRENTS OF HIGH FREQUENCY.[7] [7] Article"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Tesla's reply to J. J. Thomson on electrostatic versus electromagnetic excitation of tubes.",
+    "anchor": "CHAPTER XXXII. ELECTRIC DISCHARGE IN VACUUM TUBES.[8] [8] Article by"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Splitting alternating current into direct current paths using opposed devices or saturated coils.",
+    "anchor": "CHAPTER XXXIII. METHOD OF OBTAINING DRIECT FROM ALTERNATING CURRENTS. This"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Condensers using oil as the dielectric, reducing heating and loss from gas between plates.",
+    "anchor": "CHAPTER XXXIV. CONDENSERS WITH PLATES IN OIL. [Illustration: FIG. 227.]"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "An electrolytic meter measuring energy by the change in resistance of immersed conductors.",
+    "anchor": "CHAPTER XXXV. ELECTROLYTIC REGISTERING METER. An ingenious form of electrolytic"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Motors and generators driven by heating and cooling magnets, with figures for each arrangement.",
+    "anchor": "CHAPTER XXXVI. THERMO-MAGNETIC MOTORS AND PYRO-MAGNETIC GENERATORS. No electrical inventor"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Anti-sparking commutator and brush designs using insulating segments, mica or asbestos, and flat sliding contacts.",
+    "anchor": "CHAPTER XXXVII. ANTI-SPARKING DYNAMO BRUSH AND COMMUTATOR. In direct current"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Third-brush regulation of direct-current dynamos, with automatic brush shifting and solenoid controls.",
+    "anchor": "CHAPTER XXXVIII. AUXILIARY BRUSH REGULATION OF DIRECT CURRENT DYNAMOS. An"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "A cast frame and field design for dynamos and motors, more compact and simpler.",
+    "anchor": "CHAPTER XXXIX. IMPROVEMENT IN THE CONSTRUCTION OF DYNAMOS AND MOTORS."
+   },
+   {
+    "i": 41,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Tesla's direct-current arc lighting system, with dynamo construction and a self-regulating arc lamp.",
+    "anchor": "CHAPTER XL. TESLA DIRECT CURRENT ARC LIGHTING SYSTEM. At one"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Unipolar disc generators with two fields and belt contacts, plus notes on self-excitation and eddy currents.",
+    "anchor": "CHAPTER XLI. IMPROVEMENT IN \"UNIPOLAR\" GENERATORS. Another interesting class of"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Tesla's personal exhibit at the Chicago World's Fair: motors, high-frequency apparatus, phosphorescent displays.",
+    "anchor": "CHAPTER XLII. MR. TESLA'S PERSONAL EXHIBIT AT THE WORLD'S FAIR. While the exhibits of firms"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Tesla's 1893 Chicago lecture on mechanical and electrical oscillators with constant periods, and their uses.",
+    "anchor": "CHAPTER XLIII. THE TESLA MECHANICAL AND ELECTRICAL OSCILLATORS. On the"
+   }
+  ]
+ }
+}

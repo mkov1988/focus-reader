@@ -1,0 +1,121 @@
+{
+ "id": "1093",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a wrong cast line about the Pembles, a late cemetery mourner in the cast that hints at a death, and a part title that reveals May's death.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "May was with the Boyers in Italy; the Pembles are Marcher's mistaken memory, and no party brought them together",
+   "index": 3,
+   "old": "The Pembles and the Boyers, friends whose party brings Marcher and May together at Naples",
+   "new": "The Boyers, friends May was travelling with in Italy when she first met Marcher years before"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "a cemetery mourner met only near the end hints at a death",
+   "index": 4,
+   "old": "A stranger at the cemetery, a middle-aged mourner whose grief is plain to see",
+   "new": ""
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shown beforehand reveals May dies",
+   "index": 5,
+   "part_field": "label",
+   "old": "Her Last Words",
+   "new": "A Turned-Away Visit",
+   "anchor": "He came back the next day, but she was then"
+  }
+ ],
+ "page": {
+  "hook": "A man convinced some vast, nameless fate awaits him lets life slip past while he waits for the beast to spring.",
+  "era": "turn-of-century England",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic",
+   "eerie"
+  ],
+  "pacing": "Slow, ornate and talky, it moves through long layers of reflection and dialogue rather than action, with tension building quietly over the years.",
+  "pace": 1,
+  "cast": [
+   "John Marcher, a reserved man who believes a rare, dreadful fate is waiting for him",
+   "May Bartram, a poised woman who shares his secret and watches over him",
+   "Miss Bartram's great-aunt, a formidable old lady whose house May depends on",
+   "The Pembles and the Boyers, friends whose party brings Marcher and May together at Naples",
+   "A stranger at the cemetery, a middle-aged mourner whose grief is plain to see"
+  ],
+  "themes": [
+   "fate",
+   "waiting",
+   "regret",
+   "friendship",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Chance Meeting",
+    "recap": "At a crowded country house, John Marcher drifts through the rooms and is drawn into conversation with a woman he only half remembers.",
+    "note": "",
+    "anchor": "What determined the speech that startled him in the course"
+   },
+   {
+    "i": 1,
+    "label": "What She Remembers",
+    "recap": "The woman recalls a confidence Marcher once made, which he has entirely forgotten, and it bears on how he sees his future.",
+    "note": "",
+    "anchor": "\"You know you told me something I've never forgotten and"
+   },
+   {
+    "i": 2,
+    "label": "Years of Friendship",
+    "recap": "Their meetings multiply and settle into a close bond built around his secret and her quiet watchfulness.",
+    "note": "",
+    "anchor": "The fact that she \"knew\"--knew and yet neither chaffed him"
+   },
+   {
+    "i": 3,
+    "label": "The Weight of Waiting",
+    "recap": "Marcher's fixation sharpens as May's health falters, and he fears time may be running short for whatever awaits him.",
+    "note": "",
+    "anchor": "It was all to have made, none the less, as"
+   },
+   {
+    "i": 4,
+    "label": "A Bare Spring Room",
+    "recap": "On a warm April afternoon, May seems ready to tell Marcher something, leaving him unsettled and anxious.",
+    "note": "",
+    "anchor": "Then it was that, one afternoon, while the spring of"
+   },
+   {
+    "i": 5,
+    "label": "Her Last Words",
+    "recap": "May is gravely ill, and Marcher must face what she tells him about his waiting and what it means for him.",
+    "note": "",
+    "anchor": "He came back the next day, but she was then"
+   },
+   {
+    "i": 6,
+    "label": "Years at the Tomb",
+    "recap": "After travelling abroad for a year, Marcher returns to May's grave, which becomes a settled habit and his last refuge.",
+    "note": "",
+    "anchor": "He stayed away, after this, for a year; he visited"
+   },
+   {
+    "i": 7,
+    "label": "A Stranger's Grief",
+    "recap": "At the cemetery, Marcher encounters a stranger whose open grief strikes him and forces him to reconsider his life.",
+    "note": "",
+    "anchor": "It sufficed him in its way for months and the"
+   }
+  ]
+ }
+}

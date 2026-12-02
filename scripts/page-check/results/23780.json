@@ -1,0 +1,138 @@
+{
+ "id": "23780",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed an unclosed quote in the father's cast line, and two recaps that told how their own parts come out.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "broken",
+   "why": "unclosed quotation mark on the nickname",
+   "index": 2,
+   "old": "Mr. Underhill, her easygoing, affectionate father, known as 'Milyer",
+   "new": "Mr. Underhill, her easygoing, affectionate father"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells what Ben ends up choosing in this part",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Ben settles on newspaper work despite his family's doubts, and Hanny meets Daisy Jasper, a girl recovering from a fall.",
+   "new": "The family weighs what Ben should do now that school is behind him, and Hanny meets Daisy Jasper, a girl recovering from a fall.",
+   "anchor": "What to do with Ben was the next question of"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals how Margaret's courtship comes out in this part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Margaret's future with Dr. Hoffman is settled, and Hanny, unsettled by it, gives him a promise before the winter fair.",
+   "new": "As school resumes and Ben starts work, Margaret's friendship with Dr. Hoffman grows, and Hanny wonders what it will mean for her.",
+   "anchor": "The schools were all opened again. Hanny wasn't too big"
+  }
+ ],
+ "page": {
+  "hook": "A thoughtful, considerate country girl trades orchards and meadows for the sociable streets of old New York.",
+  "era": "Mid-1800s New York",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Unhurried and warm, with long domestic scenes, chatty dialogue and small social crises, moving episodically through years of a family's city life.",
+  "pace": 3,
+  "cast": [
+   "Hanny Underhill, the youngest Underhill child, a small, serious seven-year-old girl from a Yonkers farm",
+   "Margaret Underhill, her tall, bright older sister of seventeen",
+   "Mr. Underhill, her easygoing, affectionate father, known as 'Milyer",
+   "Mrs. Underhill, her sharp-tempered, dutiful mother",
+   "Stephen Underhill, her eldest brother, who works in New York and is courting Dolly Beekman",
+   "Lily Ludlow, a pretty, ambitious neighbor girl who looks down on the Underhills"
+  ],
+  "themes": [
+   "family",
+   "childhood",
+   "growing",
+   "friendship",
+   "city"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Question About Moving",
+    "recap": "Hanny's father asks whether she would like to leave the farm for New York, and she weighs the question very seriously.",
+    "note": "",
+    "anchor": "\"How would you like to go to New York to"
+   },
+   {
+    "i": 1,
+    "label": "Mocked on First Street",
+    "recap": "In the new neighborhood, girls laugh at Hanny's old-fashioned dress, and she tries to hide her hurt from her sister Margaret.",
+    "note": "",
+    "anchor": "The little girl stood still a moment as if transfixed."
+   },
+   {
+    "i": 2,
+    "label": "A Drive to Visit",
+    "recap": "Stephen takes his sisters driving to meet the Beekman family, and Margaret begins to see why he is so eager to go.",
+    "note": "",
+    "anchor": "It seemed curiously still after the boys went away. Margaret"
+   },
+   {
+    "i": 3,
+    "label": "Neighbors and Rivalries",
+    "recap": "The Underhills grow close to the Whitneys, while Jim and Lily Ludlow compete for attention and Jim's school quarrels cause trouble.",
+    "note": "",
+    "anchor": "Dele proved a powerful rival to Miss Lily Ludlow. Lily"
+   },
+   {
+    "i": 4,
+    "label": "Holidays and Elections",
+    "recap": "After Christmas the children enjoy New Year's and a party, while the city is swept up in the 1844 presidential campaign.",
+    "note": "",
+    "anchor": "A whole week of holidays! Jim and Benny Frank had"
+   },
+   {
+    "i": 5,
+    "label": "Rivals and Ceremonies",
+    "recap": "Hanny resents Lily Ludlow's airs, and the family turns to preparations for Steve's wedding to Dolly Beekman, with Margaret as bridesmaid.",
+    "note": "",
+    "anchor": "The little girl would have felt a great deal better"
+   },
+   {
+    "i": 6,
+    "label": "A Back-Yard Game",
+    "recap": "Mr. Reed worries that his son Charles is too girlish, while the children plan a make-believe tea party in the Dean yard.",
+    "note": "",
+    "anchor": "The pretty block in First Street that had been so"
+   },
+   {
+    "i": 7,
+    "label": "Choosing a Trade",
+    "recap": "Ben settles on newspaper work despite his family's doubts, and Hanny meets Daisy Jasper, a girl recovering from a fall.",
+    "note": "",
+    "anchor": "What to do with Ben was the next question of"
+   },
+   {
+    "i": 8,
+    "label": "Winter Fair Season",
+    "recap": "Margaret's future with Dr. Hoffman is settled, and Hanny, unsettled by it, gives him a promise before the winter fair.",
+    "note": "",
+    "anchor": "The schools were all opened again. Hanny wasn't too big"
+   },
+   {
+    "i": 9,
+    "label": "Christmas Morning",
+    "recap": "With their mother away on Christmas morning, Stephen leads Hanny to a surprise, and she feels her childhood shifting.",
+    "note": "",
+    "anchor": "The boys tried to be merry with a big M"
+   }
+  ]
+ }
+}
