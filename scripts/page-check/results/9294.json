@@ -1,0 +1,147 @@
+{
+ "id": "9294",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 2 named the wrong river and gave away the boat accident; part 4's recap included the South Pass crossing, which happens earlier.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the boat ran the canyons of the North Platte, not the Sweet Water",
+   "index": 2,
+   "part_field": "label",
+   "old": "Running the Sweet Water Canyons",
+   "new": "Running the Platte Canyons",
+   "anchor": "24th.--We started before sunrise, intending to breakfast at Goat island."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the canyon run ends; also names the wrong river",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The boat party runs the granite canyons of the Sweet Water, losing instruments and journals before reaching Goat Island.",
+   "new": "Frémont takes a boat party down the narrow granite canyons of the Platte while the land party waits ahead at Goat Island.",
+   "anchor": "24th.--We started before sunrise, intending to breakfast at Goat island."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "South Pass is crossed before this part begins",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Following the Bear River, Frémont crosses the Rockies by the South Pass, describes plants, geology and Indian peoples, and makes a boat voyage onto the Great Salt Lake.",
+   "new": "Following the Bear River, Frémont describes plants, geology and Indian peoples, and makes a boat voyage onto the Great Salt Lake.",
+   "anchor": "1st.--The morning was squally and cold; the sky scattered over"
+  }
+ ],
+ "page": {
+  "hook": "A government surveyor leads twenty-one voyageurs into the wild country between Missouri and the Rockies.",
+  "era": "1840s American frontier West",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Short daily entries of distances, weather and instrument readings alternate with vivid episodes of hunting, danger and hardship, followed by dense, static appended reports on California.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "wilderness",
+   "survival",
+   "frontier",
+   "geography"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Departure From the Kansas",
+    "recap": "Frémont leaves the Kansas River trading post in 1842 with twenty-one men, recording daily camps, latitudes, weather and buffalo encounters on the way toward the Rockies.",
+    "note": "",
+    "anchor": "Sir: Agreeably to your orders to explore and report upon"
+   },
+   {
+    "i": 1,
+    "label": "Warnings at Fort Laramie",
+    "recap": "Chiefs at Fort Laramie warn of hostile warriors, and the party presses on along the Platte and Sweet Water through drought and failing grass.",
+    "note": "",
+    "anchor": "We were ready to depart; the tents were struck, the"
+   },
+   {
+    "i": 2,
+    "label": "Running the Sweet Water Canyons",
+    "recap": "The boat party runs the granite canyons of the Sweet Water, losing instruments and journals before reaching Goat Island.",
+    "note": "",
+    "anchor": "24th.--We started before sunrise, intending to breakfast at Goat island."
+   },
+   {
+    "i": 3,
+    "label": "A Report of the Expedition",
+    "recap": "After the return down the Platte, Frémont reports to Washington and introduces his second expedition, meant to join the Pacific surveys and vary the route west.",
+    "note": "",
+    "anchor": "OREGON AND NORTH CALIFORNIA, IN THE YEARS 1843-'44. Washington City,"
+   },
+   {
+    "i": 4,
+    "label": "Voyage Onto the Salt Lake",
+    "recap": "Following the Bear River, Frémont crosses the Rockies by the South Pass, describes plants, geology and Indian peoples, and makes a boat voyage onto the Great Salt Lake.",
+    "note": "",
+    "anchor": "1st.--The morning was squally and cold; the sky scattered over"
+   },
+   {
+    "i": 5,
+    "label": "Arrival at Fort Boise",
+    "recap": "Down the Snake River the party reaches the Hudson's Bay post at Fort Boise, then crosses the Blue Mountains and the Columbia to Fort Vancouver for supplies.",
+    "note": "",
+    "anchor": "At the time of the first occupation of this region"
+   },
+   {
+    "i": 6,
+    "label": "Meeting the Tlamath Village",
+    "recap": "Leaving the Columbia in winter, the party explores the Great Basin's lakes, meets Indian bands, and loses horses to cold and theft.",
+    "note": "",
+    "anchor": "10th.--The country began to improve; and about eleven o'clock we"
+   },
+   {
+    "i": 7,
+    "label": "Preparing for the Mountain",
+    "recap": "Facing deep Sierra snow in February 1844, Frémont decides to force a crossing, and the party struggles with dying animals and low provisions.",
+    "note": "",
+    "anchor": "1st.--The snow, which had intermitted in the evening, commenced falling"
+   },
+   {
+    "i": 8,
+    "label": "Arrival at Sutter's Settlement",
+    "recap": "The party descends to the Sacramento valley, searches for the lost Mr. Preuss, and reaches Captain Sutter's fort to rest and resupply.",
+    "note": "",
+    "anchor": "We made an acorn meal at noon, and hurried on;"
+   },
+   {
+    "i": 9,
+    "label": "Reaching the Spanish Trail",
+    "recap": "The party crosses desert to the Spanish Trail and the Mojave, then travels north and east through Utah Lake, Brown's Hole and the Arkansas to St. Louis.",
+    "note": "",
+    "anchor": "Our road the next day was still in an easterly"
+   },
+   {
+    "i": 10,
+    "label": "Gold Regions of California",
+    "recap": "Appended reports cover Col. Mason's 1848 account of the gold fields, assays of the gold, and the physical geography of California.",
+    "note": "",
+    "anchor": "The \"placers\" or Gold Mines of California, are located in"
+   },
+   {
+    "i": 11,
+    "label": "Routes to California",
+    "recap": "A guide compares the sea routes around Cape Horn and across Darien with the overland road from Independence, with newspaper accounts of the gold rush.",
+    "note": "",
+    "anchor": "There are four different routes to California from the United"
+   }
+  ]
+ }
+}

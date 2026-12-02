@@ -1,0 +1,316 @@
+{
+ "id": "65903",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, fixed three part titles that were fragments from mid-text, and corrected notes that described the wrong material.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early psychoanalysis, 1912"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the chapter summaries, not the Introduction",
+   "index": 0,
+   "part_field": "note",
+   "old": "Opens Part I with the Introduction on Freud's reading of the Oedipus legend.",
+   "new": "Chapter-by-chapter summary of Part I, from the Introduction to the Song of the Moth.",
+   "anchor": "PART I CHAPTER INTRODUCTION 3 Relation of the Incest Phantasy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the chapter summaries for Part II",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens Part II, turning to the transformations of libido and their symbolic history.",
+   "new": "Chapter-by-chapter summary of Part II, from aspects of the libido to the sacrifice.",
+   "anchor": "PART II I.— ASPECTS OF THE LIBIDO 127 A backward"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from mid-chapter",
+   "index": 6,
+   "part_field": "label",
+   "old": "Conclusion — If We Take, In Addition To This, The Introductory Intimation",
+   "new": "Chapter III (continued)",
+   "anchor": "conclusion. If we take, in addition to this, the introductory"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the Introduction's footnotes, not its argument",
+   "index": 16,
+   "part_field": "note",
+   "old": "Why Miss Miller's visions are worth analysing, the psychoanalytic method, and Jung's reasons for publishing.",
+   "new": "Notes to the Introduction: sources, Jung's other writings, and the Oedipus legend.",
+   "anchor": "INTRODUCTION Footnote 1: “Science of Language,” first series, p. 25."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "'Chapter XLII' is a Job citation, not a book chapter",
+   "index": 20,
+   "part_field": "label",
+   "old": "Chapter XLII",
+   "new": "Chapter III notes (continued)",
+   "anchor": "Chapter xlii. “1. Then Job answered the Lord, and said,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from a footnote",
+   "index": 28,
+   "part_field": "label",
+   "old": "Chap 7 — The Liberation Of Hesione Results From Hercules Journeying",
+   "new": "Chapter VI notes (continued)",
+   "anchor": "Chap. 7.) The liberation of Hesione results from Hercules journeying"
+  }
+ ],
+ "page": {
+  "hook": "A pioneering study of myth, symbol, and the hidden currents of desire that shape the human mind.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, learned, and digressive, the argument builds slowly through long quotations from myth and poetry, with the back matter packing many citations into short notes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "libido",
+   "myth",
+   "symbol",
+   "rebirth",
+   "incest"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I",
+    "recap": "",
+    "note": "Opens Part I with the Introduction on Freud's reading of the Oedipus legend.",
+    "anchor": "PART I CHAPTER INTRODUCTION 3 Relation of the Incest Phantasy"
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "Opens Part II, turning to the transformations of libido and their symbolic history.",
+    "anchor": "PART II I.— ASPECTS OF THE LIBIDO 127 A backward"
+   },
+   {
+    "i": 2,
+    "label": "Part I",
+    "recap": "",
+    "note": "Compares the Oedipus legend with modern incest phantasy and calls for historical study.",
+    "anchor": "PART I CHAPTER INTRODUCTION 3 Relation of the Incest Phantasy"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Two kinds of thinking: dream symbolism, directed thought, and phantasy as an archaic inheritance.",
+    "anchor": "CHAPTER I CONCERNING THE TWO KINDS OF THINKING It is"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Miss Miller's suggestibility and her identification with Cyrano, read as a glimpse of her love.",
+    "anchor": "CHAPTER II THE MILLER PHANTASIES We know, from much psychoanalytic"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Miss Miller's sea voyage and dream poem, the Hymn of Creation, read through Job and religion.",
+    "anchor": "CHAPTER III THE HYMN OF CREATION The second chapter in"
+   },
+   {
+    "i": 6,
+    "label": "Conclusion — If We Take, In Addition To This, The Introductory Intimation",
+    "recap": "",
+    "note": "Concludes on Job, Faust, and religion as projected libido, ending with Christianity and Seneca's inner god.",
+    "anchor": "conclusion. If we take, in addition to this, the introductory"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Song of the Moth: a second dream poem on longing for the sun.",
+    "anchor": "CHAPTER IV THE SONG OF THE MOTH A little later"
+   },
+   {
+    "i": 8,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Reviews the sun and light symbolism of Part One and links the Rudra hymns to libido as creative energy.",
+    "anchor": "CHAPTER I CONCERNING THE TWO KINDS OF THINKING It is"
+   },
+   {
+    "i": 9,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Broadens Freud's idea of libido to explain psychosis and shows how archaic thought fills gaps in reality.",
+    "anchor": "CHAPTER II THE MILLER PHANTASIES We know, from much psychoanalytic"
+   },
+   {
+    "i": 10,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "A patient's boring gesture leads Jung to link fire-making rites to regression toward infantile onanism and incest.",
+    "anchor": "CHAPTER III THE HYMN OF CREATION The second chapter in"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Miss Miller's hypnagogic visions read as libido turning inward: the sphinx, the Aztec, and the name Chiwantopel.",
+    "anchor": "CHAPTER IV THE SONG OF THE MOTH A little later"
+   },
+   {
+    "i": 12,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Sun, sea, and city mother symbols traced through myth and Revelation toward rebirth and return to the mother.",
+    "anchor": "CHAPTER V SYMBOLISM OF THE MOTHER AND OF REBIRTH The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Chiwantopel's arrow-wound and self-sacrifice read as severing childhood bonds, with analysis of horse, serpent, and Cassius.",
+    "anchor": "CHAPTER VI THE BATTLE FOR DELIVERANCE FROM THE MOTHER There"
+   },
+   {
+    "i": 14,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Chiwantopel's monologue, the dual mother role, Nietzsche on detachment, and Hiawatha as a mythic hero.",
+    "anchor": "CHAPTER VII THE DUAL MOTHER RÔLE After the disappearance of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Returns to Miss Miller's vision, reading the hero's longing and death as the libido's sacrifice toward rebirth.",
+    "anchor": "CHAPTER VIII THE SACRIFICE After this long digression, let us"
+   },
+   {
+    "i": 16,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Why Miss Miller's visions are worth analysing, the psychoanalytic method, and Jung's reasons for publishing.",
+    "anchor": "INTRODUCTION Footnote 1: “Science of Language,” first series, p. 25."
+   },
+   {
+    "i": 17,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Notes on thinking, language, and undirected thought, citing Liepmann, James, and introversion.",
+    "anchor": "CHAPTER I CONCERNING THE TWO KINDS OF THINKING It is"
+   },
+   {
+    "i": 18,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Notes on Nietzsche's dream, the Book of Job, and Augustine's account of Alypius at the arena.",
+    "anchor": "CHAPTER II THE MILLER PHANTASIES We know, from much psychoanalytic"
+   },
+   {
+    "i": 19,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Notes on dementia praecox, the imago, fate, and the sun-worship and brotherhoods of the mystery cults.",
+    "anchor": "CHAPTER III THE HYMN OF CREATION The second chapter in"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Quotes Job XLII and the Leviathan passage, with Job's reply, in a note on projection and sin.",
+    "anchor": "Chapter xlii. “1. Then Job answered the Lord, and said,"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Notes on Mithraic and late antique sun-worship, Hermetic prayers and crowns, and Christian sun symbolism.",
+    "anchor": "CHAPTER IV THE SONG OF THE MOTH A little later"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Notes on the Cabiri, Dactyli and Krateia, Cicero on desire, and Freud's libido theory.",
+    "anchor": "CHAPTER I CONCERNING THE TWO KINDS OF THINKING It is"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Notes on Freud's erogenous zones and neurosis, Plotinus, and Spielrein's alchemical fantasies.",
+    "anchor": "CHAPTER II THE MILLER PHANTASIES We know, from much psychoanalytic"
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Notes on Prometheus, the fire-drill, the plough, and onanism, with etymologies of mind, mint, and generation.",
+    "anchor": "CHAPTER III THE HYMN OF CREATION The second chapter in"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Notes on heroes, the sun-god Gilgamesh, the Hermes-hero identity, Egyptian sun-hymns, and the ascending soul.",
+    "anchor": "CHAPTER IV THE SONG OF THE MOTH A little later"
+   },
+   {
+    "i": 26,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Notes on mother-incest symbolism, birth and rebirth, dragon myths, the virgin-church, and tree and sacrifice motifs.",
+    "anchor": "CHAPTER V SYMBOLISM OF THE MOTHER AND OF REBIRTH The"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Notes on horses, feet, and centaurs as sun and libido symbols, with Hercules's labors read as conquest of the mother.",
+    "anchor": "CHAPTER VI THE BATTLE FOR DELIVERANCE FROM THE MOTHER There"
+   },
+   {
+    "i": 28,
+    "label": "Chap 7 — The Liberation Of Hesione Results From Hercules Journeying",
+    "recap": "",
+    "note": "Notes on the sun-hero's descent into monsters, fire theft, serpent and dragon symbolism, and rebirth motifs.",
+    "anchor": "Chap. 7.) The liberation of Hesione results from Hercules journeying"
+   },
+   {
+    "i": 29,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Notes on mysteries, descent and rebirth, serpent symbolism, sacramental eating, and Attis and Mithraic rites.",
+    "anchor": "CHAPTER VII THE DUAL MOTHER RÔLE After the disappearance of"
+   },
+   {
+    "i": 30,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Notes on sacrificial death, the mother as kingdom of fantasy, eagle and snake symbolism, and the will to rebirth.",
+    "anchor": "CHAPTER VIII THE SACRIFICE After this long digression, let us"
+   }
+  ]
+ }
+}

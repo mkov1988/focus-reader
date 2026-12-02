@@ -1,0 +1,112 @@
+{
+ "id": "35898",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was blank and the first part's title carried a page number; both fixed, the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian Britain, 1849"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title includes a page number from the contents list",
+   "index": 0,
+   "part_field": "label",
+   "old": "Introduction — 9",
+   "new": "Introduction",
+   "anchor": "INTRODUCTION 9 CHAPTER I. THE LAMP OF SACRIFICE 15 CHAPTER"
+  }
+ ],
+ "page": {
+  "hook": "Seven guiding principles for building with honesty, beauty, and memory, argued with fierce conviction.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate and discursive, the book moves through long argued paragraphs with concrete examples of cathedrals and palaces, rewarding patient reading over quick progress.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "architecture",
+   "honesty",
+   "beauty",
+   "memory",
+   "devotion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction — 9",
+    "recap": "",
+    "note": "Argues that every work, however small, should be done in a spirit of devotion and with one's best effort.",
+    "anchor": "INTRODUCTION 9 CHAPTER I. THE LAMP OF SACRIFICE 15 CHAPTER"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains how the essay grew out of notes for Modern Painters, and why Italian and Norman buildings serve as examples.",
+    "anchor": "PREFACE. The memoranda which form the basis of the following"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The Lamp of Sacrifice: separates architecture from mere building and argues that costly, unnecessary offerings honor God and the giver.",
+    "anchor": "CHAPTER I. THE LAMP OF SACRIFICE. I. Architecture is the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Lamp of Truth: condemns deceits of structure, surface and machine-made ornament, questions iron, and traces the decline of Gothic tracery.",
+    "anchor": "CHAPTER II. THE LAMP OF TRUTH. I. There is a"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Lamp of Power: finds sublimity in great size, bounding lines, and broad masses of light and shadow.",
+    "anchor": "CHAPTER III. THE LAMP OF POWER. I. In recalling the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Lamp of Beauty: argues ornament must imitate natural forms, and that it belongs where people can rest, not in busy places.",
+    "anchor": "CHAPTER IV. THE LAMP OF BEAUTY. I. It was stated,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Lamp of Life: a building's worth lies in the living mind behind it, shown in bold borrowing and enjoyed carving.",
+    "anchor": "CHAPTER V. THE LAMP OF LIFE. I. Among the countless"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The Lamp of Memory: buildings should be made to last and record history; restoration is condemned as a lie.",
+    "anchor": "CHAPTER VI. THE LAMP OF MEMORY. I. Among the hours"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Lamp of Obedience: architecture needs a shared, binding style like a language; idleness is named a social evil.",
+    "anchor": "CHAPTER VII. THE LAMP OF OBEDIENCE. I. It has been"
+   }
+  ]
+ }
+}

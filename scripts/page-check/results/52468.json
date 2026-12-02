@@ -1,0 +1,126 @@
+{
+ "id": "52468",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's recap and title described the next act; the last recap hinted at the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Vassilisa's proposal comes in the next act, not here",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Pepel's affair with Vassilisa has soured, and she makes him a dangerous proposal involving her husband and her sister Natasha.",
+   "new": "Drunken Alyoshka stumbles in, then Vassilisa storms through looking for Pepel and berating the lodgers, while talk turns to Natasha's hard life.",
+   "anchor": "ALYOSHKA. Excuse me--I beg your pardon! I'm a well-bred man--"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title describes a later scene, not this text",
+   "index": 2,
+   "part_field": "label",
+   "old": "An Affair Gone Sour",
+   "new": "The Landlady's Visit",
+   "anchor": "ALYOSHKA. Excuse me--I beg your pardon! I'm a well-bred man--"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "points to the play's final turn",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The lodgers sing and drink through the night until the Baron bursts in with news.",
+   "new": "The lodgers gather to sing and drink through the night as the Tartar grumbles and newcomers drift in to sleep.",
+   "anchor": "[_Enter Zob. From now until the final curtain men and"
+  }
+ ],
+ "page": {
+  "hook": "In a dim, low-ceilinged night lodging, a cast of desperate lodgers trade grudges, hopes and small mercies beneath a grimy ceiling.",
+  "era": "Late imperial Russia, a night lodging",
+  "voice": "play",
+  "moods": [
+   "grim",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "The first act moves in quick, overlapping bickering, while later acts slow into long talky stretches of philosophical argument and storytelling.",
+  "pace": 3,
+  "cast": [
+   "Vaska Pepel, a young thief who lives in a partitioned room and is Vassilisa's lover",
+   "Luka, a gentle old pilgrim and wanderer who tells comforting stories",
+   "Vassilisa Karpovna, the landlord's wife, a hard and scheming woman",
+   "Mikhail Kostilyoff, keeper of the night lodging, a greedy and hypocritical landlord",
+   "Natasha, Vassilisa's younger sister, a meek servant at the lodging",
+   "Andrei Kleshtch, a bitter, desperate locksmith whose wife Anna is sick"
+  ],
+  "themes": [
+   "truth",
+   "illusion",
+   "poverty",
+   "compassion",
+   "despair"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Morning in the Cellar",
+    "recap": "The lodgers wake in a grimy cellar and bicker, while sick Anna coughs behind her curtain and the Baron is ordered to sweep.",
+    "note": "",
+    "anchor": "_A cellar resembling a cave. The ceiling, which merges into"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger with a Bundle",
+    "recap": "Luka, an old wanderer, arrives at the lodging and offers gentle words to its troubled residents.",
+    "note": "",
+    "anchor": "[_Natasha enters, followed by Luka who carries a stick in"
+   },
+   {
+    "i": 2,
+    "label": "An Affair Gone Sour",
+    "recap": "Pepel's affair with Vassilisa has soured, and she makes him a dangerous proposal involving her husband and her sister Natasha.",
+    "note": "",
+    "anchor": "ALYOSHKA. Excuse me--I beg your pardon! I'm a well-bred man--"
+   },
+   {
+    "i": 3,
+    "label": "Cards and Drink",
+    "recap": "Cards and drink fill the night as Luka's promises of rest and peace meet Pepel's doubts.",
+    "note": "",
+    "anchor": "_On the bunks near the stove Satine, the Baron, Krivoy"
+   },
+   {
+    "i": 4,
+    "label": "The Yard Behind",
+    "recap": "In the waste yard, Nastya tells a romantic tale, Luka tells stories of hope, and Pepel makes a plea to Natasha.",
+    "note": "",
+    "anchor": "_\"The Waste,\" a yard strewn with rubbish and overgrown with"
+   },
+   {
+    "i": 5,
+    "label": "Trouble in the Yard",
+    "recap": "A violent fight breaks out in the yard, and the lodgers are swept up in the commotion.",
+    "note": "",
+    "anchor": "[_A police whistle. The Tartar runs in, his right hand"
+   },
+   {
+    "i": 6,
+    "label": "Arguments by Night",
+    "recap": "Back in the cellar, the lodgers drink and argue about truth, pity and lies while the Actor's despair deepens.",
+    "note": "",
+    "anchor": "_Same as Act I. But Pepel's room is no longer"
+   },
+   {
+    "i": 7,
+    "label": "The Last Song",
+    "recap": "The lodgers sing and drink through the night until the Baron bursts in with news.",
+    "note": "",
+    "anchor": "[_Enter Zob. From now until the final curtain men and"
+   }
+  ]
+ }
+}

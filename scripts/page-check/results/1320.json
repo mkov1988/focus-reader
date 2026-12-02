@@ -1,0 +1,1303 @@
+{
+ "id": "1320",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty and the voice did not fit. Part 0 was the table of contents and was mislabeled. Notes in sections 22–29 and 74–75 were shifted onto the wrong parts, and four parts had no note. Many part titles had leftover formatting marks or cut-off footnote markers.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 19th-century Austria"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a treatise in the author's own voice, often using 'I', not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is a table of contents, not Part II",
+   "index": 0,
+   "part_field": "label",
+   "old": "Part II — Objective Conditions Of Criminal Investigation",
+   "new": "Contents",
+   "anchor": "PART II. OBJECTIVE CONDITIONS OF CRIMINAL INVESTIGATION (THE MENTAL ACTIVITY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The table of contents listing the book's parts, titles and sections.",
+   "anchor": "PART II. OBJECTIVE CONDITIONS OF CRIMINAL INVESTIGATION (THE MENTAL ACTIVITY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote marker",
+   "index": 3,
+   "part_field": "label",
+   "old": "Section 2 — (B) The Method Of Natural Science.[40",
+   "new": "Section 2 — (B) The Method Of Natural Science",
+   "anchor": "Section 2. (b) The Method of Natural Science.[40] If now"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "The criminalist's dealings with witnesses, accused, jurors and colleagues, and the skill and tact they demand.",
+   "anchor": "Section 3. (a) General Considerations. Of the criminalist’s tasks, the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 15,
+   "part_field": "label",
+   "old": "Section 14 — (1) _general Considerations._",
+   "new": "Section 14 — (1) General Considerations",
+   "anchor": "Section 14. (1) _General Considerations._ When we say that the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 16,
+   "part_field": "label",
+   "old": "Section 15 — (2) _causes Of Irritation._",
+   "new": "Section 15 — (2) Causes Of Irritation",
+   "anchor": "Section 15. (2) _Causes of Irritation._ Just as important as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 17,
+   "part_field": "label",
+   "old": "Section 16 — (3) _cruelty._",
+   "new": "Section 16 — (3) Cruelty",
+   "anchor": "Section 16. (3) _Cruelty._ Under this caption must be placed"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 18,
+   "part_field": "label",
+   "old": "Section 17 — (4) _nostalgia._",
+   "new": "Section 17 — (4) Nostalgia",
+   "anchor": "Section 17. (4) _Nostalgia._ The question of home-sickness is of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 19,
+   "part_field": "label",
+   "old": "Section 18 — (5) _reflex Movements._",
+   "new": "Section 18 — (5) Reflex Movements",
+   "anchor": "Section 18. (5) _Reflex Movements._ Reflex actions are also of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 20,
+   "part_field": "label",
+   "old": "Section 19 — (6) _dress._",
+   "new": "Section 19 — (6) Dress",
+   "anchor": "Section 19. (6) _Dress._ It is easy to write a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 21,
+   "part_field": "label",
+   "old": "Section 20 — (7) _physiognomy And Related Subjects._",
+   "new": "Section 20 — (7) Physiognomy And Related Subjects",
+   "anchor": "Section 20. (7) _Physiognomy and Related Subjects._ The science of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 22,
+   "part_field": "label",
+   "old": "Section 21 — (8) _the Hand._",
+   "new": "Section 21 — (8) The Hand",
+   "anchor": "Section 21. (8) _The Hand._ The physiognomy of the hand"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about psychology and logic, not confessions",
+   "index": 23,
+   "part_field": "note",
+   "old": "Assessing inferences in evidence, including testing confessions, partial confessions, and self-incriminating accusations of others.",
+   "new": "How psychology and logic bear on the criminalist's reasoning from evidence.",
+   "anchor": "Section 22. The study of the human soul as psychology,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Skepticism section",
+   "index": 24,
+   "part_field": "note",
+   "old": "Hume's skepticism applied to criminal inference: experience-based presumptions and why apparent certainties may be false.",
+   "new": "What counts as a means of proof and how the judge reaches the certainty he needs.",
+   "anchor": "Section 23. (2) Proof. Mittermaier[127] holds that “as a means"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote marker",
+   "index": 25,
+   "part_field": "label",
+   "old": "Section 24 — (B) Causation.[129",
+   "new": "Section 24 — (B) Causation",
+   "anchor": "Section 24. (b) Causation.[129] If we understand by the term"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Empirical Method section",
+   "index": 25,
+   "part_field": "note",
+   "old": "Empirical laws in criminal cases: how induction works and the difference between proving a negative and a positive.",
+   "new": "Causation: the criminalist's work as the study of causes and the conditions behind each event.",
+   "anchor": "Section 24. (b) Causation.[129] If we understand by the term"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Analogy section",
+   "index": 26,
+   "part_field": "note",
+   "old": "Analogy in lawyers' reasoning: its dangers, limits, and role in building hypotheses.",
+   "new": "Hume's skepticism applied to criminal inference: experience-based presumptions and why apparent certainties may be false.",
+   "anchor": "Section 25. (c) Skepticism. Hume’s skepticism is directly connected with"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Probability section",
+   "index": 27,
+   "part_field": "note",
+   "old": "Distinguishes proof, probability, and assumption, with conditioned and unconditioned probability.",
+   "new": "Empirical laws in criminal cases: how induction works and the difference between proving a negative and a positive.",
+   "anchor": "Section 26. (d) The Empirical Method in the Study of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Chance section",
+   "index": 28,
+   "part_field": "note",
+   "old": "Chance versus causation, and how coincidence is mistaken for a causal link in criminal cases.",
+   "new": "Analogy in lawyers' reasoning: its dangers, limits, and role in building hypotheses.",
+   "anchor": "Section 27. (e) Analogy. Analogy is the least negligible of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Distinguishes proof, probability, and assumption, with conditioned and unconditioned probability.",
+   "anchor": "Section 28. (f) Probability. Inasmuch as the work of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "Chance versus causation, and how coincidence is mistaken for a causal link in criminal cases.",
+   "anchor": "Section 29. (g) Chance. The psychological significance of what we"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 36,
+   "part_field": "label",
+   "old": "Section 37 — (1) _general Considerations._",
+   "new": "Section 37 — (1) General Considerations",
+   "anchor": "Section 37. (1) _General Considerations._ Just as the sense of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 37,
+   "part_field": "label",
+   "old": "Section 38 — (2) _color Vision._",
+   "new": "Section 38 — (2) Color Vision",
+   "anchor": "Section 38. (2) _Color Vision._ Concerning color vision only a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 38,
+   "part_field": "label",
+   "old": "Section 39 — (3) _the Blind Spot._",
+   "new": "Section 39 — (3) The Blind Spot",
+   "anchor": "Section 39. (3) _The Blind Spot._ Everybody knows what the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks, garbled case and cut-off footnote marker",
+   "index": 61,
+   "part_field": "label",
+   "old": "Section 63 — (1) _general Considerations._[247",
+   "new": "Section 63 — (1) General Considerations",
+   "anchor": "Section 63. (1) _General Considerations._[247] One of the most difficult"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 62,
+   "part_field": "label",
+   "old": "Section 64 — 2. _difference Between Man And Women._",
+   "new": "Section 64 — 2. Difference Between Man And Women",
+   "anchor": "Section 64. 2. _Difference between Man and Women._ There are"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on honesty versus lying",
+   "index": 72,
+   "part_field": "note",
+   "old": "Women and money, punctuality, and conservatism, and how these bear on crime and evidence.",
+   "new": "Honesty versus lying; women's dishonesty, hypocrisy, tears, fainting, and sense of property.",
+   "anchor": "Section 74. (b) Honesty. We shall speak here only of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the Honesty section",
+   "index": 73,
+   "part_field": "note",
+   "old": "Honesty versus lying; women's dishonesty, hypocrisy, tears, fainting, and sense of property.",
+   "new": "Love, hatred, friendship, jealousy, and revenge as drivers of women's crimes and testimony.",
+   "anchor": "Section 75. (c) Love, Hate and Friendship. If Emerson is"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about poisoning, not the book's conclusion",
+   "index": 74,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Poisoning",
+   "anchor": "conclusion. That poisoning is mainly a feminine crime is a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about poisoning as a feminine crime",
+   "index": 74,
+   "part_field": "note",
+   "old": "Love, hatred, friendship, jealousy, and revenge as drivers of women's crimes and testimony.",
+   "new": "Why poisoning is mainly a women's crime, and the traits of character behind it.",
+   "anchor": "conclusion. That poisoning is mainly a feminine crime is a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 78,
+   "part_field": "label",
+   "old": "Section 79 — (1) _general Consideration._",
+   "new": "Section 79 — (1) General Consideration",
+   "anchor": "Section 79. (1) _General Consideration._ One does not need to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 79,
+   "part_field": "label",
+   "old": "Section 80 — (2) _children As Witnesses._",
+   "new": "Section 80 — (2) Children As Witnesses",
+   "anchor": "Section 80. (2) _Children as Witnesses._ Once, in an examination"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 80,
+   "part_field": "label",
+   "old": "Section 81 — (3) _juvenile Delinquency._",
+   "new": "Section 81 — (3) Juvenile Delinquency",
+   "anchor": "Section 81. (3) _Juvenile Delinquency._ There have never lacked authors"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 84,
+   "part_field": "label",
+   "old": "Section 85 — I. _the Influence Of Nurture._",
+   "new": "Section 85 — I. The Influence Of Nurture",
+   "anchor": "Section 85. I. _The Influence of Nurture._ Criminologically the influence"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 85,
+   "part_field": "label",
+   "old": "Section 86 — (2) _the Views Of The Uneducated._",
+   "new": "Section 86 — (2) The Views Of The Uneducated",
+   "anchor": "Section 86. (2) _The Views of the Uneducated._ “To discourse"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 86,
+   "part_field": "label",
+   "old": "Section 87 — (3) _one-Sided Education._",
+   "new": "Section 87 — (3) One-Sided Education",
+   "anchor": "Section 87. (3) _One-Sided Education._ Just a few words about"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 87,
+   "part_field": "label",
+   "old": "Section 88 — (4) _inclination._",
+   "new": "Section 88 — (4) Inclination",
+   "anchor": "Section 88. (4) _Inclination._ Whether a scientific characterization of inclination"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 88,
+   "part_field": "label",
+   "old": "Section 89 — (5) _other Differences._",
+   "new": "Section 89 — (5) Other Differences",
+   "anchor": "Section 89. (5) _Other Differences._ The ancient classification of individuals"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 89,
+   "part_field": "label",
+   "old": "Section 90 — (6) _intelligence And Stupidity._",
+   "new": "Section 90 — (6) Intelligence And Stupidity",
+   "anchor": "Section 90. (6) _Intelligence and Stupidity._ The three enemies of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote marker",
+   "index": 91,
+   "part_field": "label",
+   "old": "Section 92 — (B) Heredity.[304",
+   "new": "Section 92 — (B) Heredity",
+   "anchor": "Section 92. (b) Heredity.[304] However important the question of heredity"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 97,
+   "part_field": "label",
+   "old": "Section 99 — (2) _optical Illusions._",
+   "new": "Section 99 — (2) Optical Illusions",
+   "anchor": "Section 99. (2) _Optical Illusions._ It will be best to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 98,
+   "part_field": "label",
+   "old": "Section 100 — (3) _auditory Illusions._",
+   "new": "Section 100 — (3) Auditory Illusions",
+   "anchor": "Section 100. (3) _Auditory Illusions._ From the point of view"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 99,
+   "part_field": "label",
+   "old": "Section 101 — (4) _illusions Of Touch._",
+   "new": "Section 101 — (4) Illusions Of Touch",
+   "anchor": "Section 101. (4) _Illusions of Touch._ The high standing of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 100,
+   "part_field": "label",
+   "old": "Section 102 — (5) _illusions Of The Sense Of Taste._",
+   "new": "Section 102 — (5) Illusions Of The Sense Of Taste",
+   "anchor": "Section 102. (5) _Illusions of the Sense of Taste._ Illusions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 101,
+   "part_field": "label",
+   "old": "Section 103 — (6) _the Illusions Of The Olfactory Sense._",
+   "new": "Section 103 — (6) The Illusions Of The Olfactory Sense",
+   "anchor": "Section 103. (6) _The Illusions of the Olfactory Sense._ Olfactory"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off footnote marker",
+   "index": 104,
+   "part_field": "label",
+   "old": "Section 106 — (1) Verbal Misunderstandings.[328",
+   "new": "Section 106 — (1) Verbal Misunderstandings",
+   "anchor": "Section 106. (1) Verbal Misunderstandings.[328] Here too it is not"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 105,
+   "part_field": "label",
+   "old": "Section 107 — (2) _other Misunderstandings._",
+   "new": "Section 107 — (2) Other Misunderstandings",
+   "anchor": "Section 107. (2) _Other Misunderstandings._ The quantitative method of modern"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "formatting marks and garbled case",
+   "index": 107,
+   "part_field": "label",
+   "old": "Section 109 — (2) _the Pathoformic Lie._",
+   "new": "Section 109 — (2) The Pathoformic Lie",
+   "anchor": "Section 109. (2) _The Pathoformic Lie._ As in many other"
+  }
+ ],
+ "page": {
+  "hook": "Hans Gross examines how judges, witnesses, and the human mind shape what counts as evidence.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, discursive treatise prose, rich in anecdotes and quotations from authorities, that reads slowly and methodically rather than building toward events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "testimony",
+   "perception",
+   "memory",
+   "deception",
+   "judgment"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II — Objective Conditions Of Criminal Investigation",
+    "recap": "",
+    "note": "",
+    "anchor": "PART II. OBJECTIVE CONDITIONS OF CRIMINAL INVESTIGATION (THE MENTAL ACTIVITY"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues psychology is indispensable to criminal justice and sketches the author's threefold method of study.",
+    "anchor": "INTRODUCTION. Of all disciplines necessary to the criminal justice in"
+   },
+   {
+    "i": 2,
+    "label": "Section 1 — (A) General Considerations",
+    "recap": "",
+    "note": "Uses the Socratic lesson to show witnesses believe they know more than they do, so judges must test certainty.",
+    "anchor": "Section 1. (a) General Considerations. Socrates, dealing in the Meno"
+   },
+   {
+    "i": 3,
+    "label": "Section 2 — (B) The Method Of Natural Science.[40",
+    "recap": "",
+    "note": "Argues for fact-first empirical investigation, varying conditions and testing each piece of evidence in turn.",
+    "anchor": "Section 2. (b) The Method of Natural Science.[40] If now"
+   },
+   {
+    "i": 4,
+    "label": "Section 3 — (A) General Considerations",
+    "recap": "",
+    "note": "",
+    "anchor": "Section 3. (a) General Considerations. Of the criminalist’s tasks, the"
+   },
+   {
+    "i": 5,
+    "label": "Section 4 — (B) Integrity Of Witnesses",
+    "recap": "",
+    "note": "Examines training witnesses to want and be able to tell the truth, and the harm of loose testimony.",
+    "anchor": "Section 4. (b) Integrity of Witnesses. One of the criminal"
+   },
+   {
+    "i": 6,
+    "label": "Section 5 — (C) The Correctness Of Testimony",
+    "recap": "",
+    "note": "Advice on patience with long-winded and laconic witnesses and on guiding them toward accurate accounts.",
+    "anchor": "Section 5. (c) The Correctness of Testimony. The training of"
+   },
+   {
+    "i": 7,
+    "label": "Section 6 — (D) Presuppositions Of Evidence-Taking",
+    "recap": "",
+    "note": "Warns against presupposing what witnesses know or observed; urges learning their habits of thought first.",
+    "anchor": "Section 6. (d) Presuppositions of Evidence-Taking. One of the most"
+   },
+   {
+    "i": 8,
+    "label": "Section 7 — (E) Egoism",
+    "recap": "",
+    "note": "Argues egoism is the most dependable motive and uses it to test and draw out witnesses and accused.",
+    "anchor": "Section 7. (e) Egoism. It is possible that the inner"
+   },
+   {
+    "i": 9,
+    "label": "Section 8 — (F) Secrets",
+    "recap": "",
+    "note": "Covers the difficulty of keeping secrets, the psychology of confession, and how confessions distort other evidence.",
+    "anchor": "Section 8. (f) Secrets. The determination of the truth at"
+   },
+   {
+    "i": 10,
+    "label": "Section 9 — (G) Interest",
+    "recap": "",
+    "note": "Argues interest must be cultivated in experts and witnesses, since the unfamiliar and detached fails to engage them.",
+    "anchor": "Section 9. (g) Interest. Anybody who means to work honestly"
+   },
+   {
+    "i": 11,
+    "label": "Section 10",
+    "recap": "",
+    "note": "Defines phenomenology as the study of outward signs of inner states and explains its limits.",
+    "anchor": "Section 10. Phenomenology is in general the science of appearances."
+   },
+   {
+    "i": 12,
+    "label": "Section 11 — (A) General External Conditions",
+    "recap": "",
+    "note": "Examines gestures, voice, paling, and blushing as signs of inner states and how far they serve as evidence.",
+    "anchor": "Section 11. (a) General External Conditions. “Every state of consciousness"
+   },
+   {
+    "i": 13,
+    "label": "Section 12 — (B) General Signs Of Character",
+    "recap": "",
+    "note": "Finds clues to character in habits, pleasures, promises, style, and the way people use the word we.",
+    "anchor": "Section 12. (b) General Signs of Character. Friedrich Gerstäcker, in"
+   },
+   {
+    "i": 14,
+    "label": "Section 13 — (C) Particular Character-Signs",
+    "recap": "",
+    "note": "Argues for judging the whole person; notes how pretense and apparent motives mislead.",
+    "anchor": "Section 13. (c) Particular Character-signs. It is a mistake to"
+   },
+   {
+    "i": 15,
+    "label": "Section 14 — (1) _general Considerations._",
+    "recap": "",
+    "note": "Explores how physical deformity breeds bitterness and how prejudice against the marked leads to wrongful suspicion.",
+    "anchor": "Section 14. (1) _General Considerations._ When we say that the"
+   },
+   {
+    "i": 16,
+    "label": "Section 15 — (2) _causes Of Irritation._",
+    "recap": "",
+    "note": "Covers anger and fear as causes and signs of crime, including rage at objects and oneself.",
+    "anchor": "Section 15. (2) _Causes of Irritation._ Just as important as"
+   },
+   {
+    "i": 17,
+    "label": "Section 16 — (3) _cruelty._",
+    "recap": "",
+    "note": "Discusses links between cruelty, sexuality, and violence, and why sexual habits may matter in examining the accused.",
+    "anchor": "Section 16. (3) _Cruelty._ Under this caption must be placed"
+   },
+   {
+    "i": 18,
+    "label": "Section 17 — (4) _nostalgia._",
+    "recap": "",
+    "note": "Considers homesickness as a possible driver of crime and when to consult a physician.",
+    "anchor": "Section 17. (4) _Nostalgia._ The question of home-sickness is of"
+   },
+   {
+    "i": 19,
+    "label": "Section 18 — (5) _reflex Movements._",
+    "recap": "",
+    "note": "Examines reflex actions and habits in crime and questions of responsibility.",
+    "anchor": "Section 18. (5) _Reflex Movements._ Reflex actions are also of"
+   },
+   {
+    "i": 20,
+    "label": "Section 19 — (6) _dress._",
+    "recap": "",
+    "note": "Treats clothing as an index of character, covering honesty, class, conceit, and the wearer's situation.",
+    "anchor": "Section 19. (6) _Dress._ It is easy to write a"
+   },
+   {
+    "i": 21,
+    "label": "Section 20 — (7) _physiognomy And Related Subjects._",
+    "recap": "",
+    "note": "Traces physiognomy's history through Lavater, Gall, and Darwin and weighs its uneven scientific standing.",
+    "anchor": "Section 20. (7) _Physiognomy and Related Subjects._ The science of"
+   },
+   {
+    "i": 22,
+    "label": "Section 21 — (8) _the Hand._",
+    "recap": "",
+    "note": "The hand as a reliable index of character and circumstance, with hand types and foot gestures.",
+    "anchor": "Section 21. (8) _The Hand._ The physiognomy of the hand"
+   },
+   {
+    "i": 23,
+    "label": "Section 22",
+    "recap": "",
+    "note": "Assessing inferences in evidence, including testing confessions, partial confessions, and self-incriminating accusations of others.",
+    "anchor": "Section 22. The study of the human soul as psychology,"
+   },
+   {
+    "i": 24,
+    "label": "Section 23 — (2) Proof",
+    "recap": "",
+    "note": "Hume's skepticism applied to criminal inference: experience-based presumptions and why apparent certainties may be false.",
+    "anchor": "Section 23. (2) Proof. Mittermaier[127] holds that “as a means"
+   },
+   {
+    "i": 25,
+    "label": "Section 24 — (B) Causation.[129",
+    "recap": "",
+    "note": "Empirical laws in criminal cases: how induction works and the difference between proving a negative and a positive.",
+    "anchor": "Section 24. (b) Causation.[129] If we understand by the term"
+   },
+   {
+    "i": 26,
+    "label": "Section 25 — (C) Skepticism",
+    "recap": "",
+    "note": "Analogy in lawyers' reasoning: its dangers, limits, and role in building hypotheses.",
+    "anchor": "Section 25. (c) Skepticism. Hume’s skepticism is directly connected with"
+   },
+   {
+    "i": 27,
+    "label": "Section 26 — (D) The Empirical Method In The Study Of Cases",
+    "recap": "",
+    "note": "Distinguishes proof, probability, and assumption, with conditioned and unconditioned probability.",
+    "anchor": "Section 26. (d) The Empirical Method in the Study of"
+   },
+   {
+    "i": 28,
+    "label": "Section 27 — (E) Analogy",
+    "recap": "",
+    "note": "Chance versus causation, and how coincidence is mistaken for a causal link in criminal cases.",
+    "anchor": "Section 27. (e) Analogy. Analogy is the least negligible of"
+   },
+   {
+    "i": 29,
+    "label": "Section 28 — (F) Probability",
+    "recap": "",
+    "note": "",
+    "anchor": "Section 28. (f) Probability. Inasmuch as the work of the"
+   },
+   {
+    "i": 30,
+    "label": "Section 29 — (G) Chance",
+    "recap": "",
+    "note": "",
+    "anchor": "Section 29. (g) Chance. The psychological significance of what we"
+   },
+   {
+    "i": 31,
+    "label": "Section 31 — (I) Inference And Judgment",
+    "recap": "",
+    "note": "How inference operates in ordinary perception, the leaps witnesses make, and the risks of relying on their conclusions.",
+    "anchor": "Section 31. (i) Inference and Judgment. The judgment to be"
+   },
+   {
+    "i": 32,
+    "label": "Section 33 — (K) Statistics Of The Moral Situation",
+    "recap": "",
+    "note": "Statistics of moral conduct: crime and suicide figures by age and period, and the regularities they reveal.",
+    "anchor": "Section 33. (k) Statistics of the Moral Situation. Upon the"
+   },
+   {
+    "i": 33,
+    "label": "Section 34",
+    "recap": "",
+    "note": "Criminal law's claims to know depend on practical stakes; the lawyer should seek relative truth.",
+    "anchor": "Section 34. Criminal law, like all other disciplines, must ask"
+   },
+   {
+    "i": 34,
+    "label": "Section 35",
+    "recap": "",
+    "note": "Sense-perception is the foundation of legal judgment; its study is essential for judges, witnesses, and accused.",
+    "anchor": "Section 35. Our conclusions depend upon perceptions made by ourselves"
+   },
+   {
+    "i": 35,
+    "label": "Section 36 — (A) General Considerations",
+    "recap": "",
+    "note": "Physiology of the senses, Weber's law, and perceptions registered only after interruption.",
+    "anchor": "Section 36. (a) General Considerations. The criminalist studies the physiological"
+   },
+   {
+    "i": 36,
+    "label": "Section 37 — (1) _general Considerations._",
+    "recap": "",
+    "note": "Sight is the most trusted sense in court, yet expectation, distance, and imagination distort what witnesses report.",
+    "anchor": "Section 37. (1) _General Considerations._ Just as the sense of"
+   },
+   {
+    "i": 37,
+    "label": "Section 38 — (2) _color Vision._",
+    "recap": "",
+    "note": "Color perception: whether color is objective, how far colors are seen, and the order of their disappearance.",
+    "anchor": "Section 38. (2) _Color Vision._ Concerning color vision only a"
+   },
+   {
+    "i": 38,
+    "label": "Section 39 — (3) _the Blind Spot._",
+    "recap": "",
+    "note": "The blind spot grows with distance and the mind fills the gap, so a missing object may be overlooked.",
+    "anchor": "Section 39. (3) _The Blind Spot._ Everybody knows what the"
+   },
+   {
+    "i": 39,
+    "label": "Section 40 — (C) The Sense Of Hearing",
+    "recap": "",
+    "note": "Hearing errors: witnesses report meaning rather than words, direction is unreliable, and hearing declines with age.",
+    "anchor": "Section 40. (c) The Sense of Hearing. We have two"
+   },
+   {
+    "i": 40,
+    "label": "Section 41 — (D) The Sense Of Taste",
+    "recap": "",
+    "note": "Taste matters mainly in poisoning cases; sensitivity varies with tongue region, health, age, and sex.",
+    "anchor": "Section 41. (d) The Sense of Taste. The sense of"
+   },
+   {
+    "i": 41,
+    "label": "Section 42 — (E) The Sense Of Smell",
+    "recap": "",
+    "note": "Smell's associative power and individual variation, with odor-triggered memories and occupational dulling.",
+    "anchor": "Section 42. (e) The Sense of Smell. The sense of"
+   },
+   {
+    "i": 42,
+    "label": "Section 43 — (F) The Sense Of Touch",
+    "recap": "",
+    "note": "Touch, temperature, and pressure, including blind and deaf people's sensitivity and how wounds are felt.",
+    "anchor": "Section 43. (f) The Sense of Touch. I combine, for"
+   },
+   {
+    "i": 43,
+    "label": "Section 44",
+    "recap": "",
+    "note": "Recognition, observation errors, and how expectation and a witness's stored images shape what he reports.",
+    "anchor": "Section 44. What lawyers have to consider in the transition"
+   },
+   {
+    "i": 44,
+    "label": "Section 45",
+    "recap": "",
+    "note": "Memory images drift over time, and movement is hard to imagine or recall accurately.",
+    "anchor": "Section 45. The things witnesses tell us have formerly existed"
+   },
+   {
+    "i": 45,
+    "label": "Section 46 — (A) General Considerations",
+    "recap": "",
+    "note": "Intellectual processes: understanding shows in application, so test a witness's reasoning on a simple known fact.",
+    "anchor": "Section 46. (a) General Considerations. Lichtenberg said somewhere, “I used"
+   },
+   {
+    "i": 46,
+    "label": "Section 47 — (B) The Mechanism Of Thinking",
+    "recap": "",
+    "note": "How thinking works: names recall faster than objects, answer timing signals honesty, and mental speed varies by hour.",
+    "anchor": "Section 47. (b) The Mechanism of Thinking. Since the remarkable"
+   },
+   {
+    "i": 47,
+    "label": "Section 48 — (C) The Subconscious",
+    "recap": "",
+    "note": "Unconscious action and thought: habitual acts run without awareness, and attention is limited.",
+    "anchor": "Section 48. (c) The Subconscious. It is my opinion that"
+   },
+   {
+    "i": 48,
+    "label": "Section 49 — (D) Subjective Conditions",
+    "recap": "",
+    "note": "Subjective conditions: self-centered thinking and 'heroification' as a motive for false accusations.",
+    "anchor": "Section 49. (d) Subjective Conditions. We have already seen that"
+   },
+   {
+    "i": 49,
+    "label": "Section 50",
+    "recap": "",
+    "note": "Laws of association, the difficulty of tracing a witness's associations, and sudden ideas.",
+    "anchor": "Section 50. The question of association is essentially significant for"
+   },
+   {
+    "i": 50,
+    "label": "Section 51",
+    "recap": "",
+    "note": "Memory's central role in testimony, with a call to study the literature on memory.",
+    "anchor": "Section 51. In direct connection with the association of ideas"
+   },
+   {
+    "i": 51,
+    "label": "Section 53 — (B) The Forms Of Reproduction",
+    "recap": "",
+    "note": "Forms of reproduction: memory images differ in vividness and detail, shaped by repetition and place.",
+    "anchor": "Section 53. (b) The Forms of Reproduction. Kant analyzes memory:"
+   },
+   {
+    "i": 52,
+    "label": "Section 54 — (C) The Peculiarities Of Reproduction",
+    "recap": "",
+    "note": "Peculiarities of memory: trade-offs between kinds, weak-minded and child witnesses, forgetting, and amnesia after injury.",
+    "anchor": "Section 54. (c) The Peculiarities of Reproduction. The differences in"
+   },
+   {
+    "i": 53,
+    "label": "Section 55 — (D) Illusions Of Memory",
+    "recap": "",
+    "note": "Paramnesia: causes such as dreams, reading, fatigue, and heredity, and the danger to testimony.",
+    "anchor": "Section 55. (d) Illusions of Memory. Memory illusion, or paramnesia,"
+   },
+   {
+    "i": 54,
+    "label": "Section 56 — (E) Mnemotechnique",
+    "recap": "",
+    "note": "The historical search for memory aids, from ancient rhetoric to school rules and later systems.",
+    "anchor": "Section 56. (e) Mnemotechnique. Just a few words concerning mnemotechnique,"
+   },
+   {
+    "i": 55,
+    "label": "Section 57",
+    "recap": "",
+    "note": "Will as the inner effect of impulses; its role in character and defendants' conduct.",
+    "anchor": "Section 57. Of course, we do not intend to discuss"
+   },
+   {
+    "i": 56,
+    "label": "Section 58",
+    "recap": "",
+    "note": "Emotion as a physiological stimulus joined to understanding; animal and higher feelings.",
+    "anchor": "Section 58. Little as emotion, as generally understood, may have"
+   },
+   {
+    "i": 57,
+    "label": "Section 59",
+    "recap": "",
+    "note": "Language as the criminalist's essential tool and why lawyers must study its nature.",
+    "anchor": "Section 59. Wherever we turn we face the absolute importance"
+   },
+   {
+    "i": 58,
+    "label": "Section 60 — (A) General Study Of Variety In Forms Of Expression",
+    "recap": "",
+    "note": "Individual and social speech habits, shifts of meaning, and how testimony changes over time.",
+    "anchor": "Section 60. (a) General Study of Variety in Forms of"
+   },
+   {
+    "i": 59,
+    "label": "Section 61 — (B) Dialect Forms",
+    "recap": "",
+    "note": "Peasant speech, uneducated witnesses, and the dangers of misunderstanding dialect.",
+    "anchor": "Section 61. (b) Dialect Forms. What every criminal lawyer must"
+   },
+   {
+    "i": 60,
+    "label": "Section 62 — (C) Incorrect Forms Of Expression",
+    "recap": "",
+    "note": "Pictorial, abbreviated, and euphemistic phrasing, and dishonest or unclear expression.",
+    "anchor": "Section 62. (c) Incorrect Forms of Expression. If it is"
+   },
+   {
+    "i": 61,
+    "label": "Section 63 — (1) _general Considerations._[247",
+    "recap": "",
+    "note": "Why men cannot judge women as witnesses by male standards.",
+    "anchor": "Section 63. (1) _General Considerations._[247] One of the most difficult"
+   },
+   {
+    "i": 62,
+    "label": "Section 64 — 2. _difference Between Man And Women._",
+    "recap": "",
+    "note": "Proposed contrasts between male and female psyches, and proverbs about men and women.",
+    "anchor": "Section 64. 2. _Difference between Man and Women._ There are"
+   },
+   {
+    "i": 63,
+    "label": "Section 65 — (A) General Considerations",
+    "recap": "",
+    "note": "How sex shapes character; menstruation, pregnancy, and erotic impulse as factors in testimony.",
+    "anchor": "Section 65. (a) General Considerations. Even if we know that"
+   },
+   {
+    "i": 64,
+    "label": "Section 66 — (B) Menstruation",
+    "recap": "",
+    "note": "Menstruation's supposed effect on perception, truthfulness, theft, and crime, with cautions for examiners.",
+    "anchor": "Section 66. (b) Menstruation. We men, in our own life,"
+   },
+   {
+    "i": 65,
+    "label": "Section 67 — (C) Pregnancy",
+    "recap": "",
+    "note": "Psychological effects of pregnancy on a woman's perceptions, attitudes, and judgments.",
+    "anchor": "Section 67. (c) Pregnancy. We may speak of the conditions"
+   },
+   {
+    "i": 66,
+    "label": "Section 68 — (D) Erotic",
+    "recap": "",
+    "note": "Sexual impulse and the maternal instinct in women and their bearing on criminal conduct.",
+    "anchor": "Section 68. (d) Erotic. A question which is as frequent"
+   },
+   {
+    "i": 67,
+    "label": "Section 69 — (E) Submerged Sexual Factors",
+    "recap": "",
+    "note": "Hidden sexual motives behind religiosity, ennui, conceit, old-maidenhood, and hysteria.",
+    "anchor": "Section 69. (e) Submerged Sexual Factors. The criminal psychologist finds"
+   },
+   {
+    "i": 68,
+    "label": "Section 70 — (A) Intelligence",
+    "recap": "",
+    "note": "Feminine intelligence: conception, judgment, and the reliability of women's reasoning.",
+    "anchor": "Section 70. (a) Intelligence. Feminine intelligence properly deserves a separate"
+   },
+   {
+    "i": 69,
+    "label": "Section 71 — 1. Conception",
+    "recap": "",
+    "note": "Women's conception and intuition: strength in tact, weakness in objectivity and distance.",
+    "anchor": "Section 71. 1. Conception. Concerning feminine sense-perception we have already"
+   },
+   {
+    "i": 70,
+    "label": "Section 72 — 2. Judgment",
+    "recap": "",
+    "note": "Women's judgment: weak at synthesis, prone to bare assertion, open to emotional bias.",
+    "anchor": "Section 72. 2. Judgment. Avenarius tells of an English couple"
+   },
+   {
+    "i": 71,
+    "label": "Section 73 — 3. Quarrels With Women",
+    "recap": "",
+    "note": "Practical advice on questioning women witnesses without quarrelling.",
+    "anchor": "Section 73. 3. Quarrels with Women. This little matter is"
+   },
+   {
+    "i": 72,
+    "label": "Section 74 — (B) Honesty",
+    "recap": "",
+    "note": "Women and money, punctuality, and conservatism, and how these bear on crime and evidence.",
+    "anchor": "Section 74. (b) Honesty. We shall speak here only of"
+   },
+   {
+    "i": 73,
+    "label": "Section 75 — (C) Love, Hate And Friendship",
+    "recap": "",
+    "note": "Honesty versus lying; women's dishonesty, hypocrisy, tears, fainting, and sense of property.",
+    "anchor": "Section 75. (c) Love, Hate and Friendship. If Emerson is"
+   },
+   {
+    "i": 74,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Love, hatred, friendship, jealousy, and revenge as drivers of women's crimes and testimony.",
+    "anchor": "conclusion. That poisoning is mainly a feminine crime is a"
+   },
+   {
+    "i": 75,
+    "label": "Section 76 — (D) Emotional Disposition And Related Subjects",
+    "recap": "",
+    "note": "Women's emotional disposition, its effect on justice, and how to weigh their testimony.",
+    "anchor": "Section 76. (d) Emotional Disposition and Related Subjects. Madame de"
+   },
+   {
+    "i": 76,
+    "label": "Section 77 — (E) Weakness",
+    "recap": "",
+    "note": "Feminine weakness: physical, intellectual, and of will, and how it shapes conduct and testimony.",
+    "anchor": "Section 77. (e) Weakness. “Frailty, thy name is woman,” says"
+   },
+   {
+    "i": 77,
+    "label": "Section 78 — (B) Children",
+    "recap": "",
+    "note": "Children differ in kind from adults and must be studied as a separate class.",
+    "anchor": "Section 78. (b) Children. The special character of the child"
+   },
+   {
+    "i": 78,
+    "label": "Section 79 — (1) _general Consideration._",
+    "recap": "",
+    "note": "Children's honesty, ideals, sense of justice, and memory as shaped by their own frameworks.",
+    "anchor": "Section 79. (1) _General Consideration._ One does not need to"
+   },
+   {
+    "i": 79,
+    "label": "Section 80 — (2) _children As Witnesses._",
+    "recap": "",
+    "note": "Children as witnesses: reliability, girls versus boys, and the limits of their knowledge.",
+    "anchor": "Section 80. (2) _Children as Witnesses._ Once, in an examination"
+   },
+   {
+    "i": 80,
+    "label": "Section 81 — (3) _juvenile Delinquency._",
+    "recap": "",
+    "note": "Juvenile delinquency: claims of childish criminality tested, and children's moral limits.",
+    "anchor": "Section 81. (3) _Juvenile Delinquency._ There have never lacked authors"
+   },
+   {
+    "i": 81,
+    "label": "Section 82 — (C) Senility",
+    "recap": "",
+    "note": "Senility: its characteristic weakness, its types, and the reliability of old witnesses.",
+    "anchor": "Section 82. (c) Senility. It would seem that we lawyers"
+   },
+   {
+    "i": 82,
+    "label": "Section 83 — (D) Differences In Conception",
+    "recap": "",
+    "note": "Witnesses judge the same event differently, showing facts never arrive unmixed.",
+    "anchor": "Section 83. (d) Differences in Conception. I should like to"
+   },
+   {
+    "i": 83,
+    "label": "Section 84 — (E) Nature And Nurture",
+    "recap": "",
+    "note": "Introduces the classification of people by nature and nurture, attributed to Schopenhauer.",
+    "anchor": "Section 84. (e) Nature and Nurture. Schopenhauer was the first"
+   },
+   {
+    "i": 84,
+    "label": "Section 85 — I. _the Influence Of Nurture._",
+    "recap": "",
+    "note": "Asks whether education and upbringing shape morality; finds schooling shows little effect on crime.",
+    "anchor": "Section 85. I. _The Influence of Nurture._ Criminologically the influence"
+   },
+   {
+    "i": 85,
+    "label": "Section 86 — (2) _the Views Of The Uneducated._",
+    "recap": "",
+    "note": "Uneducated witnesses cannot report plainly or define abstractly and misread questions; advice on questioning.",
+    "anchor": "Section 86. (2) _The Views of the Uneducated._ “To discourse"
+   },
+   {
+    "i": 86,
+    "label": "Section 87 — (3) _one-Sided Education._",
+    "recap": "",
+    "note": "One-sided learning misleads judges into assuming broad education, illustrated with famous examples.",
+    "anchor": "Section 87. (3) _One-Sided Education._ Just a few words about"
+   },
+   {
+    "i": 87,
+    "label": "Section 88 — (4) _inclination._",
+    "recap": "",
+    "note": "Inclination versus opportunity, using vagrancy as an example of inborn or formed tendency.",
+    "anchor": "Section 88. (4) _Inclination._ Whether a scientific characterization of inclination"
+   },
+   {
+    "i": 88,
+    "label": "Section 89 — (5) _other Differences._",
+    "recap": "",
+    "note": "Dismisses temperament theory; treats laughter, change under imprisonment, and the examiner's own bias as clues.",
+    "anchor": "Section 89. (5) _Other Differences._ The ancient classification of individuals"
+   },
+   {
+    "i": 89,
+    "label": "Section 90 — (6) _intelligence And Stupidity._",
+    "recap": "",
+    "note": "Stupidity as a pervasive enemy; explains foolishness, naivety, and how to judge a witness's wit.",
+    "anchor": "Section 90. (6) _Intelligence and Stupidity._ The three enemies of"
+   },
+   {
+    "i": 90,
+    "label": "Section 91 — (A) Habit",
+    "recap": "",
+    "note": "How habit shapes conduct and testimony, and how to test habitual claims.",
+    "anchor": "Section 91. (a) Habit. Habit may be of considerable importance"
+   },
+   {
+    "i": 91,
+    "label": "Section 92 — (B) Heredity.[304",
+    "recap": "",
+    "note": "Argues heredity cannot be applied legally; inherited traits do not make a criminal.",
+    "anchor": "Section 92. (b) Heredity.[304] However important the question of heredity"
+   },
+   {
+    "i": 92,
+    "label": "Section 93 — (C) Prepossession",
+    "recap": "",
+    "note": "Prejudice, prior accounts, and personal dislikes distort the examiner's judgment.",
+    "anchor": "Section 93. (c) Prepossession. Prepossession, prejudice, and anticipatory opinion are,"
+   },
+   {
+    "i": 93,
+    "label": "Section 94 — (D) Imitation And The Crowd",
+    "recap": "",
+    "note": "Contagion of imitation among criminals and the behavior of crowds in disasters.",
+    "anchor": "Section 94. (d) Imitation and the Crowd. The character of"
+   },
+   {
+    "i": 94,
+    "label": "Section 95 — (E) Passion And Affection",
+    "recap": "",
+    "note": "Passion and envy distort testimony and judgment; the examiner must stay calm.",
+    "anchor": "Section 95. (e) Passion and Affection. Passion and affection occasion"
+   },
+   {
+    "i": 95,
+    "label": "Section 96 — (F) Honor",
+    "recap": "",
+    "note": "How criminals understand honor, and how it can be used and misused in examinations.",
+    "anchor": "Section 96. (f) Honor. Kant says that a man’s honor"
+   },
+   {
+    "i": 96,
+    "label": "Section 98 — (1) General Considerations",
+    "recap": "",
+    "note": "Why sensory error matters and must be sought out in witnesses.",
+    "anchor": "Section 98. (1) General Considerations. As sensation is the basis"
+   },
+   {
+    "i": 97,
+    "label": "Section 99 — (2) _optical Illusions._",
+    "recap": "",
+    "note": "Optical illusions from line length, angles, and perspective to movement and imagination.",
+    "anchor": "Section 99. (2) _Optical Illusions._ It will be best to"
+   },
+   {
+    "i": 98,
+    "label": "Section 100 — (3) _auditory Illusions._",
+    "recap": "",
+    "note": "Auditory illusions, from repeated sounds to misheard words, and their effect on testimony.",
+    "anchor": "Section 100. (3) _Auditory Illusions._ From the point of view"
+   },
+   {
+    "i": 99,
+    "label": "Section 101 — (4) _illusions Of Touch._",
+    "recap": "",
+    "note": "Touch misleads, especially for wounds and weights, and victims misplace pain.",
+    "anchor": "Section 101. (4) _Illusions of Touch._ The high standing of"
+   },
+   {
+    "i": 100,
+    "label": "Section 102 — (5) _illusions Of The Sense Of Taste._",
+    "recap": "",
+    "note": "Taste illusions arise from illness, poisoning, expectation, and prior tastes.",
+    "anchor": "Section 102. (5) _Illusions of the Sense of Taste._ Illusions"
+   },
+   {
+    "i": 101,
+    "label": "Section 103 — (6) _the Illusions Of The Olfactory Sense._",
+    "recap": "",
+    "note": "Smell illusions from imagination, association, and disease, and their unreliability.",
+    "anchor": "Section 103. (6) _The Illusions of the Olfactory Sense._ Olfactory"
+   },
+   {
+    "i": 102,
+    "label": "Section 104 — (B) Hallucinations And Illusions",
+    "recap": "",
+    "note": "Distinguishes illusions from hallucinations, with examples, and urges calling a physician.",
+    "anchor": "Section 104. (b) Hallucinations and Illusions. The limits between illusions"
+   },
+   {
+    "i": 103,
+    "label": "Section 105 — (C) Imaginative Ideas",
+    "recap": "",
+    "note": "Imaginative construction and how fancies mislead witnesses, with a bowling-alley case.",
+    "anchor": "Section 105. (c) Imaginative Ideas. Illusions of sense, hallucinations, and"
+   },
+   {
+    "i": 104,
+    "label": "Section 106 — (1) Verbal Misunderstandings.[328",
+    "recap": "",
+    "note": "Mishearing and mistaken comprehension of words, with examples from protocols and Goethe.",
+    "anchor": "Section 106. (1) Verbal Misunderstandings.[328] Here too it is not"
+   },
+   {
+    "i": 105,
+    "label": "Section 107 — (2) _other Misunderstandings._",
+    "recap": "",
+    "note": "Misreading identity as agreement, and errors of place and time in witness identification.",
+    "anchor": "Section 107. (2) _Other Misunderstandings._ The quantitative method of modern"
+   },
+   {
+    "i": 106,
+    "label": "Section 108 — (1) 1. General Considerations",
+    "recap": "",
+    "note": "General principles of the lie: its nature, forms, why deception is hard to defeat, and misleading public opinion.",
+    "anchor": "Section 108. (1) 1. General Considerations. In a certain sense"
+   },
+   {
+    "i": 107,
+    "label": "Section 109 — (2) _the Pathoformic Lie._",
+    "recap": "",
+    "note": "The pathoformic lie: the boundary between normal boasting and diseased lying, with typical themes and signs.",
+    "anchor": "Section 109. (2) _The Pathoformic Lie._ As in many other"
+   },
+   {
+    "i": 108,
+    "label": "Section 110 — (A) Sleep And Dream",
+    "recap": "",
+    "note": "Sleep and dreams: how dreams confuse memory, sleepwalking, and the depth of sleep across the night.",
+    "anchor": "Section 110. (a) Sleep and Dream. If a phenomenon occurs"
+   },
+   {
+    "i": 109,
+    "label": "Section 111 — (B) Intoxication",
+    "recap": "",
+    "note": "Intoxication: its stages, why drunk conduct can be automatic or impulsive, and why quantity is a poor guide.",
+    "anchor": "Section 111. (b) Intoxication. Apart from the pathological conditions of"
+   },
+   {
+    "i": 110,
+    "label": "Section 112 — (C) Suggestion",
+    "recap": "",
+    "note": "Suggestion: its wide reach, suggestive questions, and the Berchthold trial's lessons on influencing witnesses.",
+    "anchor": "Section 112. (c) Suggestion. The problems of hypnotism and suggestion"
+   }
+  ]
+ }
+}

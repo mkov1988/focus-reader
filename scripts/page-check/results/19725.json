@@ -1,0 +1,137 @@
+{
+ "id": "19725",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice corrected to third-person, one Book VIII note misplaced an event, and the last part's title was a garbled text fragment.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Livy narrates Roman history about others; only the preface is personal",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Manlius executes his son early in Book VIII, not at its close",
+   "index": 9,
+   "part_field": "note",
+   "old": "The Latin revolt and battles against Latins and Samnites, closing with a consul executing his own son.",
+   "new": "The Latin revolt, Manlius executing his own son, Decius's self-sacrifice, and the start of war with the Samnites.",
+   "anchor": "BOOK VIII. _The Latins with the Campanians revolt; and ambassadors"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled fragment of the text",
+   "index": 10,
+   "part_field": "label",
+   "old": "Conclusion — For, Besides The Communication Between The Two Posts Of The",
+   "new": "Book VIII (continued)",
+   "anchor": "conclusion. For, besides the communication between the two posts of"
+  }
+ ],
+ "page": {
+  "hook": "Livy's grand chronicle of Rome, from Aeneas and Romulus to the early Republic.",
+  "era": "ancient Rome",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal and ornate, Livy's annals move through long speeches, omens and political wrangling, enlivened by brisk battles, duels and dramatic episodes like Virginia's story.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Republic",
+   "War",
+   "Liberty",
+   "Duty",
+   "Power"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Legendary Roman kings from Aeneas to Tarquin the Proud, ending with the last king's expulsion.",
+    "anchor": "BOOK I. _The coming of Æneas into Italy, and his"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Livy explains why he writes Roman history and what moral lessons he hopes readers will take from it.",
+    "anchor": "PREFACE. Whether in tracing the history of the Roman people,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Trojan refugees settle in Latium, and Romulus and Remus found Rome.",
+    "anchor": "CHAPTER I. Now first of all it is sufficiently established"
+   },
+   {
+    "i": 3,
+    "label": "Book II",
+    "recap": "",
+    "note": "The early republic: Brutus's oath, the first consuls, and the struggle against the exiled Tarquins.",
+    "anchor": "BOOK II. _Brutus binds the people by oath, never to"
+   },
+   {
+    "i": 4,
+    "label": "Book III",
+    "recap": "",
+    "note": "Agrarian quarrels, the seized Capitol, Cincinnatus's dictatorship, and the rise of the decemvirs.",
+    "anchor": "BOOK III _Disturbances about the agrarian laws. The Capitol surprised"
+   },
+   {
+    "i": 5,
+    "label": "Book IV",
+    "recap": "",
+    "note": "The intermarriage dispute, military tribunes, censors, and the death of Maelius.",
+    "anchor": "BOOK IV. _A law was passed concerning the intermarriage of"
+   },
+   {
+    "i": 6,
+    "label": "Book V",
+    "recap": "",
+    "note": "The siege and fall of Veii, Camillus's exile, the Gallic invasion, the sack of Rome, and Camillus's return.",
+    "anchor": "BOOK V. _During the siege of Veii winter dwellings erected"
+   },
+   {
+    "i": 7,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Volscian and Etruscan campaigns, Camillus's later dictatorship, Manlius's agitation over debts, and Rome's rebuilding.",
+    "anchor": "BOOK VI. _Successful operations against the Volscians, and Æquans, and"
+   },
+   {
+    "i": 8,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Heroes such as Curtius, Torquatus and Corvus, the Samnite wars, the Campanian surrender, and domestic disputes.",
+    "anchor": "BOOK VII. _Two magistrates were added, the prætorship and curule"
+   },
+   {
+    "i": 9,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "The Latin revolt and battles against Latins and Samnites, closing with a consul executing his own son.",
+    "anchor": "BOOK VIII. _The Latins with the Campanians revolt; and ambassadors"
+   },
+   {
+    "i": 10,
+    "label": "Conclusion — For, Besides The Communication Between The Two Posts Of The",
+    "recap": "",
+    "note": "Palaepolis falls when its Greek leader Charilaus betrays the city to Rome and the Samnite garrison is expelled.",
+    "anchor": "conclusion. For, besides the communication between the two posts of"
+   }
+  ]
+ }
+}

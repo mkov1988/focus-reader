@@ -1,0 +1,161 @@
+{
+ "id": "10955",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook wrongly narrowed the book to the Fourth Gospel, and one part title was a garbled line from inside Chapter VIII.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "The book covers all four Gospels, not only the Fourth",
+   "old": "A scholar defends the Fourth Gospel's second-century history against a critic's sweeping attack on the sources.",
+   "new": "A scholar weighs the second-century evidence for the four Gospels, answering the sweeping attack made on them in 'Supernatural Religion'."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Title is a list line from inside Chapter VIII",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chap III — (With The Exception Of Ver. 1), Containing The Baptism",
+   "new": "Chapter VIII (continued)",
+   "anchor": "Chap. iii (with the exception of ver. 1), containing the"
+  }
+ ],
+ "page": {
+  "hook": "A scholar defends the Fourth Gospel's second-century history against a critic's sweeping attack on the sources.",
+  "era": "England, 1876 biblical scholarship",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and argumentative, with long passages of quotation and counter-argument, it moves slowly from one early witness to the next with little narrative momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "canon",
+   "evidence",
+   "criticism",
+   "apologetics",
+   "scripture"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the Christian Evidence Society commission, the book's apologetic character, and the author's aim of honest criticism.",
+    "anchor": "PREFACE. It will be well to explain at once that"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Sets out the aim to test the Canon's formation and critiques the rival book's view of revelation, miracles, and bias.",
+    "anchor": "CHAPTER I. INTRODUCTORY. It would be natural in a work"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Sets standards for judging early quotations, examining looseness, paraphrase, memory, and Old Testament citations.",
+    "anchor": "CHAPTER II. ON QUOTATIONS GENERALLY IN THE EARLY CHRISTIAN WRITERS."
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Tests Clement, Barnabas, Ignatius, and Polycarp for use of the Gospels, weighing dates and textual parallels.",
+    "anchor": "CHAPTER III. THE APOSTOLIC FATHERS. To go at all thoroughly"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Examines Justin Martyr's account of Jesus's life and his quotations, comparing them with the canonical Gospels.",
+    "anchor": "CHAPTER IV. JUSTIN MARTYR. Hitherto the extant remains of Christian"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Eusebius's silence, Hegesippus's Gospel citations, and Papias's statements on the origins of Matthew and Mark.",
+    "anchor": "CHAPTER V. HEGESIPPUS--PAPIAS. Dr. Lightfoot has rendered a great service"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The Clementine Homilies: quotations compared with Justin and the Synoptics, their date, and what they show.",
+    "anchor": "CHAPTER VI. THE CLEMENTINE HOMILIES. It is unfortunate that there"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Quotations by the Gnostics Basilides and Valentinus traced to Luke and Matthew, and who originally made them.",
+    "anchor": "CHAPTER VII BASILIDES AND VALENTINUS. Still following the order of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Whether Marcion's Gospel abridged Luke or Luke expanded it, weighed through motive, style, and textual evidence.",
+    "anchor": "CHAPTER VIII. MARCION. [Endnote 204:1] Of the various chapters in"
+   },
+   {
+    "i": 9,
+    "label": "Chap III — (With The Exception Of Ver. 1), Containing The Baptism",
+    "recap": "",
+    "note": "Passages Marcion is said to have cut, including the baptism narrative, listed by chapter.",
+    "anchor": "Chap. iii (with the exception of ver. 1), containing the"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Whether Tatian's Diatessaron harmonised the four Gospels, and Dionysius's complaint about tampered Scriptures.",
+    "anchor": "CHAPTER IX. TATIAN--DIONYSIUS OF CORINTH. Tatian was a teacher of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Fragments of Melito, Apollinaris, Athenagoras, and the Vienne letter assessed for Gospel quotations and Lucan echoes.",
+    "anchor": "CHAPTER X. MELITO--APOLLINARIS--ATHENAGORAS--THE EPISTLE OF VIENNE AND LYONS. We pass"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Dating Ptolemaeus, identifying Celsus, and the Muratorian Fragment as the earliest explicit canon list.",
+    "anchor": "CHAPTER XI. PTOLEMAEUS AND HERACLEON--CELSUS--THE MURATORIAN FRAGMENT. We are now"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Barnabas, Hermas, and other early writers examined for echoes of John, weighing Keim's arguments.",
+    "anchor": "CHAPTER XII. THE EXTERNAL EVIDENCE FOR THE FOURTH GOSPEL. The"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Argues the Gospels were used, canonical, and established by the late second century, against the Tübingen dating.",
+    "anchor": "CHAPTER XIII. ON THE STATE OF THE CANON IN THE"
+   },
+   {
+    "i": 15,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Weighs the wider tendency of Supernatural Religion, urging probability and moderation over extreme positions.",
+    "anchor": "CONCLUSION. And now that we have come to the end"
+   }
+  ]
+ }
+}

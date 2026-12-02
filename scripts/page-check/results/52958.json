@@ -1,0 +1,726 @@
+{
+ "id": "52958",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a mislabeled opening part, missing notes on three parts, a garbled part title, and the pacing line's 'Middle English'.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title is a stray footnote reference; text is a note on the two Julians",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chap XLV",
+   "new": "Note on the Lady Julian",
+   "anchor": "chap. xlv). [1] v. Nichol's _Literary Anecdotes_, vol. iii. p."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Note on records of Julian at St Julian's and the anchoress Julian Lampet at Carrow.",
+   "anchor": "chap. xlv). [1] v. Nichol's _Literary Anecdotes_, vol. iii. p."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Six things Julian understood from the First Shewing, and her charity toward fellow-Christians.",
+   "anchor": "CHAPTER VIII \"In all this I was greatly stirred in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Julian is nothing in herself; the Shewing is meant for all her simple fellow-Christians.",
+   "anchor": "CHAPTER IX \"If I look singularly to myself, I am"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off quotation",
+   "index": 61,
+   "part_field": "label",
+   "old": "Chap IV — Sec. 1.... \"Now I Shall Tell Thee (According To My Feeble",
+   "new": "From Hilton's Scale of Perfection",
+   "anchor": "Chap. IV. Sec. 1.... \"Now I shall tell thee (according"
+  },
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "text is modernized archaic English, not Middle English",
+   "old": "Meditative and repetitive in ornate Middle English, with short intimate chapters circling the same themes of love and sin, and a few vivid passages breaking the calm.",
+   "new": "Meditative and repetitive in archaic, ornate English, with short intimate chapters circling the same themes of love and sin, and a few vivid passages breaking the calm."
+  }
+ ],
+ "page": {
+  "hook": "A medieval anchoress records the sixteen visions of divine love granted to her during a grave illness.",
+  "era": "1373 Norwich, England",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Meditative and repetitive in ornate Middle English, with short intimate chapters circling the same themes of love and sin, and a few vivid passages breaking the calm.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "sin",
+   "prayer",
+   "mercy",
+   "faith"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chap XLV",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xlv). [1] v. Nichol's _Literary Anecdotes_, vol. iii. p."
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "Introduction on Julian's life, enclosure, likely education, and the dating of her Revelation.",
+    "anchor": "PART I THE LADY JULIAN _Beati pauperes spiritu: quoniam ipsorum"
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "The book's manner: its mystical style, groups of three, simplicity, and emphasis on Love.",
+    "anchor": "PART II THE MANNER OF THE BOOK As an hert"
+   },
+   {
+    "i": 3,
+    "label": "Part III",
+    "recap": "",
+    "note": "The book's theme: God seen in all things through Truth, Wisdom, and Love.",
+    "anchor": "PART III THE THEME OF THE BOOK \"The phase of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Announces the sixteen Shewings, from the Passion to the final assurance.",
+    "anchor": "CHAPTER I \"A Revelation of Love--in Sixteen Shewings\" This is"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Julian's three petitions: mind of the Passion, bodily sickness, and three wounds of grace.",
+    "anchor": "CHAPTER II \"A simple creature unlettered.--Which creature afore desired three"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Julian's sickness at thirty, her near death, and her sight of the crucifix.",
+    "anchor": "CHAPTER III \"I desired to suffer with Him\" And when"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Blood runs from the crown of thorns; the Trinity fills Julian with joy.",
+    "anchor": "CHAPTER IV \"I saw ... as it were in the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "God encloses all things in love; a hazelnut in the palm stands for all that is made.",
+    "anchor": "CHAPTER V \"God, of Thy Goodness, give me Thyself;--only in"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "God's Goodness is the highest prayer and reaches the lowest human need.",
+    "anchor": "CHAPTER VI \"The Goodness of God is the highest prayer,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Mary's humility is shown, with the Lord's homely courtesy and the bleeding head.",
+    "anchor": "CHAPTER VII \"The Shewing is not other than of faith,"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII \"In all this I was greatly stirred in"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX \"If I look singularly to myself, I am"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Second Revelation: seeking and beholding God, shown as a face under dried blood.",
+    "anchor": "CHAPTER X \"God willeth to be seen and to be"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "God is in a point; God does all, so sin is no deed.",
+    "anchor": "CHAPTER XI \"All thing that is done, it is well"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The precious blood flows plentifully through Hell, earth, and heaven.",
+    "anchor": "CHAPTER XII \"The dearworthy blood of our Lord Jesus Christ"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The Fiend is overcome by the Passion; Julian distinguishes game, scorn, and earnest.",
+    "anchor": "CHAPTER XIII \"The Enemy is overcome by the blessed Passion"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The Lord rewards every servant's service with three degrees of bliss.",
+    "anchor": "CHAPTER XIV \"The age of every man shall be acknowledged"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Comfort alternates with pain; God keeps us equally secure in weal and woe.",
+    "anchor": "CHAPTER XV \"It is not God's will that we follow"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Christ's dying face changes colour from blood loss, cold wind, and pain.",
+    "anchor": "CHAPTER XVI \"A Part of His Passion\" After this Christ"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Christ's double thirst; Julian grieves that she asked to see His pain.",
+    "anchor": "CHAPTER XVII \"How might any pain be more to me"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Mary and the disciples suffer with Christ; creation mourns with Him.",
+    "anchor": "CHAPTER XVIII \"When He was in pain, we were in"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Julian will not look away from the Cross and chooses Jesus as her Heaven.",
+    "anchor": "CHAPTER XIX \"Thus was I learned to choose Jesus for"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Christ suffers for every saved person's sin and sorrow, out of kinship and love.",
+    "anchor": "CHAPTER XX \"For every man's sin that shall be saved"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Three ways to behold the Passion; present pain will be turned to joy.",
+    "anchor": "CHAPTER XXI \"We be now with Him in His Pains"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Christ's love exceeds all His pains; He would die again for her.",
+    "anchor": "CHAPTER XXII \"The Love that made Him to suffer passeth"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Three heavens of Father, Son, and Spirit; the Trinity rejoices in the Passion.",
+    "anchor": "CHAPTER XXIII \"The Glad Giver\" \"All the Trinity wrought in"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Christ shows His cloven heart and says, 'Lo, how I loved thee.'",
+    "anchor": "CHAPTER XXIV \"Our Lord looked unto His [wounded] Side, and"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Julian is shown Our Lady, so she may learn how she is loved.",
+    "anchor": "CHAPTER XXV \"I wot well that thou wouldst see my"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The Lord says 'It is I' in many forms; Julian cannot tell all His words.",
+    "anchor": "CHAPTER XXVI \"It is I, it is I\" And after"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Sin is needful; 'all shall be well' answers her doubt.",
+    "anchor": "CHAPTER XXVII \"Often I wondered why by the great foreseeing"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Christian compassion is Christ in us; Holy Church is shaken like a cloth.",
+    "anchor": "CHAPTER XXVIII \"Each brotherly compassion that man hath on his"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Julian asks how all can be well; Christ's satisfaction answers Adam's sin.",
+    "anchor": "CHAPTER XXIX \"How could all be well, for the great"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Two parts of truth: our salvation is open, God's privy counsel is hidden.",
+    "anchor": "CHAPTER XXX \"Two parts of Truth: the part that is"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Christ's spiritual thirst is His longing for us until Doomsday.",
+    "anchor": "CHAPTER XXXI \"The Spiritual Thirst (which was in Him from"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "A Great Deed by which God shall make all things well, unknown to creatures.",
+    "anchor": "CHAPTER XXXII \"There be deeds evil done in our sight,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Julian wishes to see Hell and Purgatory but is told to leave secrets alone.",
+    "anchor": "CHAPTER XXXIII \"It is God's will that we have great"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "God makes known what we need; the Church is His teaching and its ground.",
+    "anchor": "CHAPTER XXXIV \"All that is speedful for us to learn"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Julian asks about a loved one and is told to behold God in all.",
+    "anchor": "CHAPTER XXXV \"I desired to learn assuredly as to a"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "A deed God will do; Julian's sin will not hinder His goodness.",
+    "anchor": "CHAPTER XXXVI \"My sin shall not hinder His Goodness working...."
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Every saved soul has a Godly Will that never assents to sin.",
+    "anchor": "CHAPTER XXXVII \"In every soul that shall be saved is"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Sin turned to worship in heaven, with examples including David, Magdalene, Peter, and St John.",
+    "anchor": "CHAPTER XXXVIII In Heaven \"the token of sin is turned"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Sin as scourge; contrition, compassion, and longing make us clean and worthy.",
+    "anchor": "CHAPTER XXXIX \"Sin is the sharpest scourge.... By contrition we"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Hate sin for love and love the soul as God does; no hell is harder than sin.",
+    "anchor": "CHAPTER XL \"True love teacheth us that we should hate"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Fourteenth Revelation on prayer: God is the ground of our beseeching and our trust.",
+    "anchor": "CHAPTER XLI \"_I am the Ground of thy beseeching._\" \"Also"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Prayer as understanding of future joy, with trust matching desire; God is its source.",
+    "anchor": "CHAPTER XLII \"Prayer is a right understanding of that fulness"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Prayer unites the soul with God, making its will match His.",
+    "anchor": "CHAPTER XLIII \"Prayer uniteth the soul to God\" Prayer oneth"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Truth, Wisdom and Love in God; the soul shares these properties and seeks its maker.",
+    "anchor": "CHAPTER XLIV \"God is endless, sovereign Truth,--Wisdom,--Love, not-made; and man's"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Two judgments, God's rightfulness and human judgment, both kept in Heaven.",
+    "anchor": "CHAPTER XLV \"All heavenly things and all earthly things that"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "We deserve pain as sinners, yet God is never wrathful; He is Good, Life, Truth, Love, Peace.",
+    "anchor": "CHAPTER XLVI \"It is needful to see and to know"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Julian asks about God's mercy and forgiveness, and names five workings she felt within.",
+    "anchor": "CHAPTER XLVII \"We fail oftentimes of the sight of Him,"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Mercy and grace work together in one love, turning failing and falling into good.",
+    "anchor": "CHAPTER XLVIII \"I beheld the property of Mercy, and I"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "God cannot be wroth; wrath and peace cannot coexist, and the soul is kept safe.",
+    "anchor": "CHAPTER XLIX \"Where our Lord appeareth, peace is taken, and"
+   },
+   {
+    "i": 53,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Why God does not blame sin; Julian's perplexity and plea for understanding.",
+    "anchor": "CHAPTER L \"The blame of our sin continually hangeth upon"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "The parable of the lord and servant, Adam and Christ's Passion, with meanings still hidden.",
+    "anchor": "CHAPTER LI \"He is the Head, and we be His"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Mourning for sin and joy in endless love; the five joys of God.",
+    "anchor": "CHAPTER LII \"We have now matter of mourning: for our"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "The good Will that never assents to sin; God never began to love mankind.",
+    "anchor": "CHAPTER LIII \"In every soul that shall be saved is"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "Faith as right understanding that we are in God and God is in us.",
+    "anchor": "CHAPTER LIV \"Faith is nought else but a right understanding,"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "Christ our Way; humanity restored from double death; sense-soul grounded in mercy and grace.",
+    "anchor": "CHAPTER LV \"Christ is our Way\"--\"Mankind shall be restored from"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "God is nearer than our own soul; knowing God and self; substance and sense-soul together.",
+    "anchor": "CHAPTER LVI \"God is nearer to us than our own"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Christ unites two natures; the Trinity's works described with Mother and Lord imagery.",
+    "anchor": "CHAPTER LVII \"In Christ our two natures are united\" And"
+   },
+   {
+    "i": 61,
+    "label": "Chap IV — Sec. 1.... \"Now I Shall Tell Thee (According To My Feeble",
+    "recap": "",
+    "note": "Excerpts from Walter Hilton's Scale of Perfection on finding Jesus within the soul.",
+    "anchor": "Chap. IV. Sec. 1.... \"Now I shall tell thee (according"
+   },
+   {
+    "i": 62,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Nature, Mercy and Grace; God as Father, Mother and Lord sustaining our being.",
+    "anchor": "CHAPTER LVIII \"All our life is in three: 'Nature, Mercy,"
+   },
+   {
+    "i": 63,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Jesus as our true Mother; God is Father and Mother; the meaning of 'It is I'.",
+    "anchor": "CHAPTER LIX \"Jesus Christ that doeth Good against evil is"
+   },
+   {
+    "i": 64,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Christ as a kind Mother who feeds and carries us through the Sacraments and Passion.",
+    "anchor": "CHAPTER LX \"The Kind, loving, Mother\" But now behoveth to"
+   },
+   {
+    "i": 65,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "Falling as a way to deeper knowledge of love; Christ as Mother keeps us from perishing.",
+    "anchor": "CHAPTER LXI \"By the assay of this falling we shall"
+   },
+   {
+    "i": 66,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "God as Father and Mother of Nature; all natures are restored to Him through grace.",
+    "anchor": "CHAPTER LXII \"God is Very Father and Very Mother of"
+   },
+   {
+    "i": 67,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Sin is unnatural; Grace and Nature agree; the soul is healed and returns to childlike faith.",
+    "anchor": "CHAPTER LXIII \"As verily as sin is unclean, so verily"
+   },
+   {
+    "i": 68,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Julian's desire to die; the Fifteenth Shewing of a soul rising from the body as a child.",
+    "anchor": "CHAPTER LXIV \"_Thou shalt come up above._\" \"A very fair"
+   },
+   {
+    "i": 69,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Charity makes a unity no one can break; the Fifteen Shewings close.",
+    "anchor": "CHAPTER LXV \"The Charity of God maketh in us such"
+   },
+   {
+    "i": 70,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "Julian's illness returns; a fiend attacks her in sleep and she doubts herself.",
+    "anchor": "CHAPTER LXVI \"All was closed, and I saw no more.\""
+   },
+   {
+    "i": 71,
+    "label": "Chapter LXVII",
+    "recap": "",
+    "note": "Sixteenth Shewing: Jesus dwells forever in the soul, which cannot rest in lower things.",
+    "anchor": "CHAPTER LXVII \"The place that Jesus taketh in our soul"
+   },
+   {
+    "i": 72,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "'Thou shalt not be overcome': comfort in trial, not a promise that trials will vanish.",
+    "anchor": "CHAPTER LXVIII \"He said not: _Thou shalt not be tempested,"
+   },
+   {
+    "i": 73,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Julian is delivered from the Fiend through Christ's Passion and rests in faith.",
+    "anchor": "CHAPTER LXIX \"I was delivered from the Enemy by the"
+   },
+   {
+    "i": 74,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "Faith keeps the Shewing; the Lord restores it inwardly and bids her keep faith.",
+    "anchor": "CHAPTER LXX \"Above the Faith is no goodness kept in"
+   },
+   {
+    "i": 75,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "Three manners of the Lord's cheer: Passion, Ruth and Compassion, and Blissful Joy.",
+    "anchor": "CHAPTER LXXI \"Three manners of looking seen in our Lord's"
+   },
+   {
+    "i": 76,
+    "label": "Chapter LXXII",
+    "recap": "",
+    "note": "Sin hinders clear sight of God's countenance; longing and weeping continue until then.",
+    "anchor": "CHAPTER LXXII \"As long as we be meddling with any"
+   },
+   {
+    "i": 77,
+    "label": "Chapter LXXIII",
+    "recap": "",
+    "note": "Two sicknesses: impatience or sloth, and despair; God's patience shown in His Passion.",
+    "anchor": "CHAPTER LXXIII \"Two manners of sickness that we have: impatience,"
+   },
+   {
+    "i": 78,
+    "label": "Chapter LXXIV",
+    "recap": "",
+    "note": "Four kinds of dread; only reverent dread fully pleases God and runs alongside love.",
+    "anchor": "CHAPTER LXXIV \"There is no dread that fully pleaseth God"
+   },
+   {
+    "i": 79,
+    "label": "Chapter LXXV",
+    "recap": "",
+    "note": "God's three longings; reverent dread before His greatness at the last day.",
+    "anchor": "CHAPTER LXXV \"We shall see verily the cause of all"
+   },
+   {
+    "i": 80,
+    "label": "Chapter LXXVI",
+    "recap": "",
+    "note": "The soul hates sin more than hell; beholding others' sins can cloud sight of God.",
+    "anchor": "CHAPTER LXXVI \"The soul that beholdeth the fair nature of"
+   },
+   {
+    "i": 81,
+    "label": "Chapter LXXVII",
+    "recap": "",
+    "note": "Do not blame yourself overmuch; all living is profitable penance; flee to God in need.",
+    "anchor": "CHAPTER LXXVII \"Accuse not thyself overmuch, deeming that thy tribulation"
+   },
+   {
+    "i": 82,
+    "label": "Chapter LXXVIII",
+    "recap": "",
+    "note": "Knowledge of our sin is needed even in contemplation; meekness is required for salvation.",
+    "anchor": "CHAPTER LXXVIII \"Though we be highly lifted up into contemplation"
+   },
+   {
+    "i": 83,
+    "label": "Chapter LXXIX",
+    "recap": "",
+    "note": "Julian understands she should see her own sin, and that God's love is unchanging.",
+    "anchor": "CHAPTER LXXIX \"I was taught that I should see mine"
+   },
+   {
+    "i": 84,
+    "label": "Chapter LXXX",
+    "recap": "",
+    "note": "God alone does all; He is nearest and meekest, highest and lowest; love never lacks pity.",
+    "anchor": "CHAPTER LXXX \"Himself is nearest and meekest, highest and lowest,"
+   },
+   {
+    "i": 85,
+    "label": "Chapter LXXXI",
+    "recap": "",
+    "note": "God sees our living as penance; nature's longing is lasting penance.",
+    "anchor": "CHAPTER LXXXI \"God seeth all our living a penance: for"
+   },
+   {
+    "i": 86,
+    "label": "Chapter LXXXII",
+    "recap": "",
+    "note": "Falling and rising are kept in one love; God beholds us with pity, not blame.",
+    "anchor": "CHAPTER LXXXII \"In falling and in rising we are ever"
+   },
+   {
+    "i": 87,
+    "label": "Chapter LXXXIII",
+    "recap": "",
+    "note": "Life, Love and Light as properties of God; faith as our light in the night of this life.",
+    "anchor": "CHAPTER LXXXIII \"Life, Love, and Light\" I had, in part,"
+   },
+   {
+    "i": 88,
+    "label": "Chapter LXXXIV",
+    "recap": "",
+    "note": "Charity as light; charity unmade, made and given; it keeps faith and hope.",
+    "anchor": "CHAPTER LXXXIV \"Charity\" The light is Charity, and the measuring"
+   },
+   {
+    "i": 89,
+    "label": "Chapter LXXXV",
+    "recap": "",
+    "note": "Julian's vision of the final Doom, when all will say 'it is well'.",
+    "anchor": "CHAPTER LXXXV \"Lord, blessed mayest Thou be, for it is"
+   },
+   {
+    "i": 90,
+    "label": "Chapter LXXXVI",
+    "recap": "",
+    "note": "Love was our Lord's meaning; the book is unfinished; Julian learns this after fifteen years.",
+    "anchor": "CHAPTER LXXXVI \"Love was our Lord's Meaning\" This book is"
+   }
+  ]
+ }
+}

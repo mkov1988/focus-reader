@@ -1,0 +1,98 @@
+{
+ "id": "39955",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and replaced a cut-off title on the final part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Germany, 1881"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 6,
+   "part_field": "label",
+   "old": "Conclusion — Philosophy Thus Became A Kind Of Supreme Struggle For The",
+   "new": "Book V, Closing Aphorisms",
+   "anchor": "conclusion. Philosophy thus became a kind of supreme struggle for"
+  }
+ ],
+ "page": {
+  "hook": "Nietzsche opens his campaign against morality in sharp, probing aphorisms.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate aphorisms arrive in short, self-contained bursts, so the book rewards slow, piecemeal reading rather than any forward drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "morality",
+   "custom",
+   "solitude",
+   "power",
+   "self-knowledge"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Translator's introduction placing the book as the dawn of Nietzsche's philosophy, with notes on race, Paul, and translation.",
+    "anchor": "INTRODUCTION. When Nietzsche called his book _The Dawn of Day_,"
+   },
+   {
+    "i": 1,
+    "label": "Book I",
+    "recap": "",
+    "note": "Aphorisms on the origins of morality, custom, madness, cruelty, suffering, and the history of religious belief.",
+    "anchor": "BOOK I. 1. SUBSEQUENT JUDGMENT.—All things that endure for a"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "Aphorisms on valuation, objectivity, pity, the desire for distinction, and the limits of self-knowledge.",
+    "anchor": "BOOK II. 97. ONE BECOMES MORAL—but not because one is"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Opens with small unconventional actions and marriage, and the author's view of human progress.",
+    "anchor": "BOOK III. 149. LITTLE UNCONVENTIONAL ACTIONS ARE NECESSARY!—To act occasionally"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Aphorisms on morality, the feeling of power, pride, kindness, and the self.",
+    "anchor": "BOOK IV. 208. A QUESTION OF CONSCIENCE.—“Now, _in summa_, tell"
+   },
+   {
+    "i": 5,
+    "label": "Book V",
+    "recap": "",
+    "note": "Aphorisms on silence, truth, solitude, self-mastery, and the thinker's life.",
+    "anchor": "BOOK V. 423. IN THE GREAT SILENCE.—Here is the sea,"
+   },
+   {
+    "i": 6,
+    "label": "Conclusion — Philosophy Thus Became A Kind Of Supreme Struggle For The",
+    "recap": "",
+    "note": "The intellect's old ambition to rule, the flight from self, and the thinker's cheap, solitary, disciplined life.",
+    "anchor": "conclusion. Philosophy thus became a kind of supreme struggle for"
+   }
+  ]
+ }
+}

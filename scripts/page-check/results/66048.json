@@ -1,0 +1,77 @@
+{
+ "id": "66048",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled in the empty era and repaired one cut-off part title; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Vienna, 1899"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "index": 2,
+   "part_field": "label",
+   "old": "IV. For Another Number Dream With Its Interpretation,—A",
+   "new": "IV. Another Number Dream With Its Interpretation",
+   "anchor": "IV. For another number dream with its interpretation,—a dream distinguished"
+  }
+ ],
+ "page": {
+  "hook": "Freud opens his landmark study by arguing every dream can be decoded as meaningful psychic material.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, talky and analytic, with long argued explanations and scholarly quotations relieved by short dream reports, personal anecdotes and self-analysis.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "dreams",
+   "wishes",
+   "unconscious",
+   "repression",
+   "interpretation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. External (Objective) Sensory Stimuli.",
+    "recap": "",
+    "note": "Opens with dreams triggered by outside sensory stimuli, such as noises, touches and lights, and tests whether stimuli produce matching dreams.",
+    "anchor": "I. External (objective) sensory stimuli. II. Internal (subjective) sensory stimuli."
+   },
+   {
+    "i": 1,
+    "label": "II. A Second Dream Requires A Longer Preliminary Statement:",
+    "recap": "",
+    "note": "Freud analyses his own railway-journey dream, tracing a count, a bodily need and childhood memories.",
+    "anchor": "II. A second dream requires a longer preliminary statement: I"
+   },
+   {
+    "i": 2,
+    "label": "IV. For Another Number Dream With Its Interpretation,—A",
+    "recap": "",
+    "note": "A policeman's number dream, analysed by B. Dattner, shows how numbers in dreams are overdetermined.",
+    "anchor": "IV. For another number dream with its interpretation,—a dream distinguished"
+   },
+   {
+    "i": 3,
+    "label": "III. Here Is A Third Example From My Own Experience:",
+    "recap": "",
+    "note": "Freud gives a third example from his own life, tracing the dream's real occasion and hidden meaning.",
+    "anchor": "III. Here is a third example from my own experience:"
+   }
+  ]
+ }
+}

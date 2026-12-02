@@ -1,0 +1,113 @@
+{
+ "id": "10897",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a time, and part 5's recap gave away Défago leaving the tent.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time period",
+   "old": "Canadian wilderness",
+   "new": "Early 1900s"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends, with Défago gone",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Simpson wakes in the dark beside Défago, who is distressed in his blankets, and soon finds himself alone in the tent.",
+   "new": "Simpson wakes in the dark to hear Défago sobbing in his blankets beside him, and a nameless dread fills the tent.",
+   "anchor": "Then, suddenly, with a rush and a flutter of the"
+  }
+ ],
+ "page": {
+  "hook": "A hunting party deep in the northern bush stirs something ancient and terrifying in the silent forest.",
+  "era": "Canadian wilderness",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "The opening is slow and conversational, then the story grows steadily eerie and eventful, with the prose turning more ornate as dread builds toward the end.",
+  "pace": 3,
+  "cast": [
+   "Dr. Cathcart, Aberdeen physician and leader of the hunting party, with an interest in collective hallucination",
+   "Simpson, his young divinity student nephew on his first trip to the backwoods",
+   "Hank Davis, Cathcart's experienced guide and old friend of Défago",
+   "Joseph Défago, French Canadian guide who loves the wilderness and is prone to melancholy",
+   "Punk, the Indian cook who sleeps in a lean-to and is alert to the wind",
+   "The Wendigo, a presence said to haunt the northern bush"
+  ],
+  "themes": [
+   "fear",
+   "wilderness",
+   "madness",
+   "isolation",
+   "nature"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Shy Moose Year",
+    "recap": "Hunting parties return empty-handed from the northern bush, and Dr. Cathcart comes back with an experience he leaves out of his book.",
+    "note": "",
+    "anchor": "A considerable number of hunting parties were out that year"
+   },
+   {
+    "i": 1,
+    "label": "Splitting the Hunt",
+    "recap": "The party plans to divide up, sending the guide Défago and young Simpson to a distant lake, though Défago seems reluctant to go.",
+    "note": "",
+    "anchor": "\"And you, Défago, take Mr. Simpson along in the small"
+   },
+   {
+    "i": 2,
+    "label": "Night Scents on the Wind",
+    "recap": "In the dead of night the old cook Punk senses a change in the wind, and the sleeping camp is unsettled.",
+    "note": "",
+    "anchor": "But an hour later, when all slept like the dead,"
+   },
+   {
+    "i": 3,
+    "label": "The Song Breaks Off",
+    "recap": "Out in the bush, Défago stops singing abruptly and acts strangely while Simpson looks on, unsure what has changed.",
+    "note": "",
+    "anchor": "It was in the middle of the third verse that"
+   },
+   {
+    "i": 4,
+    "label": "Weeping in the Tent",
+    "recap": "Simpson wakes in the dark beside Défago, who is distressed in his blankets, and soon finds himself alone in the tent.",
+    "note": "",
+    "anchor": "Then, suddenly, with a rush and a flutter of the"
+   },
+   {
+    "i": 5,
+    "label": "Searching the Bush",
+    "recap": "Simpson goes out into the snowy woods calling for his missing guide, far from help and increasingly afraid of losing his way.",
+    "note": "",
+    "anchor": "He followed the trail that lay a short distance across"
+   },
+   {
+    "i": 6,
+    "label": "The Figure in the Light",
+    "recap": "A shape appears out of the darkness near the firelight, and the men must decide what they are really seeing.",
+    "note": "",
+    "anchor": "Then at length the darkness, having thus laboriously conceived, brought"
+   },
+   {
+    "i": 7,
+    "label": "Return to a Silent Camp",
+    "recap": "The weary party goes back to camp, where Hank finds someone waiting, and the men face what has happened.",
+    "note": "",
+    "anchor": "At the fall of day, cold, exhausted, famished, the party"
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "17695",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Last part's title and recap described the warlord period, but the text there begins with Nationalist China in 1927.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins in 1927 with Nationalist China, not the warlord years",
+   "index": 10,
+   "part_field": "label",
+   "old": "Warlords and Nationalist Rise",
+   "new": "Nationalist China",
+   "anchor": "3 _Second period of the Republic: Nationalist China_ With the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes 1912 warlord era; text starts at 1927 northern campaign",
+   "index": 10,
+   "part_field": "recap",
+   "old": "After 1912 the Republic fragments among warlords until Chiang Kai-shek's campaign and Nanking government try to reunify China.",
+   "new": "From 1927 Chiang Kai-shek's Nationalists face a choice between left and right wings and set up a Nanking government ruling China.",
+   "anchor": "3 _Second period of the Republic: Nationalist China_ With the"
+  }
+ ],
+ "page": {
+  "hook": "A sweeping fresh telling of China's long history, clearing away old myths along the way.",
+  "era": "across Chinese history",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and expository, this survey sweeps through dynasties and centuries with many names and dates, pausing mainly for broad explanations of social and economic change.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "dynasties",
+   "power",
+   "frontier",
+   "reform",
+   "revolution"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Purpose of This History",
+    "recap": "The author explains why another history of China is needed and how his approach differs from earlier accounts.",
+    "note": "",
+    "anchor": "There are indeed enough Histories of China already: why yet"
+   },
+   {
+    "i": 1,
+    "label": "Doubts About Early Sources",
+    "recap": "Archaeology and textual study show that the legendary early emperors of tradition were later inventions, reshaping how the earliest period is understood.",
+    "note": "",
+    "anchor": "Until recently we were dependent for the beginnings of Chinese"
+   },
+   {
+    "i": 2,
+    "label": "Founding of the Han",
+    "recap": "Liu Chi takes the throne as Kao Tsu and, relying on gentry families, begins a new administrative order.",
+    "note": "",
+    "anchor": "In 206 B.C. Liu Chi assumed the title of Emperor"
+   },
+   {
+    "i": 3,
+    "label": "Peasant Rising and Sect",
+    "recap": "Distress in the countryside sparks a popular rebellion led by members of a religious sect rooted in the peasantry.",
+    "note": "",
+    "anchor": "But we must not limit our view to these generals'"
+   },
+   {
+    "i": 4,
+    "label": "Rise of the Toba State",
+    "recap": "The Toba build a kingdom in the north and must decide how to govern the conquered Chinese peasants and gentry.",
+    "note": "",
+    "anchor": "On the collapse of Fu Chien's empire one more state"
+   },
+   {
+    "i": 5,
+    "label": "Tea, Salt, and Printing",
+    "recap": "The state tries to monopolize tea and salt, officials side with wholesalers, and block printing and early paper money appear.",
+    "note": "",
+    "anchor": "The prosperity of the small states of South China was"
+   },
+   {
+    "i": 6,
+    "label": "Northern Sung Falls",
+    "recap": "Diplomacy with the Kitan and Hsia collapses as the Juchen rise, capture the Sung capital, and end the Northern Sung.",
+    "note": "",
+    "anchor": "In foreign affairs the whole eleventh century was a period"
+   },
+   {
+    "i": 7,
+    "label": "Court Cliques and Eunuchs",
+    "recap": "Ming court factions and eunuchs struggle for power, and rival cliques bring the dynasty into crisis.",
+    "note": "",
+    "anchor": "At his death Hsuean Tsung left the empire to his"
+   },
+   {
+    "i": 8,
+    "label": "Yakub Beg in Turkestan",
+    "recap": "Yakub Beg, a Chinese governor, makes himself independent in Kashgar and conquers Turkestan, drawing in Russia and Britain.",
+    "note": "",
+    "anchor": "The revolt, however, of Yakub Beg in Turkestan had a"
+   },
+   {
+    "i": 9,
+    "label": "Boxer Rising and Reform",
+    "recap": "Reform edicts are crushed by the empress, then the Boxer Rising brings foreign armies to Peking and forces further concessions.",
+    "note": "",
+    "anchor": "There now began, from 1898, a thoroughly reactionary rule of"
+   },
+   {
+    "i": 10,
+    "label": "Warlords and Nationalist Rise",
+    "recap": "After 1912 the Republic fragments among warlords until Chiang Kai-shek's campaign and Nanking government try to reunify China.",
+    "note": "",
+    "anchor": "3 _Second period of the Republic: Nationalist China_ With the"
+   }
+  ]
+ }
+}

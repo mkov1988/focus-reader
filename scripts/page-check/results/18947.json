@@ -1,0 +1,398 @@
+{
+ "id": "18947",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Contents part mislabeled, several notes missing, the Afterword note wrongly called editorial, and two notes not matching where their parts begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title carries a page number; this is the table of contents",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — 5",
+   "new": "Contents",
+   "anchor": "Preface 5 Introduction 15 Foreword 33 THE FOOLING OF GYLFE."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The table of contents listing the book's chapters.",
+   "anchor": "Preface 5 Introduction 15 Foreword 33 THE FOOLING OF GYLFE."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this is Snorri's own text on poetic diction, not editorial commentary",
+   "index": 24,
+   "part_field": "note",
+   "old": "Editorial commentary reinterpreting the gods as Trojan heroes and Brage's skaldic lore as error.",
+   "new": "Advice to young skalds on poetic diction, with lists of names and kennings and the old tales behind them.",
+   "anchor": "AFTERWORD TO BRAGE’S TALK. Now it is to be said"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 26,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on Gylfe's delusion and the skaldic verse quoted with it.",
+   "anchor": "CHAPTER II. GYLFE’S JOURNEY TO ASGARD. 2. King Gylfe was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on Odin's many names and the old words for god.",
+   "anchor": "CHAPTER III. OF THE HIGHEST GOD. 3. Ganglere then made"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on the golden age and on dwarfs and giants in Teutonic lore.",
+   "anchor": "CHAPTER V. THE CREATION--(CONTINUED.) 9. Then said Ganglere: Much had"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on Ygdrasil and the norns, compared with the weird sisters of Macbeth.",
+   "anchor": "CHAPTER VI. THE FIRST WORKS OF THE ASAS. THE GOLDEN AGE. 14. Then said Ganglere:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the nine worlds and the gods' abodes",
+   "index": 30,
+   "part_field": "note",
+   "old": "Covers Odin's death, the funerals and reigns of Njord and Frey, and the nine worlds with the gods' abodes.",
+   "new": "Notes on the nine worlds and the twelve abodes of the gods.",
+   "anchor": "CHAPTER VII. ON THE WONDERFUL THINGS IN HEAVEN. 15. Then"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on Freyja's ornament Brising and a saga tale of how she got it.",
+   "anchor": "CHAPTER IX. LOKE AND HIS OFFSPRING. 33. There is yet"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on the myth of Frey and Gerd and its echoes in the Niblung story.",
+   "anchor": "CHAPTER X. THE GODDESSES (ASYNJES). 36. Ganglere asked: Which are"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes on the myth of Balder's death and its meaning as the passing of summer.",
+   "anchor": "CHAPTER XIV. THOR’S ADVENTURES. Then said Ganglere: A good ship"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with notes on Ragnarok",
+   "index": 34,
+   "part_field": "note",
+   "old": "Closing notes on the Niflungs and Gjukungs, and the folk tale of why the sea is salt.",
+   "new": "Notes on the word Ragnarok, then on the Niflungs and Gjukungs, ending with the folk tale of why the sea is salt.",
+   "anchor": "CHAPTER XV. THE DEATH OF BALDER. 50. Then asked Ganglere:"
+  }
+ ],
+ "page": {
+  "hook": "Norse gods, giants, and the making and doom of the world, retold from the old Icelandic Edda.",
+  "era": "mythic Norse antiquity",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "philosophical"
+  ],
+  "pacing": "Expository and digressive, with question-and-answer dialogue, verse quotations and scholarly asides, ending on a brisk folk tale.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "mythology",
+   "creation",
+   "gods",
+   "fate",
+   "poetry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — 5",
+    "recap": "",
+    "note": "",
+    "anchor": "Preface 5 Introduction 15 Foreword 33 THE FOOLING OF GYLFE."
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editors defend the value of the Eddas and survey their history, manuscripts and earlier translations.",
+    "anchor": "INTRODUCTION. The records of our Teutonic past have hitherto received"
+   },
+   {
+    "i": 2,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Traces the pagan gods to Noah's line, Troy and Odin's migration into the northern lands, after retelling Creation, the Flood and Babel.",
+    "anchor": "FOREWORD. 1. In the beginning Almighty God created heaven and"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "King Gylfe rewards Gefjun, who plows land out of Sweden to form Seeland.",
+    "anchor": "CHAPTER I. GEFJUN’S PLOWING. 1. King Gylfe ruled the lands"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Gylfe disguises himself and enters Asgard, where he meets three enthroned figures.",
+    "anchor": "CHAPTER II. GYLFE’S JOURNEY TO ASGARD. 2. King Gylfe was"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Har names the highest god and describes his powers and dwelling.",
+    "anchor": "CHAPTER III. OF THE HIGHEST GOD. 3. Ganglere then made"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Creation's beginnings in Niflheim, Muspelheim and Ginungagap, and the giant Ymer.",
+    "anchor": "CHAPTER IV. THE CREATION OF THE WORLD. 4. Said Ganglere:"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Ymer's body becomes the world, and the sun, moon and night are set on their courses.",
+    "anchor": "CHAPTER V. THE CREATION--(CONTINUED.) 9. Then said Ganglere: Much had"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Asgard's craftsmen, the golden age, and the making of the dwarfs.",
+    "anchor": "CHAPTER VI. THE FIRST WORKS OF THE ASAS. THE GOLDEN AGE. 14. Then said Ganglere:"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Yggdrasil, Mimer's well, Urd's fountain, the gods' horses and the heavenly halls.",
+    "anchor": "CHAPTER VII. ON THE WONDERFUL THINGS IN HEAVEN. 15. Then"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The winds, the seasons and the twelve asas, including Odin's many names and Thor's treasures.",
+    "anchor": "CHAPTER VIII. THE ASAS. 18. Then said Ganglere: Whence comes"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Loke and his monstrous children, and the binding of the Fenris-wolf.",
+    "anchor": "CHAPTER IX. LOKE AND HIS OFFSPRING. 33. There is yet"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The goddesses and their domains, and the valkyries who choose the slain.",
+    "anchor": "CHAPTER X. THE GODDESSES (ASYNJES). 36. Ganglere asked: Which are"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Frey sends Skirner to win the giantess Gerd.",
+    "anchor": "CHAPTER XI. THE GIANTESS GERD AND SKIRNER’S JOURNEY.[50] 38. Gymer"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Life in Valhal: the boar, the goats, the ravens and the einherjar's daily battles.",
+    "anchor": "CHAPTER XII. LIFE IN VALHAL. 39. Then said Ganglere: You"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Sleipner's birth, the builder's bargain with the gods, and the ship Skidbladner.",
+    "anchor": "CHAPTER XIII. ODIN’S HORSE AND FREY’S SHIP. 43. Ganglere asked:"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Thor's journey to Utgard-Loke's hall and his fishing trip with the giant Hymer.",
+    "anchor": "CHAPTER XIV. THOR’S ADVENTURES. Then said Ganglere: A good ship"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Balder's dreams and death by mistletoe, and Loke's binding and punishment.",
+    "anchor": "CHAPTER XV. THE DEATH OF BALDER. 50. Then asked Ganglere:"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Ragnarok: the terrible winters, the wolf's assault and the final battle at Vigrid.",
+    "anchor": "CHAPTER XVI. RAGNAROK. 55. Then said Ganglere: What tidings are"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The halls of the good and the wicked, and the renewed earth after the fire.",
+    "anchor": "CHAPTER XVII. REGENERATION. 57. Then asked Ganglere: What happens when"
+   },
+   {
+    "i": 20,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Æger visits Asgard, where Brage tells him of the gods' feast and fellowship.",
+    "anchor": "CHAPTER I. GEFJUN’S PLOWING. 1. King Gylfe ruled the lands"
+   },
+   {
+    "i": 21,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Idun and her apples of youth, and Loke's abduction of her.",
+    "anchor": "CHAPTER II. GYLFE’S JOURNEY TO ASGARD. 2. King Gylfe was"
+   },
+   {
+    "i": 22,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Skade chooses Njord by his feet, and the origin of the kenning for gold.",
+    "anchor": "CHAPTER III. OF THE HIGHEST GOD. 3. Ganglere then made"
+   },
+   {
+    "i": 23,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The origin of poetry from Kvaser's blood, and Odin's theft of Suttung's mead.",
+    "anchor": "CHAPTER IV. THE CREATION OF THE WORLD. 4. Said Ganglere:"
+   },
+   {
+    "i": 24,
+    "label": "Afterword",
+    "recap": "",
+    "note": "Editorial commentary reinterpreting the gods as Trojan heroes and Brage's skaldic lore as error.",
+    "anchor": "AFTERWORD TO BRAGE’S TALK. Now it is to be said"
+   },
+   {
+    "i": 25,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Editor argues Odin's wanderings deserve an epic like Virgil's, then gives Snorri's history of Odin's rise and wars.",
+    "anchor": "CHAPTER I. GEFJUN’S PLOWING. 1. King Gylfe ruled the lands"
+   },
+   {
+    "i": 26,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. GYLFE’S JOURNEY TO ASGARD. 2. King Gylfe was"
+   },
+   {
+    "i": 27,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III. OF THE HIGHEST GOD. 3. Ganglere then made"
+   },
+   {
+    "i": 28,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V. THE CREATION--(CONTINUED.) 9. Then said Ganglere: Much had"
+   },
+   {
+    "i": 29,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. THE FIRST WORKS OF THE ASAS. THE GOLDEN AGE. 14. Then said Ganglere:"
+   },
+   {
+    "i": 30,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers Odin's death, the funerals and reigns of Njord and Frey, and the nine worlds with the gods' abodes.",
+    "anchor": "CHAPTER VII. ON THE WONDERFUL THINGS IN HEAVEN. 15. Then"
+   },
+   {
+    "i": 31,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX. LOKE AND HIS OFFSPRING. 33. There is yet"
+   },
+   {
+    "i": 32,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X. THE GODDESSES (ASYNJES). 36. Ganglere asked: Which are"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV. THOR’S ADVENTURES. Then said Ganglere: A good ship"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Closing notes on the Niflungs and Gjukungs, and the folk tale of why the sea is salt.",
+    "anchor": "CHAPTER XV. THE DEATH OF BALDER. 50. Then asked Ganglere:"
+   }
+  ]
+ }
+}

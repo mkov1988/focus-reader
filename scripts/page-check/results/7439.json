@@ -1,0 +1,124 @@
+{
+ "id": "7439",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, fixed a wrong cast label and a wrong recap, and trimmed a recap that hinted at the ending.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Old folklore, collected in 1890"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "she is the woman's daughter, not Tom Tit Tot's",
+   "index": 0,
+   "old": "Tom Tit Tot's girl, a pie-loving daughter who must spin for a king",
+   "new": "The girl: a pie-greedy daughter whom a king expects to spin"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the queen wants her beauty spoiled, not starved; the old recap also tells how the visits go",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A jealous queen sends her stepdaughter to a henwife to be starved, but the princess keeps finding food along the way.",
+   "new": "A jealous queen sends her lovely stepdaughter to the henwife, plotting to spoil the girl's beauty.",
+   "anchor": "Once upon a time there was a king and a"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at how the rival's story ends",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A neglected princess leaves her unkind stepmother's court and comes to a well where three golden heads wait, with consequences for her rival.",
+   "new": "A princess, neglected after her father remarries, leaves the court to seek her fortune and comes to a well where three golden heads wait.",
+   "anchor": "Long before Arthur and the Knights of the Round Table,"
+  }
+ ],
+ "page": {
+  "hook": "A merry gathering of English folk tales, giants, and drolls, told as a good old nurse would.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "cozy"
+  ],
+  "pacing": "Brisk and eventful, a run of short self-contained tales told in a plain, chatty voice with lively repetition, before a slower, scholarly notes section closes the book.",
+  "pace": 4,
+  "cast": [
+   "Tom Tit Tot's girl, a pie-loving daughter who must spin for a king",
+   "The King, who offers to marry a spinning girl on a yearly bargain",
+   "Tom Tit Tot, a small black impet who spins by night",
+   "Jack the Giant-Killer, a Cornish farmer's son who sets out to slay giants",
+   "Cap o' Rushes, a daughter cast out for her answer about loving her father",
+   "Anne, the king's bonny daughter whom a jealous queen tries to spoil"
+  ],
+  "themes": [
+   "cleverness",
+   "fortune",
+   "jealousy",
+   "kindness",
+   "giants"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Pies on the Shelf",
+    "recap": "A mother's overbaked pies, a greedy daughter, and a king's odd offer of marriage lead to a bargain with real stakes.",
+    "note": "",
+    "anchor": "Once upon a time there was a woman, and she"
+   },
+   {
+    "i": 1,
+    "label": "A Crooked Sixpence",
+    "recap": "An old woman buys a pig with a coin she found, but every creature on the road home refuses to help her.",
+    "note": "",
+    "anchor": "An old woman was sweeping her house, and she found"
+   },
+   {
+    "i": 2,
+    "label": "A Cornish Farmer's Son",
+    "recap": "Jack offers to rid Cornwall of Cormoran, a giant who has terrorized the land and carries off its cattle.",
+    "note": "",
+    "anchor": "When good King Arthur reigned, there lived near the Land's"
+   },
+   {
+    "i": 3,
+    "label": "The Widow's Two Sons",
+    "recap": "A widow's sons leave home with a cake and either a blessing or a curse, and the elder meets a three-headed giant.",
+    "note": "",
+    "anchor": "There was once a widow that lived on a small"
+   },
+   {
+    "i": 4,
+    "label": "The Henwife's Advice",
+    "recap": "A jealous queen sends her stepdaughter to a henwife to be starved, but the princess keeps finding food along the way.",
+    "note": "",
+    "anchor": "Once upon a time there was a king and a"
+   },
+   {
+    "i": 5,
+    "label": "Master of All Masters",
+    "recap": "A servant hired at a fair finds that her new master insists on his own strange names for everyday things in his house.",
+    "note": "",
+    "anchor": "A girl once went to the fair to hire herself"
+   },
+   {
+    "i": 6,
+    "label": "The Three Heads",
+    "recap": "A neglected princess leaves her unkind stepmother's court and comes to a well where three golden heads wait, with consequences for her rival.",
+    "note": "",
+    "anchor": "Long before Arthur and the Knights of the Round Table,"
+   }
+  ]
+ }
+}

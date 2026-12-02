@@ -1,0 +1,128 @@
+{
+ "id": "3328",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Ann was wrongly called an orphan, and the brigands recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Ann's mother is alive; only her father has died",
+   "index": 1,
+   "old": "Ann Whitefield, a poised, charming young woman newly orphaned",
+   "new": "Ann Whitefield, a poised, charming young woman whose father has just died"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Tanner is already the brigands' captive here; the dream is ending",
+   "index": 8,
+   "part_field": "recap",
+   "old": "On a Sierra road, Tanner's motor party is confronted by Mendoza's brigands, and a rival expedition arrives.",
+   "new": "Waking in the Sierra among Mendoza's brigands, Tanner and Straker hear a motor car approaching, and the dream gives way to reality.",
+   "anchor": "She vanishes into the void; and again there is nothing:"
+  }
+ ],
+ "page": {
+  "hook": "A confirmed bachelor discovers he is prey, not pursuer, in Shaw's witty war of the sexes.",
+  "era": "Edwardian England",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "philosophical",
+   "romantic"
+  ],
+  "pacing": "Talky, witty dialogue and long debates dominate, broken by a quicker motor-car scene, a long ornate dream sequence, and brisk comic reversals at the close.",
+  "pace": 3,
+  "cast": [
+   "Jack Tanner, a restless, opinionated young man named joint guardian of Ann",
+   "Ann Whitefield, a poised, charming young woman newly orphaned",
+   "Octavius Robinson, a gentle young man in love with Ann",
+   "Roebuck Ramsden, a self-satisfied, respectable old man and Ann's guardian",
+   "Enry Straker, Tanner's sharp, class-conscious chauffeur and engineer",
+   "Mendoza, a flamboyant brigand chief with a romantic past"
+  ],
+  "themes": [
+   "Marriage",
+   "Pursuit",
+   "Genius",
+   "Class",
+   "Evolution"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Ramsden's Study",
+    "recap": "Respectable Roebuck Ramsden receives young Octavius, who mourns his late friend, and then Jack Tanner, who arrives with an unwelcome request.",
+    "note": "",
+    "anchor": "Roebuck Ramsden is in his study, opening the morning letters."
+   },
+   {
+    "i": 1,
+    "label": "A Household Shock",
+    "recap": "Ramsden brings troubling news about Violet to Octavius, and the family must decide how to face it while Tanner and Ann look on.",
+    "note": "",
+    "anchor": "Ramsden returns, followed by Ann. They come in quickly, with"
+   },
+   {
+    "i": 2,
+    "label": "Breakdown Near Richmond",
+    "recap": "On a country drive, Tanner and his chauffeur Straker wrangle over a race, Octavius's hopes for Ann, and Ann's refusal to let Rhoda ride with Tanner.",
+    "note": "",
+    "anchor": "On the carriage drive in the park of a country"
+   },
+   {
+    "i": 3,
+    "label": "A Dream in the Void",
+    "recap": "Tanner sleeps in the Sierra and dreams of Don Juan in hell, where he meets an old woman, the Commander's statue and the Devil.",
+    "note": "",
+    "anchor": "Straker snores; rolls over on his side; and relapses into"
+   },
+   {
+    "i": 4,
+    "label": "Ana Wants Heaven",
+    "recap": "Ana declares she will go to heaven at once, while the Statue and the Devil mock the question of who truly belongs there.",
+    "note": "",
+    "anchor": "ANA. I shall go to heaven at once. THE STATUE."
+   },
+   {
+    "i": 5,
+    "label": "Heaven Versus Hell",
+    "recap": "Don Juan argues that heaven is for masters of reality and hell for seekers of illusion, pressing his case against romantic comfort.",
+    "note": "",
+    "anchor": "DON JUAN. My dear Ana, you are silly. Do you"
+   },
+   {
+    "i": 6,
+    "label": "Life Force and Brains",
+    "recap": "Don Juan lays out his view that Life strives toward self-understanding, and the others challenge whether intellect serves any purpose.",
+    "note": "",
+    "anchor": "DON JUAN. [somewhat impatiently] My point, you marbleheaded old masterpiece,"
+   },
+   {
+    "i": 7,
+    "label": "On Marriage",
+    "recap": "Don Juan attacks marriage as a trap and Ana defends it, while the Statue reflects on his own marriage.",
+    "note": "",
+    "anchor": "DON JUAN. [determinedly] I say the most licentious of human"
+   },
+   {
+    "i": 8,
+    "label": "Mountain Road Brigands",
+    "recap": "On a Sierra road, Tanner's motor party is confronted by Mendoza's brigands, and a rival expedition arrives.",
+    "note": "",
+    "anchor": "She vanishes into the void; and again there is nothing:"
+   },
+   {
+    "i": 9,
+    "label": "Granada Garden",
+    "recap": "In a villa garden in Granada, Malone learns of his son Hector's secret marriage to Violet, and a quarrel over money and class begins.",
+    "note": "",
+    "anchor": "The garden of a villa in Granada. Whoever wishes to"
+   }
+  ]
+ }
+}

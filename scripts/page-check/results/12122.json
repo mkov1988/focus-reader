@@ -1,0 +1,106 @@
+{
+ "id": "12122",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Last part title gave away the ending; Mr. White's cast line wrongly said he keeps the paw.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the final wish, which is the ending",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Third Wish",
+   "new": "At the Door",
+   "anchor": "But her husband was on his hands and knees groping"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "when first met the paw belongs to Morris, not Mr. White",
+   "index": 0,
+   "old": "Mr. White, an elderly, credulous householder who keeps the paw",
+   "new": "Mr. White, an elderly, credulous householder fond of chess"
+  }
+ ],
+ "page": {
+  "hook": "A cozy fireside evening turns dread-filled when a talisman promises three wishes at a terrible price.",
+  "era": "Edwardian England",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "A talky, domestic opening settles in by the fire, then the story tightens into short, sharp exchanges and mounting dread through the night scenes.",
+  "pace": 5,
+  "cast": [
+   "Mr. White, an elderly, credulous householder who keeps the paw",
+   "Mrs. White, his anxious, determined wife",
+   "Herbert White, their teasing son who works in the warehouse",
+   "Sergeant-Major Morris, a bragging retired soldier who owns the paw",
+   "The visitor, a well-dressed stranger from the firm of Maw and Meggins"
+  ],
+  "themes": [
+   "fate",
+   "grief",
+   "greed",
+   "superstition",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Winter Evening Indoors",
+    "recap": "On a stormy night the Whites play chess by the fire at Laburnam Villa, waiting for a visitor, a retired soldier.",
+    "note": "",
+    "anchor": "Without, the night was cold and wet, but in the"
+   },
+   {
+    "i": 1,
+    "label": "The Dried Paw",
+    "recap": "The soldier shows the family a withered monkey's paw and explains the spell said to grant three wishes to each of three men.",
+    "note": "",
+    "anchor": "“To look at,” said the sergeant-major, fumbling in his pocket,"
+   },
+   {
+    "i": 2,
+    "label": "Two Hundred Pounds",
+    "recap": "Herbert teases his father into trying the paw for money, and the old man's first wish is made in a tense, uneasy moment.",
+    "note": "",
+    "anchor": "His father, smiling shamefacedly at his own credulity, held up"
+   },
+   {
+    "i": 3,
+    "label": "A Visitor from the Firm",
+    "recap": "A well-dressed stranger arrives at the house with news that cannot be softened, and the family braces for it.",
+    "note": "",
+    "anchor": "She brought the stranger, who seemed ill at ease, into"
+   },
+   {
+    "i": 4,
+    "label": "A Second Wish",
+    "recap": "Grieving in the night, Mrs. White presses her husband to use the paw again, despite his fears of what it might bring.",
+    "note": "",
+    "anchor": "It was about a week after that the old man,"
+   },
+   {
+    "i": 5,
+    "label": "Knocking in the Dark",
+    "recap": "A faint, stealthy knock sounds at the front door in the small hours, and the household is thrown into dread.",
+    "note": "",
+    "anchor": "At the foot of the stairs the match went out,"
+   },
+   {
+    "i": 6,
+    "label": "The Third Wish",
+    "recap": "Mrs. White struggles with the door while her husband searches the dark floor for the paw, desperate to act.",
+    "note": "",
+    "anchor": "But her husband was on his hands and knees groping"
+   }
+  ]
+ }
+}

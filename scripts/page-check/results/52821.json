@@ -1,0 +1,105 @@
+{
+ "id": "52821",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and rewrote the first part's note, which described the edition instead of the book.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Enlightenment Germany, 1783"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the edition and publishers",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The publishers present this edition as an accessible introduction to Kant's philosophy and a key to his main work, with added materials for students.",
+   "new": "An introduction presents the Prolegomena as a short key to Kant's Critique of Pure Reason and an easy way into his system.",
+   "anchor": "Kant's Prolegomena,{1} although a small book, is indubitably the most"
+  }
+ ],
+ "page": {
+  "hook": "Kant asks whether metaphysics can ever be a real science, and rebuilds it from the ground.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract and argumentative, the book moves through careful definitions and examples at a deliberate pace with few concrete events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "reason",
+   "knowledge",
+   "metaphysics",
+   "skepticism",
+   "experience"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Key to Kant",
+    "recap": "The publishers present this edition as an accessible introduction to Kant's philosophy and a key to his main work, with added materials for students.",
+    "note": "",
+    "anchor": "Kant's Prolegomena,{1} although a small book, is indubitably the most"
+   },
+   {
+    "i": 1,
+    "label": "Testing Whether Metaphysics Exists",
+    "recap": "Kant asks readers to set aside past systems and first ask whether metaphysics can be a genuine science, given its endless disputes.",
+    "note": "",
+    "anchor": "My object is to persuade all those who think Metaphysics"
+   },
+   {
+    "i": 2,
+    "label": "Hume's Challenge to Reason",
+    "recap": "Kant weighs David Hume's attack on cause and effect and argues that Hume's doubt could have been the spark to reform metaphysics.",
+    "note": "",
+    "anchor": "Since the Essays of Locke and Leibnitz, or rather since"
+   },
+   {
+    "i": 3,
+    "label": "Awakening From Dogmatic Slumber",
+    "recap": "Kant admits Hume's doubt roused him from complacent certainty and set his inquiry on a new path that Hume never fully pursued.",
+    "note": "",
+    "anchor": "I openly confess, the suggestion of David Hume was the"
+   },
+   {
+    "i": 4,
+    "label": "Sources and Kinds of Knowledge",
+    "recap": "Kant classifies knowledge by its sources and content, in order to define what a science of metaphysics would have to be.",
+    "note": "",
+    "anchor": "If it becomes desirable to formulate any cognition as science,"
+   },
+   {
+    "i": 5,
+    "label": "Can Pure Mathematics Be Known?",
+    "recap": "Kant asks how mathematics yields certain, non-empirical knowledge, and whether its certainty rests on pure intuition of space and time.",
+    "note": "",
+    "anchor": "Here is a great and established branch of knowledge, encompassing"
+   },
+   {
+    "i": 6,
+    "label": "Appearances and Things in Themselves",
+    "recap": "Kant distinguishes objects of sense from unknowable things in themselves, and warns that reason overreaches when it applies its concepts beyond experience.",
+    "note": "",
+    "anchor": "32. Since the oldest days of philosophy inquirers into pure"
+   },
+   {
+    "i": 7,
+    "label": "Making Metaphysics a Science",
+    "recap": "Kant argues that only a critique of pure reason can make metaphysics a science, and describes how such a critique might be undertaken.",
+    "note": "",
+    "anchor": "ON WHAT CAN BE DONE TO MAKE METAPHYSICS ACTUAL AS A SCIENCE. Since all"
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "14772",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice wrongly said third-person; one part title gave away the event in its part.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "The book is narrated in the first person by a schoolboy who says \"I\" and \"we\".",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The title gives away the runaway carriage before the reader reaches that part.",
+   "index": 8,
+   "part_field": "label",
+   "old": "A Runaway on the Road",
+   "new": "The Road to Lodestone Farm",
+   "anchor": "Thoroughly satisfied with himself and all the world, Acton had"
+  }
+ ],
+ "page": {
+  "hook": "A school match against a famous old side sets the stage for a foul, a grudge and a rivalry that will test two boys.",
+  "era": "Edwardian English public school",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "Brisk matches, quarrels and schemes give way to a lighter, talky comic stretch, then build to a more eventful, suspenseful close.",
+  "pace": 3,
+  "cast": [
+   "John Acton, a gifted, proud Biffen's boy and monitor who nurses a grudge against Bourne",
+   "Phil Bourne, the cool, honest, proud captain of the school football eleven",
+   "Carr, the school captain who narrates and is Bourne's friend",
+   "Jack Bourne, Phil's younger brother, a junior who is easily led astray",
+   "Gus Todd, Jim Cotton's easygoing hanger-on, short of money and a poor scholar",
+   "Jim Cotton, a burly Taylor's Fifth Former who bullies his friend Gus"
+  ],
+  "themes": [
+   "rivalry",
+   "revenge",
+   "honour",
+   "friendship",
+   "redemption"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The House Match",
+    "recap": "A house football match against the old Blue side becomes a hard contest between Acton and the visiting winger Aspinall, with the school captain watching.",
+    "note": "",
+    "anchor": "Shannon, the old Blue, had brought down a rattling eleven--two"
+   },
+   {
+    "i": 1,
+    "label": "A Grudge Takes Root",
+    "recap": "Stung by a ban from the school captain, Acton broods on revenge and sets about taking charge of his dismal house, Biffen's.",
+    "note": "",
+    "anchor": "To say that Acton was upset by our visit and"
+   },
+   {
+    "i": 2,
+    "label": "Half-Holidays at the Farm",
+    "recap": "Jack Bourne spends his free afternoons at a farm with Acton, sparring and falling in with the sharper Raffles.",
+    "note": "",
+    "anchor": "Twice a week, on half-holidays, Acton and Bourne ran over"
+   },
+   {
+    "i": 3,
+    "label": "A Dangerous Scheme",
+    "recap": "Acton plans to draw Jack into a secret trip to London that could get both boys expelled and hurt Jack's brother Phil.",
+    "note": "",
+    "anchor": "On the Saturday before we should go home Acton was"
+   },
+   {
+    "i": 4,
+    "label": "Dawn on the Milling Ground",
+    "recap": "Phil Bourne demands satisfaction from Acton, and the two arrange to meet at dawn on the milling ground.",
+    "note": "",
+    "anchor": "Quietly and without any fuss the few details were arranged,"
+   },
+   {
+    "i": 5,
+    "label": "A Poet in the Study",
+    "recap": "Grim tells his chum Wilson that he means to take up poetry, and Wilson has plenty to say about it.",
+    "note": "",
+    "anchor": "\"Steady, Grim. Take time,\" said Wilson, squirming away from his"
+   },
+   {
+    "i": 6,
+    "label": "Acton Returns",
+    "recap": "Acton comes back to school, and the cricket and captaincy rivalries in Biffen's begin to work against Phil Bourne.",
+    "note": "",
+    "anchor": "Knowing Acton's pride--his overwhelming pride--I never expected to see him"
+   },
+   {
+    "i": 7,
+    "label": "The Punt-House",
+    "recap": "Just before the decisive house match, two Biffenite juniors accidentally lock some of the house's best cricketers in a punt-house.",
+    "note": "",
+    "anchor": "After the Lord's match there were two burning subjects of"
+   },
+   {
+    "i": 8,
+    "label": "A Runaway on the Road",
+    "recap": "Lost in thoughts of revenge on Phil, Acton sees a runaway carriage with a lady inside heading for a bridge.",
+    "note": "",
+    "anchor": "Thoroughly satisfied with himself and all the world, Acton had"
+   },
+   {
+    "i": 9,
+    "label": "Home for Christmas",
+    "recap": "The Amorians set out for the Christmas holidays, but a snowstorm stalls their train in a drift on the fells.",
+    "note": "",
+    "anchor": "A jollier going away for the Christmas holidays had not"
+   }
+  ]
+ }
+}

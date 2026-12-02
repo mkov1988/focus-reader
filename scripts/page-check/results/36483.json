@@ -1,0 +1,147 @@
+{
+ "id": "36483",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook mentioned the translation, voice was wrong, pacing named later events, and one recap did not match its part.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "talks about the translation, which is about the edition",
+   "old": "An English translation of Goethe's novel about a young man's apprenticeship, a classic of German literature.",
+   "new": "Goethe's great novel of a young merchant's son who leaves trade behind for the theatre, searching for art, love and himself."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the novel is told by a third-person narrator",
+   "old": "other",
+   "new": "third-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names later events (a robbery, a fire) instead of describing how it reads",
+   "old": "Long reflective passages, talk about art and confessional tales dominate, with sudden bursts of incident such as a robbery and a fire, so the whole moves at an unhurried, digressive pace.",
+   "new": "Long reflective passages, talk about art and confessional tales dominate, with occasional sudden bursts of incident, so the whole moves at an unhurried, digressive pace."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with armed men attacking, not a rest",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The travelling troupe stops in the hills to rest and rehearse a stage duel, far from any help.",
+   "new": "As the travelling troupe rests in the hills, armed men burst from the bushes, and the players must defend themselves and their luggage.",
+   "anchor": "But all at once, in the nearest bush, a shot"
+  }
+ ],
+ "page": {
+  "hook": "An English translation of Goethe's novel about a young man's apprenticeship, a classic of German literature.",
+  "era": "Eighteenth-century Germany",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Long reflective passages, talk about art and confessional tales dominate, with sudden bursts of incident such as a robbery and a fire, so the whole moves at an unhurried, digressive pace.",
+  "pace": 2,
+  "cast": [
+   "Wilhelm Meister, a young merchant's son who dreams of a life in the theatre",
+   "Mariana, an actress and Wilhelm's beloved",
+   "Werner, Wilhelm's sober merchant friend who urges him to trade",
+   "Philina, a witty, flirtatious young actress",
+   "Mignon, a secretive child in a rope-dancers' troupe",
+   "The old harper, a mournful wandering minstrel with a hidden past"
+  ],
+  "themes": [
+   "vocation",
+   "theatre",
+   "love",
+   "education",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Waiting for Mariana",
+    "recap": "An old servant waits up for the actress Mariana, whose wealthy admirer Norberg has sent a gift that complicates her love for young Wilhelm.",
+    "note": "",
+    "anchor": "The play was late in breaking up: old Barbara went"
+   },
+   {
+    "i": 1,
+    "label": "Trouble on the Road",
+    "recap": "Sent away on a business errand, Wilhelm is drawn into a family scandal over a girl who has run off with a player.",
+    "note": "",
+    "anchor": "In the mean time, Wilhelm had completed the short preliminary"
+   },
+   {
+    "i": 2,
+    "label": "A Troupe at the Inn",
+    "recap": "In a small town Wilhelm meets a travelling company and the lively Philina, and glimpses a secretive child named Mignon.",
+    "note": "",
+    "anchor": "On alighting at an inn, upon the market-place, he found"
+   },
+   {
+    "i": 3,
+    "label": "The Harper's Garret",
+    "recap": "Restless and troubled, Wilhelm climbs to the room of an old wandering harper and listens to his mournful song.",
+    "note": "",
+    "anchor": "In the restless vexation of his present humor, it came"
+   },
+   {
+    "i": 4,
+    "label": "A Prelude for the Prince",
+    "recap": "Staying at a count's castle, Wilhelm is asked to write a prelude honouring a prince and must weigh his own ideas against his patron's wishes.",
+    "note": "",
+    "anchor": "This mingled feeling of vexation and gratitude spoiled the remainder"
+   },
+   {
+    "i": 5,
+    "label": "Rest in the Hills",
+    "recap": "The travelling troupe stops in the hills to rest and rehearse a stage duel, far from any help.",
+    "note": "",
+    "anchor": "But all at once, in the nearest bush, a shot"
+   },
+   {
+    "i": 6,
+    "label": "Aurelia Confides",
+    "recap": "Now with Serlo's company, Wilhelm finds the actress Aurelia moved to tears by a play and surprisingly ready to trust him with her troubles.",
+    "note": "",
+    "anchor": "Aurelia's head was still resting on her arms; and her"
+   },
+   {
+    "i": 7,
+    "label": "Opening Night",
+    "recap": "On the night of the first Hamlet performance, Wilhelm dresses for his role while the company frets over a promised apparition.",
+    "note": "",
+    "anchor": "The forenoon and the afternoon fled rapidly away. The playhouse"
+   },
+   {
+    "i": 8,
+    "label": "The Road to Lothario",
+    "recap": "Wilhelm sets out to carry a message to Lothario's castle, brooding on sorrow and hope as a stranger joins him on the road.",
+    "note": "",
+    "anchor": "Spring had come in all its brilliancy; a storm that"
+   },
+   {
+    "i": 9,
+    "label": "Theresa's Walk",
+    "recap": "At Lothario's house, Theresa takes Wilhelm walking and begins telling the story of her difficult life and her ties to the household.",
+    "note": "",
+    "anchor": "Wilhelm had passed a restless afternoon, not altogether without tedium,"
+   },
+   {
+    "i": 10,
+    "label": "The Castle's Secrets",
+    "recap": "Wilhelm is shown the estates and a hidden tower, and is led toward a mysterious hall.",
+    "note": "",
+    "anchor": "On returning to Lothario's castle, Wilhelm found that changes had"
+   }
+  ]
+ }
+}

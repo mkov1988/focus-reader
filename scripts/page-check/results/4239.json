@@ -1,0 +1,359 @@
+{
+ "id": "4239",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, chapter 1 lacked a note, and the notes for chapters 2 to 18 were each shifted to describe the previous chapter.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Late 18th-century England"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing; has empty recap instead",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Frames the debate on human perfectibility and outlines the essay's central argument about population.",
+   "anchor": "CHAPTER 1 Question stated--Little prospect of a determination of it,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 1, not chapter 2",
+   "index": 2,
+   "part_field": "note",
+   "old": "Frames the debate on human perfectibility and outlines the essay's central argument about population.",
+   "new": "Contrasts geometric population growth with arithmetic food growth and states three propositions.",
+   "anchor": "CHAPTER 2 The different ratio in which population and food"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 2, not chapter 3",
+   "index": 3,
+   "part_field": "note",
+   "old": "Contrasts geometric population growth with arithmetic food growth and states three propositions.",
+   "new": "Surveys hunting and herding peoples, showing population checked by want, war, and migration.",
+   "anchor": "CHAPTER 3 The savage or hunter state shortly reviewed--The shepherd"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 3, not chapter 4",
+   "index": 4,
+   "part_field": "note",
+   "old": "Surveys hunting and herding peoples, showing population checked by want, war, and migration.",
+   "new": "Examines civilized Europe and England, and the preventive check of foresight about family costs.",
+   "anchor": "CHAPTER 4 State of civilized nations--Probability that Europe is much"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 4, not chapter 5",
+   "index": 5,
+   "part_field": "note",
+   "old": "Examines settled Europe and England, finding population restrained by foresight about family costs.",
+   "new": "Examines the positive check in England and argues the poor laws defeat their own purpose.",
+   "anchor": "CHAPTER 5 The second, or positive check to population examined,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 5, not chapter 6",
+   "index": 6,
+   "part_field": "note",
+   "old": "Argues English poor laws and charity worsen distress, and that misery and vice check population.",
+   "new": "Shows new colonies and war-ravaged nations recover and grow fast when food is plentiful.",
+   "anchor": "CHAPTER 6 New colonies--Reasons for their rapid increase--North American Colonies--Extraordinary"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 6, not chapter 7",
+   "index": 7,
+   "part_field": "note",
+   "old": "Shows new colonies and recovering nations grow fast, pointing to scarcity as the chief restraint.",
+   "new": "Uses Suessmilch's tables and examples of epidemics and famine to show population checked by food.",
+   "anchor": "CHAPTER 7 A probable cause of epidemics--Extracts from Mr Suessmilch's"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 7, not chapter 8",
+   "index": 8,
+   "part_field": "note",
+   "old": "Uses demographic tables and examples of epidemics and famine to show population checked by food.",
+   "new": "Responds to Wallace and Condorcet, arguing the population difficulty is immediate, not distant.",
+   "anchor": "CHAPTER 8 Mr Wallace--Error of supposing that the difficulty arising"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 8, not chapter 9",
+   "index": 9,
+   "part_field": "note",
+   "old": "Responds to Wallace and Condorcet, arguing the population difficulty is immediate, not distant.",
+   "new": "Rejects Condorcet's claim of unlimited human improvement, comparing it to breeding animals and plants.",
+   "anchor": "CHAPTER 9 Mr Condorcet's conjecture concerning the organic perfectibility of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 9, not chapter 10",
+   "index": 10,
+   "part_field": "note",
+   "old": "Rejects Condorcet's claim of unlimited human improvement, comparing it to breeding animals and plants.",
+   "new": "Tests Godwin's equal society and argues population would destroy it within a few decades.",
+   "anchor": "CHAPTER 10 Mr Godwin's system of equality--Error of attributing all"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 10, not chapter 11",
+   "index": 11,
+   "part_field": "note",
+   "old": "Tests Godwin's equal society and argues population would destroy it within a few decades.",
+   "new": "Doubts Godwin's conjecture that the passion between the sexes will fade, defending love's value.",
+   "anchor": "CHAPTER 11 Mr Godwin's conjecture concerning the future extinction of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 11, not chapter 12",
+   "index": 12,
+   "part_field": "note",
+   "old": "Doubts Godwin's conjecture that the passion between the sexes will fade, defending love's value.",
+   "new": "Questions Godwin's and Condorcet's hopes of greatly prolonged life, using examples of mental stimulants.",
+   "anchor": "CHAPTER 12 Mr Godwin's conjecture concerning the indefinite prolongation of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 12, not chapter 13",
+   "index": 13,
+   "part_field": "note",
+   "old": "Questions claims of human immortality, using examples of mental stimulants and analogy from nature.",
+   "new": "Argues people are compound beings whose passions override reason, and examines Godwin on coercion.",
+   "anchor": "CHAPTER 13 Error of Mr Godwin is considering man too"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 13, not chapter 14",
+   "index": 14,
+   "part_field": "note",
+   "old": "Argues people are compound beings whose passions override reason, and questions Godwin's views on punishment.",
+   "new": "Finds Godwin's five propositions unproven and argues man's vices cannot be wholly removed.",
+   "anchor": "CHAPTER 14 Mr Godwin's five propositions respecting political truth, on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 14, not chapter 15",
+   "index": 15,
+   "part_field": "note",
+   "old": "Finds Godwin's five propositions unproven and argues man's vices cannot be wholly removed.",
+   "new": "Warns against overly perfect models, examines Godwin on avarice and profusion, and defends labour.",
+   "anchor": "CHAPTER 15 Models too perfect may sometimes rather impede than"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 15, not chapter 16",
+   "index": 16,
+   "part_field": "note",
+   "old": "Argues against Godwin's polar-star ideal and defends labour, benevolence, and the value of agricultural work.",
+   "new": "Critiques Adam Smith on whether growing wealth always improves the condition of the labouring poor.",
+   "anchor": "CHAPTER 16 Probable error of Dr Adam Smith in representing"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 16, not chapter 17",
+   "index": 17,
+   "part_field": "note",
+   "old": "Begins a critique of Adam Smith on whether growing wealth improves the labouring poor, and tests his definition of wealth.",
+   "new": "Considers how to define a state's wealth, manufacturing versus agriculture, and Dr Price on America.",
+   "anchor": "CHAPTER 17 Question of the proper definition of the wealth"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes chapter 17 and mentions chapter number oddly",
+   "index": 18,
+   "part_field": "note",
+   "old": "Argues manufacturing adds less to the state than agriculture; Chapter 18 proposes the world forms mind through pressures.",
+   "new": "Proposes the world is a process for forming mind, driven by bodily wants and life's difficulties.",
+   "anchor": "CHAPTER 18 The constant pressure of distress on man, from"
+  }
+ ],
+ "page": {
+  "hook": "The famous argument that population outruns resources, checking dreams of human perfection.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative prose moves through successive claims and examples at a measured pace, with long paragraphs of reasoning and few concrete scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "population",
+   "poverty",
+   "progress",
+   "scarcity",
+   "morality"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Origin of the essay in a conversation with a friend about Godwin, and the author's aims in publishing.",
+    "anchor": "Preface The following Essay owes its origin to a conversation"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 1 Question stated--Little prospect of a determination of it,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Frames the debate on human perfectibility and outlines the essay's central argument about population.",
+    "anchor": "CHAPTER 2 The different ratio in which population and food"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Contrasts geometric population growth with arithmetic food growth and states three propositions.",
+    "anchor": "CHAPTER 3 The savage or hunter state shortly reviewed--The shepherd"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Surveys hunting and herding peoples, showing population checked by want, war, and migration.",
+    "anchor": "CHAPTER 4 State of civilized nations--Probability that Europe is much"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Examines settled Europe and England, finding population restrained by foresight about family costs.",
+    "anchor": "CHAPTER 5 The second, or positive check to population examined,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Argues English poor laws and charity worsen distress, and that misery and vice check population.",
+    "anchor": "CHAPTER 6 New colonies--Reasons for their rapid increase--North American Colonies--Extraordinary"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Shows new colonies and recovering nations grow fast, pointing to scarcity as the chief restraint.",
+    "anchor": "CHAPTER 7 A probable cause of epidemics--Extracts from Mr Suessmilch's"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Uses demographic tables and examples of epidemics and famine to show population checked by food.",
+    "anchor": "CHAPTER 8 Mr Wallace--Error of supposing that the difficulty arising"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "Responds to Wallace and Condorcet, arguing the population difficulty is immediate, not distant.",
+    "anchor": "CHAPTER 9 Mr Condorcet's conjecture concerning the organic perfectibility of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Rejects Condorcet's claim of unlimited human improvement, comparing it to breeding animals and plants.",
+    "anchor": "CHAPTER 10 Mr Godwin's system of equality--Error of attributing all"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Tests Godwin's equal society and argues population would destroy it within a few decades.",
+    "anchor": "CHAPTER 11 Mr Godwin's conjecture concerning the future extinction of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Doubts Godwin's conjecture that the passion between the sexes will fade, defending love's value.",
+    "anchor": "CHAPTER 12 Mr Godwin's conjecture concerning the indefinite prolongation of"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Questions claims of human immortality, using examples of mental stimulants and analogy from nature.",
+    "anchor": "CHAPTER 13 Error of Mr Godwin is considering man too"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "Argues people are compound beings whose passions override reason, and questions Godwin's views on punishment.",
+    "anchor": "CHAPTER 14 Mr Godwin's five propositions respecting political truth, on"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "Finds Godwin's five propositions unproven and argues man's vices cannot be wholly removed.",
+    "anchor": "CHAPTER 15 Models too perfect may sometimes rather impede than"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "Argues against Godwin's polar-star ideal and defends labour, benevolence, and the value of agricultural work.",
+    "anchor": "CHAPTER 16 Probable error of Dr Adam Smith in representing"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "Begins a critique of Adam Smith on whether growing wealth improves the labouring poor, and tests his definition of wealth.",
+    "anchor": "CHAPTER 17 Question of the proper definition of the wealth"
+   },
+   {
+    "i": 18,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "Argues manufacturing adds less to the state than agriculture; Chapter 18 proposes the world forms mind through pressures.",
+    "anchor": "CHAPTER 18 The constant pressure of distress on man, from"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 19",
+    "recap": "",
+    "note": "Argues that sorrow, moral evil, natural variety and metaphysical obscurity foster sympathy, virtue and intellectual effort.",
+    "anchor": "CHAPTER 19 The sorrows of life necessary to soften and"
+   }
+  ]
+ }
+}

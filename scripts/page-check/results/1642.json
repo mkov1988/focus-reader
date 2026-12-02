@@ -1,0 +1,118 @@
+{
+ "id": "1642",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice should be play; the last part's title and recap gave away how the dialogue ends.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the book is a dramatic dialogue of speaker-labelled lines, not third-person narration",
+   "old": "third-person",
+   "new": "play"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that Euthyphro refuses at the end",
+   "index": 7,
+   "part_field": "label",
+   "old": "Final Plea and Refusal",
+   "new": "Beginning Again",
+   "anchor": "SOCRATES: Then we must begin again and ask, What is"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the dialogue ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Socrates begs Euthyphro to reveal what piety is, but Euthyphro says he is in a hurry and must leave.",
+   "new": "Socrates insists they start over and begs Euthyphro, who claims to know, to say at last what piety truly is.",
+   "anchor": "SOCRATES: Then we must begin again and ask, What is"
+  }
+ ],
+ "page": {
+  "hook": "Awaiting his own trial for impiety, Socrates presses a confident diviner to define what holiness really is.",
+  "era": "Ancient Athens",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Talky and dialectical, the dialogue moves through short exchanges of question and answer with few physical details, plain in style but with a steady undercurrent of irony.",
+  "pace": 2,
+  "cast": [
+   "Socrates, an Athenian philosopher awaiting trial for impiety",
+   "Euthyphro, a confident diviner prosecuting his own father for murder"
+  ],
+  "themes": [
+   "piety",
+   "justice",
+   "definition",
+   "gods",
+   "irony"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Framing the Dialogue",
+    "recap": "Socrates awaits his impiety trial, and an incident in a diviner's family provides the occasion for the discussion that follows.",
+    "note": "",
+    "anchor": "In the Meno, Anytus had parted from Socrates with the"
+   },
+   {
+    "i": 1,
+    "label": "Meeting in the Porch",
+    "recap": "Euthyphro finds Socrates at the King Archon's porch and asks why he is there, since both men have legal business.",
+    "note": "",
+    "anchor": "EUTHYPHRO: Why have you left the Lyceum, Socrates? and what"
+   },
+   {
+    "i": 2,
+    "label": "The Account of the Slaying",
+    "recap": "Euthyphro describes the dependant's killing of a slave, his father's neglect, the death in the ditch, and his family's anger.",
+    "note": "",
+    "anchor": "SOCRATES: I suppose that the man whom your father murdered"
+   },
+   {
+    "i": 3,
+    "label": "First Definition of Piety",
+    "recap": "Pressed for a general account, Euthyphro offers that piety is what is dear to the gods and impiety what is not.",
+    "note": "",
+    "anchor": "EUTHYPHRO: Piety, then, is that which is dear to the"
+   },
+   {
+    "i": 4,
+    "label": "Quarrels Among the Gods",
+    "recap": "Socrates argues that if the gods disagree about justice, one act could be both pious and impious, so the definition needs amending.",
+    "note": "",
+    "anchor": "SOCRATES: And the quarrels of the gods, noble Euthyphro, when"
+   },
+   {
+    "i": 5,
+    "label": "Loved Because Holy?",
+    "recap": "Socrates asks whether the holy is loved by the gods because it is holy, or is holy because the gods love it.",
+    "note": "",
+    "anchor": "SOCRATES: We shall know better, my good friend, in a"
+   },
+   {
+    "i": 6,
+    "label": "Piety as Part of Justice",
+    "recap": "Euthyphro proposes that piety is the part of justice concerned with the gods, and Socrates asks what that attention means.",
+    "note": "",
+    "anchor": "EUTHYPHRO: Piety or holiness, Socrates, appears to me to be"
+   },
+   {
+    "i": 7,
+    "label": "Final Plea and Refusal",
+    "recap": "Socrates begs Euthyphro to reveal what piety is, but Euthyphro says he is in a hurry and must leave.",
+    "note": "",
+    "anchor": "SOCRATES: Then we must begin again and ask, What is"
+   }
+  ]
+ }
+}

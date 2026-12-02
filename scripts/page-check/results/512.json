@@ -1,0 +1,141 @@
+{
+ "id": "512",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice changed to fit a mixed collection; the bonfire recap misdescribed the scene and hinted at its ending.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mixed collection; most tales are third-person",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the stranger speaks to the narrator, not the criminals; the line also hints at his closing point",
+   "index": 9,
+   "part_field": "recap",
+   "old": "By a blazing pile, a dark stranger speaks to a hangman and two criminals about what the human heart will do.",
+   "new": "By the blazing pile, a dark stranger urges the narrator to listen as the hangman, a thief and a murderer talk among themselves.",
+   "anchor": "“Listen to the talk of these worthies,” said he, pointing"
+  }
+ ],
+ "page": {
+  "hook": "Tales spun from an old New England parsonage, where beauty and darkness intermingle.",
+  "era": "19th-century New England",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "eerie",
+   "pastoral"
+  ],
+  "pacing": "A collection of tales and sketches, it alternates ornate, reflective essays with sharper, dialogue-driven stories, so the whole reads deliberately and unhurried rather than propulsively.",
+  "pace": 2,
+  "cast": [
+   "Aylmer, a scientist devoted to perfecting his wife",
+   "Georgiana, his young wife with a crimson mark on her cheek",
+   "Goodman Brown, a Salem husband setting out on a midnight errand",
+   "Giovanni Guasconti, a student lodging across from a poisonous garden",
+   "Beatrice Rappaccini, the beautiful gardener's daughter",
+   "Roderick Elliston, a man who believes a serpent gnaws at his breast"
+  ],
+  "themes": [
+   "guilt",
+   "obsession",
+   "allegory",
+   "isolation",
+   "perfection"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Settling Into the Manse",
+    "recap": "The narrator arrives at an old parsonage, takes in its river, orchard and garret, and hopes to write something lasting.",
+    "note": "",
+    "anchor": "Between two tall gate-posts of rough-hewn stone (the gate itself"
+   },
+   {
+    "i": 1,
+    "label": "A Philosopher's Wish",
+    "recap": "A scientist newly married to a beautiful wife fixes on the small mark on her cheek, and a question strains their marriage.",
+    "note": "",
+    "anchor": "In the latter part of the last century there lived"
+   },
+   {
+    "i": 2,
+    "label": "A Walk Into the Woods",
+    "recap": "A young husband leaves his wife at sunset on an errand he won't name and meets a companion on the forest road.",
+    "note": "",
+    "anchor": "Young Goodman Brown came forth at sunset into the street"
+   },
+   {
+    "i": 3,
+    "label": "The Garden Beneath the Window",
+    "recap": "A student lodging in Padua watches a strange garden from his window and is drawn to its keeper's daughter.",
+    "note": "",
+    "anchor": "A young man, named Giovanni Guasconti, came, very long ago,"
+   },
+   {
+    "i": 4,
+    "label": "The Celestial Railroad",
+    "recap": "The narrator dreams of taking a modern railway toward the Celestial City with a smooth-talking director, past landmarks he knows from Bunyan.",
+    "note": "",
+    "anchor": "Not a great while ago, passing through the gate of"
+   },
+   {
+    "i": 5,
+    "label": "Feathertop",
+    "recap": "A witch builds a scarecrow from old clothes and a pumpkin, brings it to life with her pipe, and sends it into town.",
+    "note": "",
+    "anchor": "“Dickon,” cried Mother Rigby, “a coal for my pipe!” The"
+   },
+   {
+    "i": 6,
+    "label": "The Bosom Serpent",
+    "recap": "A man is convinced a snake lives in his chest, and the town hears of it while his behavior grows restless and strange.",
+    "note": "",
+    "anchor": "After a time, it became known that Elliston was in"
+   },
+   {
+    "i": 7,
+    "label": "The Carver's Oaken Lady",
+    "recap": "A ship's captain commissions a figurehead from a Boston carver, who keeps his work on it secret.",
+    "note": "",
+    "anchor": "One sunshiny morning, in the good old times of the"
+   },
+   {
+    "i": 8,
+    "label": "Wounded Men at the Rock",
+    "recap": "Two wounded frontiersmen wait in the wilderness, and the younger must choose between staying with his companion and going for help.",
+    "note": "",
+    "anchor": "The early sunbeams hovered cheerfully upon the tree-tops, beneath which"
+   },
+   {
+    "i": 9,
+    "label": "Talk by the Bonfire",
+    "recap": "By a blazing pile, a dark stranger speaks to a hangman and two criminals about what the human heart will do.",
+    "note": "",
+    "anchor": "“Listen to the talk of these worthies,” said he, pointing"
+   },
+   {
+    "i": 10,
+    "label": "A Fellow-Traveller",
+    "recap": "At a woodland spring the narrator meets a shy, pious young man, and the two begin travelling together with no fixed destination.",
+    "note": "",
+    "anchor": "One day at noontide, when the sun had burst suddenly"
+   },
+   {
+    "i": 11,
+    "label": "A Virtuoso's Collection",
+    "recap": "A museum visitor is shown a hall of legendary relics by a cold, worldly collector.",
+    "note": "",
+    "anchor": "The other day, having a leisure hour at my disposal,"
+   }
+  ]
+ }
+}

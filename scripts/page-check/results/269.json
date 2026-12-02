@@ -1,0 +1,137 @@
+{
+ "id": "269",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described only the first story, the Cousin Teresa recap skipped its opening, and one title named the wrong room.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the book is a story collection, not one tale about a mystic",
+   "old": "A self-styled mystic with a taste for boasting about hidden powers meets a house party that will test his claims.",
+   "new": "A collection of Saki's wicked short stories, in which mischievous schemers, unruly animals and sly pranks upend smug Edwardian society."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "story opens on Basset's return, not on the songwriter",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A young man writes a music-hall refrain that becomes a craze, and his family must cope with its sudden fame.",
+   "new": "A hard-working colonial administrator returns home hoping for recognition, while his idle brother stakes everything on a music-hall refrain.",
+   "anchor": "Basset Harrowcluff returned to the home of his fathers, after"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "scene is still the dining room, not a lounge",
+   "index": 5,
+   "part_field": "label",
+   "old": "A Hotel Lounge Encounter",
+   "new": "A Stranger at the Next Table",
+   "anchor": "“What is the name of these roses, d’you know?” he"
+  }
+ ],
+ "page": {
+  "hook": "A self-styled mystic with a taste for boasting about hidden powers meets a house party that will test his claims.",
+  "era": "Edwardian England, country house",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "A string of short comic tales that move quickly through brisk, witty dialogue and sharp reversals, with little description between scenes.",
+  "pace": 4,
+  "cast": [
+   "Leonard Bilsiter, a showy amateur occultist who claims powers he may not have",
+   "Clovis Sangrail, a witty young schemer who plays pranks on friends and relatives",
+   "Mary Hampton, a bored hostess who dares a guest to test his magic",
+   "Kenelm Jerton, a shy young man who feels watched in a hotel dining room",
+   "Theophil Eshley, a cattle painter who paints only walnut trees and dun cows",
+   "John James Abbleway, a timid English clerk living in Vienna"
+  ],
+  "themes": [
+   "satire",
+   "deception",
+   "mischief",
+   "manners",
+   "absurdity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Wonderworker's House-Party",
+    "recap": "At a country house party, a self-styled occultist boasts of magical powers and his bored hostess dares him to prove them.",
+    "note": "",
+    "anchor": "Leonard Bilsiter was one of those people who have failed"
+   },
+   {
+    "i": 1,
+    "label": "Telling Tales on the Train",
+    "recap": "A bored commuter, pressed to say something interesting, begins inventing a dramatic story about a snake and his hens.",
+    "note": "",
+    "anchor": "“It’s not the daily grind that I complain of,” said"
+   },
+   {
+    "i": 2,
+    "label": "A Runaway Refrain",
+    "recap": "A young man writes a music-hall refrain that becomes a craze, and his family must cope with its sudden fame.",
+    "note": "",
+    "anchor": "Basset Harrowcluff returned to the home of his fathers, after"
+   },
+   {
+    "i": 3,
+    "label": "Courtship and Rare Birds",
+    "recap": "A young man courts a talkative heiress while a rival guest and a nesting pair of rare birds complicate the hostess's plans.",
+    "note": "",
+    "anchor": "Hugo Peterby asked the question with a certain amount of"
+   },
+   {
+    "i": 4,
+    "label": "A Hotel Luncheon",
+    "recap": "In a crowded hotel dining room, a self-conscious young man feels stared at and fixes his attention on the flowers on his table.",
+    "note": "",
+    "anchor": "Kenelm Jerton entered the dining-hall of the Golden Galleon Hotel"
+   },
+   {
+    "i": 5,
+    "label": "A Hotel Lounge Encounter",
+    "recap": "A young man is drawn into conversation with a pleasant stranger who claims she cannot remember her own name.",
+    "note": "",
+    "anchor": "“What is the name of these roses, d’you know?” he"
+   },
+   {
+    "i": 6,
+    "label": "A Cattle Painter's Trouble",
+    "recap": "A painter who only paints placid cows is pulled into an unexpected crisis involving a neighbour's garden.",
+    "note": "",
+    "anchor": "Theophil Eshley was an artist by profession, a cattle painter"
+   },
+   {
+    "i": 7,
+    "label": "A Bachelor's Bedtime Tale",
+    "recap": "On a stuffy train journey, a bored bachelor tells a grim, absurd story to restless children who find their aunt's tales dull.",
+    "note": "",
+    "anchor": "It was a hot afternoon, and the railway carriage was"
+   },
+   {
+    "i": 8,
+    "label": "A Cautious Man Abroad",
+    "recap": "A timid English clerk in Vienna sets off to meet his fiancée and finds himself stranded in a snowbound forest.",
+    "note": "",
+    "anchor": "Adventures, according to the proverb, are to the adventurous. Quite"
+   },
+   {
+    "i": 9,
+    "label": "A Soho Artist's Sketches",
+    "recap": "A reticent artist's sketches of London overrun by wild animals puzzle the Bohemian regulars of a Soho restaurant, who wonder if he is a genius.",
+    "note": "",
+    "anchor": "Of all the genuine Bohemians who strayed from time to"
+   }
+  ]
+ }
+}

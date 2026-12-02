@@ -1,0 +1,243 @@
+{
+ "id": "64908",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era and two notes were empty, and the contents pages were labelled as Chapter I and Chapter XVII.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 1890s Russia"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The translator's introduction on puzzling questions about art and why Tolstoy's answer matters.",
+   "anchor": "Introduction What thoughtful man has not been perplexed by problems"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Contents",
+   "anchor": "CHAPTER I Time and labour spent on art—Lives stunted in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents",
+   "index": 1,
+   "part_field": "note",
+   "old": "Art absorbs enormous labour and lives, shown through a grim, detailed account of an opera rehearsal.",
+   "new": "The chapter-by-chapter list of topics.",
+   "anchor": "CHAPTER I Time and labour spent on art—Lives stunted in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "end of contents, then Chapter I, not Chapter XVII",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter XVII",
+   "new": "Chapter I",
+   "anchor": "CHAPTER XVII Results of absence of true art—Results of perversion"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Art absorbs enormous labour and lives, shown through a grim, detailed account of an opera rehearsal.",
+   "anchor": "CHAPTER XVII Results of absence of true art—Results of perversion"
+  }
+ ],
+ "page": {
+  "hook": "Tolstoy interrogates what art truly is and what it should mean in human life.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Plain, argumentative essay prose that slows for lists of writers and quoted poems, with vivid set pieces like the opera rehearsal and the Wagner performance.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "art",
+   "beauty",
+   "feeling",
+   "religion",
+   "class"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "",
+    "anchor": "Introduction What thoughtful man has not been perplexed by problems"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Art absorbs enormous labour and lives, shown through a grim, detailed account of an opera rehearsal.",
+    "anchor": "CHAPTER I Time and labour spent on art—Lives stunted in"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII Results of absence of true art—Results of perversion"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Asks whether beauty defines art, examining what the word beauty means in Russian and other languages.",
+    "anchor": "CHAPTER II For the production of every ballet, circus, opera,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Surveys aesthetic writers from Baumgarten onward, whose definitions of beauty contradict one another.",
+    "anchor": "CHAPTER III I begin with the founder of æsthetics, Baumgarten"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Finds that definitions of beauty reduce to pleasure, so no real definition of art emerges.",
+    "anchor": "CHAPTER IV To what do these definitions of beauty amount?"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Offers Tolstoy's own definition of art as the transmission of feeling from one person to others.",
+    "anchor": "CHAPTER V What is art, if we put aside the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Traces how pleasure became the standard of art once the upper classes lost their religious faith.",
+    "anchor": "CHAPTER VI But how could it happen that that very"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues the beauty theory was built to justify the tastes of the upper classes.",
+    "anchor": "CHAPTER VII From the time that people of the upper"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues that upper-class art cannot be the true art of all people.",
+    "anchor": "CHAPTER VIII But if art is a human activity having"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Upper-class art has lost religious subject matter and mostly transmits pride, sensuality, and weariness.",
+    "anchor": "CHAPTER IX The unbelief of the upper classes of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Upper-class art grows obscure, with Decadent poets and painters examined as examples.",
+    "anchor": "CHAPTER X In consequence of their unbelief the art of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Upper-class art decays into counterfeits made by borrowing, imitating, striking effects, and interestingness.",
+    "anchor": "CHAPTER XI Becoming ever poorer and poorer in subject-matter and"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Professionalism, art criticism, and art schools spread counterfeit art and dull public taste.",
+    "anchor": "CHAPTER XII In our society three conditions co-operate to cause"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Dissects Wagner's Ring as counterfeit art, with a detailed account of a Moscow performance.",
+    "anchor": "CHAPTER XIII To what an extent people of our circle"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Most acclaimed art is counterfeit; a peasant song and a children's story show genuine feeling.",
+    "anchor": "CHAPTER XIV I know that most men—not only those considered"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Real art is judged by infectiousness: individuality, clearness, and the artist's sincerity.",
+    "anchor": "CHAPTER XV Art, in our society, has been so perverted"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Art should be judged by religious perception, favouring universal art that unites all people.",
+    "anchor": "CHAPTER XVI How in art are we to decide what"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Perverted art wastes labour, cushions the idle rich, misleads children, and feeds vanity and vice.",
+    "anchor": "CHAPTER XVII Results of absence of true art—Results of perversion"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Blames art's decline on unbelief and compares counterfeit art to prostitution.",
+    "anchor": "CHAPTER XVIII The cause of the lie into which the"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The art of the future will be simple, universal, made by ordinary people, and unpaid.",
+    "anchor": "CHAPTER XIX People talk of the art of the future,"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Science must be reformed alongside art, and art's task is to build brotherly union.",
+    "anchor": "CHAPTER XX THE CONCLUSION I have accomplished, to the best"
+   }
+  ]
+ }
+}

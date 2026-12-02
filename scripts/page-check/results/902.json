@@ -1,0 +1,106 @@
+{
+ "id": "902",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap described the previous part instead of the part it belongs to; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap describes the asking from the previous part, not this part's start",
+   "index": 3,
+   "part_field": "recap",
+   "old": "The statue asks the Swallow to carry its jewels to people in need, and the bird hesitates before agreeing.",
+   "new": "The Swallow carries the ruby over the town to a poor seamstress with a sick boy, though he longs to leave for Egypt.",
+   "anchor": "So the Swallow picked out the great ruby from the"
+  }
+ ],
+ "page": {
+  "hook": "A gilded statue and a little swallow give away everything they have for the city's poor.",
+  "era": "fairy-tale city",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "Brisk, self-contained fairy tales told in plain, direct sentences, with small bursts of irony and vanity and a gentle, melancholy undertone.",
+  "pace": 3,
+  "cast": [
+   "Happy Prince, a gilded statue on a tall column who weeps over the city's misery",
+   "Swallow, a traveling bird left behind by his flock who stays in the city",
+   "Nightingale, a songbird who listens to a young man's sorrow",
+   "Student, a young man in a garden who wants a red rose for his beloved",
+   "Selfish Giant, a large man who walls his garden against children",
+   "Remarkable Rocket, a vain firework certain he is the most important thing in the world"
+  ],
+  "themes": [
+   "sacrifice",
+   "charity",
+   "love",
+   "vanity",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Gilded Statue",
+    "recap": "A gilded statue towers over the town, admired by nearly everyone for its beauty, though one Town Councillor thinks it useless.",
+    "note": "",
+    "anchor": "HIGH above the city, on a tall column, stood the"
+   },
+   {
+    "i": 1,
+    "label": "A Swallow Stays Behind",
+    "recap": "Left behind when his flock flies south, a Swallow has fallen for a Reed by the river and must decide whether to stay.",
+    "note": "",
+    "anchor": "One night there flew over the city a little Swallow."
+   },
+   {
+    "i": 2,
+    "label": "The Statue Weeps",
+    "recap": "Looking down on the city's misery, the statue begins to weep and asks the Swallow for a favour.",
+    "note": "",
+    "anchor": "The eyes of the Happy Prince were filled with tears,"
+   },
+   {
+    "i": 3,
+    "label": "The Ruby Errand",
+    "recap": "The statue asks the Swallow to carry its jewels to people in need, and the bird hesitates before agreeing.",
+    "note": "",
+    "anchor": "So the Swallow picked out the great ruby from the"
+   },
+   {
+    "i": 4,
+    "label": "The Nightingale and the Rose",
+    "recap": "A lovesick Student has no red rose for his beloved's dance and weeps under a tree while a Nightingale listens.",
+    "note": "",
+    "anchor": "[Picture: Decorative graphic of young man lying on grass] “SHE"
+   },
+   {
+    "i": 5,
+    "label": "The Giant's Garden",
+    "recap": "A Giant comes home to find children playing in his garden and decides to wall it off from them.",
+    "note": "",
+    "anchor": "EVERY afternoon, as they were coming from school, the children"
+   },
+   {
+    "i": 6,
+    "label": "The Devoted Friend",
+    "recap": "A Water-rat and a Linnet argue about friendship, and the Linnet begins a story about a devoted friend named Hans.",
+    "note": "",
+    "anchor": "ONE morning the old Water-rat put his head out of"
+   },
+   {
+    "i": 7,
+    "label": "The Remarkable Rocket",
+    "recap": "A royal marriage is to be celebrated with fireworks, and a proud Rocket is sure the day's glory will be his.",
+    "note": "",
+    "anchor": "THE King’s son was going to be married, so there"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "1004",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two recap fixes: part 5 treated Manfred's daughter Costanza as two people, and part 8 described the text instead of the book.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Costanza is his daughter, not a second person",
+   "index": 5,
+   "part_field": "recap",
+   "old": "On a new shore, a wounded soul who died excommunicated asks Dante to carry word of his fate to his daughter and to Costanza.",
+   "new": "At the mountain's foot, a wounded soul who died excommunicated asks Dante to carry word of his fate to his daughter Costanza.",
+   "anchor": "They stopped, and backward drew themselves somewhat; And all the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the text's structure (\"ends Canto VII\")",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Beatrice's discourse ends Canto VII, arguing that God redeemed humankind through the Son's humbling incarnation, the most generous of all possible means.",
+   "new": "Beatrice explains to Dante why God chose to redeem humankind through the Son's humbling incarnation rather than by some other means.",
+   "anchor": "Fix now thine eye deep into the abyss Of the"
+  }
+ ],
+ "page": {
+  "hook": "Lost in a dark wood, a poet is led down through Hell and up toward the stars.",
+  "era": "medieval afterlife",
+  "voice": "verse",
+  "moods": [
+   "grim",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "It starts fast and eventful, with vivid encounters in Hell, then slows into ornate, dense verse and long doctrinal speeches as the journey climbs toward Paradise.",
+  "pace": 3,
+  "cast": [
+   "Dante, a lost pilgrim and the poem's narrator",
+   "Virgil, the Roman poet who offers to guide him",
+   "Beatrice, the heavenly lady who sends Virgil to Dante's aid",
+   "Sordello, a Mantuan poet who greets Virgil on the mountain",
+   "Statius, a Roman poet who joins the climb",
+   "St. Bernard, a contemplative saint who prays for Dante"
+  ],
+  "themes": [
+   "sin",
+   "justice",
+   "redemption",
+   "love",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Lost in a Dark Wood",
+    "recap": "Halfway through life, Dante finds himself lost in a dark forest, blocked by three beasts, until a shade offers to guide him.",
+    "note": "",
+    "anchor": "Midway upon the journey of our life I found myself"
+   },
+   {
+    "i": 1,
+    "label": "Rain on the Third Circle",
+    "recap": "Dante wakes in the third circle, where Cerberus mauls the souls lying in freezing rain, and one of them speaks to him.",
+    "note": "",
+    "anchor": "At the return of consciousness, that closed Before the pity"
+   },
+   {
+    "i": 2,
+    "label": "Head-Down in the Rock",
+    "recap": "Dante meets a churchman fixed head-down in a rock hole, who mistakes the visitor for someone else he had expected.",
+    "note": "",
+    "anchor": "O Simon Magus, O forlorn disciples, Ye who the things"
+   },
+   {
+    "i": 3,
+    "label": "Twin Flames",
+    "recap": "Dante and Virgil see a pair of flames holding two ancient Greek heroes, and one of them tells of his last sea voyage.",
+    "note": "",
+    "anchor": "Rejoice, O Florence, since thou art so great, That over"
+   },
+   {
+    "i": 4,
+    "label": "The Bottom of Hell",
+    "recap": "At the lowest point of Hell, Dante and Virgil face the figure frozen in the ice and must find a way onward.",
+    "note": "",
+    "anchor": "“‘Vexilla Regis prodeunt Inferni’ Towards us; therefore look in front"
+   },
+   {
+    "i": 5,
+    "label": "A Wounded Shade Speaks",
+    "recap": "On a new shore, a wounded soul who died excommunicated asks Dante to carry word of his fate to his daughter and to Costanza.",
+    "note": "",
+    "anchor": "They stopped, and backward drew themselves somewhat; And all the"
+   },
+   {
+    "i": 6,
+    "label": "Light on the Climb",
+    "recap": "Dante is dazzled by an approaching angel as the setting sun blinds the climb, and Virgil explains why love is shared, not diminished.",
+    "note": "",
+    "anchor": "As much as ’twixt the close of the third hour"
+   },
+   {
+    "i": 7,
+    "label": "Forest by the River",
+    "recap": "Dante wakes in a forest of gold and green near a river, where a lady sings and smiles on the far bank.",
+    "note": "",
+    "anchor": "Eager already to search in and round The heavenly forest,"
+   },
+   {
+    "i": 8,
+    "label": "Why the Son Came",
+    "recap": "Beatrice's discourse ends Canto VII, arguing that God redeemed humankind through the Son's humbling incarnation, the most generous of all possible means.",
+    "note": "",
+    "anchor": "Fix now thine eye deep into the abyss Of the"
+   },
+   {
+    "i": 9,
+    "label": "A Question of Justice",
+    "recap": "Dante asks how a righteous man who never heard of Christ can be condemned, and the gathered souls answer with the mysteries of divine judgment.",
+    "note": "",
+    "anchor": "Appeared before me with its wings outspread The beautiful image"
+   },
+   {
+    "i": 10,
+    "label": "A Prayer for Sight",
+    "recap": "Bernard prays to the Virgin on Dante's behalf as the poet nears the end of his journey and strains for words.",
+    "note": "",
+    "anchor": "“Thou Virgin Mother, daughter of thy Son, Humble and high"
+   }
+  ]
+ }
+}

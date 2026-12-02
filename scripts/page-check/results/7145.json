@@ -1,0 +1,115 @@
+{
+ "id": "7145",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Notes for Chapters IV and V were shifted and did not match their chapters' openings.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Note describes the previous chapter, not Thoth as author",
+   "index": 3,
+   "part_field": "note",
+   "old": "Follows the Book's development, including later forms under the priests of Amen and the Greenfield Papyrus.",
+   "new": "Presents Thoth, the heart and mind of the Creator, as the author of the Book of the Dead.",
+   "anchor": "CHAPTER IV Thoth, the Author of the Book of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Chapter is about Thoth and Osiris, not Thoth as author",
+   "index": 4,
+   "part_field": "note",
+   "old": "Presents Thoth as author, and tells the myth of Osiris's murder, restoration, and vindication before the gods.",
+   "new": "Explains Thoth's role as advocate of the dead and tells the myth of Osiris's murder, restoration, and vindication.",
+   "anchor": "CHAPTER V Thoth and Osiris. The Egyptians were not satisfied"
+  }
+ ],
+ "page": {
+  "hook": "Budge explains how the name Book of the Dead arose for Egyptian funerary spells inscribed in tombs and on papyrus scrolls.",
+  "era": "Ancient Egypt, funerary texts",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Steady, learned exposition in plain prose that occasionally slows into lists of names and dense translated quotations.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "death",
+   "judgment",
+   "resurrection",
+   "gods",
+   "ritual"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I The Title. \"Book of the Dead\" is the"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Describes Egyptian burial beliefs, protection from evil powers, and how Thoth provided the spells for the dead.",
+    "anchor": "CHAPTER II The Preservation of the Mummified Body in the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Traces the history of the Per-t em hru: its alleged discovery, its versions, and its papyrus forms across dynasties.",
+    "anchor": "CHAPTER III The Book Per-t em hru, or [The Chapters"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Follows the Book's development, including later forms under the priests of Amen and the Greenfield Papyrus.",
+    "anchor": "CHAPTER IV Thoth, the Author of the Book of the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Presents Thoth as author, and tells the myth of Osiris's murder, restoration, and vindication before the gods.",
+    "anchor": "CHAPTER V Thoth and Osiris. The Egyptians were not satisfied"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Describes Osiris as Judge of the Dead, the Tuat, and the wide popularity of his cult.",
+    "anchor": "CHAPTER VI Osiris as Judge of the Dead and King"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers the weighing of the heart, the Negative Confession, and the Judgment scene with its procedures and verdicts.",
+    "anchor": "CHAPTER VII The Judgment of Osiris. The oldest religious texts"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Describes the Kingdom of Osiris as an idealized farm where the blessed live on the god's body.",
+    "anchor": "CHAPTER VIII The Kingdom of Osiris. According to the Book"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Surveys the numbered chapters of the Book, summarising the spells and hymns each provides for the deceased.",
+    "anchor": "CHAPTER IX A Short Description of the \"Doors\" or Chapters"
+   }
+  ]
+ }
+}

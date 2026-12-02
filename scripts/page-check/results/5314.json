@@ -1,0 +1,139 @@
+{
+ "id": "5314",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era filled; the frog's cast line no longer hints at his enchantment.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Folk tales collected 1812–1857"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "'enchanted' gives away that the frog is under a spell",
+   "index": 3,
+   "old": "The Frog, an enchanted creature who retrieves a princess's golden ball for a promise",
+   "new": "The Frog, a creature from the well who retrieves a princess's golden ball for a promise"
+  }
+ ],
+ "page": {
+  "hook": "The complete Brothers Grimm: two hundred tales of kings, witches, clever girls, and talking beasts.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "Two hundred short tales move briskly, with plain repetitive phrasing, little description and sudden turns, so the book reads quickly in small self-contained episodes.",
+  "pace": 4,
+  "cast": [
+   "Little Red-Cap, a girl sent with cake and wine to her grandmother",
+   "Hansel and Grethel, a poor woodcutter's children facing abandonment in the forest",
+   "Cinderella, a dead mother's daughter treated as a kitchen servant",
+   "The Frog, an enchanted creature who retrieves a princess's golden ball for a promise",
+   "Rapunzel, a girl locked in a tower by an enchantress",
+   "The Fox, a cunning helper who guides a king's youngest son"
+  ],
+  "themes": [
+   "cunning",
+   "transformation",
+   "poverty",
+   "justice",
+   "courage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Lost Golden Ball",
+    "recap": "A king's youngest daughter loses her favorite golden ball in a deep forest well and weeps until a voice from the water offers help.",
+    "note": "",
+    "anchor": "In old times when wishing still helped one, there lived"
+   },
+   {
+    "i": 1,
+    "label": "Children in the Forest",
+    "recap": "Poor parents plan to leave their two children in the woods, and the boy overhears and prepares a way to find home.",
+    "note": "",
+    "anchor": "Hard by a great forest dwelt a poor wood-cutter with"
+   },
+   {
+    "i": 2,
+    "label": "Seven Brothers Lost",
+    "recap": "A father's angry wish transforms his seven sons, and their sister sets out to find them and undo it.",
+    "note": "",
+    "anchor": "There was once a man who had seven sons, and"
+   },
+   {
+    "i": 3,
+    "label": "Red-Cap's Errand",
+    "recap": "Her mother sends Little Red-Cap through the wood to her sick grandmother with cake and wine, warning her to keep to the path.",
+    "note": "",
+    "anchor": "One day her mother said to her, “Come, Little Red-Cap,"
+   },
+   {
+    "i": 4,
+    "label": "A Christening Gathering",
+    "recap": "A newborn princess's christening is attended by guests offering gifts, but one uninvited guest arrives with a grudge.",
+    "note": "",
+    "anchor": "A long time ago there were a King and Queen"
+   },
+   {
+    "i": 5,
+    "label": "Second Son Sets Out",
+    "recap": "The second brother sets out to win the Golden Bird, is given a warning by a fox, and comes to a tempting inn.",
+    "note": "",
+    "anchor": "When some time had passed, and the eldest son for"
+   },
+   {
+    "i": 6,
+    "label": "A Soldier on the Road",
+    "recap": "A discharged soldier joins a stranger who heals the sick, and they travel together to a kingdom where a princess lies ill.",
+    "note": "",
+    "anchor": "Then they journeyed onwards, and came to a kingdom where"
+   },
+   {
+    "i": 7,
+    "label": "The Bride on the Road",
+    "recap": "A king's daughter travels toward her wedding with a waiting-maid, who grows resentful of her place and her horse.",
+    "note": "",
+    "anchor": "There was once upon a time an old Queen whose"
+   },
+   {
+    "i": 8,
+    "label": "A Soldier's Reckoning",
+    "recap": "A dismissed soldier, wronged by the King, gains a magic mannikin who can make the royal princess serve him at night.",
+    "note": "",
+    "anchor": "The soldier returned to the town from which he had"
+   },
+   {
+    "i": 9,
+    "label": "The Tailor in the Oak",
+    "recap": "A tailor lost in a great forest spends the night up a tree, then finds a hut and a hidden hall.",
+    "note": "",
+    "anchor": "Let no one ever say that a poor tailor cannot"
+   },
+   {
+    "i": 10,
+    "label": "Harry's Plan to Rest",
+    "recap": "Lazy Harry, tired of driving his goat to pasture, looks for a way to be rid of the chore.",
+    "note": "",
+    "anchor": "Harry was lazy, and although he had nothing else to"
+   },
+   {
+    "i": 11,
+    "label": "The Thief's Three Tests",
+    "recap": "A thief who has come home to his parents must face three challenges set by the count who was once his godfather.",
+    "note": "",
+    "anchor": "The old man took a young tree, put it in"
+   }
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "3335",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed an era that left out the 20th century, a note that put the Cuban campaign in the wrong chapter, and a garbled part title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "much of the book, including the presidency, is after 1900",
+   "old": "19th-century America",
+   "new": "Gilded Age to Progressive Era America"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins after the Cuban campaign, with the return home",
+   "index": 8,
+   "part_field": "note",
+   "old": "The Cuban campaign and return home, then his nomination and term as Governor, including clashes with Senator Platt and the machine.",
+   "new": "Return from Cuba, then his nomination and term as Governor, including clashes with Senator Platt and the machine.",
+   "anchor": "CHAPTER VIII THE NEW YORK GOVERNORSHIP In September, 1898, the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 11,
+   "part_field": "label",
+   "old": "Conclusion — The Obnoxious School Legislation Was Abandoned, And I",
+   "new": "Japan and the California Schools",
+   "anchor": "conclusion. The obnoxious school legislation was abandoned, and I secured"
+  }
+ ],
+ "page": {
+  "hook": "Theodore Roosevelt tells his own story, from a sickly boy to a fearless public life.",
+  "era": "19th-century America",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "Brisk, vivid anecdotes of hunts, ranches, and battle alternate with long, argumentative passages on politics, policy, and virtue, so the whole reads at an unhurried, plain, often sermonizing pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "duty",
+   "courage",
+   "reform",
+   "power",
+   "nature"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Argues a nation needs daring people who love righteousness above peace, with public virtue rooted in duty and family life.",
+    "anchor": "FOREWORD Naturally, there are chapters of my autobiography which cannot"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Roosevelt's Dutch and Southern ancestry, sickly boyhood, natural history studies, and schooling through Harvard.",
+    "anchor": "CHAPTER I BOYHOOD AND YOUTH My grandfather on my father's"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Building bodily and moral vigor through boxing, riding, and hunting, with bear and big-game stories.",
+    "anchor": "CHAPTER II THE VIGOR OF LIFE Looking back, a man"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Entering New York Republican politics, his Assembly years, and fights against corruption and unsafe tenements.",
+    "anchor": "CHAPTER III PRACTICAL POLITICS When I left Harvard, I took"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Ranch life in the Little Missouri Bad Lands: round-ups, night guard, and frontier encounters.",
+    "anchor": "CHAPTER IV IN COWBOY LAND Though I had previously made"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Civil Service Commission years: fighting the spoils system, defending merit exams, and arguing reform must reach social justice.",
+    "anchor": "CHAPTER V APPLIED IDEALISM In the spring of 1899 I"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Two years as New York Police Commissioner: merit promotions, honoring bravery, Sunday closing, and fighting blackmail.",
+    "anchor": "CHAPTER VI THE NEW YORK POLICE In the spring of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Preparing for the Spanish War: the Navy Department, an unready army, and raising the Rough Riders.",
+    "anchor": "CHAPTER VII THE WAR OF AMERICA THE UNREADY I suppose"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Cuban campaign and return home, then his nomination and term as Governor, including clashes with Senator Platt and the machine.",
+    "anchor": "CHAPTER VIII THE NEW YORK GOVERNORSHIP In September, 1898, the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Reflections on books, bird-watching, the outdoors, and family life at Sagamore Hill.",
+    "anchor": "CHAPTER IX OUTDOORS AND INDOORS There are men who love"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Taking office after McKinley's death, continuing his policies, dealing with Congress, and starting commissions and anti-corruption work.",
+    "anchor": "CHAPTER X THE PRESIDENCY; MAKING AN OLD PARTY PROGRESSIVE On"
+   },
+   {
+    "i": 11,
+    "label": "Conclusion — The Obnoxious School Legislation Was Abandoned, And I",
+    "recap": "",
+    "note": "The California school dispute with Japan is settled by diplomacy; Roosevelt defends his views on immigration and race.",
+    "anchor": "conclusion. The obnoxious school legislation was abandoned, and I secured"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Irrigation, forest protection, and the conservation movement, including the Forest Service and natural-resource inventories.",
+    "anchor": "CHAPTER XI THE NATURAL RESOURCES OF THE NATION When Governor"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "His trust-busting campaign, the Northern Securities case, the 1907 Panic, and railway and meat regulation.",
+    "anchor": "CHAPTER XII THE BIG STICK AND THE SQUARE DEAL One"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Labor reforms for federal and railway workers, and the start of the 1902 anthracite coal strike.",
+    "anchor": "CHAPTER XIII SOCIAL AND INDUSTRIAL JUSTICE By the time I"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Foreign policy in Cuba, Santo Domingo, and Venezuela, and the Panama Canal, Colombia's dictatorship, and Panama's revolt.",
+    "anchor": "CHAPTER XIV THE MONROE DOCTRINE AND THE PANAMA CANAL No"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Peace tied to righteousness: the Portsmouth treaty, the Nobel gift, and the battle fleet's world cruise.",
+    "anchor": "CHAPTER XV THE PEACE OF RIGHTEOUSNESS There can be no"
+   }
+  ]
+ }
+}

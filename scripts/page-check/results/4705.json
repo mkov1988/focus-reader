@@ -1,0 +1,143 @@
+{
+ "id": "4705",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, part 5's title was cut off, and part 2's recap opened with abstract ideas, which come before that part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Scottish Enlightenment, 1739–40"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "abstract ideas come before this part, not in it",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Hume attacks abstract general ideas and the infinite divisibility of space and time, arguing the mind reaches indivisible minima.",
+   "new": "Hume attacks the infinite divisibility of space and time, arguing the mind reaches indivisible minima, and traces these ideas to impressions.",
+   "anchor": "Whatever has the air of a paradox, and is contrary"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 5,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "Of Scepticism with Regard to the Senses"
+  }
+ ],
+ "page": {
+  "hook": "Hume's bold attempt to build a whole science of human nature from ideas, passions, and the roots of belief.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract argument in long paragraphs, relieved only by occasional examples and Hume's candid first-person confessions of doubt, so it reads slowly but in plain prose.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "reason",
+   "passion",
+   "belief",
+   "morality",
+   "causation"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction: Against Philosophical Disputes",
+    "recap": "Hume argues that philosophy's systems rest on weak foundations and proposes a science of human nature grounded in experience.",
+    "note": "",
+    "anchor": "Nothing is more usual and more natural for those, who"
+   },
+   {
+    "i": 1,
+    "label": "Of Impressions and Ideas",
+    "recap": "Hume divides perceptions into lively impressions and fainter ideas, and claims every simple idea copies a simple impression.",
+    "note": "",
+    "anchor": "All the perceptions of the human mind resolve themselves into"
+   },
+   {
+    "i": 2,
+    "label": "Of Space and Time",
+    "recap": "Hume attacks abstract general ideas and the infinite divisibility of space and time, arguing the mind reaches indivisible minima.",
+    "note": "",
+    "anchor": "Whatever has the air of a paradox, and is contrary"
+   },
+   {
+    "i": 3,
+    "label": "Of Knowledge and Probability",
+    "recap": "Hume asks whether the principle that every beginning has a cause is certain, and argues causal inference rests on custom, not reason.",
+    "note": "",
+    "anchor": "To begin with the first question concerning the necessity of"
+   },
+   {
+    "i": 4,
+    "label": "Of Necessary Connexion",
+    "recap": "Hume searches for the impression behind our idea of necessary connexion and finds it in a felt determination of the mind.",
+    "note": "",
+    "anchor": "Having thus explained the manner, in which we reason beyond"
+   },
+   {
+    "i": 5,
+    "label": "Of Scepticism with Regard to the",
+    "recap": "Hume examines doubt about reason and the senses, arguing belief in bodies is imposed by nature and imagination.",
+    "note": "",
+    "anchor": "Thus the sceptic still continues to reason and believe, even"
+   },
+   {
+    "i": 6,
+    "label": "Of Personal Identity",
+    "recap": "Hume denies any simple persisting self, describing the mind as a bundle of successive perceptions, and confesses his sceptical despair.",
+    "note": "",
+    "anchor": "But setting aside some metaphysicians of this kind, I may"
+   },
+   {
+    "i": 7,
+    "label": "Book II: Of the Passions",
+    "recap": "Hume divides the passions into original and secondary, then explains pride, humility, love and hatred through associated ideas and impressions.",
+    "note": "",
+    "anchor": "As all the perceptions of the mind may be divided"
+   },
+   {
+    "i": 8,
+    "label": "Of the Will and Motives",
+    "recap": "Hume argues the will is governed by causes like matter, and that reason alone can never move it.",
+    "note": "",
+    "anchor": "Nothing is more usual in philosophy, and even in common"
+   },
+   {
+    "i": 9,
+    "label": "Book III: Justice as Artifice",
+    "recap": "Hume argues virtue is felt as pleasure, and that justice, property, promises and government arise from convention and interest.",
+    "note": "",
+    "anchor": "We now proceed to examine two questions, viz, CONCERNING THE"
+   },
+   {
+    "i": 10,
+    "label": "Of Benevolence and Natural Abilities",
+    "recap": "Hume treats benevolence, talents and bodily advantages as virtues that win approval through utility and sympathy.",
+    "note": "",
+    "anchor": "Having thus explained the origin of that praise and approbation,"
+   },
+   {
+    "i": 11,
+    "label": "Appendix of Corrections",
+    "recap": "Hume revisits his accounts of belief and personal identity, admitting difficulties he cannot resolve.",
+    "note": "",
+    "anchor": "We can never be induced to believe any matter of"
+   }
+  ]
+ }
+}

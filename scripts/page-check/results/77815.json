@@ -1,0 +1,694 @@
+{
+ "id": "77815",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Section titles had cut-off brackets and footnote marks; one chapter note described the sun instead of the moon.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chap VII — [Sect. Ii.[27",
+   "new": "Chap VII — Sect. II",
+   "anchor": "CHAP. VII. [SECT. II.[27]] 1. [28]It happened after the sons"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chap XII — [Sect. Iii.[39",
+   "new": "Chap XII — Sect. III",
+   "anchor": "CHAP. XII. [SECT. III.[39]] 1. Before all these things Enoch"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chap XVII — [Sect. Iv.[58",
+   "new": "Chap XVII — Sect. IV",
+   "anchor": "CHAP. XVII. [SECT. IV.[58]] 1. They raised me up into"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chap XXII — [Sect. V.[66",
+   "new": "Chap XXII — Sect. V",
+   "anchor": "CHAP. XXII. [SECT. V.[66]] 1. From thence I proceeded to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chap XLV — [Sect. Vii.[93",
+   "new": "Chap XLV — Sect. VII",
+   "anchor": "CHAP. XLV. [SECT. VII.[93]] 1. Parable the second, respecting these"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 32,
+   "part_field": "label",
+   "old": "Chap LVI — [Sect. Ix.[117",
+   "new": "Chap LVI — Sect. IX",
+   "anchor": "CHAP. LVI. [SECT. IX.[117]] 1. I now began to utter"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 38,
+   "part_field": "label",
+   "old": "Chap LXIV — [Sect. Xi.[135",
+   "new": "Chap LXIV — Sect. XI",
+   "anchor": "CHAP. LXIV. [SECT. XI.[135]] 1. In those days Noah saw"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 43,
+   "part_field": "label",
+   "old": "Chap LXXI — [Sect. Xiii.[168",
+   "new": "Chap LXXI — Sect. XIII",
+   "anchor": "CHAP. LXXI. [SECT. XIII.[168]] 1. The book of the revolutions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 44,
+   "part_field": "label",
+   "old": "Chap LXXII — [Sect. Xiv.[176",
+   "new": "Chap LXXII — Sect. XIV",
+   "anchor": "CHAP. LXXII. [SECT. XIV.[176]] 1. After this law I beheld"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is about the moon, not the sun",
+   "index": 44,
+   "part_field": "note",
+   "old": "Enoch records the sun's passage through the gates and the changing length of day and night.",
+   "new": "Enoch records the law of the moon, its chariot, and how its light changes each month.",
+   "anchor": "CHAP. LXXII. [SECT. XIV.[176]] 1. After this law I beheld"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 47,
+   "part_field": "label",
+   "old": "Chap LXXV — [Sect. Xv.[180",
+   "new": "Chap LXXV — Sect. XV",
+   "anchor": "CHAP. LXXV. [SECT. XV.[180]] 1. And at the extremities of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 54,
+   "part_field": "label",
+   "old": "Chap LXXXII — [Sect. Xvi.[191",
+   "new": "Chap LXXXII — Sect. XVI",
+   "anchor": "CHAP. LXXXII. [SECT. XVI.[191]] 1. And now I have shown"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 56,
+   "part_field": "label",
+   "old": "Chap LXXXIV — [Sect. Xvii.[200",
+   "new": "Chap LXXXIV — Sect. XVII",
+   "anchor": "CHAP. LXXXIV. [SECT. XVII.[200]] 1. After this I saw another"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 60,
+   "part_field": "label",
+   "old": "Chap XC — [Sect. Xviii.[237",
+   "new": "Chap XC — Sect. XVIII",
+   "anchor": "CHAP. XC. [SECT. XVIII.[237]] 1. And now, my son Mathusala,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut-off bracket and footnote mark",
+   "index": 61,
+   "part_field": "label",
+   "old": "Chap XCI — [Sect. Xix.[243",
+   "new": "Chap XCI — Sect. XIX",
+   "anchor": "CHAP. XCI. [SECT. XIX.[243]] 1. That which was written by"
+  }
+ ],
+ "page": {
+  "hook": "An ancient apocryphal vision of angels, judgment, and heaven, lost for a thousand years.",
+  "era": "biblical antiquity",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "The scholarly introduction is talky, while the translated text alternates between dense visionary description and brisk prophetic exhortation, so it reads at an unhurried pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "judgment",
+   "angels",
+   "prophecy",
+   "righteousness",
+   "cosmos"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor's essay on Enoch's citation in Jude, early Christian use, and the book's probable pre-Christian Jewish origins.",
+    "anchor": "INTRODUCTION. In the Authorized Version of the Epistle of Jude,"
+   },
+   {
+    "i": 1,
+    "label": "Chap I",
+    "recap": "",
+    "note": "Enoch announces blessing for the elect and judgment on the wicked in the time of trouble.",
+    "anchor": "CHAP. I. 1. The word of the blessing of Enoch,"
+   },
+   {
+    "i": 2,
+    "label": "Chap VI",
+    "recap": "",
+    "note": "Nature's fixed order is contrasted with human disobedience; blessings are promised to the elect.",
+    "anchor": "CHAP. VI. 1. They consider how the trees, when they"
+   },
+   {
+    "i": 3,
+    "label": "Chap VII — [Sect. Ii.[27",
+    "recap": "",
+    "note": "The Watchers swear oaths, take human wives, and father giants who devour the people.",
+    "anchor": "CHAP. VII. [SECT. II.[27]] 1. [28]It happened after the sons"
+   },
+   {
+    "i": 4,
+    "label": "Chap IX",
+    "recap": "",
+    "note": "Archangels report the earth's bloodshed and corruption to God and ask what should be done.",
+    "anchor": "CHAP. IX. 1. Then Michael and Gabriel, Raphael, Suryal, and"
+   },
+   {
+    "i": 5,
+    "label": "Chap X",
+    "recap": "",
+    "note": "God orders the binding of the Watchers and their leaders, and the restoration of the earth.",
+    "anchor": "CHAP. X. 1. Then the Most High, the Great and"
+   },
+   {
+    "i": 6,
+    "label": "Chap XII — [Sect. Iii.[39",
+    "recap": "",
+    "note": "Enoch is summoned to carry God's word to the Watchers who abandoned heaven.",
+    "anchor": "CHAP. XII. [SECT. III.[39]] 1. Before all these things Enoch"
+   },
+   {
+    "i": 7,
+    "label": "Chap XIII",
+    "recap": "",
+    "note": "Enoch rebukes Azazyel and the Watchers, writes their petition, and falls into a dream of punishment.",
+    "anchor": "CHAP. XIII. 1. Then Enoch, passing on, said to Azazyel:"
+   },
+   {
+    "i": 8,
+    "label": "Chap XIV",
+    "recap": "",
+    "note": "Enoch sees God's glorious throne and is told the Watchers will not ascend again.",
+    "anchor": "CHAP. XIV. 1. This is the book of the words"
+   },
+   {
+    "i": 9,
+    "label": "Chap XV",
+    "recap": "",
+    "note": "God rebukes the Watchers and declares the giants' fate as evil spirits on earth.",
+    "anchor": "CHAP. XV. 1. Then addressing me, He spoke and said,[50]"
+   },
+   {
+    "i": 10,
+    "label": "Chap XVII — [Sect. Iv.[58",
+    "recap": "",
+    "note": "Enoch is taken to the edges of creation and sees fires, rivers, mountains, and great darkness.",
+    "anchor": "CHAP. XVII. [SECT. IV.[58]] 1. They raised me up into"
+   },
+   {
+    "i": 11,
+    "label": "Chap XVIII",
+    "recap": "",
+    "note": "Enoch surveys the winds, the stone supporting the earth, and the prison of the fallen stars.",
+    "anchor": "CHAP. XVIII. 1. I then surveyed the receptacles of all"
+   },
+   {
+    "i": 12,
+    "label": "Chap XXI",
+    "recap": "",
+    "note": "Enoch sees the prison of the fallen angels, with its columns of fire, and learns its purpose.",
+    "anchor": "CHAP. XXI. 1. Then I made a circuit to a"
+   },
+   {
+    "i": 13,
+    "label": "Chap XXII — [Sect. V.[66",
+    "recap": "",
+    "note": "Enoch sees separate resting places for the souls of the dead and how they are divided.",
+    "anchor": "CHAP. XXII. [SECT. V.[66]] 1. From thence I proceeded to"
+   },
+   {
+    "i": 14,
+    "label": "Chap XXIV",
+    "recap": "",
+    "note": "Enoch sees a holy mountain and a fragrant tree that will be given to the righteous.",
+    "anchor": "CHAP. XXIV. 1. I went from thence to another place,"
+   },
+   {
+    "i": 15,
+    "label": "Chap XXV",
+    "recap": "",
+    "note": "Enoch views the fertile centre of the earth, with a holy mountain and valleys of rock.",
+    "anchor": "CHAP. XXV. 1. From thence I proceeded to the middle"
+   },
+   {
+    "i": 16,
+    "label": "Chap XXXI",
+    "recap": "",
+    "note": "Enoch passes the garden of righteousness and sees the tree of knowledge and its fruit.",
+    "anchor": "CHAP. XXXI. 1. After these things, surveying the entrances of"
+   },
+   {
+    "i": 17,
+    "label": "Chap XXXV",
+    "recap": "",
+    "note": "Enoch observes the gates of heaven through which winds and stars pass in their courses.",
+    "anchor": "CHAP. XXXV. 1. Then I proceeded to the extremities of"
+   },
+   {
+    "i": 18,
+    "label": "Chap XXXVIII",
+    "recap": "",
+    "note": "The first parable begins, describing the judgment of sinners and the gathering of the righteous.",
+    "anchor": "CHAP. XXXVIII. 1. Parable the first. When the congregation of"
+   },
+   {
+    "i": 19,
+    "label": "Chap XXXIX",
+    "recap": "",
+    "note": "Enoch sees the dwelling of the saints and angels and hears their praise of the Lord of spirits.",
+    "anchor": "CHAP. XXXIX. 1. In those days shall the elect and"
+   },
+   {
+    "i": 20,
+    "label": "Chap XL",
+    "recap": "",
+    "note": "Enoch hears four angelic voices and learns the names of the four angels before God.",
+    "anchor": "CHAP. XL. 1. After this I beheld thousands of thousands,"
+   },
+   {
+    "i": 21,
+    "label": "Chap XLI",
+    "recap": "",
+    "note": "Enoch is shown storehouses of lightning, thunder, winds, snow, and the moon's receptacles.",
+    "anchor": "CHAP. XLI. 1. After this I beheld the secrets of"
+   },
+   {
+    "i": 22,
+    "label": "Chap XLV — [Sect. Vii.[93",
+    "recap": "",
+    "note": "The second parable begins: the Elect One will sit on a glorious throne and renew heaven and earth.",
+    "anchor": "CHAP. XLV. [SECT. VII.[93]] 1. Parable the second, respecting these"
+   },
+   {
+    "i": 23,
+    "label": "Chap XLVI",
+    "recap": "",
+    "note": "Enoch sees the Ancient of Days and the Son of Man, who is revealed as a judge of kings.",
+    "anchor": "CHAP. XLVI. 1. There I beheld the Ancient of days,[97]"
+   },
+   {
+    "i": 24,
+    "label": "Chap XLVII",
+    "recap": "",
+    "note": "The prayers and blood of the righteous rise to God, who sits enthroned with the book of life open.",
+    "anchor": "CHAP. XLVII. 1. In that day the prayer of the"
+   },
+   {
+    "i": 25,
+    "label": "Chap XLVIII",
+    "recap": "",
+    "note": "A fountain of righteousness and wisdom is revealed, along with the pre-existence of the Son of Man.",
+    "anchor": "CHAP. XLVIII. 1. In that place I beheld a fountain"
+   },
+   {
+    "i": 26,
+    "label": "Chap XLIX",
+    "recap": "",
+    "note": "The chosen undergo a change, and the Lord shows compassion to those who repent.",
+    "anchor": "CHAP. XLIX. 1. In those days the saints and the"
+   },
+   {
+    "i": 27,
+    "label": "Chap L",
+    "recap": "",
+    "note": "The earth gives up its dead, the Elect One is exalted, and the righteous inherit the earth.",
+    "anchor": "CHAP. L. 1. In those days shall the earth deliver"
+   },
+   {
+    "i": 28,
+    "label": "Chap LI",
+    "recap": "",
+    "note": "Enoch sees mountains of metal that will melt before the Messiah's dominion.",
+    "anchor": "CHAP. LI. 1. After that period, in the place where"
+   },
+   {
+    "i": 29,
+    "label": "Chap LII",
+    "recap": "",
+    "note": "Enoch sees a valley of gifts and angels preparing instruments of punishment for kings.",
+    "anchor": "CHAP. LII. 1. There my eyes beheld a deep valley;"
+   },
+   {
+    "i": 30,
+    "label": "Chap LIII",
+    "recap": "",
+    "note": "Fetters are prepared for the host of Azazel, and the angels of punishment are named.",
+    "anchor": "CHAP. LIII. 1. Then I looked and turned myself to"
+   },
+   {
+    "i": 31,
+    "label": "Chap LIV",
+    "recap": "",
+    "note": "The Ancient of Days repents of the destruction and promises a sign; the kings are warned.",
+    "anchor": "CHAP. LIV. 1. Afterwards the Ancient of days repented, and"
+   },
+   {
+    "i": 32,
+    "label": "Chap LVI — [Sect. Ix.[117",
+    "recap": "",
+    "note": "The third parable begins: eternal blessing for saints and elect, and an end to darkness.",
+    "anchor": "CHAP. LVI. [SECT. IX.[117]] 1. I now began to utter"
+   },
+   {
+    "i": 33,
+    "label": "Chap LVII",
+    "recap": "",
+    "note": "Enoch views the secrets of lightning and thunder and their purposes for blessing and curse.",
+    "anchor": "CHAP. LVII. 1. In those days my eyes beheld the"
+   },
+   {
+    "i": 34,
+    "label": "Chap LIX",
+    "recap": "",
+    "note": "An angel reveals the secrets of winds, rain, frost, hail, and the spirits that control them.",
+    "anchor": "CHAP. LIX. 1. Then another angel, who proceeded with me,"
+   },
+   {
+    "i": 35,
+    "label": "Chap LX",
+    "recap": "",
+    "note": "Angels take measuring cords northward, and the Elect One is seated on the throne of glory.",
+    "anchor": "CHAP. LX. 1. In those days I beheld long ropes"
+   },
+   {
+    "i": 36,
+    "label": "Chap LXI",
+    "recap": "",
+    "note": "The Son of Man sits in judgment, and kings and the mighty are cast down into shame and darkness.",
+    "anchor": "CHAP. LXI. 1. Thus the Lord commanded the kings, the"
+   },
+   {
+    "i": 37,
+    "label": "Chap LXII",
+    "recap": "",
+    "note": "Kings and rulers confess their sins and lament their fate before the Lord of spirits.",
+    "anchor": "CHAP. LXII. 1. In those days the kings who possess"
+   },
+   {
+    "i": 38,
+    "label": "Chap LXIV — [Sect. Xi.[135",
+    "recap": "",
+    "note": "Noah cries out as the earth shakes, and Enoch explains that the fallen angels are being judged.",
+    "anchor": "CHAP. LXIV. [SECT. XI.[135]] 1. In those days Noah saw"
+   },
+   {
+    "i": 39,
+    "label": "Chap LXVI",
+    "recap": "",
+    "note": "Noah sees the valley where the fallen angels are confined and where sulphur and fire rise.",
+    "anchor": "CHAP. LXVI. 1. In those days the word of God"
+   },
+   {
+    "i": 40,
+    "label": "Chap LXVII",
+    "recap": "",
+    "note": "Michael speaks with Raphael about the severity of the secret judgment on the angels.",
+    "anchor": "CHAP. LXVII. 1. After this he gave me the characteristical"
+   },
+   {
+    "i": 41,
+    "label": "Chap LXVIII",
+    "recap": "",
+    "note": "The fallen angels are named with their crimes, along with the oath that sustains creation.",
+    "anchor": "CHAP. LXVIII. 1. After this judgment they shall be astonished"
+   },
+   {
+    "i": 42,
+    "label": "Chap LXX",
+    "recap": "",
+    "note": "Enoch's spirit ascends to heaven, where he sees holy angels and receives a promise of peace.",
+    "anchor": "CHAP. LXX. 1. Afterwards my spirit was concealed, ascending into"
+   },
+   {
+    "i": 43,
+    "label": "Chap LXXI — [Sect. Xiii.[168",
+    "recap": "",
+    "note": "The book of the luminaries begins: Uriel explains the gates through which the sun rises and sets.",
+    "anchor": "CHAP. LXXI. [SECT. XIII.[168]] 1. The book of the revolutions"
+   },
+   {
+    "i": 44,
+    "label": "Chap LXXII — [Sect. Xiv.[176",
+    "recap": "",
+    "note": "Enoch records the sun's passage through the gates and the changing length of day and night.",
+    "anchor": "CHAP. LXXII. [SECT. XIV.[176]] 1. After this law I beheld"
+   },
+   {
+    "i": 45,
+    "label": "Chap LXXIII",
+    "recap": "",
+    "note": "The moon's monthly course, its light, and its gates are described in detail.",
+    "anchor": "CHAP. LXXIII. 1. Then I saw another progress and regulation"
+   },
+   {
+    "i": 46,
+    "label": "Chap LXXIV",
+    "recap": "",
+    "note": "Uriel explains the courses of sun and stars, the calendar of days, and the harmony of the heavens.",
+    "anchor": "CHAP. LXXIV. 1. _These are_ the leaders of the chiefs"
+   },
+   {
+    "i": 47,
+    "label": "Chap LXXV — [Sect. Xv.[180",
+    "recap": "",
+    "note": "The twelve gates of the winds are described, with the blessings and punishments each brings.",
+    "anchor": "CHAP. LXXV. [SECT. XV.[180]] 1. And at the extremities of"
+   },
+   {
+    "i": 48,
+    "label": "Chap LXXVI",
+    "recap": "",
+    "note": "Enoch names the four winds and the mountains, rivers, and islands of the earth.",
+    "anchor": "CHAP. LXXVI. 1. The first wind is called the eastern,"
+   },
+   {
+    "i": 49,
+    "label": "Chap LXXVII",
+    "recap": "",
+    "note": "The names of the sun and moon are given, with the moon's light cycle and monthly changes.",
+    "anchor": "CHAP. LXXVII. 1. The names of the sun are these:"
+   },
+   {
+    "i": 50,
+    "label": "Chap LXXVIII",
+    "recap": "",
+    "note": "Enoch closes his account of the luminaries and the ordinances of the stars for his son Mathusala.",
+    "anchor": "CHAP. LXXVIII. 1. And now, my son Mathusala, I have"
+   },
+   {
+    "i": 51,
+    "label": "Chap LXXIX",
+    "recap": "",
+    "note": "Uriel foretells disorder in the heavens, failing seasons, and the destruction of the wicked.",
+    "anchor": "CHAP. LXXIX. 1. In those days Uriel answered and said"
+   },
+   {
+    "i": 52,
+    "label": "Chap LXXX",
+    "recap": "",
+    "note": "Enoch reads the heavenly book of human deeds and is told of coming destruction for sinners.",
+    "anchor": "CHAP. LXXX. 1. He said, O Enoch, look on the"
+   },
+   {
+    "i": 53,
+    "label": "Chap LXXXI",
+    "recap": "",
+    "note": "Enoch urges Mathusala to preserve the books and the wisdom of the stars for future generations.",
+    "anchor": "CHAP. LXXXI. 1. Now, my son Mathusala, all these things"
+   },
+   {
+    "i": 54,
+    "label": "Chap LXXXII — [Sect. Xvi.[191",
+    "recap": "",
+    "note": "Enoch recounts earlier visions of a shaken heaven and an earth swallowed by a great abyss.",
+    "anchor": "CHAP. LXXXII. [SECT. XVI.[191]] 1. And now I have shown"
+   },
+   {
+    "i": 55,
+    "label": "Chap LXXXIII",
+    "recap": "",
+    "note": "Enoch prays for a remnant to be spared and a righteous race to be established.",
+    "anchor": "CHAP. LXXXIII. 1. I lifted up my bands in righteousness,"
+   },
+   {
+    "i": 56,
+    "label": "Chap LXXXIV — [Sect. Xvii.[200",
+    "recap": "",
+    "note": "Enoch relates a dream of white and black heifers and a white bull, symbolizing his family.",
+    "anchor": "CHAP. LXXXIV. [SECT. XVII.[200]] 1. After this I saw another"
+   },
+   {
+    "i": 57,
+    "label": "Chap LXXXV",
+    "recap": "",
+    "note": "Stars fall among the cattle and produce monstrous offspring, causing terror and bloodshed.",
+    "anchor": "CHAP. LXXXV. 1. Again I looked attentively,[203] while sleeping, and"
+   },
+   {
+    "i": 58,
+    "label": "Chap LXXXVIII",
+    "recap": "",
+    "note": "Enoch sees the flood, the ship that floats above it, and the destruction of the animals.",
+    "anchor": "CHAP. LXXXVIII. 1. Then one of those four went to"
+   },
+   {
+    "i": 59,
+    "label": "Chap LXXXIX",
+    "recap": "",
+    "note": "Enoch sees sheep, shepherds, and predators, and judgment on the shepherds who killed the flock.",
+    "anchor": "CHAP. LXXXIX. 1. And I observed during the time, that"
+   },
+   {
+    "i": 60,
+    "label": "Chap XC — [Sect. Xviii.[237",
+    "recap": "",
+    "note": "Enoch calls his sons together and foretells oppression, divine punishment, and the path of righteousness.",
+    "anchor": "CHAP. XC. [SECT. XVIII.[237]] 1. And now, my son Mathusala,"
+   },
+   {
+    "i": 61,
+    "label": "Chap XCI — [Sect. Xix.[243",
+    "recap": "",
+    "note": "Enoch urges the righteous to rise from slumber and walk in the path of everlasting light.",
+    "anchor": "CHAP. XCI. [SECT. XIX.[243]] 1. That which was written by"
+   },
+   {
+    "i": 62,
+    "label": "Chap XCII",
+    "recap": "",
+    "note": "Enoch outlines the weeks of history, from his own time through the judgment to a new heaven.",
+    "anchor": "CHAP. XCII. 1. After this, Enoch began to speak from"
+   },
+   {
+    "i": 63,
+    "label": "Chap XCIII",
+    "recap": "",
+    "note": "Exhortations to righteousness, with woes on those who build with crime and trust in riches.",
+    "anchor": "CHAP. XCIII. 1. And now let me exhort you, my"
+   },
+   {
+    "i": 64,
+    "label": "Chap XCIV",
+    "recap": "",
+    "note": "Woes against sinners, false witnesses, and oppressors who reject the righteous.",
+    "anchor": "CHAP. XCIV. 1. O that my eyes were clouds of"
+   },
+   {
+    "i": 65,
+    "label": "Chap XCV",
+    "recap": "",
+    "note": "Hope for the righteous, with sudden destruction promised to the powerful and to sinners.",
+    "anchor": "CHAP. XCV. 1. Wait in hope, ye righteous; for suddenly"
+   },
+   {
+    "i": 66,
+    "label": "Chap XCVI",
+    "recap": "",
+    "note": "Sinners are warned that their deeds are recorded in heaven and that their wealth will fail.",
+    "anchor": "CHAP. XCVI. 1. The righteous are confident that sinners will"
+   },
+   {
+    "i": 67,
+    "label": "Chap XCVII",
+    "recap": "",
+    "note": "Woes against idolatry, oppression, and those who build their houses on the labour of others.",
+    "anchor": "CHAP. XCVII. 1. Woe to them who act impiously, who"
+   },
+   {
+    "i": 68,
+    "label": "Chap XCIX",
+    "recap": "",
+    "note": "Judgment is near, and the sinners' wealth and slaughter of the righteous cannot save them.",
+    "anchor": "CHAP. XCIX. 1. In those days the angels shall descend"
+   },
+   {
+    "i": 69,
+    "label": "Chap C",
+    "recap": "",
+    "note": "Enoch warns that God's power over sea and sky should make sinners fear.",
+    "anchor": "CHAP. C. 1. Attentively consider heaven, all ye progeny of"
+   },
+   {
+    "i": 70,
+    "label": "Chap CIII",
+    "recap": "",
+    "note": "Enoch swears that the righteous will be rewarded and sinners will face the day of judgment.",
+    "anchor": "CHAP. CIII. 1. But now I swear to you, ye"
+   },
+   {
+    "i": 71,
+    "label": "Chap CIV",
+    "recap": "",
+    "note": "Sinners who turn to falsehood are warned, and books of wisdom are promised to the righteous.",
+    "anchor": "CHAP. CIV. 1. I swear to you, ye righteous, that"
+   },
+   {
+    "i": 72,
+    "label": "Chap CV",
+    "recap": "",
+    "note": "Lamech's miraculous son is born, and Enoch explains that Noah will survive a coming flood.",
+    "anchor": "CHAP. CV. 1. After a time,[300] my son Mathusala took"
+   }
+  ]
+ }
+}

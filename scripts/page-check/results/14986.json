@@ -1,0 +1,153 @@
+{
+ "id": "14986",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and parts 3 and 8 did not match where their text begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1830s Britain"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part starts after identity is settled, on measuring quantity",
+   "index": 3,
+   "part_field": "label",
+   "old": "Identity of Electricities",
+   "new": "Measuring Quantities of Electricity",
+   "anchor": "361. Believing the point of identity to be satisfactorily established,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with seeking a common measure, not proving identity",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Faraday compares machine and voltaic electricity by galvanometer and chemical effect, concluding that electricity from different sources is one agent.",
+   "new": "With identity settled, Faraday seeks a common measure between machine and voltaic electricity, comparing their quantities by galvanometer and chemical decomposition.",
+   "anchor": "361. Believing the point of identity to be satisfactorily established,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "spark at broken circuit comes before this part begins",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Faraday describes the spark at a broken circuit, then Dr. Hare's trough and the economy of batteries measured in zinc consumed.",
+   "new": "Faraday examines the voltaic trough practically, adopting Dr. Hare's arrangement and judging battery economy by the zinc consumed.",
+   "anchor": "1119. I Have lately had occasion to examine the voltaic"
+  }
+ ],
+ "page": {
+  "hook": "The great experiments in which Faraday coaxed electricity from magnetism and reshaped physics.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "thrilling"
+  ],
+  "pacing": "Dense, methodical and technical, the book moves through numbered experiments and careful qualifications at an unhurried pace, with argument rather than incident carrying the reader.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "electricity",
+   "magnetism",
+   "induction",
+   "experiment",
+   "chemistry"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface to the Collection",
+    "recap": "Faraday explains why he is gathering his scattered electrical papers into one volume, and notes the dating and corrections he has added.",
+    "note": "",
+    "anchor": "I have been induced by various circumstances to collect in"
+   },
+   {
+    "i": 1,
+    "label": "Induction of Electric Currents",
+    "recap": "The first series reports that electric currents and magnets can induce currents in nearby wires, and explains Arago's rotation effect.",
+    "note": "",
+    "anchor": "1. The power which electricity of tension possesses of causing"
+   },
+   {
+    "i": 2,
+    "label": "Earth's Magnetic Induction",
+    "recap": "The second series asks whether the earth's own magnetism can induce currents in moving wires, metals and water.",
+    "note": "",
+    "anchor": "140. When the general facts described in the former paper"
+   },
+   {
+    "i": 3,
+    "label": "Identity of Electricities",
+    "recap": "Faraday compares machine and voltaic electricity by galvanometer and chemical effect, concluding that electricity from different sources is one agent.",
+    "note": "",
+    "anchor": "361. Believing the point of identity to be satisfactorily established,"
+   },
+   {
+    "i": 4,
+    "label": "Ice as Non-Conductor",
+    "recap": "Faraday finds that ice and other solids insulate but conduct when fused, and classifies conducting bodies.",
+    "note": "",
+    "anchor": "380. It was during the progress of investigations relating to"
+   },
+   {
+    "i": 5,
+    "label": "Internal Forces of Decomposition",
+    "recap": "Faraday argues that electro-chemical decomposition is driven by forces within the decomposing body, not by attraction at the poles.",
+    "note": "",
+    "anchor": "518. Passing to the consideration of electro-chemical decomposition, it appears"
+   },
+   {
+    "i": 6,
+    "label": "Definite Decomposition Tested",
+    "recap": "Using the volta-electrometer, Faraday shows that fixed quantities of electricity release fixed amounts of water, tin, lead and chlorine.",
+    "note": "",
+    "anchor": "vii. _On the definite nature and extent of Electro-chemical Decomposition._ 783. In the third"
+   },
+   {
+    "i": 7,
+    "label": "Interposed Plates in the Circuit",
+    "recap": "Faraday studies how platinum plates obstruct a voltaic current, polarize, and produce reverse currents, with remarks on battery power.",
+    "note": "",
+    "anchor": "1010. In order to simplify the conditions, dilute sulphuric acid"
+   },
+   {
+    "i": 8,
+    "label": "A Better Battery Trough",
+    "recap": "Faraday describes the spark at a broken circuit, then Dr. Hare's trough and the economy of batteries measured in zinc consumed.",
+    "note": "",
+    "anchor": "1119. I Have lately had occasion to examine the voltaic"
+   },
+   {
+    "i": 9,
+    "label": "Induction and Contiguous Particles",
+    "recap": "Faraday argues that induction acts through neighbouring particles and measures the specific inductive capacity of various insulators and gases.",
+    "note": "",
+    "anchor": "1161. The science of electricity is in that state in"
+   },
+   {
+    "i": 10,
+    "label": "Gas Interval Experiments",
+    "recap": "Faraday examines spark, brush and glow discharge in different gases and the differences between positive and negative surfaces.",
+    "note": "",
+    "anchor": "1386. On proceeding to experiment it was found that when"
+   },
+   {
+    "i": 11,
+    "label": "Velocity Through Electrolytes",
+    "recap": "Faraday considers the nature and velocity of the electric current, its magnetic action, and the chemical origin of electrical excitation.",
+    "note": "",
+    "anchor": "1650. Electrolytic action has a remarkable bearing upon this question"
+   }
+  ]
+ }
+}

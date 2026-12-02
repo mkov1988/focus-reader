@@ -1,0 +1,105 @@
+{
+ "id": "75869",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described only the first essay instead of the whole collection, and one part title was cut off.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes one essay, not the whole collection",
+   "old": "An essay celebrates Dr. Watson's frequent remarks on the weather as a delightful, overlooked feature of the Holmes stories.",
+   "new": "A physician's affectionate essays on the Sherlock Holmes tales, weighing their medicine, chemistry, animals and weather against real science."
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 6,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Sherlock Holmes and Doctor Watson, Perennial Athletes"
+  }
+ ],
+ "page": {
+  "hook": "An essay celebrates Dr. Watson's frequent remarks on the weather as a delightful, overlooked feature of the Holmes stories.",
+  "era": "Victorian London, Sherlock Holmes stories",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "Measured and explanatory, with plain prose that quotes the tales at length and then weighs the medical facts against them.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "medicine",
+   "science",
+   "Watson",
+   "observation",
+   "Victorian"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Doctor Watson and the Weather",
+    "recap": "Collects Watson's many remarks on weather across the tales and the seasons, noting how often and how vividly he mentions it.",
+    "note": "",
+    "anchor": "To me one of the most delightful touches in the"
+   },
+   {
+    "i": 1,
+    "label": "Curare and Sherlock Holmes",
+    "recap": "Compares the lethal use of curare in two stories with what the drug actually does in the body.",
+    "note": "",
+    "anchor": "Curare is used as a lethal agent in two of"
+   },
+   {
+    "i": 2,
+    "label": "Dogs and Sherlock Holmes",
+    "recap": "Surveys the many dogs in the tales and how Holmes and Watson regard them.",
+    "note": "",
+    "anchor": "To those interested in animals, it is gratifying to know"
+   },
+   {
+    "i": 3,
+    "label": "Sherlock Holmes, the Chemist",
+    "recap": "Examines Holmes's chemical experiments, his laboratory habits and the test he claims to have discovered.",
+    "note": "",
+    "anchor": "Mention is made from time to time in the tales"
+   },
+   {
+    "i": 4,
+    "label": "Doctor Watson, Endocrinologist",
+    "recap": "Looks at the rejuvenation story of an aging physiologist and compares it with real endocrine research.",
+    "note": "",
+    "anchor": "The colorful story of _The Adventure of the Creeping Man_"
+   },
+   {
+    "i": 5,
+    "label": "The Zoological Doctor Watson",
+    "recap": "Looks at the animals in the tales, from jellyfish and snakes to birds and big game, and what they show about Watson.",
+    "note": "",
+    "anchor": "Dr. Watson was a man of catholic tastes and diversified"
+   },
+   {
+    "i": 6,
+    "label": "Sherlock Holmes and Doctor Watson, Perennial",
+    "recap": "Weighs the physical prowess of Holmes and Watson against the sedentary lives the stories describe.",
+    "note": "",
+    "anchor": "Sherlock Holmes and Dr. Watson were unquestionably men of outstanding"
+   },
+   {
+    "i": 7,
+    "label": "Doctor Watson, General Practitioner",
+    "recap": "Reviews Watson's career, practice and daily medical life in London as a closing portrait.",
+    "note": "",
+    "anchor": "John H. Watson, M.D., was born in England in 1852."
+   }
+  ]
+ }
+}

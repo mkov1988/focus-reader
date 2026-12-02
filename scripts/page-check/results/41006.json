@@ -1,0 +1,61 @@
+{
+ "id": "41006",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named the subject matter instead of a period; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "describes the subject, not a period",
+   "old": "folklore of many lands",
+   "new": "Early Victorian folklore scholarship"
+  }
+ ],
+ "page": {
+  "hook": "A wide-ranging tour of fairy lore and superstition gathered from the folk traditions of many lands.",
+  "era": "folklore of many lands",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Mostly plain, scholarly prose that moves briskly between region-by-region commentary and short embedded legends and verse, with an ornate, learned voice in places.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "folklore",
+   "fairies",
+   "superstition",
+   "mythology",
+   "origins"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author explains his repeated prefaces, what the book contains, and why he turned to writing for a living.",
+    "anchor": "PREFACE. A preface is to a book what a prologue"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Surveys the origins of fairy belief, the word \"fairy\" and its meanings, and the plan for treating fays and elves.",
+    "anchor": "INTRODUCTION. In oldè dayès of the King Artoúr, Of which"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "The author closes the work, praising the Grimms and defending the study of fairy lore as serious scholarship.",
+    "anchor": "CONCLUSION. Here, then, we conclude. The task which we imposed"
+   }
+  ]
+ }
+}

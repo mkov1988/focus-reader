@@ -1,0 +1,121 @@
+{
+ "id": "2446",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three fixes: the pacing line gave away how the meeting goes, Hovstad's cast line hinted at his motives, and part 4's recap revealed what Petra learns.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals how the meeting turns out and what follows",
+   "old": "Long stretches of domestic talk and sharp public exchanges build steadily, with pressure rising from quiet family tension to a riotous public meeting and a bitter aftermath.",
+   "new": "Long stretches of domestic talk and sharp public exchanges build steadily, with pressure rising from quiet family tension toward a crowded public meeting."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "'professes' hints he is insincere, which the play reveals later",
+   "index": 4,
+   "old": "Hovstad, editor of the People's Messenger, a man who professes sympathy with the doctor's cause",
+   "new": "Hovstad, editor of the People's Messenger, eager to take up the doctor's cause"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away what Petra learns about the editor",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Petra comes to the newspaper office to return a story and starts to see what the editor really wants from her father's cause.",
+   "new": "Petra comes to the newspaper office to return an English story she will not translate, and talks with Hovstad about her father's cause.",
+   "anchor": "Hovstad (pulling a chair forward). Won't you sit down? Petra."
+  }
+ ],
+ "page": {
+  "hook": "A doctor discovers the town's celebrated baths are poisoned, and learns what it costs to tell the truth.",
+  "era": "19th-century Norway",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "Long stretches of domestic talk and sharp public exchanges build steadily, with pressure rising from quiet family tension to a riotous public meeting and a bitter aftermath.",
+  "pace": 4,
+  "cast": [
+   "Dr. Thomas Stockmann, the town's medical officer for the Baths, a passionate and stubborn idealist",
+   "Peter Stockmann, the doctor's elder brother, the Mayor and chairman of the Baths Committee",
+   "Mrs. Katherine Stockmann, the doctor's wife, practical and anxious for the family's security",
+   "Petra Stockmann, their daughter, a schoolteacher with independent views",
+   "Hovstad, editor of the People's Messenger, a man who professes sympathy with the doctor's cause",
+   "Aslaksen, a printer and leader of the Householders' Association, who values moderation"
+  ],
+  "themes": [
+   "truth",
+   "integrity",
+   "majority",
+   "power",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An Evening at Home",
+    "recap": "Dr. Stockmann's family hosts a sociable evening until his brother Peter, the Mayor, drops in with a cool, disapproving manner.",
+    "note": "",
+    "anchor": "(SCENE.—DR. STOCKMANN'S sitting-room. It is evening. The room is plainly"
+   },
+   {
+    "i": 1,
+    "label": "A Letter and a Claim",
+    "recap": "Stockmann shows a letter confirming a discovery he has kept quiet, and prepares a report that could shake the town's pride in its Baths.",
+    "note": "",
+    "anchor": "(DR. STOCKMANN comes in from his room with an open"
+   },
+   {
+    "i": 2,
+    "label": "The Brother's Demands",
+    "recap": "Peter confronts Stockmann over the report, pressing him to keep it quiet and to publicly retract it, and warning of the consequences.",
+    "note": "",
+    "anchor": "Peter Stockmann (comes in from the hall). Good morning. Dr."
+   },
+   {
+    "i": 3,
+    "label": "Inside the Newspaper Office",
+    "recap": "At the town newspaper, the editor and his colleague weigh the risks of printing the doctor's article against their own political ambitions.",
+    "note": "",
+    "anchor": "(SCENE.—The editorial office of the \"People's Messenger.\" The entrance door"
+   },
+   {
+    "i": 4,
+    "label": "Petra Visits the Editor",
+    "recap": "Petra comes to the newspaper office to return a story and starts to see what the editor really wants from her father's cause.",
+    "note": "",
+    "anchor": "Hovstad (pulling a chair forward). Won't you sit down? Petra."
+   },
+   {
+    "i": 5,
+    "label": "A Crowded Town Meeting",
+    "recap": "Townspeople fill Captain Horster's hall to hear the doctor, though the Mayor and the press have already been working on the crowd.",
+    "note": "",
+    "anchor": "(SCENE.—A big old-fashioned room in CAPTAIN HORSTER'S house. At the"
+   },
+   {
+    "i": 6,
+    "label": "The Doctor Takes the Floor",
+    "recap": "Stockmann stands before the packed meeting to say what he believes about the town, its leaders and the people who follow them.",
+    "note": "",
+    "anchor": "Dr. Stockmann. You may depend upon it—I shall name them!"
+   },
+   {
+    "i": 7,
+    "label": "Morning in the Study",
+    "recap": "The morning after the meeting, the family takes stock of the damage while visitors arrive with fresh demands and offers.",
+    "note": "",
+    "anchor": "(SCENE.—DR. STOCKMANN'S study. Bookcases and cabinets containing specimens, line the"
+   }
+  ]
+ }
+}

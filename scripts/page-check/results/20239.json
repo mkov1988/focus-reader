@@ -1,0 +1,967 @@
+{
+ "id": "20239",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong. Two contents lists were labelled as books. The preface note described a translator's preface the text doesn't contain. Several part notes were missing. Book X chapter notes from V to X were shifted out of line with their chapters.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Vitruvius writes in his own voice, as 'I', addressing the emperor",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not Book VII itself",
+   "index": 0,
+   "part_field": "label",
+   "old": "Book VII",
+   "new": "Contents: Book VII",
+   "anchor": "BOOK VII INTRODUCTION 195 FLOORS 202 THE SLAKING OF LIME"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "Floors, lime slaking, stucco, and the colours and pigments used in wall painting.",
+   "new": "The chapter list for Book VII: floors, stucco, wall painting, and colours.",
+   "anchor": "BOOK VII INTRODUCTION 195 FLOORS 202 THE SLAKING OF LIME"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not Book X itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book X",
+   "new": "Contents: Book X",
+   "anchor": "BOOK X INTRODUCTION 281 MACHINES AND IMPLEMENTS 283 HOISTING MACHINES"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "Machines and engines: hoisting, water-raising devices, catapults, ballistae, and siege machines.",
+   "new": "The chapter list for Book X: hoisting and water machines, catapults, and siege engines.",
+   "anchor": "BOOK X INTRODUCTION 281 MACHINES AND IMPLEMENTS 283 HOISTING MACHINES"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Vitruvius's dedication to Caesar, not a translator's preface",
+   "index": 2,
+   "part_field": "note",
+   "old": "Translator's preface on Morgan's work, Vitruvius's date, and his plain, technical style.",
+   "new": "Vitruvius dedicates his work to Caesar and explains why he writes it.",
+   "anchor": "PREFACE 1. While your divine intelligence and will, Imperator Caesar,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Book II introduction: how the architect Dinocrates won Alexander's notice.",
+   "anchor": "BOOK II INTRODUCTION 1. Dinocrates, an architect who was full"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "Book III introduction: Socrates' open windows, and merit that goes unrecognized.",
+   "anchor": "BOOK III INTRODUCTION 1. Apollo at Delphi, through the oracular"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "Book IV introduction: why architecture needs a complete and orderly treatment.",
+   "anchor": "BOOK IV INTRODUCTION 1. I have observed, Emperor, that many"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 36,
+   "part_field": "note",
+   "old": "",
+   "new": "Book V introduction: why a treatise on architecture must be brief and clear.",
+   "anchor": "BOOK V INTRODUCTION 1. Those who have filled books of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on water wheels and mills",
+   "index": 92,
+   "part_field": "note",
+   "old": "Ctesibius's pump and the water organ.",
+   "new": "Water wheels turned by rivers, and mills that grind grain with geared wheels.",
+   "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the water screw",
+   "index": 93,
+   "part_field": "note",
+   "old": "The hodometer, which counts miles by dropping stones into a bronze vessel.",
+   "new": "How to build the water screw, which raises much water but not high.",
+   "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on Ctesibius's pump",
+   "index": 94,
+   "part_field": "note",
+   "old": "Catapults and ballistae: proportions based on hole size, and how they are tuned.",
+   "new": "The bronze pump of Ctesibius, which forces water up to a height.",
+   "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the water organ",
+   "index": 95,
+   "part_field": "note",
+   "old": "Tuning the engines and the ballista proportions table.",
+   "new": "How the water organ is built and how its keys and pipes work.",
+   "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the hodometer",
+   "index": 96,
+   "part_field": "note",
+   "old": "Siege machines: early rams and the tortoise designs of Diades and Hegetor.",
+   "new": "The hodometer, which counts miles by dropping stones into a bronze vessel.",
+   "anchor": "CHAPTER IX TIMBER 1. Timber should be felled between early"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on catapults",
+   "index": 97,
+   "part_field": "note",
+   "old": "Siege machines: Hegetor's great tortoise and the hanging ram.",
+   "new": "Catapults or scorpiones: proportions reckoned from the arrow's length and the hole size.",
+   "anchor": "CHAPTER X HIGHLAND AND LOWLAND FIR 1. The first spurs"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 98,
+   "part_field": "note",
+   "old": "",
+   "new": "Ballistae: how they are worked and proportioned to the weight of stone thrown.",
+   "anchor": "CHAPTER XI THE PALAESTRA 1. Next, although the building of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 99,
+   "part_field": "note",
+   "old": "",
+   "new": "Stringing catapults and tuning their sinews by ear to an even pitch.",
+   "anchor": "CHAPTER XII HARBOURS, BREAKWATERS, AND SHIPYARDS 1. The subject of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 100,
+   "part_field": "note",
+   "old": "",
+   "new": "Siege machines: the origin of the battering ram, and later rams and towers.",
+   "anchor": "CHAPTER XIII PURPLE 1. I shall now begin to speak"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 101,
+   "part_field": "note",
+   "old": "",
+   "new": "The tortoise for filling ditches: its base, frame, and protective covering.",
+   "anchor": "CHAPTER XIV SUBSTITUTES FOR PURPLE, YELLOW OCHRE, MALACHITE GREEN, AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 102,
+   "part_field": "note",
+   "old": "",
+   "new": "Hegetor's tortoise and its great suspended ram.",
+   "anchor": "CHAPTER XV HEGETOR'S TORTOISE [Illustration: HEGETOR'S RAM AND TORTOISE 1."
+  }
+ ],
+ "page": {
+  "hook": "The ancient world's great manual of building, from city planning to temples, machines, and proportion.",
+  "era": "ancient Rome",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and technical, with long passages of measurements and instructions, broken now and then by anecdotes; it is best read in short stretches.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "architecture",
+   "proportion",
+   "engineering",
+   "water",
+   "nature"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Floors, lime slaking, stucco, and the colours and pigments used in wall painting.",
+    "anchor": "BOOK VII INTRODUCTION 195 FLOORS 202 THE SLAKING OF LIME"
+   },
+   {
+    "i": 1,
+    "label": "Book X",
+    "recap": "",
+    "note": "Machines and engines: hoisting, water-raising devices, catapults, ballistae, and siege machines.",
+    "anchor": "BOOK X INTRODUCTION 281 MACHINES AND IMPLEMENTS 283 HOISTING MACHINES"
+   },
+   {
+    "i": 2,
+    "label": "Preface",
+    "recap": "",
+    "note": "Translator's preface on Morgan's work, Vitruvius's date, and his plain, technical style.",
+    "anchor": "PREFACE 1. While your divine intelligence and will, Imperator Caesar,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The architect's education: practice, theory, and the many arts and sciences he must know.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Basic principles: order, arrangement, eurythmy, symmetry, propriety, and economy.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The three departments of architecture, and the classes of public and private buildings.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Choosing a healthy town site, with reasons based on air, heat, and marshes.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Laying foundations and building city walls, towers, and gates for defence.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Laying out streets against the winds, with the eight winds and their directions.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Siting temples and public buildings according to the gods and civic uses.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 10,
+    "label": "Book II",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK II INTRODUCTION 1. Dinocrates, an architect who was full"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The origin of the dwelling house, from fire and shelters to built houses.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The primordial substance: the elements as the natural philosophers described them.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Brick: suitable clay, drying and firing, and the brick sizes used in building.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Sand: pit, river, and sea sand, and their uses in mortar and stucco.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Lime: burning and slaking stone, and the right proportions for mortar.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Pozzolana: volcanic earth that sets hard when laid under water.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Building stones: soft, medium, and hard, and how each weathers.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Wall methods, including Greek courses, Roman rules, and brick walls.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 19,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Timber: the right felling season and the properties of common woods.",
+    "anchor": "CHAPTER IX TIMBER 1. Timber should be felled between early"
+   },
+   {
+    "i": 20,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Highland and lowland fir: why fir from sunny slopes lasts longer.",
+    "anchor": "CHAPTER X HIGHLAND AND LOWLAND FIR 1. The first spurs"
+   },
+   {
+    "i": 21,
+    "label": "Book III",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK III INTRODUCTION 1. Apollo at Delphi, through the oracular"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Symmetry in temples and the human body; proportion and the perfect number.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Temple classes by plan, from temple in antis to hypaethral.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Temple classes by column spacing, with proportions of columns and intercolumniations.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Temple foundations and substructures, including marsh sites, steps, and stylobates.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 26,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Ionic order: bases, capitals, architraves, friezes, and cornices.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 27,
+    "label": "Book IV",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK IV INTRODUCTION 1. I have observed, Emperor, that many"
+   },
+   {
+    "i": 28,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Origins of the three orders, and the proportions of the Corinthian capital.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 29,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Ornaments of the orders traced to carpentry: triglyphs, mutules, and dentils.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 30,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Proportions of Doric temples: the module, triglyphs, metopes, and columns.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 31,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Cella and pronaos dimensions, and fluting of columns in wide temples.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 32,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Orientation of temples, ideally facing west toward the rising sun.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 33,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Doorways in the Doric, Ionic, and Attic styles, with door proportions.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 34,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Tuscan temples: plan, columns, bases, capitals, and roof details.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 35,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Circular temples and other varieties, including the rotunda and pseudo-peripteral plans.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 36,
+    "label": "Book V",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK V INTRODUCTION 1. Those who have filled books of"
+   },
+   {
+    "i": 37,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Forum and basilica: layout, proportions, and the basilica built at Fano.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 38,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Treasury, prison, and senate house: proportions and coronae that carry the voice.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 39,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Theatre site: health, orientation, foundations, entrances, and seating.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 40,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Harmonics: the Greek scales, tetrachords, and the musical concords.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 41,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Bronze resonating vessels placed in theatre niches to strengthen the actors' voices.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 42,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Theatre plan drawn from triangles and circles, with stage and scaena proportions.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 43,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Greek theatre plan, using three centres to lay out the orchestra, scaena, and logeion.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 44,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Four kinds of theatre site sound, and how the site should guide the voice.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 45,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Colonnades behind the stage, their Doric and Ionic proportions, and planted walks.",
+    "anchor": "CHAPTER IX TIMBER 1. Timber should be felled between early"
+   },
+   {
+    "i": 46,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Baths: orientation, furnace and cauldrons, hanging floors, vaulting, and room proportions.",
+    "anchor": "CHAPTER X HIGHLAND AND LOWLAND FIR 1. The first spurs"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The Greek palaestra: colonnades, athletes' rooms, the xystus, and running tracks.",
+    "anchor": "CHAPTER XI THE PALAESTRA 1. Next, although the building of"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Harbours: underwater concrete walls, cofferdams, and shipyards facing north.",
+    "anchor": "CHAPTER XII HARBOURS, BREAKWATERS, AND SHIPYARDS 1. The subject of"
+   },
+   {
+    "i": 49,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Book VI introduction: Aristippus anecdote and the lasting value of learning.",
+    "anchor": "BOOK VI INTRODUCTION 1. It is related of the Socratic"
+   },
+   {
+    "i": 50,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "How climate and latitude shape peoples' bodies, voices, and intelligence, and house design.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 51,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Why symmetry must be adjusted to a site, using optical illusions.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 52,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Five atrium types, with proportions for alae, tablinum, peristyles, and dining rooms.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 53,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Which rooms face which quarter of the sky, for light, warmth, and preserving books.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 54,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Private and shared rooms, and how house plans suit the owner's social standing.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 55,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Farmhouse planning: stables, oil and wine rooms, grain stores, and daylighting.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 56,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Greek house arrangement: entrance passage, women's and men's apartments, and guest quarters.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 57,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Foundations, arches, buttresses, and retaining walls to keep walls from failing.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 58,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Book VII introduction: plagiarized writers, the Pergamum and Alexandria libraries.",
+    "anchor": "BOOK VII INTRODUCTION 195 FLOORS 202 THE SLAKING OF LIME"
+   },
+   {
+    "i": 59,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Concrete floor construction: bedding, rubble, nucleus, and surface finish.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 60,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Slaking lime properly for stucco, and testing whether it is ready.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 61,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Building vaults on reed and furring, and applying layered sand and marble stucco.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 62,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Stucco for damp walls, dining-room decoration, and black Greek floors.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 63,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Criticism of fanciful wall painting that ignores reality, with the Alabanda scaena anecdote.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 64,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Natural pigments such as ochre, red earths, chalks, and orpiment, and where each is found.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 65,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Cinnabar: its ore, extraction of quicksilver, and quicksilver's uses, including recovering gold.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 66,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Preparing vermilion, protecting it with wax, detecting adulteration, and the Faberius wall failure.",
+    "anchor": "CHAPTER IX TIMBER 1. Timber should be felled between early"
+   },
+   {
+    "i": 67,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Making black pigment from soot, pitch pine charcoal, and roasted wine lees.",
+    "anchor": "CHAPTER X HIGHLAND AND LOWLAND FIR 1. The first spurs"
+   },
+   {
+    "i": 68,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Making artificial blue from copper and sand, burnt ochre, and white lead and verdigris.",
+    "anchor": "CHAPTER XI THE PALAESTRA 1. Next, although the building of"
+   },
+   {
+    "i": 69,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Purple dye from shellfish, and how its shade varies with latitude.",
+    "anchor": "CHAPTER XIII PURPLE 1. I shall now begin to speak"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Substitute colours from flowers and dyes for ochre, green, and indigo.",
+    "anchor": "CHAPTER XIV SUBSTITUTES FOR PURPLE, YELLOW OCHRE, MALACHITE GREEN, AND"
+   },
+   {
+    "i": 71,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Book VIII introduction: the four elements, the body's needs, and water's priority.",
+    "anchor": "BOOK VIII INTRODUCTION 1. Among the Seven Sages, Thales of"
+   },
+   {
+    "i": 72,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Finding water: reading terrain and plants, and testing digs with bowls, fleece, and fires.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 73,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Why rainwater is wholesome, how clouds form, and the northern sources of great rivers.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 74,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "How hot, cold, mineral, oily, and deadly springs differ, with examples and anecdotes.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 75,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Simple tests for good water: taste, clarity, cooking vegetables, and the look of its bed.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 76,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Taking levels with the chorobates and water groove.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 77,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Conveying water by conduit, lead pipe, or clay pipe, with reservoirs and cisterns.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 78,
+    "label": "Book IX",
+    "recap": "",
+    "note": "Book IX introduction: honours for athletes versus authors, and Plato, Pythagoras, Archimedes.",
+    "anchor": "BOOK IX INTRODUCTION 1. The ancestors of the Greeks have"
+   },
+   {
+    "i": 79,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The zodiac, the pole axis, and the orbits of the moon and five planets.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 80,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Two accounts of the moon's phases, from Berosus and Aristarchus of Samos.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 81,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "How the sun moves through the twelve signs, changing the length of days.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 82,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Northern constellations, including the Bears, Cassiopeia, Perseus, Andromeda, and Cepheus.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 83,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Southern constellations, including the Serpent, Argo, Orion, and the Whale.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 84,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Astrology and weather prediction: Chaldean claims and astronomers who forecast weather.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 85,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Constructing the analemma from equinoctial shadows.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 86,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Sundial and water clock types, and Ctesibius's hydraulic inventions.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 87,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Book X introduction: the Ephesian law on architects' estimates.",
+    "anchor": "INTRODUCTION 1. In the famous and important Greek city of"
+   },
+   {
+    "i": 88,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Classes of machines: circular, climbing, pneumatic, and hoisting, and how engines differ from machines.",
+    "anchor": "CHAPTER I THE EDUCATION OF THE ARCHITECT 1. The architect"
+   },
+   {
+    "i": 89,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Hoisting machines: trispast, pentaspast, polyspast, and the transport of temple shafts.",
+    "anchor": "CHAPTER II THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE 1. Architecture depends"
+   },
+   {
+    "i": 90,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Why straight and circular motion together raise loads, shown by windlasses, levers, and steelyards.",
+    "anchor": "CHAPTER III THE DEPARTMENTS OF ARCHITECTURE 1. There are three"
+   },
+   {
+    "i": 91,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Water-raising engines: the tympanum, bucket wheels, and the water screw.",
+    "anchor": "CHAPTER IV THE SITE OF A CITY 1. For fortified"
+   },
+   {
+    "i": 92,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Ctesibius's pump and the water organ.",
+    "anchor": "CHAPTER V THE CITY WALLS 1. After insuring on these"
+   },
+   {
+    "i": 93,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The hodometer, which counts miles by dropping stones into a bronze vessel.",
+    "anchor": "CHAPTER VI THE DIRECTIONS OF THE STREETS; WITH REMARKS ON"
+   },
+   {
+    "i": 94,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Catapults and ballistae: proportions based on hole size, and how they are tuned.",
+    "anchor": "CHAPTER VII THE SITES FOR PUBLIC BUILDINGS 1. Having laid"
+   },
+   {
+    "i": 95,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Tuning the engines and the ballista proportions table.",
+    "anchor": "CHAPTER VIII METHODS OF BUILDING WALLS 1. There are two"
+   },
+   {
+    "i": 96,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Siege machines: early rams and the tortoise designs of Diades and Hegetor.",
+    "anchor": "CHAPTER IX TIMBER 1. Timber should be felled between early"
+   },
+   {
+    "i": 97,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Siege machines: Hegetor's great tortoise and the hanging ram.",
+    "anchor": "CHAPTER X HIGHLAND AND LOWLAND FIR 1. The first spurs"
+   },
+   {
+    "i": 98,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI THE PALAESTRA 1. Next, although the building of"
+   },
+   {
+    "i": 99,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII HARBOURS, BREAKWATERS, AND SHIPYARDS 1. The subject of"
+   },
+   {
+    "i": 100,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII PURPLE 1. I shall now begin to speak"
+   },
+   {
+    "i": 101,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV SUBSTITUTES FOR PURPLE, YELLOW OCHRE, MALACHITE GREEN, AND"
+   },
+   {
+    "i": 102,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV HEGETOR'S TORTOISE [Illustration: HEGETOR'S RAM AND TORTOISE 1."
+   },
+   {
+    "i": 103,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Defence of cities, closing with Diognetus's stratagem at Rhodes and defences at Chios, Apollonia, and Marseilles.",
+    "anchor": "CHAPTER XVI MEASURES OF DEFENCE 1. With regard to scorpiones,"
+   }
+  ]
+ }
+}

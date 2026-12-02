@@ -1,0 +1,310 @@
+{
+ "id": "33310",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, corrected the voice, fixed the chapter VI note so it matches its text, and repaired two broken part titles and one broken note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Regency England, 1817"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a treatise in the author's own voice, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this chapter is on foreign trade, not profits",
+   "index": 6,
+   "part_field": "note",
+   "old": "Profits depend on wages; foreign trade and the distribution of money do not raise general profit.",
+   "new": "Foreign trade adds to enjoyments rather than value; comparative advantage and how money is distributed among nations.",
+   "anchor": "CHAPTER VI. ON FOREIGN TRADE. No extension of foreign trade"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-chapter",
+   "index": 15,
+   "part_field": "label",
+   "old": "Conclusion — After The Labourer Has Received His Wages, They Are In His",
+   "new": "Chapter XIV (continued)",
+   "anchor": "conclusion. After the labourer has received his wages, they are"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "fragment of a footnote reference, not a title",
+   "index": 31,
+   "part_field": "label",
+   "old": "Chap 10",
+   "new": "Notes",
+   "anchor": "chap. 10. [4] Wealth of Nations, book i. chap. 10."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the file rather than the book",
+   "index": 31,
+   "part_field": "note",
+   "old": "Only a footnote cross-reference to Book I, chapter 10; that chapter is not included.",
+   "new": "The author's footnotes, with sources and quotations from Smith, Say, Malthus and others.",
+   "anchor": "chap. 10. [4] Wealth of Nations, book i. chap. 10."
+  }
+ ],
+ "page": {
+  "hook": "How a nation splits its wealth among landlords, capitalists, and labourers, and the hidden laws that decide each share.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative treatise prose built on numbered worked examples and quotations from rival economists, moving slowly and steadily with little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "rent",
+   "value",
+   "taxation",
+   "wages",
+   "profit"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The three shares of produce, the importance of rent, and the author's debt to earlier writers.",
+    "anchor": "PREFACE. The produce of the earth--all that is derived from"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Value from labour and scarcity, a critique of Smith's standard, and the effects of wages and fixed capital.",
+    "anchor": "CHAPTER I. ON VALUE. It has been observed by Adam"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Rent arises from differing land fertility, shapes corn prices, and shifts as improvements are made.",
+    "anchor": "CHAPTER II. ON RENT. It remains however to be considered,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Mines pay rent on the same principle as land, and metal values vary like other commodities.",
+    "anchor": "CHAPTER III. ON THE RENT OF MINES. The metals, like"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Market prices swing around natural prices as capital moves to more profitable trades.",
+    "anchor": "CHAPTER IV. ON NATURAL AND MARKET PRICE. In making labour"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Natural and market wages, the effect of food prices, and the case against poor laws.",
+    "anchor": "CHAPTER V. ON WAGES Labour, like all other things which"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Profits depend on wages; foreign trade and the distribution of money do not raise general profit.",
+    "anchor": "CHAPTER VI. ON FOREIGN TRADE. No extension of foreign trade"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Taxes fall on revenue or capital, and taxes on transfers of property are harmful.",
+    "anchor": "CHAPTER VII. ON TAXES. Taxes are a portion of the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Taxes on raw produce raise corn prices and wages and lower profits, with objections answered in turn.",
+    "anchor": "CHAPTER VIII. TAXES ON RAW PRODUCE. Having in a former"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Tithes as a proportionate tax on gross produce, growing heavier as cultivation becomes costlier.",
+    "anchor": "CHAPTER IX. TITHES. Tithes are a tax on the gross"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "A land tax on rent falls on landlords; a tax on all cultivated land raises produce prices.",
+    "anchor": "CHAPTER X. LAND-TAX. A land-tax, levied in proportion to the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Taxes on gold fall first on money holders; the burden on Spanish mines and their rents is examined.",
+    "anchor": "CHAPTER XI. TAXES ON GOLD. The rise in the price"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Taxes on houses fall partly on landlords through lower rents; Smith's views on ground rent are questioned.",
+    "anchor": "CHAPTER XII. TAXES ON HOUSES. There are also other commodities"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Taxes on profits raise commodity prices, and differing capital structures change relative prices.",
+    "anchor": "CHAPTER XIII. TAXES ON PROFITS. Taxes on those commodities, which"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Taxes on wages act as taxes on profits, against Smith and Buchanan.",
+    "anchor": "CHAPTER XIV. TAXES ON WAGES. Taxes on wages will raise"
+   },
+   {
+    "i": 15,
+    "label": "Conclusion — After The Labourer Has Received His Wages, They Are In His",
+    "recap": "",
+    "note": "Once wages are paid, the labourer bears later taxes himself, answering Buchanan's objection.",
+    "anchor": "conclusion. After the labourer has received his wages, they are"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Taxes on commodities other than raw produce, national debt, and monopoly prices are considered together.",
+    "anchor": "CHAPTER XV. TAXES ON OTHER COMMODITIES THAN RAW PRODUCE. On"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Poor rates fall on consumers, landlords or profits depending on how they bear on farming and manufacturing.",
+    "anchor": "CHAPTER XVI. POOR RATES. We have seen that taxes on"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Sudden shifts in trade, such as war and new taxes, cause distress as capital moves between employments.",
+    "anchor": "CHAPTER XVII. ON SUDDEN CHANGES IN THE CHANNELS OF TRADE."
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Value differs from riches; Smith, Say and Lauderdale are criticised on how they define them.",
+    "anchor": "CHAPTER XVIII. VALUE AND RICHES, THEIR DISTINCTIVE PROPERTIES. \"A man"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Accumulation of capital and the rate of interest, with Smith's and Say's views on profits examined.",
+    "anchor": "CHAPTER XIX. EFFECTS OF ACCUMULATION ON PROFITS AND INTEREST. From"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Export bounties and import bans on corn are assessed for effects on prices, rents and foreign trade.",
+    "anchor": "CHAPTER XX. BOUNTIES ON EXPORTATION, AND PROHIBITIONS OF IMPORTATION. A"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Bounties on production shift the relative prices of corn and manufactures, affecting wages and profits.",
+    "anchor": "CHAPTER XXI. ON BOUNTIES ON PRODUCTION. It may not be"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Smith's doctrine on rent is examined: the least fertile land, not the most fertile, sets rent and prices.",
+    "anchor": "CHAPTER XXII. DOCTRINE OF ADAM SMITH CONCERNING THE RENT OF"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Colonial trade: whether a mother country may gain by restricting its colonies' trade, contrary to Smith.",
+    "anchor": "CHAPTER XXIII. ON COLONIAL TRADE. Adam Smith, in his observations"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Net revenue, not gross produce, determines national power and the ability to pay taxes.",
+    "anchor": "CHAPTER XXIV. ON GROSS AND NET REVENUE. Adam Smith constantly"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Currency and banks: seignorage, paper money, the Bank of England, and why convertibility matters.",
+    "anchor": "CHAPTER XXV. ON CURRENCY AND BANKS. It is not my"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The value of gold, corn and labour in rich and poor countries, disputing Smith's conclusions.",
+    "anchor": "CHAPTER XXVI. ON THE COMPARATIVE VALUE OF GOLD, CORN, AND"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Taxes levied on producers are largely recovered from consumers through higher prices.",
+    "anchor": "CHAPTER XXVII. TAXES PAID BY THE PRODUCER. M. Say greatly"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Cost of production, not supply and demand, ultimately regulates prices, citing Say and Lauderdale.",
+    "anchor": "CHAPTER XXVIII. ON THE INFLUENCE OF DEMAND AND SUPPLY ON"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "A critique of Malthus on rent, corn prices, population, and the effects of cheap corn on landlords and stockholders.",
+    "anchor": "CHAPTER XXIX. MR. MALTHUS'S OPINIONS ON RENT. Although the nature"
+   },
+   {
+    "i": 31,
+    "label": "Chap 10",
+    "recap": "",
+    "note": "Only a footnote cross-reference to Book I, chapter 10; that chapter is not included.",
+    "anchor": "chap. 10. [4] Wealth of Nations, book i. chap. 10."
+   }
+  ]
+ }
+}

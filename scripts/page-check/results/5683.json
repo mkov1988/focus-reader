@@ -1,0 +1,112 @@
+{
+ "id": "5683",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, set the voice to suit a treatise, and completed one cut-off part title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late 18th-century German Enlightenment"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a philosophical treatise, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 6,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "Chapter II — Of The Dialectic Of Pure Reason In Defining The Conception Of The Summum Bonum"
+  }
+ ],
+ "page": {
+  "hook": "Kant's rigorous inquiry into moral reason, freedom, and the foundations of ethics.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract, and talky, unfolding in long argued paragraphs with few concrete events, so it rewards slow, careful reading.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "duty",
+   "reason",
+   "virtue",
+   "happiness"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the work's title and how the moral law grounds freedom, then answers early objections and defends the system's consistency.",
+    "anchor": "PREFACE. This work is called the Critique of Practical Reason,"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sets out why practical reason needs its own critique, defines the will's grounds of determination, and gives the treatise's plan.",
+    "anchor": "INTRODUCTION. Of the Idea of a Critique of Practical Reason."
+   },
+   {
+    "i": 2,
+    "label": "Chapter I — Of The Principles Of Pure Practical Reason",
+    "recap": "",
+    "note": "Defines practical principles, argues only a categorical formal law binds the will, and states the fundamental law of pure practical reason.",
+    "anchor": "CHAPTER I. Of the Principles of Pure Practical Reason. {BOOK_1|CHAPTER_1"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II — Of The Concept Of An Object Of Pure Practical Reason",
+    "recap": "",
+    "note": "Defines good and evil as objects of pure practical reason and presents a table of the categories of freedom.",
+    "anchor": "CHAPTER II. Of the Concept of an Object of Pure"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III — Of The Motives Of Pure Practical Reason",
+    "recap": "",
+    "note": "Argues that respect for the moral law, not inclination, is the sole moral motive, and describes its effects on feeling.",
+    "anchor": "CHAPTER III. Of the Motives of Pure Practical Reason. What"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I — Of A Dialectic Of Pure Practical Reason Generally",
+    "recap": "",
+    "note": "Opens the Dialectic, arguing that reason seeks the unconditioned highest good, and defines philosophy as the doctrine of practical wisdom.",
+    "anchor": "CHAPTER I. Of a Dialectic of Pure Practical Reason Generally."
+   },
+   {
+    "i": 6,
+    "label": "Chapter II — Of The Dialectic Of Pure Reason In Defining The",
+    "recap": "",
+    "note": "Analyzes the highest good, the antinomy of practical reason, and the postulates of immortality and God.",
+    "anchor": "CHAPTER II. Of the Dialectic of Pure Reason in defining"
+   },
+   {
+    "i": 7,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Concludes by contrasting cosmic wonder with the moral law and calling for a systematic critical method in ethics.",
+    "anchor": "CONCLUSION. Two things fill the mind with ever new and"
+   }
+  ]
+ }
+}

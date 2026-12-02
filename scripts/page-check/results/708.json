@@ -1,0 +1,116 @@
+{
+ "id": "708",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The recap for part 6 did not match its text, and the title of the final part gave away the flood.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Curdie is not shut in here; the goblins have already come into the house and the princess is missing.",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Shut in with no way out, Curdie must find a path to safety while the goblins move toward the palace.",
+   "new": "At dawn, after the goblins' attack on the house, Curdie finds the princess gone and comes upon a faint, invisible thread.",
+   "anchor": "Just as the consolation of this resolve dawned upon his"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The title gives away the flood before the reader reaches it.",
+   "index": 7,
+   "part_field": "label",
+   "old": "Rising Water",
+   "new": "The Last Morning",
+   "anchor": "Before he had reached the gate, the noise had grown"
+  }
+ ],
+ "page": {
+  "hook": "A brave little princess and a young miner face the goblins scheming beneath the mountains.",
+  "era": "fairy-tale kingdom",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "The opening moves briskly through wonder and small frights, then settles into a steady, plain telling with plenty of talk and some ornate narrator asides.",
+  "pace": 3,
+  "cast": [
+   "Irene, a young princess raised on a mountainside",
+   "Curdie Peterson, a miner's boy who sings down goblins",
+   "Lootie, Irene's nurse, who doubts her every story",
+   "Irene's great-great-grandmother, a silver-haired old lady who spins in a tower",
+   "Mrs. Peterson, Curdie's kind, hard-working mother",
+   "The goblin queen, a stout creature who wears granite shoes"
+  ],
+  "themes": [
+   "courage",
+   "trust",
+   "faith",
+   "kindness",
+   "darkness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Mountain Kingdom",
+    "recap": "A king's daughter grows up on a mountainside, while below it the goblins nurse an old grudge against her family.",
+    "note": "",
+    "anchor": "There was once a little princess whose father was king"
+   },
+   {
+    "i": 1,
+    "label": "A Rainy Day Indoors",
+    "recap": "Bored by the weather, Irene runs off into the endless passages of the old house and cannot find her way back.",
+    "note": "",
+    "anchor": "One very wet day, when the mountain was covered with"
+   },
+   {
+    "i": 2,
+    "label": "A Room Upstairs",
+    "recap": "Irene finds an old woman at a spinning-wheel who says she is Irene's ancestor and has lived there unseen.",
+    "note": "",
+    "anchor": "When she came to the top, she found herself in"
+   },
+   {
+    "i": 3,
+    "label": "Out Past Sunset",
+    "recap": "Irene and her nurse stay out until dusk, and goblin mockery drives them into a dark valley.",
+    "note": "",
+    "anchor": "The next day the great cloud still hung over the"
+   },
+   {
+    "i": 4,
+    "label": "Night in the Mine",
+    "recap": "Working late in the mine, Curdie overhears the goblins discussing their plans and hides in a wall to listen.",
+    "note": "",
+    "anchor": "For some time Curdie worked away briskly, throwing all the"
+   },
+   {
+    "i": 5,
+    "label": "Inside the Rock",
+    "recap": "Curdie creeps deep into the goblin dwellings to learn what the goblin royal family is planning.",
+    "note": "",
+    "anchor": "One night, after dodging about and listening till he was"
+   },
+   {
+    "i": 6,
+    "label": "A Thread in the Dark",
+    "recap": "Shut in with no way out, Curdie must find a path to safety while the goblins move toward the palace.",
+    "note": "",
+    "anchor": "Just as the consolation of this resolve dawned upon his"
+   },
+   {
+    "i": 7,
+    "label": "Rising Water",
+    "recap": "The goblins' flood breaks into the palace cellars, and the king, the princess and the miners must flee the water.",
+    "note": "",
+    "anchor": "Before he had reached the gate, the noise had grown"
+   }
+  ]
+ }
+}

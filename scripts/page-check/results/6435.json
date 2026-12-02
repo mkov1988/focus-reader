@@ -1,0 +1,71 @@
+{
+ "id": "6435",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was blank and only one mood was listed; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Industrial America, early 1900s"
+  },
+  {
+   "field": "moods",
+   "kind": "broken",
+   "why": "only one mood; at least two required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "philosophical"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "Taylor's founding argument that work itself can be studied as a science to lift both wages and output.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Expository and talky, the plain prose moves from argument to worked illustration and back to argument.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "efficiency",
+   "labor",
+   "management",
+   "productivity",
+   "wages"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues national efficiency matters more than conservation, notes hidden human waste, and states the paper's three aims and intended readers.",
+    "anchor": "INTRODUCTION President Roosevelt in his address to the Governors at"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues employer and employee interests align, and explores why workers soldier and why rule-of-thumb methods waste effort.",
+    "anchor": "CHAPTER I FUNDAMENTALS OF SCIENTIFIC MANAGEMENT The principal object of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Compares initiative-and-incentive management with task management, illustrated by pig-iron, shoveling, bricklaying and metal-cutting examples.",
+    "anchor": "CHAPTER II THE PRINCIPLES OF SCIENTIFIC MANAGEMENT The writer has"
+   }
+  ]
+ }
+}

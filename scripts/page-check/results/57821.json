@@ -1,0 +1,169 @@
+{
+ "id": "57821",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles and one recap gave away outcomes; one recap did not match the opening of its part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens with a first attempt and three brothers losing nerve; the recap describes a later night and its outcome",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Word comes that she is to be carried off, and she sings her goodbye to the plantation as she walks out.",
+   "new": "When two sisters are sent off with the chain-gang, she sets out with three of her brothers, whose courage begins to fail.",
+   "anchor": "One Saturday it was whispered in the quarters that two of Harriet's"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title gives away how the confrontation ends",
+   "index": 8,
+   "part_field": "label",
+   "old": "Thrown from the car",
+   "new": "A half-fare ticket",
+   "anchor": "The last time Harriet was returning from the war, with her pass as"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Recap tells how its own part comes out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Travelling home with a government pass, she is dragged out of a railway carriage by four men.",
+   "new": "Travelling home from the war with her nurse's pass, she is ordered out of the carriage by a conductor who refuses her ticket.",
+   "anchor": "The last time Harriet was returning from the war, with her pass as"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title reveals the attempt succeeds",
+   "index": 11,
+   "part_field": "label",
+   "old": "The rescue in Troy",
+   "new": "The fugitive in Troy",
+   "anchor": "The instant Harriet heard the news, she started for the office"
+  }
+ ],
+ "page": {
+  "hook": "The true story of the woman called Moses, who escaped slavery and returned again and again to free others.",
+  "era": "Maryland and the North, 1850s",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Short and fast but episodic; anecdotes rather than a continuous story, broken up by letters and testimonials, with long stretches of transcribed dialect.",
+  "pace": null,
+  "cast": [
+   "Harriet Tubman: born enslaved on the Eastern Shore, extraordinarily strong, guided by dreams and an unshakable faith.",
+   "Sarah Bradford: the writer, setting down Harriet's spoken stories as plainly as she can and vouching for them.",
+   "Thomas Garrett: a Wilmington Quaker who quietly supplies fugitives with shoes, food and money.",
+   "Joe: a faithful worker sold to a new master who means to beat obedience into him from the first day.",
+   "Old Ben and Old Rit: Harriet's aged parents, still enslaved and still waiting for their children at Christmas."
+  ],
+  "themes": [
+   "freedom",
+   "faith",
+   "courage",
+   "endurance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Hired out to housework",
+    "recap": "A girl taken from field work into a strange parlour is punished for a mistake nobody thought to explain.",
+    "note": "",
+    "anchor": "The first person by whom she was hired was a woman who, though married"
+   },
+   {
+    "i": 1,
+    "label": "A will and a rumour",
+    "recap": "The others are reassured by their late owner's will, but she keeps seeing horsemen coming in her sleep.",
+    "note": "",
+    "anchor": "The slaves were told that their master's will provided that none of them"
+   },
+   {
+    "i": 2,
+    "label": "The night she leaves",
+    "recap": "Word comes that she is to be carried off, and she sings her goodbye to the plantation as she walks out.",
+    "note": "",
+    "anchor": "One Saturday it was whispered in the quarters that two of Harriet's"
+   },
+   {
+    "i": 3,
+    "label": "Earning the fare back",
+    "recap": "Free in the North, she takes kitchen work purely to pay for journeys back south.",
+    "note": "",
+    "anchor": "She came to Philadelphia, and worked in hotels, in club houses, and"
+   },
+   {
+    "i": 4,
+    "label": "A hymn in the dark",
+    "recap": "Hidden and hungry, a waiting party learns to read danger or safety from which song is being sung.",
+    "note": "",
+    "anchor": "the sound of a hymn sung at a distance comes upon the ears"
+   },
+   {
+    "i": 5,
+    "label": "Joe's first lesson",
+    "recap": "A man bought at great expense is ordered to strip for a whipping he has done nothing to deserve.",
+    "note": "",
+    "anchor": "As may be imagined, Joe was somewhat surprised when the first order"
+   },
+   {
+    "i": 6,
+    "label": "Past the guarded bridge",
+    "recap": "A Wilmington Quaker invents a way to move a hunted party past the officers watching the bridge.",
+    "note": "",
+    "anchor": "As soon as Thomas Garrett heard of the condition of these poor people"
+   },
+   {
+    "i": 7,
+    "label": "Up the Combahee",
+    "recap": "She joins a gunboat expedition upriver and watches whole plantations come running to the bank.",
+    "note": "",
+    "anchor": "Gen. Hunter asked her at one time if she would go with several"
+   },
+   {
+    "i": 8,
+    "label": "Thrown from the car",
+    "recap": "Travelling home with a government pass, she is dragged out of a railway carriage by four men.",
+    "note": "",
+    "anchor": "The last time Harriet was returning from the war, with her pass as"
+   },
+   {
+    "i": 9,
+    "label": "A letter in code",
+    "recap": "Uneasy about her brothers, she has a letter written whose real meaning only the right reader will catch.",
+    "note": "",
+    "anchor": "At one time, Harriet was much troubled in spirit about her three"
+   },
+   {
+    "i": 10,
+    "label": "The blindfolded father",
+    "recap": "An old man walks his children part of the way north without ever allowing himself to see them.",
+    "note": "",
+    "anchor": "Two or three times the old man came down, and pushed food inside"
+   },
+   {
+    "i": 11,
+    "label": "The rescue in Troy",
+    "recap": "A captured man is about to be taken south, and she plants herself at the door of the room where he is held.",
+    "note": "",
+    "anchor": "The instant Harriet heard the news, she started for the office"
+   },
+   {
+    "i": 12,
+    "label": "Never for herself",
+    "recap": "In her own poverty she can barely bring herself to borrow a quarter, yet she goes out collecting for others.",
+    "note": "",
+    "anchor": "But though so timid for herself, she is bold enough when the wants"
+   }
+  ]
+ }
+}

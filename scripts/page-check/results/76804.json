@@ -1,0 +1,162 @@
+{
+ "id": "76804",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed four spoilers: a part title that pointed to the scar twist, and three recaps that told how their own parts end.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The killer's scar was described earlier, so this title gives away the twist before the part is read.",
+   "index": 7,
+   "part_field": "label",
+   "old": "A scar noticed",
+   "new": "Aboard the train",
+   "anchor": "He threw his head back and closed his eyes"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "It reveals that the truth about the murder comes out in this part.",
+   "index": 11,
+   "part_field": "recap",
+   "old": "After the flight from the canyon he stops for a wounded companion and hears the truth about the killing.",
+   "new": "After the flight from the canyon, he stops beside a badly wounded companion on the moonlit flat.",
+   "anchor": "Mechanically Ware’s Kid whirled the stallion and glared half-a-dozen ways at once"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "It tells how the saloon fight comes out.",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A huge bully orders the stranger thrown out of the saloon and gets far more than he asked for.",
+   "new": "A huge bully orders the stranger thrown out of the saloon, and the room waits to see what the quiet Ranger will do.",
+   "anchor": "Slowly the bartender inched toward Ware’s Kid"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "It gives away the part's ambush.",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Fetching water in a dark desert canyon, the Ranger is seized from behind.",
+   "new": "The Ranger goes for water at the Tanks, a dark desert canyon where anyone might be waiting.",
+   "anchor": "Ware’s Kid moved silently, for all his high-heeled boots"
+  }
+ ],
+ "page": {
+  "hook": "A teenaged Texas Ranger in Mexican finery rides into Dallas hunting a cold-blooded killer along the dusty frontier trail.",
+  "era": "1870s Texas frontier",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Quick and lean pulp western, heavy phonetic dialect that takes some getting used to, with long stretches of dialogue between short bursts of action.",
+  "pace": null,
+  "cast": [
+   "Ware's Kid, a small, quiet Texas Ranger of nineteen, dressed like a Mexican dandy and deadly with a carbine",
+   "Bos' Johnson, a stocky, blunt Dallas deputy carrying a grudge of his own",
+   "Bull Branch, a loud, red-faced bully who runs the saloon by fear",
+   "Simeon Rutter, a grim, black-bearded rancher whose partner was murdered",
+   "Rutter's daughter, home from convent school and desperate to leave the desert behind"
+  ],
+  "themes": [
+   "justice",
+   "judgment",
+   "loyalty",
+   "mercy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Riding into Dallas",
+    "recap": "A young Ranger arrives in the city under orders to take or bury a wanted killer.",
+    "note": "",
+    "anchor": "Ware’s Kid jogged into Dallas, coming from Austin pursuant to special orders"
+   },
+   {
+    "i": 1,
+    "label": "Asking directions",
+    "recap": "A rude loafer changes his tone very quickly once he meets the stranger's eyes.",
+    "note": "",
+    "anchor": "A drowsy idler upon a saloon porch, leaning comfortably against a post"
+   },
+   {
+    "i": 2,
+    "label": "The crime reconstructed",
+    "recap": "The Ranger goes over what is known of a rancher shot from behind a desert rock wall and robbed of seven thousand dollars.",
+    "note": "",
+    "anchor": "Piecing together the testimony of Rutter and the punchers and adding the"
+   },
+   {
+    "i": 3,
+    "label": "Trouble at the bar",
+    "recap": "A huge bully orders the stranger thrown out of the saloon and gets far more than he asked for.",
+    "note": "",
+    "anchor": "Slowly the bartender inched toward Ware’s Kid"
+   },
+   {
+    "i": 4,
+    "label": "A deputy's request",
+    "recap": "The deputy admits he staged the trouble as a test, then asks for help against a famous gang.",
+    "note": "",
+    "anchor": "Back in the sheriff’s office, Johnson turned suddenly serious again"
+   },
+   {
+    "i": 5,
+    "label": "Waiting by the tracks",
+    "recap": "The two men ride out at night and hide in the weeds where they believe the train will be stopped.",
+    "note": "",
+    "anchor": "They waited until nearly dark, then ate at a Chinese restaurant"
+   },
+   {
+    "i": 6,
+    "label": "Shots in the dark",
+    "recap": "A confused gunfight breaks out along the track, with nothing to aim at but muzzle flashes.",
+    "note": "",
+    "anchor": "The train had barely halted when there was a rattle of shots"
+   },
+   {
+    "i": 7,
+    "label": "A scar noticed",
+    "recap": "A small detail glimpsed across a railway coach upends everything the Ranger believed.",
+    "note": "",
+    "anchor": "He threw his head back and closed his eyes"
+   },
+   {
+    "i": 8,
+    "label": "Return to El Castillo",
+    "recap": "Back at the murder scene the Ranger studies the ground and is shot at from the sand dunes.",
+    "note": "",
+    "anchor": "Up out of the glaring yellow sand, the long, low, narrow barrier"
+   },
+   {
+    "i": 9,
+    "label": "The girl on the rock",
+    "recap": "At the ranch the Ranger meets the owner's homesick daughter, who wants nothing but to leave the country.",
+    "note": "",
+    "anchor": "The stallion made the incline’s top and paused for a moment, expelling"
+   },
+   {
+    "i": 10,
+    "label": "Water at the Tanks",
+    "recap": "Fetching water in a dark desert canyon, the Ranger is seized from behind.",
+    "note": "",
+    "anchor": "Ware’s Kid moved silently, for all his high-heeled boots"
+   },
+   {
+    "i": 11,
+    "label": "On the moonlit flat",
+    "recap": "After the flight from the canyon he stops for a wounded companion and hears the truth about the killing.",
+    "note": "",
+    "anchor": "Mechanically Ware’s Kid whirled the stallion and glared half-a-dozen ways at once"
+   }
+  ]
+ }
+}

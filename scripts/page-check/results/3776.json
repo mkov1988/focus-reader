@@ -1,0 +1,158 @@
+{
+ "id": "3776",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Removed a pacing hint at the trap and Barker's later-revealed suspicion; part 8 title and recap described events from the previous part.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints at the climactic trap",
+   "old": "The Birlstone opening is talky and deductive, then the Vermissa story turns brisk and eventful with violence, tense confrontations, and a trap, before a quieter closing exchange.",
+   "new": "The Birlstone opening is talky and deductive, then the Vermissa story turns brisk and eventful with violence and tense confrontations, before a quieter closing exchange."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "his suspect account is a later discovery",
+   "index": 5,
+   "old": "Cecil Barker, a tall friend of the Birlstone householder whose account seems rehearsed",
+   "new": "Cecil Barker, a tall friend of the Birlstone householder"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Crow Hill happens before this part",
+   "index": 8,
+   "part_field": "label",
+   "old": "Crow Hill",
+   "new": "Orders From the Delegate",
+   "anchor": "It would appear that when the County Delegate had sent"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after Crow Hill, on the Delegate's demand",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Lodge assassins carry out a deadly plan at the Crow Hill mine, and the lodge celebrates another night's work.",
+   "new": "The lodge's violence spreads beyond Vermissa, and McMurdo is entrusted with a dangerous job of his own.",
+   "anchor": "It would appear that when the County Delegate had sent"
+  }
+ ],
+ "page": {
+  "hook": "Holmes receives a cryptic letter in a secret cipher, and Watson watches him treat it with grave seriousness.",
+  "era": "Victorian London breakfast-table mystery",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "eerie"
+  ],
+  "pacing": "The Birlstone opening is talky and deductive, then the Vermissa story turns brisk and eventful with violence, tense confrontations, and a trap, before a quieter closing exchange.",
+  "pace": 4,
+  "cast": [
+   "Sherlock Holmes, the consulting detective who is handed a cipher warning of danger",
+   "Dr. Watson, Holmes's friend and the narrator of the Birlstone case",
+   "Inspector MacDonald, a Scotland Yard detective who brings the case to Holmes",
+   "Jack McMurdo, an Irish newcomer to the coal valley of Vermissa",
+   "Boss McGinty, the Bodymaster of the Vermissa lodge and a feared local power",
+   "Cecil Barker, a tall friend of the Birlstone householder whose account seems rehearsed"
+  ],
+  "themes": [
+   "fear",
+   "loyalty",
+   "deception",
+   "justice",
+   "secrecy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Coded Warning",
+    "recap": "Holmes and Watson puzzle over a cipher sent by an informant, warning of danger to a man named Douglas, until news interrupts their breakfast.",
+    "note": "",
+    "anchor": "\"I should do so,\" Sherlock Holmes remarked impatiently. I believe"
+   },
+   {
+    "i": 1,
+    "label": "The Moated Manor",
+    "recap": "Watson describes the Sussex village of Birlstone, its old moated Manor House, and the Douglases who live there.",
+    "note": "",
+    "anchor": "The village of Birlstone is a small and very ancient"
+   },
+   {
+    "i": 2,
+    "label": "Evidence in the Study",
+    "recap": "Holmes and the police examine the scene of the crime, and contradictions begin to appear in the household's accounts.",
+    "note": "",
+    "anchor": "At three in the morning the chief Sussex detective, obeying"
+   },
+   {
+    "i": 3,
+    "label": "A Stranger Arrives",
+    "recap": "In 1875 an Irishman named McMurdo travels into a grim coal valley, where two policemen warn him about the local lodge.",
+    "note": "",
+    "anchor": "The oil lamps had just been lit in the leading"
+   },
+   {
+    "i": 4,
+    "label": "Settling In Vermissa",
+    "recap": "McMurdo makes a home in Vermissa, gets to know the townsfolk, and is drawn into the lodge's secret society.",
+    "note": "",
+    "anchor": "On the day following the evening which had contained so"
+   },
+   {
+    "i": 5,
+    "label": "Trouble With the Boss",
+    "recap": "A frightened lodge member confides in McMurdo, and the boss's suspicion grows as the mine police act over an attack on a newspaper editor.",
+    "note": "",
+    "anchor": "When McMurdo awoke next morning he had good reason to"
+   },
+   {
+    "i": 6,
+    "label": "Rising in Favour",
+    "recap": "McMurdo's standing among the lodge grows, while the father of the woman he loves bars him from the house.",
+    "note": "",
+    "anchor": "If anything had been needed to give an impetus to"
+   },
+   {
+    "i": 7,
+    "label": "Two Guests",
+    "recap": "On the lodge's orders, two silent strangers arrive at McMurdo's boarding house, and their reluctance to explain their business causes unease.",
+    "note": "",
+    "anchor": "One day Scanlan, who was McMurdo's fellow boarder, received a"
+   },
+   {
+    "i": 8,
+    "label": "Crow Hill",
+    "recap": "Lodge assassins carry out a deadly plan at the Crow Hill mine, and the lodge celebrates another night's work.",
+    "note": "",
+    "anchor": "It would appear that when the County Delegate had sent"
+   },
+   {
+    "i": 9,
+    "label": "A Whispered Fear",
+    "recap": "Morris tells McMurdo that a detective may be on the lodge's trail, and the lodge's leaders must decide how to respond.",
+    "note": "",
+    "anchor": "It was the height of the reign of terror. McMurdo,"
+   },
+   {
+    "i": 10,
+    "label": "The Gathering",
+    "recap": "The lodge's leaders assemble at McMurdo's house one evening to deal with the danger they believe is closing in.",
+    "note": "",
+    "anchor": "As McMurdo had said, the house in which he lived"
+   },
+   {
+    "i": 11,
+    "label": "Holmes Reflects",
+    "recap": "Back in Baker Street, Watson reports Holmes's response to news about the fate of John Douglas.",
+    "note": "",
+    "anchor": "The police trial had passed, in which the case of"
+   }
+  ]
+ }
+}

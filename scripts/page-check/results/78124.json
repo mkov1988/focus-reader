@@ -1,0 +1,142 @@
+{
+ "id": "78124",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The last part's title and recap gave away the book's final punchline; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the book's closing joke before the part is read",
+   "index": 11,
+   "part_field": "label",
+   "old": "The end of History",
+   "new": "The Great War",
+   "anchor": "The Great War was between Germany and America and was thus fought"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the final part comes out",
+   "index": 11,
+   "part_field": "recap",
+   "old": "A last war is fought, a peace is signed in the Chamber of Horrors at Versailles, and History stops.",
+   "new": "The Great War is fought in Belgium for a great many Causes, and a peace must somehow be made at Versailles.",
+   "anchor": "The Great War was between Germany and America and was thus fought"
+  }
+ ],
+ "page": {
+  "hook": "A gleefully garbled romp through English history, comprising all the parts you can remember, five Bad Kings and two Genuine Dates.",
+  "era": "Britain, 55 B.C. onward",
+  "voice": "third-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "adventurous"
+  ],
+  "pacing": "Very fast and very short: two-page chapters, mock footnotes and surprise exam papers, with a joke in almost every line, which reads best in small helpings.",
+  "pace": null,
+  "cast": [
+   "Julius Cæsar, the memorable Roman Emperor who lands at Thanet like every other successful invader",
+   "Woadicea, the dashing queen under whom the Ancient Britons fight painted true blue",
+   "Alfred the Cake, the first Good King, on no account to be confused with King Arthur",
+   "William the Conqueror (1066), fond of animals and of everybody else's possessions",
+   "Henry VIII, a strong King with a very strong sense of humour and VIII wives"
+  ],
+  "themes": [
+   "memory",
+   "England",
+   "satire",
+   "schooling"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cæsar lands at Thanet",
+    "recap": "Rome invades Britain twice, beats the woad-painted natives by unfair means, and settles down to build roads and baths.",
+    "note": "",
+    "anchor": "Julius Cæsar advanced very energetically, throwing his cavalry several thousands of paces"
+   },
+   {
+    "i": 1,
+    "label": "Waves of invaders",
+    "recap": "The legions leave and Britain is overrun by successive waves of Picts, Saxons and Jutes until the country is renamed England.",
+    "note": "",
+    "anchor": "The withdrawal of the Roman legions to take part in"
+   },
+   {
+    "i": 2,
+    "label": "A wave of saints",
+    "recap": "A papal pun sends missionaries across the sea, and the island fills with improbable saints and interchangeable Egg-Kings.",
+    "note": "",
+    "anchor": "Noticing some fair-haired children in the slave market one morning, Pope Gregory"
+   },
+   {
+    "i": 3,
+    "label": "Alfred and the cakes",
+    "recap": "The first Good King is carefully distinguished from King Arthur, and the cake-burning story is dismissed on strictly logical grounds.",
+    "note": "",
+    "anchor": "King Alfred was the first Good King, with the exception of Good"
+   },
+   {
+    "i": 4,
+    "label": "Ten Sixty-six",
+    "recap": "The other memorable date brings a conquest, an inventory of everybody's possessions, and some very conquering laws about the forests.",
+    "note": "",
+    "anchor": "When William the Conqueror landed he lay down on the beach and"
+   },
+   {
+    "i": 5,
+    "label": "Robin Hood in Greenwood",
+    "recap": "An outlaw with a longbow, a horn and a band of Merrie Men spends his whole career shooting at one sheriff.",
+    "note": "",
+    "anchor": "About this time the memorable hero Robin Hood flourished in a romantic"
+   },
+   {
+    "i": 6,
+    "label": "The tennis balls",
+    "recap": "A conciliatory gift of tennis balls provokes an invasion of France and a war conveniently sized at a hundred years.",
+    "note": "",
+    "anchor": "Edward III had a very romantic reign which he began by confining"
+   },
+   {
+    "i": 7,
+    "label": "Bluff King Hal",
+    "recap": "A king with eight wives invents a guessing game his ministers play kneeling, with their heads on a block of wood.",
+    "note": "",
+    "anchor": "Henry VIII was a strong King with a very strong sense of"
+   },
+   {
+    "i": 8,
+    "label": "The wave of beards",
+    "recap": "The Elizabethan age arrives with courtly nicknames, dropped overcoats and a sudden national outbreak of beards.",
+    "note": "",
+    "anchor": "Although this memorable Queen was a man, she was constantly addressed by"
+   },
+   {
+    "i": 9,
+    "label": "Cavaliers and Roundheads",
+    "recap": "The Central Period of English History opens as gay attire and sombre garments make a civil war inevitable.",
+    "note": "",
+    "anchor": "With the ascension of Charles I to the throne we come at"
+   },
+   {
+    "i": 10,
+    "label": "A compulsory tea-party",
+    "recap": "An enforced tea-party at Boston goes wrong, and the Americans keep pouring things into the harbour until they are quite independent.",
+    "note": "",
+    "anchor": "One day when George III was insane he heard that the Americans"
+   },
+   {
+    "i": 11,
+    "label": "The end of History",
+    "recap": "A last war is fought, a peace is signed in the Chamber of Horrors at Versailles, and History stops.",
+    "note": "",
+    "anchor": "The Great War was between Germany and America and was thus fought"
+   }
+  ]
+ }
+}

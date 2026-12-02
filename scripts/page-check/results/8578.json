@@ -1,0 +1,105 @@
+{
+ "id": "8578",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the last part's title gave away the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the prisoner's final answer, the book's ending",
+   "index": 7,
+   "part_field": "label",
+   "old": "The Silent Kiss",
+   "new": "How the Poem Ends",
+   "anchor": "\"My intention is to end it with the following scene:"
+  }
+ ],
+ "page": {
+  "hook": "Ivan spins a haunting parable of Christ returning during the Spanish Inquisition.",
+  "era": "16th-century Seville",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "grim"
+  ],
+  "pacing": "A brief, vivid opening in the crowded square gives way to long, dense monologues, so the book reads as slow, talky, argument-heavy philosophy more than action.",
+  "pace": 2,
+  "cast": [
+   "Ivan, the atheist brother who tells the poem",
+   "Alyosha, the young devout brother who listens",
+   "The Grand Inquisitor, a ninety-year-old cardinal who rules the city's faith",
+   "The stranger, a silent figure who draws the crowd",
+   "The blind man, who meets the stranger in the square",
+   "The bereaved mother, who comes to him in grief"
+  ],
+  "themes": [
+   "freedom",
+   "faith",
+   "authority",
+   "doubt",
+   "power"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Poem Set Aside",
+    "recap": "Ivan tells his brother Alyosha about a poem he once composed, set in sixteenth-century Spain, when poets brought heavenly beings down to earth.",
+    "note": "",
+    "anchor": "\"Quite impossible, as you see, to start without an introduction,\""
+   },
+   {
+    "i": 1,
+    "label": "The Crowd Gathers",
+    "recap": "A silent stranger appears among the people in a crowded square, and his presence stirs them while a powerful old churchman watches.",
+    "note": "",
+    "anchor": "\"He comes silently and unannounced; yet all--how strange--yea, all recognize"
+   },
+   {
+    "i": 2,
+    "label": "Night in the Cell",
+    "recap": "In the dark of night, the old Inquisitor goes alone into the prison cell where the stranger is held and starts to speak.",
+    "note": "",
+    "anchor": "\"The day wanes, and night--a dark, hot breathless Spanish night--creeps"
+   },
+   {
+    "i": 3,
+    "label": "The Cost of Freedom",
+    "recap": "The Inquisitor charges his prisoner with burdening people with a freedom they cannot carry, and claims the Church has set this right.",
+    "note": "",
+    "anchor": "\"'Hast thou the right to divulge to us a single"
+   },
+   {
+    "i": 4,
+    "label": "Three Temptations Reconsidered",
+    "recap": "The old man goes back over the temptations in the wilderness, arguing about bread, choice, and what people truly need.",
+    "note": "",
+    "anchor": "\"'Decide then thyself.' sternly proceeded the Inquisitor, 'which of ye"
+   },
+   {
+    "i": 5,
+    "label": "A Kingdom of Lies",
+    "recap": "The Inquisitor describes how the Church governs humanity, and he declares what he means to do with his prisoner at dawn.",
+    "note": "",
+    "anchor": "\"'Thou couldst accept the glaive of Caesar Thyself; why didst"
+   },
+   {
+    "i": 6,
+    "label": "Alyosha Objects",
+    "recap": "Alyosha interrupts Ivan's telling, troubled by the poem and doubting that such an Inquisitor could really exist.",
+    "note": "",
+    "anchor": "\"But all that is absurd!\" suddenly exclaimed Alyosha, who had"
+   },
+   {
+    "i": 7,
+    "label": "The Silent Kiss",
+    "recap": "Ivan describes how the long night's confrontation draws to a close, and what the prisoner does in answer to the old man.",
+    "note": "",
+    "anchor": "\"My intention is to end it with the following scene:"
+   }
+  ]
+ }
+}

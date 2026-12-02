@@ -1,0 +1,134 @@
+{
+ "id": "700",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The voice was wrong (the novel is mostly third-person), and one part title hinted at the coming theft plot.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Only the opening chapters are first-person; the rest of the novel is third-person",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The title signals the theft plot that unfolds in this part",
+   "index": 7,
+   "part_field": "label",
+   "old": "Office Gloom and Theft",
+   "new": "Gloom at the Law Office",
+   "anchor": "A day or two after the Quilp tea-party at the"
+  }
+ ],
+ "page": {
+  "hook": "A gentle girl and her failing grandfather flee debt and a grasping dwarf across England.",
+  "era": "Victorian England",
+  "voice": "first-person",
+  "moods": [
+   "tragic",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A leisurely, digressive Dickens novel that mixes comic set pieces with long stretches of sorrowful travel, then tightens into a brisk, tense final third.",
+  "pace": 3,
+  "cast": [
+   "Nell, a small, devoted girl who keeps house for her grandfather",
+   "Her grandfather, an old curiosity dealer worn down by secret anxieties",
+   "Kit Nubbles, a shock-headed, good-natured servant boy",
+   "Daniel Quilp, a cruel, grotesque dwarf and moneylender",
+   "Dick Swiveller, Fred's cheerful, idle friend",
+   "Sampson Brass, a sly, obsequious attorney who serves Quilp"
+  ],
+  "themes": [
+   "innocence",
+   "greed",
+   "poverty",
+   "loyalty",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An Old Man's Walk",
+    "recap": "A night walker finds a lost girl, Nell, and takes her home to her grandfather's crowded curiosity shop, where something troubles the old man.",
+    "note": "",
+    "anchor": "Although I am an old man, night is generally my"
+   },
+   {
+    "i": 1,
+    "label": "Quilp's Hold",
+    "recap": "The grandfather falls gravely ill, and the moneylender Quilp moves into the shop with his lawyer while Nell tends the old man alone.",
+    "note": "",
+    "anchor": "Quiet and solitude were destined to hold uninterrupted rule no"
+   },
+   {
+    "i": 2,
+    "label": "Leaving the City Behind",
+    "recap": "At dawn Nell and her grandfather set out from London on foot, uneasy about who may follow and eager to put distance behind them.",
+    "note": "",
+    "anchor": "Often, while they were yet pacing the silent streets of"
+   },
+   {
+    "i": 3,
+    "label": "Jarley's Wax-Work Show",
+    "recap": "Nell takes up a new life as an assistant in Mrs Jarley's travelling wax-work show, learning to guide visitors past the figures.",
+    "note": "",
+    "anchor": "Sleep hung upon the eyelids of the child so long,"
+   },
+   {
+    "i": 4,
+    "label": "Visit to the School",
+    "recap": "Nell carries Mrs Jarley's bills to a girls' boarding school, where the headmistress lectures her in public about her station.",
+    "note": "",
+    "anchor": "The proposed expedition being one of paramount importance, Mrs Jarley"
+   },
+   {
+    "i": 5,
+    "label": "Flight in the Night",
+    "recap": "Haunted by fear of what her grandfather may do, Nell wakes him and urges them to leave at once under cover of darkness.",
+    "note": "",
+    "anchor": "She went back to her own room, and tried to"
+   },
+   {
+    "i": 6,
+    "label": "Schoolmaster on the Road",
+    "recap": "Worn out from walking, the child meets a kindly schoolmaster on the road, and he takes her to an inn to be cared for.",
+    "note": "",
+    "anchor": "It was the poor schoolmaster. No other than the poor"
+   },
+   {
+    "i": 7,
+    "label": "Office Gloom and Theft",
+    "recap": "In the law office Swiveller broods while Brass and his sister Sally whisper over missing money, and a bank note lies on the desk.",
+    "note": "",
+    "anchor": "A day or two after the Quilp tea-party at the"
+   },
+   {
+    "i": 8,
+    "label": "A Night in the Cell",
+    "recap": "Locked up and troubled over what his friends will think of him, Kit is visited through the bars by his mother and the children.",
+    "note": "",
+    "anchor": "Let moralists and philosophers say what they may, it is"
+   },
+   {
+    "i": 9,
+    "label": "Richard Falls Ill",
+    "recap": "Dick Swiveller's idle, self-indulgent life catches up with him, and he sinks into a raging fever while matters elsewhere remain unsettled.",
+    "note": "",
+    "anchor": "But the lives of gentlemen devoted to such pleasures as"
+   },
+   {
+    "i": 10,
+    "label": "The Net Tightens",
+    "recap": "As Brass's part in the plot comes under pressure, the gentlemen plan their next move and Quilp prepares to flee.",
+    "note": "",
+    "anchor": "‘Sir,’ said Dick, sobbing and laughing together, ‘you may. For,"
+   }
+  ]
+ }
+}

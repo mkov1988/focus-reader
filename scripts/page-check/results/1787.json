@@ -1,0 +1,142 @@
+{
+ "id": "1787",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook mentioned the edition. Part 3's title and recap described the ghost scene that comes before it. Part 7 placed Laertes' return, which happens in an earlier part.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "talks about the digital edition and notes, not the book",
+   "old": "Shakespeare's tragedy of a Danish prince, in a digital edition with notes on its archaic spellings.",
+   "new": "Shakespeare's tragedy of a Danish prince who, mourning his father, is visited by a ghost and must decide whether and how to act."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after the ghost has spoken, with the oath of secrecy",
+   "index": 3,
+   "part_field": "label",
+   "old": "Hamlet Alone with the Ghost",
+   "new": "Sworn to Silence",
+   "anchor": "Ghost. Swear. Ham. Aha boy, say'st thou so? Art thou"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the ghost's telling, which happens before this part begins",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Hamlet follows the apparition away from his friends and hears what it has to tell him about his father's death.",
+   "new": "Hamlet swears his friends to secrecy; soon Ophelia reports his strange behaviour, and the king summons old schoolfellows to probe him.",
+   "anchor": "Ghost. Swear. Ham. Aha boy, say'st thou so? Art thou"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Laertes is already back when this part begins",
+   "index": 7,
+   "part_field": "label",
+   "old": "Laertes Returns",
+   "new": "The King and Laertes",
+   "anchor": "King. Now must your conscience my acquittance seal, And You"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "his return happened in the previous part",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Laertes comes back to Denmark in anger, and Claudius sees a way to use him against Hamlet.",
+   "new": "Claudius wins over the grieving, furious Laertes and plots with him against Hamlet, who is on his way back to Denmark.",
+   "anchor": "King. Now must your conscience my acquittance seal, And You"
+  }
+ ],
+ "page": {
+  "hook": "Shakespeare's tragedy of a Danish prince, in a digital edition with notes on its archaic spellings.",
+  "era": "Renaissance Denmark, royal court",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "grim"
+  ],
+  "pacing": "Long soliloquies and courtly talk alternate with sudden violence, so the play moves in sharp bursts of dread followed by long stillness.",
+  "pace": 4,
+  "cast": [
+   "Hamlet, Prince of Denmark, grieving the death of his father the king",
+   "Claudius, King of Denmark and Hamlet's uncle, newly married to the queen",
+   "Gertrude, Queen of Denmark and Hamlet's mother",
+   "Horatio, Hamlet's loyal friend and fellow scholar",
+   "Polonius, the king's Lord Chamberlain and a meddling courtier",
+   "Ophelia, Polonius's daughter, whom Hamlet has courted"
+  ],
+  "themes": [
+   "revenge",
+   "madness",
+   "grief",
+   "corruption",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Night Watch on the Platform",
+    "recap": "On the cold battlements of Elsinore, nervous sentries change the watch and wait for something that has frightened them before.",
+    "note": "",
+    "anchor": "Enter two Sentinels-[first,] Francisco, [who paces up and down at"
+   },
+   {
+    "i": 1,
+    "label": "Something Walks at Night",
+    "recap": "Horatio joins the watch to see for himself the apparition the guards describe, and tries to make it speak.",
+    "note": "",
+    "anchor": "Mar. Peace! break thee off! Look where it comes again!"
+   },
+   {
+    "i": 2,
+    "label": "The Court and Hamlet's Grief",
+    "recap": "Claudius and Gertrude urge Hamlet to leave off mourning his father, while Hamlet, alone, is bitter about his mother's quick remarriage.",
+    "note": "",
+    "anchor": "Flourish. [Enter Claudius, King of Denmark, Gertrude the Queen, Hamlet,"
+   },
+   {
+    "i": 3,
+    "label": "Hamlet Alone with the Ghost",
+    "recap": "Hamlet follows the apparition away from his friends and hears what it has to tell him about his father's death.",
+    "note": "",
+    "anchor": "Ghost. Swear. Ham. Aha boy, say'st thou so? Art thou"
+   },
+   {
+    "i": 4,
+    "label": "Polonius Plans a Meeting",
+    "recap": "Polonius believes love for Ophelia explains Hamlet's strange behaviour and arranges to observe him in secret with the king.",
+    "note": "",
+    "anchor": "This, in obedience, hath my daughter shown me; And more"
+   },
+   {
+    "i": 5,
+    "label": "The Play Within the Play",
+    "recap": "Hamlet has travelling players stage a scene echoing his father's death and watches the king closely for any reaction.",
+    "note": "",
+    "anchor": "ACT III. Scene I. Elsinore. A room in the Castle."
+   },
+   {
+    "i": 6,
+    "label": "Mother and Son",
+    "recap": "Hamlet confronts Gertrude in her chamber, unaware that someone is hidden there listening to their quarrel.",
+    "note": "",
+    "anchor": "Pol. He will come straight. Look you lay home to"
+   },
+   {
+    "i": 7,
+    "label": "Laertes Returns",
+    "recap": "Laertes comes back to Denmark in anger, and Claudius sees a way to use him against Hamlet.",
+    "note": "",
+    "anchor": "King. Now must your conscience my acquittance seal, And You"
+   }
+  ]
+ }
+}

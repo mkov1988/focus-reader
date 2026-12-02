@@ -1,0 +1,106 @@
+{
+ "id": "76208",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Mostly fine; one recap misdescribed the deputy as undecided when the part opens with him quitting.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Mills quits at the very start of this part; it is not something he still has to decide",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Deputy Joe Mills, troubled by how the sheriff has treated his family, argues with him and must decide whether to stay.",
+   "new": "Deputy Joe Mills, disgusted by how Deming treated his wife and the sick hobo, quits on the spot and tells the sheriff what he thinks.",
+   "anchor": "The deputy got slowly from his chair and put on"
+  }
+ ],
+ "page": {
+  "hook": "In a scorching desert county, an iron-handed sheriff who jailed his own son faces the slow reckoning his rigid justice has earned.",
+  "era": "American desert West",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "Spare, plain prose moves through steady scenes of a town breaking apart, then tightens into a feverish, eventful chase across the desert.",
+  "pace": 4,
+  "cast": [
+   "Jim \"Duty\" Deming, the rigid, iron-handed sheriff of Calor who puts the law above his family",
+   "Mrs. Deming, his wife, who is leaving him",
+   "Joe Mills, Deming's loyal deputy",
+   "Red Cowan, a copper-haired cowboy from the JB outfit, wanted for murder",
+   "Harry Deming, the sheriff's son, sent to prison for cattle theft",
+   "Slim Delong, a cowboy who brings news of the shooting"
+  ],
+  "themes": [
+   "duty",
+   "justice",
+   "family",
+   "pride",
+   "redemption"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Heat of the Valley",
+    "recap": "In the barren, wind-scoured Bitter Water Valley, life is hard and the heat sets the tone for the small desert town of Calor.",
+    "note": "",
+    "anchor": "It was always hot in the Bitter Water Valley, and"
+   },
+   {
+    "i": 1,
+    "label": "Parting at the Station",
+    "recap": "Mrs. Deming waits to leave the town for good, and a bitter exchange with her husband the sheriff turns on their children and his devotion to duty.",
+    "note": "",
+    "anchor": "The telegraph wires hummed in the hot wind, and there"
+   },
+   {
+    "i": 2,
+    "label": "A Stowaway Seized",
+    "recap": "Sheriff Deming pulls a dirty, ailing vagrant off a moving train and hauls him toward the jail, ignoring the man's pleas.",
+    "note": "",
+    "anchor": "Duty Deming walked down to a box-car and hunched on"
+   },
+   {
+    "i": 3,
+    "label": "The Deputy's Quarrel",
+    "recap": "Deputy Joe Mills, troubled by how the sheriff has treated his family, argues with him and must decide whether to stay.",
+    "note": "",
+    "anchor": "The deputy got slowly from his chair and put on"
+   },
+   {
+    "i": 4,
+    "label": "Word from the Ranch",
+    "recap": "The prisoner's illness worries the town, the jail is closed off, and news comes that a ranch owner has been shot.",
+    "note": "",
+    "anchor": "Several days passed in which Deming was obliged to run"
+   },
+   {
+    "i": 5,
+    "label": "Riding the Lava",
+    "recap": "Deming sets out alone after the suspected killer across waterless lava country, unwell and poorly supplied, with his strength starting to fail.",
+    "note": "",
+    "anchor": "The sheriff did not hurry his horse. He swung in"
+   },
+   {
+    "i": 6,
+    "label": "Night Ride",
+    "recap": "Through the night a rider carries the weakened sheriff across the desert toward an abandoned ranch, reaching it as day breaks.",
+    "note": "",
+    "anchor": "And all through the night they wended their way through"
+   },
+   {
+    "i": 7,
+    "label": "Fever and the Gun",
+    "recap": "Half-blind and burning with fever, Deming takes up his weapon to go after the man he believes he has been hunting.",
+    "note": "",
+    "anchor": "Where was Red Cowan, he wondered? Where had he gone?"
+   }
+  ]
+ }
+}

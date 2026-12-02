@@ -1,0 +1,154 @@
+{
+ "id": "76546",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was wrong (1920s instead of 1910s), one part title described the text instead of the book, and two late recaps hinted at how their parts come out.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "The novel was published in 1916 and set in its own day.",
+   "old": "1920s America",
+   "new": "1910s America"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The title describes the text's chapter structure, not the book.",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter Sixteen Opens",
+   "new": "In the Old Lady's Room",
+   "anchor": "It was a big, dim, carpeted room, with long windows"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "It tells what became of the necklace, which is how this part comes out.",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A captured intruder explains his plan and what he did with the necklace, while hinting at trouble for the family.",
+   "new": "The captured intruder, transformed by a bath and a fine suit, settles in to give the narrator and Mr. Smith his account.",
+   "anchor": "As usual, Mr. Smith turned out to be right. You"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Pairing Judy and Bill in the grandmother's plan hints at how the wedding question ends.",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Victoria urges the narrator to help call off the wedding, but Mrs. Corbin has her own plan for Judy and Bill.",
+   "new": "Victoria urges the narrator to help call off the wedding, but old Mrs. Corbin, still in command, has ideas of her own.",
+   "anchor": "We made a rather silent meal, served imperturbably by Belden."
+  }
+ ],
+ "page": {
+  "hook": "A priceless pearl necklace, publicly promised as a wedding gift, tempts thieves and draws a sharp-witted narrator and a canny boy into intrigue.",
+  "era": "1920s America",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "cozy",
+   "funny"
+  ],
+  "pacing": "Quick and gripping, with short whispered exchanges and mounting secrecy that build to a long, sharply witty reckoning and a comic burglar scene.",
+  "pace": 4,
+  "cast": [
+   "Punch, the thirteen-year-old Corbin boy, observant and fiercely loyal to his sister",
+   "Judy Corbin, Punch's headstrong older sister, engaged to Bruce Applebury",
+   "The narrator, a lame, sharp-witted friend of the family living at the cottage",
+   "Victoria Corbin, Punch and Judy's anxious, secretive mother",
+   "Mrs. Corbin, the old, imperious grandmother who owns the pearl necklace",
+   "Bill Grant, Bruce's cousin, a would-be writer with a past with Judy"
+  ],
+  "themes": [
+   "secrets",
+   "loyalty",
+   "marriage",
+   "theft",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Question About Pearls",
+    "recap": "Punch asks the narrator what his grandmother's famous necklace is worth, and talk turns to a newspaper story naming it a wedding gift.",
+    "note": "",
+    "anchor": "“How much do you suppose it’s really worth?” Punch wanted"
+   },
+   {
+    "i": 1,
+    "label": "Sentry Duty on the Stairs",
+    "recap": "As wedding guests arrive, Punch keeps watch outside his grandmother's room, and a shaken Judy asks for his loyalty.",
+    "note": "",
+    "anchor": "A saving idea occurred to Punch. His grandmother’s room up-stairs"
+   },
+   {
+    "i": 2,
+    "label": "Visit at the Cottage",
+    "recap": "Victoria asks the narrator to look after an old guest, Mr. Smith, while Judy and Bill arrive at the summer-house with a secret.",
+    "note": "",
+    "anchor": "It was from Victoria that I learned of the return"
+   },
+   {
+    "i": 3,
+    "label": "Afternoon of Suspicion",
+    "recap": "Alone and uneasy, the narrator puzzles over Judy's behavior and hears from Mr. Smith that the necklace may not be genuine.",
+    "note": "",
+    "anchor": "It was the thought of Judy that made me change"
+   },
+   {
+    "i": 4,
+    "label": "Visitors at Dawn",
+    "recap": "Woken before dawn by a whispered call, the narrator finds Judy and Bill at his door, asking for help.",
+    "note": "",
+    "anchor": "I got my cue at five minutes past four the"
+   },
+   {
+    "i": 5,
+    "label": "Return to The Oaks",
+    "recap": "After Bruce reports the necklace stolen, the narrator and Judy drive back to The Oaks, where Bill's whereabouts are unknown.",
+    "note": "",
+    "anchor": "We made up for lost time once we got started."
+   },
+   {
+    "i": 6,
+    "label": "Chapter Sixteen Opens",
+    "recap": "Mrs. Corbin summons Mr. Smith and the narrator and confronts Bruce about a bargain and the necklace.",
+    "note": "",
+    "anchor": "It was a big, dim, carpeted room, with long windows"
+   },
+   {
+    "i": 7,
+    "label": "Bruce Under Questioning",
+    "recap": "Bruce is pressed on his belief that Bill took the necklace, and Mr. Smith begins to examine his account of the night.",
+    "note": "",
+    "anchor": "“Yes,” he said, “I told her. She’d met me at"
+   },
+   {
+    "i": 8,
+    "label": "Some Must Watch",
+    "recap": "Bruce demands a search of the house, and the hunt moves upstairs to the billiard room, where Punch stands guard.",
+    "note": "",
+    "anchor": "I looked at Bruce in astonishment. In everything but the"
+   },
+   {
+    "i": 9,
+    "label": "Peacock Feathers",
+    "recap": "A captured intruder explains his plan and what he did with the necklace, while hinting at trouble for the family.",
+    "note": "",
+    "anchor": "As usual, Mr. Smith turned out to be right. You"
+   },
+   {
+    "i": 10,
+    "label": "The Autocrat",
+    "recap": "Victoria urges the narrator to help call off the wedding, but Mrs. Corbin has her own plan for Judy and Bill.",
+    "note": "",
+    "anchor": "We made a rather silent meal, served imperturbably by Belden."
+   }
+  ]
+ }
+}

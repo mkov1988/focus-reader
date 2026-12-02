@@ -1,0 +1,109 @@
+{
+ "id": "17851",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 1's title and recap described the earlier hiring-out rather than the recall to be sold that opens the part; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens with Mary called back from Mrs. Pruden's to be sold, not being hired out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Mary is hired out to another household while her master's family faces money troubles and a coming wedding.",
+   "new": "Called home from Mrs. Pruden's, Mary learns her master means to sell her and two sisters to pay for his coming marriage.",
+   "anchor": "I staid at Mrs. Pruden's about three months after this;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens with her leaving the hired place, not being hired away",
+   "index": 1,
+   "part_field": "label",
+   "old": "Hired Away",
+   "new": "Leaving Mrs. Pruden's",
+   "anchor": "I staid at Mrs. Pruden's about three months after this;"
+  }
+ ],
+ "page": {
+  "hook": "The searing firsthand testimony of a West Indian woman born into slavery, recounting the bonds, cruelties, and endurance of her life.",
+  "era": "early 1800s West Indies",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "The early chapters move quickly through separations and beatings, while the supplement shifts into slower, argued prose that weighs evidence and testimony.",
+  "pace": 4,
+  "cast": [
+   "Mary Prince, an enslaved woman born in Bermuda who tells her own story",
+   "Mrs. Williams, Mary's kind first mistress in Bermuda",
+   "Miss Betsey Williams, a young girl who plays with Mary and later owns her",
+   "Mary's mother, an enslaved household worker with several children",
+   "Mr. John Wood, an owner who takes Mary to Antigua and London",
+   "Daniel James, a free carpenter and cooper"
+  ],
+  "themes": [
+   "Bondage",
+   "Family",
+   "Cruelty",
+   "Freedom",
+   "Endurance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Bermuda Childhood",
+    "recap": "Mary is born into an enslaved household in Bermuda and passes with her mother into a family where a young mistress befriends her.",
+    "note": "",
+    "anchor": "I was born at Brackish-Pond, in Bermuda, on a farm"
+   },
+   {
+    "i": 1,
+    "label": "Hired Away",
+    "recap": "Mary is hired out to another household while her master's family faces money troubles and a coming wedding.",
+    "note": "",
+    "anchor": "I staid at Mrs. Pruden's about three months after this;"
+   },
+   {
+    "i": 2,
+    "label": "The Salt Ponds",
+    "recap": "Mary is sent to work in Mr. D----'s salt works, where the labour is punishing and the workers face constant cruelty.",
+    "note": "",
+    "anchor": "When we went ashore at the Grand Quay, the captain"
+   },
+   {
+    "i": 3,
+    "label": "Crossing to Antigua",
+    "recap": "Mary goes to Antigua with Mr. Wood and his household, where she falls ill and her mistress grows harsher.",
+    "note": "",
+    "anchor": "Mr. Wood took me with him to Antigua, to the"
+   },
+   {
+    "i": 4,
+    "label": "Life in England",
+    "recap": "Mary travels to England with the Woods, where her illness and the heavy washing demanded of her strain her place in the household.",
+    "note": "",
+    "anchor": "Shortly after, the cook left them, and then matters went"
+   },
+   {
+    "i": 5,
+    "label": "The Editor's Supplement",
+    "recap": "Thomas Pringle recounts the Anti-Slavery Society's efforts on Mary's behalf and the resistance they meet.",
+    "note": "",
+    "anchor": "The case having been submitted, by desire of the Anti-Slavery"
+   },
+   {
+    "i": 6,
+    "label": "Argument and Testimony",
+    "recap": "The editor answers Mr. Wood's accusations against Mary and argues about slavery more broadly, followed by the narrative of Asa-Asa.",
+    "note": "",
+    "anchor": "But after all, Mary's character, important though its exculpation be"
+   }
+  ]
+ }
+}

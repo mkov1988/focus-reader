@@ -1,0 +1,327 @@
+{
+ "id": "78025",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and era stopped at 1800 though the book runs much later. Several part notes did not match their text, and seven parts had no note at all.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the book runs well past Jefferson, through the Civil War era",
+   "old": "A sweeping interpretation of the ideas that shaped America, from Puritan New England to Jefferson, told through its thinkers and their quarrels.",
+   "new": "A sweeping interpretation of the ideas that shaped America, from Puritan New England through the Civil War era, told through its thinkers and their quarrels."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "covers far beyond 1800",
+   "old": "Colonial America, 1620-1800",
+   "new": "Colonial times to 1920"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is notes on Edwards, not the Revolution",
+   "index": 6,
+   "part_field": "note",
+   "old": "Background causes of the Revolution and the colonial argument over Parliament's authority.",
+   "new": "Notes on Jonathan Edwards and the doctrine of God's sovereignty.",
+   "anchor": "Chapter 4. [167] For a statement of the doctrine, see"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "The South's turn to slavery and cotton, and Calhoun's defense of the slave economy.",
+   "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "The rising West: Clay's Whiggery, Jackson's agrarian liberalism and other western spokesmen.",
+   "anchor": "Part III The Romance of the West I. New Worlds"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 14,
+   "part_field": "note",
+   "old": "",
+   "new": "Philadelphia and New York culture, beginning with Brockden Brown and French liberal ideas.",
+   "anchor": "Book II: The Mind of the Middle East A product"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Old Boston's Federalist conservatism and Fisher Ames's Tie-Wig School.",
+   "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "The rise of New England liberalism, with Unitarianism challenging Calvinism.",
+   "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "The origins of Transcendentalism and Emerson as its critic.",
+   "anchor": "Part III The Romance of the West I. New Worlds"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "Brahmin gentility in letters, the New England historians, Longfellow and others.",
+   "anchor": "Part IV Other Aspects of the New England Mind I."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins Chapter IV",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Chapter IV",
+   "anchor": "Chapter III. Chapter IV • Adventures in Belles Lettres I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is on Charleston's literary life",
+   "index": 19,
+   "part_field": "note",
+   "old": "Southern pro-slavery thought, the Greek democracy ideal, and Grayson's poetic defense of slavery against wage labor.",
+   "new": "Old Charleston's plantation society and the South's ventures in belles lettres.",
+   "anchor": "Chapter III. Chapter IV • Adventures in Belles Lettres I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Paulding, not Cooper",
+   "index": 20,
+   "part_field": "note",
+   "old": "Cooper as critic: his aristocratic loyalties, attacks on Jacksonian democracy, and the Anti-Rent and Leatherstocking novels.",
+   "new": "Paulding's satire on politicians and the gospel of progress, leading on to Cooper.",
+   "anchor": "Chapter XVI.) Satire aimed at the new gospel of progress"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is on Cooper's Anti-Rent novels",
+   "index": 21,
+   "part_field": "note",
+   "old": "New England contributions to New York letters: Bryant's journalism, Greeley's reforms and Melville's pessimism.",
+   "new": "Cooper's defense of the old manorial order in his Anti-Rent novels, set against the Leatherstocking tales.",
+   "anchor": "Chapter XXV.) It was during the bustling decade of the"
+  }
+ ],
+ "page": {
+  "hook": "A sweeping interpretation of the ideas that shaped America, from Puritan New England to Jefferson, told through its thinkers and their quarrels.",
+  "era": "Colonial America, 1620-1800",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, argumentative literary and intellectual history that moves through portraits of writers and long quotations rather than events, steady but demanding.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "liberalism",
+   "democracy",
+   "capitalism",
+   "slavery",
+   "Puritanism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I",
+    "recap": "",
+    "note": "English Puritan origins, the transplanting to New England, and early theocratic leaders, dissenters and dreamers.",
+    "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "Decline of the Massachusetts oligarchy, the Salem witchcraft outbreak, and the loss of the charter.",
+    "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+   },
+   {
+    "i": 2,
+    "label": "Part I",
+    "recap": "",
+    "note": "Colonial backgrounds: immigrants, frontier life, Crèvecœur, Jonathan Edwards and Benjamin Franklin.",
+    "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "Imperial and home-rule disputes, Tory and Whig thought, Samuel Adams, Dickinson and Revolutionary satirists.",
+    "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+   },
+   {
+    "i": 4,
+    "label": "Part I",
+    "recap": "",
+    "note": "Agrarian and capitalist ideas, the Constitution debate, and realists such as Hamilton and John Adams.",
+    "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+   },
+   {
+    "i": 5,
+    "label": "Part II",
+    "recap": "",
+    "note": "The French Revolution's influence, Paine, Jefferson, the Hartford Wits and French-leaning writers.",
+    "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Background causes of the Revolution and the colonial argument over Parliament's authority.",
+    "anchor": "Chapter 4. [167] For a statement of the doctrine, see"
+   },
+   {
+    "i": 7,
+    "label": "Book I — Part I",
+    "recap": "",
+    "note": "Bibliography on English Reformation backgrounds, Luther, Calvin and early American Congregationalism.",
+    "anchor": "Book I: Part I I. English Backgrounds: For the broader"
+   },
+   {
+    "i": 8,
+    "label": "Book II — Part I",
+    "recap": "",
+    "note": "Bibliography on colonial backgrounds, immigrants, Edwards, Franklin, and early Southern and frontier travel writers.",
+    "anchor": "Book II: Part I I. Colonial Backgrounds: See Herbert L."
+   },
+   {
+    "i": 9,
+    "label": "Book III — Part I",
+    "recap": "",
+    "note": "Bibliography on agrarianism, capitalism, the Constitution debates, Hamilton and John Adams.",
+    "anchor": "Book III: Part I I. Agrarianism and Capitalism: A vivid"
+   },
+   {
+    "i": 10,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Volume Two introduction: romance as a product of economic change, and the rival sectional imperialisms of East, South and West.",
+    "anchor": "Introduction The present volume is the second in a proposed"
+   },
+   {
+    "i": 11,
+    "label": "Part I",
+    "recap": "",
+    "note": "Virginia's shift from merchant to planter ideals, and Jeffersonian agrarianism through John Taylor and John Marshall.",
+    "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+   },
+   {
+    "i": 12,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+   },
+   {
+    "i": 13,
+    "label": "Part III",
+    "recap": "",
+    "note": "",
+    "anchor": "Part III The Romance of the West I. New Worlds"
+   },
+   {
+    "i": 14,
+    "label": "Book II — The Mind Of The Middle East",
+    "recap": "",
+    "note": "",
+    "anchor": "Book II: The Mind of the Middle East A product"
+   },
+   {
+    "i": 15,
+    "label": "Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "Part I The Puritan Heritage--1620-1660 I. English Backgrounds I. Carolinian"
+   },
+   {
+    "i": 16,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "Part II The Twilight of the Oligarchy--1660-1720 The spread of"
+   },
+   {
+    "i": 17,
+    "label": "Part III",
+    "recap": "",
+    "note": "",
+    "anchor": "Part III The Romance of the West I. New Worlds"
+   },
+   {
+    "i": 18,
+    "label": "Part IV",
+    "recap": "",
+    "note": "",
+    "anchor": "Part IV Other Aspects of the New England Mind I."
+   },
+   {
+    "i": 19,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Southern pro-slavery thought, the Greek democracy ideal, and Grayson's poetic defense of slavery against wage labor.",
+    "anchor": "Chapter III. Chapter IV • Adventures in Belles Lettres I"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Cooper as critic: his aristocratic loyalties, attacks on Jacksonian democracy, and the Anti-Rent and Leatherstocking novels.",
+    "anchor": "Chapter XVI.) Satire aimed at the new gospel of progress"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "New England contributions to New York letters: Bryant's journalism, Greeley's reforms and Melville's pessimism.",
+    "anchor": "Chapter XXV.) It was during the bustling decade of the"
+   },
+   {
+    "i": 22,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "How the Civil War cleared the way for industrial capitalism and how romantic democratic ideals were abandoned.",
+    "anchor": "Conclusion To the ebullient romanticisms with which the foregoing pages"
+   }
+  ]
+ }
+}

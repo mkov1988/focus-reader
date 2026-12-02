@@ -1,0 +1,161 @@
+{
+ "id": "5658",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice should be first-person, pacing hinted at a violent end, part 1 had the wrong man drunk, and part 7 described the night before instead of the morning after.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Most of the book is Marlow telling the story aloud in the first person",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "Hints at a violent ending",
+   "old": "Long reflective passages of Marlow's commentary alternate with tense, dialogue-driven scenes, and the book tightens into a gripping, violent final stretch.",
+   "new": "Long reflective passages of Marlow's commentary alternate with tense, dialogue-driven scenes, and the book tightens into a gripping final stretch."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The second engineer is the drunk one, not the skipper",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Jim keeps the bridge of the crowded pilgrim steamer Patna on a still night, beside a drunken skipper and a loud second engineer.",
+   "new": "Jim keeps the bridge of the crowded pilgrim steamer Patna on a still night, beside a coarse German skipper and a drunken second engineer.",
+   "anchor": "A marvellous stillness pervaded the world, and the stars, together"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part opens the morning after the night scene",
+   "index": 7,
+   "part_field": "label",
+   "old": "Night by Torchlight",
+   "new": "The Morning After",
+   "anchor": "‘You may imagine with what interest I listened. All these"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Recap describes the night before, not this part",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Jim is roused in the dark by the girl, who brings a torch and a loaded revolver, and faces armed men nearby.",
+   "new": "The morning after the night's alarm, Jim brushes off a sullen Cornelius and crosses to Doramin's settlement, where much depends on what he does next.",
+   "anchor": "‘You may imagine with what interest I listened. All these"
+  }
+ ],
+ "page": {
+  "hook": "A young sailor's single moment of cowardice haunts him across the Eastern seas as he seeks lost honor.",
+  "era": "colonial Eastern seas",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Long reflective passages of Marlow's commentary alternate with tense, dialogue-driven scenes, and the book tightens into a gripping, violent final stretch.",
+  "pace": 3,
+  "cast": [
+   "Jim, a sturdy young English seaman and chief mate who prizes his imagined courage",
+   "Marlow, an older seaman who narrates, listens to Jim and sets his story down for friends",
+   "Brierly, a proud ship captain who sits as an assessor at the inquiry",
+   "The German skipper, the red-faced, brutal commander of the pilgrim steamer Patna",
+   "Stein, a Bavarian-born merchant and entomologist who knows Patusan well",
+   "Doramin, a powerful old Bugis chief in Patusan"
+  ],
+  "themes": [
+   "honor",
+   "guilt",
+   "cowardice",
+   "redemption",
+   "isolation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Water-Clerk",
+    "recap": "Jim, a former trainee officer, works as a water-clerk in eastern ports, proud of his imagined courage and his sense of duty.",
+    "note": "",
+    "anchor": "He was an inch, perhaps two, under six feet, powerfully"
+   },
+   {
+    "i": 1,
+    "label": "A Calm Night at Sea",
+    "recap": "Jim keeps the bridge of the crowded pilgrim steamer Patna on a still night, beside a drunken skipper and a loud second engineer.",
+    "note": "",
+    "anchor": "A marvellous stillness pervaded the world, and the stars, together"
+   },
+   {
+    "i": 2,
+    "label": "The Official Inquiry",
+    "recap": "Marlow describes the inquiry's narrow questions and Brierly, the proud sea captain sitting as an assessor on the panel.",
+    "note": "",
+    "anchor": "‘The authorities were evidently of the same opinion. The inquiry"
+   },
+   {
+    "i": 3,
+    "label": "A French Officer's View",
+    "recap": "A French officer argues that everyone is secretly afraid and that honour is what matters, while Marlow finds the talk hollow.",
+    "note": "",
+    "anchor": "‘“There were living men too,” I said; “much more curious.”"
+   },
+   {
+    "i": 4,
+    "label": "From Post to Post",
+    "recap": "Jim is offered work through a friend's rice-mill, but keeps leaving his jobs, and Marlow struggles to help him.",
+    "note": "",
+    "anchor": "‘Six months afterwards my friend (he was a cynical, more"
+   },
+   {
+    "i": 5,
+    "label": "A Distant Settlement",
+    "recap": "Marlow describes Patusan, a remote river settlement, and explains Stein's plan to send Jim there to start over.",
+    "note": "",
+    "anchor": "‘I don’t suppose any of you have ever heard of"
+   },
+   {
+    "i": 6,
+    "label": "Weeks Under Cornelius",
+    "recap": "Jim recounts his miserable stay in Stein's ruined house, short of money and food, with a treacherous agent to contend with.",
+    "note": "",
+    "anchor": "‘His position in any case could not have been other"
+   },
+   {
+    "i": 7,
+    "label": "Night by Torchlight",
+    "recap": "Jim is roused in the dark by the girl, who brings a torch and a loaded revolver, and faces armed men nearby.",
+    "note": "",
+    "anchor": "‘You may imagine with what interest I listened. All these"
+   },
+   {
+    "i": 8,
+    "label": "Parting on the Shore",
+    "recap": "Marlow and Jim part on a sunlit beach, and Jim vows to stay true to his new people.",
+    "note": "",
+    "anchor": "‘We were sitting at the time under the roof in"
+   },
+   {
+    "i": 9,
+    "label": "The Town Divided",
+    "recap": "The town's leaders argue over how to deal with the invaders while Jim is away, and Cornelius sends word to Brown.",
+    "note": "",
+    "anchor": "‘All the events of that night have a great importance,"
+   },
+   {
+    "i": 10,
+    "label": "Before the Old Chief",
+    "recap": "Jim goes unarmed into the presence of Doramin, the old chief, and must answer for what has happened in Patusan.",
+    "note": "",
+    "anchor": "‘“He came! He came!” was running from lip to lip,"
+   }
+  ]
+ }
+}

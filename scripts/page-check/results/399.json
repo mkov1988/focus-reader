@@ -1,0 +1,172 @@
+{
+ "id": "399",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Moods did not fit the book. The pacing line and two cast lines gave away later events. Part 2's title and recap did not match its text.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "an upbeat adventure story, not tragic or contemplative",
+   "old": [
+    "tragic",
+    "contemplative"
+   ],
+   "new": [
+    "adventurous",
+    "thrilling"
+   ]
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the late gunfight",
+   "old": "Events move quickly, with frequent reversals of fortune, sharp character sketches and plain, brisk scenes that carry the reader from city to frontier to a sudden gunfight.",
+   "new": "Events move quickly, with frequent reversals of fortune, sharp character sketches and plain, brisk scenes that keep the story pressing forward."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "tells what he later does",
+   "index": 2,
+   "old": "Adin Woods, a lot-selling traveler who helps Rodney recover his stolen casket",
+   "new": "Adin Woods, a talkative traveler who sells building lots"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "gives away his later plot against Rodney",
+   "index": 4,
+   "old": "Jasper Redwood, a jealous clerk in a New York store who schemes against Rodney",
+   "new": "Jasper Redwood, a jealous fellow clerk in a New York store"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Jasper and Carton after Rodney's dismissal, not a find",
+   "index": 2,
+   "part_field": "label",
+   "old": "A Lucky Find",
+   "new": "After the Dismissal",
+   "anchor": "As Jasper and his companion moved away, Carton said, “I’m"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe the text that begins here",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Still struggling to earn a living in the city, Rodney comes upon a valuable jewelry box that could change his prospects.",
+   "new": "Rodney has lost his good place in the store, and Jasper and his companion Carton talk over their part in it.",
+   "anchor": "As Jasper and his companion moved away, Carton said, “I’m"
+  }
+ ],
+ "page": {
+  "hook": "A poor day scholar leaves school for an apprenticeship while his wealthier friend is about to learn that his fortune has gone.",
+  "era": "Nineteenth-century New York State",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "Events move quickly, with frequent reversals of fortune, sharp character sketches and plain, brisk scenes that carry the reader from city to frontier to a sudden gunfight.",
+  "pace": 4,
+  "cast": [
+   "Rodney Ropes, a well-educated boy at boarding school who is about to lose his fortune",
+   "David Hull, Rodney's humble schoolmate who is leaving to learn a trade",
+   "Adin Woods, a lot-selling traveler who helps Rodney recover his stolen casket",
+   "Mike Flynn, a New York bootblack who becomes Rodney's room mate",
+   "Jasper Redwood, a jealous clerk in a New York store who schemes against Rodney",
+   "Jefferson Pettigrew, a Montana miner and shrewd friend who takes Rodney under his wing"
+  ],
+  "themes": [
+   "fortune",
+   "honesty",
+   "friendship",
+   "perseverance",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Parting at School",
+    "recap": "Rodney says goodbye to his poorer schoolmate David, unaware that his own comfortable life is about to change sharply.",
+    "note": "",
+    "anchor": "“Well, good by, Rodney! I leave school tomorrow. I am"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger in the City",
+    "recap": "Newly arrived in New York and looking for work, Rodney is approached by the man who stole his jewel casket on the train.",
+    "note": "",
+    "anchor": "While Rodney was talking with Mike Flynn he was an"
+   },
+   {
+    "i": 2,
+    "label": "A Lucky Find",
+    "recap": "Still struggling to earn a living in the city, Rodney comes upon a valuable jewelry box that could change his prospects.",
+    "note": "",
+    "anchor": "As Jasper and his companion moved away, Carton said, “I’m"
+   },
+   {
+    "i": 3,
+    "label": "Homecoming in the Village",
+    "recap": "Pettigrew returns to his Vermont village, where word of his modest fortune and his young companion spreads quickly.",
+    "note": "",
+    "anchor": "News spreads fast in a country village. Scarcely an hour"
+   },
+   {
+    "i": 4,
+    "label": "Gifts Before Leaving",
+    "recap": "Before the journey west, Pettigrew visits his old minister, whose modest life has left him hard-pressed.",
+    "note": "",
+    "anchor": "“I have another call to make, Rodney,” said Mr. Pettigrew,"
+   },
+   {
+    "i": 5,
+    "label": "A New Responsibility",
+    "recap": "In Oreville, Pettigrew offers Rodney management of the Miners' Rest hotel and a generous salary, a charge the boy did not expect.",
+    "note": "",
+    "anchor": "On the evening in question Jefferson rose from his seat"
+   },
+   {
+    "i": 6,
+    "label": "Setting a Snare",
+    "recap": "Pettigrew and Rodney suspect a popular newcomer of theft and devise a clever trap to catch him in the act.",
+    "note": "",
+    "anchor": "Probably there was no one at the hotel who suspected"
+   },
+   {
+    "i": 7,
+    "label": "Stopped on the Trail",
+    "recap": "Riding home from a mine, Rodney is halted at gunpoint by two strangers and forced off his horse.",
+    "note": "",
+    "anchor": "Riding at an easy jog Rodney had got within fifteen"
+   },
+   {
+    "i": 8,
+    "label": "The Side Passage",
+    "recap": "Held captive in a cave, Rodney notices something unusual in a side passage while his captors' messenger heads toward Oreville.",
+    "note": "",
+    "anchor": "There was a good reason for Rodney’s excitement. The walls"
+   },
+   {
+    "i": 9,
+    "label": "At the Cave Mouth",
+    "recap": "Pursuing miners and the captors meet at the cave entrance over the captive boy, and the stakes turn deadly.",
+    "note": "",
+    "anchor": "Roderick was a man of quick temper, and had never"
+   },
+   {
+    "i": 10,
+    "label": "A Letter Arrives",
+    "recap": "A letter from a former clerk forces Rodney's old employer to reopen the theft charge that cost the boy his place.",
+    "note": "",
+    "anchor": "Otis Goodnow arrived at his place of business a little"
+   }
+  ]
+ }
+}

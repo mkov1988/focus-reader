@@ -1,0 +1,164 @@
+{
+ "id": "31869",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing named late events, part 5's title and recap gave away a proposal, and part 7 had the wrong river direction and revealed the outcome.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names late events (fire, revelations)",
+   "old": "A warm, sentimental, moralizing story that spans many years, with reflective passages between brisk dialogue, and gathers pace through the later travels, fire and revelations.",
+   "new": "A warm, sentimental, moralizing story that spans many years, with reflective passages between brisk dialogue, and gathers pace in its later chapters."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away a proposal in that part",
+   "index": 5,
+   "part_field": "label",
+   "old": "An Offer Made",
+   "new": "Emily Unwell",
+   "anchor": "Emily was not well this evening. It was often the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals a proposal not shown at the start",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Ben Bruce presses Gertrude to marry him, and she must decide how to answer a proposal she does not welcome.",
+   "new": "Emily, often unwell lately, retires early, and Gertrude stays to tend her while the household waits for Mrs. Bruce's arrival.",
+   "anchor": "Emily was not well this evening. It was often the"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Albany to New York is down the river; title also gives away the race",
+   "index": 7,
+   "part_field": "label",
+   "old": "Racing Up the River",
+   "new": "The Steamboat from Albany",
+   "anchor": "As Mr. Graham had expressed in his letter the intention"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the steamboat trouble comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The steamboat races upriver, and when trouble breaks out Gertrude must choose whom to help while a grey-haired stranger risks his life.",
+   "new": "Dr. Jeremy leaves Emily and Gertrude at Albany to go on by steamboat to New York, where Mr. Graham means to meet them.",
+   "anchor": "As Mr. Graham had expressed in his letter the intention"
+  }
+ ],
+ "page": {
+  "hook": "A neglected street child waits on a cold doorstep for the lamplighter, and in her attic she wonders who lit the distant star.",
+  "era": "Nineteenth-century American city, poverty",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "grim",
+   "romantic"
+  ],
+  "pacing": "A warm, sentimental, moralizing story that spans many years, with reflective passages between brisk dialogue, and gathers pace through the later travels, fire and revelations.",
+  "pace": 3,
+  "cast": [
+   "Gerty (Gertrude) Flint, a neglected, fierce and lonely orphan child",
+   "Trueman (True) Flint, a kind, poor, elderly lamplighter",
+   "Emily Graham, a wealthy, blind young woman devoted to charity",
+   "Willie Sullivan, a warm-hearted boy who befriends Gerty",
+   "Mrs. Sullivan, a gentle widow and seamstress living in True's building",
+   "Nan Grant, a cruel, violent landlady who mistreats Gerty"
+  ],
+  "themes": [
+   "charity",
+   "faith",
+   "orphanhood",
+   "forgiveness",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Cold Doorstep",
+    "recap": "A ragged, neglected child waits on a city doorstep for the lamplighter, the only person who has ever seemed kind to her.",
+    "note": "",
+    "anchor": "It was growing dark in the city. Out in the"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger's Rooms",
+    "recap": "Gerty wakes feverish in a stranger's rooms, and the old lamplighter must nurse her and decide whether to keep her.",
+    "note": "",
+    "anchor": "Little Gerty had found a friend and a protector; and"
+   },
+   {
+    "i": 2,
+    "label": "Days of Care",
+    "recap": "Illness leaves True dependent on Gerty, who looks after him, while the blind Emily Graham quietly takes an interest in her future.",
+    "note": "",
+    "anchor": "Reader! Do _you wonder_ who they are, the girl and"
+   },
+   {
+    "i": 3,
+    "label": "Ten Years On",
+    "recap": "Ten years later, Emily waits on the piazza for the grown Gertrude, who returns with news that may part them.",
+    "note": "",
+    "anchor": "It was the twilight of a sultry September day, and,"
+   },
+   {
+    "i": 4,
+    "label": "A Dinner Quarrel",
+    "recap": "At a party Gertrude refuses to travel south with the Grahams, and Mr. Graham angrily insists that she come.",
+    "note": "",
+    "anchor": "When Gertrude entered the room in half-an-hour, her face showed"
+   },
+   {
+    "i": 5,
+    "label": "An Offer Made",
+    "recap": "Ben Bruce presses Gertrude to marry him, and she must decide how to answer a proposal she does not welcome.",
+    "note": "",
+    "anchor": "Emily was not well this evening. It was often the"
+   },
+   {
+    "i": 6,
+    "label": "Crowded Saratoga",
+    "recap": "The travellers reach a packed Saratoga and find rooms through a mysterious friend, while Gertrude's heart is troubled by Willie's silence.",
+    "note": "",
+    "anchor": "From Catskill Dr. Jeremy proceeded directly to Saratoga. The place"
+   },
+   {
+    "i": 7,
+    "label": "Racing Up the River",
+    "recap": "The steamboat races upriver, and when trouble breaks out Gertrude must choose whom to help while a grey-haired stranger risks his life.",
+    "note": "",
+    "anchor": "As Mr. Graham had expressed in his letter the intention"
+   },
+   {
+    "i": 8,
+    "label": "A Visitor at the Door",
+    "recap": "Willie arrives at the Graham house and meets Gertrude again, leaving her torn between joy and dread of a rumoured engagement.",
+    "note": "",
+    "anchor": "Gertrude rose, but trembling from head to foot, so that"
+   },
+   {
+    "i": 9,
+    "label": "A Letter Read",
+    "recap": "Gertrude finishes a long letter from her father and rushes to the summer-house, overcome with emotion after years of separation.",
+    "note": "",
+    "anchor": "As Gertrude's eyes, after greedily devouring the manuscript, fell upon"
+   },
+   {
+    "i": 10,
+    "label": "An Evening Gathering",
+    "recap": "At a crowded evening gathering at the Graham house, old secrets about Gertrude's family are brought before the whole company.",
+    "note": "",
+    "anchor": "Occasionally Isabel, the only restless or unoccupied person present, would"
+   }
+  ]
+ }
+}

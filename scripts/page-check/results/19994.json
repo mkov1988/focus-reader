@@ -1,0 +1,116 @@
+{
+ "id": "19994",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a cut-off part title, a recap that did not match its fable and gave away its ending, and an empty era.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with the town mouse visiting the country, and the recap gives away the ending",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A country mouse visits her city cousin, tastes a grand banquet, and has to flee a cat and a dog.",
+   "new": "A town mouse visits her country cousin, scorns the plain fare, and invites her to taste city living.",
+   "anchor": "A Town Mouse once visited a relative who lived in"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era left empty",
+   "old": "",
+   "new": "Ancient Greece"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "The Town Mouse and the Country Mouse"
+  }
+ ],
+ "page": {
+  "hook": "Aesop's timeless animal fables, retold simply and brightly for young readers.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "pastoral",
+   "funny"
+  ],
+  "pacing": "Each fable is brief and plain, arriving quickly at a single incident and a one-line moral, so the book reads as brisk and talky rather than eventful.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "Cunning",
+   "Folly",
+   "Prudence",
+   "Trust",
+   "Greed"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Wolf and the Kid",
+    "recap": "A young kid with new horns ignores his mother's call and is left alone at dusk with a wolf nearby.",
+    "note": "",
+    "anchor": "There was once a little Kid whose growing horns made"
+   },
+   {
+    "i": 1,
+    "label": "The Town Mouse and the Country",
+    "recap": "A country mouse visits her city cousin, tastes a grand banquet, and has to flee a cat and a dog.",
+    "note": "",
+    "anchor": "A Town Mouse once visited a relative who lived in"
+   },
+   {
+    "i": 2,
+    "label": "The Shepherd Boy and the Wolf",
+    "recap": "A bored shepherd boy raises false alarms to amuse himself, and the villagers come running each time.",
+    "note": "",
+    "anchor": "A Shepherd Boy tended his master's Sheep near a dark"
+   },
+   {
+    "i": 3,
+    "label": "The Wolf and the Shepherd",
+    "recap": "A shepherd grows comfortable with a wolf that seems harmless and must decide whether to trust it with his flock.",
+    "note": "",
+    "anchor": "A Wolf had been prowling around a flock of Sheep"
+   },
+   {
+    "i": 4,
+    "label": "The Wolf in Sheep's Clothing",
+    "recap": "A hungry wolf dresses in a sheepskin to slip into the flock unnoticed.",
+    "note": "",
+    "anchor": "A certain Wolf could not get enough to eat because"
+   },
+   {
+    "i": 5,
+    "label": "The Wolf and the Mother",
+    "recap": "A wolf waits outside a cottage, hoping a mother will hand over her crying child.",
+    "note": "",
+    "anchor": "Early one morning a hungry Wolf was prowling around a"
+   },
+   {
+    "i": 6,
+    "label": "The Goat and the Wolf",
+    "recap": "A mother goat leaves her kid at home with a password, and a wolf overhears it.",
+    "note": "",
+    "anchor": "Mother Goat was going to market one morning to get"
+   },
+   {
+    "i": 7,
+    "label": "The Hare with Long Ears",
+    "recap": "A lion orders all horned animals out of his land, and a hare fears his long ears will count against him.",
+    "note": "",
+    "anchor": "The Lion had been badly hurt by the horns of"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "33662",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1's title hinted at a later reveal, and part 7's recap said war was looming when it had already begun.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Title hints at a hidden island the scheme will use, before the reader gets there",
+   "index": 1,
+   "part_field": "label",
+   "old": "The Colonel's Hidden Island",
+   "new": "Colonel Oddminton",
+   "anchor": "Colonel Oddminton was a widower, with only one son, fifteen"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The text opens with war already begun, not looming",
+   "index": 7,
+   "part_field": "recap",
+   "old": "With war looming, an unmarked vessel steams up the Potomac toward the navy's flagship, and a boy arrives with a letter for the President.",
+   "new": "At war with outnumbering Patagonian cruisers, the navy scrambles; an unmarked vessel steams up the Potomac, and a boy brings a letter for the President.",
+   "anchor": "The United States had been plunged into a war with"
+  }
+ ],
+ "page": {
+  "hook": "A shocking newspaper headline announces that the nation's President and his wife have vanished overnight.",
+  "era": "Washington, D.C., June 1893",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "eerie"
+  ],
+  "pacing": "Brisk and eventful in its early stories, with ornate, wry narration and a comic tone that gradually turns sober toward the end.",
+  "pace": 4,
+  "cast": [
+   "Colonel Oddminton, a self-styled Sea Island colonel, wealthy, vain, and bent on a daring scheme",
+   "Rupert Oddminton, the colonel's fifteen-year-old son",
+   "Swift, news editor of the Daily Planet, eager for a scoop",
+   "Statis Ticks, a sallow, cautious statistician on the Planet staff",
+   "Insula Magnet, a society reporter on the Planet",
+   "Harland Slack, a fashionable, dissipated Boston clubman"
+  ],
+  "themes": [
+   "ambition",
+   "satire",
+   "power",
+   "folly",
+   "duty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Crowds at the Bulletins",
+    "recap": "Crowds gather at newspaper bulletins in June 1893 as word spreads that the President and his wife have vanished.",
+    "note": "",
+    "anchor": "On the morning of the eighth of June, 1893, at"
+   },
+   {
+    "i": 1,
+    "label": "The Colonel's Hidden Island",
+    "recap": "A restless colonel from a remote Sea Island family, obsessed with wealth and speed, begins to plan a bold and secret scheme.",
+    "note": "",
+    "anchor": "Colonel Oddminton was a widower, with only one son, fifteen"
+   },
+   {
+    "i": 2,
+    "label": "A Vanished Capital",
+    "recap": "A news editor sends his reporter west to check a strange telegram saying a new state capital has been cut off from all contact.",
+    "note": "",
+    "anchor": "\"Great guns!\" The ejaculator tipped his straw hat off with"
+   },
+   {
+    "i": 3,
+    "label": "Over the Dead Zone",
+    "recap": "Two newsmen push through the night toward a mysterious dead zone and hire a reluctant aeronaut to carry them over it.",
+    "note": "",
+    "anchor": "Empiria, the new county seat of the new county Dominion"
+   },
+   {
+    "i": 4,
+    "label": "A Drinker's Strange Night",
+    "recap": "A dissipated clubman is drawn by an old classmate into a sinister house, where a glowing flask and a violent quarrel test his will.",
+    "note": "",
+    "anchor": "Harland Slack sat in the cafe of the Parker House"
+   },
+   {
+    "i": 5,
+    "label": "Storm off the Coast",
+    "recap": "A summer boarder on the North Shore meets an easygoing fisherman just as a squall threatens his children's sailboat.",
+    "note": "",
+    "anchor": "It was the morning after my arrival. I had just"
+   },
+   {
+    "i": 6,
+    "label": "Letters from Boston",
+    "recap": "A sickly Boston heir orders a mortgaged Southern farm foreclosed, then rides out to see the property and its family for himself.",
+    "note": "",
+    "anchor": "1111 COURT STREET, BOSTON, MASS., _Nov._ 12, 1890. _Mr. Francis"
+   },
+   {
+    "i": 7,
+    "label": "Navy Yard Scramble",
+    "recap": "With war looming, an unmarked vessel steams up the Potomac toward the navy's flagship, and a boy arrives with a letter for the President.",
+    "note": "",
+    "anchor": "The United States had been plunged into a war with"
+   }
+  ]
+ }
+}

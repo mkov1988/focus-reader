@@ -1,0 +1,389 @@
+{
+ "id": "39713",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, fixed broken front-matter and mid-sentence part titles, and corrected three part notes that did not match their text.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early 1900s France"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off and copied from a publisher's listing",
+   "index": 0,
+   "part_field": "label",
+   "old": "Volume III — University Control. By J. Mckeen Cattell And Other",
+   "new": "Front Matter",
+   "anchor": "Volume III. University Control. By J. MCKEEN CATTELL and other"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the edition's series listing",
+   "index": 0,
+   "part_field": "note",
+   "old": "Series front-matter listing for Volume III, University Control; not part of Poincaré's own text.",
+   "new": "Opening pages before Poincaré's own text begins.",
+   "anchor": "Volume III. University Control. By J. MCKEEN CATTELL and other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter sets non-Euclidean questions aside to take up continua and dimensions",
+   "index": 16,
+   "part_field": "note",
+   "old": "Non-Euclidean geometry and what calling a line straight means, which is settled by convention.",
+   "new": "What a physical continuum is, and what it means to say space has a given number of dimensions.",
+   "anchor": "CHAPTER III THE NON-EUCLIDEAN GEOMETRIES Every conclusion supposes premises; these"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a fragment from mid-sentence",
+   "index": 30,
+   "part_field": "label",
+   "old": "Conclusion — I Am About To Draw. And Besides, I Have Said It Was Slight,",
+   "new": "Chapter I (continued)",
+   "anchor": "conclusion I am about to draw. And besides, I have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here continues the relativity of space, not complete induction",
+   "index": 30,
+   "part_field": "note",
+   "old": "Complete induction cannot be a disguised definition, since its consistency cannot be proved.",
+   "new": "Continues the relativity of space: the illusion of absolute space and absolute motion.",
+   "anchor": "conclusion I am about to draw. And besides, I have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins the chapter on mathematics and logic, not a book introduction",
+   "index": 32,
+   "part_field": "label",
+   "old": "Introduction",
+   "new": "Chapter III",
+   "anchor": "INTRODUCTION Can mathematics be reduced to logic without having to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes a different introduction",
+   "index": 32,
+   "part_field": "note",
+   "old": "Introduction to the methodological essays: choosing facts, invention, chance, geometry, mechanics and astronomy.",
+   "new": "Whether mathematics can be reduced to logic, and the logisticians' claims about definitions and complete induction.",
+   "anchor": "INTRODUCTION Can mathematics be reduced to logic without having to"
+  }
+ ],
+ "page": {
+  "hook": "A great mathematician asks what science really knows, and how much rests on convention.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, talky and argumentative, with long expository stretches and worked examples; plain in style but slow going, with little action.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "convention",
+   "geometry",
+   "hypothesis",
+   "intuition",
+   "relativity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume III — University Control. By J. Mckeen Cattell And Other",
+    "recap": "",
+    "note": "Series front-matter listing for Volume III, University Control; not part of Poincaré's own text.",
+    "anchor": "Volume III. University Control. By J. MCKEEN CATTELL and other"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Mathematical reasoning: syllogism, recurrence, and whether arithmetic proofs create new knowledge or only verify.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Magnitude and the continuum: how continuous number is built from experience and intuition, and where that fails.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Non-Euclidean geometries: Lobachevski's and Riemann's alternatives, and the implicit axioms behind geometry.",
+    "anchor": "CHAPTER III THE NON-EUCLIDEAN GEOMETRIES Every conclusion supposes premises; these"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Space and geometry: how perception builds our sense of space and how we came to reason geometrically.",
+    "anchor": "CHAPTER IV SPACE AND GEOMETRY Let us begin by a"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Why experiment cannot decide between Euclid and non-Euclidean geometry, and what the axioms really are.",
+    "anchor": "CHAPTER V EXPERIENCE AND GEOMETRY 1. Already in the preceding"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The classic mechanics: inertia and acceleration, and whether experiment or convention grounds them.",
+    "anchor": "CHAPTER VI THE CLASSIC MECHANICS The English teach mechanics as"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Whether rotation can be detected without other bodies as reference, and Newton's argument for absolute space.",
+    "anchor": "CHAPTER VII RELATIVE MOTION AND ABSOLUTE MOTION THE PRINCIPLE OF"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Energetics as an alternative to classic mechanics, with doubts about the energy principle and irreversibility.",
+    "anchor": "CHAPTER VIII ENERGY AND THERMODYNAMICS ENERGETICS.--The difficulties inherent in the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Hypotheses in physics: experiment and generalization, the simplicity of nature, and the place of hypothesis.",
+    "anchor": "CHAPTER IX HYPOTHESES IN PHYSICS THE RÔLE OF EXPERIMENT AND"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Why physical theories are transient yet keep true relations; mechanism versus explanation.",
+    "anchor": "CHAPTER X THE THEORIES OF MODERN PHYSICS MEANING OF PHYSICAL"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The calculus of probabilities: definitions, paradoxes, probability of causes, and the theory of errors.",
+    "anchor": "CHAPTER XI THE CALCULUS OF PROBABILITIES Doubtless it will be"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Optics and electricity: Fresnel's wave theory, Maxwell's theory, and mechanical explanations of phenomena.",
+    "anchor": "CHAPTER XII OPTICS AND ELECTRICITY FRESNEL'S THEORY.--The best example[5] that"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Electrodynamics: Ampère's open currents, Helmholtz's rival theory, Maxwell's displacement current, and Lorentz's theory.",
+    "anchor": "CHAPTER XIII ELECTRODYNAMICS The history of electrodynamics is particularly instructive"
+   },
+   {
+    "i": 14,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The two tendencies of mathematicians, logical and intuitive, and how both drive discovery.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 15,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Psychological versus physical time, the difficulty of defining simultaneity, and conventions for measuring duration.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   },
+   {
+    "i": 16,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Non-Euclidean geometry and what calling a line straight means, which is settled by convention.",
+    "anchor": "CHAPTER III THE NON-EUCLIDEAN GEOMETRIES Every conclusion supposes premises; these"
+   },
+   {
+    "i": 17,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Three dimensions of space, derived from displacement groups, tactile space, empiricism, and the semicircular canals.",
+    "anchor": "CHAPTER IV SPACE AND GEOMETRY Let us begin by a"
+   },
+   {
+    "i": 18,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Mathematics and physics serve each other; analysis gains from physical problems, physics from mathematical analogy.",
+    "anchor": "CHAPTER V EXPERIENCE AND GEOMETRY 1. Already in the preceding"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Astronomy's role in revealing natural law, dethroning human-centered views, and the value of celestial laboratories.",
+    "anchor": "CHAPTER VI THE CLASSIC MECHANICS The English teach mechanics as"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The history of mathematical physics, from central forces to general principles.",
+    "anchor": "CHAPTER VII RELATIVE MOTION AND ABSOLUTE MOTION THE PRINCIPLE OF"
+   },
+   {
+    "i": 21,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Doubts about Carnot's principle, relativity, Newton's and Lavoisier's principles, and energy conservation after radium.",
+    "anchor": "CHAPTER VIII ENERGY AND THERMODYNAMICS ENERGETICS.--The difficulties inherent in the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "How physics might be rebuilt, the analyst's role, aberration, spectral lines, and possible future theories.",
+    "anchor": "CHAPTER IX HYPOTHESES IN PHYSICS THE RÔLE OF EXPERIMENT AND"
+   },
+   {
+    "i": 23,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "A critique of LeRoy's view that science is only convention, arguing facts and laws are not freely created.",
+    "anchor": "CHAPTER X THE THEORIES OF MODERN PHYSICS MEANING OF PHYSICAL"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Contingence, induction, determinism as classification, and objectivity as transmissible relations between sensations.",
+    "anchor": "CHAPTER XI THE CALCULUS OF PROBABILITIES Doubtless it will be"
+   },
+   {
+    "i": 25,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Why scientists choose facts by harmony and recurrence rather than caprice or utility, and the role of beauty.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 26,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Mathematics advances through economy of thought, well-chosen words, generalization, elegance and rigor.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   },
+   {
+    "i": 27,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The psychology of mathematical invention, including the author's account of unconscious work and sudden insight.",
+    "anchor": "CHAPTER III THE NON-EUCLIDEAN GEOMETRIES Every conclusion supposes premises; these"
+   },
+   {
+    "i": 28,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Chance as a measure of ignorance, with slight and complex causes and the limits of probability laws.",
+    "anchor": "CHAPTER IV SPACE AND GEOMETRY Let us begin by a"
+   },
+   {
+    "i": 29,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Space is relative to the body; its three dimensions reflect associations formed through experience.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 30,
+    "label": "Conclusion — I Am About To Draw. And Besides, I Have Said It Was Slight,",
+    "recap": "",
+    "note": "Complete induction cannot be a disguised definition, since its consistency cannot be proved.",
+    "anchor": "conclusion I am about to draw. And besides, I have"
+   },
+   {
+    "i": 31,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "How mathematical definitions should be taught, balancing rigor, intuition and examples.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   },
+   {
+    "i": 32,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduction to the methodological essays: choosing facts, invention, chance, geometry, mechanics and astronomy.",
+    "anchor": "INTRODUCTION Can mathematics be reduced to logic without having to"
+   },
+   {
+    "i": 33,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Russell's, Hilbert's and Peano's logics examined; their unproved assumptions show intuition still at work.",
+    "anchor": "CHAPTER IV SPACE AND GEOMETRY Let us begin by a"
+   },
+   {
+    "i": 34,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The logisticians' claims to infallibility, the Cantor antinomies and their diagnosis, and competing remedies.",
+    "anchor": "CHAPTER V EXPERIENCE AND GEOMETRY 1. Already in the preceding"
+   },
+   {
+    "i": 35,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Radium and cathode rays reveal great speeds, raising whether a moving body's mass depends on velocity.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 36,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Aberration, Michelson's experiment, relativity and Lorentz contraction, and the failure of the principle of reaction.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   },
+   {
+    "i": 37,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Gravitation under the new dynamics, Mercury's perihelion, and Lesage's theory of attraction.",
+    "anchor": "CHAPTER III THE NON-EUCLIDEAN GEOMETRIES Every conclusion supposes premises; these"
+   },
+   {
+    "i": 38,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Gas theory applied to the Milky Way: its size, whether it behaves as a gas, its rotation and age.",
+    "anchor": "CHAPTER I ON THE NATURE OF MATHEMATICAL REASONING I The"
+   },
+   {
+    "i": 39,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The history of French geodesy, from eighteenth-century arc measurements to modern surveys.",
+    "anchor": "CHAPTER II MATHEMATICAL MAGNITUDE AND EXPERIENCE To learn what mathematicians"
+   }
+  ]
+ }
+}

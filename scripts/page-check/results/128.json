@@ -1,0 +1,137 @@
+{
+ "id": "128",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part title gave away the hunchback's death and another called the mountain of voices silent; both are fixed and the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the hunchback's death before the part",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Dead Hunchback",
+   "new": "The Tailor and the Hunchback",
+   "anchor": "In the kingdom of Kashgar, which is, as everybody knows,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the mountain is full of voices, not silent",
+   "index": 10,
+   "part_field": "label",
+   "old": "Climbing the Silent Mountain",
+   "new": "Climbing the Mountain of Voices",
+   "anchor": "The first thing the princess did on arriving at the"
+  }
+ ],
+ "page": {
+  "hook": "A clever bride spins nightly tales to a vengeful sultan, weaving genies, voyages, and wonders.",
+  "era": "ancient Persia and Arabia",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "whimsical",
+   "thrilling"
+  ],
+  "pacing": "Brisk and episodic, with tales nested inside tales, vivid reversals and magical journeys, though some stretches of backstory and ornate detail run dense.",
+  "pace": 4,
+  "cast": [
+   "Scheherazade, the vizir's clever daughter who tells tales to save lives",
+   "Schahriar, the Sultan who vows to wed and kill a bride each night",
+   "Dinarzade, Scheherazade's younger sister who prompts the storytelling",
+   "Sindbad the Sailor, a wealthy Baghdad traveller who recounts his voyages",
+   "Haroun-al-Raschid, the Caliph of Bagdad who hears and judges cases",
+   "Aladdin, an idle tailor's son in a distant city"
+  ],
+  "themes": [
+   "cunning",
+   "fate",
+   "magic",
+   "justice",
+   "storytelling"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Sultan's Dreadful Vow",
+    "recap": "Betrayed by his wife, Sultan Schahriar weds a new bride each night and has her put to death, and the grand-vizir must supply them.",
+    "note": "",
+    "anchor": "Now the Sultan Schahriar had a wife whom he loved"
+   },
+   {
+    "i": 1,
+    "label": "The Fisherman's Nets",
+    "recap": "A poor fisherman hauls a sealed copper jar from the sea and opens it, releasing a towering genie who threatens his life.",
+    "note": "",
+    "anchor": "Sire, there was once upon a time a fisherman so"
+   },
+   {
+    "i": 2,
+    "label": "The Young King's Lament",
+    "recap": "A king half-turned to black marble tells a visiting Sultan how his enchantress wife transformed him and his people.",
+    "note": "",
+    "anchor": "The Story of the Young King of the Black Isles You must know, sire,"
+   },
+   {
+    "i": 3,
+    "label": "Hindbad Envies Sindbad",
+    "recap": "A weary Baghdad porter curses his poverty outside the wealthy Sindbad's mansion, and Sindbad summons him to hear about his voyages.",
+    "note": "",
+    "anchor": "In the times of the Caliph Haroun-al-Raschid there lived in"
+   },
+   {
+    "i": 4,
+    "label": "The Dead Hunchback",
+    "recap": "A tailor brings home a jester who soon dies choking, and the frightened household must dispose of the body before dawn.",
+    "note": "",
+    "anchor": "In the kingdom of Kashgar, which is, as everybody knows,"
+   },
+   {
+    "i": 5,
+    "label": "The Prince Who Refused",
+    "recap": "A prince rejects every plan to marry him off, and his father's patience wears thin.",
+    "note": "",
+    "anchor": "Some twenty days' sail from the coast of Persia lies"
+   },
+   {
+    "i": 6,
+    "label": "The Lamp and the Stranger",
+    "recap": "A lazy tailor's son is lured by a supposed uncle into a buried cave, and a ring he finds may matter.",
+    "note": "",
+    "anchor": "There once lived a poor tailor, who had a son"
+   },
+   {
+    "i": 7,
+    "label": "Cadi Tests the Vase",
+    "recap": "A small judge asks to examine a disputed vase of olives, questioning the accused merchant's claim about their age.",
+    "note": "",
+    "anchor": "\"Stop a moment!\" said the little Cadi, \"before we come"
+   },
+   {
+    "i": 8,
+    "label": "Stranger With a Horse",
+    "recap": "At a New Year feast in Schiraz, an Indian arrives before the king with a wondrous horse and an unusual offer.",
+    "note": "",
+    "anchor": "It was the Feast of the New Year, the oldest"
+   },
+   {
+    "i": 9,
+    "label": "Sultan Overhears Three Sisters",
+    "recap": "Sultan Kosrouschah, walking in disguise, hears three sisters voice their wishes for husbands and resolves to grant them.",
+    "note": "",
+    "anchor": "Once upon a time there reigned over Persia a Sultan"
+   },
+   {
+    "i": 10,
+    "label": "Climbing the Silent Mountain",
+    "recap": "Princess Parizade reaches the mountain of voices, where she must climb without looking back in order to claim the Talking Bird.",
+    "note": "",
+    "anchor": "The first thing the princess did on arriving at the"
+   }
+  ]
+ }
+}

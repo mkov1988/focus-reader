@@ -1,0 +1,130 @@
+{
+ "id": "137",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The neighbour's cast line, the pacing line and the last part title gave away late events, and one recap had the book-lending backwards.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "his link to Sara's father is revealed only near the end",
+   "index": 4,
+   "old": "The Indian Gentleman, a wealthy, ill neighbour who once knew Sara's father",
+   "new": "The Indian Gentleman, a wealthy, ailing neighbour newly arrived from India"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names the garret's later transformation",
+   "old": "Plain and steady at the start, the story quickens through the hungry afternoon and the magical garret, in a rich, ornate, warmly sentimental tone.",
+   "new": "Plain and steady at the start, the story quickens in its second half, told in a rich, ornate, warmly sentimental tone."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Sara reads Ermengarde's books for her rather than lending her books",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Sara lends books to a slow classmate and uses her imagination to endure hardship while privately resenting Miss Minchin's cruelty.",
+   "new": "Sara reads a slow classmate's books for her and uses her imagination to endure hardship, privately resenting Miss Minchin's cruelty.",
+   "anchor": "Sara recollected herself. She knew she was sometimes rather impolite"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the story turns out",
+   "index": 7,
+   "part_field": "label",
+   "old": "Fortune Restored",
+   "new": "Mr. Carmichael's Visit",
+   "anchor": "But she found out the very next day, in the"
+  }
+ ],
+ "page": {
+  "hook": "A proud child is left penniless at a grim London boarding school, where a headmistress decides she must now earn her keep.",
+  "era": "Victorian London, a boarding school",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "romantic"
+  ],
+  "pacing": "Plain and steady at the start, the story quickens through the hungry afternoon and the magical garret, in a rich, ornate, warmly sentimental tone.",
+  "pace": 4,
+  "cast": [
+   "Sara Crewe, a clever, imaginative, proud girl sent to Miss Minchin's London school",
+   "Miss Minchin, the cold, grasping headmistress of the Select Seminary for Young Ladies",
+   "Miss Amelia Minchin, her smooth, lisping, timid sister",
+   "Ermengarde St. John, a dull but good-natured pupil who is sent improving books",
+   "The Indian Gentleman, a wealthy, ill neighbour who once knew Sara's father",
+   "The cook, a bad-tempered servant who takes out her spite on Sara"
+  ],
+  "themes": [
+   "pride",
+   "imagination",
+   "kindness",
+   "poverty",
+   "generosity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Gloomy Square",
+    "recap": "A dull London boarding school stands in a grey square, and a young girl arrives to take her place among its pupils.",
+    "note": "",
+    "anchor": "In the first place, Miss Minchin lived in London. Her"
+   },
+   {
+    "i": 1,
+    "label": "News of Ruin",
+    "recap": "Sara's father is gone and his fortune lost, leaving the child alone and dependent on the school that now holds her future.",
+    "note": "",
+    "anchor": "But about the middle of the third year a letter"
+   },
+   {
+    "i": 2,
+    "label": "Life in the Attic",
+    "recap": "Sara is moved to a cold attic and set to work like a servant, shunned by pupils and turning to her doll for comfort.",
+    "note": "",
+    "anchor": "From that day her life changed entirely. Sometimes she used"
+   },
+   {
+    "i": 3,
+    "label": "Stories and Pretending",
+    "recap": "Sara lends books to a slow classmate and uses her imagination to endure hardship while privately resenting Miss Minchin's cruelty.",
+    "note": "",
+    "anchor": "Sara recollected herself. She knew she was sometimes rather impolite"
+   },
+   {
+    "i": 4,
+    "label": "The Hungry Afternoon",
+    "recap": "On a cold, wet day, a hungry Sara finds a coin in the mud and must decide what to do with it.",
+    "note": "",
+    "anchor": "That very afternoon Sara had an opportunity of proving to"
+   },
+   {
+    "i": 5,
+    "label": "The Lonely Neighbour",
+    "recap": "Sara notices the wealthy, ailing gentleman next door and speaks to his servant in Hindustani, sparking a quiet connection.",
+    "note": "",
+    "anchor": "That evening, as she passed the windows, the Lascar was"
+   },
+   {
+    "i": 6,
+    "label": "A Fairy Garret",
+    "recap": "Strange things begin to happen in Sara's cold attic, and she wonders who her unseen benefactor could be.",
+    "note": "",
+    "anchor": "It was a friend who evidently meant to continue to"
+   },
+   {
+    "i": 7,
+    "label": "Fortune Restored",
+    "recap": "A lawyer arrives with news that changes Sara's situation, and a kindly neighbouring family takes an interest in her.",
+    "note": "",
+    "anchor": "But she found out the very next day, in the"
+   }
+  ]
+ }
+}

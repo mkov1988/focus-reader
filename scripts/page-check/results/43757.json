@@ -1,0 +1,108 @@
+{
+ "id": "43757",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed one cut-off part title and one part recap that gave away how its lesson ends; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the lesson ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A lesson in which a sorority girl is charmed by a worldly visitor and ends with romantic daydreams.",
+   "new": "A lesson in which a gray-haired wanderer with a bronzed face and a precise accent tries his worldly charm on a college co-ed.",
+   "anchor": "Restless wanderer, appearing at intervals of four or six years"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "new": "I Think You Have a Great Capacity for Living"
+  }
+ ],
+ "page": {
+  "hook": "A mock-scholarly handbook ironically classifies the seduction game, opening with dictionary definitions and sly commentary.",
+  "era": "1930 New York satire",
+  "voice": "other",
+  "moods": [
+   "funny",
+   "philosophical"
+  ],
+  "pacing": "Each lesson is a short, talky sketch mixing dry mock-instructions with clipped dialogue that moves from flirtation toward pressure, so the book reads at a steady, easy clip.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "seduction",
+   "irony",
+   "courtship",
+   "persuasion",
+   "modernity"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Opening Essays and Definitions",
+    "recap": "The author defines seduction, surveys its history from ancient gods to modern shifts, and explains her method of hypothetical lessons.",
+    "note": "",
+    "anchor": "Although seduction as an applied art has been slowly developing"
+   },
+   {
+    "i": 1,
+    "label": "Modern Leisure and Research",
+    "recap": "The author attributes the rise of seduction to modern leisure and presents mock-scientific studies of Lover's Lane.",
+    "note": "",
+    "anchor": "What are the reasons for this recent tendency? There are"
+   },
+   {
+    "i": 2,
+    "label": "I Think You Have a Great",
+    "recap": "A restaurant lesson in which a man flatters a self-described aloof woman and steers her toward a taxi.",
+    "note": "",
+    "anchor": "1. I THINK YOU HAVE A GREAT CAPACITY FOR LIVING _TYPE:_ Well-to-do man with"
+   },
+   {
+    "i": 3,
+    "label": "Just Another Little One",
+    "recap": "A party lesson in which a man plies a young woman with whiskey as she grows confused and passive.",
+    "note": "",
+    "anchor": "Virile, young, simple. A man who does not waste time"
+   },
+   {
+    "i": 4,
+    "label": "Feel My Muscle",
+    "recap": "A beach lesson in which a man flatters and teases a bored file clerk on a deserted shore.",
+    "note": "",
+    "anchor": "The man of action, of firm convictions and a limited"
+   },
+   {
+    "i": 5,
+    "label": "I'm Bad",
+    "recap": "A porch-swing lesson in which a boy boasts of wild exploits to a young girl, who is drawn into his talk.",
+    "note": "",
+    "anchor": "The very young man with all distinguishing characteristics still in"
+   },
+   {
+    "i": 6,
+    "label": "This Business",
+    "recap": "A barber-shop lesson in which a barber presses a reluctant customer for a date while others loaf nearby.",
+    "note": "",
+    "anchor": "Any working man who does not have to work too"
+   },
+   {
+    "i": 7,
+    "label": "She Loved Me for the Dangers",
+    "recap": "A lesson in which a sorority girl is charmed by a worldly visitor and ends with romantic daydreams.",
+    "note": "",
+    "anchor": "Restless wanderer, appearing at intervals of four or six years"
+   }
+  ]
+ }
+}

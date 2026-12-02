@@ -1,0 +1,130 @@
+{
+ "id": "21729",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One recap gave away how the bridge scene ends, and another put Mrs Frog by the river when the text opens in her room.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the mother's night ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A destitute mother, unable to drown her baby, leaves it on the street for a stranger to find.",
+   "new": "On a cold night near London Bridge, a ragged, destitute mother clutching her baby wanders in despair, tempted toward a terrible act.",
+   "anchor": "On the night of the day about which we have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens in her room, not by the river",
+   "index": 4,
+   "part_field": "recap",
+   "old": "In a cold, empty room, Mrs Frog sits drinking by the river, hopeless and tempted to end her life.",
+   "new": "Back in her cold, bare room with no fire or bread, Mrs Frog sinks into despair, convinced that nobody in the world cares.",
+   "anchor": "\"Nobody cares,\" said poor Mrs Frog, one raw afternoon in"
+  }
+ ],
+ "page": {
+  "hook": "A frisky pony, a proud knight's lively daughter, and a sharp London street boy meet in a busy opening scene.",
+  "era": "London west-end, Victorian street life",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "Brisk comic set pieces give way to grim social commentary, then quick episodes of rescue and dialogue, told in plain, lively prose with chatty moral asides.",
+  "pace": 4,
+  "cast": [
+   "Diana (Di) Brandon, affectionate, impulsive young daughter of a wealthy knight",
+   "Bobby Frog, cheeky, quick-tongued Whitechapel street boy",
+   "Sir Richard Brandon, wealthy, pompous West-end knight new to charity",
+   "Giles Scott, tall, kindly London policeman known as Number 666",
+   "Samuel Twitter, bald, kindly clerk of modest means",
+   "Mrs Frog, Bobby's worn-down mother, who drinks and struggles with poverty"
+  ],
+  "themes": [
+   "charity",
+   "poverty",
+   "faith",
+   "family",
+   "redemption"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Runaway Pony",
+    "recap": "A spirited pony bolts in a fashionable London street, and a street boy is hurt trying to hold it.",
+    "note": "",
+    "anchor": "Every one has heard of those ponies--those shaggy, chubby, innocent-looking"
+   },
+   {
+    "i": 1,
+    "label": "A Mother on the Bridge",
+    "recap": "A destitute mother, unable to drown her baby, leaves it on the street for a stranger to find.",
+    "note": "",
+    "anchor": "On the night of the day about which we have"
+   },
+   {
+    "i": 2,
+    "label": "A Day Out on Bicycles",
+    "recap": "Two young friends set out on a long countryside bicycle ride, where a reckless descent threatens trouble.",
+    "note": "",
+    "anchor": "It is pleasant to turn from the smoke and turmoil"
+   },
+   {
+    "i": 3,
+    "label": "Police Lie in Wait",
+    "recap": "Police secretly take positions inside the Brandon house to catch burglars who expect the household to be asleep.",
+    "note": "",
+    "anchor": "Now, while these two were whispering to each other in"
+   },
+   {
+    "i": 4,
+    "label": "Mrs Frog's Despair",
+    "recap": "In a cold, empty room, Mrs Frog sits drinking by the river, hopeless and tempted to end her life.",
+    "note": "",
+    "anchor": "\"Nobody cares,\" said poor Mrs Frog, one raw afternoon in"
+   },
+   {
+    "i": 5,
+    "label": "A Woman Alone",
+    "recap": "Cold, hungry and penniless, Mrs Frog is drawn back toward the gin-shop while an inner voice argues with her.",
+    "note": "",
+    "anchor": "Whatever that comfort might amount to, it did not last"
+   },
+   {
+    "i": 6,
+    "label": "The Constable Steps In",
+    "recap": "A policeman finds Mrs Frog on a doorstep and tries to help her, but she attacks him violently.",
+    "note": "",
+    "anchor": "A heavy footstep sounded at her side the next moment."
+   },
+   {
+    "i": 7,
+    "label": "A Visit to the Beehive",
+    "recap": "Sir Richard and Di attend a farewell meeting for emigrant boys and visit a lodging-house, while the Twitter household is confused over the baby.",
+    "note": "",
+    "anchor": "SIR RICHARD VISITS THE BEEHIVE, AND SEES MANY SURPRISING THINGS."
+   },
+   {
+    "i": 8,
+    "label": "Smoke and Shouting",
+    "recap": "Fire breaks out at the Twitter house, and rescuers rush to reach the family and the baby as a crowd gathers.",
+    "note": "",
+    "anchor": "Before the thunder of Giles Scott's first rap had ceased,"
+   },
+   {
+    "i": 9,
+    "label": "Bobby's Plan",
+    "recap": "Bobby tells his mother of his plan to cross the sea and bring his father, while Martha is left to look after her.",
+    "note": "",
+    "anchor": "Time passed away, and Bobby Frog said to his mother"
+   }
+  ]
+ }
+}

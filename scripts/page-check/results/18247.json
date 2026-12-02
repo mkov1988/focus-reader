@@ -1,0 +1,148 @@
+{
+ "id": "18247",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named only the frame setting; one cast line revealed a later secret; one recap said Perdita, not Raymond, was Protector.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "1818 Naples is only the frame; the story is set in late 21st-century England and Europe",
+   "old": "Naples, Italy, 1818",
+   "new": "Late twenty-first century, 1818 frame"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "her love for Raymond is revealed later; when first met she is the woman Adrian loves",
+   "index": 5,
+   "old": "Evadne Zaimi, a proud Greek princess who loves Raymond",
+   "new": "Evadne Zaimi, a proud Greek princess whom Adrian loves"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Raymond is the Lord Protector, not Perdita",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Perdita, deeply in love with Raymond, now rules as Protector, and she is content in their shared life.",
+   "new": "Perdita, deeply in love with Raymond, shares in every plan of his Protectorate and is perfectly happy in their life together.",
+   "anchor": "During the first months of his Protectorate, Raymond and she"
+  }
+ ],
+ "page": {
+  "hook": "Two travellers explore a dark cave near Naples and find strange leaves covered in writing, which hint at a tale of the future.",
+  "era": "Naples, Italy, 1818",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Long, ornate, reflective passages and heavy meditation give a slow, mournful weight, broken by vivid episodes of quarrel, war, plague and flight that keep the story moving.",
+  "pace": 2,
+  "cast": [
+   "Lionel Verney, the narrator, a shepherd's orphan who poaches to live",
+   "Perdita, Lionel's sister, a dreamy, reserved orphan",
+   "Adrian, Earl of Windsor, the gentle, idealistic son of the deposed king",
+   "Lord Raymond, an ambitious, charming nobleman who has returned from Greece",
+   "Idris, Adrian's frank and lovely sister",
+   "Evadne Zaimi, a proud Greek princess who loves Raymond"
+  ],
+  "themes": [
+   "plague",
+   "loss",
+   "friendship",
+   "ambition",
+   "solitude"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Ruins Across the Bay",
+    "recap": "The narrator and a companion tour the ancient shores near Naples and set out to enter the Sibyl's gloomy cave.",
+    "note": "",
+    "anchor": "I visited Naples in the year 1818. On the 8th"
+   },
+   {
+    "i": 1,
+    "label": "Caught in the Park",
+    "recap": "A poaching shepherd boy is seized by gamekeepers and meets a young Earl, who offers him an unexpectedly kind welcome.",
+    "note": "",
+    "anchor": "The name of the Earl startled me, and caused all"
+   },
+   {
+    "i": 2,
+    "label": "Midnight Knocking in Snow",
+    "recap": "A frightened Idris arrives at the narrator's cottage in a storm, begging to be taken away from her mother's plans.",
+    "note": "",
+    "anchor": "I went to rest. At past midnight I was awaked"
+   },
+   {
+    "i": 3,
+    "label": "Perdita's Happiness",
+    "recap": "Perdita, deeply in love with Raymond, now rules as Protector, and she is content in their shared life.",
+    "note": "",
+    "anchor": "During the first months of his Protectorate, Raymond and she"
+   },
+   {
+    "i": 4,
+    "label": "A Letter Read in Secret",
+    "recap": "Perdita opens a letter meant for Raymond, and her fear that he is hiding something unsettles her whole world.",
+    "note": "",
+    "anchor": "The perfect confidence that subsisted between Perdita and him, rendered"
+   },
+   {
+    "i": 5,
+    "label": "Return from Captivity",
+    "recap": "Raymond is brought back from Turkish captivity gravely ill, and Perdita hurries to meet his boat at Athens.",
+    "note": "",
+    "anchor": "He came by sea from Constantinople to Athens. The wind,"
+   },
+   {
+    "i": 6,
+    "label": "The Siege of the Golden City",
+    "recap": "The Greek blockade of Constantinople starves the defenders, and the besieging troops grow uneasy as rumours of plague spread.",
+    "note": "",
+    "anchor": "The empire of the Mahometans in Europe was at its"
+   },
+   {
+    "i": 7,
+    "label": "Dance Turns to Dread",
+    "recap": "At a Windsor fair, Lionel watches the dancers and is overcome with dread after news of plague cases in London.",
+    "note": "",
+    "anchor": "Circumstances had called me to London; here I heard talk"
+   },
+   {
+    "i": 8,
+    "label": "Invaders Cross the Sea",
+    "recap": "Emigrants and Irish fighting over shrinking food supplies spread ruin across England, while a ship founders in the chaos.",
+    "note": "",
+    "anchor": "Half England was desolate, when October came, and the equinoctial"
+   },
+   {
+    "i": 9,
+    "label": "Night Ride to Datchet",
+    "recap": "Verney leaves the children at Windsor and hurries through the snow to a cottage he knows well, hoping to find help.",
+    "note": "",
+    "anchor": "Our escort had been directed to prepare our abode for"
+   },
+   {
+    "i": 10,
+    "label": "The Tuileries Congregation",
+    "recap": "In Paris, Verney tries to draw Juliet away from a preacher's following and must face the preacher's power.",
+    "note": "",
+    "anchor": "I remembered the menace of the unhappy Juliet, and expected"
+   },
+   {
+    "i": 11,
+    "label": "Beneath the Jura",
+    "recap": "At the foot of the Jura, the few survivors rest under a walnut tree while sickness and grief weigh on each family.",
+    "note": "",
+    "anchor": "After remaining a week at Dijon, until thirty of our"
+   }
+  ]
+ }
+}

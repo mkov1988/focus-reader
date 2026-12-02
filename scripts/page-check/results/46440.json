@@ -1,0 +1,149 @@
+{
+ "id": "46440",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The last two parts were labelled as a glossary and a places-only index, but both are the general index.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the general index, not a glossary",
+   "index": 9,
+   "part_field": "label",
+   "old": "Glossary of Native Terms",
+   "new": "Index",
+   "anchor": "+Çeitil+, a small copper coin, worth one-third of a farthing,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the general index, not a glossary",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Glossary entries explain Portuguese and Arabic terms met on the voyage, such as catual, cabaya and aljofar.",
+   "new": "The general index of people, places, goods and subjects, with page references and map coordinates.",
+   "anchor": "+Çeitil+, a small copper coin, worth one-third of a farthing,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "index lists people and subjects too, not only places",
+   "index": 10,
+   "part_field": "label",
+   "old": "Index of Places",
+   "new": "Index, Continued",
+   "anchor": "+Monte formosa+, Cotta Point (11° 30´ N., 75° 40´ E.,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "index lists people and subjects too, not only places",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The index lists Indian and African places with map coordinates and the pages where each is mentioned.",
+   "new": "The general index continues with people, places, goods and subjects, with page references.",
+   "anchor": "+Monte formosa+, Cotta Point (11° 30´ N., 75° 40´ E.,"
+  }
+ ],
+ "page": {
+  "hook": "The day-by-day journal of the daring first sea voyage from Portugal around Africa to India.",
+  "era": "1497 sea voyage",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "A scholarly, talky introduction gives way to a plain, brisk journal, followed by slow appendices of tables, documents, notes and index entries.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "trade",
+   "navigation",
+   "empire",
+   "faith"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction: The Sea Route",
+    "recap": "The editor sets out the significance of the sea route to India, Gama's life, and the authorship and editions of the Roteiro.",
+    "note": "",
+    "anchor": "The discovery of an ocean route to India, in 1497-98,"
+   },
+   {
+    "i": 1,
+    "label": "The Journal Opens",
+    "recap": "The anonymous journal records the fleet's departure from Lisbon in July 1497 under Vasco da Gama and the voyage's purpose.",
+    "note": "",
+    "anchor": "In the year 1497 King Dom Manuel, the first of"
+   },
+   {
+    "i": 2,
+    "label": "Around the Cape",
+    "recap": "The journal follows the mid-Atlantic crossing, the repeated struggle to round the Cape of Good Hope, and the East African coast.",
+    "note": "",
+    "anchor": "At daybreak of Thursday the 16th of November, having careened"
+   },
+   {
+    "i": 3,
+    "label": "Arrival at Calecut",
+    "recap": "The journal describes Gama's visits to the ruler of Calecut, the crew's impressions of the city, and the detention of men and goods.",
+    "note": "",
+    "anchor": "[_Gama goes to Calecut._] On the following morning, which was"
+   },
+   {
+    "i": 4,
+    "label": "Royal Letters Home",
+    "recap": "Appendices give King Manuel's letters to the Castilian sovereigns and the Cardinal Protector, with Sernigi's letters and early accounts.",
+    "note": "",
+    "anchor": "The first of these letters is addressed to King Ferdinand"
+   },
+   {
+    "i": 5,
+    "label": "Tonnage of the Ships",
+    "recap": "The editor weighs differing estimates of the fleet's tonnage and fittings, argues the ships were larger than supposed, and reconstructs the muster roll.",
+    "note": "",
+    "anchor": "But whilst the authorities quoted dwell upon the small size"
+   },
+   {
+    "i": 6,
+    "label": "Honours Sought by Gama",
+    "recap": "Covers Gama's honours and pensions, his wish for a title and a manor at Sines, and abstracts of the royal documents.",
+    "note": "",
+    "anchor": "Vasco da Gama certainly did not undervalue the services he"
+   },
+   {
+    "i": 7,
+    "label": "Notes on Hindu Images",
+    "recap": "Notes consider whether the Portuguese mistook Hindu deities for saints and whether the Indian captives were really Christians.",
+    "note": "",
+    "anchor": "[160] It is just possible that some of the Portuguese"
+   },
+   {
+    "i": 8,
+    "label": "Notes on Rezende's Dates",
+    "recap": "Notes question Rezende's count of days at Calicut and correct the date the fleet anchored off the city.",
+    "note": "",
+    "anchor": "[389] Pavia, a small town twenty miles to the north"
+   },
+   {
+    "i": 9,
+    "label": "Glossary of Native Terms",
+    "recap": "Glossary entries explain Portuguese and Arabic terms met on the voyage, such as catual, cabaya and aljofar.",
+    "note": "",
+    "anchor": "+Çeitil+, a small copper coin, worth one-third of a farthing,"
+   },
+   {
+    "i": 10,
+    "label": "Index of Places",
+    "recap": "The index lists Indian and African places with map coordinates and the pages where each is mentioned.",
+    "note": "",
+    "anchor": "+Monte formosa+, Cotta Point (11° 30´ N., 75° 40´ E.,"
+   }
+  ]
+ }
+}

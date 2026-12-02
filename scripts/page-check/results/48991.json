@@ -1,0 +1,275 @@
+{
+ "id": "48991",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and era wrongly pointed to 1942 instead of the 1944 campaign. Notes for Chapters XVII–XX were shifted onto the wrong chapters, and the last two chapters had no notes.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the 1942 opening, not the book's 1944 Leyte campaign",
+   "old": "A grim account opening with the surrender of troops in the dark early days of the Pacific war.",
+   "new": "The official U.S. Army history of the 1944 Leyte campaign, MacArthur's return to the Philippines, from planning through landings to months of hard fighting."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the campaign is 1944, not 1942",
+   "old": "WWII Pacific, 1942",
+   "new": "WWII Pacific, 1944"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Battle of the Airstrips; note describes later chapter",
+   "index": 17,
+   "part_field": "note",
+   "old": "Japanese counteroffensive plans, then the 77th Division's amphibious landing and capture of Ormoc.",
+   "new": "Covers Japanese shipping losses and reinforcement efforts, then the Japanese airborne and ground attacks on the Burauen airfields.",
+   "anchor": "CHAPTER XVI The Fall of Ormoc It was a time"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Logistics; note describes later fighting",
+   "index": 18,
+   "part_field": "note",
+   "old": "Fighting at Cogon and Ormoc, the Japanese night landings, and the 77th Division's push toward Valencia.",
+   "new": "Examines the supply, construction, and transport problems of a campaign running longer than planned.",
+   "anchor": "CHAPTER XVII Battle of the Airstrips Immediately after Pearl Harbor,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to a later chapter",
+   "index": 19,
+   "part_field": "note",
+   "old": "Capture of Valencia and Libongao, the Palompon road junction, and the X and XXIV Corps juncture at Kananga.",
+   "new": "Fighting at Cogon after Ormoc's fall, the Japanese night landings, and the drives on the entrances to Ormoc Valley.",
+   "anchor": "CHAPTER XVIII Logistics The conquest of Leyte was taking longer"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to a later chapter",
+   "index": 20,
+   "part_field": "note",
+   "old": "The 77th Division's drive to Palompon, the advances of the 1st Cavalry and 32d Divisions, and the Japanese retreat.",
+   "new": "Capture of Valencia and Libongao, the Palompon road junction, and the X and XXIV Corps juncture at Kananga.",
+   "anchor": "CHAPTER XIX The Entrances to Ormoc Valley General Bruce's quick"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing; recap left empty",
+   "index": 21,
+   "part_field": "note",
+   "old": "Transfer to the Eighth Army, Japanese withdrawal and losses, mop-up operations, and campaign casualty totals.",
+   "new": "The 77th Division's drive to Palompon, the advances of the 1st Cavalry and 32d Divisions, and the Japanese retreat.",
+   "anchor": "CHAPTER XX Seizure of Ormoc Valley General Krueger wished the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing; recap left empty",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "Transfer to the Eighth Army, Japanese withdrawal and losses, mop-up operations, and campaign casualty totals.",
+   "anchor": "CHAPTER XXI Westward to the Sea The co-ordinated pressure exerted"
+  }
+ ],
+ "page": {
+  "hook": "A grim account opening with the surrender of troops in the dark early days of the Pacific war.",
+  "era": "WWII Pacific, 1942",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Dense, plain official military history that moves steadily through orders, unit movements, and casualty figures, quickening in the landing and battle passages.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "strategy",
+   "invasion",
+   "resistance",
+   "logistics"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Presents Leyte as the decisive stage of the Pacific war and promises coverage of all arms and services.",
+    "anchor": "FOREWORD With the Leyte Campaign the War in the Pacific"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Sets out the book's scope and sources, thanks contributors, and warns that the maps are inaccurate.",
+    "anchor": "PREFACE The landing of the American forces on Leyte on"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers the 1942 surrender and the 1944 strategic debate that settled on Leyte as the invasion target.",
+    "anchor": "CHAPTER I The Strategic Plan \"It is with the deepest"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Describes Leyte's geography and people, and the guerrilla resistance and its contact with MacArthur's headquarters.",
+    "anchor": "CHAPTER II The Nature of the Target The Philippine Islands,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Reviews Japanese strength on Leyte, then Allied tactical and logistical plans and command arrangements.",
+    "anchor": "CHAPTER III Plans Are Made and Forces Are Readied Estimate"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Follows the convoy's assembly and crossing, pre-invasion air strikes, Japanese defense plans, and entry into the gulf.",
+    "anchor": "CHAPTER IV The Return For more than two years the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers the naval bombardment and the 20 October landings of X and XXIV Corps, with early supply problems.",
+    "anchor": "CHAPTER V A Day: 20 October 1944 Bombardment of the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers the Japanese air and naval response, including plans for a decisive battle and the naval engagements.",
+    "anchor": "CHAPTER VI The Japanese Reaction The Japanese undertook the defense"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The 96th Division takes Labiranan Head, struggles through swamps, and secures Catmon Hill and San Vicente.",
+    "anchor": "CHAPTER VII Southern Leyte Valley: Part One The SHO Operations"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The 382d Infantry fights through swamps and pillboxes to Tabontabon, Kiling, and Dagami.",
+    "anchor": "CHAPTER VIII Southern Leyte Valley: Part Two Before the invasion,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The 1st Cavalry Division takes Tacloban and reaches San Juanico Strait; the 24th Division captures Palo and the hill fortresses.",
+    "anchor": "CHAPTER IX Northern Leyte Valley: Part One By the evening"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "X Corps drives up Leyte Valley through Jaro and Tunga toward Carigara against stiff resistance.",
+    "anchor": "CHAPTER X Northern Leyte Valley: Part Two General Krueger had"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Flooded airfields, congested beaches, and hospital shortages slow the campaign, while civil government is restored.",
+    "anchor": "CHAPTER XI Logistics and Civil Affairs The old saw that"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The coastal push toward Ormoc, Japanese reinforcements, and the Breakneck Ridge battle.",
+    "anchor": "CHAPTER XII The Mountain Barrier: Part One The successful completion"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Further enemy reinforcements, Kilay Ridge, and the fighting in the central mountains and Dagami front.",
+    "anchor": "CHAPTER XIII The Mountain Barrier: Part Two By the middle"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Evaluates the fighting: American tactics, weapons, and intelligence, and Japanese methods of warfare.",
+    "anchor": "CHAPTER XIV Measure of the Fighting By the latter part"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Shoestring Ridge, the Palanas River line, and the 7th Division's advance north to Hill 380.",
+    "anchor": "CHAPTER XV Battle of the Ridges American Plans and Preparations"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Japanese counteroffensive plans, then the 77th Division's amphibious landing and capture of Ormoc.",
+    "anchor": "CHAPTER XVI The Fall of Ormoc It was a time"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Fighting at Cogon and Ormoc, the Japanese night landings, and the 77th Division's push toward Valencia.",
+    "anchor": "CHAPTER XVII Battle of the Airstrips Immediately after Pearl Harbor,"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Capture of Valencia and Libongao, the Palompon road junction, and the X and XXIV Corps juncture at Kananga.",
+    "anchor": "CHAPTER XVIII Logistics The conquest of Leyte was taking longer"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The 77th Division's drive to Palompon, the advances of the 1st Cavalry and 32d Divisions, and the Japanese retreat.",
+    "anchor": "CHAPTER XIX The Entrances to Ormoc Valley General Bruce's quick"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Transfer to the Eighth Army, Japanese withdrawal and losses, mop-up operations, and campaign casualty totals.",
+    "anchor": "CHAPTER XX Seizure of Ormoc Valley General Krueger wished the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI Westward to the Sea The co-ordinated pressure exerted"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII Leyte Is Liberated On 15 December, General MacArthur"
+   }
+  ]
+ }
+}

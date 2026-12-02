@@ -1,0 +1,115 @@
+{
+ "id": "25896",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a garbled recap for part 1 and a part 8 title that gave away the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled, contradictory line about Johnny's size",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Tommy watches the older boys go sledding and begs his father to let him ride with Johnny, who is judged too big or too small.",
+   "new": "Tommy longs to join the bigger boys coasting down the long hill, but his parents think he is still too small.",
+   "anchor": "He even began to dream of being able to go"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the adventure ends",
+   "index": 7,
+   "part_field": "label",
+   "old": "Waking in His Bed",
+   "new": "Christmas Morning",
+   "anchor": "He never could recall exactly what happened. Afterward he recalled"
+  }
+ ],
+ "page": {
+  "hook": "A lonely boy with too many toys and few playmates sets out on a wonderful Christmas Eve adventure beyond his hilltop home.",
+  "era": "Hilltop country home, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "The opening is slow and conversational, then the story quickens into a brisk run of gift-making, night ride and wilderness adventure, with the bear hunt its most gripping stretch.",
+  "pace": 4,
+  "cast": [
+   "Tommy Trot, a lonely boy who loves hunting stories and wants pets and playmates",
+   "Johnny Stout, a hardworking neighbor boy who drives goats and helps support his mother",
+   "Tommy's father, a kind, practical man who indulges his son's dreams",
+   "Santa Claus, the jolly keeper of the North Pole stores who knows every boy's wishes",
+   "Sate, Tommy's scrappy terrier and only real playmate",
+   "Peake, the farmer who works the family's fields and cows"
+  ],
+  "themes": [
+   "generosity",
+   "friendship",
+   "loneliness",
+   "Christmas",
+   "adventure"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Boy on the Hill",
+    "recap": "Tommy, a lonely boy with more toys than playmates, lives above the town and envies his poor neighbor Johnny Stout's freedom and goats.",
+    "note": "",
+    "anchor": "The little boy whose story is told here lived in"
+   },
+   {
+    "i": 1,
+    "label": "Coasting With Johnny",
+    "recap": "Tommy watches the older boys go sledding and begs his father to let him ride with Johnny, who is judged too big or too small.",
+    "note": "",
+    "anchor": "He even began to dream of being able to go"
+   },
+   {
+    "i": 2,
+    "label": "A Sled for Johnny",
+    "recap": "Learning how hard Johnny works, Tommy decides to give him a sled, but his own sleds and tools are broken or lost.",
+    "note": "",
+    "anchor": "\"Father,\" said Tommy, suddenly, \"let's give Johnny a sled.\" \"Yes,\""
+   },
+   {
+    "i": 3,
+    "label": "Off Into the Night",
+    "recap": "On Christmas Eve Tommy tries to stay awake for Santa, and Johnny appears with two goats hitched to a sled.",
+    "note": "",
+    "anchor": "The last thing he recalled in the sitting-room was when"
+   },
+   {
+    "i": 4,
+    "label": "Through the Silver Haze",
+    "recap": "The boys are carried on a wild night ride toward a glowing city, where a guard challenges them at the gate.",
+    "note": "",
+    "anchor": "When he opened his eyes they seemed to be passing"
+   },
+   {
+    "i": 5,
+    "label": "Choosing Gear and Dogs",
+    "recap": "In Santa's stores the boys gather guns, dogs, harness and supplies for a bear hunt on the ice.",
+    "note": "",
+    "anchor": "Tommy was just thinking how he would love to carry"
+   },
+   {
+    "i": 6,
+    "label": "The Ice-Peak Ambush",
+    "recap": "Following a guide across the ice, the boys come upon a polar bear, and trouble arises with their guns.",
+    "note": "",
+    "anchor": "So they crept along until they reached the foot of"
+   },
+   {
+    "i": 7,
+    "label": "Waking in His Bed",
+    "recap": "Tommy cannot recall how he got home, and the morning brings surprises for him and for Johnny's family.",
+    "note": "",
+    "anchor": "He never could recall exactly what happened. Afterward he recalled"
+   }
+  ]
+ }
+}

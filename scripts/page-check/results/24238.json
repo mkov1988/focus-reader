@@ -1,0 +1,146 @@
+{
+ "id": "24238",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 2's title was cut off, and part 3's title and recap opened with predestination when the part begins with creation.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with man's creation; predestination came in the previous part",
+   "index": 3,
+   "part_field": "label",
+   "old": "Predestination, Creation and the Fall",
+   "new": "Creation, God's Image and the Fall",
+   "anchor": "In the creation of the world, it pleased the Lord,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with man's creation, not predestination",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Lectures cover predestination and objections to it, creation, the image of God in man, the covenant of works, the fall and original sin.",
+   "new": "Lectures cover man's creation as ruler over all things, the image of God in man, the covenant of works, the fall and original sin.",
+   "anchor": "In the creation of the world, it pleased the Lord,"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "new": "Christ, Faith and the Nature of God"
+  }
+ ],
+ "page": {
+  "hook": "The collected sermons and treatises of a fervent seventeenth-century Scottish preacher.",
+  "era": "17th-century Scotland",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, ornate Puritan sermon prose moves slowly through scriptural citation and sustained exhortation, with almost no narrative event, so it rewards reading in small portions.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "Faith",
+   "Grace",
+   "Holiness",
+   "Prayer",
+   "Love"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface and Life",
+    "recap": "The editor sets Binning's turbulent Scotland against Cromwell's invasion, then traces his schooling, Glasgow professorship, call to Govan, early death and the posthumous publication of his works.",
+    "note": "",
+    "anchor": "The Rev. Hugh Binning entered upon his pastoral charge at"
+   },
+   {
+    "i": 1,
+    "label": "Practical Catechism: Man's Chief End",
+    "recap": "The first catechism lecture asks what humans are for and argues from Romans and Corinthians that God's glory is the end of all being.",
+    "note": "",
+    "anchor": "God’s Glory the Chief End of Man’s Being Rom. xi."
+   },
+   {
+    "i": 2,
+    "label": "Christ, Faith and the Nature of",
+    "recap": "Lectures argue that Scripture gives life only through Christ, that faith and love sum up religion, and treat God's name, mercy, the Trinity and his decrees.",
+    "note": "",
+    "anchor": "Look then what is in the Holy Scriptures, and you"
+   },
+   {
+    "i": 3,
+    "label": "Predestination, Creation and the Fall",
+    "recap": "Lectures cover predestination and objections to it, creation, the image of God in man, the covenant of works, the fall and original sin.",
+    "note": "",
+    "anchor": "In the creation of the world, it pleased the Lord,"
+   },
+   {
+    "i": 4,
+    "label": "Sermons on Romans 8",
+    "recap": "A long sermon series on Romans 8 treats freedom from condemnation, the Spirit against the flesh, Christ's incarnation and atonement, the indwelling Spirit, resurrection, adoption and prayer.",
+    "note": "",
+    "anchor": "There are three things which concur to make man miserable,—sin,"
+   },
+   {
+    "i": 5,
+    "label": "Fellowship with God",
+    "recap": "Sermons on 1 John 1 and 2 treat the Word of life, God as light, Christ's cleansing blood, and Christ as advocate and propitiation.",
+    "note": "",
+    "anchor": "It is the great qualification of a disciple, or hearer,"
+   },
+   {
+    "i": 6,
+    "label": "Sermons on Obedience and Isaiah",
+    "recap": "Sermons on Deuteronomy 32 and Isaiah press humility, true religion, drawing near to God, trust for peace, and washing in Christ's blood rather than self-righteousness.",
+    "note": "",
+    "anchor": "This age pretends to much knowledge beyond former ages, knowledge,"
+   },
+   {
+    "i": 7,
+    "label": "A Useful Case of Conscience",
+    "recap": "A tract argues that a malignant party remains in Scotland and that subjects joining it in arms commit sin.",
+    "note": "",
+    "anchor": "In the entry to this business, the importunity of not"
+   },
+   {
+    "i": 8,
+    "label": "Treatise on Christian Love",
+    "recap": "A treatise presents love as creation's bond, marred by sin and renewed in Christ, and urges love of others, peacemaking and humility as charity's root.",
+    "note": "",
+    "anchor": "The beauty and excellency of this world consists, not only"
+   },
+   {
+    "i": 9,
+    "label": "Sermons on Faith, Love and Hope",
+    "recap": "Sermons cover faith and love as one commandment, Christ's yoke, meekness, the joy of believing, hope, the law and gospel, and conscience.",
+    "note": "",
+    "anchor": "It is a common doctrine often declared unto you, that"
+   },
+   {
+    "i": 10,
+    "label": "Seeking God's Kingdom",
+    "recap": "Sermons on Matthew 6:33 urge believers to seek God's kingdom and righteousness above worldly goods.",
+    "note": "",
+    "anchor": "The perfection even of the most upright creature, speaks always"
+   },
+   {
+    "i": 11,
+    "label": "Sobriety, Watchfulness and Prayer",
+    "recap": "Two sermons on 1 Peter 4:7 describe the Christian as watchman and soldier, link prayer with sobriety, and press the nearness of Christ's return; editorial notes follow.",
+    "note": "",
+    "anchor": "“Watch.” A Christian should watch. A Christian is a watchman"
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "72890",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and era fitted only the first story, one cast line was wrong about Harold, and the last recap told how its part ends.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "mismatch",
+   "why": "describes only the first of six stories",
+   "old": "In a world run entirely by the Machine, a son begs his mother to leave her cell and truly see.",
+   "new": "Six stories by E. M. Forster, from a machine-run future to heaven's gate to a remembered Alpine romance, each testing what makes life real."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most stories are set in Forster's own day",
+   "old": "distant machine-run future",
+   "new": "early 1900s, and a machine future"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Harold is the strong rower, not an invalid",
+   "index": 2,
+   "old": "Micky, a carefree young man rowing a boat with his invalid friend Harold",
+   "new": "Micky, a carefree young man out rowing at dusk with his friend Harold"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "In a grand hotel, the novelist meets the grown man from her past, and the old connection comes into the open.",
+   "new": "Waiting in a grand hotel lounge for the Colonel, Miss Raby finds herself near the people and places tied to her old Vorta romance.",
+   "anchor": "Miss Raby and Elizabeth were seated together in the lounge"
+  }
+ ],
+ "page": {
+  "hook": "In a world run entirely by the Machine, a son begs his mother to leave her cell and truly see.",
+  "era": "distant machine-run future",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "philosophical"
+  ],
+  "pacing": "The collection mixes long, talky philosophical passages with quick comic turns and sudden moments of dread, in plain prose that turns ornate mainly in its satirical and visionary stretches.",
+  "pace": 3,
+  "cast": [
+   "Vashti, a sealed-in woman of the machine age who lives in an underground cell and rarely leaves it",
+   "Kuno, her restless son, who distrusts the machine and wants her to visit him",
+   "Micky, a carefree young man rowing a boat with his invalid friend Harold",
+   "Mr. Andrews, a kind, upright Englishman whose soul ascends toward heaven",
+   "Miss Raby, a novelist who revisits Vorta and her youthful romance there",
+   "Colonel Leyland, a military man and Miss Raby's fond companion"
+  ],
+  "themes": [
+   "Isolation",
+   "Afterlife",
+   "Memory",
+   "Class",
+   "Longing"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Vashti's Summons",
+    "recap": "Vashti, sealed in her underground cell, takes a call from her son, who asks her to leave her comfortable life and visit him.",
+    "note": "",
+    "anchor": "Imagine, if you can, a small room, hexagonal in shape,"
+   },
+   {
+    "i": 1,
+    "label": "Arrival at Kuno's Room",
+    "recap": "Vashti reaches her son's room and hears how he got out to the surface, an act that puts him in danger.",
+    "note": "",
+    "anchor": "By a vestibule, by a lift, by a tubular railway,"
+   },
+   {
+    "i": 2,
+    "label": "Rowing Against the Tide",
+    "recap": "Two young friends row back through a tidal estuary at dusk, and a strain on one of them changes the evening.",
+    "note": "",
+    "anchor": "\"I don't see the point of it,\" said Micky, through"
+   },
+   {
+    "i": 3,
+    "label": "Souls Ascending Together",
+    "recap": "A respectable Englishman's soul climbs toward heaven and falls in with a brigand, and the two arrive at the gate together.",
+    "note": "",
+    "anchor": "The souls of the dead were ascending towards the Judgment"
+   },
+   {
+    "i": 4,
+    "label": "Afternoon Duet Lesson",
+    "recap": "A girls' school practises a duet under a rigid new scheme, while in heaven Beethoven and Napoleon keep their ledgers.",
+    "note": "",
+    "anchor": "\"Don't thump,\" said Miss Haddon. \"And each run ought to"
+   },
+   {
+    "i": 5,
+    "label": "Notebook in the Grotto",
+    "recap": "A narrator's notebook sinks in a sea grotto, and the boatman who dives for it begins to tell a strange tale.",
+    "note": "",
+    "anchor": "Few things have been more beautiful than my notebook on"
+   },
+   {
+    "i": 6,
+    "label": "Return to Vorta",
+    "recap": "An older novelist and her Colonel come back to a mountain village tied to a romance from her youth.",
+    "note": "",
+    "anchor": "\"Do you see that mountain just behind Elizabeth's toque? A"
+   },
+   {
+    "i": 7,
+    "label": "The Hotel Lounge",
+    "recap": "In a grand hotel, the novelist meets the grown man from her past, and the old connection comes into the open.",
+    "note": "",
+    "anchor": "Miss Raby and Elizabeth were seated together in the lounge"
+   }
+  ]
+ }
+}

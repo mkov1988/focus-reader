@@ -1,0 +1,197 @@
+{
+ "id": "27674",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away sinkings, the capture and the takeover; Mrs. Elton's line wrongly called Ralph her son.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Ralph is her nephew, not her son",
+   "index": 4,
+   "old": "Mrs. Elton, Alfred's mother, anxious for her sons",
+   "new": "Mrs. Elton, Alfred's mother, anxious for the boys"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the liner's sinking",
+   "index": 2,
+   "part_field": "label",
+   "old": "Abandon Ship",
+   "new": "The Long Watch",
+   "anchor": "During the next hour or more every field glass on"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The liner is struck and lists badly; passengers scramble for the boats while the boys try to help women and children.",
+   "new": "Passengers keep anxious watch for the submarine as the liner presses on through dangerous waters.",
+   "anchor": "During the next hour or more every field glass on"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the capture",
+   "index": 3,
+   "part_field": "label",
+   "old": "Below the Waves",
+   "new": "Last Off the Ship",
+   "anchor": "The captain was still on deck, together with the first"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "The liner's captain and the boys are taken aboard a German submarine and shut in a dark compartment beneath the sea.",
+   "new": "As the liner goes over, the captain searches for anyone left aboard while the boys struggle to save a cripple and a girl.",
+   "anchor": "The captain was still on deck, together with the first"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the event of the part",
+   "index": 5,
+   "part_field": "label",
+   "old": "Caught in the Nets",
+   "new": "Rising in the Night",
+   "anchor": "The starting of the heavy machinery was sufficient indication that"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells what happens in the part",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The submarine snags in steel nets and tilts badly, while the captain begins to think about taking the vessel from its crew.",
+   "new": "The prisoners study the submarine's signals as it climbs at night, and the captain weighs whether they could ever take the vessel.",
+   "anchor": "The starting of the heavy machinery was sufficient indication that"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the takeover succeeds",
+   "index": 6,
+   "part_field": "label",
+   "old": "The Boat Changes Hands",
+   "new": "A Chance to Act",
+   "anchor": "\"Why does it still keep at this angle?\" asked Ralph."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title, seen during part 8, gives away the ship's loss",
+   "index": 9,
+   "part_field": "label",
+   "old": "Another Sinking",
+   "new": "Lower the Boats",
+   "anchor": "The order was given. There was no hope for the"
+  }
+ ],
+ "page": {
+  "hook": "Two American boys aboard a ship in the First World War hear a warning cry, and a submarine is suddenly in sight.",
+  "era": "First World War, the Channel",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Fast action opens the book, a long, tense stretch of dark captivity slows it in the middle, and the closing chapters return to quick, dangerous events.",
+  "pace": 4,
+  "cast": [
+   "Alfred, a quick, resourceful young American travelling home with his parents",
+   "Ralph, Alfred's cousin, a brave and adventurous American boy",
+   "The captain, an experienced former French submarine officer who commands the liner",
+   "Mr. Elton, Alfred's father, travelling on business",
+   "Mrs. Elton, Alfred's mother, anxious for her sons",
+   "The sub-lieutenant, a German officer aboard the submarine"
+  ],
+  "themes": [
+   "courage",
+   "war",
+   "captivity",
+   "resourcefulness",
+   "kinship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Warning at Sea",
+    "recap": "Aboard a liner crossing a dangerous stretch of ocean in wartime, two boys join the bridge as a submarine is sighted nearby.",
+    "note": "",
+    "anchor": "\"Submarine two points to starboard, sir!\" shouted a voice. Instantly"
+   },
+   {
+    "i": 1,
+    "label": "How They Got Here",
+    "recap": "The boys look back on their wartime service in Belgium, France and Britain, and on why they are now travelling home.",
+    "note": "",
+    "anchor": "Two and a half years previous to this time, Mr."
+   },
+   {
+    "i": 2,
+    "label": "Abandon Ship",
+    "recap": "The liner is struck and lists badly; passengers scramble for the boats while the boys try to help women and children.",
+    "note": "",
+    "anchor": "During the next hour or more every field glass on"
+   },
+   {
+    "i": 3,
+    "label": "Below the Waves",
+    "recap": "The liner's captain and the boys are taken aboard a German submarine and shut in a dark compartment beneath the sea.",
+    "note": "",
+    "anchor": "The captain was still on deck, together with the first"
+   },
+   {
+    "i": 4,
+    "label": "Reckoning the Route",
+    "recap": "Confined in darkness, the prisoners piece together overheard scraps to work out where the submarine is and where it is heading.",
+    "note": "",
+    "anchor": "There was a steady pulsation of the engines during the"
+   },
+   {
+    "i": 5,
+    "label": "Caught in the Nets",
+    "recap": "The submarine snags in steel nets and tilts badly, while the captain begins to think about taking the vessel from its crew.",
+    "note": "",
+    "anchor": "The starting of the heavy machinery was sufficient indication that"
+   },
+   {
+    "i": 6,
+    "label": "The Boat Changes Hands",
+    "recap": "The captain and the boys move against the officers to take control of the submerged boat, knowing a hidden danger aboard threatens everyone.",
+    "note": "",
+    "anchor": "\"Why does it still keep at this angle?\" asked Ralph."
+   },
+   {
+    "i": 7,
+    "label": "The Hidden Fuse",
+    "recap": "With the boat under their control, the captain presses a German officer to deal with the bomb fuses while the boys keep watch.",
+    "note": "",
+    "anchor": "\"Shall I go down and assist in bringing up the"
+   },
+   {
+    "i": 8,
+    "label": "Through the Danger Zone",
+    "recap": "On a rescue ship crossing waters where submarines lurk, the captain fears another attack.",
+    "note": "",
+    "anchor": "\"What do you make the reckoning?\" asked the captain, as"
+   },
+   {
+    "i": 9,
+    "label": "Another Sinking",
+    "recap": "A floating mine strikes the rescue ship, and survivors take to the boats as the boys learn big news about America.",
+    "note": "",
+    "anchor": "The order was given. There was no hope for the"
+   }
+  ]
+ }
+}

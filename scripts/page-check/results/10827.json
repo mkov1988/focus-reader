@@ -1,0 +1,236 @@
+{
+ "id": "10827",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice should be first-person. The three contents-list parts were labelled as the books themselves, and one note mentioned the edition. Five chapter titles were cut off, and the Book III note described the wrong chapter.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Machiavelli argues in his own voice ('I enter on a path')",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the Book I contents list; Book I itself starts at part 3",
+   "index": 0,
+   "part_field": "label",
+   "old": "Book I",
+   "new": "Contents: Book I",
+   "anchor": "BOOK I. PREFACE CHAPTER I. Of the beginnings of Cities"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions edition front matter and does not match the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "Front matter: title page, dedication to Professor Villari, and Machiavelli's dedicatory letter to Zanobi Buondelmonti and Cosimo Rucellai.",
+   "new": "List of the chapters of Book I, on Rome's founding, its government and its institutions.",
+   "anchor": "BOOK I. PREFACE CHAPTER I. Of the beginnings of Cities"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the Book II contents list, not Book II",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book II",
+   "new": "Contents: Book II",
+   "anchor": "BOOK II. PREFACE I. Whether the Empire acquired by the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "List of the chapters of Book II, on how Rome extended its empire and waged war.",
+   "anchor": "BOOK II. PREFACE I. Whether the Empire acquired by the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the Book III contents list, not Book III",
+   "index": 2,
+   "part_field": "label",
+   "old": "Book III",
+   "new": "Contents: Book III",
+   "anchor": "BOOK III. I. For a Sect or Commonwealth to last"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "List of the chapters of Book III, on the deeds of individual Romans and how states endure.",
+   "anchor": "BOOK III. I. For a Sect or Commonwealth to last"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter II — Of The Various Kinds Of Government; And To Which Of Them",
+   "new": "Chapter II — Of the Various Kinds of Government",
+   "anchor": "CHAPTER II.—Of the various kinds of Government; and to which"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter III — Of The Accidents Which Led In Rome To The Creation Of",
+   "new": "Chapter III — How Rome Came to Create the Tribunes of the People",
+   "anchor": "CHAPTER III.—Of the Accidents which led in Rome to the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter IV — That The Dissensions Between The Senate And Commons Of",
+   "new": "Chapter IV — On the Dissensions Between the Senate and Commons of Rome",
+   "anchor": "CHAPTER IV.—That the Dissensions between the Senate and Commons of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter XII — That It Is Of Much Moment To Make Account Of Religion; And",
+   "new": "Chapter XII — That It Is of Much Moment to Make Account of Religion",
+   "anchor": "CHAPTER XII.—That it is of much moment to make account"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter XV — That Weak States Are Always Dubious In Their Resolves; And",
+   "new": "Chapter XV — That Weak States Are Always Dubious in Their Resolves",
+   "anchor": "CHAPTER XV.—That weak States are always dubious in their Resolves;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter, not the opening of Book III",
+   "index": 10,
+   "part_field": "note",
+   "old": "Book III: how a lone defender who survives the first assault can beat a larger coalition by dividing it.",
+   "new": "Opens Book III: why a commonwealth or religion must often be brought back to its beginnings to last.",
+   "anchor": "BOOK III. I. For a Sect or Commonwealth to last"
+  }
+ ],
+ "page": {
+  "hook": "Machiavelli mines the early history of Rome for hard lessons on liberty, power, and republics.",
+  "era": "ancient Rome",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Discursive, unhurried essay prose that moves from argument to historical example and back, with little narrative action.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "liberty",
+   "power",
+   "republics",
+   "virtue",
+   "fortune"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Front matter: title page, dedication to Professor Villari, and Machiavelli's dedicatory letter to Zanobi Buondelmonti and Cosimo Rucellai.",
+    "anchor": "BOOK I. PREFACE CHAPTER I. Of the beginnings of Cities"
+   },
+   {
+    "i": 1,
+    "label": "Book II",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK II. PREFACE I. Whether the Empire acquired by the"
+   },
+   {
+    "i": 2,
+    "label": "Book III",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK III. I. For a Sect or Commonwealth to last"
+   },
+   {
+    "i": 3,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opens Book I with a preface urging readers to imitate the great deeds of antiquity, not merely admire them.",
+    "anchor": "BOOK I. PREFACE CHAPTER I. Of the beginnings of Cities"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II — Of The Various Kinds Of Government; And To Which Of Them",
+    "recap": "",
+    "note": "Surveys the kinds of government and how they decay, and why Rome's mixed constitution lasted.",
+    "anchor": "CHAPTER II.—Of the various kinds of Government; and to which"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III — Of The Accidents Which Led In Rome To The Creation Of",
+    "recap": "",
+    "note": "Explains how events led Rome to create the tribunes, which made the republic more perfect.",
+    "anchor": "CHAPTER III.—Of the Accidents which led in Rome to the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV — That The Dissensions Between The Senate And Commons Of",
+    "recap": "",
+    "note": "Argues that conflict between senate and commons kept Rome free and powerful rather than leaving it disordered.",
+    "anchor": "CHAPTER IV.—That the Dissensions between the Senate and Commons of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XII — That It Is Of Much Moment To Make Account Of Religion; And",
+    "recap": "",
+    "note": "Argues that religion matters greatly to a state, and blames the Roman Church for Italy's division and ruin.",
+    "anchor": "CHAPTER XII.—That it is of much moment to make account"
+   },
+   {
+    "i": 8,
+    "label": "Preface",
+    "recap": "",
+    "note": "Preface to Book II: why people praise past times over the present, and what Machiavelli intends to do.",
+    "anchor": "PREFACE. Men do always, but not always with reason, commend"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XV — That Weak States Are Always Dubious In Their Resolves; And",
+    "recap": "",
+    "note": "Argues that hesitant leaders and delayed decisions ruin weak states, citing Latins, Syracusans, Lavinians and Florentines.",
+    "anchor": "CHAPTER XV.—That weak States are always dubious in their Resolves;"
+   },
+   {
+    "i": 10,
+    "label": "Book III",
+    "recap": "",
+    "note": "Book III: how a lone defender who survives the first assault can beat a larger coalition by dividing it.",
+    "anchor": "BOOK III. I. For a Sect or Commonwealth to last"
+   }
+  ]
+ }
+}

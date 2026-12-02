@@ -1,0 +1,189 @@
+{
+ "id": "61751",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Pacing mentioned file segments; Introduction title was cut off; part 8 was mislabelled 'Part II' with no note when it continues Chapter VI.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "talks about the file's segments rather than how the book reads",
+   "old": "Dense, learned and digressive, this is a catalogue of sources, dates and weapons with little narrative drive, though Burton's dry asides keep it readable; the index and footnotes fill the final segments.",
+   "new": "Dense, learned and digressive, this is a catalogue of sources, dates and weapons with little narrative drive, though Burton's dry asides keep it readable."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase from a stray footnote",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — Printed For The Hindu Kama Shastra Society Of",
+   "new": "Introduction",
+   "anchor": "introduction. Printed for the Hindu Kama Shastra Society of London,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter VI on iron; it is not the start of Part II",
+   "index": 8,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Chapter VI (continued)",
+   "anchor": "Part II. The people of Madagascar worked iron,[403] but their"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Early iron working continued, in Madagascar, the Pacific and the Americas.",
+   "anchor": "Part II. The people of Madagascar worked iron,[403] but their"
+  }
+ ],
+ "page": {
+  "hook": "Burton's grand history of humankind's oldest and most storied weapon.",
+  "era": "ancient to modern",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "thrilling"
+  ],
+  "pacing": "Dense, learned and digressive, this is a catalogue of sources, dates and weapons with little narrative drive, though Burton's dry asides keep it readable; the index and footnotes fill the final segments.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "swords",
+   "metallurgy",
+   "civilisation",
+   "warfare",
+   "antiquity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Burton explains why he rewrote the book for general readers and asks for a fair hearing on Egyptology.",
+    "anchor": "FOREWORD. ‘I wanted a book on the Sword, not a"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — Printed For The Hindu Kama Shastra Society Of",
+    "recap": "",
+    "note": "The sword's cultural importance, the book's three-part plan, its methods of classification, and what Part I covers.",
+    "anchor": "introduction. Printed for the Hindu Kama Shastra Society of London,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "How weapons began: animal attacks on early humans and arms borrowed from nature.",
+    "anchor": "CHAPTER I. PREAMBLE: ON THE ORIGIN OF WEAPONS. Man’s civilisation"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Stone, bone and horn weapons, including missiles, clubs and bows, and the debate over the ages.",
+    "anchor": "CHAPTER II. MAN’S FIRST WEAPONS—THE STONE AND THE STICK. THE"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Wooden swords, the origin of the boomerang, paddle-swords, and obsidian-edged weapons among many peoples.",
+    "anchor": "CHAPTER III. THE WEAPONS OF THE AGE OF WOOD: THE"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The copper age: hardening copper, ancient Egyptian and Sinai mines, and copper use around the world.",
+    "anchor": "CHAPTER IV. THE PROTO-CHALCITIC OR COPPER AGE OF WEAPONS. I"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Bronze and brass alloys, their early workers, and the origin of the axe and sword.",
+    "anchor": "CHAPTER V. THE SECOND CHALCITIC AGE OF ALLOYS[242]—BRONZE, BRASS, ETC.:"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Early iron: legends of its discovery and its use in Egypt, Assyria, India, China and Africa.",
+    "anchor": "CHAPTER VI. THE PROTO-SIDERIC OR EARLY IRON AGE OF WEAPONS."
+   },
+   {
+    "i": 8,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "Part II. The people of Madagascar worked iron,[403] but their"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "What a sword is: its parts, blade shapes, cutting versus thrusting, and blade sections.",
+    "anchor": "CHAPTER VII. THE SWORD: WHAT IS IT? Having now reached"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Egyptian and African swords, with Burton's argument that civilisation began in Africa.",
+    "anchor": "CHAPTER VIII. THE SWORD IN ANCIENT EGYPT AND IN MODERN"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Hittite, Canaanite, Hebrew and Cypriot swords, with the Trojan finds and Etruscan blades.",
+    "anchor": "CHAPTER IX. THE SWORD IN KHITA-LAND, PALESTINE AND CANAAN; PHŒNICIA"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Swords in Babylonia, Assyria, Persia and ancient India, drawing on Hindú arms texts and sculptures.",
+    "anchor": "CHAPTER X. THE SWORD IN BABYLONIA, ASSYRIA AND PERSIA, AND"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Homeric and Mycenaean swords, metals, evidence from writing, and the sword's place in Greek warfare.",
+    "anchor": "CHAPTER XI. THE SWORD IN ANCIENT GREECE: HOMER; HESIOD AND"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Roman legionary organisation and sword forms, and gladiatorial shows and their abuses under the emperors.",
+    "anchor": "CHAPTER XII. THE SWORD IN ANCIENT ROME; THE LEGION AND"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Swords of the Dacians, Celtiberians, Gauls, Germans, Scandinavians and Britons in the early Roman era.",
+    "anchor": "CHAPTER XIII. THE SWORD AMONGST THE BARBARIANS (EARLY ROMAN EMPIRE)."
+   },
+   {
+    "i": 16,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "A summing-up of the sword's development from wood and stone to steel, and a look ahead to Part II.",
+    "anchor": "CONCLUSION. We have now assisted at the birth of the"
+   }
+  ]
+ }
+}

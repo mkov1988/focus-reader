@@ -1,0 +1,144 @@
+{
+ "id": "9091",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era described a setting; Gracie's relationship to Dr. Dennis was wrong; part 3's title and recap did not match where its text begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "describes a setting, not an era",
+   "old": "American city dry-goods store, rainy day",
+   "new": "1880s American city"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Gracie is Dr. Dennis's daughter, Marion's stepdaughter",
+   "index": 4,
+   "old": "Gracie Dennis, pretty, anxious young stepdaughter of Dr. Dennis, staying with Flossy",
+   "new": "Gracie Dennis, pretty, anxious young daughter of Dr. Dennis and stepdaughter of Marion, staying with Flossy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens at the end of the dinner, not with an invitation",
+   "index": 3,
+   "part_field": "label",
+   "old": "An Invitation to Dinner",
+   "new": "Grace at the Table",
+   "anchor": "One feature of the hour was not only entirely new"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "boys are already dining when the part opens",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Flossy's street boys are invited to a formal dinner in her house, unsure of its manners and of why they have been asked.",
+   "new": "Flossy's street boys, dining in her fine house, meet strange customs like a spoken grace and wonder why they have been asked.",
+   "anchor": "One feature of the hour was not only entirely new"
+  }
+ ],
+ "page": {
+  "hook": "On a rainy day in a city store, a young clerk sighs over his late sister's unfinished work.",
+  "era": "American city dry-goods store, rainy day",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Talky and reflective, with dialogue carrying most of the plot; brisk alley scenes and sudden reversals break up a warm, steady, increasingly sorrowful second half.",
+  "pace": 2,
+  "cast": [
+   "Flossy Roberts, small, fair, wealthy young wife who insists on teaching the rough South End boys",
+   "Alfred Ried, young clerk in her husband's dry-goods store, grieving his sister Ester's unfinished work",
+   "Dirk Colson, sullen street boy with a drunken father and a sister he won't help openly",
+   "Mart Colson, Dirk's sharp-tongued sister, living in grinding poverty in the alley",
+   "Gracie Dennis, pretty, anxious young stepdaughter of Dr. Dennis, staying with Flossy",
+   "Dr. Everett, young physician known as the poor man's doctor"
+  ],
+  "themes": [
+   "charity",
+   "faith",
+   "poverty",
+   "friendship",
+   "grief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Rainy Day Complaint",
+    "recap": "A young dry-goods clerk, troubled by his late sister's unfinished work, laments that no one will teach the rough boys of the mission, while a customer listens.",
+    "note": "",
+    "anchor": "It was raining drearily, and but few people were abroad--that"
+   },
+   {
+    "i": 1,
+    "label": "Lost in the Alley",
+    "recap": "Flossy, wandering a rough alley, comes upon fighting children and is led through them by Nimble Dick, who can't decide whether to protect or tease her.",
+    "note": "",
+    "anchor": "A riot! Not among men, which is sufficiently terrifying; nor"
+   },
+   {
+    "i": 2,
+    "label": "A Sickroom Visit",
+    "recap": "Flossy and her husband visit a sick boy's poor family and meet Dr. Everett, the poor man's doctor, whose help may reach more families.",
+    "note": "",
+    "anchor": "It is well that Mrs. Marion Dennis felt entirely safe"
+   },
+   {
+    "i": 3,
+    "label": "An Invitation to Dinner",
+    "recap": "Flossy's street boys are invited to a formal dinner in her house, unsure of its manners and of why they have been asked.",
+    "note": "",
+    "anchor": "One feature of the hour was not only entirely new"
+   },
+   {
+    "i": 4,
+    "label": "A Caller at the Door",
+    "recap": "Gracie grows uneasy about Professor Ellis's influence over her, while Flossy's new room for the boys is finished and Dr. Everett arrives to help.",
+    "note": "",
+    "anchor": "But the question which would keep forcing itself on Gracie"
+   },
+   {
+    "i": 5,
+    "label": "Waiting in the Library",
+    "recap": "Gracie and Alfred wait while Flossy goes to test whether the boys will face their host, and Alfred frets that the plan will scare them off.",
+    "note": "",
+    "anchor": "In the library waited Gracie and Mr. Ried, while Mrs."
+   },
+   {
+    "i": 6,
+    "label": "Empty Chairs",
+    "recap": "The workers gather for an evening of lessons, but the boys do not arrive, and the whole scheme is in doubt.",
+    "note": "",
+    "anchor": "Alas for plans! On the very next Monday the conspirators,"
+   },
+   {
+    "i": 7,
+    "label": "Mart at the Mirror",
+    "recap": "Mart, newly settled in a room of Flossy's house, speaks with fierce conviction about her brother, and Flossy must find words to reach her.",
+    "note": "",
+    "anchor": "She found her standing before the mirror. By reason of"
+   },
+   {
+    "i": 8,
+    "label": "The Doctor's Care",
+    "recap": "Flossy and the doctor tend a gravely ill mother, with the future of her children Mart and Dirk uncertain.",
+    "note": "",
+    "anchor": "Of course she went. And, of course, now that the"
+   },
+   {
+    "i": 9,
+    "label": "Time to Go Home",
+    "recap": "Gracie prepares to leave the city and the Monday evenings, and speaks of the change that has come over her in Flossy's house.",
+    "note": "",
+    "anchor": "“I want to go,” she said at last, in answer"
+   }
+  ]
+ }
+}

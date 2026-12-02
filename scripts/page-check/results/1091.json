@@ -1,0 +1,113 @@
+{
+ "id": "1091",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty, and two part titles were cut off mid-phrase. The rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early Victorian London, 1840"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 3,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "The Hero as Poet: Dante and Shakspeare"
+  },
+  {
+   "field": "part",
+   "index": 4,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "The Hero as Priest: Luther and Knox"
+  }
+ ],
+ "page": {
+  "hook": "Carlyle's lectures on how great individuals — prophets, poets, kings — shape the course of history.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Discursive and ornate, with long digressions and bursts of imagery, it moves slowly, enlivened by vivid anecdotes such as Thor's glove and Mahomet's cloak.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "heroism",
+   "faith",
+   "leadership",
+   "sincerity",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Great Men as History",
+    "recap": "Carlyle opens by proposing that universal history is at bottom the biography of great men, and that the lectures will look at how the world received them.",
+    "note": "",
+    "anchor": "We have undertaken to discourse here for a little on"
+   },
+   {
+    "i": 1,
+    "label": "The Hero as Divinity: Odin",
+    "recap": "Carlyle treats Scandinavian paganism as the oldest hero-worship, imagining Odin as a real thinker later worshipped as a god, and finding valor at its core.",
+    "note": "",
+    "anchor": "For the Norse people, the Man now named Odin, and"
+   },
+   {
+    "i": 2,
+    "label": "The Hero as Prophet: Mahomet",
+    "recap": "Carlyle defends Mahomet's sincerity, follows his path from Mecca to Medina, and weighs the Koran and the living truth that won his followers.",
+    "note": "",
+    "anchor": "Mahomet's Creed we called a kind of Christianity; and really,"
+   },
+   {
+    "i": 3,
+    "label": "The Hero as Poet: Dante and",
+    "recap": "Carlyle presents Dante and Shakspeare as heroic poets, sketching Dante's exile and Divine Comedy and praising Shakspeare's insight, laughter and the conditions he worked under.",
+    "note": "",
+    "anchor": "Nay here in these ages, such as they are, have"
+   },
+   {
+    "i": 4,
+    "label": "The Hero as Priest: Luther and",
+    "recap": "Carlyle argues that sincere belief makes a hero and that Protestantism was a return to reality, then follows Luther's life and defiance of Rome, and Knox's Scotland.",
+    "note": "",
+    "anchor": "Such incredible hypothesis we have seen maintained with fierce emphasis;"
+   },
+   {
+    "i": 5,
+    "label": "The Hero as Man of Letters",
+    "recap": "Carlyle argues that writing and printing created a new, unsettled kind of heroism, and looks at Johnson, Rousseau and Burns as examples.",
+    "note": "",
+    "anchor": "Hero-Gods, Prophets, Poets, Priests are forms of Heroism that belong"
+   },
+   {
+    "i": 6,
+    "label": "The Hero as King",
+    "recap": "Carlyle takes kingship as the final form of heroism, the rule of the ablest man whom others freely obey, and weighs how it fails.",
+    "note": "",
+    "anchor": "We come now to the last form of Heroism; that"
+   },
+   {
+    "i": 7,
+    "label": "Cromwell and Napoleon",
+    "recap": "Carlyle examines Cromwell's rise to the Protectorship after the Rump Parliament and Napoleon's career, closing with a farewell to his audience.",
+    "note": "",
+    "anchor": "Precisely here, however, lies the rub for Cromwell. His other"
+   }
+  ]
+ }
+}

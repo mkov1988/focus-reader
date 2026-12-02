@@ -1,0 +1,1136 @@
+{
+ "id": "816",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Most chapter and Constitution titles were cut off mid-phrase; the appendix parts were mislabeled; one note had the English comparison backwards; and the Article IV note described earlier text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "compares Americans with their English forefathers, not the English and theirs",
+   "index": 2,
+   "part_field": "note",
+   "old": "Why democratic peoples take to general ideas more readily than the English and their forefathers did.",
+   "new": "Why Americans take to general ideas more readily than their forefathers, the English, and how equality breeds such ideas.",
+   "anchor": "Chapter III: Why The Americans Display More Readiness And More"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter VII — Of The Cause Of A Leaning To Pantheism Amongst Democratic",
+   "new": "Chapter VII — Of The Cause Of A Leaning To Pantheism Amongst Democratic Nations",
+   "anchor": "Chapter VII: Of The Cause Of A Leaning To Pantheism"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter XVII — Of Some Of The Sources Of Poetry Amongst Democratic",
+   "new": "Chapter XVII — Of Some Of The Sources Of Poetry Amongst Democratic Nations",
+   "anchor": "Chapter XVII: Of Some Of The Sources Of Poetry Amongst"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 24,
+   "part_field": "label",
+   "old": "Chapter IV — That The Americans Combat The Effects Of Individualism By",
+   "new": "Chapter IV — That The Americans Combat The Effects Of Individualism By Free Institutions",
+   "anchor": "Chapter IV: That The Americans Combat The Effects Of Individualism"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 27,
+   "part_field": "label",
+   "old": "Chapter VIII — The Americans Combat Individualism By The Principle Of",
+   "new": "Chapter VIII — The Americans Combat Individualism By The Principle Of Interest Rightly Understood",
+   "anchor": "Chapter VIII: The Americans Combat Individualism By The Principle Of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 30,
+   "part_field": "label",
+   "old": "Chapter XI — Peculiar Effects Of The Love Of Physical Gratifications In",
+   "new": "Chapter XI — Peculiar Effects Of The Love Of Physical Gratifications In Democratic Ages",
+   "anchor": "Chapter XI: Peculiar Effects Of The Love Of Physical Gratifications"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 35,
+   "part_field": "label",
+   "old": "Chapter XVI — That Excessive Care Of Worldly Welfare May Impair That",
+   "new": "Chapter XVI — That Excessive Care Of Worldly Welfare May Impair That Welfare",
+   "anchor": "Chapter XVI: That Excessive Care Of Worldly Welfare May Impair"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 37,
+   "part_field": "label",
+   "old": "Chapter XVIII — That Amongst The Americans All Honest Callings Are",
+   "new": "Chapter XVIII — That Amongst The Americans All Honest Callings Are Honorable",
+   "anchor": "Chapter XVIII: That Amongst The Americans All Honest Callings Are"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 40,
+   "part_field": "label",
+   "old": "Chapter I — That Manners Are Softened As Social Conditions Become More",
+   "new": "Chapter I — That Manners Are Softened As Social Conditions Become More Equal",
+   "anchor": "Chapter I: That Manners Are Softened As Social Conditions Become"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 57,
+   "part_field": "label",
+   "old": "Chapter XVIII — Of Honor In The United States And In Democratic",
+   "new": "Chapter XVIII — Of Honor In The United States And In Democratic Communities",
+   "anchor": "Chapter XVIII: Of Honor In The United States And In"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 66,
+   "part_field": "label",
+   "old": "Chapter I — That Equality Naturally Gives Men A Taste For Free",
+   "new": "Chapter I — That Equality Naturally Gives Men A Taste For Free Institutions",
+   "anchor": "Chapter I: That Equality Naturally Gives Men A Taste For"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "section is the appendices, not a Part I",
+   "index": 74,
+   "part_field": "label",
+   "old": "Part I",
+   "new": "Appendices",
+   "anchor": "Part I. Appendix A For information concerning all the countries"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes appendices as following rather than being this part",
+   "index": 74,
+   "part_field": "note",
+   "old": "Closes the main chapters; appendices on American geography, languages, Indian honor, and Sabbath laws follow.",
+   "new": "Appendices on American geography, Native languages and customs, and Sabbath laws.",
+   "anchor": "Part I. Appendix A For information concerning all the countries"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "section is further appendices, not a Part II",
+   "index": 75,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Further Appendices",
+   "anchor": "Part II. Appendix G We read in Jefferson's \"Memoirs\" as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the layout, not the content",
+   "index": 75,
+   "part_field": "note",
+   "old": "Opens Part II, a heading before the next group of appendices and notes.",
+   "new": "Further appendices, opening with Jefferson on entailed estates and the laws of inheritance in Virginia.",
+   "anchor": "Part II. Appendix G We read in Jefferson's \"Memoirs\" as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 76,
+   "part_field": "label",
+   "old": "Section 2 — The House Of Representatives Shall Be Composed Of Members Of",
+   "new": "Article I, Section 2 — The House Of Representatives",
+   "anchor": "Section 2. The House of Representatives shall be composed of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 77,
+   "part_field": "label",
+   "old": "Section 5 — Each House Shall Be The Judge Of The Elections, Returns",
+   "new": "Article I, Section 5 — Elections, Rules, And Journals Of Each House",
+   "anchor": "Section 5. Each House shall be the Judge of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 78,
+   "part_field": "label",
+   "old": "Section 8 — The Congress Shall Have Power To Lay And Collect Taxes,",
+   "new": "Article I, Section 8 — The Powers Of Congress",
+   "anchor": "Section 8. The Congress shall have Power to lay and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 79,
+   "part_field": "label",
+   "old": "Section 9 — The Migration Or Importation Of Such Persons As Any Of The",
+   "new": "Article I, Section 9 — Limits On Congress",
+   "anchor": "Section 9. The Migration or Importation of such Persons as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 80,
+   "part_field": "label",
+   "old": "Section 10 — No State Shall Enter Into Any Treaty, Alliance, Or",
+   "new": "Article I, Section 10 — Limits On The States",
+   "anchor": "Section 10. No State shall enter into any Treaty, Alliance,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 81,
+   "part_field": "label",
+   "old": "Section 1 — The Executive Power Shall Be Vested In A President Of The",
+   "new": "Article II, Section 1 — The President",
+   "anchor": "Section 1. The Executive Power shall be vested in a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 82,
+   "part_field": "label",
+   "old": "Section 2 — The President Shall Be Commander In Chief Of The Army And",
+   "new": "Article II, Section 2 — Powers Of The President",
+   "anchor": "Section 2. The President shall be Commander in Chief of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 83,
+   "part_field": "label",
+   "old": "Section 2 — The Judicial Power Shall Extend To All Cases, In Law And",
+   "new": "Article III, Section 2 — The Reach Of The Judicial Power",
+   "anchor": "Section 2. The judicial Power shall extend to all cases,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 84,
+   "part_field": "label",
+   "old": "Section 4 — The United States Shall Guarantee To Every State In This",
+   "new": "Article IV, Section 4 — Republican Government Guaranteed",
+   "anchor": "Section 4. The United States shall guarantee to every State"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the earlier sections of Article IV, not the text that starts here",
+   "index": 84,
+   "part_field": "note",
+   "old": "Interstate recognition of records, citizens' privileges, extradition, fugitive slaves, new states, and republican government.",
+   "new": "Guarantee of republican government, then the amendment process, supremacy of federal law, ratification, and the amendments.",
+   "anchor": "Section 4. The United States shall guarantee to every State"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 85,
+   "part_field": "label",
+   "old": "Section 1 — All Persons Born Or Naturalized In The United States, And",
+   "new": "Amendment XIV, Section 1 — Citizenship And Equal Protection",
+   "anchor": "Section 1. All persons born or naturalized in the United"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter III — Why The Americans Display More Readiness And More Taste For General Ideas Than Their Forefathers, The English"
+  },
+  {
+   "field": "part",
+   "index": 3,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter IV — Why The Americans Have Never Been So Eager As The French For General Ideas In Political Matters"
+  },
+  {
+   "field": "part",
+   "index": 4,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter V — Of The Manner In Which Religion In The United States Avails Itself Of Democratic Tendencies"
+  },
+  {
+   "field": "part",
+   "index": 7,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter VIII — The Principle Of Equality Suggests To The Americans The Idea Of The Indefinite Perfectibility Of Man"
+  },
+  {
+   "field": "part",
+   "index": 8,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter IX — The Example Of The Americans Does Not Prove That A Democratic People Can Have No Aptitude And No Taste For Science, Literature, Or Art"
+  },
+  {
+   "field": "part",
+   "index": 9,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter X — Why The Americans Are More Addicted To Practical Than To Theoretical Science"
+  },
+  {
+   "field": "part",
+   "index": 11,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XII — Why The Americans Raise Some Monuments So Insignificant, And Others So Important"
+  },
+  {
+   "field": "part",
+   "index": 14,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XV — The Study Of Greek And Latin Literature Peculiarly Useful In Democratic Communities"
+  },
+  {
+   "field": "part",
+   "index": 21,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter I — Why Democratic Nations Show A More Ardent And Enduring Love Of Equality Than Of Liberty"
+  },
+  {
+   "field": "part",
+   "index": 23,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter III — Individualism Stronger At The Close Of A Democratic Revolution Than At Other Periods"
+  },
+  {
+   "field": "part",
+   "index": 28,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter IX — That The Americans Apply The Principle Of Interest Rightly Understood To Religious Matters"
+  },
+  {
+   "field": "part",
+   "index": 32,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XIII — Causes Of The Restless Spirit Of Americans In The Midst Of Their Prosperity"
+  },
+  {
+   "field": "part",
+   "index": 33,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XIV — Taste For Physical Gratifications United In America To Love Of Freedom And Attention To Public Affairs"
+  },
+  {
+   "field": "part",
+   "index": 34,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XV — That Religious Belief Sometimes Turns The Thoughts Of The Americans To Immaterial Pleasures"
+  },
+  {
+   "field": "part",
+   "index": 36,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XVII — That In Times Marked By Equality Of Conditions And Sceptical Opinions, It Is Important To Remove To A Distance The Objects Of Human Actions"
+  },
+  {
+   "field": "part",
+   "index": 41,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter II — That Democracy Renders The Habitual Intercourse Of The Americans Simple And Easy"
+  },
+  {
+   "field": "part",
+   "index": 42,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter III — Why The Americans Show So Little Sensitiveness In Their Own Country, And Are So Sensitive In Europe"
+  },
+  {
+   "field": "part",
+   "index": 50,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XI — That The Equality Of Conditions Contributes To The Maintenance Of Good Morals In America"
+  },
+  {
+   "field": "part",
+   "index": 52,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XIII — That The Principle Of Equality Naturally Divides The Americans Into A Number Of Small Private Circles"
+  },
+  {
+   "field": "part",
+   "index": 54,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XV — Of The Gravity Of The Americans, And Why It Does Not Prevent Them From Often Committing Inconsiderate Actions"
+  },
+  {
+   "field": "part",
+   "index": 55,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XVI — Why The National Vanity Of The Americans Is More Restless And Captious Than That Of The English"
+  },
+  {
+   "field": "part",
+   "index": 56,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XVII — That The Aspect Of Society In The United States Is At Once Excited And Monotonous"
+  },
+  {
+   "field": "part",
+   "index": 58,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XIX — Why So Many Ambitious Men And So Little Lofty Ambition Are To Be Found In The United States"
+  },
+  {
+   "field": "part",
+   "index": 61,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XXII — Why Democratic Nations Are Naturally Desirous Of Peace, And Democratic Armies Of War"
+  },
+  {
+   "field": "part",
+   "index": 62,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XXIII — Which Is The Most Warlike And Most Revolutionary Class In Democratic Armies?"
+  },
+  {
+   "field": "part",
+   "index": 63,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter XXIV — Causes Which Render Democratic Armies Weaker Than Other Armies At The Outset Of A Campaign, And More Formidable In Protracted Warfare"
+  },
+  {
+   "field": "part",
+   "index": 67,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter II — That The Notions Of Democratic Nations On Government Are Naturally Favorable To The Concentration Of Power"
+  },
+  {
+   "field": "part",
+   "index": 68,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter III — That The Sentiments Of Democratic Nations Accord With Their Opinions In Leading Them To Concentrate Political Power"
+  },
+  {
+   "field": "part",
+   "index": 69,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter IV — Of Certain Peculiar And Accidental Causes Which Either Lead A People To Complete Centralization Of Government, Or Which Divert Them From It"
+  },
+  {
+   "field": "part",
+   "index": 70,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "Chapter V — That Amongst The European Nations Of Our Time The Power Of Governments Is Increasing, Although The Persons Who Govern Are Less Stable"
+  }
+ ],
+ "page": {
+  "hook": "A penetrating study of how equality reshapes the mind, feelings, and habits of a democratic people.",
+  "era": "1830s United States",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Measured and discursive, the book builds its argument through long reasoned chapters, examples, and digressions, ending in appendices and the text of the Constitution.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "equality",
+   "individualism",
+   "liberty",
+   "despotism",
+   "religion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Philosophical Method Among The Americans",
+    "recap": "",
+    "note": "Americans judge by personal reason rather than tradition, a habit Tocqueville traces to equal social conditions.",
+    "anchor": "Chapter I: Philosophical Method Among the Americans I think that"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — Of The Principal Source Of Belief Among Democratic Nations",
+    "recap": "",
+    "note": "Democratic peoples still need shared beliefs, so authority shifts to public opinion, which gains enormous power.",
+    "anchor": "Chapter II: Of The Principal Source Of Belief Among Democratic"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III — Why The Americans Display More Readiness And More Taste For",
+    "recap": "",
+    "note": "Why democratic peoples take to general ideas more readily than the English and their forefathers did.",
+    "anchor": "Chapter III: Why The Americans Display More Readiness And More"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV — Why The Americans Have Never Been So Eager As The French For",
+    "recap": "",
+    "note": "Why Americans are less drawn to abstract political theory than the French, given their hands-on part in government.",
+    "anchor": "Chapter IV: Why The Americans Have Never Been So Eager"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V — Of The Manner In Which Religion In The United States Avails",
+    "recap": "",
+    "note": "Religion's value in democratic times, its proper limits, and the restrained forms of worship it should keep.",
+    "anchor": "Chapter V: Of The Manner In Which Religion In The"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI — Of The Progress Of Roman Catholicism In The United States",
+    "recap": "",
+    "note": "Why Catholicism grows in democratic America, drawn by its unity, discipline, and simplicity.",
+    "anchor": "Chapter VI: Of The Progress Of Roman Catholicism In The"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII — Of The Cause Of A Leaning To Pantheism Amongst Democratic",
+    "recap": "",
+    "note": "Democracy's taste for unity leads toward pantheism, which threatens the individuality of man.",
+    "anchor": "Chapter VII: Of The Cause Of A Leaning To Pantheism"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII — The Principle Of Equality Suggests To The Americans The",
+    "recap": "",
+    "note": "Equality shapes belief in perfectibility, making it boundless rather than bounded as in aristocracies.",
+    "anchor": "Chapter VIII: The Principle Of Equality Suggests To The Americans"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX — The Example Of The Americans Does Not Prove That A",
+    "recap": "",
+    "note": "Democracy does not preclude science, letters, and arts; America's special circumstances explain its neglect of them.",
+    "anchor": "Chapter IX: The Example Of The Americans Does Not Prove"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X — Why The Americans Are More Addicted To Practical Than To",
+    "recap": "",
+    "note": "Democratic life favors practical over theoretical science, and meditation suffers amid constant activity.",
+    "anchor": "Chapter X: Why The Americans Are More Addicted To Practical"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI — Of The Spirit In Which The Americans Cultivate The Arts",
+    "recap": "",
+    "note": "Democratic art favors usefulness and cheap imitation over craftsmanship and lasting, fine work.",
+    "anchor": "Chapter XI: Of The Spirit In Which The Americans Cultivate"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII — Why The Americans Raise Some Monuments So Insignificant,",
+    "recap": "",
+    "note": "Democratic peoples build tiny private works but vast public monuments, which reveal little about a nation's true state.",
+    "anchor": "Chapter XII: Why The Americans Raise Some Monuments So Insignificant,"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII — Literary Characteristics Of Democratic Ages",
+    "recap": "",
+    "note": "Aristocratic literature is polished and regular; democratic writing is hurried, varied, and vigorous.",
+    "anchor": "Chapter XIII: Literary Characteristics Of Democratic Ages When a traveller"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV — The Trade Of Literature",
+    "recap": "",
+    "note": "Democracy turns literature into a trade, rewarding popularity and profit over fame and esteem.",
+    "anchor": "Chapter XIV: The Trade Of Literature Democracy not only infuses"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV — The Study Of Greek And Latin Literature Peculiarly Useful In",
+    "recap": "",
+    "note": "Why Greek and Latin study suits democracies, though most education should be practical and scientific.",
+    "anchor": "Chapter XV: The Study Of Greek And Latin Literature Peculiarly"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI — The Effect Of Democracy On Language",
+    "recap": "",
+    "note": "Democracy transforms language: new words, shifting meanings, and abstract terms replacing precise ones.",
+    "anchor": "Chapter XVI: The Effect Of Democracy On Language If the"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII — Of Some Of The Sources Of Poetry Amongst Democratic",
+    "recap": "",
+    "note": "Democracy diminishes traditional poetry but opens new sources in humanity, the future, and the inner self.",
+    "anchor": "Chapter XVII: Of Some Of The Sources Of Poetry Amongst"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVIII — Of The Inflated Style Of American Writers And Orators",
+    "recap": "",
+    "note": "Democratic writers and orators fall into inflated style, seeking vast subjects to escape small everyday lives.",
+    "anchor": "Chapter XVIII: Of The Inflated Style Of American Writers And"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIX — Some Observations On The Drama Amongst Democratic Nations",
+    "recap": "",
+    "note": "Popular demand overturns old literary rules and conventions, and drama shows democratic taste first.",
+    "anchor": "Chapter XIX: Some Observations On The Drama Amongst Democratic Nations"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XX — Characteristics Of Historians In Democratic Ages",
+    "recap": "",
+    "note": "Democratic historians stress general causes and deny individual influence, pushing a fatalistic view of history.",
+    "anchor": "Chapter XX: Characteristics Of Historians In Democratic Ages Historians who"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXI — Of Parliamentary Eloquence In The United States",
+    "recap": "",
+    "note": "Democratic assemblies produce vague, long debates, with legislators courting constituents and orators addressing the whole nation.",
+    "anchor": "Chapter XXI: Of Parliamentary Eloquence In The United States Amongst"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I — Why Democratic Nations Show A More Ardent And Enduring Love",
+    "recap": "",
+    "note": "Democratic peoples love equality more than liberty, because equality's benefits are constant and visible.",
+    "anchor": "Chapter I: Why Democratic Nations Show A More Ardent And"
+   },
+   {
+    "i": 22,
+    "label": "Chapter II — Of Individualism In Democratic Countries",
+    "recap": "",
+    "note": "Individualism, a calm withdrawal into private circles, is a democratic danger distinct from egotism.",
+    "anchor": "Chapter II: Of Individualism In Democratic Countries I have shown"
+   },
+   {
+    "i": 23,
+    "label": "Chapter III — Individualism Stronger At The Close Of A Democratic",
+    "recap": "",
+    "note": "Individualism peaks just after a democratic revolution, when former rivals still keep apart.",
+    "anchor": "Chapter III: Individualism Stronger At The Close Of A Democratic"
+   },
+   {
+    "i": 24,
+    "label": "Chapter IV — That The Americans Combat The Effects Of Individualism By",
+    "recap": "",
+    "note": "Free local institutions counter individualism by forcing citizens to cooperate in shared affairs.",
+    "anchor": "Chapter IV: That The Americans Combat The Effects Of Individualism"
+   },
+   {
+    "i": 25,
+    "label": "Chapter VI — Of The Relation Between Public Associations And Newspapers",
+    "recap": "",
+    "note": "Public associations and newspapers depend on each other; democracies need newspapers to unite scattered citizens.",
+    "anchor": "Chapter VI: Of The Relation Between Public Associations And Newspapers"
+   },
+   {
+    "i": 26,
+    "label": "Chapter VII — Connection Of Civil And Political Associations",
+    "recap": "",
+    "note": "Political associations teach civil association, and free political groups sharpen the habit of joining together.",
+    "anchor": "Chapter VII: Connection Of Civil And Political Associations There is"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VIII — The Americans Combat Individualism By The Principle Of",
+    "recap": "",
+    "note": "Americans justify virtue as self-interest rightly understood; Tocqueville weighs its strengths and limits.",
+    "anchor": "Chapter VIII: The Americans Combat Individualism By The Principle Of"
+   },
+   {
+    "i": 28,
+    "label": "Chapter IX — That The Americans Apply The Principle Of Interest Rightly",
+    "recap": "",
+    "note": "Tocqueville asks whether self-interest fits religious belief, and finds American preachers stressing worldly welfare.",
+    "anchor": "Chapter IX: That The Americans Apply The Principle Of Interest"
+   },
+   {
+    "i": 29,
+    "label": "Chapter X — Of The Taste For Physical Well-Being In America",
+    "recap": "",
+    "note": "Passion for physical comfort is general in democracies, felt across rich and poor alike.",
+    "anchor": "Chapter X: Of The Taste For Physical Well-Being In America"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XI — Peculiar Effects Of The Love Of Physical Gratifications In",
+    "recap": "",
+    "note": "Democratic appetite for comfort differs from aristocratic excess, yielding a mild, enervating materialism.",
+    "anchor": "Chapter XI: Peculiar Effects Of The Love Of Physical Gratifications"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XII — Causes Of Fanatical Enthusiasm In Some Americans",
+    "recap": "",
+    "note": "Some Americans show wild religious fervor, rooted in the human longing for the infinite.",
+    "anchor": "Chapter XII: Causes Of Fanatical Enthusiasm In Some Americans Although"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XIII — Causes Of The Restless Spirit Of Americans In The Midst Of",
+    "recap": "",
+    "note": "Prosperous Americans are restless and always changing plans, because equality keeps desire unsatisfied.",
+    "anchor": "Chapter XIII: Causes Of The Restless Spirit Of Americans In"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XIV — Taste For Physical Gratifications United In America To Love",
+    "recap": "",
+    "note": "Freedom and productive industry depend on each other; Americans balance private gain with public duty.",
+    "anchor": "Chapter XIV: Taste For Physical Gratifications United In America To"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XV — That Religious Belief Sometimes Turns The Thoughts Of The",
+    "recap": "",
+    "note": "Sunday worship lifts Americans from business; religion proves useful to democratic morals and individuals.",
+    "anchor": "Chapter XV: That Religious Belief Sometimes Turns The Thoughts Of"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XVI — That Excessive Care Of Worldly Welfare May Impair That",
+    "recap": "",
+    "note": "Concern only for bodily comfort impairs the soul and ultimately undermines the welfare it seeks.",
+    "anchor": "Chapter XVI: That Excessive Care Of Worldly Welfare May Impair"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XVII — That In Times Marked By Equality Of Conditions And",
+    "recap": "",
+    "note": "Democratic unbelief fixes people on the present; leaders should set goals far in the future.",
+    "anchor": "Chapter XVII: That In Times Marked By Equality Of Conditions"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XVIII — That Amongst The Americans All Honest Callings Are",
+    "recap": "",
+    "note": "In America all honest work is honorable, because labor is common and everyone is paid.",
+    "anchor": "Chapter XVIII: That Amongst The Americans All Honest Callings Are"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XIX — That Almost All The Americans Follow Industrial Callings",
+    "recap": "",
+    "note": "Democracy draws people from farming to commerce and manufacturing, and the rich join trade too.",
+    "anchor": "Chapter XIX: That Almost All The Americans Follow Industrial Callings"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XX — That Aristocracy May Be Engendered By Manufactures",
+    "recap": "",
+    "note": "Factory division of labor degrades workers and creates a harsh new industrial aristocracy.",
+    "anchor": "Chapter XX: That Aristocracy May Be Engendered By Manufactures I"
+   },
+   {
+    "i": 40,
+    "label": "Chapter I — That Manners Are Softened As Social Conditions Become More",
+    "recap": "",
+    "note": "Equal conditions soften manners; sympathy spreads across the whole community, not just within castes.",
+    "anchor": "Chapter I: That Manners Are Softened As Social Conditions Become"
+   },
+   {
+    "i": 41,
+    "label": "Chapter II — That Democracy Renders The Habitual Intercourse Of The",
+    "recap": "",
+    "note": "Americans meet strangers easily, while English reserve reflects class anxiety rather than national temperament.",
+    "anchor": "Chapter II: That Democracy Renders The Habitual Intercourse Of The"
+   },
+   {
+    "i": 42,
+    "label": "Chapter III — Why The Americans Show So Little Sensitiveness In Their Own",
+    "recap": "",
+    "note": "Americans are touchy abroad but tolerant at home, since equality leaves them unsure of rank.",
+    "anchor": "Chapter III: Why The Americans Show So Little Sensitiveness In"
+   },
+   {
+    "i": 43,
+    "label": "Chapter IV — Consequences Of The Three Preceding Chapters",
+    "recap": "",
+    "note": "Equal Americans readily help one another, though without deep devotion.",
+    "anchor": "Chapter IV: Consequences Of The Three Preceding Chapters When men"
+   },
+   {
+    "i": 44,
+    "label": "Chapter V — How Democracy Affects The Relation Of Masters And Servants",
+    "recap": "",
+    "note": "Equality turns the fixed servant hierarchy into a temporary contract between two equal people.",
+    "anchor": "Chapter V: How Democracy Affects the Relation Of Masters And"
+   },
+   {
+    "i": 45,
+    "label": "Chapter VI — That Democratic Institutions And Manners Tend To Raise Rents",
+    "recap": "",
+    "note": "Democracy makes landlord and tenant ties purely financial, raising rents and shortening leases.",
+    "anchor": "Chapter VI: That Democratic Institutions And Manners Tend To Raise"
+   },
+   {
+    "i": 46,
+    "label": "Chapter VII — Influence Of Democracy On Wages",
+    "recap": "",
+    "note": "Democratic workers press for higher wages, but a manufacturing aristocracy keeps some workers dependent.",
+    "anchor": "Chapter VII: Influence Of Democracy On Wages Most of the"
+   },
+   {
+    "i": 47,
+    "label": "Chapter VIII — Influence Of Democracy On Kindred",
+    "recap": "",
+    "note": "Equality loosens paternal authority, making father and son more affectionate and binding brothers closely.",
+    "anchor": "Chapter VIII: Influence Of Democracy On Kindred I have just"
+   },
+   {
+    "i": 48,
+    "label": "Chapter IX — Education Of Young Women In The United States",
+    "recap": "",
+    "note": "American girls gain early independence and are taught self-reliance to guard their own virtue.",
+    "anchor": "Chapter IX: Education Of Young Women In The United States"
+   },
+   {
+    "i": 49,
+    "label": "Chapter X — The Young Woman In The Character Of A Wife",
+    "recap": "",
+    "note": "Americans marry late and accept wifely duties voluntarily, keeping strong domestic routines.",
+    "anchor": "Chapter X: The Young Woman In The Character Of A"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XI — That The Equality Of Conditions Contributes To The",
+    "recap": "",
+    "note": "Equality supports strict American morals, since free marriage choice and busy lives reduce illicit passion.",
+    "anchor": "Chapter XI: That The Equality Of Conditions Contributes To The"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XII — How The Americans Understand The Equality Of The Sexes",
+    "recap": "",
+    "note": "Americans separate men's and women's roles, valuing each sex equally while keeping marital authority.",
+    "anchor": "Chapter XII: How The Americans Understand The Equality Of The"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XIII — That The Principle Of Equality Naturally Divides The",
+    "recap": "",
+    "note": "Equal citizens form small private circles within public life, since personal pride resists uniform society.",
+    "anchor": "Chapter XIII: That The Principle Of Equality Naturally Divides The"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XIV — Some Reflections On American Manners",
+    "recap": "",
+    "note": "Democratic manners lack dignity and polish but are more sincere than aristocratic ones.",
+    "anchor": "Chapter XIV: Some Reflections On American Manners Nothing seems at"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XV — Of The Gravity Of The Americans, And Why It Does Not Prevent",
+    "recap": "",
+    "note": "Democratic seriousness comes from pride and dangerous public duties, which can also lead to rash acts.",
+    "anchor": "Chapter XV: Of The Gravity Of The Americans, And Why"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XVI — Why The National Vanity Of The Americans Is More Restless",
+    "recap": "",
+    "note": "Americans seek constant praise, unlike the calm English, because democratic advantages are unstable and newly won.",
+    "anchor": "Chapter XVI: Why The National Vanity Of The Americans Is"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XVII — That The Aspect Of Society In The United States Is At Once",
+    "recap": "",
+    "note": "American life is constantly changing yet monotonous, since money drives nearly every passion and habit.",
+    "anchor": "Chapter XVII: That The Aspect Of Society In The United"
+   },
+   {
+    "i": 57,
+    "label": "Chapter XVIII — Of Honor In The United States And In Democratic",
+    "recap": "",
+    "note": "Feudal honor's rules differ from universal morality, valuing courage and class standing over general virtue.",
+    "anchor": "Chapter XVIII: Of Honor In The United States And In"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XIX — Why So Many Ambitious Men And So Little Lofty Ambition Are",
+    "recap": "",
+    "note": "Why ambition in democratic America is wide but rarely lofty, since equality slows advancement and narrows aims.",
+    "anchor": "Chapter XIX: Why So Many Ambitious Men And So Little"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XX — The Trade Of Place-Hunting In Certain Democratic Countries",
+    "recap": "",
+    "note": "Office-seeking as democracy's outlet for ambition, and why governments that feed it risk their own stability.",
+    "anchor": "Chapter XX: The Trade Of Place-Hunting In Certain Democratic Countries"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XXI — Why Great Revolutions Will Become More Rare",
+    "recap": "",
+    "note": "Why democratic peoples, holding property and fearing upheaval, will make great revolutions rarer.",
+    "anchor": "Chapter XXI: Why Great Revolutions Will Become More Rare A"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XXII — Why Democratic Nations Are Naturally Desirous Of Peace,",
+    "recap": "",
+    "note": "Democratic nations crave peace while their armies crave war, because promotion is slow and seniority rules.",
+    "anchor": "Chapter XXII: Why Democratic Nations Are Naturally Desirous Of Peace,"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XXIII — Which Is The Most Warlike And Most Revolutionary Class In",
+    "recap": "",
+    "note": "Noncommissioned officers emerge as the most warlike and revolutionary class, while officers grow cautious as they rise.",
+    "anchor": "Chapter XXIII: Which Is The Most Warlike And Most Revolutionary"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XXIV — Causes Which Render Democratic Armies Weaker Than Other",
+    "recap": "",
+    "note": "Democratic armies falter after long peace but become formidable in prolonged war, as casualties open ranks.",
+    "anchor": "Chapter XXIV: Causes Which Render Democratic Armies Weaker Than Other"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XXV — Of Discipline In Democratic Armies",
+    "recap": "",
+    "note": "Democratic discipline rests on reason and grows stricter under danger, unlike aristocratic blind obedience.",
+    "anchor": "Chapter XXV: Of Discipline In Democratic Armies It is a"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XXVI — Some Considerations On War In Democratic Communities",
+    "recap": "",
+    "note": "Neighboring democracies share a dread of war, making conflicts rarer but wider; invasion and civil war prove hard.",
+    "anchor": "Chapter XXVI: Some Considerations On War In Democratic Communities When"
+   },
+   {
+    "i": 66,
+    "label": "Chapter I — That Equality Naturally Gives Men A Taste For Free",
+    "recap": "",
+    "note": "Equality gives men a taste for independence and free institutions, yet also leads by a quieter road toward servitude.",
+    "anchor": "Chapter I: That Equality Naturally Gives Men A Taste For"
+   },
+   {
+    "i": 67,
+    "label": "Chapter II — That The Notions Of Democratic Nations On Government Are",
+    "recap": "",
+    "note": "Democratic peoples naturally picture government as one central power and demand uniform laws for all citizens.",
+    "anchor": "Chapter II: That The Notions Of Democratic Nations On Government"
+   },
+   {
+    "i": 68,
+    "label": "Chapter III — That The Sentiments Of Democratic Nations Accord With Their",
+    "recap": "",
+    "note": "Democratic sentiments incline citizens to surrender rights to the central state in exchange for security and tranquility.",
+    "anchor": "Chapter III: That The Sentiments Of Democratic Nations Accord With"
+   },
+   {
+    "i": 69,
+    "label": "Chapter IV — Of Certain Peculiar And Accidental Causes Which Either Lead",
+    "recap": "",
+    "note": "Factors that hasten or slow centralization, including the history of freedom and the origin and bent of the ruler.",
+    "anchor": "Chapter IV: Of Certain Peculiar And Accidental Causes Which Either"
+   },
+   {
+    "i": 70,
+    "label": "Chapter V — That Amongst The European Nations Of Our Time The Power Of",
+    "recap": "",
+    "note": "Across Europe state power grows and local powers vanish, as people and rulers pursue centralization together.",
+    "anchor": "Chapter V: That Amongst The European Nations Of Our Time"
+   },
+   {
+    "i": 71,
+    "label": "Chapter VI — What Sort Of Despotism Democratic Nations Have To Fear",
+    "recap": "",
+    "note": "The mild despotism democracies may face, keeping men in permanent childhood while leaving the forms of freedom intact.",
+    "anchor": "Chapter VI: What Sort Of Despotism Democratic Nations Have To"
+   },
+   {
+    "i": 72,
+    "label": "Chapter VII — Continuation Of The Preceding Chapters",
+    "recap": "",
+    "note": "Remedies for democratic dangers: secondary bodies, a free press, courts, respect for forms, and individual rights.",
+    "anchor": "Chapter VII: Continuation Of The Preceding Chapters I believe that"
+   },
+   {
+    "i": 73,
+    "label": "Chapter VIII — General Survey Of The Subject",
+    "recap": "",
+    "note": "A general survey of equality's effects, arguing that democratic nations can choose freedom over servitude.",
+    "anchor": "Chapter VIII: General Survey Of The Subject Before I close"
+   },
+   {
+    "i": 74,
+    "label": "Part I",
+    "recap": "",
+    "note": "Closes the main chapters; appendices on American geography, languages, Indian honor, and Sabbath laws follow.",
+    "anchor": "Part I. Appendix A For information concerning all the countries"
+   },
+   {
+    "i": 75,
+    "label": "Part II",
+    "recap": "",
+    "note": "Opens Part II, a heading before the next group of appendices and notes.",
+    "anchor": "Part II. Appendix G We read in Jefferson's \"Memoirs\" as"
+   },
+   {
+    "i": 76,
+    "label": "Section 2 — The House Of Representatives Shall Be Composed Of Members Of",
+    "recap": "",
+    "note": "Constitution clause on House membership, two-year elections, qualifications, and apportionment of seats among the states.",
+    "anchor": "Section 2. The House of Representatives shall be composed of"
+   },
+   {
+    "i": 77,
+    "label": "Section 5 — Each House Shall Be The Judge Of The Elections, Returns",
+    "recap": "",
+    "note": "Each House judges its members' elections, sets its rules, punishes members, and keeps a journal.",
+    "anchor": "Section 5. Each House shall be the Judge of the"
+   },
+   {
+    "i": 78,
+    "label": "Section 8 — The Congress Shall Have Power To Lay And Collect Taxes,",
+    "recap": "",
+    "note": "Congress's powers over taxation, borrowing, commerce, currency, post, copyright, war, the navy, and militia.",
+    "anchor": "Section 8. The Congress shall have Power to lay and"
+   },
+   {
+    "i": 79,
+    "label": "Section 9 — The Migration Or Importation Of Such Persons As Any Of The",
+    "recap": "",
+    "note": "Limits on the slave trade, habeas corpus, bills of attainder, direct taxes, and titles of nobility.",
+    "anchor": "Section 9. The Migration or Importation of such Persons as"
+   },
+   {
+    "i": 80,
+    "label": "Section 10 — No State Shall Enter Into Any Treaty, Alliance, Or",
+    "recap": "",
+    "note": "Limits on the states, including treaties, coinage, paper money, contract laws, duties, and armed forces.",
+    "anchor": "Section 10. No State shall enter into any Treaty, Alliance,"
+   },
+   {
+    "i": 81,
+    "label": "Section 1 — The Executive Power Shall Be Vested In A President Of The",
+    "recap": "",
+    "note": "The president's four-year term, electoral process, qualifications, succession, salary, and oath of office.",
+    "anchor": "Section 1. The Executive Power shall be vested in a"
+   },
+   {
+    "i": 82,
+    "label": "Section 2 — The President Shall Be Commander In Chief Of The Army And",
+    "recap": "",
+    "note": "The president's command of the armed forces, pardons, treaty-making, appointments, and recess vacancies.",
+    "anchor": "Section 2. The President shall be Commander in Chief of"
+   },
+   {
+    "i": 83,
+    "label": "Section 2 — The Judicial Power Shall Extend To All Cases, In Law And",
+    "recap": "",
+    "note": "The reach of the federal judiciary, its original and appellate jurisdiction, and rules for jury trials.",
+    "anchor": "Section 2. The judicial Power shall extend to all cases,"
+   },
+   {
+    "i": 84,
+    "label": "Section 4 — The United States Shall Guarantee To Every State In This",
+    "recap": "",
+    "note": "Interstate recognition of records, citizens' privileges, extradition, fugitive slaves, new states, and republican government.",
+    "anchor": "Section 4. The United States shall guarantee to every State"
+   },
+   {
+    "i": 85,
+    "label": "Section 1 — All Persons Born Or Naturalized In The United States, And",
+    "recap": "",
+    "note": "Fourteenth Amendment clause on citizenship, and bars on states abridging rights, due process, and equal protection.",
+    "anchor": "Section 1. All persons born or naturalized in the United"
+   }
+  ]
+ }
+}

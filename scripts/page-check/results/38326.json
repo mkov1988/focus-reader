@@ -1,0 +1,705 @@
+{
+ "id": "38326",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two parts had empty notes and three notes described the wrong chapter; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "After famine the Britons drive off raiders, then fall into vice and plague as the Angles are invited in.",
+   "anchor": "Chap. XIV. How the Britons, compelled by the great famine,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 42,
+   "part_field": "note",
+   "old": "",
+   "new": "Oswald asks the Scots for a bishop; Aidan is sent and given Lindisfarne as his see.",
+   "anchor": "Chap. III. How the same king Oswald, asking a bishop"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is letters to the Scots on Easter and Pelagianism",
+   "index": 40,
+   "part_field": "note",
+   "old": "Honorius grants archbishops power to ordain successors, sparing travel to Rome.",
+   "new": "Popes Honorius and John write to the Scots about keeping Easter and the Pelagian heresy.",
+   "anchor": "Chap. XIX. How the aforesaid Honorius first, and afterwards John, wrote letters to the nation of the Scots, concerning the observance of Easter, and the Pelagian heresy. [640 A.D.] The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is about Abbess Hilda, not Imma",
+   "index": 70,
+   "part_field": "note",
+   "old": "Imma, a captured thegn, is repeatedly unbound when Masses are said for his brother's soul.",
+   "new": "Life and death of Abbess Hilda, her monastery's rule, and the bishops trained there.",
+   "anchor": "Chap. XXIII. Of the life and death of the Abbess Hilda. [614-680 A.D.] In the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is Cuthbert's hermit life, not Hilda",
+   "index": 71,
+   "part_field": "note",
+   "old": "Life and death of Abbess Hilda, her monastery's rule, and the five bishops trained there.",
+   "new": "Cuthbert becomes a hermit, and by prayer draws a spring from dry ground and raises an out-of-season crop.",
+   "anchor": "Chap. XXVIII. How the same St. Cuthbert, living the life of an Anchorite, by his prayers obtained a spring in a dry soil, and had a crop from seed sown by the labour of his hands out of season. [676 A.D.] After this, Cuthbert, as"
+  }
+ ],
+ "page": {
+  "hook": "Bede's foundational history of England, from Roman Britain to the coming of Christianity.",
+  "era": "early medieval England",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense and ornate, the history moves at an unhurried pace between long letters, digressions and miracle anecdotes, with brief stretches of event and few vivid scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "conversion",
+   "faith",
+   "kingship",
+   "miracle",
+   "church"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chap XIV — How The Britons, Compelled By The Great Famine, Drove The",
+    "recap": "",
+    "note": "Famine drives out raiders, but plenty then brings moral decay, plague and the nation's downfall.",
+    "anchor": "Chap. XIV. How the Britons, compelled by the great famine,"
+   },
+   {
+    "i": 1,
+    "label": "Chap XXVII — How St. Augustine, Being Made A Bishop, Sent To Acquaint",
+    "recap": "",
+    "note": "Augustine, now bishop, reports on the Kentish mission to Gregory and receives answers to his questions.",
+    "anchor": "Chap. XXVII. How St. Augustine, being made a bishop, sent"
+   },
+   {
+    "i": 2,
+    "label": "Chap III — How The Same King Oswald, Asking A Bishop Of The Scottish",
+    "recap": "",
+    "note": "Oswald asks Scotland for a bishop; Aidan is sent and given Lindisfarne as his see.",
+    "anchor": "Chap. III. How the same king Oswald, asking a bishop"
+   },
+   {
+    "i": 3,
+    "label": "Chap XXIV — How When King Penda Was Slain, The Province Of The Mercians",
+    "recap": "",
+    "note": "Penda is slain and Mercia converted; Oswy gives lands to found monasteries in thanksgiving.",
+    "anchor": "Chap. XXIV. How when King Penda was slain, the province"
+   },
+   {
+    "i": 4,
+    "label": "Chap III — How The Above-Mentioned Ceadda Was Made Bishop Of The",
+    "recap": "",
+    "note": "Ceadda is made bishop of the Mercians; his life, death and burial are recounted.",
+    "anchor": "Chap. III. How the above-mentioned Ceadda was made Bishop of"
+   },
+   {
+    "i": 5,
+    "label": "Chap X — How A Blind Woman, Praying In The Burial-Place Of That",
+    "recap": "",
+    "note": "A blind woman praying at a monastery's burial place regains her sight.",
+    "anchor": "Chap. X. How a blind woman, praying in the burial-place"
+   },
+   {
+    "i": 6,
+    "label": "Chap XXX — How His Body Was Found Altogether Uncorrupted After It Had",
+    "recap": "",
+    "note": "Cuthbert's body is found uncorrupted eleven years after burial; his successor soon dies.",
+    "anchor": "Chap. XXX. How his body was found altogether uncorrupted after"
+   },
+   {
+    "i": 7,
+    "label": "Chap XII — How One In The Province Of The Northumbrians, Rose From The",
+    "recap": "",
+    "note": "A Northumbrian man rises from death and tells of what he saw in the other world.",
+    "anchor": "Chap. XII. How one in the province of the Northumbrians,"
+   },
+   {
+    "i": 8,
+    "label": "Chap XXI — How The Abbot Ceolfrid Sent Master-Builders To The King Of",
+    "recap": "",
+    "note": "Ceolfrid sends master-builders and a letter on Easter and the tonsure to the Pictish king.",
+    "anchor": "Chap. XXI. How the Abbot Ceolfrid sent master-builders to the"
+   },
+   {
+    "i": 9,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The editor frames the sources, manuscripts, translations and earlier editions of Bede's history.",
+    "anchor": "INTRODUCTION There are, it has been estimated, in England and"
+   },
+   {
+    "i": 10,
+    "label": "Book III — Book Iii Opens With The Story Of The Apostasy Of The",
+    "recap": "",
+    "note": "Oswald restores Christianity to Northumbria with Aidan and Iona monks, while Birinus converts the West Saxons.",
+    "anchor": "BOOK III.—Book III opens with the story of the apostasy"
+   },
+   {
+    "i": 11,
+    "label": "Preface",
+    "recap": "",
+    "note": "Bede dedicates the history to King Ceolwulf and names his sources and informants.",
+    "anchor": "PREFACE _To the most glorious king Ceolwulf._(_6_)_ Bede, the servant"
+   },
+   {
+    "i": 12,
+    "label": "Book I",
+    "recap": "",
+    "note": "Bede describes Britain's geography and peoples, then the Roman arrival and later invasions.",
+    "anchor": "BOOK I Chap. I. Of the Situation of Britain and Ireland, and of their ancient inhabitants. Britain, an island in"
+   },
+   {
+    "i": 13,
+    "label": "Chap II — How Caius Julius Caesar Was The First Roman That Came Into",
+    "recap": "",
+    "note": "Julius Caesar's two landings in Britain, with storms, battles and the crossing of the Thames.",
+    "anchor": "Chap. II. How Caius Julius Caesar was the first Roman that came into Britain. Now"
+   },
+   {
+    "i": 14,
+    "label": "Chap VI — Of The Reign Of Diocletian, And How He Persecuted The",
+    "recap": "",
+    "note": "Diocletian's persecution reaches Britain, with Carausius and Allectus holding the island in turn.",
+    "anchor": "Chap. VI. Of the reign of Diocletian, and how he persecuted the Christians. In the"
+   },
+   {
+    "i": 15,
+    "label": "Chap VIII — How, When The Persecution Ceased, The Church In Britain",
+    "recap": "",
+    "note": "After persecution ends, the Church enjoys peace until the Arian heresy reaches Britain.",
+    "anchor": "Chap. VIII. How, when the persecution ceased, the Church in Britain enjoyed peace till the time of the Arian heresy. When the storm of persecution"
+   },
+   {
+    "i": 16,
+    "label": "Chap XIII — How In The Reign Of Theodosius The Younger, In Whose Time",
+    "recap": "",
+    "note": "Britons appeal to Aetius for help amid invasion and famine, and are refused.",
+    "anchor": "Chap. XIII. How in the reign of Theodosius the younger, in whose time Palladius was sent to the Scots that believed in Christ, the Britons begging assistance of Ætius, the consul, could not obtain it. [446 A.D.] In the year"
+   },
+   {
+    "i": 17,
+    "label": "Chap XIV — How The Britons, Compelled By The Great Famine, Drove The",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. XIV. How the Britons, compelled by the great famine,"
+   },
+   {
+    "i": 18,
+    "label": "Chap XVII — How Germanus The Bishop, Sailing Into Britain With Lupus,",
+    "recap": "",
+    "note": "Germanus and Lupus calm a storm at sea, then defeat the Pelagians before the British people.",
+    "anchor": "Chap. XVII. How Germanus the Bishop, sailing into Britain with Lupus, first quelled the tempest of the sea, and afterwards that of the Pelagians, by Divine power. [429 A.D.] Some"
+   },
+   {
+    "i": 19,
+    "label": "Chap XVIII — How The Some Holy Man Gave Sight To The Blind Daughter Of A",
+    "recap": "",
+    "note": "Germanus restores a blind girl's sight and takes relics from St Alban's tomb.",
+    "anchor": "Chap. XVIII. How the some holy man gave sight to the blind daughter of a tribune, and then coming to St. Alban, there received of his relics, and left other relics of the blessed Apostles and other martyrs. [429 A.D.] After this, a certain man,"
+   },
+   {
+    "i": 20,
+    "label": "Chap XXI — How, When The Pelagian Heresy Began To Spring Up Afresh,",
+    "recap": "",
+    "note": "Germanus returns to oppose Pelagianism, heals a lame youth and drives out the heretics.",
+    "anchor": "Chap. XXI. How, when the Pelagian heresy began to spring up afresh, Germanus, returning to Britain with Severus, first restored bodily strength to a lame youth, then spiritual health to the people of God, having condemned or converted the Heretics. [447 A.D.] Not long after,"
+   },
+   {
+    "i": 21,
+    "label": "Chap XXII — How The Britons, Being For A Time At Rest From Foreign",
+    "recap": "",
+    "note": "Britons, freed from invasion, fall into civil wars and grave moral crimes.",
+    "anchor": "Chap. XXII. How the Britons, being for a time at rest from foreign invasions, wore themselves out by civil wars, and at the same time gave themselves up to more heinous crimes. In the meantime,"
+   },
+   {
+    "i": 22,
+    "label": "Chap XXIII — How The Holy Pope Gregory Sent Augustine, With Other Monks,",
+    "recap": "",
+    "note": "Gregory sends Augustine and monks to the English and writes to encourage them when they falter.",
+    "anchor": "Chap. XXIII. How the holy Pope Gregory sent Augustine, with other monks, to preach to the English nation, and encouraged them by a letter of exhortation, not to desist from their labour. [596 A.D.] In"
+   },
+   {
+    "i": 23,
+    "label": "Chap XXIV — How He Wrote To The Bishop Of Arles To Entertain Them. [596",
+    "recap": "",
+    "note": "Gregory asks the bishop of Arles to receive and aid Augustine's party on the way.",
+    "anchor": "Chap. XXIV. How he wrote to the bishop of Arles to entertain them. [596 A.D.] The same venerable pope also"
+   },
+   {
+    "i": 24,
+    "label": "Chap XXVIII — How Pope Gregory Wrote To The Bishop Of Arles To Help",
+    "recap": "",
+    "note": "Gregory asks the bishop of Arles to help Augustine in the work of the Church.",
+    "anchor": "Chap. XXVIII. How Pope Gregory wrote to the bishop of Arles to help Augustine in the work of God. [601 A.D.] Thus far the answers"
+   },
+   {
+    "i": 25,
+    "label": "Chap XXIX — How The Same Pope Sent To Augustine The Pall And A Letter,",
+    "recap": "",
+    "note": "Gregory sends the pall and a letter, with helpers including Mellitus and Justus.",
+    "anchor": "Chap. XXIX. How the same Pope sent to Augustine the Pall and a letter, along with several ministers of the Word. [601 A.D.] Moreover, the"
+   },
+   {
+    "i": 26,
+    "label": "Chap XXX — A Copy Of The Letter Which Pope Gregory Sent To The Abbot",
+    "recap": "",
+    "note": "Gregory's letter to Mellitus advises converting pagan temples and changing customs gradually.",
+    "anchor": "Chap. XXX. A copy of the letter which Pope Gregory sent to the Abbot Mellitus, then going into Britain. [601 A.D.] The aforesaid envoys having"
+   },
+   {
+    "i": 27,
+    "label": "Chap XXXI — How Pope Gregory, By Letter, Exhorted Augustine Not To Glory",
+    "recap": "",
+    "note": "Gregory warns Augustine not to take pride in the miracles he works.",
+    "anchor": "Chap. XXXI. How Pope Gregory, by letter, exhorted Augustine not to glory in his miracles. [601 A.D.] At which time"
+   },
+   {
+    "i": 28,
+    "label": "Chap XXXII — How Pope Gregory Sent Letters And Gifts To King Ethelbert",
+    "recap": "",
+    "note": "Gregory writes to King Ethelbert with gifts, urging him to spread the faith and destroy idols.",
+    "anchor": "Chap. XXXII. How Pope Gregory sent letters and gifts to King Ethelbert. [601 A.D.] The"
+   },
+   {
+    "i": 29,
+    "label": "Chap XXXIII — How Augustine Repaired The Church Of Our Saviour, And Built",
+    "recap": "",
+    "note": "Augustine restores St Saviour's church and founds the monastery of St Peter and St Paul.",
+    "anchor": "Chap. XXXIII. How Augustine repaired the church of our Saviour, and built the monastery of the blessed Peter the Apostle; and concerning Peter the first abbot of the same. Augustine"
+   },
+   {
+    "i": 30,
+    "label": "Chap XXXIV — How Ethelfrid, King Of The Northumbrians, Having Vanquished",
+    "recap": "",
+    "note": "Ethelfrid defeats the Scots at Degsastan and drives them from English lands.",
+    "anchor": "Chap. XXXIV. How Ethelfrid, king of the Northumbrians, having vanquished the nations of the Scots, expelled them from the territories of the English. [603 A.D.] At this time, the brave"
+   },
+   {
+    "i": 31,
+    "label": "Chap I — Of The Death Of The Blessed Pope Gregory.(143) [604 A.D",
+    "recap": "",
+    "note": "Bede praises Gregory's life, writings and death, as the apostle who converted the English.",
+    "anchor": "Chap. I. Of the death of the blessed Pope Gregory.(143)"
+   },
+   {
+    "i": 32,
+    "label": "Chap VIII — How Pope Boniface Sent The Pall And A Letter To Justus,",
+    "recap": "",
+    "note": "Pope Boniface sends Justus the pall and a letter authorizing him to ordain bishops.",
+    "anchor": "Chap. VIII. How Pope Boniface sent the Pall and a letter to Justus, successor to Mellitus. [624 A.D.] Justus, bishop"
+   },
+   {
+    "i": 33,
+    "label": "Chap XI — How Pope Boniface Advised The King’S Consort To Use Her Best",
+    "recap": "",
+    "note": "Pope Boniface writes to Queen Ethelberg, urging her to convert her husband Edwin.",
+    "anchor": "Chap. XI. How Pope Boniface advised the king’s consort to use her best endeavours for his salvation. [_Circ._ 625 A.D.] The same pope also wrote"
+   },
+   {
+    "i": 34,
+    "label": "Chap XII — How Edwin Was Persuaded To Believe By A Vision Which He Had",
+    "recap": "",
+    "note": "Edwin recalls a vision from exile and vows to accept Christianity if he wins.",
+    "anchor": "Chap. XII. How Edwin was persuaded to believe by a vision which he had once seen when he was in exile. [_Circ._ 616 A.D.] Thus"
+   },
+   {
+    "i": 35,
+    "label": "Chap XIII — Of The Council He Held With His Chief Men Concerning Their",
+    "recap": "",
+    "note": "Edwin's council debates the faith; Coifi destroys the pagan temple and altars.",
+    "anchor": "Chap. XIII. Of the Council he held with his chief men concerning their reception of the faith of Christ, and how the high priest profaned his own altars. [627 A.D.] The king, hearing these words,"
+   },
+   {
+    "i": 36,
+    "label": "Chap XIV — How King Edwin And His Nation Became Christians; And Where",
+    "recap": "",
+    "note": "Edwin is baptized at York; Paulinus baptizes many across the northern provinces.",
+    "anchor": "Chap. XIV. How King Edwin and his nation became Christians; and where Paulinus baptized them. [627 A.D.] King Edwin, therefore,"
+   },
+   {
+    "i": 37,
+    "label": "Chap XV — How The Province Of The East Angles Received The Faith Of",
+    "recap": "",
+    "note": "Christianity spreads to East Anglia under Earpwald and his brother Sigbert.",
+    "anchor": "Chap. XV. How the province of the East Angles received the faith of Christ. [627-628 A.D.] Edwin was so zealous"
+   },
+   {
+    "i": 38,
+    "label": "Chap XVI — How Paulinus Preached In The Province Of Lindsey; And Of The",
+    "recap": "",
+    "note": "Paulinus preaches in Lindsey; Edwin's reign of peace and public order is described.",
+    "anchor": "Chap. XVI. How Paulinus preached in the province of Lindsey; and of the character of the reign of Edwin. [_Circ._ 628 A.D.] Paulinus also preached"
+   },
+   {
+    "i": 39,
+    "label": "Chap XVIII — How Honorius, Who Succeeded Justus In The Bishopric Of",
+    "recap": "",
+    "note": "Pope Honorius sends the pall and a letter to Edwin, urging steadfast faith.",
+    "anchor": "Chap. XVIII. How Honorius, who succeeded Justus in the bishopric of Canterbury, received the pall and letters from Pope Honorius. [634 A.D.] In the meantime,"
+   },
+   {
+    "i": 40,
+    "label": "Chap XIX — How The Aforesaid Honorius First, And Afterwards John, Wrote",
+    "recap": "",
+    "note": "Honorius grants archbishops power to ordain successors, sparing travel to Rome.",
+    "anchor": "Chap. XIX. How the aforesaid Honorius first, and afterwards John, wrote letters to the nation of the Scots, concerning the observance of Easter, and the Pelagian heresy. [640 A.D.] The"
+   },
+   {
+    "i": 41,
+    "label": "Book III",
+    "recap": "",
+    "note": "Book III begins: Edwin's successors apostatize until Oswald restores the faith.",
+    "anchor": "BOOK III Chap. I. How King Edwin’s next successors lost both the faith of their nation and the kingdom; but the most Christian King Oswald retrieved both. [633 A.D.] Edwin"
+   },
+   {
+    "i": 42,
+    "label": "Chap III — How The Same King Oswald, Asking A Bishop Of The Scottish",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. III. How the same king Oswald, asking a bishop"
+   },
+   {
+    "i": 43,
+    "label": "Chap V — Of The Life Of Bishop Aidan. [635 A.D",
+    "recap": "",
+    "note": "Aidan's humble, austere life, his care for the poor, and his teaching by example.",
+    "anchor": "Chap. V. Of the life of Bishop Aidan. [635 A.D.] From this island, then, and"
+   },
+   {
+    "i": 44,
+    "label": "Chap VIII — How Earconbert, King Of Kent, Ordered The Idols To Be",
+    "recap": "",
+    "note": "Earconbert of Kent orders idols destroyed; his kinswomen are dedicated as nuns.",
+    "anchor": "Chap. VIII. How Earconbert, King of Kent, ordered the idols to be destroyed; and of his daughter Earcongota, and his kinswoman Ethelberg, virgins consecrated to God. [640 A.D.] In the"
+   },
+   {
+    "i": 45,
+    "label": "Chap IX — How Miracles Of Healing Have Been Frequently Wrought In The",
+    "recap": "",
+    "note": "Miracles at Oswald's death site: a sick horse and a palsied girl are healed.",
+    "anchor": "Chap. IX. How miracles of healing have been frequently wrought in the place where King Oswald was killed; and how, first, a traveller’s horse was restored and afterwards a young girl cured of the palsy. [642 A.D.] Oswald, the most"
+   },
+   {
+    "i": 46,
+    "label": "Chap XII — How A Little Boy Was Cured Of A Fever At His Tomb",
+    "recap": "",
+    "note": "A sick boy is healed by sitting at Oswald's tomb through his fever.",
+    "anchor": "Chap. XII. How a little boy was cured of a fever at his tomb. Some"
+   },
+   {
+    "i": 47,
+    "label": "Chap XIII — How A Certain Person In Ireland Was Restored, When At The",
+    "recap": "",
+    "note": "A dying Irish scholar recovers after drinking water with a splinter from Oswald's stake.",
+    "anchor": "Chap. XIII. How a certain person in Ireland was restored, when at the point of death, by his relics. Nor"
+   },
+   {
+    "i": 48,
+    "label": "Chap XIV — How On The Death Of Paulinus, Ithamar Was Made Bishop Of",
+    "recap": "",
+    "note": "Paulinus dies; King Oswin's humility leads to his murder by Oswy.",
+    "anchor": "Chap. XIV. How on the death of Paulinus, Ithamar was made bishop of Rochester in his stead; and of the wonderful humility of King Oswin, who was cruelly slain by Oswy. [644-651 A.D.] Oswald being"
+   },
+   {
+    "i": 49,
+    "label": "Chap XVII — How A Prop Of The Church On Which Bishop Aidan Was Leaning",
+    "recap": "",
+    "note": "Aidan's prayers and a holy prop that resists fire are recounted at his death.",
+    "anchor": "Chap. XVII. How a prop of the church on which Bishop Aidan was leaning when he died, could not be consumed when the rest of the Church was on fire; and concerning his inward life. [651 A.D.] Aidan was in"
+   },
+   {
+    "i": 50,
+    "label": "Chap XX — How, When Honorius Died, Deusdedit Became Archbishop Of",
+    "recap": "",
+    "note": "Deusdedit becomes archbishop after Honorius dies; bishops of East Anglia are listed.",
+    "anchor": "Chap. XX. How, when Honorius died, Deusdedit became Archbishop of Canterbury; and of those who were at that time bishops of the East Angles, and of the church of Rochester. [653 A.D.] In the meantime,"
+   },
+   {
+    "i": 51,
+    "label": "Chap XXII — How Under King Sigbert, Through The Preaching Of Cedd, The",
+    "recap": "",
+    "note": "Cedd restores Christianity to the East Saxons under King Sigbert, who is later murdered.",
+    "anchor": "Chap. XXII. How under King Sigbert, through the preaching of Cedd, the East Saxons again received the faith, which they had before cast off. [653 A.D.] At that time, also,"
+   },
+   {
+    "i": 52,
+    "label": "Chap XXIII — How Bishop Cedd, Having A Place For Building A Monastery",
+    "recap": "",
+    "note": "Cedd consecrates a monastery site with prayer and fasting, then dies of plague.",
+    "anchor": "Chap. XXIII. How Bishop Cedd, having a place for building a monastery given him by King Ethelwald, consecrated it to the Lord with prayer and fasting; and concerning his death. [659-664 A.D.] The same man"
+   },
+   {
+    "i": 53,
+    "label": "Chap XXIV — How When King Penda Was Slain, The Province Of The Mercians",
+    "recap": "",
+    "note": "Penda is slain; Mercia accepts Christianity and Oswy dedicates land to God.",
+    "anchor": "Chap. XXIV. How when King Penda was slain, the province"
+   },
+   {
+    "i": 54,
+    "label": "Chap XXV — How The Question Arose About The Due Time Of Keeping Easter,",
+    "recap": "",
+    "note": "The dispute over the date of Easter opens, with Roman and Scottish customs compared.",
+    "anchor": "Chap. XXV. How the question arose about the due time of keeping Easter, with those that came out of Scotland.(454)"
+   },
+   {
+    "i": 55,
+    "label": "Chap XXVI — How Colman, Being Worsted, Returned Home; And Tuda Succeeded",
+    "recap": "",
+    "note": "Colman, defeated at the synod, returns to Scotland; Tuda succeeds him.",
+    "anchor": "Chap. XXVI. How Colman, being worsted, returned home; and Tuda succeeded him in the bishopric; and of the state of the church under those teachers. [664 A.D.] The disputation being"
+   },
+   {
+    "i": 56,
+    "label": "Chap XXVII — How Egbert, A Holy Man Of The English Nation, Led A Monastic",
+    "recap": "",
+    "note": "Egbert, an English monk, endures plague and vows lifelong exile in Ireland.",
+    "anchor": "Chap. XXVII. How Egbert, a holy man of the English nation, led a monastic life in Ireland. [664 A.D.] In"
+   },
+   {
+    "i": 57,
+    "label": "Chap XXVIII — How, When Tuda Was Dead, Wilfrid Was Ordained, In Gaul, And",
+    "recap": "",
+    "note": "Wilfrid is consecrated in Gaul and Ceadda is ordained in Wessex for York.",
+    "anchor": "Chap. XXVIII. How, when Tuda was dead, Wilfrid was ordained, in Gaul, and Ceadda, among the West Saxons, to be bishops for the province of the Northumbrians. [664 A.D.] In"
+   },
+   {
+    "i": 58,
+    "label": "Chap XXIX — How The Priest Wighard Was Sent From Britain To Rome, To Be",
+    "recap": "",
+    "note": "Wighard is sent to Rome for ordination but dies there; Vitalian writes to Oswy.",
+    "anchor": "Chap. XXIX. How the priest Wighard was sent from Britain to Rome, to be ordained archbishop; of his death there, and of the letters of the Apostolic Pope giving an account thereof. [667 A.D.] At"
+   },
+   {
+    "i": 59,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Book IV begins with Theodore's appointment and the development of the English church.",
+    "anchor": "BOOK IV Chap. I. How when Deusdedit died, Wighard was sent to Rome to receive the episcopate; but he dying there, Theodore was ordained archbishop, and sent into Britain with the Abbot Hadrian. [664-669 A.D.] In the above-mentioned year of"
+   },
+   {
+    "i": 60,
+    "label": "Chap VIII — How A Little Boy, Dying In The Same Monastery, Called Upon A",
+    "recap": "",
+    "note": "A young boy calls a nun to follow him in death from the same plague.",
+    "anchor": "Chap. VIII. How a little boy, dying in the same monastery, called upon a virgin that was to follow him; and how another nun, at the point of leaving her body, saw some small part of the future glory. [675 A.D.?] There was, in the"
+   },
+   {
+    "i": 61,
+    "label": "Chap IX — Of The Signs Which Were Shown From Heaven When The Mother Of",
+    "recap": "",
+    "note": "Signs of heavenly light and a vision mark the death of abbess Ethelburg.",
+    "anchor": "Chap. IX. Of the signs which were shown from Heaven when the mother of that community departed this life. [675 A.D.?] Now when Ethelburg herself,"
+   },
+   {
+    "i": 62,
+    "label": "Chap XI — How Sebbi, King Of The Same Province, Ended His Life In A",
+    "recap": "",
+    "note": "King Sebbi of Essex abandons the throne and dies a monk in London.",
+    "anchor": "Chap. XI. How Sebbi, king of the same province, ended his life in a monastery. [694 A.D.] At that time,"
+   },
+   {
+    "i": 63,
+    "label": "Chap XII — How Haedde Succeeded Leutherius In The Bishopric Of The West",
+    "recap": "",
+    "note": "Haedde succeeds Leutherius as bishop of the West Saxons; other successions are noted.",
+    "anchor": "Chap. XII. How Haedde succeeded Leutherius in the bishopric of the West Saxons; how Cuichelm succeeded Putta in the bishopric of the church of Rochester, and was himself succeeded by Gebmund; and who were then bishops of the Northumbrians. [673-681 A.D.] Leutherius was the fourth"
+   },
+   {
+    "i": 64,
+    "label": "Chap XIV — How A Pestilence Ceased Through The Intercession Of King",
+    "recap": "",
+    "note": "During a plague at Eappa's monastery, a sick boy sees Peter and Paul promise recovery, and the sickness ends.",
+    "anchor": "Chap. XIV. How a pestilence ceased through the intercession of King Oswald. [681-686 A.D.] In"
+   },
+   {
+    "i": 65,
+    "label": "Chap XV — How King Caedwalla, King Of The Gewissae, Having Slain",
+    "recap": "",
+    "note": "Caedwalla slays Ethelwalch and ravages the province; later rulers keep its people enslaved for many years.",
+    "anchor": "Chap. XV. How King Caedwalla, king of the Gewissae, having slain Ethelwalch, wasted that Province with cruel slaughter and devastation. [685 A.D.] In the meantime,"
+   },
+   {
+    "i": 66,
+    "label": "Chap XVII — Of The Synod Held In The Plain Of Haethfelth, Archbishop",
+    "recap": "",
+    "note": "Theodore presides at the Haethfelth synod, which confirms the Catholic faith and the five councils.",
+    "anchor": "Chap. XVII. Of the Synod held in the plain of Haethfelth, Archbishop Theodore being president. [680 A.D.] About this time,"
+   },
+   {
+    "i": 67,
+    "label": "Chap XVIII — Of John, The Precentor Of The Apostolic See, Who Came Into",
+    "recap": "",
+    "note": "John the precentor comes from Rome to teach church singing and report on the English Church, then dies returning.",
+    "anchor": "Chap. XVIII. Of John, the precentor of the Apostolic see, who came into Britain to teach. [680 A.D.] Among those"
+   },
+   {
+    "i": 68,
+    "label": "Chap XX — A Hymn Concerning Her",
+    "recap": "",
+    "note": "Bede's elegiac hymn praising Queen Ethelthryth's virginity and the uncorrupted body in her tomb.",
+    "anchor": "Chap. XX. A Hymn concerning her. It seems fitting to"
+   },
+   {
+    "i": 69,
+    "label": "Chap XXI — How Bishop Theodore Made Peace Between The Kings Egfrid And",
+    "recap": "",
+    "note": "Theodore brokers peace between Egfrid and Ethelred after the battle near the Trent.",
+    "anchor": "Chap. XXI. How Bishop Theodore made peace between the kings Egfrid and Ethelred. [679 A.D.] In the ninth year of"
+   },
+   {
+    "i": 70,
+    "label": "Chap XXIII — Of The Life And Death Of The Abbess Hilda. [614-680 A.D",
+    "recap": "",
+    "note": "Imma, a captured thegn, is repeatedly unbound when Masses are said for his brother's soul.",
+    "anchor": "Chap. XXIII. Of the life and death of the Abbess Hilda. [614-680 A.D.] In the"
+   },
+   {
+    "i": 71,
+    "label": "Chap XXVIII — How The Same St. Cuthbert, Living The Life Of An Anchorite,",
+    "recap": "",
+    "note": "Life and death of Abbess Hilda, her monastery's rule, and the five bishops trained there.",
+    "anchor": "Chap. XXVIII. How the same St. Cuthbert, living the life of an Anchorite, by his prayers obtained a spring in a dry soil, and had a crop from seed sown by the labour of his hands out of season. [676 A.D.] After this, Cuthbert, as"
+   },
+   {
+    "i": 72,
+    "label": "Chap XXXI — Of One That Was Cured Of A Palsy At His Tomb",
+    "recap": "",
+    "note": "Badudegn, stricken with palsy, is healed by a touch while praying at Cuthbert's tomb.",
+    "anchor": "Chap. XXXI. Of one that was cured of a palsy at his tomb. There was"
+   },
+   {
+    "i": 73,
+    "label": "Chap XXXII — Of One Who Was Lately Cured Of A Disease In His Eye At The",
+    "recap": "",
+    "note": "A youth's diseased eyelid is healed after he applies hairs from Cuthbert's relics.",
+    "anchor": "Chap. XXXII. Of one who was lately cured of a disease in his eye at the relics of St. Cuthbert. Nor is that cure to"
+   },
+   {
+    "i": 74,
+    "label": "Book V",
+    "recap": "",
+    "note": "Book V opens: Ethelwald calms a tempest by prayer while brethren sail back from Farne.",
+    "anchor": "BOOK V Chap. I. How Ethelwald, successor to Cuthbert, leading a hermit’s life, calmed a tempest by his prayers when the brethren were in danger at sea. [687-699 A.D.] The"
+   },
+   {
+    "i": 75,
+    "label": "Chap II — How Bishop John Cured A Dumb Man By His Blessing. [687 A.D",
+    "recap": "",
+    "note": "Bishop John cures a dumb youth by blessing him and signing his tongue with the Cross.",
+    "anchor": "Chap. II. How Bishop John cured a dumb man by his blessing. [687 A.D.] In"
+   },
+   {
+    "i": 76,
+    "label": "Chap III — How He Healed A Sick Maiden By His Prayers. [705 A.D",
+    "recap": "",
+    "note": "Bishop John heals Heriburg's daughter, whose arm was swollen after bloodletting, by blessing her.",
+    "anchor": "Chap. III. How he healed a sick maiden by his prayers. [705 A.D.] The same"
+   },
+   {
+    "i": 77,
+    "label": "Chap IV — How He Healed A Thegn’S Wife That Was Sick, With Holy Water",
+    "recap": "",
+    "note": "Holy water blessed by Bishop John restores a thegn's sick wife to health at a dinner.",
+    "anchor": "Chap. IV. How he healed a thegn’s wife that was sick, with holy water. The"
+   },
+   {
+    "i": 78,
+    "label": "Chap VII — How Caedwalla, King Of The West Saxons, Went To Rome To Be",
+    "recap": "",
+    "note": "Caedwalla resigns his crown, goes to Rome, is baptized and dies; Ini later makes a similar pilgrimage.",
+    "anchor": "Chap. VII. How Caedwalla, king of the West Saxons, went to Rome to be baptized; and his successor Ini, also devoutly journeyed to the same threshold of the holy Apostles. [688 A.D.] In the third"
+   },
+   {
+    "i": 79,
+    "label": "Chap IX — How The Holy Man, Egbert, Would Have Gone Into Germany To",
+    "recap": "",
+    "note": "Egbert's mission to Germany is halted by visions, and Wictbert's attempt in Frisia also fails.",
+    "anchor": "Chap. IX. How the holy man, Egbert, would have gone into Germany to preach, but could not; and how Wictbert went, but because he availed nothing, returned into Ireland, whence he came. [Circ. 688 A.D.] At that time the venerable"
+   },
+   {
+    "i": 80,
+    "label": "Chap XI — How The Venerable Suidbert In Britain, And Wilbrord At Rome,",
+    "recap": "",
+    "note": "Suidbert and Wilbrord are ordained bishops for Frisia, one in Britain and one at Rome.",
+    "anchor": "Chap. XI. How the venerable Suidbert in Britain, and Wilbrord at Rome, were ordained bishops for Frisland. [692 A.D.] At"
+   },
+   {
+    "i": 81,
+    "label": "Chap XII — How One In The Province Of The Northumbrians, Rose From The",
+    "recap": "",
+    "note": "A householder dies, returns to life, and describes a guide, a valley of fire and cold, and a flowered plain.",
+    "anchor": "Chap. XII. How one in the province of the Northumbrians,"
+   },
+   {
+    "i": 82,
+    "label": "Chap XIII — How Another Contrarywise Before His Death Saw A Book",
+    "recap": "",
+    "note": "A dying thegn sees devils display a book of his sins, and his despair is recorded as a warning.",
+    "anchor": "Chap. XIII. How another contrarywise before his death saw a book containing his sins, which was shown him by devils. [704-709 A.D.] But contrarywise there"
+   },
+   {
+    "i": 83,
+    "label": "Chap XIV — How Another In Like Manner, Being At The Point Of Death, Saw",
+    "recap": "",
+    "note": "A dying workman sees Hell opened and his own place of punishment prepared, as a warning to others.",
+    "anchor": "Chap. XIV. How another in like manner, being at the point of death, saw the place of punishment appointed for him in Hell. I myself"
+   },
+   {
+    "i": 84,
+    "label": "Chap XVI — The Account Given In The Aforesaid Book Of The Place Of Our",
+    "recap": "",
+    "note": "Adamnan's account, from Arculf, of Bethlehem's Nativity cave and the churches of the Passion sites.",
+    "anchor": "Chap. XVI. The account given in the aforesaid book of the place of our Lord’s Nativity, Passion, and Resurrection. He"
+   },
+   {
+    "i": 85,
+    "label": "Chap XVII — What He Likewise Wrote Of The Place Of Our Lord’S Ascension,",
+    "recap": "",
+    "note": "Adamnan describes the Ascension site on the Mount of Olives and the tombs of the patriarchs at Hebron.",
+    "anchor": "Chap. XVII. What he likewise wrote of the place of our Lord’s Ascension, and the tombs of the patriarchs. Concerning"
+   },
+   {
+    "i": 86,
+    "label": "Chap XXII — How The Monks Of Hii, And The Monasteries Subject To Them,",
+    "recap": "",
+    "note": "The monks of Hii adopt the canonical Easter and tonsure through Egbert's preaching, shortly before his death.",
+    "anchor": "Chap. XXII. How the monks of Hii, and the monasteries subject to them, began to celebrate the canonical Easter at the preaching of Egbert. [716 A.D.] Not long after, those"
+   },
+   {
+    "i": 87,
+    "label": "Chap XXIII — Of The Present State Of The English Nation, Or Of All",
+    "recap": "",
+    "note": "A survey of the English kingdoms, bishoprics, and peace among the peoples in the year 731.",
+    "anchor": "Chap. XXIII. Of the present state of the English nation, or of all Britain. [725-731 A.D.] In the year of"
+   },
+   {
+    "i": 88,
+    "label": "Chap XXIV — Chronological Recapitulation Of The Whole Work: Also",
+    "recap": "",
+    "note": "A chronological summary of dated events from Caesar's landing, then Bede's own life and list of works.",
+    "anchor": "Chap. XXIV. Chronological recapitulation of the whole work: also concerning the author himself. I have"
+   }
+  ]
+ }
+}

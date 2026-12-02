@@ -1,0 +1,149 @@
+{
+ "id": "15043",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook covered only the first work, and three part titles were cut off or garbled.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first work, but the volume holds several",
+   "old": "A sly satire that turns a nobleman's own arguments against society and government itself.",
+   "new": "Burke's early writings: a deadpan satire on society, his famous treatise on the sublime and beautiful, and sharp pamphlets on British politics."
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 3,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "garbled title, cut off",
+   "new": "The Sublime and Beautiful, Parts Two and Three"
+  },
+  {
+   "field": "part",
+   "index": 4,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Bodily Causes and the Power of Words"
+  },
+  {
+   "field": "part",
+   "index": 5,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Observations on 'The Present State of the Nation'"
+  }
+ ],
+ "page": {
+  "hook": "A sly satire that turns a nobleman's own arguments against society and government itself.",
+  "era": "18th-century England",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate argument moves from ironic satire and aesthetic theory into figure-heavy political rebuttal and pamphlet, with few incidents and a steady build.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "government",
+   "liberty",
+   "sublime",
+   "corruption",
+   "taste"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Advertisement and Notes",
+    "recap": "The editor explains how the collected works were gathered from the 1792 quarto and posthumous papers, with errors corrected and order restored.",
+    "note": "",
+    "anchor": "The late Mr. Burke, from a principle of unaffected humility,"
+   },
+   {
+    "i": 1,
+    "label": "A Vindication of Natural Society",
+    "recap": "An anonymous 1756 letter to a lord argues that organized government, law and religion have caused great suffering and war, surveying despotism, aristocracy and democracy as tyranny.",
+    "note": "",
+    "anchor": "The simplest form of government is _despotism_, where all the"
+   },
+   {
+    "i": 2,
+    "label": "Philosophical Inquiry: Introduction on Taste",
+    "recap": "The treatise argues that people share basic standards of judgment, so taste rests on natural principles, then opens on novelty, pain, pleasure and power.",
+    "note": "",
+    "anchor": "On a superficial view we may seem to differ very"
+   },
+   {
+    "i": 3,
+    "label": "The Sublime and Beautiful, Parts Two",
+    "recap": "Burke traces the sources of the sublime, including terror, vastness and darkness, then defines beauty as what provokes love and argues it is small, smooth and delicate.",
+    "note": "",
+    "anchor": "Lucretius is a poet not to be suspected of giving"
+   },
+   {
+    "i": 4,
+    "label": "Bodily Causes and the Power of",
+    "recap": "Burke examines how the sublime and beautiful act on the body, and how words move the passions differently from images.",
+    "note": "",
+    "anchor": "OF THE EFFICIENT CAUSE OF THE SUBLIME AND BEAUTIFUL. When"
+   },
+   {
+    "i": 5,
+    "label": "Observations on The Present State of",
+    "recap": "Burke rebuts a 1769 pamphlet, correcting its figures on peace-establishment spending, debt, trade and excise, and questioning its claims about France's finances.",
+    "note": "",
+    "anchor": "The misrepresentation of the increase of the peace establishment is"
+   },
+   {
+    "i": 6,
+    "label": "Defence of the 1765 Ministry",
+    "recap": "Burke defends the Rockingham ministry's repeal of the Stamp Act and its commercial policy against the pamphlet's attacks.",
+    "note": "",
+    "anchor": "I have now gone through all which I think immediately"
+   },
+   {
+    "i": 7,
+    "label": "Thoughts on the Present Discontents",
+    "recap": "Burke opens his inquiry into public disorder, arguing that a bad ministry may be to blame more than a bad people, and that crown influence has revived through Parliament.",
+    "note": "",
+    "anchor": "It is an undertaking of some degree of delicacy to"
+   },
+   {
+    "i": 8,
+    "label": "The Court Faction and Double Cabinet",
+    "recap": "Burke argues that a court faction has split a hidden inner cabinet from the outward ministry, ousting the Whig leaders and weakening Parliament.",
+    "note": "",
+    "anchor": "The first part of the reformed plan was to draw"
+   },
+   {
+    "i": 9,
+    "label": "Effects on Policy and Order",
+    "recap": "Burke traces the damage of this system to foreign affairs, the colonies and domestic peace.",
+    "note": "",
+    "anchor": "The court party resolve the whole into faction Having said"
+   },
+   {
+    "i": 10,
+    "label": "Wilkes and the Civil List",
+    "recap": "Burke examines Parliament's expulsion of Wilkes and its payment of the civil list debt before any accounting.",
+    "note": "",
+    "anchor": "I will not believe, what no other man living believes,"
+   },
+   {
+    "i": 11,
+    "label": "A Call for Public Connection",
+    "recap": "Burke urges principled connections among honest public men and calls on electors to hold their members accountable.",
+    "note": "",
+    "anchor": "An exterior administration, chosen for its impotency, or after it"
+   }
+  ]
+ }
+}

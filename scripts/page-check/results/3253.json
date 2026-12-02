@@ -1,0 +1,80 @@
+{
+ "id": "3253",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong, part 1's note skipped its opening essay, and part 2's title was a cut-off sentence.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Lincoln's own speeches and letters, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with an essay on slavery's history",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens with Lincoln's argument against the Kansas-Nebraska Act and the repeal of the Missouri Compromise.",
+   "new": "An introductory essay on the history of slavery, then Lincoln's argument against the Kansas-Nebraska Act and the Missouri Compromise repeal.",
+   "anchor": "introduction. The royally appointed Governor of Georgia in the early"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — I Want To Ask Your Attention To A Portion Of The Nebraska",
+   "new": "Conclusion: The Nebraska Bill",
+   "anchor": "conclusion. I want to ask your attention to a portion"
+  }
+ ],
+ "page": {
+  "hook": "The words and deeds of Lincoln himself, framed by admirers who knew what his greatness meant.",
+  "era": "Civil War America",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Mostly plain, argumentative prose, with dense speeches and debates alternating with brisk letters, telegrams and proclamations, so it reads steadily rather than with suspense.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "slavery",
+   "union",
+   "law",
+   "war",
+   "democracy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume 1",
+    "recap": "",
+    "note": "Front matter and essays by Roosevelt, Schurz and Choate, then Lincoln's earliest writings, 1832 to 1837.",
+    "anchor": "VOLUME 1. INTRODUCTORY Immediately after Lincoln's re-election to the Presidency,"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Opens with Lincoln's argument against the Kansas-Nebraska Act and the repeal of the Missouri Compromise.",
+    "anchor": "introduction. The royally appointed Governor of Georgia in the early"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — I Want To Ask Your Attention To A Portion Of The Nebraska",
+    "recap": "",
+    "note": "Lincoln's closing answer to Douglas on Dred Scott, the Nebraska Act, slavery's extinction and the stakes of the coming election.",
+    "anchor": "conclusion. I want to ask your attention to a portion"
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "1057",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty, and the Sphinx note wrongly called the Sphinx a cat.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late Victorian, 1880s–1890s"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the Sphinx is a sphinx, not a cat",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A poet addresses a sphinx-like cat in his room, questioning it about ancient Egyptian lovers and gods.",
+   "new": "A poet addresses a silent Sphinx in his room, questioning it about ancient Egyptian lovers and gods.",
+   "anchor": "IN a dim corner of my room for longer than"
+  }
+ ],
+ "page": {
+  "hook": "Wilde's collected poems of beauty, longing, and sorrow, closing with the Ballad of Reading Gaol.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Ornate and talky, mixing short lyrics with long meditations, so it reads at an unhurried pace rather than being driven by plot.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "beauty",
+   "longing",
+   "sorrow",
+   "mortality",
+   "art"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Hélas!",
+    "recap": "A speaker mourns that he has squandered his gifts on idle passions instead of pursuing a higher purpose.",
+    "note": "",
+    "anchor": "TO _drift with every passion till my soul_ _Is a"
+   },
+   {
+    "i": 1,
+    "label": "The Burden of Itys",
+    "recap": "The speaker finds the English Thames as holy as Rome and fills its meadows with memories of Greek myth and beauty.",
+    "note": "",
+    "anchor": "THIS English Thames is holier far than Rome, Those harebells"
+   },
+   {
+    "i": 2,
+    "label": "Charmides",
+    "recap": "A narrative poem in which a Greek youth steals into Athena's temple at night and is drawn to her statue, risking divine anger.",
+    "note": "",
+    "anchor": "HE was a Grecian lad, who coming home With pulpy"
+   },
+   {
+    "i": 3,
+    "label": "Flowers of Gold",
+    "recap": "A sequence of short impressions and tributes, including sea and moon scenes, Keats's grave, a Theocritus villanelle, and a love-harmony in a gilded room.",
+    "note": "",
+    "anchor": "THE sea is flecked with bars of grey, The dull"
+   },
+   {
+    "i": 4,
+    "label": "The Fourth Movement",
+    "recap": "Short pieces on dawn, exile at Verona, and lost love lead into a long meditation on nature, art, and modern England's decline.",
+    "note": "",
+    "anchor": "THE sky is laced with fitful red, The circling mists"
+   },
+   {
+    "i": 5,
+    "label": "Uncollected Poems",
+    "recap": "Uncollected pieces range from songs of spring and lost love to a haunted dance in a brothel and a long lament for vanished Pan.",
+    "note": "",
+    "anchor": "IN the glad springtime when leaves were green, O merrily"
+   },
+   {
+    "i": 6,
+    "label": "The Sphinx",
+    "recap": "A poet addresses a sphinx-like cat in his room, questioning it about ancient Egyptian lovers and gods.",
+    "note": "",
+    "anchor": "IN a dim corner of my room for longer than"
+   },
+   {
+    "i": 7,
+    "label": "The Ballad of Reading Gaol",
+    "recap": "A narrator recalls a fellow prisoner awaiting execution for killing the woman he loved, and the dread that grips the men around him.",
+    "note": "",
+    "anchor": "HE did not wear his scarlet coat, For blood and"
+   }
+  ]
+ }
+}

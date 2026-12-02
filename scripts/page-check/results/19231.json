@@ -1,0 +1,143 @@
+{
+ "id": "19231",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook covered only the prologue, voice was wrong, and the pacing line and two recaps gave away outcomes.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "describes only the prologue, not the book",
+   "old": "A prologue imagines a fourth dimension where time and space lose their grip on the living.",
+   "new": "A physicist's daughter, the image of an ancient Egyptian queen, is drawn into fourth-dimensional mysteries and a European conspiracy in this strange Edwardian fantasy."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the novel is told in third person",
+   "old": "other",
+   "new": "third-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names later murders; should describe how it reads",
+   "old": "Ornate and talky at the start, with long philosophical digressions, it gives way to vivid set pieces and then moves briskly through conspiracies, murders and shifting scenes.",
+   "new": "Ornate and talky at the start, with long philosophical digressions, it gives way to vivid set pieces and then moves briskly through a fast-shifting intrigue plot."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the feast turns out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "In ancient Memphis, a queen's wedding feast takes a dark turn as she summons a dead prince's mummy before her guests.",
+   "new": "In ancient Memphis, Queen Nitocris celebrates her marriage to Menkau-Ra the Conqueror with a splendid bridal feast.",
+   "anchor": "The day of the bridal of Nitocris the Queen with"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the police trap comes out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Police official Hendry's agents spread a net around the suspects, but the Egyptian adept turns the trap on an informer.",
+   "new": "Police official Hendry and his European colleagues follow up mysterious clues and spread a net around the suspects.",
+   "anchor": "After due consultation between Nicol Hendry and his colleagues of"
+  }
+ ],
+ "page": {
+  "hook": "A prologue imagines a fourth dimension where time and space lose their grip on the living.",
+  "era": "Edwardian England, with ancient Memphis visions",
+  "voice": "other",
+  "moods": [
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "Ornate and talky at the start, with long philosophical digressions, it gives way to vivid set pieces and then moves briskly through conspiracies, murders and shifting scenes.",
+  "pace": 3,
+  "cast": [
+   "Franklin Marmion, eminent physicist and Egyptology enthusiast, father of Nitocris",
+   "Nitocris Marmion, his golden-haired daughter, a Bachelor of Science who resembles a mummified queen",
+   "Mark Merrill, naval lieutenant-commander in love with Nitocris",
+   "Prince Oscar Oscarovitch, Russian nobleman with ambitions for power",
+   "Phadrig, Egyptian adept and dealer in relics, formerly a priest",
+   "Nicol Hendry, head of the English department of the International Police Bureau"
+  ],
+  "themes": [
+   "Egypt",
+   "reincarnation",
+   "science",
+   "power",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Mummy in the Study",
+    "recap": "Professor Marmion's daughter Nitocris admires a mummy-case that strikingly resembles her, while her father frets over a stubborn mathematical puzzle.",
+    "note": "",
+    "anchor": "\"Oh, what a perfectly lovely mummy! Just fancy!--the poor thing--dead"
+   },
+   {
+    "i": 1,
+    "label": "The Bridal Feast",
+    "recap": "In ancient Memphis, a queen's wedding feast takes a dark turn as she summons a dead prince's mummy before her guests.",
+    "note": "",
+    "anchor": "The day of the bridal of Nitocris the Queen with"
+   },
+   {
+    "i": 2,
+    "label": "Guests on the Lawn",
+    "recap": "A select party gathers at the Wilderness, where a visiting Russian prince brings an Egyptian adept who hints at dangerous secrets.",
+    "note": "",
+    "anchor": "The party which gradually assembled on the lawn about four"
+   },
+   {
+    "i": 3,
+    "label": "The Royal Society Lecture",
+    "recap": "Marmion prepares to present a lecture on supposed mathematical impossibilities before the Royal Society's distinguished audience.",
+    "note": "",
+    "anchor": "It was only to be expected that the announcement of"
+   },
+   {
+    "i": 4,
+    "label": "After the Lecture",
+    "recap": "Marmion parts coolly from his rival, then faces Nitocris, who has guessed at a secret about the fourth dimension.",
+    "note": "",
+    "anchor": "Franklin Marmion and Hoskins van Huysman parted that evening in"
+   },
+   {
+    "i": 5,
+    "label": "The Vanished Prince",
+    "recap": "Marmion and Nitocris leave London quietly, and he reads of a German prince who has vanished along with state papers.",
+    "note": "",
+    "anchor": "Events now began to move with an almost bewildering rapidity,"
+   },
+   {
+    "i": 6,
+    "label": "The Net Closes",
+    "recap": "Police official Hendry's agents spread a net around the suspects, but the Egyptian adept turns the trap on an informer.",
+    "note": "",
+    "anchor": "After due consultation between Nicol Hendry and his colleagues of"
+   },
+   {
+    "i": 7,
+    "label": "Night at Trelitz",
+    "recap": "At the Castle of Trelitz a young prince entertains his guests, while his wife waits anxiously in her room.",
+    "note": "",
+    "anchor": "Once more Prince Zastrow rode with Ulik von Kessner and"
+   },
+   {
+    "i": 8,
+    "label": "A Fortnight of Deaths",
+    "recap": "Four of the police agents have died in a fortnight, and Hendry and a German colleague resolve to confront the Egyptian.",
+    "note": "",
+    "anchor": "In all London, or, indeed, in any capital of Europe,"
+   }
+  ]
+ }
+}

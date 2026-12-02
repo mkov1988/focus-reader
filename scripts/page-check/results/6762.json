@@ -1,0 +1,800 @@
+{
+ "id": "6762",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed an edition mention in the introduction note and three Book IV/V chapter notes that did not match their text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "names the edition's introducer",
+   "index": 0,
+   "part_field": "note",
+   "old": "Lindsay's introduction on Aristotle's idealism, the legislator's role, and the tension with empirical realism.",
+   "new": "An introduction on Aristotle's idealism, the legislator's role, and the tension with empirical realism.",
+   "anchor": "INTRODUCTION The Politics of Aristotle is the second part of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on choosing magistrates, not deliberation",
+   "index": 58,
+   "part_field": "note",
+   "old": "Deliberative power in oligarchies and democracies, and how to balance it.",
+   "new": "Choosing magistrates: how many offices, their duties and terms, and who appoints them and how.",
+   "anchor": "CHAPTER XV But the different sorts of kingly governments may,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on the judicial part",
+   "index": 59,
+   "part_field": "note",
+   "old": "Choosing magistrates: who appoints, who is chosen, and by what method; the eight courts.",
+   "new": "The judicial part: who should judge, in what causes, and how; the eight kinds of courts.",
+   "anchor": "CHAPTER XVI [1287a] We will next consider the absolute monarch"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on how monarchies are preserved",
+   "index": 70,
+   "part_field": "note",
+   "old": "Why kings fall to plots, and how tyrants are kept in power.",
+   "new": "How kingdoms are preserved by moderation, and the means tyrants use to keep power.",
+   "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+  }
+ ],
+ "page": {
+  "hook": "Aristotle examines how cities form, why we live in them, and what makes a just and flourishing state.",
+  "era": "ancient Greece",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense, argumentative treatise that moves by careful distinctions and examples in long paragraphs, unhurried and plain in tone, with little dramatic movement.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Citizenship",
+   "Justice",
+   "Virtue",
+   "Constitutions",
+   "Education"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Lindsay's introduction on Aristotle's idealism, the legislator's role, and the tension with empirical realism.",
+    "anchor": "INTRODUCTION The Politics of Aristotle is the second part of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Every city is a society aimed at some good; political rule differs from household and royal rule.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The city grows naturally from household and village; man is a political animal capable of speech and justice.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Introduces the household's three parts: master and slave, husband and wife, father and child.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Property is an instrument for living; the slave is an animated instrument, and slavery is natural for some.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Soul rules body, so natural hierarchy is said to justify some being slaves by nature.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Weighs objections to slavery by conquest and law, and the link between noble birth and virtue.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Household mastery differs from rule over free equals; the slave's and master's knowledge are distinguished.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Distinguishes natural household acquisition from money-getting, and traces the origins of barter and coinage.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Natural wealth has limits, while trade for money seeks boundless gain, illustrated by the Midas fable.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Money-making partly belongs to household management; usury is condemned as the most unnatural form.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Practical ways of gaining wealth: livestock, farming, trade, and monopolies such as Thales's.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The wife is governed as a free citizen, and children under a kingly rule grounded in affection.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Asks whether slaves, women, and children have virtue; each has a distinct share suited to ruling or obeying.",
+    "anchor": "CHAPTER XIII It is evident then that in the due"
+   },
+   {
+    "i": 14,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Criticises Plato's Republic for shared wives, children, and goods, questioning its reasoning and feasibility.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 15,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "A city is plural by nature, so making it wholly one would destroy it.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 16,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Shared children and wives would weaken care for them; the ambiguous word 'all' hides a fallacy.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 17,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Common families would breed quarrels and incest and weaken the friendship that holds a city together.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 18,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Property should be private in ownership but shared in use, guided by virtue and generosity.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Critiques Plato's Laws on citizen divisions, population control, property, and mixed constitution.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Phaleas's equal-property scheme is criticised; moderation and right education matter more than equal goods.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 21,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Examines Hippodamus's ideal city, its three classes, land division, and courts, and finds it wanting.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 22,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Sparta's laws are faulted on helots, women's influence, land concentration, ephors, and senators.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 23,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Crete's constitution is compared with Sparta's; its common meals and kosmoi are judged inferior.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Carthage's mixed constitution is praised, but its drift toward oligarchy through wealth-based offices is criticised.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Surveys other lawgivers, including Solon, Zaleucus, Charondas, Philolaus, Draco, and Pittacus.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 26,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines the citizen as one sharing judicial and deliberative power, a definition that varies by constitution.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 27,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Tests citizenship by descent and legal enrolment; asks whether an irregularly made citizen is still one.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 28,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Asks when a city remains the same, concluding it persists through its constitution rather than its people.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 29,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Good man and good citizen share virtue only in the best state.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 30,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Mechanics and hired labourers are citizens in some constitutions and excluded in others.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 31,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Governments aim at the common good or the rulers' advantage; rule by turns protects citizens' equality.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 32,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Classifies constitutions as kingship, aristocracy, and polity, with corruptions tyranny, oligarchy, and democracy.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 33,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Oligarchy and democracy differ by the wealth or poverty of the rulers.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 34,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Examines justice as equality, and why claims of wealth, freedom, and birth fail alone to justify rule.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 35,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Asks whether supreme power belongs to the many, the rich, the best, or one ruler; each is problematic.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The many together may judge better than the few, compared to a shared feast.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Offices should be allotted by merit relevant to the function, not birth, wealth, or physique.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Weighs claims of rich, noble, and virtuous; considers ostracism and the exceptionally virtuous man.",
+    "anchor": "CHAPTER XIII It is evident then that in the due"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Distinguishes kinds of kingship: heroic, barbarian, elective tyranny, and Spartan generalship.",
+    "anchor": "CHAPTER XIV What has been now said, it seems proper"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Asks whether good laws or a good man should rule, and weighs many good men against one.",
+    "anchor": "CHAPTER XV But the different sorts of kingly governments may,"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Argues against absolute monarchy: law is reason without desire, and several advisers beat one.",
+    "anchor": "CHAPTER XVI [1287a] We will next consider the absolute monarch"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Different peoples suit different forms of rule; the exceptionally virtuous man should be king.",
+    "anchor": "CHAPTER XVII Probably what we have said may be true"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The best government is rule by the best men; education makes good man, citizen, and king alike.",
+    "anchor": "CHAPTER XVIII Since then we have said that there are"
+   },
+   {
+    "i": 44,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The legislator must know the best, the most practical, and the imaginary constitutions, and how to repair them.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 45,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Three sound constitutions and their corrupt excesses; the order of inquiry into democracy and oligarchy.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 46,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Many constitutions arise because cities have many parts; analogies to winds and music.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 47,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Corrected definitions of democracy and oligarchy, and the classes that make up a city.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 48,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The varieties of oligarchy and how each is organised.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 49,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The varieties of democracy and the historical causes behind each.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 50,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Counting the forms of government; aristocracy and its kinds.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 51,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The free state as a blend of democracy and oligarchy; aristocracy and tyranny compared.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 52,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "How to blend democracy and oligarchy into a stable mixed state, with the Spartan example.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 53,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Tyranny and its kinds: kingly, despotic, and true tyranny.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The middle condition is best; large middle classes keep states stable.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The party backing the constitution must outweigh rivals; the middle class serves as arbiter.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "How the rich quietly undermine popular rights in assemblies, offices, courts, arms, and exercises.",
+    "anchor": "CHAPTER XIII It is evident then that in the due"
+   },
+   {
+    "i": 57,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The three parts of government: assembly, officers, and judiciary, and ways to organise deliberation.",
+    "anchor": "CHAPTER XIV What has been now said, it seems proper"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Deliberative power in oligarchies and democracies, and how to balance it.",
+    "anchor": "CHAPTER XV But the different sorts of kingly governments may,"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Choosing magistrates: who appoints, who is chosen, and by what method; the eight courts.",
+    "anchor": "CHAPTER XVI [1287a] We will next consider the absolute monarch"
+   },
+   {
+    "i": 60,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Principles of change; disputes over equality drive seditions and alterations of constitutions.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 61,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Motives for sedition: profit and honour, and the aims of equality and superiority.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 62,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Ill-treatment, honour, fear, contempt, and gradual change as causes of revolution, with examples.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 63,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Trivial quarrels among leading men and family disputes can spark wider upheaval.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 64,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Democracies fall through demagogues' corruption, confiscations, and leaders seeking tyranny.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 65,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Oligarchies fall through oppression, rival factions, mercenary generals, and luxury among the nobles.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 66,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Aristocracies fall from factional strife; free states from drifting toward one extreme.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 67,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Preserving constitutions: prevent illegal drift, rotate office, monitor the census, restrain the powerful.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 68,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Qualifications for office, keeping a mean, and educating citizens to their constitution.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 69,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Monarchy versus tyranny, and how kings and tyrants come to be overthrown.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Why kings fall to plots, and how tyrants are kept in power.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Tyrannies and oligarchies are short-lived; critique of Plato's account of constitutional change.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 72,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Outline of democracy's forms and causes; founders must know every part of it.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 73,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Democratic foundations: liberty, equality by number, rotation, lot, and pay for office.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 74,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "How equality is measured between rich and poor, by number and by property.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 75,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The four kinds of democracy, with the husbandmen's democracy the best.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 76,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Keeping democracies stable: limits on confiscations, pay for assemblies, and public revenue.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 77,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Founding oligarchies in opposition to democracy; ranks, census, and gradations of power.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 78,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Military composition and how the people may be admitted to government in oligarchies.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 79,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Necessary magistrates: markets, buildings, finances, courts, religion, war, and other offices.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 80,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Happiness and virtue as the basis of both individual and civic life.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 81,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Civic versus contemplative life; critique of conquest as the aim of states.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 82,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Freedom, slavery, and the value of active public life for citizens.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 83,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The ideal city's size: large enough to govern itself well, not so large as to lose order.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 84,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Territory that is fertile, self-sufficient, defensible, and suitably placed.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 85,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Seaside location, trade, and naval power, with their risks to good order.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 86,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Natural character of peoples; courage and intelligence joined in the Greeks.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   },
+   {
+    "i": 87,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Parts of a city: food, arts, arms, revenue, religion, and courts.",
+    "anchor": "CHAPTER VIII [1256a] As a slave is a particular species"
+   },
+   {
+    "i": 88,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Who should be citizens: soldiers and rulers hold the land; manual workers are excluded.",
+    "anchor": "CHAPTER IX There is also another species of acquisition which"
+   },
+   {
+    "i": 89,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Dividing citizens and land; common meals; the role of servants and serfs.",
+    "anchor": "CHAPTER X We have now determined what was before doubtful,"
+   },
+   {
+    "i": 90,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "City position for health, water, walls, and defence.",
+    "anchor": "CHAPTER XI Having already sufficiently considered the general principles of"
+   },
+   {
+    "i": 91,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Public buildings, squares, temples, and the layout of the city.",
+    "anchor": "CHAPTER XII There are then three parts of domestic government,"
+   },
+   {
+    "i": 92,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "What ends and what kind of people a good government should aim at; happiness tied to virtue and training.",
+    "anchor": "CHAPTER XIII It is evident then that in the due"
+   },
+   {
+    "i": 93,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Whether rulers and ruled should be the same; learning to obey before commanding, and parts of the soul.",
+    "anchor": "CHAPTER XIV What has been now said, it seems proper"
+   },
+   {
+    "i": 94,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Citizens should be brave, temperate, and patient, with virtue aimed at peace rather than war; Sparta criticised.",
+    "anchor": "CHAPTER XV But the different sorts of kingly governments may,"
+   },
+   {
+    "i": 95,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Rules on marriage timing, ages for having children, and the bodily health of parents and offspring.",
+    "anchor": "CHAPTER XVI [1287a] We will next consider the absolute monarch"
+   },
+   {
+    "i": 96,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Infant diet and exercise, early upbringing, banning indecent talk and images, and stages of education.",
+    "anchor": "CHAPTER XVII Probably what we have said may be true"
+   },
+   {
+    "i": 97,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Education should be public and common, shaped to each state's form, because each citizen belongs to the state.",
+    "anchor": "CHAPTER I As we see that every city is a"
+   },
+   {
+    "i": 98,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "What education should teach: useful versus noble subjects, freemen versus slaves, and mean arts.",
+    "anchor": "CHAPTER II Now if in this particular science any one"
+   },
+   {
+    "i": 99,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Reading, gymnastics, music, and painting weighed; music is argued to be a noble use of leisure.",
+    "anchor": "CHAPTER III SINCE it is now evident of what parts"
+   },
+   {
+    "i": 100,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Gymnastics should be gentle in youth; harsh Spartan training is criticised; body and mind labour kept separate.",
+    "anchor": "CHAPTER IV Since then a subsistence is necessary in every"
+   },
+   {
+    "i": 101,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Music's uses for play, relaxation, or moral improvement, and its power to shape moods through imitation.",
+    "anchor": "CHAPTER V But whether any person is such by nature,"
+   },
+   {
+    "i": 102,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Whether children should learn to perform; the flute is judged unfit for freemen, and instruments are chosen.",
+    "anchor": "CHAPTER VI But it is not difficult to perceive that"
+   },
+   {
+    "i": 103,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Harmonies and rhythms for schooling; the Doric is favoured, with moderation, possibility, and decorum as limits.",
+    "anchor": "CHAPTER VII It is evident from what has been said,"
+   }
+  ]
+ }
+}

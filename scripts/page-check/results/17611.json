@@ -1,0 +1,83 @@
+{
+ "id": "17611",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Opening note wrongly said Christ is covered; the last part's title and note did not match the text there.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Christ is treated in the Third Part, not this one",
+   "index": 0,
+   "part_field": "note",
+   "old": "Opens the first part, treating God, the procession of creatures from Him, and Christ as the way to God.",
+   "new": "Opens the first part, which treats God and the procession of creatures from Him.",
+   "anchor": "PART I (\"Prima Pars\") Translated by Fathers of the English"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins mid-question on human understanding, not a conclusion",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Human Knowledge, the First Man, and God's Government",
+   "anchor": "conclusion. _______________________ SEVENTH ARTICLE [I, Q. 85, Art. 7] Whether"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "appetites and will come before this point",
+   "index": 2,
+   "part_field": "note",
+   "old": "Closing portion on the soul's powers, appetites, the will, and how the intellect knows bodies and itself.",
+   "new": "Covers how the soul understands, the making of the first man, and God's government of creatures.",
+   "anchor": "conclusion. _______________________ SEVENTH ARTICLE [I, Q. 85, Art. 7] Whether"
+  }
+ ],
+ "page": {
+  "hook": "Aquinas builds his vast, orderly inquiry into God, creation, and the nature of all things.",
+  "era": "medieval Christendom",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal scholastic argument that moves article by article through objections, a counter-authority, and a reasoned reply, so it reads slowly and deliberately.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "God",
+   "Creation",
+   "Soul",
+   "Angels",
+   "Reason"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I — (\"Prima Pars\")",
+    "recap": "",
+    "note": "Opens the first part, treating God, the procession of creatures from Him, and Christ as the way to God.",
+    "anchor": "PART I (\"Prima Pars\") Translated by Fathers of the English"
+   },
+   {
+    "i": 1,
+    "label": "Prologue",
+    "recap": "",
+    "note": "Aquinas states his aim: to teach beginners the Christian religion clearly and briefly, avoiding repetition and needless questions.",
+    "anchor": "PROLOGUE Because the Master of Catholic Truth ought not only"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Closing portion on the soul's powers, appetites, the will, and how the intellect knows bodies and itself.",
+    "anchor": "conclusion. _______________________ SEVENTH ARTICLE [I, Q. 85, Art. 7] Whether"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "37232",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described only the first chapter, one part title was a misspelled fragment, and another was cut off.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume covers far more than the Clementines",
+   "old": "A close inquiry into the apocryphal Clementine writings tests whether they offer real evidence for the Gospels.",
+   "new": "A rigorous Victorian inquiry testing whether second-century writers, heretics and Fathers truly offer early evidence for the Gospels, including the fourth."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "misspelled footnote fragment with the wrong chapter number",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter V — Teschendorf Does Not Claim Any Other Quotations",
+   "new": "Chapter VI — Basilides--Valentinus (continued)",
+   "anchor": "chapter v. Teschendorf does not claim any other quotations. {50}"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter X — Ptolemaeus And Heracleon--Celsus--The Canon Of",
+   "new": "Chapter X — Ptolemaeus And Heracleon--Celsus--The Canon Of Muratori--Results",
+   "anchor": "CHAPTER X. PTOLEMAEUS AND HERACLEON--CELSUS--THE CANON OF MURATORI--RESULTS. We have"
+  }
+ ],
+ "page": {
+  "hook": "A close inquiry into the apocryphal Clementine writings tests whether they offer real evidence for the Gospels.",
+  "era": "Victorian England, early Christian texts",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, argumentative scholarship that moves slowly through quotation comparisons, long block quotations and footnoted disputes, building its case steadily through repeated objections.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "authorship",
+   "evidence",
+   "scripture",
+   "doubt",
+   "miracles"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter V — The Clementines--The Epistle To Diognetus",
+    "recap": "",
+    "note": "Clementine Homilies quote sayings of Jesus that systematically differ from the Synoptics; the Epistle to Diognetus is undatable and quotes no Gospel.",
+    "anchor": "CHAPTER V. THE CLEMENTINES--THE EPISTLE TO DIOGNETUS We must now"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VI — Basilides--Valentinus",
+    "recap": "",
+    "note": "Quotations credited to Basilides and Valentinus come from later followers, and neither founder is shown to know the canonical Gospels.",
+    "anchor": "CHAPTER VI. BASILIDES--VALENTINUS. We must now turn back to an"
+   },
+   {
+    "i": 2,
+    "label": "Chapter V — Teschendorf Does Not Claim Any Other Quotations",
+    "recap": "",
+    "note": "Tischendorf's further Basilidian and Valentinian quotations are examined and found to rest on shaky attribution, giving no firm Gospel evidence.",
+    "anchor": "chapter v. Teschendorf does not claim any other quotations. {50}"
+   },
+   {
+    "i": 3,
+    "label": "Chapter VII — Marcion",
+    "recap": "",
+    "note": "Marcion's single Gospel, the Fathers' charge that he mutilated Luke, and the debate over whether it was original or an abridgement.",
+    "anchor": "CHAPTER VII. MARCION We must now turn to the great"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VIII — Tatian--Dionysius Of Corinth",
+    "recap": "",
+    "note": "Tatian's Diatessaron is obscurely documented, and Dionysius's 'Scriptures of the Lord' points to no fixed New Testament canon.",
+    "anchor": "CHAPTER VIII. TATIAN--DIONYSIUS OF CORINTH From Marcion we now turn"
+   },
+   {
+    "i": 5,
+    "label": "Chapter X — Ptolemaeus And Heracleon--Celsus--The Canon Of",
+    "recap": "",
+    "note": "Examines the dates of Ptolemaeus and Heracleon, the identity of Celsus, and the date and author of the Muratorian Canon.",
+    "anchor": "CHAPTER X. PTOLEMAEUS AND HERACLEON--CELSUS--THE CANON OF MURATORI--RESULTS. We have"
+   },
+   {
+    "i": 6,
+    "label": "Chapter I — The External Evidence",
+    "recap": "",
+    "note": "Tests early witnesses to the fourth Gospel: Barnabas, Hermas, Ignatius, Polycarp, Justin, Papias and the Clementines, and finds none convincing.",
+    "anchor": "CHAPTER I. THE EXTERNAL EVIDENCE \"We shall now examine, in"
+   },
+   {
+    "i": 7,
+    "label": "Chapter II — Authorship And Character Of The Fourth Gospel",
+    "recap": "",
+    "note": "Argues the fourth Gospel cannot be the Apostle John's work, drawing on the Apocalypse, the Synoptics, and the Gospel's own internal evidence.",
+    "anchor": "CHAPTER II. AUTHORSHIP AND CHARACTER OF THE FOURTH GOSPEL The"
+   }
+  ]
+ }
+}

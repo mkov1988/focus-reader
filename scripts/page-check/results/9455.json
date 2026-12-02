@@ -1,0 +1,154 @@
+{
+ "id": "9455",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles and one recap gave away events (the crash, Virginia's father) before the reader reaches them.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the crash in this part",
+   "index": 3,
+   "part_field": "label",
+   "old": "A Race and a Crash",
+   "new": "Old Rivals",
+   "anchor": "Accustomed to study human nature, Dr. X---- had acquired peculiar"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Lady Delacour's rivalry with Mrs. Luttridge leads to an accident, and Belinda must keep the household from learning of the injury.",
+   "new": "Dr. X---- sees that Lady Delacour's long feud with Mrs. Luttridge drives her reckless gaiety, and her rivalry pushes her toward ever bolder displays.",
+   "anchor": "Accustomed to study human nature, Dr. X---- had acquired peculiar"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Mr. Hartley is Virginia's father",
+   "index": 9,
+   "part_field": "label",
+   "old": "A Father Found",
+   "new": "Mr. Hartley's Search",
+   "anchor": "For some time Mr. Hartley’s mind was so intent that"
+  }
+ ],
+ "page": {
+  "hook": "An ambitious aunt is determined to marry off her clever niece, though the girl was raised to prize domestic pleasures.",
+  "era": "Regency England, Bath and London",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "romantic",
+   "funny"
+  ],
+  "pacing": "Talky and conversational, with long reminiscences and sharp social dialogue that grow more dramatic as confessions, quarrels and secrets pile up, moving at a steady clip.",
+  "pace": 3,
+  "cast": [
+   "Belinda Portman, a sensible young woman sent to stay with Lady Delacour in London",
+   "Lady Delacour, a witty, fashionable society hostess with a hidden unhappiness",
+   "Clarence Hervey, a vain, clever young man of fashion",
+   "Mrs. Stanhope, Belinda's worldly, matchmaking aunt",
+   "Mr. Vincent, a wealthy, candid West Indian gentleman",
+   "Mrs. Freke, a flamboyant, meddling woman fond of frolics"
+  ],
+  "themes": [
+   "marriage",
+   "friendship",
+   "reputation",
+   "education",
+   "deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Niece Sent to London",
+    "recap": "Mrs. Stanhope, eager to see her niece well married, sends Belinda Portman to stay with the fashionable Lady Delacour in London.",
+    "note": "",
+    "anchor": "Mrs. Stanhope, a well-bred woman, accomplished in that branch of"
+   },
+   {
+    "i": 1,
+    "label": "A Ladyship's Long Confession",
+    "recap": "Lady Delacour tells Belinda the story of her unhappy marriage and her quarrels with her husband, revealing how much her glittering life conceals.",
+    "note": "",
+    "anchor": "Miss Portman was awakened by the ringing of Lady Delacour’s"
+   },
+   {
+    "i": 2,
+    "label": "Dinner in Grosvenor Street",
+    "recap": "Clarence Hervey dines with the Percival family and meets a young girl whose presence carries a hidden significance.",
+    "note": "",
+    "anchor": "They found Lady Anne Percival in the midst of her"
+   },
+   {
+    "i": 3,
+    "label": "A Race and a Crash",
+    "recap": "Lady Delacour's rivalry with Mrs. Luttridge leads to an accident, and Belinda must keep the household from learning of the injury.",
+    "note": "",
+    "anchor": "Accustomed to study human nature, Dr. X---- had acquired peculiar"
+   },
+   {
+    "i": 4,
+    "label": "A Letter Misread",
+    "recap": "A letter from Belinda's aunt reaches Lady Delacour, and her jealousy and suspicion threaten the friendship between the two women.",
+    "note": "",
+    "anchor": "“Mrs. Stanhope seems to have written you a volume instead"
+   },
+   {
+    "i": 5,
+    "label": "Mrs. Freke Argues Back",
+    "recap": "At Oakly-park, Mrs. Freke quarrels with Mr. Percival over society and presses Belinda to rejoin her fashionable circle.",
+    "note": "",
+    "anchor": "Mrs. Freke beat the devil’s tattoo for some moments, and"
+   },
+   {
+    "i": 6,
+    "label": "A Summons from London",
+    "recap": "Interrupting a village wedding, Marriott brings word that Lady Delacour is gravely ill and wants Belinda to come back at once.",
+    "note": "",
+    "anchor": "They looked out of the window, and they saw a"
+   },
+   {
+    "i": 7,
+    "label": "The Anonymous Letter",
+    "recap": "Belinda's suitor Mr. Vincent receives a damaging anonymous letter, and a stray scrap of paper hints at who wrote it.",
+    "note": "",
+    "anchor": "The only interest that honest people can take in the"
+   },
+   {
+    "i": 8,
+    "label": "Clarence's Packet",
+    "recap": "Lady Delacour reads Clarence Hervey's packet, in which he explains how he once undertook to educate a girl raised in seclusion.",
+    "note": "",
+    "anchor": "Clarence Hervey’s packet contained a history of his connexion with"
+   },
+   {
+    "i": 9,
+    "label": "A Father Found",
+    "recap": "Mr. Hartley appears and Clarence learns his connection to Virginia, a discovery that bears on everyone's hopes.",
+    "note": "",
+    "anchor": "For some time Mr. Hartley’s mind was so intent that"
+   },
+   {
+    "i": 10,
+    "label": "The Gaming Table",
+    "recap": "Clarence goes to Mrs. Luttridge's E O table to reach Mr. Vincent, whose fortune and peace of mind are at stake.",
+    "note": "",
+    "anchor": "Lord Delacour informed Mr. Hervey, “that he had been lately"
+   },
+   {
+    "i": 11,
+    "label": "A Hidden Portrait",
+    "recap": "Lady Delacour reveals a concealed portrait, and the reactions it prompts will decide whether the lovers can find happiness.",
+    "note": "",
+    "anchor": "“Very well--go on. Belinda, my dear, I hope that I"
+   }
+  ]
+ }
+}

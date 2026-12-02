@@ -1,0 +1,168 @@
+{
+ "id": "3160",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook named the translator. The pacing line and two recaps gave away outcomes, and one recap misdescribed its scene.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "names the translator, which is about the edition",
+   "old": "Pope's soaring verse carries Ulysses through gods, monsters, and the long road home.",
+   "new": "Ulysses battles gods, monsters, and the sea on his long road home from Troy, told in soaring rhymed verse."
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "gives away the violent climax in the hall",
+   "old": "Councils, voyages and feasts roll along in ornate couplets, with Ulysses' own tales racing through marvels, then tension gathering toward fast, violent action in the hall.",
+   "new": "Councils, voyages and feasts roll along in ornate couplets, with Ulysses' own tales racing through marvels, then tension gathering toward a fast, fierce finish."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "he fears he was betrayed, not mourning his men",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Ulysses wakes on his own island but cannot recognize it, since Athena has wrapped it in mist, and he grieves for his lost men.",
+   "new": "Ulysses wakes on his own island but cannot recognize it, since Athena has wrapped it in mist, and fears he has been abandoned.",
+   "anchor": "Meanwhile Ulysses in his country lay, Released from sleep, and"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the transformation, and Telemachus, not his father, gives the account",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Telemachus hears his father's bitter account of his losses and sees Athena transform the disguised king.",
+   "new": "Telemachus tells the disguised stranger how the suitors overrun his house and how alone he stands, not knowing who listens.",
+   "anchor": "Thus he, with anger flashing from his eye; Sincere the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the foot-washing scene comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Eurycleia, washing the stranger's feet, notices an old scar on his leg, and he swears her to silence about his identity.",
+   "new": "Eurycleia washes the stranger's feet while he tries to keep an old scar on his knee hidden from the firelight.",
+   "anchor": "He said: replenish’d from the purest springs, The laver straight"
+  }
+ ],
+ "page": {
+  "hook": "Pope's soaring verse carries Ulysses through gods, monsters, and the long road home.",
+  "era": "ancient Greek myth",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "Councils, voyages and feasts roll along in ornate couplets, with Ulysses' own tales racing through marvels, then tension gathering toward fast, violent action in the hall.",
+  "pace": 3,
+  "cast": [
+   "Ulysses, the wandering king of Ithaca, long absent from home and held on Calypso's island",
+   "Telemachus, Ulysses' young son, troubled by the suitors wasting his household",
+   "Penelope, Ulysses' queen, pressed by the suitors to remarry",
+   "Pallas Athena, the goddess who guides Telemachus and Ulysses",
+   "Antinous, the boldest and most insolent of the suitors in Ulysses' hall",
+   "Eumaeus, the faithful swineherd who welcomes the disguised Ulysses"
+  ],
+  "themes": [
+   "homecoming",
+   "loyalty",
+   "cunning",
+   "hospitality",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Goddess Comes to Ithaca",
+    "recap": "Athena, disguised as a visitor, finds the suitors feasting in Ulysses' hall, and the grieving Telemachus welcomes her.",
+    "note": "",
+    "anchor": "She said: the sandals of celestial mould, Fledged with ambrosial"
+   },
+   {
+    "i": 1,
+    "label": "Telemachus Reaches Pylos",
+    "recap": "Telemachus arrives at Pylos and finds Nestor sacrificing to Neptune on the shore, hoping to learn of his missing father.",
+    "note": "",
+    "anchor": "The sacred sun, above the waters raised, Through heaven’s eternal"
+   },
+   {
+    "i": 2,
+    "label": "Dream Summons Nausicaa",
+    "recap": "Athena appears to Nausicaa in a dream, urging her to wash the royal robes at the river.",
+    "note": "",
+    "anchor": "While thus the weary wanderer sunk to rest, And peaceful"
+   },
+   {
+    "i": 3,
+    "label": "Council at Dawn",
+    "recap": "At dawn the Phaeacian elders gather to decide how to send the shipwrecked stranger home, and the people assemble.",
+    "note": "",
+    "anchor": "Now fair Aurora lifts her golden ray, And all the"
+   },
+   {
+    "i": 4,
+    "label": "The Stranger Speaks",
+    "recap": "Ulysses opens his own account of the years since Troy, beginning with the Cicones and their hostile shore.",
+    "note": "",
+    "anchor": "Then thus Ulysses: “Thou whom first in sway, As first"
+   },
+   {
+    "i": 5,
+    "label": "A Hall of Welcome",
+    "recap": "Ulysses' men enter a fair house on a strange island, where a welcoming feast hides a danger that Eurylochus alone suspects.",
+    "note": "",
+    "anchor": "“The goddess, rising, asks her guests to stay, Who blindly"
+   },
+   {
+    "i": 6,
+    "label": "Waking on Strange Shore",
+    "recap": "Ulysses wakes on his own island but cannot recognize it, since Athena has wrapped it in mist, and he grieves for his lost men.",
+    "note": "",
+    "anchor": "Meanwhile Ulysses in his country lay, Released from sleep, and"
+   },
+   {
+    "i": 7,
+    "label": "Father and Son",
+    "recap": "Telemachus hears his father's bitter account of his losses and sees Athena transform the disguised king.",
+    "note": "",
+    "anchor": "Thus he, with anger flashing from his eye; Sincere the"
+   },
+   {
+    "i": 8,
+    "label": "Beggar at the Gate",
+    "recap": "A surly beggar named Irus challenges the disguised king at the gate while the suitors urge the quarrel on for amusement.",
+    "note": "",
+    "anchor": "While fix’d in thought the pensive hero sate, A mendicant"
+   },
+   {
+    "i": 9,
+    "label": "A Familiar Mark",
+    "recap": "Eurycleia, washing the stranger's feet, notices an old scar on his leg, and he swears her to silence about his identity.",
+    "note": "",
+    "anchor": "He said: replenish’d from the purest springs, The laver straight"
+   },
+   {
+    "i": 10,
+    "label": "The Feasting Hall",
+    "recap": "Odysseus casts off his rags and turns his bow on the feasting suitors, with Telemachus at his side.",
+    "note": "",
+    "anchor": "Then fierce the hero o’er the threshold strode; Stripp’d of"
+   },
+   {
+    "i": 11,
+    "label": "The Orchard",
+    "recap": "Odysseus goes to his aged father Laertes in the orchard, while the families of the slain suitors gather against him.",
+    "note": "",
+    "anchor": "Quick through the father’s heart these accents ran; Grief seized"
+   }
+  ]
+ }
+}

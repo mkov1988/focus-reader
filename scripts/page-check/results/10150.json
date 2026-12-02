@@ -1,0 +1,151 @@
+{
+ "id": "10150",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era wrongly placed the whole collection in Germany, one recap suggested the narrator was the one hurt, and one recap gave away the later quicksand.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most tales are set in England, Cornwall and Scotland, not Germany",
+   "old": "19th-century Germany",
+   "new": "Late 19th century"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the narrator goes along with the doctor and is not the one hurt",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Visiting a friend in Glasgow, the narrator is taken to a hospital after an accident at a gasworks.",
+   "new": "Visiting his friend Dr. Munro in Glasgow, the narrator goes with him to a hospital after an accident at a gasworks.",
+   "anchor": "Two years afterwards, I was staying for a few days"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the quicksand comes later, at the story's climax",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Walking the shore alone at night, Markam sees a figure that looks like himself and finds the sand unsafe beneath him.",
+   "new": "Walking the shore alone at night, Markam is startled to glimpse a figure on the rocks that looks exactly like himself.",
+   "anchor": "“The fishermen calling to each other,” he said to himself"
+  }
+ ],
+ "page": {
+  "hook": "A traveler ignores every warning and drives out alone on Walpurgis Night toward something waiting in the snow.",
+  "era": "19th-century Germany",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "A collection of short tales that move briskly through eerie atmosphere and rising menace, with some descriptive or talky stretches before each turns suddenly tense.",
+  "pace": 3,
+  "cast": [
+   "Johann, a Munich coachman uneasy about driving the valley road",
+   "Malcolmson, a Cambridge student who rents a remote old house to study",
+   "Elias P. Hutcheson, a boisterous American traveller met on a honeymoon tour",
+   "Geoffrey Brent, the dissolute owner of Brent's Rock",
+   "Jacob Settle, a solitary worker troubled by recurring dreams",
+   "Arthur Fernlee Markam, a London merchant in a homemade Highland costume"
+  ],
+  "themes": [
+   "dread",
+   "guilt",
+   "revenge",
+   "superstition",
+   "fate"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Drive Out of Munich",
+    "recap": "An Englishman sets out from Munich by carriage against his coachman's uneasy warnings about the road and the date.",
+    "note": "",
+    "anchor": "When we started for our drive the sun was shining"
+   },
+   {
+    "i": 1,
+    "label": "A Quiet Place to Study",
+    "recap": "A student seeking peace to work rents a remote, unlovely old house, and his landlady warns him against staying there.",
+    "note": "",
+    "anchor": "When the time for his examination drew near Malcolm Malcolmson"
+   },
+   {
+    "i": 2,
+    "label": "Honeymoon in Nurnberg",
+    "recap": "A newly married couple and a talkative American tour the old city, where a careless act with a stone stirs a cat's fury.",
+    "note": "",
+    "anchor": "Nurnberg at the time was not so much exploited as"
+   },
+   {
+    "i": 3,
+    "label": "The Neighbouring Estate",
+    "recap": "Margaret Delandre moves into a neighbouring estate, stirring scandal and a bitter feud between her brother and her protector.",
+    "note": "",
+    "anchor": "When Margaret Delandre went to live at Brent’s Rock the"
+   },
+   {
+    "i": 4,
+    "label": "Rivals at Pencastle",
+    "recap": "Two close friends in a Cornish fishing port both court the same girl, who sets them a wager over her hand.",
+    "note": "",
+    "anchor": "The little Cornish port of Pencastle was bright in the"
+   },
+   {
+    "i": 5,
+    "label": "A Troubled Neighbour",
+    "recap": "A man who lends books to a solitary worker on the moor learns of the dreams that torment him each night.",
+    "note": "",
+    "anchor": "The first opinion given to me regarding Jacob Settle was"
+   },
+   {
+    "i": 6,
+    "label": "A Dream Explained",
+    "recap": "The troubled man describes his recurring dream, and the narrator presses him to speak of what lies behind it.",
+    "note": "",
+    "anchor": "“If this be dreaming,” said I to myself, “then it"
+   },
+   {
+    "i": 7,
+    "label": "A Visit to Glasgow",
+    "recap": "Visiting a friend in Glasgow, the narrator is taken to a hospital after an accident at a gasworks.",
+    "note": "",
+    "anchor": "Two years afterwards, I was staying for a few days"
+   },
+   {
+    "i": 8,
+    "label": "Crooken Sands",
+    "recap": "A London merchant arrives at a Scottish bay in a self-made Highland costume, expecting admiration from the other guests.",
+    "note": "",
+    "anchor": "Mr Arthur Fernlee Markam, who took what was known as"
+   },
+   {
+    "i": 9,
+    "label": "Alone on the Shore",
+    "recap": "Walking the shore alone at night, Markam sees a figure that looks like himself and finds the sand unsafe beneath him.",
+    "note": "",
+    "anchor": "“The fishermen calling to each other,” he said to himself"
+   },
+   {
+    "i": 10,
+    "label": "Testing a Theory",
+    "recap": "Markam reads about doubles and sets out to test his fears, marking his shoes and watching his footprints on the sands.",
+    "note": "",
+    "anchor": "This did not in any way tend to lessen Mr."
+   },
+   {
+    "i": 11,
+    "label": "A Letter from Town",
+    "recap": "Back in London, Markam receives a letter from a business acquaintance with a strange question about a man in similar dress.",
+    "note": "",
+    "anchor": "The remainder of the summer was passed at Crooken with"
+   }
+  ]
+ }
+}

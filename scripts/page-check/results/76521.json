@@ -1,0 +1,132 @@
+{
+ "id": "76521",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles and one recap gave away outcomes, and the era left out the Hawaiian setting.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title tells how the part comes out",
+   "index": 3,
+   "part_field": "label",
+   "old": "The Cells Recovered",
+   "new": "A Stranger in the Hills",
+   "anchor": "When the Japanese, for that was the nationality of the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap reveals the stranger has the cells",
+   "index": 3,
+   "part_field": "recap",
+   "old": "With their hidden battery cells missing, the group catches a stranger with them and begins to suspect they are being watched.",
+   "new": "With their hidden battery cells missing, the group spots a stranger on the island and begins to suspect they are being watched.",
+   "anchor": "When the Japanese, for that was the nationality of the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that the rescue succeeds",
+   "index": 6,
+   "part_field": "label",
+   "old": "Rescue at Sea",
+   "new": "Out Over the Ocean",
+   "anchor": "Three o’clock came at last although Gordon had declared a"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most of the story takes place in Hawaii",
+   "old": "1920s Maine",
+   "new": "1920s Maine and Hawaii"
+  }
+ ],
+ "page": {
+  "hook": "Two brothers with a remarkable electric airplane trade a fishing trip for a secret-service summons and a platinum mystery.",
+  "era": "1920s Maine",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk and eventful, with lively banter and quick action scenes, though long stretches of chatter occasionally slow the middle of the book.",
+  "pace": 4,
+  "cast": [
+   "Bill Hunniwell, the elder brother and skilled pilot of the electric plane Albatross",
+   "Gordon Hunniwell, the younger brother, impulsive and quick with his fists",
+   "Steve Rogers, a Secret Service agent and older friend who proposes the search",
+   "Ito Yoshihito, a Japanese man sent to the leper colony on Molokai",
+   "Doctor Horn, a Honolulu physician with a doubtful reputation",
+   "Laura Mann, a young aviatrix and daughter of a wealthy Honolulu merchant"
+  ],
+  "themes": [
+   "adventure",
+   "friendship",
+   "treasure",
+   "justice",
+   "flight"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Strange Proposal",
+    "recap": "Steve Rogers, a Secret Service man, visits the brothers' Maine camp with an old letter and an unusual request for their help.",
+    "note": "",
+    "anchor": "“Horned toads and little fishes, but will you look at"
+   },
+   {
+    "i": 1,
+    "label": "Setting Out West",
+    "recap": "With their parents' consent, Bill and Gordon fly their electric airplane across the country, meeting rough weather along the way.",
+    "note": "",
+    "anchor": "As they had expected it did not take very much"
+   },
+   {
+    "i": 2,
+    "label": "Arriving at Molokai",
+    "recap": "The travelers land in fog on an unfamiliar island, where they hear a strange, eerie wail in the night.",
+    "note": "",
+    "anchor": "They found that they had landed about fifty feet from"
+   },
+   {
+    "i": 3,
+    "label": "The Cells Recovered",
+    "recap": "With their hidden battery cells missing, the group catches a stranger with them and begins to suspect they are being watched.",
+    "note": "",
+    "anchor": "When the Japanese, for that was the nationality of the"
+   },
+   {
+    "i": 4,
+    "label": "Trouble in the Thicket",
+    "recap": "While Rogers and Bill are out searching, Gordon is taken from camp and held in a hut hidden deep in the bushes.",
+    "note": "",
+    "anchor": "Gordon was a great reader and usually had two or"
+   },
+   {
+    "i": 5,
+    "label": "Desperate Takeoff",
+    "recap": "The plane is stuck in a hole as the tide rises, and a shifting wind threatens to carry it out to sea.",
+    "note": "",
+    "anchor": "It was just after nine o’clock the following morning when"
+   },
+   {
+    "i": 6,
+    "label": "Rescue at Sea",
+    "recap": "Out over the ocean, another plane goes into a spin, and the brothers race to reach its pilot in the water.",
+    "note": "",
+    "anchor": "Three o’clock came at last although Gordon had declared a"
+   },
+   {
+    "i": 7,
+    "label": "Second Look at the Hole",
+    "recap": "Gordon wonders whether the sand under the rock hides what they came for, and the group returns to dig again.",
+    "note": "",
+    "anchor": "“You mean you think there’s a chance that we overlooked"
+   }
+  ]
+ }
+}

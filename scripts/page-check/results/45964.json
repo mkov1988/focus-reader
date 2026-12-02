@@ -1,0 +1,161 @@
+{
+ "id": "45964",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook, era and moods described only the first story rather than the collection; last recap misstated the street accident.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first story, not the collection",
+   "old": "A man steps from a train and feels a fifteen-year-old love flame back to life, though his ideals have worn thin.",
+   "new": "Short tales of love, longing and the uncanny, set in English homes, Alpine inns and Egyptian deserts, where ordinary people brush against unseen worlds."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "fits only the first story's setting",
+   "old": "Early twentieth-century wayside station",
+   "new": "Early twentieth century"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "the collection is mainly eerie supernatural tales",
+   "old": [
+    "romantic",
+    "contemplative"
+   ],
+   "new": [
+    "eerie",
+    "contemplative",
+    "romantic"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "he does not escape the accident; avoid both the falsehood and the twist",
+   "index": 11,
+   "part_field": "recap",
+   "old": "A bald office man hurrying home with presents on Christmas Eve narrowly avoids a street crash, then senses something odd about his own door.",
+   "new": "A bald office man hurrying home with presents on Christmas Eve is caught up in a street accident, then senses something odd about his own home.",
+   "anchor": "John Mudbury was on his way home from the shops,"
+  }
+ ],
+ "page": {
+  "hook": "A man steps from a train and feels a fifteen-year-old love flame back to life, though his ideals have worn thin.",
+  "era": "Early twentieth-century wayside station",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Ornate and dreamy, with long lush descriptions and interior reflection that build through slow dread into sudden supernatural moments, in short tales that each begin plainly.",
+  "pace": 3,
+  "cast": [
+   "Heber, a fashionable young man bored with his society set",
+   "Elspeth, an untidy, untutored heiress of a parvenu family",
+   "Binovitch, a bird-like, neurasthenic Russian patient at a hotel",
+   "Minturn, a schoolmaster travelling in the Alps",
+   "Paul Rivers, a painter with a fatal illness",
+   "Dr. John Silence, a psychic doctor who receives strange patients"
+  ],
+  "themes": [
+   "nature",
+   "death",
+   "dreams",
+   "fear",
+   "longing"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Long-Promised Return",
+    "recap": "After fifteen years away, a man comes back to claim the girl who promised to wait, though his own heart has changed more than he admits.",
+    "note": "",
+    "anchor": "As he got out of the train at the little"
+   },
+   {
+    "i": 1,
+    "label": "A Girl Outside Reason",
+    "recap": "Heber, a bored young man at a house party, is drawn to an untutored heiress who stirs a longing for something natural and wild.",
+    "note": "",
+    "anchor": "An idiot, Heber understood, was a person in whom intelligence"
+   },
+   {
+    "i": 2,
+    "label": "A Bird-Minded Patient",
+    "recap": "At a hotel, a nervous Russian patient boasts that he can fly, and his strange fits alarm the other guests.",
+    "note": "",
+    "anchor": "Binovitch had the bird in him somewhere: in his features,"
+   },
+   {
+    "i": 3,
+    "label": "A Nephew's Mountain Tale",
+    "recap": "An American broker recalls how his nephew, who dreams of Beauty and old Pagan things, leads him toward an Alpine pine wood.",
+    "note": "",
+    "anchor": "A few years ago, on a Black Sea steamer heading"
+   },
+   {
+    "i": 4,
+    "label": "Desert Sunset Talk",
+    "recap": "On a desert picnic by the Pyramids, a painter and a young woman, each hiding a private fear, talk about time and vastness.",
+    "note": "",
+    "anchor": "\"Better put wraps on now. The sun's getting low,\" a"
+   },
+   {
+    "i": 5,
+    "label": "The Night Visitor's Wing",
+    "recap": "A small boy guesses that his nighttime visitor lives in a shuttered wing of the old house and resolves to look for her.",
+    "note": "",
+    "anchor": "It used to puzzle him that, after dark, some one"
+   },
+   {
+    "i": 6,
+    "label": "A Room Already Taken",
+    "recap": "A schoolmaster takes a room in a crowded mountain inn that belonged to a missing climber, and the anxious porter hints at trouble.",
+    "note": "",
+    "anchor": "They talked endlessly, this gold-braided porter and the hard-faced old"
+   },
+   {
+    "i": 7,
+    "label": "Two Cousins, One Debt",
+    "recap": "Smith keeps meeting his cousin Jones as a rival, and keeps losing, in contest after contest across the years.",
+    "note": "",
+    "anchor": "So many thousands to-day have deliberately put Self aside, and"
+   },
+   {
+    "i": 8,
+    "label": "A Morning in Egypt",
+    "recap": "A vain, pompous clergyman on holiday in Egypt finds something blocking his way to his morning bath.",
+    "note": "",
+    "anchor": "One morning in April, when the heat began to bring"
+   },
+   {
+    "i": 9,
+    "label": "Storm at the Hut",
+    "recap": "A young Englishman alone in a storm-bound mountain hut hears a knock at the door from a visitor he half expected.",
+    "note": "",
+    "anchor": "In the mountain Club Hut, to which he had escaped"
+   },
+   {
+    "i": 10,
+    "label": "A Strange Visitor",
+    "recap": "A doctor's servant reports that an unsettling caller has arrived without an introduction and insists on seeing his master.",
+    "note": "",
+    "anchor": "\"There's a hextraordinary gentleman to see you, sir,\" said the"
+   },
+   {
+    "i": 11,
+    "label": "Christmas Eve Homeward",
+    "recap": "A bald office man hurrying home with presents on Christmas Eve narrowly avoids a street crash, then senses something odd about his own door.",
+    "note": "",
+    "anchor": "John Mudbury was on his way home from the shops,"
+   }
+  ]
+ }
+}

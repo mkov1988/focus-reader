@@ -1,0 +1,103 @@
+{
+ "id": "23042",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era gave a setting instead of a time; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time period",
+   "old": "a remote enchanted island",
+   "new": "Renaissance, early 1600s"
+  }
+ ],
+ "page": {
+  "hook": "A sorcerer conjures a storm to strand his enemies on a magical island.",
+  "era": "a remote enchanted island",
+  "voice": "play",
+  "moods": [
+   "whimsical",
+   "romantic",
+   "philosophical"
+  ],
+  "pacing": "A brisk, eventful opening gives way to talky, ornate verse as Prospero explains his history and schemes form, with a steady, magical drift toward resolution.",
+  "pace": 3,
+  "cast": [
+   "Prospero, the rightful Duke of Milan, a magician exiled to an island",
+   "Miranda, his daughter, raised on the island since childhood",
+   "Ariel, an airy spirit serving Prospero",
+   "Ferdinand, son of the King of Naples",
+   "Alonso, King of Naples, traveling home by sea",
+   "Caliban, a deformed slave native to the island"
+  ],
+  "themes": [
+   "forgiveness",
+   "power",
+   "usurpation",
+   "magic",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Ship in the Storm",
+    "recap": "A ship's crew fights a violent storm while noble passengers crowd the deck and quarrel with the sailors.",
+    "note": "",
+    "anchor": "_Mast._ Good, speak to the mariners: fall to’t, yarely, or"
+   },
+   {
+    "i": 1,
+    "label": "Prospero's Long Tale",
+    "recap": "Miranda grieves for the wrecked ship, and her father Prospero begins to explain how they came to live on this island.",
+    "note": "",
+    "anchor": "_Mir._ If by your art, my dearest father, you have"
+   },
+   {
+    "i": 2,
+    "label": "Music on the Shore",
+    "recap": "Drawn by strange music, a young man first sees Miranda, while Prospero watches closely and plans a test.",
+    "note": "",
+    "anchor": "_Fer._ Most sure, the goddess On whom these airs attend!"
+   },
+   {
+    "i": 3,
+    "label": "Whispers While Others Sleep",
+    "recap": "While their companions sleep, Antonio presses Sebastian to take a bold and dangerous step toward the crown of Naples.",
+    "note": "",
+    "anchor": "_Ant._ Thus, sir: Although this lord of weak remembrance, this,"
+   },
+   {
+    "i": 4,
+    "label": "Wood and Wine",
+    "recap": "Caliban, forced to gather wood, complains of his lot, and two drunken Neapolitans stumble upon him, frightened and bewildered.",
+    "note": "",
+    "anchor": "_Cal._ All the infections that the sun sucks up From"
+   },
+   {
+    "i": 5,
+    "label": "A Strange Banquet",
+    "recap": "A mysterious feast appears before three weary men, and a supernatural figure arrives to confront them with their past.",
+    "note": "",
+    "anchor": "_Ari._ You are three men of sin, whom Destiny,-- That"
+   },
+   {
+    "i": 6,
+    "label": "Schemes Among Drunkards",
+    "recap": "Caliban urges his new drunken masters to move against Prospero, while Trinculo is distracted by fine clothes.",
+    "note": "",
+    "anchor": "_Cal._ Prithee, my king, be quiet. See’st thou here, This"
+   },
+   {
+    "i": 7,
+    "label": "Prospero's Choice",
+    "recap": "Prospero, nearing the end of his magic, must decide how to treat the enemies who now stand at his mercy.",
+    "note": "",
+    "anchor": "A solemn air, and the best comforter To an unsettled"
+   }
+  ]
+ }
+}

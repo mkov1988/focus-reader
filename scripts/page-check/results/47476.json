@@ -1,0 +1,176 @@
+{
+ "id": "47476",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Several part recaps listed events from before the point where their part begins; rewrote them to start where each part does.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "King Philip's War and Deerfield come before Lovewell, where this part begins",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Ballads of King Philip's War and the French and Indian wars, from Deerfield and Lovewell's Fight to Louisburg, Braddock and Quebec.",
+   "new": "Ballads of the French and Indian wars, from Lovewell's Fight to Louisburg, Braddock and Quebec.",
+   "anchor": "Of worthy Captain Lovewell I purpose now to sing, How"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Boston Tea Party comes before this part, which starts in winter 1774-75",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Protest songs and ballads on the road to revolution, the Boston Tea Party, Lexington and Concord, and Bunker Hill.",
+   "new": "Ballads of Massachusetts defying General Gage, then Lexington and Concord and Bunker Hill.",
+   "anchor": "All through the winter of 1774-75, the people of Massachusetts"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Saratoga and Valley Forge come before Arnold's treason, where this part begins",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Revolutionary verse from Saratoga and Valley Forge through the André affair, the Southern campaigns, Yorktown, peace and the Constitution.",
+   "new": "Revolutionary verse from Arnold's treason and the André affair through the Southern campaigns, Yorktown, peace and the Constitution.",
+   "anchor": "The last stanza was singularly prophetic. The Americans relied for"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Barbary war comes before 1812, where this part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Verse on the Barbary war and the War of 1812, including the great naval victories and the attacks on Lake Champlain and Baltimore.",
+   "new": "Verse on the War of 1812, from the great naval victories to the attacks on Lake Champlain and Baltimore.",
+   "anchor": "I often have been told That the British seamen bold"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Old Ironsides and the Alamo come before San Jacinto, where this part begins",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Poems on Old Ironsides, Texas and the Alamo, the Mexican War, Kansas, secession, Fort Sumter and Bull Run.",
+   "new": "Poems on San Jacinto and Texas, the Mexican War, Kansas, secession, Fort Sumter and Bull Run.",
+   "anchor": "\"Now for a brisk and cheerful fight!\" Said Harman, big"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Centennial and Spanish-American War come before 1900, where this part begins",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Verse and prose on the Centennial, the Spanish-American War, then the twentieth century's opening, the Panama Canal and the First World War.",
+   "new": "Verse and prose on the twentieth century's opening, the Panama Canal and the First World War.",
+   "anchor": "No country in the world entered upon the twentieth century"
+  }
+ ],
+ "page": {
+  "hook": "America's whole story sung in verse, from Norse voyagers to the nation's great battles and heroes.",
+  "era": "American history",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Short ballads, odes and elegies linked by brisk prose headnotes carry the reader steadily through American history in date order, ending in plain reference indexes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "patriotism",
+   "war",
+   "history",
+   "liberty",
+   "sacrifice"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction on Poetry Classes",
+    "recap": "The editor explains how he sorted American history poems into those written at the time and those written long afterward, and what he left out.",
+    "note": "",
+    "anchor": "The poetry relating to American history falls naturally into two"
+   },
+   {
+    "i": 1,
+    "label": "The Discovery of America",
+    "recap": "Norse voyages to Vinland and Columbus's crossing, told in prose notes and verse on his doubts, his crew, and his landing.",
+    "note": "",
+    "anchor": "Bjarni, son of Herjulf, speeding westward from Iceland in 986,"
+   },
+   {
+    "i": 2,
+    "label": "Hudson's Search for the Strait",
+    "recap": "Colonial verse from Hudson's 1609 voyage through the Dutch, the Pilgrims, the Puritans, Quaker persecution and the witchcraft trials.",
+    "note": "",
+    "anchor": "Out from the harbor of Amsterdam The Half Moon turned"
+   },
+   {
+    "i": 3,
+    "label": "Lovewell Leads Fifty Men",
+    "recap": "Ballads of King Philip's War and the French and Indian wars, from Deerfield and Lovewell's Fight to Louisburg, Braddock and Quebec.",
+    "note": "",
+    "anchor": "Of worthy Captain Lovewell I purpose now to sing, How"
+   },
+   {
+    "i": 4,
+    "label": "Massachusetts Resists Gage",
+    "recap": "Protest songs and ballads on the road to revolution, the Boston Tea Party, Lexington and Concord, and Bunker Hill.",
+    "note": "",
+    "anchor": "All through the winter of 1774-75, the people of Massachusetts"
+   },
+   {
+    "i": 5,
+    "label": "Independence Takes Shape",
+    "recap": "Poems on the Declaration of Independence, Sullivan's Island, Nathan Hale, Trenton, the flag, Bennington and Oriskany.",
+    "note": "",
+    "anchor": "At the outbreak of the Revolution very few, even of"
+   },
+   {
+    "i": 6,
+    "label": "Arnold's Treason Exposed",
+    "recap": "Revolutionary verse from Saratoga and Valley Forge through the André affair, the Southern campaigns, Yorktown, peace and the Constitution.",
+    "note": "",
+    "anchor": "The last stanza was singularly prophetic. The Americans relied for"
+   },
+   {
+    "i": 7,
+    "label": "Constitution Against Guerrière",
+    "recap": "Verse on the Barbary war and the War of 1812, including the great naval victories and the attacks on Lake Champlain and Baltimore.",
+    "note": "",
+    "anchor": "I often have been told That the British seamen bold"
+   },
+   {
+    "i": 8,
+    "label": "Morning Before San Jacinto",
+    "recap": "Poems on Old Ironsides, Texas and the Alamo, the Mexican War, Kansas, secession, Fort Sumter and Bull Run.",
+    "note": "",
+    "anchor": "\"Now for a brisk and cheerful fight!\" Said Harman, big"
+   },
+   {
+    "i": 9,
+    "label": "WANTED--A MAN",
+    "recap": "Civil War poems from McClellan's slow campaign through Antietam, Fredericksburg, Gettysburg, the draft riots and Vicksburg.",
+    "note": "",
+    "anchor": "Back from the trebly crimsoned field Terrible words are thunder-tost;"
+   },
+   {
+    "i": 10,
+    "label": "Sherman's March to the Sea",
+    "recap": "Poems on the war's closing years, Lee's surrender, Lincoln's death, Reconstruction, the Klan and the great fires of Chicago and Boston.",
+    "note": "",
+    "anchor": "Sherman now prepared for a manoeuvre which was destined to"
+   },
+   {
+    "i": 11,
+    "label": "A Century of Promise",
+    "recap": "Verse and prose on the Centennial, the Spanish-American War, then the twentieth century's opening, the Panama Canal and the First World War.",
+    "note": "",
+    "anchor": "No country in the world entered upon the twentieth century"
+   }
+  ]
+ }
+}

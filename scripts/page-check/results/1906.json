@@ -1,0 +1,143 @@
+{
+ "id": "1906",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing line gave away the escape, the part 9 recap told how the plan turns out, and the part 10 recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals that the narrator escapes at the end",
+   "old": "The opening adventures move briskly with real danger, the long middle turns talky and satirical, and the escape at the end becomes tense and eventful.",
+   "new": "The opening adventures move briskly with real danger, the long middle turns talky and satirical, and the closing chapters become tense and eventful again."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part's plans turn out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Facing prosecution, the narrator wins the Queen's help to build a balloon so he can flee with Arowhena.",
+   "new": "Facing prosecution for owning a watch, the narrator must find a way out of Erewhon and somehow take Arowhena with him.",
+   "anchor": "Though busily engaged in translating the extracts given in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with them already in the water at night",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The narrator and Arowhena are aloft in the balloon, which begins to sink over open sea.",
+   "new": "The balloon has come down at sea, and the narrator and Arowhena cling on through the night, close to giving up hope.",
+   "anchor": "So fared it now with ourselves. We had been in"
+  }
+ ],
+ "page": {
+  "hook": "A young Englishman crosses a mountain range into a hidden land where customs run upside down and ideas are turned on their head.",
+  "era": "Imagined mountain country, Victorian satire",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "The opening adventures move briskly with real danger, the long middle turns talky and satirical, and the escape at the end becomes tense and eventful.",
+  "pace": 3,
+  "cast": [
+   "The narrator, an unnamed young English colonist who sets out to find sheep country",
+   "Chowbok, a native guide who accompanies the narrator into the mountains",
+   "Arowhena, the gentle younger daughter of the Nosnibor household",
+   "Senoj Nosnibor, a wealthy Erewhonian financier in whose house the narrator lodges",
+   "Zulora, Arowhena's handsome, assertive elder sister",
+   "Yram, the jailor's daughter who befriends the narrator in prison"
+  ],
+  "themes": [
+   "satire",
+   "custom",
+   "illness",
+   "belief",
+   "machines"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Setting Out",
+    "recap": "A young Englishman leaves home for a colony, hoping to find unclaimed sheep country and make his fortune, and keeps his true destination to himself.",
+    "note": "",
+    "anchor": "If the reader will excuse me, I will say nothing"
+   },
+   {
+    "i": 1,
+    "label": "The Wool-Shed Bargain",
+    "recap": "The narrator plies his native guide Chowbok with grog to learn what lies in the mountains, and a strange, unsettling performance follows.",
+    "note": "",
+    "anchor": "At last shearing came; and with the shearers there was"
+   },
+   {
+    "i": 2,
+    "label": "The Sunlit Valley",
+    "recap": "Alone beyond the pass, the narrator descends into a new country and is met by two girls and a party of armed men.",
+    "note": "",
+    "anchor": "I hurried onward—down, down, down. More streams came in; then"
+   },
+   {
+    "i": 3,
+    "label": "A Suspicious Stranger",
+    "recap": "Held as a foreigner, the narrator is jailed, puzzled by the broken machinery he has seen, and comforted by the jailor's daughter.",
+    "note": "",
+    "anchor": "And now for the first time my courage completely failed"
+   },
+   {
+    "i": 4,
+    "label": "A Round of Condolence",
+    "recap": "Living with the Nosnibor family, the narrator watches visitors discuss a woman's supposed drinking problem as a matter of health and shame.",
+    "note": "",
+    "anchor": "I continued my sojourn with the Nosnibors. In a few"
+   },
+   {
+    "i": 5,
+    "label": "Family Expectations",
+    "recap": "The narrator is drawn to the younger daughter Arowhena, but the family expects him to marry her elder sister, and he is pulled into court life.",
+    "note": "",
+    "anchor": "The reader will perhaps have learned by this time a"
+   },
+   {
+    "i": 6,
+    "label": "Gods and Virtues",
+    "recap": "The narrator argues with Arowhena over whether virtues like justice are living beings, and she resists his view.",
+    "note": "",
+    "anchor": "This with regard to the deities who manage physical affairs."
+   },
+   {
+    "i": 7,
+    "label": "Before Birth",
+    "recap": "Erewhonians believe the unborn pester couples into conceiving them, and newborns are made to sign formal apologies for being born.",
+    "note": "",
+    "anchor": "I heard what follows not from Arowhena, but from Mr."
+   },
+   {
+    "i": 8,
+    "label": "The Lovers' Dilemma",
+    "recap": "The narrator and Arowhena admit their love can never be lawful in Erewhon, so he weighs a desperate escape.",
+    "note": "",
+    "anchor": "During all this time both Arowhena and myself had been"
+   },
+   {
+    "i": 9,
+    "label": "Making Preparations",
+    "recap": "Facing prosecution, the narrator wins the Queen's help to build a balloon so he can flee with Arowhena.",
+    "note": "",
+    "anchor": "Though busily engaged in translating the extracts given in the"
+   },
+   {
+    "i": 10,
+    "label": "Drifting Onward",
+    "recap": "The narrator and Arowhena are aloft in the balloon, which begins to sink over open sea.",
+    "note": "",
+    "anchor": "So fared it now with ourselves. We had been in"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "151",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a place, not a time, and part 4's title and recap described the scene before it.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a setting, not a time period",
+   "old": "at sea",
+   "new": "Late 1700s, archaic ballad style"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the water-snakes come before this part; it opens with sleep and rain",
+   "index": 4,
+   "part_field": "label",
+   "old": "Among the Water-Snakes",
+   "new": "Sleep and Rain",
+   "anchor": "The self same moment I could pray; And from my"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the earlier water-snake scene, not this part",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Alone on the still sea, the Mariner watches the creatures in the water and feels something shift within him.",
+   "new": "Able to pray at last, the Mariner sleeps and wakes to rain, as strange powers begin to stir the silent ship.",
+   "anchor": "The self same moment I could pray; And from my"
+  }
+ ],
+ "page": {
+  "hook": "A haunted sailor halts a wedding guest to confess the curse that followed one fateful shot.",
+  "era": "at sea",
+  "voice": "verse",
+  "moods": [
+   "eerie",
+   "grim"
+  ],
+  "pacing": "Short, ballad-like stanzas with eerie repetition carry the tale at a steady pace, mixing a spellbound frame story with vivid supernatural imagery.",
+  "pace": 3,
+  "cast": [
+   "The Ancient Mariner, an old sailor with a glittering eye who compels a stranger to hear his tale",
+   "The Wedding-Guest, a man on his way to a wedding feast who is held in place by the Mariner",
+   "The Albatross, a large seabird that appears out of the fog among the ice",
+   "Death, a skeletal figure aboard a ghostly ship who gambles with dice",
+   "Life-in-Death, a pale, red-lipped woman who shares the dice game aboard the ghostly ship",
+   "The Hermit, a holy man who lives in the wood near the shore"
+  ],
+  "themes": [
+   "guilt",
+   "penance",
+   "nature",
+   "redemption",
+   "storytelling"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Stranger Halts a Guest",
+    "recap": "An old sailor with a fierce, glittering eye stops a man on his way to a wedding feast and insists on telling his story.",
+    "note": "",
+    "anchor": "It is an ancient Mariner, And he stoppeth one of"
+   },
+   {
+    "i": 1,
+    "label": "Sailing Out of Harbour",
+    "recap": "The ship leaves home in good cheer, then a storm drives it south into a land of mist, snow and towering ice.",
+    "note": "",
+    "anchor": "The ship was cheered, the harbour cleared, Merrily did we"
+   },
+   {
+    "i": 2,
+    "label": "The Becalmed Ship",
+    "recap": "The crew turns on the Mariner over what he has done, and the wind dies, leaving the ship stuck on a burning, waterless sea.",
+    "note": "",
+    "anchor": "And I had done an hellish thing, And it would"
+   },
+   {
+    "i": 3,
+    "label": "The Phantom Ship",
+    "recap": "A strange vessel draws near, carrying two eerie figures who cast dice for the fates of the Mariner and his shipmates.",
+    "note": "",
+    "anchor": "Her lips were red, her looks were free, Her locks"
+   },
+   {
+    "i": 4,
+    "label": "Among the Water-Snakes",
+    "recap": "Alone on the still sea, the Mariner watches the creatures in the water and feels something shift within him.",
+    "note": "",
+    "anchor": "The self same moment I could pray; And from my"
+   },
+   {
+    "i": 5,
+    "label": "Under the Moon",
+    "recap": "Moonlight shines on a familiar coast as the ship glides toward the home harbour, with strange lights and figures all about.",
+    "note": "",
+    "anchor": "Oh! dream of joy! is this indeed The light-house top"
+   },
+   {
+    "i": 6,
+    "label": "The Moral",
+    "recap": "The Mariner closes his tale with a lesson, and the Wedding-Guest must decide what to do with what he has heard.",
+    "note": "",
+    "anchor": "What loud uproar bursts from that door! The wedding-guests are"
+   }
+  ]
+ }
+}

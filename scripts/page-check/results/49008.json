@@ -1,0 +1,131 @@
+{
+ "id": "49008",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook mentioned the edition and only Hamlet; era fit only Hamlet. The rest is fine.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition and covers only Hamlet, but the volume also holds Lear and Othello",
+   "old": "A prince, a ghost, and a rotten crown: the great tragedy of Denmark in a scholarly edition.",
+   "new": "Three of Shakespeare's greatest tragedies together: a haunted Danish prince, an old king dividing Britain, and a Moorish general in Venice."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the volume also spans ancient Britain and Venice",
+   "old": "Medieval Denmark",
+   "new": "Denmark, ancient Britain, Renaissance Venice"
+  }
+ ],
+ "page": {
+  "hook": "A prince, a ghost, and a rotten crown: the great tragedy of Denmark in a scholarly edition.",
+  "era": "Medieval Denmark",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "eerie",
+   "thrilling"
+  ],
+  "pacing": "Three tragedies in one volume, each moving from slow, ornate, talky verse into violent, fast-building catastrophe, with Lear's storm and Othello's final acts the most gripping stretches.",
+  "pace": 4,
+  "cast": [
+   "Hamlet, prince of Denmark, mourning his dead father and troubled by his mother's quick remarriage",
+   "Claudius, king of Denmark and Hamlet's uncle, who has married the widowed queen",
+   "King Lear, the aged king of Britain, about to divide his kingdom among his daughters",
+   "Othello, the Moorish general serving Venice, newly and secretly married to Desdemona",
+   "Iago, Othello's ensign, a scheming officer who resents being passed over",
+   "Edmund, Gloucester's illegitimate son, ambitious and resentful of his brother Edgar"
+  ],
+  "themes": [
+   "revenge",
+   "madness",
+   "jealousy",
+   "betrayal",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cold Night Watch",
+    "recap": "At midnight on the Elsinore platform, a sentry relieves his companion, and the watchmen are uneasy about what the nights have brought.",
+    "note": "",
+    "anchor": "_Fran._ Nay, answer me: stand, and unfold yourself.[3] _Ber._ Long"
+   },
+   {
+    "i": 1,
+    "label": "Called Aside",
+    "recap": "A spirit draws Hamlet away from his companions to speak with him alone, while his hour is short and a demand hangs in the air.",
+    "note": "",
+    "anchor": "_Ghost._ My hour is almost come, When I to sulphurous"
+   },
+   {
+    "i": 2,
+    "label": "Advice to Actors",
+    "recap": "Hamlet instructs travelling players on how to act, preparing a performance he hopes will reveal the truth about the king.",
+    "note": "",
+    "anchor": "_Ham._ Speak the speech, I pray you, as I pronounced[1128]"
+   },
+   {
+    "i": 3,
+    "label": "The Queen's Closet",
+    "recap": "Hamlet confronts his mother over her hasty marriage while someone lurks unseen behind the tapestry, and tempers run dangerously high.",
+    "note": "",
+    "anchor": "_Queen._ Hamlet, thou hast thy father much offended. _Ham._ Mother,"
+   },
+   {
+    "i": 4,
+    "label": "Spades and Riddles",
+    "recap": "Two gravediggers argue over whether a dead woman deserves Christian burial as they work, and Hamlet and Horatio come upon them.",
+    "note": "",
+    "anchor": "_First Clo._ Is she to be buried in Christian burial"
+   },
+   {
+    "i": 5,
+    "label": "Love Put to Question",
+    "recap": "Old King Lear asks his daughters to declare their love before he divides his kingdom, and Cordelia's reticence threatens her portion.",
+    "note": "",
+    "anchor": "_Lear._ Meantime we shall express our darker purpose.[2443] Give me"
+   },
+   {
+    "i": 6,
+    "label": "Shut Out of Doors",
+    "recap": "Cornwall and Regan refuse Lear shelter, and he rushes out into the night as a storm breaks over the heath.",
+    "note": "",
+    "anchor": "_Reg._ This house is little: the old man and his"
+   },
+   {
+    "i": 7,
+    "label": "Alarm Beneath the Window",
+    "recap": "Roderigo and Iago plan to wake Brabantio with a false alarm in the night, because Othello has secretly married his daughter Desdemona.",
+    "note": "",
+    "anchor": "_Rod._ Tush, never tell me; I take it much unkindly[4878]"
+   },
+   {
+    "i": 8,
+    "label": "Waiting on the Shore",
+    "recap": "On the Cyprus coast, Montano and the gentlemen watch a violent storm, anxiously awaiting news of the Turkish fleet and Othello's ship.",
+    "note": "",
+    "anchor": "_Mon._ What from the cape can you discern at sea?"
+   },
+   {
+    "i": 9,
+    "label": "A Whispered Suggestion",
+    "recap": "Iago insinuates things about Cassio and Desdemona, and Othello, uneasy and eager for certainty, demands proof of what he suspects.",
+    "note": "",
+    "anchor": "_Iago._ Or to be naked with her friend in bed[6216][6217]"
+   },
+   {
+    "i": 10,
+    "label": "The Sleeping Chamber",
+    "recap": "Othello stands over the sleeping Desdemona, weighing what he believes he must do, and steels himself to act.",
+    "note": "",
+    "anchor": "SCENE II. _A bedchamber in the castle_: DESDEMONA _in bed"
+   }
+  ]
+ }
+}

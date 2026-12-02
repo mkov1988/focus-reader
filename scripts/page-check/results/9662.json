@@ -1,0 +1,269 @@
+{
+ "id": "9662",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, the notes for parts 5 to 12 were shifted and did not match their text, and the title of part 16 was a cut-off fragment.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Scottish Enlightenment, 1748"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Section V Part I offers custom as the solution; belief is Part II",
+   "index": 5,
+   "part_field": "note",
+   "old": "Explains belief as a more vivid, steady conception produced by association and custom.",
+   "new": "Proposes custom or habit, not reasoning, as the principle behind all inferences from experience.",
+   "anchor": "PART I. 20. All the objects of human reason or"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part explains belief, not necessary connexion",
+   "index": 6,
+   "part_field": "note",
+   "old": "Argues our idea of necessary connexion comes from felt custom after repeated conjunction, not observed power.",
+   "new": "Explains belief as a more vivid, steady conception produced by association and custom.",
+   "anchor": "PART II. 28. But we have not yet attained any"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this section is on probability, not liberty and necessity",
+   "index": 7,
+   "part_field": "note",
+   "old": "Argues the liberty-necessity dispute is mainly verbal, since both sides accept regular conjunction of motive and action.",
+   "new": "Explains probability of chances and of causes as the mind's weighting of more frequent outcomes.",
+   "anchor": "SECTION VI. OF PROBABILITY[9]. [9] Mr. Locke divides all arguments"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part begins the search for the idea of power",
+   "index": 8,
+   "part_field": "note",
+   "old": "Argues a rational view of necessity, not supernatural theory, supports morality and praise and blame.",
+   "new": "Seeks the origin of the idea of power or necessary connexion and finds it in no single observed instance.",
+   "anchor": "PART I. 20. All the objects of human reason or"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part concludes on necessary connexion, not animals",
+   "index": 9,
+   "part_field": "note",
+   "old": "Argues animals and humans alike infer from custom rather than from reasoning.",
+   "new": "Concludes the idea of necessary connexion arises from the mind's customary transition after repeated conjunction.",
+   "anchor": "PART II. 28. But we have not yet attained any"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens liberty and necessity, not miracles",
+   "index": 10,
+   "part_field": "note",
+   "old": "Sets out criteria for weighing testimony against a miracle, using probability and the regularity of experience.",
+   "new": "Argues the liberty-necessity dispute is mainly verbal, since both sides accept regular conjunction of motive and action.",
+   "anchor": "PART I. 20. All the objects of human reason or"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part defends necessity and liberty against charges of danger to morality",
+   "index": 11,
+   "part_field": "note",
+   "old": "Argues reports of miracles are weakened by human bias, love of wonder, and credulity.",
+   "new": "Argues necessity and liberty support morality, praise and blame, and weighs objections drawn from religion.",
+   "anchor": "PART II. 28. But we have not yet attained any"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this section is on the reason of animals, not miracles",
+   "index": 12,
+   "part_field": "note",
+   "old": "Begins the section on miracles, testing claims of prodigy against natural laws and testimony.",
+   "new": "Argues animals, like humans, infer from experience through custom rather than reasoning.",
+   "anchor": "SECTION IX. OF THE REASON OF ANIMALS. 82. All our"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from mid-section",
+   "index": 16,
+   "part_field": "label",
+   "old": "Conclusion — You Conclude, That Religious Doctrines And Reasonings _can_",
+   "new": "Section XI, continued",
+   "anchor": "conclusion. You conclude, that religious doctrines and reasonings _can_ have"
+  }
+ ],
+ "page": {
+  "hook": "David Hume's landmark inquiry into how far human reason can truly know anything, argued with grace and skeptical wit.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract and argumentative, it moves slowly through definitions and long chains of reasoning, relieved by vivid examples like billiard balls and a dialogue on Epicurus.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "knowledge",
+   "causation",
+   "scepticism",
+   "miracles",
+   "custom"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Section I",
+    "recap": "",
+    "note": "Contrasts easy, humane philosophy with abstruse, rigorous study and defends the value of careful analysis of the mind.",
+    "anchor": "SECTION I. OF THE DIFFERENT SPECIES OF PHILOSOPHY. 1. Moral"
+   },
+   {
+    "i": 1,
+    "label": "Section II",
+    "recap": "",
+    "note": "Defines impressions as lively perceptions and ideas as fainter copies, arguing every idea derives from an earlier impression.",
+    "anchor": "SECTION II. OF THE ORIGIN OF IDEAS. 11. Every one"
+   },
+   {
+    "i": 2,
+    "label": "Section III",
+    "recap": "",
+    "note": "Names resemblance, contiguity, and cause and effect as the three principles connecting ideas in thought.",
+    "anchor": "SECTION III. OF THE ASSOCIATION OF IDEAS. 18. It is"
+   },
+   {
+    "i": 3,
+    "label": "Part I",
+    "recap": "",
+    "note": "Argues all reasoning about matters of fact rests on cause and effect, known only through experience.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 4,
+    "label": "Part II",
+    "recap": "",
+    "note": "Argues belief in cause and effect rests on custom, not reason.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 5,
+    "label": "Part I",
+    "recap": "",
+    "note": "Explains belief as a more vivid, steady conception produced by association and custom.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 6,
+    "label": "Part II",
+    "recap": "",
+    "note": "Argues our idea of necessary connexion comes from felt custom after repeated conjunction, not observed power.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 7,
+    "label": "Section VI",
+    "recap": "",
+    "note": "Argues the liberty-necessity dispute is mainly verbal, since both sides accept regular conjunction of motive and action.",
+    "anchor": "SECTION VI. OF PROBABILITY[9]. [9] Mr. Locke divides all arguments"
+   },
+   {
+    "i": 8,
+    "label": "Part I",
+    "recap": "",
+    "note": "Argues a rational view of necessity, not supernatural theory, supports morality and praise and blame.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 9,
+    "label": "Part II",
+    "recap": "",
+    "note": "Argues animals and humans alike infer from custom rather than from reasoning.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 10,
+    "label": "Part I",
+    "recap": "",
+    "note": "Sets out criteria for weighing testimony against a miracle, using probability and the regularity of experience.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 11,
+    "label": "Part II",
+    "recap": "",
+    "note": "Argues reports of miracles are weakened by human bias, love of wonder, and credulity.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 12,
+    "label": "Section IX",
+    "recap": "",
+    "note": "Begins the section on miracles, testing claims of prodigy against natural laws and testimony.",
+    "anchor": "SECTION IX. OF THE REASON OF ANIMALS. 82. All our"
+   },
+   {
+    "i": 13,
+    "label": "Part I",
+    "recap": "",
+    "note": "Examines how testimony and experience bear on the credibility of extraordinary and miraculous reports.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 14,
+    "label": "Part II",
+    "recap": "",
+    "note": "Assesses famous attested miracles and their sources, concluding such claims rarely meet adequate evidence.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 15,
+    "label": "Section XI",
+    "recap": "",
+    "note": "Design arguments for God are limited to observed effects; a friend, voicing Epicurus, argues his doctrines threaten no public good.",
+    "anchor": "SECTION XI. OF A PARTICULAR PROVIDENCE AND OF A FUTURE"
+   },
+   {
+    "i": 16,
+    "label": "Conclusion — You Conclude, That Religious Doctrines And Reasonings _can_",
+    "recap": "",
+    "note": "The narrator replies that religious belief shapes conduct regardless of truth, and questions whether a singular cause can be inferred.",
+    "anchor": "conclusion. You conclude, that religious doctrines and reasonings _can_ have"
+   },
+   {
+    "i": 17,
+    "label": "Part I",
+    "recap": "",
+    "note": "Distinguishes kinds of scepticism and examines doubts about the senses and external objects.",
+    "anchor": "PART I. 20. All the objects of human reason or"
+   },
+   {
+    "i": 18,
+    "label": "Part II",
+    "recap": "",
+    "note": "Sceptical attacks on abstract reasoning, infinite divisibility, and moral and factual inference; action overcomes doubt.",
+    "anchor": "PART II. 28. But we have not yet attained any"
+   },
+   {
+    "i": 19,
+    "label": "Part III",
+    "recap": "",
+    "note": "Recommends mitigated scepticism as a corrective to dogmatism, limiting inquiry to quantity, number, and experience.",
+    "anchor": "PART III. 129. There is, indeed, a more _mitigated_ scepticism"
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "15076",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "First part was mislabeled as chapter IV and had no note, two titles were cut off, era was empty, and voice did not fit a treatise.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with the Introduction, not chapter IV",
+   "index": 0,
+   "part_field": "label",
+   "old": "IV. Methods Of Exercising Command--",
+   "new": "Introduction: The Theoretical Study of War",
+   "anchor": "IV. METHODS OF EXERCISING COMMAND-- 1. DEFENCE AGAINST INVASION 2."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Why theory helps, then the nature of war, limited and unlimited war, command of the sea, and how fleets are built and concentrated.",
+   "anchor": "IV. METHODS OF EXERCISING COMMAND-- 1. DEFENCE AGAINST INVASION 2."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 1,
+   "part_field": "label",
+   "old": "I. Inherent Differences In The",
+   "new": "I. Inherent Differences in the Conditions of War on Land and on Sea",
+   "anchor": "I. INHERENT DIFFERENCES IN THE CONDITIONS OF WAR ON LAND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 9,
+   "part_field": "label",
+   "old": "III. Attack, Defence, And Support Of",
+   "new": "III. Attack, Defence, and Support of Military Expeditions",
+   "anchor": "III. ATTACK, DEFENCE, AND SUPPORT OF MILITARY EXPEDITIONS The attack"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era empty",
+   "old": "",
+   "new": "Edwardian Britain, 1911"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an argued treatise, not a third-person narrative",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "Corbett builds a clear, enduring theory of naval war and command of the sea.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense, argumentative treatise that moves through long analytical stretches and historical examples at a measured, unhurried pace, with little to pull the reader along.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "strategy",
+   "command",
+   "sea",
+   "blockade",
+   "policy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "IV. Methods Of Exercising Command--",
+    "recap": "",
+    "note": "",
+    "anchor": "IV. METHODS OF EXERCISING COMMAND-- 1. DEFENCE AGAINST INVASION 2."
+   },
+   {
+    "i": 1,
+    "label": "I. Inherent Differences In The",
+    "recap": "",
+    "note": "Why naval war differs from land war in three basic principles, which makes simple land maxims unsafe at sea.",
+    "anchor": "I. INHERENT DIFFERENCES IN THE CONDITIONS OF WAR ON LAND"
+   },
+   {
+    "i": 2,
+    "label": "II. Typical Forms Of Naval Operations",
+    "recap": "",
+    "note": "Naval operations grouped as securing, disputing and exercising command, with the main methods of each.",
+    "anchor": "II. TYPICAL FORMS OF NAVAL OPERATIONS In the conduct of"
+   },
+   {
+    "i": 3,
+    "label": "I. On Obtaining A Decision",
+    "recap": "",
+    "note": "Securing command by battle, and a test of the maxim to seek out the enemy's fleet against history.",
+    "anchor": "I. ON OBTAINING A DECISION Whatever the nature of the"
+   },
+   {
+    "i": 4,
+    "label": "II. Blockade",
+    "recap": "",
+    "note": "Close and open blockade compared on economy, risk and strategic purpose, with historical cases.",
+    "anchor": "II. BLOCKADE Under the term blockade we include operations which"
+   },
+   {
+    "i": 5,
+    "label": "I. Defensive Fleet Operations--\"A Fleet In Being\"",
+    "recap": "",
+    "note": "How a weaker fleet can hold command in dispute, with Torrington's 1690 plan and Kempenfelt's views.",
+    "anchor": "I. DEFENSIVE FLEET OPERATIONS--\"A FLEET IN BEING\" In dealing with"
+   },
+   {
+    "i": 6,
+    "label": "II. Minor Counter-Attacks",
+    "recap": "",
+    "note": "Minor counter-attacks, centred on the torpedo attack at Port Arthur as the one real case.",
+    "anchor": "II. MINOR COUNTER-ATTACKS For the weaker of two belligerents minor-attack"
+   },
+   {
+    "i": 7,
+    "label": "I. Defence Against Invasion",
+    "recap": "",
+    "note": "Defence against invasion over a sea not under command, with the traditional British system and past attempts.",
+    "anchor": "I. DEFENCE AGAINST INVASION In methods of exercising command are"
+   },
+   {
+    "i": 8,
+    "label": "II. Attack And Defence Of Trade",
+    "recap": "",
+    "note": "Attack and defence of trade through terminal areas, convoys and privateering, and the effects of wireless and steam.",
+    "anchor": "II. ATTACK AND DEFENCE OF TRADE The base idea of"
+   },
+   {
+    "i": 9,
+    "label": "III. Attack, Defence, And Support Of",
+    "recap": "",
+    "note": "Military expeditions, opening with the covering squadron and its separation from the transports.",
+    "anchor": "III. ATTACK, DEFENCE, AND SUPPORT OF MILITARY EXPEDITIONS The attack"
+   }
+  ]
+ }
+}

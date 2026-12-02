@@ -1,0 +1,128 @@
+{
+ "id": "5160",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two fixes: Kilhwch wrongly called a foundling, and the shoemaker trick credited to the wrong person.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Kilhwch is not a foundling; he is born to Kilydd and Goleuddydd",
+   "index": 4,
+   "old": "Kilhwch, a foundling born among swine who seeks Olwen",
+   "new": "Kilhwch, a young prince born among swine who seeks Olwen"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Gwydion is the disguised shoemaker tricking Arianrod, not the reverse",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Arianrod tries to fool a shoemaker, and Gwydion, disguised as a bard, works to get young Llew armed against her wishes.",
+   "new": "Gwydion, disguised first as a shoemaker and then as a bard, tries to trick Arianrod into giving her son a name and arms.",
+   "anchor": "So they came unto them. And when they came he"
+  }
+ ],
+ "page": {
+  "hook": "Ancient Welsh tales of knights, enchantments, and Arthur's court, brimming with wonder and marvel.",
+  "era": "legendary medieval Wales",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "Quick, ornate episodes of combat, rescue and enchantment carry the book, though the opening introduction is dense and the catalogues and verse slow some stretches.",
+  "pace": 4,
+  "cast": [
+   "Arthur, king holding court at Caerlleon upon Usk",
+   "Owain, son of Urien and one of Arthur's knights",
+   "Peredur, a youth raised in the forest by his widowed mother",
+   "Geraint, a young knight who wins Enid at a tournament",
+   "Kilhwch, a foundling born among swine who seeks Olwen",
+   "Gwydion, a skilled magician and teller of tales"
+  ],
+  "themes": [
+   "quest",
+   "love",
+   "magic",
+   "loyalty",
+   "transformation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Tales in Arthur's Hall",
+    "recap": "Arthur sleeps in his hall while his knights trade stories, and Kynon begins telling Kai of a strange adventure beyond the forest.",
+    "note": "",
+    "anchor": "King Arthur was at Caerlleon upon Usk; and one day"
+   },
+   {
+    "i": 1,
+    "label": "Youth Raised in Wilds",
+    "recap": "A widowed mother hides her youngest son in the forest, away from war, but he sees knights and longs to follow them.",
+    "note": "",
+    "anchor": "Earl Evrawc owned the Earldom of the North. And he"
+   },
+   {
+    "i": 2,
+    "label": "A Test of Strength",
+    "recap": "Geraint, doubting Enid, orders her to ride ahead in silence while he sets out to test his strength against whatever dangers lie ahead.",
+    "note": "",
+    "anchor": "And one morning in the summer time, they were upon"
+   },
+   {
+    "i": 3,
+    "label": "Kilhwch's Strange Birth",
+    "recap": "Kilhwch's mother wanders wild while pregnant and bears him among swine, and as she dies she makes his father swear an oath about a briar.",
+    "note": "",
+    "anchor": "Kilydd the son of Prince Kelyddon desired a wife as"
+   },
+   {
+    "i": 4,
+    "label": "The Giant's Conditions",
+    "recap": "The giant Yspaddaden Penkawr sets Kilhwch a long list of demanding tasks as the price of his daughter Olwen.",
+    "note": "",
+    "anchor": "“Seest thou yonder vast hill?” “I see it.” “I require"
+   },
+   {
+    "i": 5,
+    "label": "Rhonabwy's Strange Sleep",
+    "recap": "Rhonabwy sleeps in a squalid house and dreams of Arthur's court and a bitter quarrel over ravens.",
+    "note": "",
+    "anchor": "Madawc the son of Maredudd possessed Powys within its boundaries,"
+   },
+   {
+    "i": 6,
+    "label": "Branwen Given to Ireland",
+    "recap": "Bran's sister Branwen is betrothed to the Irish king Matholwch, and a quarrel over an insult to the horses sets up a dangerous feud.",
+    "note": "",
+    "anchor": "Bendigeid Vran, the son of Llyr, was the crowned king"
+   },
+   {
+    "i": 7,
+    "label": "Shoes and Arms",
+    "recap": "Arianrod tries to fool a shoemaker, and Gwydion, disguised as a bard, works to get young Llew armed against her wishes.",
+    "note": "",
+    "anchor": "So they came unto them. And when they came he"
+   },
+   {
+    "i": 8,
+    "label": "An Emperor's Dream",
+    "recap": "Maxen Wledig, emperor of Rome, sleeps during a hunt and dreams of a golden castle and a maiden he cannot forget.",
+    "note": "",
+    "anchor": "Maxen Wledig was emperor of Rome, and he was a"
+   },
+   {
+    "i": 9,
+    "label": "Caridwen's Cauldron",
+    "recap": "A sorceress sets a boy to stir a year-long cauldron meant for her son, and the boy tastes its drops.",
+    "note": "",
+    "anchor": "In times past there lived in Penllyn a man of"
+   }
+  ]
+ }
+}

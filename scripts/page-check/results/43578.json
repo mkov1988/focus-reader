@@ -1,0 +1,112 @@
+{
+ "id": "43578",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was blank, and the note for Letter XXXV claimed it finishes the head when it opens on the trunk.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early nineteenth-century England"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "letter opens on the trunk, not the head",
+   "index": 7,
+   "part_field": "note",
+   "old": "Finishes the head and mouth parts, then begins the trunk, its segments and appendages.",
+   "new": "The trunk: its segments, parts and the organs of motion, legs and wings.",
+   "anchor": "LETTER XXXV. _EXTERNAL ANATOMY OF INSECTS_, CONTINUED. THE TRUNK, AND"
+  }
+ ],
+ "page": {
+  "hook": "In a series of letters, a naturalist unfolds the hidden wonders of the insect world.",
+  "era": "",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "A plain, systematic and talky survey that moves by enumeration through long catalogues of examples and footnotes, turning ornate and devotional when it praises the Creator's design.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "insects",
+   "metamorphosis",
+   "anatomy",
+   "classification",
+   "design"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Letter XXVIII",
+    "recap": "",
+    "note": "Asks what an insect is, reviews classifications from Aristotle to MacLeay, and offers Kirby's own definition.",
+    "anchor": "LETTER XXVIII. _DEFINITION OF THE TERM_ INSECT. What is an"
+   },
+   {
+    "i": 1,
+    "label": "Letter XXIX",
+    "recap": "",
+    "note": "The egg state: defends preformation against Herold, then covers where eggs are laid, their number, size and hatching.",
+    "anchor": "LETTER XXIX. _STATES OF INSECTS._ EGG STATE. On a former"
+   },
+   {
+    "i": 2,
+    "label": "Letter XXX",
+    "recap": "",
+    "note": "The larva state: sorts larvae by resemblance to the adult, then describes legs, eyes, antennae and mouthparts.",
+    "anchor": "LETTER XXX. _STATES OF INSECTS._ LARVA STATE. The _Larva_ state"
+   },
+   {
+    "i": 3,
+    "label": "Letter XXXI",
+    "recap": "",
+    "note": "The pupa state: its three divisions, differences in form and colour, and how the perfect insect emerges.",
+    "anchor": "LETTER XXXI. _STATES OF INSECTS._ PUPA STATE. We have now"
+   },
+   {
+    "i": 4,
+    "label": "Letter XXXII",
+    "recap": "",
+    "note": "The imago state: newly emerged insects, expanding wings, differences between the sexes, and lifespan of perfect insects.",
+    "anchor": "LETTER XXXII. _STATES OF INSECTS._ IMAGO STATE. When the insect"
+   },
+   {
+    "i": 5,
+    "label": "Letter XXXIII",
+    "recap": "",
+    "note": "Opens external anatomy, argues for the Creator's design, and defines the parts of the body.",
+    "anchor": "LETTER XXXIII. _EXTERNAL ANATOMY OF INSECTS._ TERMS, AND THEIR DEFINITION."
+   },
+   {
+    "i": 6,
+    "label": "Letter XXXIV",
+    "recap": "",
+    "note": "The integument's substance and layers, then the head's shape, its joint with the trunk, and the mouth.",
+    "anchor": "LETTER XXXIV. EXTERNAL ANATOMY OF INSECTS. THE HEAD, AND ITS"
+   },
+   {
+    "i": 7,
+    "label": "Letter XXXV",
+    "recap": "",
+    "note": "Finishes the head and mouth parts, then begins the trunk, its segments and appendages.",
+    "anchor": "LETTER XXXV. _EXTERNAL ANATOMY OF INSECTS_, CONTINUED. THE TRUNK, AND"
+   },
+   {
+    "i": 8,
+    "label": "Letter XXXVI",
+    "recap": "",
+    "note": "The abdomen: its substance, joints with the trunk, segments, shape and appendages.",
+    "anchor": "LETTER XXXVI. EXTERNAL ANATOMY OF INSECTS CONTINUED. THE ABDOMEN, AND"
+   }
+  ]
+ }
+}

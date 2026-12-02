@@ -1,0 +1,179 @@
+{
+ "id": "78091",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook spoiled the deaths on the expedition; parts 3, 5 and 8 gave away their outcomes in titles or recaps.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "'doomed' and 'sole survivor' give away the deaths of Clapperton and the others",
+   "old": "The sole survivor of Captain Clapperton's doomed African expedition recounts a Cornish boyhood, restless wandering, and perilous years in the interior.",
+   "new": "Captain Clapperton's young Cornish servant recounts his restless boyhood and a perilous 1820s journey with his master into the African interior."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says how the standoff ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "At a coastal town the officers threaten the king until captives held for shipment are given up.",
+   "new": "At a coastal town the officers demand captives held for shipment, but the king refuses to give them up.",
+   "anchor": "On the 20th the Brazen departed with her prize from Accra"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'loss' reveals a death in this part",
+   "index": 5,
+   "part_field": "label",
+   "old": "Mud, fever and loss",
+   "new": "Mud and fever",
+   "anchor": "On Saturday, the roads being rendered almost impassable, in consequence of the rains"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says who dies in this part",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Rain and sickness overtake the party on the road, and one of them dies in a village hut.",
+   "new": "Heavy rain and sickness overtake the party on the road, and some can barely stay on their horses.",
+   "anchor": "On Saturday, the roads being rendered almost impassable, in consequence of the rains"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals that he gets away",
+   "index": 8,
+   "part_field": "label",
+   "old": "Detained and away",
+   "new": "Held at Wow Wow",
+   "anchor": "I was absolutely longing to learn the issue of this strange elopement"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says how his detention ends",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Forbidden to leave the city, the author slips his guards and rides through the night to another town.",
+   "new": "The angry king forbids the author to leave Wow Wow, and his plans to travel on are overturned.",
+   "anchor": "I was absolutely longing to learn the issue of this strange elopement"
+  }
+ ],
+ "page": {
+  "hook": "The sole survivor of Captain Clapperton's doomed African expedition recounts a Cornish boyhood, restless wandering, and perilous years in the interior.",
+  "era": "1820s West Africa",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Slow and digressive: a dated first-person journal that mixes strong storytelling with long stretches of description of towns, customs and weather.",
+  "pace": null,
+  "cast": [
+   "Richard Lander, a Cornish servant of nineteen with a lifelong itch to wander",
+   "Captain Clapperton, his ailing Scottish master, patient and shrewd with African rulers",
+   "Pasko, the Houssa interpreter, useful, unreliable and forever taking a new wife",
+   "Ebo, a vast eunuch at Katunga who eats the travellers' provisions and denies everything",
+   "Zuma, a rich Arab widow of Wow Wow with ambitions of her own"
+  ],
+  "themes": [
+   "travel",
+   "endurance",
+   "slavery",
+   "curiosity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A restless Cornish boy",
+    "recap": "The author recalls the childhood wandering and old women's tales that made him long to travel.",
+    "note": "",
+    "anchor": "My rambling inclinations began to display themselves in early youth"
+   },
+   {
+    "i": 1,
+    "label": "The Brazen sails",
+    "recap": "The expedition leaves England and works its way down the islands toward the African coast.",
+    "note": "",
+    "anchor": "We embarked on the 27th of August, 1825"
+   },
+   {
+    "i": 2,
+    "label": "A ship boarded at sea",
+    "recap": "The vessel chases and boards a schooner and finds nearly two hundred people chained below decks.",
+    "note": "",
+    "anchor": "On the 8th of the same month another sail was descried"
+   },
+   {
+    "i": 3,
+    "label": "Demand at Papoe",
+    "recap": "At a coastal town the officers threaten the king until captives held for shipment are given up.",
+    "note": "",
+    "anchor": "On the 20th the Brazen departed with her prize from Accra"
+   },
+   {
+    "i": 4,
+    "label": "The king's visit",
+    "recap": "A king arrives in full state, and the author is made to play his bugle until his breath gives out.",
+    "note": "",
+    "anchor": "On Friday, the 2d of December, the King, Adólee, sent us a present"
+   },
+   {
+    "i": 5,
+    "label": "Mud, fever and loss",
+    "recap": "Rain and sickness overtake the party on the road, and one of them dies in a village hut.",
+    "note": "",
+    "anchor": "On Saturday, the roads being rendered almost impassable, in consequence of the rains"
+   },
+   {
+    "i": 6,
+    "label": "Seven weeks at Katunga",
+    "recap": "A genial king keeps the travellers in his capital while a light-fingered steward quietly eats their supplies.",
+    "note": "",
+    "anchor": "We remained at Katunga exactly seven weeks"
+   },
+   {
+    "i": 7,
+    "label": "A wealthy visitor",
+    "recap": "A rich widow of the town begins calling on the travellers every day.",
+    "note": "",
+    "anchor": "Whilst we remained in the city of Wow Wow, we were visited almost"
+   },
+   {
+    "i": 8,
+    "label": "Detained and away",
+    "recap": "Forbidden to leave the city, the author slips his guards and rides through the night to another town.",
+    "note": "",
+    "anchor": "I was absolutely longing to learn the issue of this strange elopement"
+   },
+   {
+    "i": 9,
+    "label": "Parting at Kano",
+    "recap": "Master and servant separate at Kano, each uncertain of seeing the other again.",
+    "note": "",
+    "anchor": "I had received instructions from Captain Clapperton to remain in Kano"
+   },
+   {
+    "i": 10,
+    "label": "The old chief's box",
+    "recap": "An aged village chief unwinds hundreds of yards of thread to show a treasure he has guarded for years.",
+    "note": "",
+    "anchor": "I awoke early in the morning of the 26th, and leaving the hut"
+   },
+   {
+    "i": 11,
+    "label": "Customs and seasons",
+    "recap": "The volume closes with the author's survey of belief, law, trade, crafts and weather in the countries he crossed.",
+    "note": "",
+    "anchor": "The religion of the natives from Badagry to Soccatoo is either Mohammedism"
+   }
+  ]
+ }
+}

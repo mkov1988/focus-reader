@@ -1,0 +1,73 @@
+{
+ "id": "14264",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 1 had a garbled caption for a title and a note describing earlier chapters; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray illustration caption, not a chapter name",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — Of Others In Sympathy With Them",
+   "new": "Rhythm and Harmony of Line",
+   "anchor": "INTRODUCTION OF OTHERS IN SYMPATHY WITH THEM. H. LINES DRAWN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part starts deep in the rhythm chapters, long after vision, line and mass drawing",
+   "index": 1,
+   "part_field": "note",
+   "old": "Covers vision, line drawing, mass drawing and rhythm, showing how echoing lines unify a composition and shape emphasis and mood.",
+   "new": "Rhythm in line and mass, and how relating lines to a dominant one brings a design into harmony.",
+   "anchor": "INTRODUCTION OF OTHERS IN SYMPATHY WITH THEM. H. LINES DRAWN"
+  }
+ ],
+ "page": {
+  "hook": "A working artist argues that true drawing begins with clear thought, not clever tricks.",
+  "era": "early 20th-century art world",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Discursive and dense, the book argues through long paragraphs, examples and diagram references, moving through ideas rather than events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "drawing",
+   "form",
+   "rhythm",
+   "sincerity",
+   "vision"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author's aims: practical help without shortcuts, reflections on his own training, and the place of tradition and modern art.",
+    "anchor": "PREFACE Permit me in the first place to anticipate the"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — Of Others In Sympathy With Them",
+    "recap": "",
+    "note": "Covers vision, line drawing, mass drawing and rhythm, showing how echoing lines unify a composition and shape emphasis and mood.",
+    "anchor": "INTRODUCTION OF OTHERS IN SYMPATHY WITH THEM. H. LINES DRAWN"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Warns against mechanical accuracy, values sincerity over originality, and ends with an appendix on the Phi proportion.",
+    "anchor": "CONCLUSION Mechanical invention, mechanical knowledge, and even a mechanical theory"
+   }
+  ]
+ }
+}

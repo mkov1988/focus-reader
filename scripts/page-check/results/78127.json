@@ -1,0 +1,140 @@
+{
+ "id": "78127",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Mostly fine: one cast line was wrong about the tune being played only once, and one recap gave away how its part comes out.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "He plays the tune again on the road, so 'only once' is wrong.",
+   "index": 3,
+   "old": "A cheerful young man with a silver flageolet who plays one tune and only once",
+   "new": "A young man in a soft felt hat who plays a strange tune on a silver flageolet"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Tells what the playing brings back, which is how the part comes out.",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Alone under the moon he plays the melody through at last, and a piece of the missing night comes back.",
+   "new": "Alone under the moon, he takes out the silver flageolet and tries the young man's melody for himself.",
+   "anchor": "From his breast pocket, at last, he drew the silver flageolet and looked"
+  }
+ ],
+ "page": {
+  "hook": "A staid London barrister wakes in the dark to find himself bafflingly far from the holiday he set out on, and stranger places still.",
+  "era": "1920s France",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A quick novella readable in one sitting, cutting between a French roadside morning and remembered evenings in Ealing; the last third turns inward and reflective.",
+  "pace": null,
+  "cast": [
+   "Cosmo Paradyne, a dry, brilliant barrister of forty-two who has never knowingly wasted an hour",
+   "Martha, his wife, precise and acid, mistress of the Ealing house she inherited",
+   "Viola, his newly married daughter, whom he realizes he barely knows",
+   "A cheerful young man with a silver flageolet who plays one tune and only once",
+   "Gregson, his clerk, as infallible and implacable as a machine"
+  ],
+  "themes": [
+   "awakening",
+   "freedom",
+   "beauty",
+   "duty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Waking in the dark",
+    "recap": "A London barrister wakes in pitch darkness sure he is in a ship's bunk, and finds nothing around him makes sense.",
+    "note": "",
+    "anchor": "Mr. Cosmo Paradyne, K.C., awoke. He awoke to an intense consciousness"
+   },
+   {
+    "i": 1,
+    "label": "Retracing the week",
+    "recap": "He reviews his daughter's wedding and a chilly dinner at home, hunting for the point where the week went wrong.",
+    "note": "",
+    "anchor": "Let him trace back things to Friday"
+   },
+   {
+    "i": 2,
+    "label": "A silver flageolet",
+    "recap": "Feeling for his pipe, he finds in his pocket an instrument he has never owned.",
+    "note": "",
+    "anchor": "There his memory failed. What had happened after that?"
+   },
+   {
+    "i": 3,
+    "label": "Music on the lawn",
+    "recap": "He remembers stepping into his garden at night and hearing a young stranger play an astonishing tune.",
+    "note": "",
+    "anchor": "His study and his bedroom leading off it were on the ground floor"
+   },
+   {
+    "i": 4,
+    "label": "The midnight walk",
+    "recap": "For the first time in his orderly life he walks out at midnight, and hears the tune again far up the road.",
+    "note": "",
+    "anchor": "Never had he done such a thing in his decorous life as"
+   },
+   {
+    "i": 5,
+    "label": "Papers in the wallet",
+    "recap": "His wallet turns up tickets, French money and stamped documents covering days he cannot account for.",
+    "note": "",
+    "anchor": "But he didn’t. In the breast-pocket of his golfing jacket he found"
+   },
+   {
+    "i": 6,
+    "label": "A stranger's habits",
+    "recap": "A mirror shows him a browned, healthy face, and his hands cook breakfast as if by long practice.",
+    "note": "",
+    "anchor": "For Cosmo Paradyne the history of the next hour or two was surprise"
+   },
+   {
+    "i": 7,
+    "label": "The date on the paper",
+    "recap": "He stops in a village, buys a newspaper, and looks at the date.",
+    "note": "",
+    "anchor": "He found himself all at once in a low, whitewashed village straggling on"
+   },
+   {
+    "i": 8,
+    "label": "Dinner among strangers",
+    "recap": "At a crowded inn table he talks crops, weather and family with country folk as one of their own.",
+    "note": "",
+    "anchor": "He sat down at a crowded table between a wizened, blue-bloused peasant with"
+   },
+   {
+    "i": 9,
+    "label": "Inside the cathedral",
+    "recap": "He walks into Chartres cathedral and, for once, feels its beauty instead of merely knowing its history.",
+    "note": "",
+    "anchor": "Having nothing to do, he strolled through the rising ground from which the"
+   },
+   {
+    "i": 10,
+    "label": "Playing the whole tune",
+    "recap": "Alone under the moon he plays the melody through at last, and a piece of the missing night comes back.",
+    "note": "",
+    "anchor": "From his breast pocket, at last, he drew the silver flageolet and looked"
+   },
+   {
+    "i": 11,
+    "label": "On through the sleeping town",
+    "recap": "He harnesses the horse and drives out through the narrow streets in the moonlight.",
+    "note": "",
+    "anchor": "Then, suddenly, inspired with new strength and purpose, he jumped to the ground"
+   }
+  ]
+ }
+}

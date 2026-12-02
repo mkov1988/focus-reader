@@ -1,0 +1,152 @@
+{
+ "id": "52881",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era filled. One part title was cut off. Part 6 opens in Book Fourth, not Book Fifth. Recaps for parts 5–7 described the wrong stretch of text.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1880s Europe"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is still Book Fourth; consciousness, herd and German mind are Book Fifth topics",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Reflections on consciousness, the herd, the origins of knowledge, and the German mind, setting out what drives thinking.",
+   "new": "Book Fourth continues with aphorisms on the higher man's creative seeing, self-mastery, suffering, and life as a means to knowledge.",
+   "anchor": "_Illusion of the Contemplative._—Higher men are distinguished from lower, by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off, and the part opens in Book Fourth",
+   "index": 6,
+   "part_field": "label",
+   "old": "Book Fifth and the Death of",
+   "new": "One Must Learn to Love",
+   "anchor": "_One must Learn to Love._—This is our experience in music:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with the last aphorisms of Book Fourth, not Book Fifth",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Book Fifth takes up the announcement that God is dead and what it means for a new age of philosophers.",
+   "new": "The close of Book Fourth on love and fate, then Book Fifth on God's death, science, consciousness, and romanticism.",
+   "anchor": "_One must Learn to Love._—This is our experience in music:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "romanticism, the actor and Wagner come before this part",
+   "index": 7,
+   "part_field": "label",
+   "old": "Idealism, Romanticism and Art",
+   "new": "Why We Are Not Idealists",
+   "anchor": "_Why we are not Idealists._—Formerly philosophers were afraid of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes earlier pieces, not this short stretch",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Pieces on idealism, romanticism, the actor and music set out criticisms of earlier philosophy and of Wagner.",
+   "new": "Pieces on why new philosophers are not idealists, on science as prejudice, and on the world's infinite interpretations.",
+   "anchor": "_Why we are not Idealists._—Formerly philosophers were afraid of the"
+  }
+ ],
+ "page": {
+  "hook": "Nietzsche's aphorisms on science, art, and living, written in his most buoyant and daring spirit.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Short numbered aphorisms and occasional verse move quickly from topic to topic in dense, ornate prose, so the book reads as reflective rather than eventful.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "morality",
+   "knowledge",
+   "God",
+   "art",
+   "freedom"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface to the Second Edition",
+    "recap": "Nietzsche presents the book as the joyful wisdom of a convalescent emerging from long suffering into renewed hope.",
+    "note": "",
+    "anchor": "Perhaps more than one preface would be necessary for this"
+   },
+   {
+    "i": 1,
+    "label": "The Object of Existence",
+    "recap": "Early aphorisms of Book First argue that moral teachers serve the survival of the species, and that laughter at existence has not yet arrived.",
+    "note": "",
+    "anchor": "_The Teachers of the Object of Existence._—Whether I look with"
+   },
+   {
+    "i": 2,
+    "label": "To the Realists",
+    "recap": "Nietzsche mocks self-declared realists, suggesting their sober view of reality is shaped by old passions and illusions.",
+    "note": "",
+    "anchor": "_To the Realists._—Ye sober beings, who feel yourselves armed against"
+   },
+   {
+    "i": 3,
+    "label": "The Madman",
+    "recap": "A madman with a lantern searches for God in a market crowd and makes a startling declaration to the people.",
+    "note": "",
+    "anchor": "_The Madman._—Have you ever heard of the madman who on"
+   },
+   {
+    "i": 4,
+    "label": "Opening of Book Fourth",
+    "recap": "Book Fourth opens with a dedicatory verse to January and short reflections on faith, fate, and the reader's sense of self.",
+    "note": "",
+    "anchor": "_For the New Year._—I still live, I still think; I"
+   },
+   {
+    "i": 5,
+    "label": "Aphorisms on the Knower",
+    "recap": "Reflections on consciousness, the herd, the origins of knowledge, and the German mind, setting out what drives thinking.",
+    "note": "",
+    "anchor": "_Illusion of the Contemplative._—Higher men are distinguished from lower, by"
+   },
+   {
+    "i": 6,
+    "label": "Book Fifth and the Death of",
+    "recap": "Book Fifth takes up the announcement that God is dead and what it means for a new age of philosophers.",
+    "note": "",
+    "anchor": "_One must Learn to Love._—This is our experience in music:"
+   },
+   {
+    "i": 7,
+    "label": "Idealism, Romanticism and Art",
+    "recap": "Pieces on idealism, romanticism, the actor and music set out criticisms of earlier philosophy and of Wagner.",
+    "note": "",
+    "anchor": "_Why we are not Idealists._—Formerly philosophers were afraid of the"
+   },
+   {
+    "i": 8,
+    "label": "Final Pages and Epilogue",
+    "recap": "Closing aphorisms turn to homelessness and good Europeans, then to an epilogue in which the book's own spirits call the author to order.",
+    "note": "",
+    "anchor": "_Our Slow Periods._—It is thus that artists feel, and all"
+   }
+  ]
+ }
+}

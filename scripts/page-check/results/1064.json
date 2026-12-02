@@ -1,0 +1,122 @@
+{
+ "id": "1064",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook and pacing gave away the stranger and the ending; the 'Chase' title revealed its part; the last recap described the previous part.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "names who the masked stranger really is",
+   "old": "A prince hides from plague behind abbey walls, but Death crashes his masquerade.",
+   "new": "A prince seals his court inside a lavish abbey to escape a hideous plague, and throws a masquerade while the country outside dies."
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "describes a chase and the ending instead of the reading feel",
+   "old": "A slow, ornate opening lingers on the rooms and the clock, then the story quickens into a tense chase and a sudden, grim finish.",
+   "new": "A slow, ornate opening lingers on rooms and a clock, then the prose tightens and quickens toward a brief, intense close."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the pursuit before the part is read",
+   "index": 5,
+   "part_field": "label",
+   "old": "The Chase",
+   "new": "In the Blue Room",
+   "anchor": "It was in the blue room where stood the prince,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the pursuit ends before this part begins",
+   "index": 6,
+   "part_field": "recap",
+   "old": "In the black chamber the pursuit reaches its end, and the revellers turn to confront what the figure truly is.",
+   "new": "With the stranger unmasked in the black chamber, the revellers must reckon with what has entered the abbey.",
+   "anchor": "And now was acknowledged the presence of the Red Death."
+  }
+ ],
+ "page": {
+  "hook": "A prince hides from plague behind abbey walls, but Death crashes his masquerade.",
+  "era": "plague-stricken medieval realm",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "A slow, ornate opening lingers on the rooms and the clock, then the story quickens into a tense chase and a sudden, grim finish.",
+  "pace": 4,
+  "cast": [
+   "Prince Prospero, the wealthy, bold ruler who seals himself in the abbey with his court",
+   "The mummer, the tall masked stranger in grave-cloth who appears at the midnight revel",
+   "The Red Death, the plague ravaging the country outside the abbey walls",
+   "The courtiers, a thousand friends and knights who join Prospero in seclusion",
+   "The musicians and waltzers, revellers who pause at each hour struck by the clock"
+  ],
+  "themes": [
+   "mortality",
+   "pride",
+   "doom",
+   "isolation",
+   "futility"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Land Stricken",
+    "recap": "A deadly pestilence called the Red Death has ravaged the country, killing swiftly and horribly, and no one is safe.",
+    "note": "",
+    "anchor": "The “Red Death” had long devastated the country. No pestilence"
+   },
+   {
+    "i": 1,
+    "label": "Behind the Abbey Walls",
+    "recap": "Prince Prospero gathers a thousand courtiers inside a fortified abbey, trusting walls and pleasure to keep the plague outside.",
+    "note": "",
+    "anchor": "But the Prince Prospero was happy and dauntless and sagacious."
+   },
+   {
+    "i": 2,
+    "label": "Seven Rooms",
+    "recap": "Prospero's strange suite of seven chambers, each hung in a different colour, is prepared for a grand masquerade.",
+    "note": "",
+    "anchor": "It was a voluptuous scene, that masquerade. But first let"
+   },
+   {
+    "i": 3,
+    "label": "The Clock Strikes",
+    "recap": "A great ebony clock in the last room marks each hour with a sound that stops the revellers and unsettles them.",
+    "note": "",
+    "anchor": "It was in this apartment, also, that there stood against"
+   },
+   {
+    "i": 4,
+    "label": "A Stranger at Midnight",
+    "recap": "As midnight sounds at the height of the ball, a masked figure nobody noticed before draws whispers of unease through the crowd.",
+    "note": "",
+    "anchor": "But these other apartments were densely crowded, and in them"
+   },
+   {
+    "i": 5,
+    "label": "The Chase",
+    "recap": "Furious at the intruder's costume, Prospero orders him seized and pursues him through the chambers while the guests hang back.",
+    "note": "",
+    "anchor": "It was in the blue room where stood the prince,"
+   },
+   {
+    "i": 6,
+    "label": "Dominion",
+    "recap": "In the black chamber the pursuit reaches its end, and the revellers turn to confront what the figure truly is.",
+    "note": "",
+    "anchor": "And now was acknowledged the presence of the Red Death."
+   }
+  ]
+ }
+}

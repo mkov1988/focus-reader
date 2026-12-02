@@ -1,0 +1,113 @@
+{
+ "id": "45315",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong (mostly prose, not verse), era was empty, and the Proverbs of Hell recap wrongly called them numbered.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the book is mostly prose, with only short verse sections",
+   "old": "verse",
+   "new": "other"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1790s England"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the proverbs are not numbered",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A long run of numbered aphorisms offers infernal wisdom on folly, desire, prudence, religion and the senses.",
+   "new": "A long run of aphorisms offers infernal wisdom on folly, desire, prudence, religion and the senses.",
+   "anchor": "In seed-time learn, in harvest teach, in winter enjoy. Drive"
+  }
+ ],
+ "page": {
+  "hook": "Blake's blazing visionary prophecy overturns heaven and hell, wedding reason to energy and gathering the proverbs of infernal wisdom.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "philosophical",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "The book moves in short, self-contained pieces, shifting between aphorism, dialogue and vivid visionary imagery in an ornate, challenging style.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "contraries",
+   "energy",
+   "revolution",
+   "vision",
+   "rebellion"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Contraries and Progress",
+    "recap": "Blake asserts that opposing forces such as reason and energy are necessary to existence, and that Good and Evil spring from them.",
+    "note": "",
+    "anchor": "Without contraries is no progression. Attraction and repulsion, reason and"
+   },
+   {
+    "i": 1,
+    "label": "Errors of Sacred Codes",
+    "recap": "The Voice of the Devil names errors in sacred codes, including the split between body and soul, and reverses them.",
+    "note": "",
+    "anchor": "All Bibles or sacred codes have been the cause of"
+   },
+   {
+    "i": 2,
+    "label": "Walking Among Infernal Fires",
+    "recap": "The narrator strolls through Hell's fires, gathers its proverbs, and returns home to see a devil writing a sentence.",
+    "note": "",
+    "anchor": "As I was walking among the fires of Hell, delighted"
+   },
+   {
+    "i": 3,
+    "label": "Proverbs of Hell",
+    "recap": "A long run of numbered aphorisms offers infernal wisdom on folly, desire, prudence, religion and the senses.",
+    "note": "",
+    "anchor": "In seed-time learn, in harvest teach, in winter enjoy. Drive"
+   },
+   {
+    "i": 4,
+    "label": "Dinner with the Prophets",
+    "recap": "The narrator questions the prophets Isaiah and Ezekiel about divine speech, and they explain their inspiration and conduct.",
+    "note": "",
+    "anchor": "The Prophets Isaiah and Ezekiel dined with me, and I"
+   },
+   {
+    "i": 5,
+    "label": "Printing-House of Hell",
+    "recap": "The narrator tours a printing-house in Hell where knowledge passes through chambers of dragons, serpents, eagles, lions and metal.",
+    "note": "",
+    "anchor": "I was in a printing-house in Hell, and saw the"
+   },
+   {
+    "i": 6,
+    "label": "Angel's Tour of Lots",
+    "recap": "An angel warns the narrator of damnation, then leads him through a mill, a cave and an abyss to show his eternal lot.",
+    "note": "",
+    "anchor": "An Angel came to me and said: \"O pitiable foolish"
+   },
+   {
+    "i": 7,
+    "label": "Song of Liberty",
+    "recap": "A prophetic verse sequence describes the Eternal Female's groan, the rising of a new fire, and the fall of a tyrant king and his empire.",
+    "note": "",
+    "anchor": "1. The Eternal Female groan'd; it was heard over all"
+   }
+  ]
+ }
+}

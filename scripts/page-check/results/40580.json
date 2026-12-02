@@ -1,0 +1,412 @@
+{
+ "id": "40580",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "First part was the table of contents mislabeled as Avery's chapter; later chapter titles had garbled underscores and capitals; Phillips note wrongly said he was tried.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Avery's chapter",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chap I — Of Capt. _avery_",
+   "new": "Contents",
+   "anchor": "Chap. I. Of Capt. _Avery_. II. Of Capt. _Martel_. III."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Avery's chapter",
+   "index": 0,
+   "part_field": "note",
+   "old": "Avery's mutiny, the seizure of the Mogul's treasure ship, and his poor death in England.",
+   "new": "The list of chapters, one for each pirate captain and his crew.",
+   "anchor": "Chap. I. Of Capt. _Avery_. II. Of Capt. _Martel_. III."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chap I — Of Captain _avery_, And His Crew",
+   "new": "Chap I — Of Captain Avery, And His Crew",
+   "anchor": "CHAP. I. OF Captain _AVERY_, And his CREW. NONE of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chap II — Of Captain _martel_, And His Crew",
+   "new": "Chap II — Of Captain Martel, And His Crew",
+   "anchor": "CHAP. II. OF Captain _MARTEL_, And his CREW. I Come"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chap III — Of Captain _teach_ Alias Black-Beard",
+   "new": "Chap III — Of Captain Teach Alias Black-Beard",
+   "anchor": "CHAP. III. OF Captain _TEACH_ alias BLACK-BEARD. E_Dward Teach_ was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chap IV — Of Major _stede Bonnet_, And His Crew",
+   "new": "Chap IV — Of Major Stede Bonnet, And His Crew",
+   "anchor": "CHAP. IV. OF Major _Stede Bonnet_, And his CREW. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chap V — Of Capt. _edward England_, And His Crew",
+   "new": "Chap V — Of Capt. Edward England, And His Crew",
+   "anchor": "CHAP. V. OF Capt. _Edward England_, And his CREW. E_Dward"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chap VI — Of Captain _charles Vane_, And His Crew",
+   "new": "Chap VI — Of Captain Charles Vane, And His Crew",
+   "anchor": "CHAP. VI. OF Captain _Charles Vane_, And his CREW. C_Harles"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 17,
+   "part_field": "label",
+   "old": "Chap VII — Of Captain _john Rackam_, And His Crew",
+   "new": "Chap VII — Of Captain John Rackam, And His Crew",
+   "anchor": "CHAP. VII. OF Captain _John Rackam_, And his CREW. THIS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 18,
+   "part_field": "label",
+   "old": "Chap VIII — Of Captain _howel Davis_, And His Crew",
+   "new": "Chap VIII — Of Captain Howel Davis, And His Crew",
+   "anchor": "CHAP. VIII. OF Captain _Howel Davis_, And his CREW. CAptain"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chap IX — Of Captain _bartho. Roberts_, And His Crew",
+   "new": "Chap IX — Of Captain Bartho. Roberts, And His Crew",
+   "anchor": "CHAP. IX. OF Captain _Bartho. Roberts_, And his CREW. B_Artholomew"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 20,
+   "part_field": "label",
+   "old": "Chap X — Of Captain _anstis_, And His Crew",
+   "new": "Chap X — Of Captain Anstis, And His Crew",
+   "anchor": "CHAP. X. OF Captain _ANSTIS_, And his CREW. T_HOMAS Anstis_"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chap XI — Of Captain _worley_, And His Crew",
+   "new": "Chap XI — Of Captain Worley, And His Crew",
+   "anchor": "CHAP. XI. OF Captain _WORLEY_, And his CREW. HIS Reign"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chap XII — Of Capt. _george Lowther_, And His Crew",
+   "new": "Chap XII — Of Capt. George Lowther, And His Crew",
+   "anchor": "CHAP. XII. OF Capt. _George Lowther_, And his CREW. G_Eorge"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 23,
+   "part_field": "label",
+   "old": "Chap XIII — Of Captain _edward Low_, And His Crew",
+   "new": "Chap XIII — Of Captain Edward Low, And His Crew",
+   "anchor": "CHAP. XIII. OF Captain _Edward Low_, And his CREW. E_dward"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 24,
+   "part_field": "label",
+   "old": "Chap XIV — Of Capt. _john Evans_, And His Crew",
+   "new": "Chap XIV — Of Capt. John Evans, And His Crew",
+   "anchor": "CHAP. XIV. OF Capt. _JOHN EVANS_, And his CREW. J_OHN"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 25,
+   "part_field": "label",
+   "old": "Chap XV — Of Captain _john Phillips_, And His Crew",
+   "new": "Chap XV — Of Captain John Phillips, And His Crew",
+   "anchor": "CHAP. XV. OF Captain _John Phillips_, And his CREW. J_OHN"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Phillips was killed when his captives rose; his surviving crew were tried, not him",
+   "index": 25,
+   "part_field": "note",
+   "old": "Phillips seizes a Newfoundland vessel, kills his mates, is tried in Boston, and his crew face execution.",
+   "new": "Phillips seizes a Newfoundland vessel and cruises with a quarrelsome crew; captives rise against them, and the survivors are tried in Boston.",
+   "anchor": "CHAP. XV. OF Captain _John Phillips_, And his CREW. J_OHN"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray underscores and wrong capitals",
+   "index": 26,
+   "part_field": "label",
+   "old": "Chap XVI — Of Captain _spriggs_, And His Crew",
+   "new": "Chap XVI — Of Captain Spriggs, And His Crew",
+   "anchor": "CHAP. XVI. OF Captain _SPRIGGS_, And his CREW. S_Priggs_ sailed"
+  }
+ ],
+ "page": {
+  "hook": "The notorious eighteenth-century chronicle of history's most fearsome pirates and their bloody exploits.",
+  "era": "early 1700s high seas",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Dense, learned and digressive in its documents and background, but the captain-by-captain accounts move briskly through plunder, mutiny and violence, with dry legal material at the end.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "piracy",
+   "mutiny",
+   "greed",
+   "justice",
+   "seafaring"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chap I — Of Capt. _avery_",
+    "recap": "",
+    "note": "Avery's mutiny, the seizure of the Mogul's treasure ship, and his poor death in England.",
+    "anchor": "Chap. I. Of Capt. _Avery_. II. Of Capt. _Martel_. III."
+   },
+   {
+    "i": 1,
+    "label": "Chap III — Of Captain Teach, Alias Black-Beard",
+    "recap": "",
+    "note": "Teach's rise from privateer to Black-Beard, and his early raids and alliances.",
+    "anchor": "CHAP. III. Of Captain TEACH, alias BLACK-BEARD. H_IS Beginning_, 70."
+   },
+   {
+    "i": 2,
+    "label": "Chap IV — Of Major Stede Bonnet, And His Crew",
+    "recap": "",
+    "note": "Bonnet, a Barbados gentleman, turns pirate, serves under Teach, and is tried in Charles-Town.",
+    "anchor": "CHAP. IV. Of Major STEDE BONNET, and his CREW. B_RED"
+   },
+   {
+    "i": 3,
+    "label": "Chap V — Of Capt. Edw. England, And His Crew",
+    "recap": "",
+    "note": "England's career from a Jamaica sloop to raids across Africa and the Indian coast.",
+    "anchor": "CHAP. V. Of Capt. EDW. ENGLAND, and his CREW. H_IS"
+   },
+   {
+    "i": 4,
+    "label": "Chap VII — Of Capt. Rackam, And His Crew",
+    "recap": "",
+    "note": "Rackam's pirate career, his capture and execution at Jamaica, and the trials of his crew.",
+    "anchor": "CHAP. VII. Of Capt. RACKAM, and his CREW. RACKAM'_s beginning"
+   },
+   {
+    "i": 5,
+    "label": "Chap VIII — Of Capt. Howel Davis, And His Crew",
+    "recap": "",
+    "note": "Davis raids the African coast, seizes Gambia Castle, and dies in an ambush.",
+    "anchor": "CHAP. VIII. Of Capt. HOWEL DAVIS, and his Crew. T_HE"
+   },
+   {
+    "i": 6,
+    "label": "Chap IX — Of Capt. Bar. Roberts, And His Crew",
+    "recap": "",
+    "note": "Roberts's long run of prizes off Brazil and Newfoundland, his death, and his crew's trials.",
+    "anchor": "CHAP. IX. Of Capt. BAR. ROBERTS, and his CREW. H_IS"
+   },
+   {
+    "i": 7,
+    "label": "Chap X — Of Capt. Anstis, And His Crew",
+    "recap": "",
+    "note": "Anstis's crew, its mock trials on an island, and Anstis's death at his own men's hands.",
+    "anchor": "CHAP. X. Of Capt. ANSTIS, and his CREW. H_IS Beginning"
+   },
+   {
+    "i": 8,
+    "label": "Chap XIII — Of Capt. Low And His Crew",
+    "recap": "",
+    "note": "Low's cruelties and massacres, his split from his consort, and his decline.",
+    "anchor": "CHAP. XIII. Of Capt. LOW and his CREW. LOW'_s Original_,"
+   },
+   {
+    "i": 9,
+    "label": "Chap XV — Of Capt. John Phillips, And His Crew",
+    "recap": "",
+    "note": "Phillips's piracy off Newfoundland, crew tensions and executions, and Cheeseman's bold seizure of the ship.",
+    "anchor": "CHAP. XV. Of Capt. JOHN PHILLIPS, and his CREW. PHILLIPS"
+   },
+   {
+    "i": 10,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Pirates of antiquity, West Indian piracy, the Providence settlement, and the Spanish reprisals of 1716.",
+    "anchor": "INTRODUCTION. AS the Pyrates in the _West-Indies_ have been so"
+   },
+   {
+    "i": 11,
+    "label": "Chap I — Of Captain _avery_, And His Crew",
+    "recap": "",
+    "note": "Avery's career from mutiny to poverty, rumours of royal greatness, and the Mogul's prize.",
+    "anchor": "CHAP. I. OF Captain _AVERY_, And his CREW. NONE of"
+   },
+   {
+    "i": 12,
+    "label": "Chap II — Of Captain _martel_, And His Crew",
+    "recap": "",
+    "note": "Martel's Caribbean raids, his prizes, and his fortified base at Santa Cruz.",
+    "anchor": "CHAP. II. OF Captain _MARTEL_, And his CREW. I Come"
+   },
+   {
+    "i": 13,
+    "label": "Chap III — Of Captain _teach_ Alias Black-Beard",
+    "recap": "",
+    "note": "Teach's rise, his beard and frolics, the Virginia proclamation, and Maynard's fatal fight.",
+    "anchor": "CHAP. III. OF Captain _TEACH_ alias BLACK-BEARD. E_Dward Teach_ was"
+   },
+   {
+    "i": 14,
+    "label": "Chap IV — Of Major _stede Bonnet_, And His Crew",
+    "recap": "",
+    "note": "Bonnet's sloop raids, partnership with Teach, escape and recapture, and trial.",
+    "anchor": "CHAP. IV. OF Major _Stede Bonnet_, And his CREW. THE"
+   },
+   {
+    "i": 15,
+    "label": "Chap V — Of Capt. _edward England_, And His Crew",
+    "recap": "",
+    "note": "England's raids along Africa and India, his crew's split, and the fight with Mackra at Juanna.",
+    "anchor": "CHAP. V. OF Capt. _Edward England_, And his CREW. E_Dward"
+   },
+   {
+    "i": 16,
+    "label": "Chap VI — Of Captain _charles Vane_, And His Crew",
+    "recap": "",
+    "note": "Vane escapes Providence, raids shipping, and loses his consort after a quarrel.",
+    "anchor": "CHAP. VI. OF Captain _Charles Vane_, And his CREW. C_Harles"
+   },
+   {
+    "i": 17,
+    "label": "Chap VII — Of Captain _john Rackam_, And His Crew",
+    "recap": "",
+    "note": "Rackam takes command after Vane is voted out, then cruises the Caribbean taking small prizes.",
+    "anchor": "CHAP. VII. OF Captain _John Rackam_, And his CREW. THIS"
+   },
+   {
+    "i": 18,
+    "label": "Chap VIII — Of Captain _howel Davis_, And His Crew",
+    "recap": "",
+    "note": "Davis turns pirate after a mutiny, raids Caribbean and Portuguese ports, and is killed at Príncipe.",
+    "anchor": "CHAP. VIII. OF Captain _Howel Davis_, And his CREW. CAptain"
+   },
+   {
+    "i": 19,
+    "label": "Chap IX — Of Captain _bartho. Roberts_, And His Crew",
+    "recap": "",
+    "note": "Roberts is elected captain after Davis's death and raids the Atlantic, Caribbean, and West African coasts.",
+    "anchor": "CHAP. IX. OF Captain _Bartho. Roberts_, And his CREW. B_Artholomew"
+   },
+   {
+    "i": 20,
+    "label": "Chap X — Of Captain _anstis_, And His Crew",
+    "recap": "",
+    "note": "Anstis's crew forms at Providence, raids the West Indies, and wrecks at the Caymans before ending at Tobago.",
+    "anchor": "CHAP. X. OF Captain _ANSTIS_, And his CREW. T_HOMAS Anstis_"
+   },
+   {
+    "i": 21,
+    "label": "Chap XI — Of Captain _worley_, And His Crew",
+    "recap": "",
+    "note": "Worley leaves New York in an open boat, raids the Delaware and Chesapeake, and is killed off Virginia.",
+    "anchor": "CHAP. XI. OF Captain _WORLEY_, And his CREW. HIS Reign"
+   },
+   {
+    "i": 22,
+    "label": "Chap XII — Of Capt. _george Lowther_, And His Crew",
+    "recap": "",
+    "note": "Lowther seizes Gambia Castle, plunders the Caribbean, and ends by shooting himself on Blanco.",
+    "anchor": "CHAP. XII. OF Capt. _George Lowther_, And his CREW. G_Eorge"
+   },
+   {
+    "i": 23,
+    "label": "Chap XIII — Of Captain _edward Low_, And His Crew",
+    "recap": "",
+    "note": "Low's rise from Westminster to Boston, his brutal raids, and his escape from the Greyhound.",
+    "anchor": "CHAP. XIII. OF Captain _Edward Low_, And his CREW. E_dward"
+   },
+   {
+    "i": 24,
+    "label": "Chap XIV — Of Capt. _john Evans_, And His Crew",
+    "recap": "",
+    "note": "Evans seizes a sloop in Jamaica, plunders Hispaniola, and is killed by his boatswain, who is then shot.",
+    "anchor": "CHAP. XIV. OF Capt. _JOHN EVANS_, And his CREW. J_OHN"
+   },
+   {
+    "i": 25,
+    "label": "Chap XV — Of Captain _john Phillips_, And His Crew",
+    "recap": "",
+    "note": "Phillips seizes a Newfoundland vessel, kills his mates, is tried in Boston, and his crew face execution.",
+    "anchor": "CHAP. XV. OF Captain _John Phillips_, And his CREW. J_OHN"
+   },
+   {
+    "i": 26,
+    "label": "Chap XVI — Of Captain _spriggs_, And His Crew",
+    "recap": "",
+    "note": "Spriggs splits from Low, commits atrocities in the West Indies, and the chapter adds accounts of Roche's murders.",
+    "anchor": "CHAP. XVI. OF Captain _SPRIGGS_, And his CREW. S_Priggs_ sailed"
+   }
+  ]
+ }
+}

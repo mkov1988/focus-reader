@@ -1,0 +1,133 @@
+{
+ "id": "45634",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a place instead of a time, and part 3's recap began with events that come before the text there.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time",
+   "old": "Cherokee country, southeast America",
+   "new": "1540 to 1900, Cherokee country"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens on the march itself, not Georgia's claims or the treaty",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Georgia's claims, the New Echota treaty and the forced march west of 1838, then the later Cherokee in the West and in North Carolina.",
+   "new": "The forced march west of 1838, then the later history of the Cherokee in the West and in North Carolina.",
+   "anchor": "It was like the march of an army, regiment after"
+  }
+ ],
+ "page": {
+  "hook": "Cherokee history and a treasury of myths, from creation to trickster rabbits.",
+  "era": "Cherokee country, southeast America",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "A dense, scholarly history and ethnography that gives way to brief, plain myths, then returns to comparative notes, a glossary and citations.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Cherokee",
+   "myth",
+   "removal",
+   "tradition",
+   "land"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Purpose of the Collection",
+    "recap": "Mooney describes the Cherokee material gathered in field seasons from 1887 to 1890 and the monograph planned from it.",
+    "note": "",
+    "anchor": "The myths given in this paper are part of a"
+   },
+   {
+    "i": 1,
+    "label": "Early Contact and Colonial Wars",
+    "recap": "A history of Spanish contact from De Soto in 1540, then English contact, colonial wars, treaties and land cessions.",
+    "note": "",
+    "anchor": "The definite history of the Cherokee begins with the year"
+   },
+   {
+    "i": 2,
+    "label": "Sequoya and the Syllabary",
+    "recap": "Conflicting accounts of Sequoya's origins are weighed, followed by his creation of the Cherokee writing system and the national constitution.",
+    "note": "",
+    "anchor": "The inventor, aptly called the Cadmus of his race, was"
+   },
+   {
+    "i": 3,
+    "label": "Removal and Aftermath",
+    "recap": "Georgia's claims, the New Echota treaty and the forced march west of 1838, then the later Cherokee in the West and in North Carolina.",
+    "note": "",
+    "anchor": "It was like the march of an army, regiment after"
+   },
+   {
+    "i": 4,
+    "label": "Name, Origins, and Biographies",
+    "recap": "The meaning of the Cherokee name, Iroquoian kinship, De Soto's route, towns of refuge and sketches of notable figures.",
+    "note": "",
+    "anchor": "In the traditional tribal name, Talligewi or Alligewi, wi is"
+   },
+   {
+    "i": 5,
+    "label": "Classes of Cherokee Myth",
+    "recap": "Myths are sorted into sacred, animal, local and historical kinds, with the storytellers who kept them, then the first tales of creation.",
+    "note": "",
+    "anchor": "Cherokee myths may be roughly classified as sacred myths, animal"
+   },
+   {
+    "i": 6,
+    "label": "Myths of Sun, Animals, Monsters",
+    "recap": "Short numbered tales and beliefs: the Sun's daughter, the Rabbit and Terrapin, the Uktena, Spear-finger and the spirit folk.",
+    "note": "",
+    "anchor": "The Sun lived on the other side of the sky"
+   },
+   {
+    "i": 7,
+    "label": "Legends, Wars, and Witches",
+    "recap": "Hidden mountain towns, traditions of wars with neighboring tribes, place-name legends, plant lore and beliefs about the Raven Mocker.",
+    "note": "",
+    "anchor": "Now, the girl had an older brother, who lived with"
+   },
+   {
+    "i": 8,
+    "label": "Plant Charms and Parallels",
+    "recap": "Plant charms, then comparative notes tracing Cherokee myths through other tribes' traditions, ending with wampum.",
+    "note": "",
+    "anchor": "Almost all varieties of burs, from the Spanish needle up"
+   },
+   {
+    "i": 9,
+    "label": "Notes on the Tales",
+    "recap": "Editorial notes on the later numbered tales, with sources, background and comparisons to other tribes.",
+    "note": "",
+    "anchor": "90. Hiadeoni, the Seneca (p. 356): Of this story Schoolcraft"
+   },
+   {
+    "i": 10,
+    "label": "Glossary of Cherokee Words",
+    "recap": "Entries on Cherokee place names, animals, plants, sacred objects and personal names, with etymologies and locations.",
+    "note": "",
+    "anchor": "Cheulah--mentioned by Timberlake as the chief of Settacoo (Si'tikû) in"
+   },
+   {
+    "i": 11,
+    "label": "Footnotes on Sources",
+    "recap": "Numbered footnotes citing colonial records, treaties, travelers, government reports and interviews through the removal era.",
+    "note": "",
+    "anchor": "[1] See the notes to the historical sketch. [2] Barton,"
+   }
+  ]
+ }
+}

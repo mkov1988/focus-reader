@@ -1,0 +1,137 @@
+{
+ "id": "7401",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing line spoiled the ending; two recaps did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the ending's paralysis",
+   "old": "A brisk physical opening gives way to long, reflective talk, comic dialogue and ornate sickroom scenes, then quickens sharply at the close into sudden, frightening paralysis.",
+   "new": "A brisk physical opening gives way to long, reflective talk, comic dialogue and ornate sickroom scenes, then quickens noticeably toward the close."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens as the fever breaks, not before it",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Worn out by overwork and sorrow, Smith exhausts himself in the woods and falls into a raving fever.",
+   "new": "After a raving fever brought on by overwork and sorrow, Smith wakes in a strange room with Edra beside him, longing for Yoletta.",
+   "anchor": "The violent fever into which I had fallen did not"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on a lovely day, not a stormy one",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Still low in spirit, Smith leaves the house on a windy, stormy day, hoping the open air will heal him.",
+   "new": "Still low in spirit, Smith leaves the house on a lovely day, hoping sun and wind will restore his health.",
+   "anchor": "Several days--probably about fifteen, for I did not count them--had"
+  }
+ ],
+ "page": {
+  "hook": "A botanist tumbles into a ravine, wakes tangled in roots, and finds a valley unlike any he knows.",
+  "era": "Unclear future, rolling wooded countryside",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "pastoral",
+   "eerie"
+  ],
+  "pacing": "A brisk physical opening gives way to long, reflective talk, comic dialogue and ornate sickroom scenes, then quickens sharply at the close into sudden, frightening paralysis.",
+  "pace": 3,
+  "cast": [
+   "Smith, a young English botanist who falls into a strange valley and is taken in by a stone house",
+   "Yoletta, a green-eyed girl of the house whom Smith adores, and who says she is thirty-one",
+   "The Father, the white-bearded, gently commanding head of the house, nearly two hundred years old",
+   "Edra, a kind, mature woman of the house who becomes Smith's teacher and confidante",
+   "Chastel, the proud Mother of the house, ill and kept to her room",
+   "A silver-gray dog, a gentle companion who comes to Smith in the wood"
+  ],
+  "themes": [
+   "utopia",
+   "love",
+   "discipline",
+   "mortality",
+   "strangeness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Into the Ravine",
+    "recap": "A botanist hunting plants falls into a ravine, climbs out bruised, and finds a countryside that puzzles him.",
+    "note": "",
+    "anchor": "I do not quite know how it happened, my recollection"
+   },
+   {
+    "i": 1,
+    "label": "A Bargain for Clothes",
+    "recap": "At supper in a stone house, Smith offers money for clothes, is met with laughter, and is told a year of labor is the price.",
+    "note": "",
+    "anchor": "We came to a large portico-like place open on three"
+   },
+   {
+    "i": 2,
+    "label": "Before the Father",
+    "recap": "Smith is summoned to answer a grave charge of lying about reading, and must face the white-bearded head of the house.",
+    "note": "",
+    "anchor": "When I arrived at the house I was met by"
+   },
+   {
+    "i": 3,
+    "label": "The Hidden Mother",
+    "recap": "Smith learns of the mother of the house, kept apart from the others, and seeks her favor while his feelings for Yoletta stay unsettled.",
+    "note": "",
+    "anchor": "The question whether I had reason to feel happy or"
+   },
+   {
+    "i": 4,
+    "label": "Woods and Fever",
+    "recap": "Worn out by overwork and sorrow, Smith exhausts himself in the woods and falls into a raving fever.",
+    "note": "",
+    "anchor": "The violent fever into which I had fallen did not"
+   },
+   {
+    "i": 5,
+    "label": "Slow Days of Recovery",
+    "recap": "Smith regains strength slowly and spends his afternoons in the Mother's Room, content there despite his inner unrest.",
+    "note": "",
+    "anchor": "My attack of illness, although sharp, had passed off so"
+   },
+   {
+    "i": 6,
+    "label": "The Mother's Sickbed",
+    "recap": "Chastel's illness worsens, and Smith is summoned to lay his hand on her forehead in the hope of bringing her rest.",
+    "note": "",
+    "anchor": "Alas! the very next day was destined to bring me"
+   },
+   {
+    "i": 7,
+    "label": "A Walk Among Storms",
+    "recap": "Still low in spirit, Smith leaves the house on a windy, stormy day, hoping the open air will heal him.",
+    "note": "",
+    "anchor": "Several days--probably about fifteen, for I did not count them--had"
+   },
+   {
+    "i": 8,
+    "label": "The Alcove",
+    "recap": "Finding the music-room empty, Smith takes up a book in a hidden alcove and notices a strange colored bottle beside it.",
+    "note": "",
+    "anchor": "Arrived at the house I was again disappointed at not"
+   },
+   {
+    "i": 9,
+    "label": "Reading On",
+    "recap": "Reading on in the alcove, Smith feels his body growing rigid and cold, and cannot tell whether the bottle has harmed him.",
+    "note": "",
+    "anchor": "When, reading in this miserable, painful way, I had reached"
+   }
+  ]
+ }
+}

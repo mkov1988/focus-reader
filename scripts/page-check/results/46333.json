@@ -1,0 +1,409 @@
+{
+ "id": "46333",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, added the missing note for Book I Chapter I, and corrected which discourse the Preface introduces.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mid-18th-century Enlightenment Europe"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing for this chapter",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Poses the question of how man, born free yet everywhere in chains, can be legitimately ruled.",
+   "anchor": "CHAPTER I SUBJECT OF THE FIRST BOOK Man is born"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this is the preface to the inequality discourse, not the arts and sciences one",
+   "index": 49,
+   "part_field": "note",
+   "old": "Preface to the Dijon prize discourse on the arts and sciences: the author's stance and boldness.",
+   "new": "Preface to the Dijon prize discourse on the origin of inequality: why knowing mankind is hardest and most needed.",
+   "anchor": "PREFACE Of all human sciences the most useful and most"
+  }
+ ],
+ "page": {
+  "hook": "Rousseau's foundational argument for legitimate authority, freedom, and the general will.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract argument in long measured sentences, with Roman and Genevan examples and occasional impassioned turns; it rewards slow, patient reading rather than offering events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "sovereignty",
+   "equality",
+   "law",
+   "virtue"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "States the aim: finding a legitimate rule of administration, taking men as they are and laws as they might be.",
+    "anchor": "BOOK I I mean to inquire if, in the civil"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I SUBJECT OF THE FIRST BOOK Man is born"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues the family is the only natural society, and that its bonds rest on need, not lasting nature.",
+    "anchor": "CHAPTER II THE FIRST SOCIETIES The most ancient of all"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Rejects the right of the strongest: force creates no obligation or right.",
+    "anchor": "CHAPTER III THE RIGHT OF THE STRONGEST The strongest is"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues a person cannot validly sell their liberty, so slavery has no legitimate basis.",
+    "anchor": "CHAPTER IV SLAVERY Since no man has a natural authority"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Holds that a people is a people only through a prior agreement, which must precede any submission.",
+    "anchor": "CHAPTER V THAT WE MUST ALWAYS GO BACK TO A"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Presents the social compact, the total alienation of rights, and the creation of a collective body.",
+    "anchor": "CHAPTER VI THE SOCIAL COMPACT I suppose men to have"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Explains that the sovereign is bound to its members, and each member is bound as a citizen.",
+    "anchor": "CHAPTER VII THE SOVEREIGN This formula shows us that the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Describes the moral change from natural impulse to civil justice, and what is gained and lost.",
+    "anchor": "CHAPTER VIII THE CIVIL STATE The passage from the state"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Examines property and first occupancy, and how civil society turns possession into right.",
+    "anchor": "CHAPTER IX REAL PROPERTY Each member of the community gives"
+   },
+   {
+    "i": 10,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that sovereignty, being the exercise of the general will, cannot be alienated.",
+    "anchor": "CHAPTER I SUBJECT OF THE FIRST BOOK Man is born"
+   },
+   {
+    "i": 11,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues sovereignty cannot be divided, criticising theorists who split it into separate powers.",
+    "anchor": "CHAPTER II THE FIRST SOCIETIES The most ancient of all"
+   },
+   {
+    "i": 12,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Distinguishes the general will from the sum of private wishes, and asks whether it can err.",
+    "anchor": "CHAPTER III THE RIGHT OF THE STRONGEST The strongest is"
+   },
+   {
+    "i": 13,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Considers the limits on sovereign power over citizens, and who judges what the state may demand.",
+    "anchor": "CHAPTER IV SLAVERY Since no man has a natural authority"
+   },
+   {
+    "i": 14,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Discusses whether the state may take life, and when punishment and pardon are justified.",
+    "anchor": "CHAPTER V THAT WE MUST ALWAYS GO BACK TO A"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Defines law as an act of the general will concerning all citizens.",
+    "anchor": "CHAPTER VI THE SOCIAL COMPACT I suppose men to have"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues a state needs a legislator who gives laws without holding power over them.",
+    "anchor": "CHAPTER VII THE SOVEREIGN This formula shows us that the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues laws must suit a people's readiness, since premature laws may fail or do harm.",
+    "anchor": "CHAPTER VIII THE CIVIL STATE The passage from the state"
+   },
+   {
+    "i": 18,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Argues a state has a best size: too large for good government, too small to defend itself.",
+    "anchor": "CHAPTER IX REAL PROPERTY Each member of the community gives"
+   },
+   {
+    "i": 19,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Sets out how land and population should be balanced, and what conditions favour a sound state.",
+    "anchor": "CHAPTER X THE PEOPLE (_continued_) A body politic may be"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Surveys the aims of liberty and equality, and how each nation's circumstances shape its laws.",
+    "anchor": "CHAPTER XI THE VARIOUS SYSTEMS OF LEGISLATION If we ask"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Divides laws into political, civil and criminal, plus the morals and custom that sustain them.",
+    "anchor": "CHAPTER XII THE DIVISION OF THE LAWS If the whole"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines government as the intermediate body that executes the laws, distinct from the sovereign.",
+    "anchor": "CHAPTER I SUBJECT OF THE FIRST BOOK Man is born"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues the more numerous the magistrates, the weaker the government, and sets out three kinds of will.",
+    "anchor": "CHAPTER II THE FIRST SOCIETIES The most ancient of all"
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Classifies governments as democracy, aristocracy or monarchy, each admitting many variants.",
+    "anchor": "CHAPTER III THE RIGHT OF THE STRONGEST The strongest is"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues true democracy is unlikely, needing small, simple, equal states, and is prone to unrest.",
+    "anchor": "CHAPTER IV SLAVERY Since no man has a natural authority"
+   },
+   {
+    "i": 26,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Distinguishes natural, elective and hereditary aristocracy, and argues elective aristocracy is best.",
+    "anchor": "CHAPTER V THAT WE MUST ALWAYS GO BACK TO A"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues monarchy gives vigour and unity, but risks the ruler's private will overriding the public good.",
+    "anchor": "CHAPTER VI THE SOCIAL COMPACT I suppose men to have"
+   },
+   {
+    "i": 28,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Examines whether simple or mixed governments are better, and how divisions strengthen or weaken power.",
+    "anchor": "CHAPTER VII THE SOVEREIGN This formula shows us that the"
+   },
+   {
+    "i": 29,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues climate, land and the surplus of labour determine which form of government suits a people.",
+    "anchor": "CHAPTER VIII THE CIVIL STATE The passage from the state"
+   },
+   {
+    "i": 30,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Opens the question of how to recognise a good government, since people weigh its marks differently.",
+    "anchor": "CHAPTER IX REAL PROPERTY Each member of the community gives"
+   },
+   {
+    "i": 31,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Shows how governments and states degenerate toward tyranny, usurpation and anarchy.",
+    "anchor": "CHAPTER X THE PEOPLE (_continued_) A body politic may be"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The death of the body politic: the sovereign as its heart, and why laws must be renewed by the will.",
+    "anchor": "CHAPTER XI THE VARIOUS SYSTEMS OF LEGISLATION If we ask"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "How the sovereign maintains itself: popular assemblies are possible, as Rome's frequent meetings show.",
+    "anchor": "CHAPTER XII THE DIVISION OF THE LAWS If the whole"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Periodic assemblies must be lawful and fixed; states should be small, and capitals avoided.",
+    "anchor": "CHAPTER XIII THE SAME (_continued_) It is not enough for"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Assembly suspends government; rulers fear popular assemblies and try to prevent them.",
+    "anchor": "CHAPTER XIV THE SAME (continued) The moment the people is"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Sovereignty cannot be represented by deputies; English freedom exists only at elections.",
+    "anchor": "CHAPTER XV DEPUTIES OR REPRESENTATIVES As soon as public service"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Government is not a contract; the executive is a charge set up by the sovereign.",
+    "anchor": "CHAPTER XVI THAT THE INSTITUTION OF GOVERNMENT IS NOT A"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Institution of government as a law followed by nomination; democracy's conversion into magistracy.",
+    "anchor": "CHAPTER XVII THE INSTITUTION OF GOVERNMENT Under what general idea"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Checking usurpations: periodic votes on keeping the government, and the duty to obey officers.",
+    "anchor": "CHAPTER XVIII HOW TO CHECK THE USURPATIONS OF GOVERNMENT What"
+   },
+   {
+    "i": 40,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The general will is indestructible; in corrupt states private interests drown the common good.",
+    "anchor": "CHAPTER I SUBJECT OF THE FIRST BOOK Man is born"
+   },
+   {
+    "i": 41,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Voting: unanimity signals the general will; only the social compact needs unanimous consent.",
+    "anchor": "CHAPTER II THE FIRST SOCIETIES The most ancient of all"
+   },
+   {
+    "i": 42,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Elections by choice versus lot, compared with Venice and Geneva, and why monarchy needs neither.",
+    "anchor": "CHAPTER III THE RIGHT OF THE STRONGEST The strongest is"
+   },
+   {
+    "i": 43,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Roman comitia: how the curiae, centuries and tribes were formed and how they voted.",
+    "anchor": "CHAPTER IV SLAVERY Since no man has a natural authority"
+   },
+   {
+    "i": 44,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The tribunate preserves the laws, but becomes dangerous when it grows strong or usurps power.",
+    "anchor": "CHAPTER V THAT WE MUST ALWAYS GO BACK TO A"
+   },
+   {
+    "i": 45,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Dictatorship as a brief emergency remedy, its misuse, and the lessons of Rome's crises.",
+    "anchor": "CHAPTER VI THE SOCIAL COMPACT I suppose men to have"
+   },
+   {
+    "i": 46,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Censorship as the declaration of public judgment; morals depend on opinion, which laws shape.",
+    "anchor": "CHAPTER VII THE SOVEREIGN This formula shows us that the"
+   },
+   {
+    "i": 47,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Civil religion: the history of gods and politics, three kinds of religion, and a civic creed.",
+    "anchor": "CHAPTER VIII THE CIVIL STATE The passage from the state"
+   },
+   {
+    "i": 48,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "External relations are too vast for this work, so the author sets them aside.",
+    "anchor": "CONCLUSION Now that I have laid down the true principles"
+   },
+   {
+    "i": 49,
+    "label": "Preface",
+    "recap": "",
+    "note": "Preface to the Dijon prize discourse on the arts and sciences: the author's stance and boldness.",
+    "anchor": "PREFACE Of all human sciences the most useful and most"
+   }
+  ]
+ }
+}

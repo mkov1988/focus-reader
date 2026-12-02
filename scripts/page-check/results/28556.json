@@ -1,0 +1,202 @@
+{
+ "id": "28556",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Five part notes fixed: four did not match the text where their part begins, and one was empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing for state chapters such as Minnesota, not the 1876 Centennial events",
+   "index": 0,
+   "part_field": "note",
+   "old": "Centennial year 1876: Washington convention, Philadelphia headquarters, the July 4 Declaration of Rights, and responses to it.",
+   "new": "Contents listing for the state chapters, such as Minnesota's early teachers, legislative hearings and school suffrage.",
+   "anchor": "L. Mason--Dr. Sarah Munro--Rev. Dr. Corwin--Lavinia Godell, Lawyer--Angie King--Kate Kane"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the listed ayes are city clerks and board members, not legislators",
+   "index": 7,
+   "part_field": "note",
+   "old": "Roll of male legislators who voted yes on school suffrage at the 1873 Pennsylvania convention.",
+   "new": "Footnoted name lists from Pennsylvania, including the men voting in a contest over women as school directors.",
+   "anchor": "C. Knight, George Lear, John S. Mann, H. W. Patterson,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing (empty recap instead)",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "A New Jersey presbytery tries Rev. Dr. See for letting women speak from his pulpit.",
+   "anchor": "L. Wells, pastor of the Bethany Mission Chapel, presided, and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text covers the Indianapolis society's independent work, not a reception",
+   "index": 9,
+   "part_field": "note",
+   "old": "Mrs. John C. New's parlors host the reception for the 1880 national convention in Indianapolis.",
+   "new": "The Indianapolis suffrage society's independent work, its convention delegates and its 1880 public letter.",
+   "anchor": "C. New. From its origin the Indianapolis society has held"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with notes on speakers at an Indiana meeting",
+   "index": 10,
+   "part_field": "note",
+   "old": "Mrs. L. May Wheeler, a Massachusetts suffragist, settles in Indianapolis in 1883 and lectures across the state.",
+   "new": "Indiana suffrage meetings: reports, speakers' addresses and notes on leading workers.",
+   "anchor": "L. May Wheeler. [337] Besides these five-minute reports, addresses were"
+  }
+ ],
+ "page": {
+  "hook": "The decades-long American campaign for women's votes, told by the suffragists who lived it, opening in the Centennial year of 1876.",
+  "era": "1876 United States",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "thrilling"
+  ],
+  "pacing": "A dense, documentary history of reprinted speeches, petitions, resolutions, legal briefs and state-by-state reports, steady but talky, ending in a long index.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "suffrage",
+   "citizenship",
+   "law",
+   "petition",
+   "equality"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "L. Mason--Dr. Sarah Munro--Rev. Dr. Corwin--Lavinia Godell,",
+    "recap": "",
+    "note": "Centennial year 1876: Washington convention, Philadelphia headquarters, the July 4 Declaration of Rights, and responses to it.",
+    "anchor": "L. Mason--Dr. Sarah Munro--Rev. Dr. Corwin--Lavinia Godell, Lawyer--Angie King--Kate Kane"
+   },
+   {
+    "i": 1,
+    "label": "V. Waite, Elizabeth B. Schenck, Phoebe W. Couzins, Elizabeth",
+    "recap": "",
+    "note": "Opens the 1877–1879 chapter: renewed petitions for a sixteenth amendment and individual petitions to remove political disabilities.",
+    "anchor": "V. Waite, Elizabeth B. Schenck, Phoebe W. Couzins, Elizabeth Boynton"
+   },
+   {
+    "i": 2,
+    "label": "VI. Finally, There Is No Condition, Status In Life, Of Rich",
+    "recap": "",
+    "note": "The House committee's favorable report, giving six reasons for a federal suffrage amendment.",
+    "anchor": "VI. Finally, there is no condition, status in life, of"
+   },
+   {
+    "i": 3,
+    "label": "I. Bowditch, Mary F. Eastman, William Lloyd Garrison, Jr., Lucy",
+    "recap": "",
+    "note": "Footnote list of speakers at the Rhode Island convention, including Garrison, Lucy Stone and Susan B. Anthony.",
+    "anchor": "I. Bowditch, Mary F. Eastman, William Lloyd Garrison, jr., Lucy"
+   },
+   {
+    "i": 4,
+    "label": "L. Noyes, Miss Clara Noyes, James H. Chase, Peter Sanborn;",
+    "recap": "",
+    "note": "Footnote list of signers of the 1868 New Hampshire convention, including Concord families.",
+    "anchor": "L. Noyes, Miss Clara Noyes, James H. Chase, Peter Sanborn;"
+   },
+   {
+    "i": 5,
+    "label": "I. Clinical Instruction In Practical Medicine Demands An",
+    "recap": "",
+    "note": "Philadelphia medical faculty's formal remonstrance against women attending mixed clinical instruction in hospitals.",
+    "anchor": "I. Clinical instruction in practical medicine demands an examination of"
+   },
+   {
+    "i": 6,
+    "label": "III. By The Joint Participation, On The Part Of Male And Female",
+    "recap": "",
+    "note": "Third objection in the remonstrance: joint male-female instruction would harm respect and morals.",
+    "anchor": "III. By the joint participation, on the part of male"
+   },
+   {
+    "i": 7,
+    "label": "C. Knight, George Lear, John S. Mann, H. W. Patterson, T. H. B.",
+    "recap": "",
+    "note": "Roll of male legislators who voted yes on school suffrage at the 1873 Pennsylvania convention.",
+    "anchor": "C. Knight, George Lear, John S. Mann, H. W. Patterson,"
+   },
+   {
+    "i": 8,
+    "label": "L. Wells, Pastor Of The Bethany Mission Chapel, Presided,",
+    "recap": "",
+    "note": "",
+    "anchor": "L. Wells, pastor of the Bethany Mission Chapel, presided, and"
+   },
+   {
+    "i": 9,
+    "label": "C. New.",
+    "recap": "",
+    "note": "Mrs. John C. New's parlors host the reception for the 1880 national convention in Indianapolis.",
+    "anchor": "C. New. From its origin the Indianapolis society has held"
+   },
+   {
+    "i": 10,
+    "label": "L. May Wheeler.",
+    "recap": "",
+    "note": "Mrs. L. May Wheeler, a Massachusetts suffragist, settles in Indianapolis in 1883 and lectures across the state.",
+    "anchor": "L. May Wheeler. [337] Besides these five-minute reports, addresses were"
+   },
+   {
+    "i": 11,
+    "label": "I. To Give An Idea Of The Financial Interests Intrusted To",
+    "recap": "",
+    "note": "Women county superintendents' finances, legal duties, and work with teachers across ten Illinois counties.",
+    "anchor": "I. To give an idea of the financial interests intrusted"
+   },
+   {
+    "i": 12,
+    "label": "C. Mckinney Were Appointed By A Caucus Of Republican Women, To",
+    "recap": "",
+    "note": "Iowa Republican women's delegate credentials are accepted, then rejected by men at the Powesheik county convention.",
+    "anchor": "C. McKinney were appointed by a caucus of Republican women,"
+   },
+   {
+    "i": 13,
+    "label": "IV. Rule Of Construction.--The Constitution Declares That The",
+    "recap": "",
+    "note": "A New York legal brief argues the constitution's freedom-securing purpose means unlisted persons should not be treated as disfranchised.",
+    "anchor": "IV. RULE OF CONSTRUCTION.--The constitution declares that the object of"
+   },
+   {
+    "i": 14,
+    "label": "VI. Precedents.--The Legislature _has_ Repeatedly Corrected This",
+    "recap": "",
+    "note": "The brief cites New York laws extending the vote to aliens, swamp-land owners, and women taxpayers in towns.",
+    "anchor": "VI. PRECEDENTS.--The legislature _has_ repeatedly corrected this practice by express"
+   },
+   {
+    "i": 15,
+    "label": "VIII. Presidential Suffrage.--1. The Federal Constitution Provides",
+    "recap": "",
+    "note": "A legal opinion holds the federal constitution lets legislatures choose how electors are appointed, so state constitutions cannot limit it.",
+    "anchor": "VIII. PRESIDENTIAL SUFFRAGE.--1. The federal constitution provides that electors of"
+   },
+   {
+    "i": 16,
+    "label": "C. Burger, Mrs. A. R. Lovejoy, And Others.",
+    "recap": "",
+    "note": "Lists early Minnesota women supporters of suffrage and women elected as school superintendents across the state's counties.",
+    "anchor": "C. Burger, Mrs. A. R. Lovejoy, and others. [B.] Of"
+   }
+  ]
+ }
+}

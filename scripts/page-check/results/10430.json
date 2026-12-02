@@ -1,0 +1,80 @@
+{
+ "id": "10430",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Notes for the first two True History parts were misplaced: the voyage summary belonged to the Preface part, not the short translator's note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part is only a short translator's note on the True History, not an essay on history or the voyage",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens with the essay on writing history, then the narrator's voyage past the Pillars, a storm, the Moon war and a whale.",
+   "new": "A translator's note introducing the True History as a collection of playful lies mocking earlier writers.",
+   "anchor": "BOOK I. Lucian's True History is, as the author himself"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "note",
+   "kind": "mismatch",
+   "why": "This part covers the preface and the whole first voyage, not just the preface",
+   "new": "The preface admits the tales are deliberate lies, then the narrator sails past the Pillars, through a storm, into the Moon war and a whale."
+  }
+ ],
+ "page": {
+  "hook": "A satirist mocks the tall tales of historians, then sends his narrator on a wild voyage to the Moon.",
+  "era": "Second-century Greek world",
+  "voice": "other",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Plain and brisk throughout, mixing essay talk with fast adventure, though the early essays read talkier than the sea-and-air episodes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "satire",
+   "lies",
+   "voyage",
+   "history",
+   "philosophy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Morley on Lucian's life and earlier English translations, with a note on Francklin's edition and a sample of Lyttelton's dialogue.",
+    "anchor": "INTRODUCTION. Lucian, in Greek Loukianos, was a Syrian, born about"
+   },
+   {
+    "i": 1,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opens with the essay on writing history, then the narrator's voyage past the Pillars, a storm, the Moon war and a whale.",
+    "anchor": "BOOK I. Lucian's True History is, as the author himself"
+   },
+   {
+    "i": 2,
+    "label": "Preface",
+    "recap": "",
+    "note": "The preface admits the tales are deliberate lies and parodies of earlier travel writers.",
+    "anchor": "PREFACE. As athletics of all kinds hold it necessary, not"
+   },
+   {
+    "i": 3,
+    "label": "Book II",
+    "recap": "",
+    "note": "Escape from the whale, the Island of the Blessed, the Island of Dreams and a letter from Ulysses; ends with Menippus's flight to heaven.",
+    "anchor": "BOOK II. From this time our abode in the whale"
+   }
+  ]
+ }
+}

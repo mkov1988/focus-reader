@@ -1,0 +1,126 @@
+{
+ "id": "2801",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described the introduction as a biography instead of the book, and the last part's recap wrongly said a standing army was kept.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes the edition's introduction as if the book were a biography",
+   "old": "A biography of the English thinker James Harrington introduces his political blueprint for an ideal commonwealth.",
+   "new": "Harrington's 1656 blueprint for an English republic, arguing that political power follows the ownership of land."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the text says the army was disbanded, not kept standing",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The first years of the state bring a standing army, ended taxes, growing public revenue, the Archon's withdrawal, and his death and monument.",
+   "new": "The first years of the state see the army disbanded, taxes later ended, public revenue growing, the Archon's withdrawal, and his death and monument.",
+   "anchor": "And these are some of the most remarkable passages that"
+  }
+ ],
+ "page": {
+  "hook": "A biography of the English thinker James Harrington introduces his political blueprint for an ideal commonwealth.",
+  "era": "17th-century England, political theory",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Long, ornate and talky, with dense argument, quotation and digression that move slowly, relieved by a few vivid set pieces near the end.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "government",
+   "property",
+   "liberty",
+   "law",
+   "republic"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction to Oceana",
+    "recap": "A biography of James Harrington covering his family, schooling, travels, service to Charles I, imprisonment after publishing Oceana, and death in 1677.",
+    "note": "",
+    "anchor": "JAMES HARRINGTON, eldest son of Sir Sapcotes Harrington of Exton,"
+   },
+   {
+    "i": 1,
+    "label": "Two Periods of Prudence",
+    "recap": "Harrington contrasts ancient and modern prudence in defining government, arguing that power follows the balance of landed property, and sides with the ancients.",
+    "note": "",
+    "anchor": "JANOTTI, the most excellent describer of the Commonwealth of Venice,"
+   },
+   {
+    "i": 2,
+    "label": "Rise of Modern Prudence",
+    "recap": "The Preliminaries trace the fall of Rome and the feudal balance that shaped later monarchies, including the English one.",
+    "note": "",
+    "anchor": "In the second part I shall endeavor to show the"
+   },
+   {
+    "i": 3,
+    "label": "Debate on the Agrarian",
+    "recap": "In the Council of Legislators, a young lord argues against the proposed land-limit law, calling it unnecessary, dangerous and ruinous to families.",
+    "note": "",
+    "anchor": "Agrarian laws of all others have ever been the greatest"
+   },
+   {
+    "i": 4,
+    "label": "Case for a Land Cap",
+    "recap": "The case for capping landholding at a fixed yearly value, with arguments about trade, industry, dowries and marriage.",
+    "note": "",
+    "anchor": "“Nor (to come to the fifth assertion) is a political"
+   },
+   {
+    "i": 5,
+    "label": "Heckling the Venetian Ballot",
+    "recap": "Lord Epimonus mocks the Venetian ballot, which is described in detail, and the Archon defends the orders of the Senate.",
+    "note": "",
+    "anchor": "This, therefore, is the general order, whence those branches of"
+   },
+   {
+    "i": 6,
+    "label": "Government of Emporium",
+    "recap": "A description of the capital's two cities, covering wards, companies, aldermen, the lord mayor and the city's electoral divisions.",
+    "note": "",
+    "anchor": "The orders of this commonwealth, so far, or near so"
+   },
+   {
+    "i": 7,
+    "label": "Militia and Its Essays",
+    "recap": "The Archon ties the militia to the education of youth, explaining how citizens are levied and how essays are held.",
+    "note": "",
+    "anchor": "The Archon, being the greatest captain of his own, if"
+   },
+   {
+    "i": 8,
+    "label": "Immortality of Commonwealths",
+    "recap": "The Archon argues that a well-founded commonwealth has no internal cause of decay, so only its own flaws could destroy it.",
+    "note": "",
+    "anchor": "“Rome was said to be broken by her own weight,"
+   },
+   {
+    "i": 9,
+    "label": "Decree Proposed at the Halo",
+    "recap": "The model is promulgated, proposed to the people at the halo and ratified by vote, with the Archon taking up the magistracy.",
+    "note": "",
+    "anchor": "Much had been ventilated in private discourse, and the people"
+   },
+   {
+    "i": 10,
+    "label": "Early Years of Government",
+    "recap": "The first years of the state bring a standing army, ended taxes, growing public revenue, the Archon's withdrawal, and his death and monument.",
+    "note": "",
+    "anchor": "And these are some of the most remarkable passages that"
+   }
+  ]
+ }
+}

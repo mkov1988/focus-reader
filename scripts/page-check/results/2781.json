@@ -1,0 +1,126 @@
+{
+ "id": "2781",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three recaps had small factual errors: the rhino's skin, the broken spear, and the butterfly's boast.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The rhino's skin starts out tight and buttoned, not loose",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A Parsee cook bakes a cake on a Red Sea island, and a rude rhinoceros with a loose skin comes by.",
+   "new": "A Parsee cook bakes a cake on a Red Sea island, and a rude rhinoceros with a tight, buttoned-up skin comes by.",
+   "anchor": "ONCE upon a time, on an uninhabited island on the"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The spear breaks while fishing; she wants another sent",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A Neolithic girl, dissatisfied with her father's broken spear, tries to send word by drawing pictures.",
+   "new": "When her father's spear breaks while fishing, a Neolithic girl tries to send word home for another by drawing pictures.",
+   "anchor": "ONCE upon a most early time was a Neolithic man."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The butterfly boasts to his wife, not to tease Solomon",
+   "index": 7,
+   "part_field": "recap",
+   "old": "King Solomon is teased by a boastful butterfly while his many quarrelling queens trouble his household.",
+   "new": "King Solomon overhears a butterfly boasting to his wife, while his many quarrelling queens trouble his household.",
+   "anchor": "THIS, O my Best Beloved, is a story--a new and"
+  }
+ ],
+ "page": {
+  "hook": "Kipling's playful origin tales explain how the whale got his throat, the camel his hump, and more.",
+  "era": "once upon a time",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Each tale runs briskly on repeated refrains and comic set-pieces, though the ornate, playful prose and chatty address to the 'Best Beloved' stay constant throughout.",
+  "pace": 3,
+  "cast": [
+   "Elephant's Child, a curious young elephant who wants to know what the crocodile eats",
+   "Whale, a huge sea creature who has eaten nearly every fish",
+   "Shipwrecked Mariner, a resourceful sailor in blue canvas breeches and suspenders",
+   "Camel, an idle beast who answers everything with 'Humph!'",
+   "Djinn of All Deserts, a magician who rolls in on a cloud of dust",
+   "Parsee, a cook on a Red Sea island who bakes a cake"
+  ],
+  "themes": [
+   "curiosity",
+   "origins",
+   "cleverness",
+   "pride",
+   "bargains"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Hungry Whale",
+    "recap": "A whale who has eaten nearly every fish in the sea is advised by a clever small fish about a shipwrecked man.",
+    "note": "",
+    "anchor": "IN the sea, once upon a time, O my Best"
+   },
+   {
+    "i": 1,
+    "label": "A Cake Left Behind",
+    "recap": "A Parsee cook bakes a cake on a Red Sea island, and a rude rhinoceros with a loose skin comes by.",
+    "note": "",
+    "anchor": "ONCE upon a time, on an uninhabited island on the"
+   },
+   {
+    "i": 2,
+    "label": "Questions and Spankings",
+    "recap": "A curious young elephant is spanked by his relatives for his endless questions, so he sets out to learn what the crocodile eats.",
+    "note": "",
+    "anchor": "IN the High and Far-Off Times the Elephant, O Best"
+   },
+   {
+    "i": 3,
+    "label": "Hedgehog and Tortoise",
+    "recap": "A young painted jaguar tries to follow his mother's instructions for catching a hedgehog and a tortoise.",
+    "note": "",
+    "anchor": "THIS, O Best Beloved, is another story of the High"
+   },
+   {
+    "i": 4,
+    "label": "A Picture Message",
+    "recap": "A Neolithic girl, dissatisfied with her father's broken spear, tries to send word by drawing pictures.",
+    "note": "",
+    "anchor": "ONCE upon a most early time was a Neolithic man."
+   },
+   {
+    "i": 5,
+    "label": "The Magician's Play",
+    "recap": "The Eldest Magician sets each animal to its proper play, but a crab wanders off to amuse himself.",
+    "note": "",
+    "anchor": "BEFORE the High and Far-Off Times, O my Best Beloved,"
+   },
+   {
+    "i": 6,
+    "label": "The Wild Cat",
+    "recap": "In the days before any tame animals, a wild cat keeps aloof while the Woman bargains with the other beasts.",
+    "note": "",
+    "anchor": "HEAR and attend and listen; for this befell and behappened"
+   },
+   {
+    "i": 7,
+    "label": "A Boastful Butterfly",
+    "recap": "King Solomon is teased by a boastful butterfly while his many quarrelling queens trouble his household.",
+    "note": "",
+    "anchor": "THIS, O my Best Beloved, is a story--a new and"
+   }
+  ]
+ }
+}

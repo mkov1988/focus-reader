@@ -1,0 +1,115 @@
+{
+ "id": "33900",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "First part was the table of contents mislabeled as Chapter VI; era was empty; voice did not fit a treatise.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter VI",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter VI — (Supplementary).--Voices",
+   "new": "Contents",
+   "anchor": "Chapter VI (Supplementary).--Voices Technical terms 132 Soloists 133 Range and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing, not the voices chapter",
+   "index": 0,
+   "part_field": "note",
+   "old": "Supplementary chapter on the human voice: technical terms, vocal types and their ranges.",
+   "new": "Table of contents listing the chapters and their sections.",
+   "anchor": "Chapter VI (Supplementary).--Voices Technical terms 132 Soloists 133 Range and"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Russia, early 1900s"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a technical treatise, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "Rimsky-Korsakov teaches how to blend strings, winds, and brass into orchestral color.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, expository and technical, this treatise moves through principles and musical examples with little narrative drive, rewarding slow, careful study.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "orchestration",
+   "timbre",
+   "melody",
+   "harmony",
+   "voice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter VI — (Supplementary).--Voices",
+    "recap": "",
+    "note": "Supplementary chapter on the human voice: technical terms, vocal types and their ranges.",
+    "anchor": "Chapter VI (Supplementary).--Voices Technical terms 132 Soloists 133 Range and"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "General review of the orchestral groups, their sizes, ranges and tonal qualities.",
+    "anchor": "Chapter I. GENERAL REVIEW OF ORCHESTRAL GROUPS. A. Stringed Instruments. The following is the formation"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "How melody is carried by strings, winds, brass and combined groups.",
+    "anchor": "Chapter II. MELODY. Whether it be long or short, a"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Harmony: how chords are distributed and doubled across string, wind, brass and mixed groups.",
+    "anchor": "Chapter III. HARMONY. General observations. The art of orchestration demands"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Orchestral composition: varied scorings of the same music, tutti, solo writing, crescendo and colour.",
+    "anchor": "Chapter IV. COMPOSITION OF THE ORCHESTRA. Different ways of orchestrating the same music. There are"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Combining the human voice with the orchestra, including the stage band.",
+    "anchor": "Chapter V. COMBINATION OF THE HUMAN VOICE WITH ORCHESTRA. THE STAGE BAND. Orchestral accompaniment of solo voices. General remarks. In"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI — (Supplementary)",
+    "recap": "",
+    "note": "Supplementary chapter on voices: soloists, vocal combinations and the chorus.",
+    "anchor": "Chapter VI (Supplementary). VOICES. Technical Terms. Among all the confused"
+   }
+  ]
+ }
+}

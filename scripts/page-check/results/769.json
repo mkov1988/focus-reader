@@ -1,0 +1,98 @@
+{
+ "id": "769",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty; the last chapter's note gave away Rikiu's death.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Meiji Japan, written 1906"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away how the book's closing story of Rikiu ends",
+   "index": 6,
+   "part_field": "note",
+   "old": "The tea-masters' influence on art and conduct, and Rikiu's death at Hideyoshi's command.",
+   "new": "The tea-masters' influence on art and conduct, closing with the story of Rikiu and Hideyoshi.",
+   "anchor": "VII. Tea-Masters In religion the Future is behind us. In"
+  }
+ ],
+ "page": {
+  "hook": "A slender meditation on how a simple cup of tea became a whole philosophy of beauty.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Discursive and ornate, the essays move through reflections, anecdotes, and quoted verse at a measured pace, growing more tense and dramatic in the final tea-ceremony section.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "tea",
+   "beauty",
+   "simplicity",
+   "Zen",
+   "art"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. The Cup Of Humanity",
+    "recap": "",
+    "note": "Tea as a cult of the imperfect, its history, and its place in East-West understanding.",
+    "anchor": "I. The Cup of Humanity Tea began as a medicine"
+   },
+   {
+    "i": 1,
+    "label": "II. The Schools Of Tea.",
+    "recap": "",
+    "note": "The three historical schools of tea preparation (boiled, whipped, steeped) and Luwuh's Chaking, the first code of tea.",
+    "anchor": "II. The Schools of Tea. Tea is a work of"
+   },
+   {
+    "i": 2,
+    "label": "III. Taoism And Zennism",
+    "recap": "",
+    "note": "Taoist and Zen philosophy, their figures, and how they shaped the ideals behind tea.",
+    "anchor": "III. Taoism and Zennism The connection of Zennism with tea"
+   },
+   {
+    "i": 3,
+    "label": "IV. The Tea-Room",
+    "recap": "",
+    "note": "The Japanese tea-room's design, its garden path, and its principles of simplicity and change.",
+    "anchor": "IV. The Tea-Room To European architects brought up on the"
+   },
+   {
+    "i": 4,
+    "label": "V. Art Appreciation",
+    "recap": "",
+    "note": "Art appreciation through the parable of the harp, the need for sympathy, and the dangers of vanity.",
+    "anchor": "V. Art Appreciation Have you heard the Taoist tale of"
+   },
+   {
+    "i": 5,
+    "label": "VI. Flowers",
+    "recap": "",
+    "note": "The place of flowers in human life, the cruelty of flower-masters, and the art of flower arrangement.",
+    "anchor": "VI. Flowers In the trembling grey of a spring dawn,"
+   },
+   {
+    "i": 6,
+    "label": "VII. Tea-Masters",
+    "recap": "",
+    "note": "The tea-masters' influence on art and conduct, and Rikiu's death at Hideyoshi's command.",
+    "anchor": "VII. Tea-Masters In religion the Future is behind us. In"
+   }
+  ]
+ }
+}

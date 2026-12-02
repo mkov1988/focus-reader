@@ -1,0 +1,150 @@
+{
+ "id": "833",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, the voice should be other for a treatise, and part 8's title and recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Late nineteenth-century America"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an economic treatise, not narrated",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on pecuniary selection, not sport",
+   "index": 8,
+   "part_field": "label",
+   "old": "Sport, Duels, and Prowess",
+   "new": "Pecuniary Selection and Archaic Traits",
+   "anchor": "The leisure class lives by the industrial community rather than"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on pecuniary selection, not sport",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Warlike prowess, duels, athletics and hunting are examined as leisure-class survivals of predatory habits.",
+   "new": "The leisure class is sifted for acquisitive aptitudes, and surviving predatory traits are traced through duels, athletics, sport and hunting.",
+   "anchor": "The leisure class lives by the industrial community rather than"
+  }
+ ],
+ "page": {
+  "hook": "Veblen dissects how the leisure class turns idleness and waste into status.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate argument in long sentences with few concrete scenes, so it reads as talky and slow, though its ideas build steadily.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "status",
+   "waste",
+   "leisure",
+   "emulation",
+   "class"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Leisure Class Defined",
+    "recap": "Veblen describes leisure classes exempt from industry in feudal societies, reserved for warfare, priesthood, government and sport.",
+    "note": "",
+    "anchor": "The institution of a leisure class is found in its"
+   },
+   {
+    "i": 1,
+    "label": "Ownership and the Leisure Class",
+    "recap": "Leisure and private ownership are traced to the same economic forces, turning the inquiry to ownership's origin as a conventional right.",
+    "note": "",
+    "anchor": "In the sequence of cultural evolution the emergence of a"
+   },
+   {
+    "i": 2,
+    "label": "Leisure as Social Currency",
+    "recap": "Conspicuous idleness becomes the readiest proof of wealth, productive labour grows disreputable, and leisure becomes a marker of status.",
+    "note": "",
+    "anchor": "During the predatory stage proper, and especially during the earlier"
+   },
+   {
+    "i": 3,
+    "label": "Vicarious Consumption Begins",
+    "recap": "Servants and household members consume and display goods on the master's behalf, extending his reputability through visible spending.",
+    "note": "",
+    "anchor": "In what has been said of the evolution of the"
+   },
+   {
+    "i": 4,
+    "label": "Pecuniary Canons of Taste",
+    "recap": "Judgments of beauty are argued to follow the principle of waste, often disguising a demand for costliness.",
+    "note": "",
+    "anchor": "The caution has already been repeated more than once, that"
+   },
+   {
+    "i": 5,
+    "label": "Cheapness Judged Disreputable",
+    "recap": "People come to scorn inexpensive goods as worthless and to prize costly display even in private life.",
+    "note": "",
+    "anchor": "While men may have set out with disapproving an inexpensive"
+   },
+   {
+    "i": 6,
+    "label": "Dress as Visible Standing",
+    "recap": "Dress is the clearest sign of pecuniary standing, valued less for protection than for showing the wearer does not labour.",
+    "note": "",
+    "anchor": "It will in place, by way of illustration, to show"
+   },
+   {
+    "i": 7,
+    "label": "Institutions Lag Behind Circumstances",
+    "recap": "Institutions adapt slowly to changing conditions, and the leisure class's shelter from economic pressure makes it conservative.",
+    "note": "",
+    "anchor": "The life of man in society, just like the life"
+   },
+   {
+    "i": 8,
+    "label": "Sport, Duels, and Prowess",
+    "recap": "Warlike prowess, duels, athletics and hunting are examined as leisure-class survivals of predatory habits.",
+    "note": "",
+    "anchor": "The leisure class lives by the industrial community rather than"
+   },
+   {
+    "i": 9,
+    "label": "Sacred Holidays as Tribute",
+    "recap": "Holidays and fasts are described as days of vicarious leisure set apart for a deity, with ordinary activity forbidden.",
+    "note": "",
+    "anchor": "This requirement of conspicuous waste and of ceremonial cleanness from"
+   },
+   {
+    "i": 10,
+    "label": "Devoutness in Industrial Life",
+    "recap": "Devout habits are predicted to fade among modern industrial workers while surviving among the idle and the dependent.",
+    "note": "",
+    "anchor": "It may not appear without reflection how these devout observances"
+   },
+   {
+    "i": 11,
+    "label": "Learning and Its Origins",
+    "recap": "Learning is traced to priestly ritual and magic, and higher schools are presented as leisure-class institutions with ceremonial habits.",
+    "note": "",
+    "anchor": "To the end that suitable habits of thought on certain"
+   }
+  ]
+ }
+}

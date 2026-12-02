@@ -1,0 +1,274 @@
+{
+ "id": "55822",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a place instead of a time. Notes for Chapters VIII–X were shifted onto the wrong chapters, and Chapters XI–XII had no notes. One title was a garbled mid-chapter fragment.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time",
+   "old": "Melanesia, New Guinea",
+   "new": "Early 20th century, 1915–1918"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Chapter X, not the halt on Muwa",
+   "index": 9,
+   "part_field": "note",
+   "old": "Covers shipwreck beliefs, flying witches and the kayga'u mist magic, told partly through a sailor's narrative.",
+   "new": "The fleet's first stop on the sandbank of Muwa, with its food distribution and the Kula magic performed there.",
+   "anchor": "CHAPTER VIII THE FIRST HALT OF THE FLEET ON MUWA"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Chapter XI, not the crossing of Pilolu",
+   "index": 10,
+   "part_field": "note",
+   "old": "Arrival in the Amphletts: partnerships, pottery making and trade, and the social rules of the Kula.",
+   "new": "The crossing of the Pilolu sea: sailing, the scenery ahead, and native myths and beliefs about the sea and its dangers.",
+   "anchor": "CHAPTER IX SAILING ON THE SEA-ARM OF PILOLU I Now"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Chapter XII, not shipwreck beliefs",
+   "index": 11,
+   "part_field": "note",
+   "old": "Passes Fergusson's coast toward Tewara, with the Gumagabu story and an account of Trobriand myth.",
+   "new": "Beliefs about shipwreck, flying witches and kayga'u mist magic, told partly through a sailor's narrative.",
+   "anchor": "CHAPTER X THE STORY OF SHIPWRECK I In this chapter"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Arrival in the Amphletts: partnerships, pottery making and trade, and the social rules of the Kula.",
+   "anchor": "CHAPTER XI IN THE AMPHLETTS--SOCIOLOGY OF THE KULA I Our"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "Passing Fergusson's coast to Tewara and Sanaroa, with the Gumagabu story and an account of Kula mythology.",
+   "anchor": "CHAPTER XII IN TEWARA AND SANAROA--MYTHOLOGY OF THE KULA I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-chapter",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chapter VII — The Magic Over The Four Coco-Nuts In The Canoe Is Not",
+   "new": "Chapter XX (continued)",
+   "anchor": "Chapter VII). The magic over the four coco-nuts in the"
+  }
+ ],
+ "page": {
+  "hook": "Life among Pacific islanders whose grand ceremonial exchange of shell valuables binds distant peoples together.",
+  "era": "Melanesia, New Guinea",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Expository and unhurried, with long ethnographic description and theory, briefly enlivened by vivid ceremony, myths and spell texts.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "exchange",
+   "magic",
+   "ritual",
+   "kinship",
+   "seafaring"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Frazer praises Malinowski's fieldwork and argues that magic and the Kula show economic life is not mere self-interest.",
+    "anchor": "PREFACE By Sir James G. Frazer My esteemed friend, Dr."
+   },
+   {
+    "i": 1,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Malinowski explains his field method, his expeditions, and the aims of ethnography, and thanks his patrons and helpers.",
+    "anchor": "FOREWORD By the Author Ethnology is in the sadly ludicrous,"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Surveys the peoples of the Kula district, with their landscapes, customs and sorcery, across the Massim, Dobu and Amphlett areas.",
+    "anchor": "CHAPTER I THE COUNTRY AND INHABITANTS OF THE KULA DISTRICT"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Describes the Trobriand Islanders: their women, chieftainship, gardening, magic, sorcery, and the spirits of the dead.",
+    "anchor": "CHAPTER II THE NATIVES OF THE TROBRIAND ISLANDS I Leaving"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Begins defining the Kula as an exchange of red shell necklaces and white armshells, and describes these valuables.",
+    "anchor": "CHAPTER III THE ESSENTIALS OF THE KULA I Having thus"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Explains the canoe's personal character, its technical parts, and the social organisation of its building and ownership.",
+    "anchor": "CHAPTER IV CANOES AND SAILING I A canoe is an"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Follows the ceremonial building of a sea-going canoe in two stages, with spells and communal labour.",
+    "anchor": "CHAPTER V THE CEREMONIAL BUILDING OF A WAGA I The"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers the canoe launching and regatta, the sagali feast, builders' payments, kabigidoya visits, and a survey of gifts and trade.",
+    "anchor": "CHAPTER VI LAUNCHING OF A CANOE AND CEREMONIAL VISITING--TRIBAL ECONOMICS"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Sets the scene at Sinaketa and describes the preparations, taboos and magic that precede an overseas expedition.",
+    "anchor": "CHAPTER VII THE DEPARTURE OF AN OVERSEAS EXPEDITION We have"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers shipwreck beliefs, flying witches and the kayga'u mist magic, told partly through a sailor's narrative.",
+    "anchor": "CHAPTER VIII THE FIRST HALT OF THE FLEET ON MUWA"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Arrival in the Amphletts: partnerships, pottery making and trade, and the social rules of the Kula.",
+    "anchor": "CHAPTER IX SAILING ON THE SEA-ARM OF PILOLU I Now"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Passes Fergusson's coast toward Tewara, with the Gumagabu story and an account of Trobriand myth.",
+    "anchor": "CHAPTER X THE STORY OF SHIPWRECK I In this chapter"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI IN THE AMPHLETTS--SOCIOLOGY OF THE KULA I Our"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII IN TEWARA AND SANAROA--MYTHOLOGY OF THE KULA I"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Magic rites on Sarubwoyna beach before entering Dobu, including beauty, safety and conch-shell spells and their meaning.",
+    "anchor": "CHAPTER XIII ON THE BEACH OF SARUBWOYNA I When the"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The Dobu exchange: kinds of gifts, solicitory gifts, intermediary trade, and the social rules governing Kula transactions.",
+    "anchor": "CHAPTER XIV THE KULA IN DOBU--TECHNICALITIES OF THE EXCHANGE I"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The return journey, kaloma shell fishing and manufacture, and the homecoming to Sinaketa with the valuables.",
+    "anchor": "CHAPTER XV THE JOURNEY HOME--THE FISHING AND WORKING OF THE"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The Dobuan fleet's return visit to Sinaketa: its reception, trade, departure, and the tally of armshells.",
+    "anchor": "CHAPTER XVI THE RETURN VISIT OF THE DOBUANS TO SINAKETA"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "A general theory of magic: its origins, forms, spell and rite, and its place in systematic enterprises.",
+    "anchor": "CHAPTER XVII MAGIC AND THE KULA I In treating of"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Linguistic analysis of magical spells, showing how words, sounds and mythic allusions are believed to carry power.",
+    "anchor": "CHAPTER XVIII THE POWER OF WORDS IN MAGIC--SOME LINGUISTIC DATA"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Inland Kula within the Trobriands, including the chief To'uluwa's exchanges, and how Kula communities differ across districts.",
+    "anchor": "CHAPTER XIX THE INLAND KULA I After the somewhat long"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The north-eastern Kula toward Kitava: its expeditions, the youlawada custom, and mortuary distributions called so'i.",
+    "anchor": "CHAPTER XX EXPEDITIONS BETWEEN KIRIWINA AND KITAVA I The subject"
+   },
+   {
+    "i": 22,
+    "label": "Chapter VII — The Magic Over The Four Coco-Nuts In The Canoe Is Not",
+    "recap": "",
+    "note": "Magic before departure, including the coco-nut rite that is not performed in Kiriwina.",
+    "anchor": "Chapter VII). The magic over the four coco-nuts in the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "The remaining branches of the Kula ring, its southern and eastern links, and trading offshoots from Kavataria and Kayleula.",
+    "anchor": "CHAPTER XXI THE REMAINING BRANCHES AND OFFSHOOTS OF THE KULA"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Closing reflections on the Kula as a novel institution, its valuables, and the aims of ethnology.",
+    "anchor": "CHAPTER XXII THE MEANING OF THE KULA We have been"
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "201",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: part 2's recap skipped the irregular-figures section where that part begins; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on irregular figures, which the recap leaves out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A movement to bring colour into Flatland unsettles the caste order, and the priests and authorities move to keep control of society.",
+   "new": "The narrator describes how irregular figures are treated, then recounts a past movement to bring colour into Flatland that threatened its order.",
+   "anchor": "But I find myself digressing into the subject of Irregularities,"
+  }
+ ],
+ "page": {
+  "hook": "A square living in a two-dimensional world glimpses the shocking truth of a third dimension.",
+  "era": "a two-dimensional world",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Talky, satirical and digressive in its long opening survey of Flatland, then quickening into dialogue-driven visions that build toward the narrator's reckoning with the wider world.",
+  "pace": 2,
+  "cast": [
+   "Square, a respectable professional and the narrator of the memoir",
+   "Sphere, a being of three dimensions who appears as a Circle in Flatland",
+   "Lineland Monarch, a king in a one-dimensional world who cannot see beyond his line",
+   "Wife, the narrator's wife, a Woman in Flatland",
+   "Grandson, the narrator's young Hexagon grandson",
+   "President, the Circle who presides over the Council"
+  ],
+  "themes": [
+   "perception",
+   "dimension",
+   "society",
+   "dogma",
+   "class"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Square's Flat World",
+    "recap": "A Square introduces his two-dimensional world, where shapes are seen only as lines and a person's social rank is written in their angles.",
+    "note": "",
+    "anchor": "I call our world Flatland, not because we call it"
+   },
+   {
+    "i": 1,
+    "label": "Houses, Women, and Rank",
+    "recap": "The narrator explains the dangers of sharp angles, the strict rules governing women, and how geometric rank orders every part of Flatland society.",
+    "note": "",
+    "anchor": "Square and triangular houses are not allowed, and for this"
+   },
+   {
+    "i": 2,
+    "label": "Colour and the Priests",
+    "recap": "A movement to bring colour into Flatland unsettles the caste order, and the priests and authorities move to keep control of society.",
+    "note": "",
+    "anchor": "But I find myself digressing into the subject of Irregularities,"
+   },
+   {
+    "i": 3,
+    "label": "A Dream of Lines",
+    "recap": "The narrator dreams of a one-dimensional kingdom and tries to talk with its monarch, who cannot imagine any direction beyond his own line.",
+    "note": "",
+    "anchor": "Section 13. How I had a Vision of Lineland It"
+   },
+   {
+    "i": 4,
+    "label": "A Visitor at the Turn",
+    "recap": "As a new millennium begins, a perfect Circle appears in the narrator's study and claims to come from a realm beyond Flatland.",
+    "note": "",
+    "anchor": "It was the last day of the 1999th year of"
+   },
+   {
+    "i": 5,
+    "label": "Beyond the Plane",
+    "recap": "The visitor struggles to make the narrator grasp the idea of height, and the narrator holds fast to what he knows.",
+    "note": "",
+    "anchor": "\"Monster,\" I shrieked, \"be thou juggler, enchanter, dream, or devil,"
+   },
+   {
+    "i": 6,
+    "label": "The View from Above",
+    "recap": "The narrator sees his own world from a new vantage and learns what the visitor wants carried back to Flatland.",
+    "note": "",
+    "anchor": "\"Here we descend,\" said my Guide. It was now morning,"
+   },
+   {
+    "i": 7,
+    "label": "Telling the Truth",
+    "recap": "Back in Flatland, the narrator tries to spread what he has learned, facing his family's doubt and the authorities' suspicion.",
+    "note": "",
+    "anchor": "My failure with my Grandson did not encourage me to"
+   }
+  ]
+ }
+}

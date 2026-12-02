@@ -1,0 +1,129 @@
+{
+ "id": "1301",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Notes for the three chapter-list parts were wrong or empty, and the Volume III note described the text instead of its content.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is Volume I's chapter list, not the narrative",
+   "index": 0,
+   "part_field": "note",
+   "old": "Louis XV's smallpox illness at Versailles in May 1774 and the court's anxieties over his last rites.",
+   "new": "Chapter list for Volume I, from the death of Louis XV to the fall of the Bastille.",
+   "anchor": "VOLUME I. THE BASTILLE BOOK 1.I. DEATH OF LOUIS XV."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter list for Volume II, from the Feast of Pikes and Nanci through the years of the Constitution.",
+   "anchor": "VOLUME II. THE CONSTITUTION BOOK 2.I. THE FEAST OF PIKES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter list for Volume III, from the September days and the king's trial through the Terror.",
+   "anchor": "VOLUME III. THE GUILLOTINE BOOK 3.I. SEPTEMBER Chapter 3.1.I. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the text, not what the part covers",
+   "index": 7,
+   "part_field": "note",
+   "old": "Opens the volume with a Goethe epigraph, leading into the September 1792 chapters.",
+   "new": "The September 1792 massacres, the Convention, the king's trial, and the Terror that follows.",
+   "anchor": "VOLUME III. THE GUILLOTINE Alle Freiheits-Apostel, sie waren mir immer"
+  }
+ ],
+ "page": {
+  "hook": "Carlyle's thunderous history sweeps from a dying king's court through mobs, guillotines, and revolution.",
+  "era": "18th-century France",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Carlyle's prose is ornate, digressive and ironic, pausing for asides and portraits, but it bursts into vivid, fast-moving scenes of crowds, battles and executions.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "revolution",
+   "monarchy",
+   "violence",
+   "power",
+   "fate"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I — The Bastille",
+    "recap": "",
+    "note": "Louis XV's smallpox illness at Versailles in May 1774 and the court's anxieties over his last rites.",
+    "anchor": "VOLUME I. THE BASTILLE BOOK 1.I. DEATH OF LOUIS XV."
+   },
+   {
+    "i": 1,
+    "label": "Volume II — The Constitution",
+    "recap": "",
+    "note": "",
+    "anchor": "VOLUME II. THE CONSTITUTION BOOK 2.I. THE FEAST OF PIKES"
+   },
+   {
+    "i": 2,
+    "label": "Volume III — The Guillotine",
+    "recap": "",
+    "note": "",
+    "anchor": "VOLUME III. THE GUILLOTINE BOOK 3.I. SEPTEMBER Chapter 3.1.I. The"
+   },
+   {
+    "i": 3,
+    "label": "Volume I — The Bastille",
+    "recap": "",
+    "note": "The dying king's fear of death, his last days, and his burial at Saint-Denis.",
+    "anchor": "VOLUME I. THE BASTILLE BOOK 1.I. DEATH OF LOUIS XV."
+   },
+   {
+    "i": 4,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Defines 'French Revolution' and reflects on the Constituent Assembly's labours and its doomed task.",
+    "anchor": "BOOK VI. CONSOLIDATION Chapter 1.6.I. Make the Constitution. Here perhaps"
+   },
+   {
+    "i": 5,
+    "label": "Book VII",
+    "recap": "",
+    "note": "The Seigneurs' failed resistance, bread queues and hunger, the press and street speech, and the women's march to Versailles.",
+    "anchor": "BOOK VII. THE INSURRECTION OF WOMEN Chapter 1.7.I. Patrollotism. No,"
+   },
+   {
+    "i": 6,
+    "label": "Volume II",
+    "recap": "",
+    "note": "The Assembly's constitutional debates, Mirabeau, assignats, the Jacobin Club, and the 1790 federation and oath-swearing.",
+    "anchor": "VOLUME II. THE CONSTITUTION Mauern seh ich’ gestürzt, und Mauern"
+   },
+   {
+    "i": 7,
+    "label": "Volume III",
+    "recap": "",
+    "note": "Opens the volume with a Goethe epigraph, leading into the September 1792 chapters.",
+    "anchor": "VOLUME III. THE GUILLOTINE Alle Freiheits-Apostel, sie waren mir immer"
+   }
+  ]
+ }
+}

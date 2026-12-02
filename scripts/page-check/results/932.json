@@ -1,0 +1,120 @@
+{
+ "id": "932",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place, not a time; the cast revealed the twins secret early; the final part's title gave away the narrator's flight.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time period",
+   "old": "unnamed gloomy countryside",
+   "new": "An autumn, early nineteenth century"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "that they are twins is revealed only later, at the vault",
+   "index": 2,
+   "old": "Lady Madeline Usher, Roderick's twin sister, who is gravely ill",
+   "new": "Lady Madeline Usher, Roderick's sister, who is gravely ill"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "next-part title reveals the narrator flees the house",
+   "index": 7,
+   "part_field": "label",
+   "old": "Flight From the Mansion",
+   "new": "The Blood-Red Moon",
+   "anchor": "From that chamber, and from that mansion, I fled aghast."
+  }
+ ],
+ "page": {
+  "hook": "A man answers a boyhood friend's desperate summons to a decaying mansion where dread seeps from the very walls.",
+  "era": "unnamed gloomy countryside",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "The opening is slow and ornate, steeped in atmosphere and dread, then the story quickens through an eerie storm-lit night toward its swift, dramatic end.",
+  "pace": 4,
+  "cast": [
+   "Narrator, an unnamed visitor who rides to the house and tells the tale",
+   "Roderick Usher, the melancholy, ill master of the house and the narrator's boyhood friend",
+   "Lady Madeline Usher, Roderick's twin sister, who is gravely ill",
+   "The physician, an uneasy man the narrator meets on the staircase",
+   "The valet, a silent servant who guides the narrator through the halls"
+  ],
+  "themes": [
+   "Dread",
+   "Madness",
+   "Decay",
+   "Isolation",
+   "Death"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Approaching a Gloomy Estate",
+    "recap": "A lone traveler rides through dreary country toward an old house that fills him with an unaccountable sense of dread.",
+    "note": "",
+    "anchor": "During the whole of a dull, dark, and soundless day"
+   },
+   {
+    "i": 1,
+    "label": "A Summons From an Old Friend",
+    "recap": "A letter from a boyhood companion in distress persuades the narrator to visit the house for some weeks.",
+    "note": "",
+    "anchor": "Nevertheless, in this mansion of gloom I now proposed to"
+   },
+   {
+    "i": 2,
+    "label": "Meeting the Master",
+    "recap": "The narrator finds his old friend greatly changed by illness, in a vast and gloomy room that deepens the oppressive mood.",
+    "note": "",
+    "anchor": "The room in which I found myself was very large"
+   },
+   {
+    "i": 3,
+    "label": "The Sister Glimpsed",
+    "recap": "Usher speaks of his ailing sister and his fear of being the last of his line, while she passes through the room.",
+    "note": "",
+    "anchor": "He admitted, however, although with hesitation, that much of the"
+   },
+   {
+    "i": 4,
+    "label": "A Temporary Resting Place",
+    "recap": "Usher announces a death in the house and plans to keep the body in a vault before burial, and the narrator helps.",
+    "note": "",
+    "anchor": "I could not help thinking of the wild ritual of"
+   },
+   {
+    "i": 5,
+    "label": "Restless Hours at Night",
+    "recap": "During a storm the narrator cannot sleep, hears low uncertain sounds, and feels his unease growing heavier.",
+    "note": "",
+    "anchor": "It was, especially, upon retiring to bed late in the"
+   },
+   {
+    "i": 6,
+    "label": "Reading Aloud by Lamplight",
+    "recap": "Usher comes to the narrator's room, and the narrator reads an old romance aloud to calm his agitated friend.",
+    "note": "",
+    "anchor": "The antique volume which I had taken up was the"
+   },
+   {
+    "i": 7,
+    "label": "Flight From the Mansion",
+    "recap": "The night grows wilder as the narrator is driven to escape the house under a blood-red moon.",
+    "note": "",
+    "anchor": "From that chamber, and from that mansion, I fled aghast."
+   }
+  ]
+ }
+}

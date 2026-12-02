@@ -1,0 +1,124 @@
+{
+ "id": "10741",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and the chapter notes were shifted one part off, leaving the last chapter with none.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mid-nineteenth-century Germany"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the three-way division comes in Chapter I",
+   "index": 0,
+   "part_field": "note",
+   "old": "Sorts human advantages into three kinds: what a man is, what he has, and how others regard him.",
+   "new": "Defines the wisdom of life as the art of living as happily as possible, and sets out the book's aim.",
+   "anchor": "INTRODUCTION. In these pages I shall speak of _The Wisdom"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter II, not the division",
+   "index": 1,
+   "part_field": "note",
+   "old": "Argues that personality, health, cheerfulness and intellect are the main sources of happiness, and that boredom is a danger.",
+   "new": "Divides what shapes a person's lot into what he is, what he has, and how others regard him, and argues the first matters most.",
+   "anchor": "CHAPTER I. DIVISION OF THE SUBJECT. Aristotle[1] divides the blessings"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes property, but this chapter is on personality",
+   "index": 2,
+   "part_field": "note",
+   "old": "Considers wealth, its limited worth, how inherited and earned money differ, and the freedom independence brings.",
+   "new": "Argues that personality, health, cheerfulness and intellect are the main sources of happiness, and that boredom is a danger.",
+   "anchor": "CHAPTER II. PERSONALITY, OR WHAT A MAN IS. We have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes position, but this chapter is on property",
+   "index": 3,
+   "part_field": "note",
+   "old": "Examines reputation, pride, rank, honor and fame, criticizing over-concern with others' opinion and the code of the duel.",
+   "new": "Considers wealth, its limited worth, how inherited and earned money differ, and the freedom independence brings.",
+   "anchor": "CHAPTER III. PROPERTY, OR WHAT A MAN HAS. Epicurus divides"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for this chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Examines reputation, pride, rank, honor and fame, criticizing over-concern with others' opinion and the code of the duel.",
+   "anchor": "CHAPTER IV. POSITION, OR A MAN'S PLACE IN THE ESTIMATION"
+  }
+ ],
+ "page": {
+  "hook": "Schopenhauer's shrewd guide to ordering life for happiness, weighing what a man is, has, and seems.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "The essay moves at a measured pace, with long argued paragraphs, learned quotations and sharp asides that give the prose an ornate, opinionated tone.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "happiness",
+   "character",
+   "wealth",
+   "honor",
+   "fame"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sorts human advantages into three kinds: what a man is, what he has, and how others regard him.",
+    "anchor": "INTRODUCTION. In these pages I shall speak of _The Wisdom"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that personality, health, cheerfulness and intellect are the main sources of happiness, and that boredom is a danger.",
+    "anchor": "CHAPTER I. DIVISION OF THE SUBJECT. Aristotle[1] divides the blessings"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Considers wealth, its limited worth, how inherited and earned money differ, and the freedom independence brings.",
+    "anchor": "CHAPTER II. PERSONALITY, OR WHAT A MAN IS. We have"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Examines reputation, pride, rank, honor and fame, criticizing over-concern with others' opinion and the code of the duel.",
+    "anchor": "CHAPTER III. PROPERTY, OR WHAT A MAN HAS. Epicurus divides"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. POSITION, OR A MAN'S PLACE IN THE ESTIMATION"
+   }
+  ]
+ }
+}

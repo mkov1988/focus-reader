@@ -1,0 +1,142 @@
+{
+ "id": "78015",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 8's title and recap gave away a death in the party; rewritten to hold it back.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away a death before the part is read",
+   "index": 8,
+   "part_field": "label",
+   "old": "A grave at Gagee",
+   "new": "A change at Gagee",
+   "anchor": "Hitherto our journey had been one of the most agreeable that could be"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells of the illness and burial this part reveals",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Illness overtakes a member of the party and the villagers give them ground and help for a burial.",
+   "new": "After weeks of delight in the desert air and new sights, the journey takes a turn none of the party were prepared for.",
+   "anchor": "Hitherto our journey had been one of the most agreeable that could be"
+  }
+ ],
+ "page": {
+  "hook": "The caravan sets out across the Nubian desert by camel, bound through jackal hunts and ancient temples toward Khartoum and the two Niles.",
+  "era": "1850s Nubian desert",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Short diary-like entries move quickly from one sight to the next, but stretches of measurements, taxation figures and antiquarian detail slow the middle chapters.",
+  "pace": null,
+  "cast": [
+   "George Melly, a young Englishman travelling with his family and writing down everything he sees",
+   "Daireh, the party's dragoman, up before dawn every morning and a fine teller of desert stories",
+   "Latiffe Pasha, the splendidly dressed Governor of the Soudan, who promises them everything they ask for",
+   "Ali Bey Hassib, Governor of Berber, who follows in their wake and smooths the road ahead",
+   "Mahomet, one of three servants whose loyalty the narrator never stops praising"
+  ],
+  "themes": [
+   "travel",
+   "endurance",
+   "empire",
+   "curiosity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Loading the caravan",
+    "recap": "The camels arrive hours late and eleven of them are loaded with tents, water casks and a hen-coop before a crowd of onlookers.",
+    "note": "",
+    "anchor": "The bargain for conveying us across the desert had already been struck,"
+   },
+   {
+    "i": 1,
+    "label": "Camp at four o'clock",
+    "recap": "The daily routine of the desert camp, from the dragoman rising in the dark to the hard business of waking the Bedouins.",
+    "note": "",
+    "anchor": "Our mode of living in the desert possessed features that require to be"
+   },
+   {
+    "i": 2,
+    "label": "Days at Dongola",
+    "recap": "Laid up with inflamed eyes, the narrator recovers and pays repeated calls on a well-travelled governor.",
+    "note": "",
+    "anchor": "During the first two days of the four we unwillingly passed at Dongola,"
+   },
+   {
+    "i": 3,
+    "label": "Pyramids at Gebel Berkel",
+    "recap": "Ruined temples and stone pyramids stand at the foot of a flat-topped mountain with a vast view over the plains.",
+    "note": "",
+    "anchor": "The next morning we were again in full march upon Gebel Berkel, which is"
+   },
+   {
+    "i": 4,
+    "label": "Arrival at Khartoum",
+    "recap": "They cross to the meeting of the two Niles and are received with great courtesy by the governor of the Soudan.",
+    "note": "",
+    "anchor": "The next morning we went on board a crazy boat, and, impelled by a"
+   },
+   {
+    "i": 5,
+    "label": "Strangers of note",
+    "recap": "The travellers discover that their official papers have made them objects of curiosity and cautious respect.",
+    "note": "",
+    "anchor": "It is evident that we are considered somebodies in this good town of"
+   },
+   {
+    "i": 6,
+    "label": "Down to Berber",
+    "recap": "A governor's rowing boat carries them past crocodiles and hippopotami to the ruined pyramids of Meroe.",
+    "note": "",
+    "anchor": "On the first of January we sailed, or rather rowed from Khartoum, in the"
+   },
+   {
+    "i": 7,
+    "label": "The Arab seer",
+    "recap": "At Berber they meet a handsome priest who fasts himself into trances and answers questions about strangers.",
+    "note": "",
+    "anchor": "To have such a science as mesmerism flourishing anywhere, is a curious"
+   },
+   {
+    "i": 8,
+    "label": "A grave at Gagee",
+    "recap": "Illness overtakes a member of the party and the villagers give them ground and help for a burial.",
+    "note": "",
+    "anchor": "Hitherto our journey had been one of the most agreeable that could be"
+   },
+   {
+    "i": 9,
+    "label": "The well at El Murat",
+    "recap": "At a salt well ringed by hills their dragoman tells a story of an old blood debt in the desert.",
+    "note": "",
+    "anchor": "A long descent through a narrow pass at last brought us to a circular"
+   },
+   {
+    "i": 10,
+    "label": "Shooting the cataract",
+    "recap": "The homeward boat runs the rapids below Philae with a hired pilot and a soaked crew.",
+    "note": "",
+    "anchor": "Arrived at Korosko, we at once made our crew aware that they must make"
+   },
+   {
+    "i": 11,
+    "label": "Farewell to Egypt",
+    "recap": "After an auction and an English dinner at Alexandria, the party takes leave of its servants and sails.",
+    "note": "",
+    "anchor": "While visiting the Minister of Commerce, there took place a sale by"
+   }
+  ]
+ }
+}

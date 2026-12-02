@@ -1,0 +1,100 @@
+{
+ "id": "23684",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook misstated how the volume ends, era fit only one poem, and the Part II note gave away Lamia's ending.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the 1820 volume closes with the unfinished Hyperion, not To Autumn",
+   "old": "Keats's great 1820 volume opens with a serpent-woman's enchantment and closes in pure autumn gold.",
+   "new": "Keats's great 1820 volume opens with a serpent-woman's enchantment and ends with the fallen Titans of Hyperion."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a poetry collection from 1820, not all set in Greece",
+   "old": "mythic ancient Greece",
+   "new": "Romantic-era England, 1820"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away Lamia's tragic ending",
+   "index": 2,
+   "part_field": "note",
+   "old": "Lamia and Lycius marry, but the sage Apollonius exposes her at the wedding feast, with fatal consequences for both.",
+   "new": "Lamia and Lycius live hidden in Corinth until he insists on a public wedding, which the sage Apollonius attends.",
+   "anchor": "PART II. Love in a hut, with water and a"
+  }
+ ],
+ "page": {
+  "hook": "Keats's great 1820 volume opens with a serpent-woman's enchantment and closes in pure autumn gold.",
+  "era": "mythic ancient Greece",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "whimsical",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "The book moves from plain editorial prose to richly ornate verse, with long, talky stretches of notes that pause the reading.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "beauty",
+   "mortality",
+   "love",
+   "loss",
+   "myth"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The editor explains how the 1820 text was reprinted, how lines are numbered, and which sources the introduction and notes draw on.",
+    "anchor": "PREFACE. The text of this edition is a reprint (page"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "Hermes meets a serpent who becomes a woman and bewitches the Corinthian youth Lycius, drawing him away from his life.",
+    "anchor": "PART I. Upon a time, before the faery broods Drove"
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "Lamia and Lycius marry, but the sage Apollonius exposes her at the wedding feast, with fatal consequences for both.",
+    "anchor": "PART II. Love in a hut, with water and a"
+   },
+   {
+    "i": 3,
+    "label": "Book I",
+    "recap": "",
+    "note": "Saturn, cast down from his throne, sits silent in a dark vale until the goddess Thea rouses him to face his loss.",
+    "anchor": "BOOK I. Deep in the shady sadness of a vale"
+   },
+   {
+    "i": 4,
+    "label": "Book II",
+    "recap": "",
+    "note": "The fallen Titans gather in their gloomy den, where Saturn, Oceanus, and Enceladus debate how to answer their defeat.",
+    "anchor": "BOOK II. Just at the self-same beat of Time's wide"
+   },
+   {
+    "i": 5,
+    "label": "Book III",
+    "recap": "",
+    "note": "Apollo, alone on Delos, is visited by Mnemosyne and begins his transformation into a god; the poem breaks off unfinished.",
+    "anchor": "BOOK III. Thus in alternate uproar and sad peace, Amazed"
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "78605",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook covered only the first tale, moods lacked eerie, and the pacing line and one cast line gave away later events.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first tale; the book is a collection of uneasy stories",
+   "old": "A wealthy, flirtatious orphan finds that money cannot settle the restless heart beneath her easy social charm.",
+   "new": "A collection of unsettling Edwardian tales where love, marriage and grief brush against the uncanny, in drawing-rooms, lonely moors and ruined halls."
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a collection of uneasy, ghostly tales needs eerie",
+   "old": [
+    "romantic",
+    "contemplative"
+   ],
+   "new": [
+    "eerie",
+    "romantic",
+    "contemplative"
+   ]
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "announces sudden deaths and violent horror to come",
+   "old": "Long, ornate, talky passages of reflection are broken by sudden deaths and uncanny visions, and the later tales darken into violent, introspective horror.",
+   "new": "Long, ornate, talky passages of reflection, varying from tale to tale, with sudden uncanny turns and a darker, more introspective tone in the later stories."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals a marriage that happens later in her story",
+   "index": 5,
+   "old": "Adelaide Favarger, a eugenics-minded heiress who marries Wald Ensor",
+   "new": "Adelaide Favarger, a eugenics-minded widow with a young daughter, Phillis"
+  }
+ ],
+ "page": {
+  "hook": "A wealthy, flirtatious orphan finds that money cannot settle the restless heart beneath her easy social charm.",
+  "era": "Edwardian London, 1910s",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Long, ornate, talky passages of reflection are broken by sudden deaths and uncanny visions, and the later tales darken into violent, introspective horror.",
+  "pace": 3,
+  "cast": [
+   "Alice Damer, a wealthy, flirtatious heiress in her thirties",
+   "Everard Jenkyns, a devoted barrister who has long loved Alice",
+   "Joe Mardell, a small, popular comic actor married to Florence",
+   "Lady Greenwell, a plain, dutiful wife of a travelling author",
+   "Christina Daunet, a proud, starving Jacobite heiress in an invented tale",
+   "Adelaide Favarger, a eugenics-minded heiress who marries Wald Ensor"
+  ],
+  "themes": [
+   "death",
+   "guilt",
+   "haunting",
+   "marriage",
+   "obsession"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Inheritance and Suitors",
+    "recap": "A newly rich, unmarried heiress weighs hiring a companion against marrying her devoted admirer Everard, whom she has never truly loved.",
+    "note": "",
+    "anchor": "Her mother was dead. Her life stood altered. She would"
+   },
+   {
+    "i": 1,
+    "label": "A Morning in Kensington",
+    "recap": "An actor's second wife feels strange pains while her husband is away, and the cook gossips about a funeral across the street.",
+    "note": "",
+    "anchor": "“Yes, I think that might hang a day longer. I"
+   },
+   {
+    "i": 2,
+    "label": "A Duty to Speak",
+    "recap": "Lady Greenwell agonizes over how to confront the young widow Cynthia Chenies about the attention she pays Lady Greenwell's husband Hilary.",
+    "note": "",
+    "anchor": "Did women in Society ever “speak” to other women, when"
+   },
+   {
+    "i": 3,
+    "label": "A Widow's Plea",
+    "recap": "Mrs Arne kneels beside her husband's body, begging to be left alone with him and pleading with God for his return.",
+    "note": "",
+    "anchor": "“_It is but giving over of a game,_ _That must"
+   },
+   {
+    "i": 4,
+    "label": "A Summer Night Coach",
+    "recap": "On a stormy night on a northern road, a waiting gentleman boards an old coach whose strange passengers talk among themselves.",
+    "note": "",
+    "anchor": "It was a lonely part of the country, far north,"
+   },
+   {
+    "i": 5,
+    "label": "Visitors at a Ruined Hall",
+    "recap": "A young couple tours a decaying Yorkshire manor and hears a servant girl's grim tale of a rotten floor and a haunted room.",
+    "note": "",
+    "anchor": "The young couple alighted, under mute protest from the driver,"
+   },
+   {
+    "i": 6,
+    "label": "Christina's Starving Household",
+    "recap": "In the story the lady invents, Christina Daunet, a starving Jacobite heiress, tends her bedridden mother while her cousin Charles goes off to war.",
+    "note": "",
+    "anchor": "There was no priest. The lover was that “little spark"
+   },
+   {
+    "i": 7,
+    "label": "Return to the Old Country",
+    "recap": "In Wyoming, a narrator decides after seven years to go home, believing a past crime has been forgotten by his partner Sally.",
+    "note": "",
+    "anchor": "I was sitting over my fire in my hut in"
+   },
+   {
+    "i": 8,
+    "label": "Drought at the Vicarage",
+    "recap": "On a parched Yorkshire moor, a sermon on withheld rain leaves two vicarage children frightened that something terrible waits behind the sky.",
+    "note": "",
+    "anchor": "The Church and Vicarage of Barmoor, and the few cottages"
+   },
+   {
+    "i": 9,
+    "label": "Marriage and Growing Dread",
+    "recap": "Ensor marries the eugenics-minded Adelaide, but at High Walls he grows sick with dread over the treatment of the cook's child Mary.",
+    "note": "",
+    "anchor": "Impelled by the sudden fruition of all that was morbid"
+   }
+  ]
+ }
+}

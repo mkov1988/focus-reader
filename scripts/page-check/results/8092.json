@@ -1,0 +1,326 @@
+{
+ "id": "8092",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 0 was missing its note, and part 2's note gave away the train's secret.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "A fable of two boys in a tiny front garden sets out the book's aim: finding wonder in small, everyday things.",
+   "anchor": "I. Tremendous Trifles Once upon a time there were two"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the train's secret, which the essay builds to",
+   "index": 2,
+   "part_field": "note",
+   "old": "A night train stalls in a field and the stoker reveals a dead man is aboard; the author reflects on ritual.",
+   "new": "A night train stalls in a lonely field, and a strange exchange with the stoker leads the author to reflect on ritual.",
+   "anchor": "III. The Secret of a Train All this talk of"
+  }
+ ],
+ "page": {
+  "hook": "Chesterton turns bed-posts, cabmen, and stray afternoons into small marvels, proving wonder hides in the ordinary.",
+  "era": "Edwardian England",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "contemplative"
+  ],
+  "pacing": "Ornate and discursive, with long argumentative passages broken by brief anecdotes, so the essays read at an unhurried pace, though the later pieces move briskly toward their jokes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "wonder",
+   "paradox",
+   "England",
+   "faith",
+   "ordinary"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. Tremendous Trifles",
+    "recap": "",
+    "note": "",
+    "anchor": "I. Tremendous Trifles Once upon a time there were two"
+   },
+   {
+    "i": 1,
+    "label": "II. A Piece Of Chalk",
+    "recap": "",
+    "note": "Drawing on brown paper on the downs, the author lacks white chalk and finds it is the essential colour.",
+    "anchor": "II. A Piece of Chalk I remember one splendid morning,"
+   },
+   {
+    "i": 2,
+    "label": "III. The Secret Of A Train",
+    "recap": "",
+    "note": "A night train stalls in a field and the stoker reveals a dead man is aboard; the author reflects on ritual.",
+    "anchor": "III. The Secret of a Train All this talk of"
+   },
+   {
+    "i": 3,
+    "label": "IV. The Perfect Game",
+    "recap": "",
+    "note": "Croquet with Parkinson becomes a debate on love of the game; playing too well makes the game vanish.",
+    "anchor": "IV. The Perfect Game We have all met the man"
+   },
+   {
+    "i": 4,
+    "label": "V. The Extraordinary Cabman",
+    "recap": "",
+    "note": "A cabman insists the fare began at Euston; the author doubts his certainty before the man relents.",
+    "anchor": "V. The Extraordinary Cabman From time to time I have"
+   },
+   {
+    "i": 5,
+    "label": "VI. An Accident",
+    "recap": "",
+    "note": "A hansom cab overturns in the Strand; the author reflects on fear, faith, and the unpaid cabman.",
+    "anchor": "VI. An Accident Some time ago I wrote in these"
+   },
+   {
+    "i": 6,
+    "label": "VII. The Advantages Of Having One Leg",
+    "recap": "",
+    "note": "A sprained foot leads to reflections on isolation, small worries, and appreciating what one still has.",
+    "anchor": "VII. The Advantages of Having One Leg A friend of"
+   },
+   {
+    "i": 7,
+    "label": "VIII. The End Of The World",
+    "recap": "",
+    "note": "In Besançon a cabman drives the author to a hamlet called the end of the world.",
+    "anchor": "VIII. The End of the World For some time I"
+   },
+   {
+    "i": 8,
+    "label": "IX. In The Place De La Bastille",
+    "recap": "",
+    "note": "Paris's Bastille column, symbols and architecture, and troops guarding the city during a May Day strike.",
+    "anchor": "IX. In the Place de La Bastille On the first"
+   },
+   {
+    "i": 9,
+    "label": "X. On Lying In Bed",
+    "recap": "",
+    "note": "A defence of lying in bed, with criticism of modern hygiene and of small morals over great ones.",
+    "anchor": "X. On Lying in Bed Lying in bed would be"
+   },
+   {
+    "i": 10,
+    "label": "XI. The Twelve Men",
+    "recap": "",
+    "note": "Jury service in Battersea; the author argues ordinary jurors see what trained experts no longer do.",
+    "anchor": "XI. The Twelve Men The other day, while I was"
+   },
+   {
+    "i": 11,
+    "label": "XII. The Wind And The Trees",
+    "recap": "",
+    "note": "A child thinks cutting down trees would stop the wind; the author argues the spirit moves matter.",
+    "anchor": "XII. The Wind and the Trees I am sitting under"
+   },
+   {
+    "i": 12,
+    "label": "XIII. The Dickensian",
+    "recap": "",
+    "note": "At Yarmouth a Dickens enthusiast seeks Peggotty's boat; the author argues Dickens looks forward, not back.",
+    "anchor": "XIII. The Dickensian He was a quiet man, dressed in"
+   },
+   {
+    "i": 13,
+    "label": "XIV. In Topsy-Turvy Land",
+    "recap": "",
+    "note": "A purple poster asking whether shop assistants should marry prompts an attack on materialist thinking.",
+    "anchor": "XIV. In Topsy-Turvy Land Last week, in an idle metaphor,"
+   },
+   {
+    "i": 14,
+    "label": "XV. What I Found In My Pocket",
+    "recap": "",
+    "note": "Emptying his pockets on a rainy train, the author finds tickets, a knife, matches and chalk, but no ticket.",
+    "anchor": "XV. What I Found in My Pocket Once when I"
+   },
+   {
+    "i": 15,
+    "label": "XVI. The Dragon’S Grandmother",
+    "recap": "",
+    "note": "The author rebukes a young man who disbelieves in fairy tales and praises the sanity of the old tales.",
+    "anchor": "XVI. The Dragon’s Grandmother I met a man the other"
+   },
+   {
+    "i": 16,
+    "label": "XVII. The Red Angel",
+    "recap": "",
+    "note": "A defence of fairy tales for children, and a critique of gloomy modern spiritualism and Henry James.",
+    "anchor": "XVII. The Red Angel I find that there really are"
+   },
+   {
+    "i": 17,
+    "label": "XVIII. The Tower",
+    "recap": "",
+    "note": "The Bruges belfry and Flemish extravagance; the author argues against explanations based on environment.",
+    "anchor": "XVIII. The Tower I have been standing where everybody has"
+   },
+   {
+    "i": 18,
+    "label": "XIX. How I Met The President",
+    "recap": "",
+    "note": "A Pro-Boer joke leads to an encounter with a Somerset farmer who may be President Kruger.",
+    "anchor": "XIX. How I Met the President Several years ago, when"
+   },
+   {
+    "i": 19,
+    "label": "XX. The Giant",
+    "recap": "",
+    "note": "A London hotel at night seems a giant; the defeated often win; Jack the Giant-Killer is retold.",
+    "anchor": "XX. The Giant I sometimes fancy that every great city"
+   },
+   {
+    "i": 20,
+    "label": "XXI. A Great Man",
+    "recap": "",
+    "note": "A visit to an old writer full of unwritten stories, and reflections on journalism's failure to capture people.",
+    "anchor": "XXI. A Great Man People accuse journalism of being too"
+   },
+   {
+    "i": 21,
+    "label": "XXII. The Orthodox Barber",
+    "recap": "",
+    "note": "A chat with a barber about a new shaving method leads to reflections on love of humanity.",
+    "anchor": "XXII. The Orthodox Barber Those thinkers who cannot believe in"
+   },
+   {
+    "i": 22,
+    "label": "XXIII. The Toy Theatre",
+    "recap": "",
+    "note": "The toy theatre shows that art is limitation, and that serious play takes time adults lack.",
+    "anchor": "XXIII. The Toy Theatre There is only one reason why"
+   },
+   {
+    "i": 23,
+    "label": "XXIV. A Tragedy Of Twopence",
+    "recap": "",
+    "note": "The author confesses an unpaid twopence for a cigar in Germany, lost in a wordless misunderstanding.",
+    "anchor": "XXIV. A Tragedy of Twopence My relations with the readers"
+   },
+   {
+    "i": 24,
+    "label": "XXV. A Cab Ride Across Country",
+    "recap": "",
+    "note": "A Sunday trip to Hertfordshire for a lecture fails by train and telephone, so a motor cab races there.",
+    "anchor": "XXV. A Cab Ride Across Country Sown somewhere far off"
+   },
+   {
+    "i": 25,
+    "label": "XXVI. The Two Noises",
+    "recap": "",
+    "note": "A stormy sea at a seaside parade against a German band's patriotic tunes; the author writes two poems.",
+    "anchor": "XXVI. The Two Noises For three days and three nights"
+   },
+   {
+    "i": 26,
+    "label": "XXVII. Some Policemen And A Moral",
+    "recap": "",
+    "note": "Two constables question the author for throwing a knife in a wood; reflections on snobbery and the law.",
+    "anchor": "XXVII. Some Policemen and a Moral The other day I"
+   },
+   {
+    "i": 27,
+    "label": "XXVIII. The Lion",
+    "recap": "",
+    "note": "Belfort's street life and the great stone lion commemorating its defiance of the Germans.",
+    "anchor": "XXVIII. The Lion In the town of Belfort I take"
+   },
+   {
+    "i": 28,
+    "label": "XXIX. Humanity: An Interlude",
+    "recap": "",
+    "note": "Brussels is criticised; a tram conversation on progress and empire; the author ends lost in flat countryside.",
+    "anchor": "XXIX. Humanity: an Interlude Except for some fine works of"
+   },
+   {
+    "i": 29,
+    "label": "XXX. The Little Birds Who Won’T Sing",
+    "recap": "",
+    "note": "Medieval carvings of working people lead to musing on why modern trades have no work songs.",
+    "anchor": "XXX. The Little Birds Who Won’t Sing On my last"
+   },
+   {
+    "i": 30,
+    "label": "XXXI. The Riddle Of The Ivy",
+    "recap": "",
+    "note": "Returning to England, the author praises its things and mocks Balfour's defence of the House of Lords.",
+    "anchor": "XXXI. The Riddle of the Ivy More than a month"
+   },
+   {
+    "i": 31,
+    "label": "XXXII. The Travellers In State",
+    "recap": "",
+    "note": "A train of convicts passes; a Cambridge man's remark starts reflections on punishment and democracy.",
+    "anchor": "XXXII. The Travellers in State The other day, to my"
+   },
+   {
+    "i": 32,
+    "label": "XXXIII. The Prehistoric Railway Station",
+    "recap": "",
+    "note": "A defence of the railway station as a place of popular tradition, then a bookstall title less shocking than expected.",
+    "anchor": "XXXIII. The Prehistoric Railway Station A railway station is an"
+   },
+   {
+    "i": 33,
+    "label": "XXXIV. The Diabolist",
+    "recap": "",
+    "note": "The narrator recalls a late-night talk with a gifted acquaintance whose last words, spoken to another, appalled him.",
+    "anchor": "XXXIV. The Diabolist Every now and then I have introduced"
+   },
+   {
+    "i": 34,
+    "label": "XXXV. A Glimpse Of My Country",
+    "recap": "",
+    "note": "A visit to a Fleet Street club of eighteenth-century spirit, revealing a lost kind of earnest English political life.",
+    "anchor": "XXXV. A Glimpse of My Country Whatever is it that"
+   },
+   {
+    "i": 35,
+    "label": "XXXVI. A Somewhat Improbable Story",
+    "recap": "",
+    "note": "A restaurant diner tells of a street that rebels against being overworked and neglected, and of its cry for justice.",
+    "anchor": "XXXVI. A Somewhat Improbable Story I cannot remember whether this"
+   },
+   {
+    "i": 36,
+    "label": "XXXVII. The Shop Of Ghosts",
+    "recap": "",
+    "note": "A dim Battersea toy shop, a dying Father Christmas, and literary figures of past centuries gathering around him.",
+    "anchor": "XXXVII. The Shop Of Ghosts Nearly all the best and"
+   },
+   {
+    "i": 37,
+    "label": "XXXVIII. The Ballade Of A Strange Town",
+    "recap": "",
+    "note": "Two friends visit Mechlin, end up in the wrong town of Lierre, and the narrator writes a ballade in the rain.",
+    "anchor": "XXXVIII. The Ballade of a Strange Town My friend and"
+   },
+   {
+    "i": 38,
+    "label": "XXXIX. The Mystery Of A Pageant",
+    "recap": "",
+    "note": "A historical pageant in which the narrator plays Dr. Johnson and meets men who all claim to be Paley.",
+    "anchor": "XXXIX. The Mystery of a Pageant Once upon a time,"
+   }
+  ]
+ }
+}

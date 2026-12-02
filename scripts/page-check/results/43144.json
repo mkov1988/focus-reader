@@ -1,0 +1,129 @@
+{
+ "id": "43144",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 5's title and recap described the racecourse, but the part opens with Flo alone in the cellar.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Flo alone in the cellar, not at the racecourse",
+   "index": 5,
+   "part_field": "label",
+   "old": "Trouble on the Course",
+   "new": "Alone in the Cellar",
+   "anchor": "Yes, she was alone, alone with the thought of her"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap retells earlier events instead of where this part begins",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Dick and Jenks are caught in a pickpocket theft, and Flo returns alone to the cellar to find Scamp gone.",
+   "new": "Left alone in the dark cellar, frightened and knowing nothing of God, Flo hears a familiar sweet voice singing at the entrance.",
+   "anchor": "Yes, she was alone, alone with the thought of her"
+  }
+ ],
+ "page": {
+  "hook": "A ragged London boy slips into the glittering Regent Street crowd, eager to glimpse the rich and fine.",
+  "era": "London, 1875, Regent Street season",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Brisk, dialogue-heavy street scenes with dialect and vivid detail give way to a long, ornate, sermon-like stretch, then to a tender, moving close.",
+  "pace": 4,
+  "cast": [
+   "Flo Darrell, nine-year-old cobbler's girl living in a Saint Giles cellar, timid, imaginative and honest",
+   "Dick, her ten-year-old ragged, merry brother who runs the streets",
+   "Jenks, tall fourteen-year-old street boy and clever thief who leads the children",
+   "Scamp, a shabby, clever stray dog who follows the children home",
+   "Mrs Jenks, a gentle widow who works as a char-woman",
+   "Miss Mary Graham, a kind lady who takes an interest in the children's welfare"
+  ],
+  "themes": [
+   "poverty",
+   "childhood",
+   "redemption",
+   "faith",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Season Opens",
+    "recap": "It is 1875, and London's season is in full swing, with wealth and pleasure on display in Regent Street and Belgravia.",
+    "note": "",
+    "anchor": "The time was the height of the London season for"
+   },
+   {
+    "i": 1,
+    "label": "Above Ground",
+    "recap": "Dick and his little sister Flo leave their damp cellar to play at being grand and steal a glimpse of the fine world.",
+    "note": "",
+    "anchor": "She threw aside the old boot, held out her dirty"
+   },
+   {
+    "i": 2,
+    "label": "A Day for Queens",
+    "recap": "Jenks leads the children to Buckingham Palace, where Flo, insisting she is a queen, finds herself alone in the crowd.",
+    "note": "",
+    "anchor": "\"Then come along both o' yers,\" said Jenks, \"and see"
+   },
+   {
+    "i": 3,
+    "label": "A Stray Follows",
+    "recap": "A hungry stray dog trails the children home to their cellar, where Flo shares her scanty supper with him.",
+    "note": "",
+    "anchor": "\"Scamp shall come 'ome then wid us,\" said Jenks, and"
+   },
+   {
+    "i": 4,
+    "label": "Off to Epsom",
+    "recap": "The children set out for Derby Day, where Flo sells dolls while Jenks and Dick work the crowds in their own way.",
+    "note": "",
+    "anchor": "That knowing dog Scamp was rather puzzled on the evening"
+   },
+   {
+    "i": 5,
+    "label": "Trouble on the Course",
+    "recap": "Dick and Jenks are caught in a pickpocket theft, and Flo returns alone to the cellar to find Scamp gone.",
+    "note": "",
+    "anchor": "Yes, she was alone, alone with the thought of her"
+   },
+   {
+    "i": 6,
+    "label": "Down in the Dark",
+    "recap": "Flo, hurt after a fall, goes to rescue Scamp from the cellar where he is held, though danger closes around her.",
+    "note": "",
+    "anchor": "Now was Flo's time. She had only a few moments"
+   },
+   {
+    "i": 7,
+    "label": "A Sheltered Life",
+    "recap": "Flo, now cared for in a kinder home, begins a happier life while worrying how she might help Jenks.",
+    "note": "",
+    "anchor": "And now began a happy time in a hitherto very"
+   },
+   {
+    "i": 8,
+    "label": "Snow and Starch",
+    "recap": "Flo sets out through the snow on an errand for Mrs Jenks, stops to help a starving child, and ventures down a rough street.",
+    "note": "",
+    "anchor": "She resolved that when she was a woman she would"
+   },
+   {
+    "i": 9,
+    "label": "A Knock at the Door",
+    "recap": "Mrs Jenks keeps her absent son's clothes ready, and a repentant young stranger appears, claiming to be a thief.",
+    "note": "",
+    "anchor": "In the evening after Flo's funeral Mrs Jenks was seated"
+   }
+  ]
+ }
+}

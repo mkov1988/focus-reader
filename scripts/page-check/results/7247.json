@@ -1,0 +1,108 @@
+{
+ "id": "7247",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Charcoal burner and Marco were listed as two people, one line revealing a later secret; one part title gave away its events.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "the charcoal burner is Marco, so this line duplicates him, and the hanging is revealed later",
+   "index": 4,
+   "old": "The Charcoal Burner, a woodland host who helped hang his neighbors",
+   "new": ""
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Marco is the charcoal burner who shelters them",
+   "index": 5,
+   "old": "Marco, a humble peasant who hosts the Yankee's feast",
+   "new": "Marco, a humble charcoal burner who gives the travelers shelter"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the hangings in this part",
+   "index": 3,
+   "part_field": "label",
+   "old": "Night of Hangings",
+   "new": "Trouble at the Manor",
+   "anchor": "At midnight all was over, and we sat in the"
+  }
+ ],
+ "page": {
+  "hook": "The narrator secretly trims a king's hair to disguise him as a commoner, and the two set off on the road.",
+  "era": "Sixth-century England, rural roads",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "adventurous"
+  ],
+  "pacing": "The first half moves through brisk comic episodes and bluffs, the middle grows heavier with suffering, and the final stretch turns to bustling commerce and a feast being planned.",
+  "pace": 3,
+  "cast": [
+   "The Yankee, a Connecticut-born engineer and self-styled statesman posing as a farm bailiff",
+   "The King, Arthur, disguised as a peasant and prone to royal outbursts",
+   "Merlin, the court magician whose prophetic reputation the Yankee sets out to outdo",
+   "The Smallpox Mother, a dying peasant woman under the Church's curse",
+   "The Charcoal Burner, a woodland host who helped hang his neighbors",
+   "Marco, a humble peasant who hosts the Yankee's feast"
+  ],
+  "themes": [
+   "disguise",
+   "poverty",
+   "class",
+   "cruelty",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Disguised for the Road",
+    "recap": "The Yankee trims the king's hair and dresses him in coarse peasant clothes so the two can travel unnoticed among the poor.",
+    "note": "",
+    "anchor": "About bedtime I took the king to my private quarters"
+   },
+   {
+    "i": 1,
+    "label": "The Prophet Gambit",
+    "recap": "Pressed by the king to warn him of dangers on the road, the Yankee must find a way to keep his royal companion's trust.",
+    "note": "",
+    "anchor": "I saw I had made a blunder. I must get"
+   },
+   {
+    "i": 2,
+    "label": "The Smallpox Hut",
+    "recap": "The travelers enter a stricken cottage where a family lies suffering under the Church's curse, and the king is moved to act.",
+    "note": "",
+    "anchor": "When we arrived at that hut at mid-afternoon, we saw"
+   },
+   {
+    "i": 3,
+    "label": "Night of Hangings",
+    "recap": "Leaving the hut, the travelers pass signs of violence and come upon a manor house in turmoil as a mob hunts its tenants.",
+    "note": "",
+    "anchor": "At midnight all was over, and we sat in the"
+   },
+   {
+    "i": 4,
+    "label": "Charcoal Burner's Hut",
+    "recap": "The travelers shelter with a woodland host who carries a heavy secret about what happened to his neighbors.",
+    "note": "",
+    "anchor": "We slept till far into the afternoon, and then got"
+   },
+   {
+    "i": 5,
+    "label": "A Feast for Marco",
+    "recap": "In a small hamlet the Yankee, with gold to spend, sets about planning a feast for the peasant family who host him.",
+    "note": "",
+    "anchor": "We strolled along in a sufficiently indolent fashion now, and"
+   }
+  ]
+ }
+}

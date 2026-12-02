@@ -1,0 +1,96 @@
+{
+ "id": "7242",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named only the opening frame, not the Arthurian setting where most of the book takes place; everything else is ok.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "only the brief opening frame is at modern Warwick; almost all the book is set at Arthur's court",
+   "old": "Modern England, Warwick Castle visit",
+   "new": "Arthurian Britain, sixth century"
+  }
+ ],
+ "page": {
+  "hook": "At Warwick Castle, a tourist meets a soft-spoken stranger who talks of Arthur's knights as if he knew them.",
+  "era": "Modern England, Warwick Castle visit",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "Brisk, comic opening encounters give way to a slower stretch of wordy court description, then the pace tightens steadily as the Yankee's desperate plan builds toward its climax.",
+  "pace": 4,
+  "cast": [
+   "The Yankee, a Hartford arms-factory superintendent who wakes in a strange, distant place",
+   "Sir Kay the Seneschal, a boastful knight who captures the Yankee and claims him as a prize",
+   "Clarence, a flighty young page who befriends the Yankee and fears Merlin",
+   "Merlin, an old magician who tells a long, repetitive tale at the Round Table",
+   "King Arthur, the ruler of the court",
+   "Queen Guenever, a royal onlooker who admires Sir Launcelot"
+  ],
+  "themes": [
+   "time",
+   "deception",
+   "power",
+   "superstition",
+   "satire"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Stranger at Warwick",
+    "recap": "A tourist at Warwick Castle meets a soft-spoken, old-fashioned stranger who talks of Arthur's knights as though he had known them.",
+    "note": "",
+    "anchor": "It was in Warwick Castle that I came across the"
+   },
+   {
+    "i": 1,
+    "label": "Waking Beneath the Oak",
+    "recap": "After a brawl and a blow to the head, a Connecticut man wakes under an oak and is challenged by a knight in odd armor.",
+    "note": "",
+    "anchor": "When I came to again, I was sitting under an"
+   },
+   {
+    "i": 2,
+    "label": "Doubts About the Asylum",
+    "recap": "Inside the castle town, the captive questions a young page about the date and place, and struggles to hold onto his sense of reason.",
+    "note": "",
+    "anchor": "The moment I got a chance I slipped aside privately"
+   },
+   {
+    "i": 3,
+    "label": "Merlin's Tedious Tale",
+    "recap": "At the Round Table, the captive sits among knights and a rambling old magician while the court passes the time with crude amusements.",
+    "note": "",
+    "anchor": "I looked at the boy in sorrow; and as I"
+   },
+   {
+    "i": 4,
+    "label": "A Plan Takes Shape",
+    "recap": "Thrown into a dungeon, the prisoner thinks over a desperate bluff of claiming magic and worries whether it can work.",
+    "note": "",
+    "anchor": "Now this strange exhibition gave me a good idea and"
+   },
+   {
+    "i": 5,
+    "label": "Waiting for Darkness",
+    "recap": "Alone and facing death, the prisoner swings between dread and hope, pinning his chances on a date he must get exactly right.",
+    "note": "",
+    "anchor": "In the stillness and the darkness, realization soon began to"
+   },
+   {
+    "i": 6,
+    "label": "Terms of the Bargain",
+    "recap": "Bound at the stake before a crowd, the prisoner makes his boldest threat and the court must decide how to answer it.",
+    "note": "",
+    "anchor": "\"I have reflected, Sir King. For a lesson, I will"
+   }
+  ]
+ }
+}

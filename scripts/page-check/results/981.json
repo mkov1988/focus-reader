@@ -1,0 +1,106 @@
+{
+ "id": "981",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the first recap confused Scyld's son Beowulf with the Geat hero.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the Beowulf named in the opening is Scyld's Danish son, not the Geat hero",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The poem traces the Danish kings from the foundling Scyld down to Hrothgar, who builds the great hall Heorot, and names the young Beowulf's rising renown.",
+   "new": "The poem traces the Danish kings from the foundling Scyld down to Hrothgar, who builds the great hall Heorot, soon raided by the monster Grendel.",
+   "anchor": "LO, praise of the prowess of people-kings of spear-armed Danes,"
+  }
+ ],
+ "page": {
+  "hook": "A hero battles the monster Grendel, its vengeful mother, and at last a dragon.",
+  "era": "ancient Scandinavia",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Long, formal, ornate verse with frequent digressions and genealogies slows the action, though the major confrontations are told with vivid, forceful detail.",
+  "pace": 3,
+  "cast": [
+   "Beowulf, a Geat hero of great strength and kinsman of King Hygelac",
+   "Hrothgar, the aged king of the Danes who built the hall Heorot",
+   "Grendel, a monstrous creature who raids Heorot at night",
+   "Unferth, a Danish courtier who challenges Beowulf",
+   "Wealhtheow, Hrothgar's queen, who serves the mead",
+   "Wiglaf, a young Weder kinsman and retainer of Beowulf"
+  ],
+  "themes": [
+   "heroism",
+   "fate",
+   "glory",
+   "loyalty",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Scyld and the Danes",
+    "recap": "The poem traces the Danish kings from the foundling Scyld down to Hrothgar, who builds the great hall Heorot, and names the young Beowulf's rising renown.",
+    "note": "",
+    "anchor": "LO, praise of the prowess of people-kings of spear-armed Danes,"
+   },
+   {
+    "i": 1,
+    "label": "Across the Sea",
+    "recap": "Hygelac's thane gathers a band of Geats and sails to Denmark, where a Danish coastal warden challenges the strangers.",
+    "note": "",
+    "anchor": "This heard in his home Hygelac's thane, great among Geats,"
+   },
+   {
+    "i": 2,
+    "label": "A Courtier's Challenge",
+    "recap": "In Hrothgar's hall, Unferth mocks Beowulf's old swimming contest and doubts that he can stand against the monster raiding the Danes.",
+    "note": "",
+    "anchor": "UNFERTH spake, the son of Ecglaf, who sat at the"
+   },
+   {
+    "i": 3,
+    "label": "Night in Heorot",
+    "recap": "Grendel enters the hall at night while the Geats lie in wait, and the outcome of the watch hangs in the balance.",
+    "note": "",
+    "anchor": "THEN from the moorland, by misty crags, with God's wrath"
+   },
+   {
+    "i": 4,
+    "label": "Morning After",
+    "recap": "After the fight, a new and terrible visitor comes to Heorot seeking revenge, and the Danes must face a fresh threat.",
+    "note": "",
+    "anchor": "THEN sank they to sleep. With sorrow one bought his"
+   },
+   {
+    "i": 5,
+    "label": "The Stolen Cup",
+    "recap": "A fugitive takes a cup from a dragon's treasure, and the enraged dragon begins to ravage the land.",
+    "note": "",
+    "anchor": "THAT way he went with no will of his own,"
+   },
+   {
+    "i": 6,
+    "label": "An Old King's Stand",
+    "recap": "Beowulf's aging strength is tested against the dragon, and his young retainer Wiglaf must decide whether to stand at his side.",
+    "note": "",
+    "anchor": "WIGLAF his name was, Weohstan's son, linden-thane loved, the lord"
+   },
+   {
+    "i": 7,
+    "label": "Fire and Earth",
+    "recap": "The Geats build a funeral pyre and a great barrow for their king and mourn the man they have lost.",
+    "note": "",
+    "anchor": "THEN fashioned for him the folk of Geats firm on"
+   }
+  ]
+ }
+}

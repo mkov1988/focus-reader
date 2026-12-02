@@ -1,0 +1,119 @@
+{
+ "id": "1365",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era filled; part 4 relabeled as Miles Standish with a missing note added; part 5 note described the wrong epilogue.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Nineteenth-century America"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins The Courtship of Miles Standish",
+   "index": 4,
+   "part_field": "label",
+   "old": "Section V",
+   "new": "The Courtship of Miles Standish",
+   "anchor": "Section V. <END HIAWATHA NOTES> ************* THE COURTSHIP OF MILES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "The Courtship of Miles Standish: a narrative poem of the Plymouth Colony, opening on the Puritan captain in his dwelling.",
+   "anchor": "Section V. <END HIAWATHA NOTES> ************* THE COURTSHIP OF MILES"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the Golden Legend's recording angels, not the Creed",
+   "index": 5,
+   "part_field": "note",
+   "old": "The Apostles recite the Apostles' Creed in turn, closing the opening drama with its articles of faith.",
+   "new": "Epilogue to The Golden Legend: the two Recording Angels, of good deeds and of evil deeds, ascend and speak.",
+   "anchor": "EPILOGUE THE TWO RECORDING ANGELS ASCENDING THE ANGEL OF GOOD"
+  }
+ ],
+ "page": {
+  "hook": "The full sweep of America's fireside poet, from psalms of life to Hiawatha's song.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "pastoral",
+   "romantic"
+  ],
+  "pacing": "Moods shift from poem to poem, with slow, ornate lyrics alternating with brisk dramatic dialogue and chanted narrative verse, so a reader can dip in anywhere.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "faith",
+   "exile",
+   "love",
+   "mortality",
+   "legend"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I — The Divine Tragedy",
+    "recap": "",
+    "note": "The Christus mystery's first part, following Christ's ministry through Gospel episodes across three Passover sections.",
+    "anchor": "PART I. THE DIVINE TRAGEDY. The First Passover I. Vox"
+   },
+   {
+    "i": 1,
+    "label": "Part II — The Golden Legend",
+    "recap": "",
+    "note": "The Golden Legend: a Strasburg prologue, an Odenwald farmhouse, and journeys toward Salerno, where Prince Henry seeks a cure.",
+    "anchor": "PART II. THE GOLDEN LEGEND. Prologue: The Spire of Strasburg"
+   },
+   {
+    "i": 2,
+    "label": "Part III — The New England Tragedies",
+    "recap": "",
+    "note": "Three New England dramas: John Endicott, Giles Corey of the Salem Farms, and a closing Finale.",
+    "anchor": "PART III. THE NEW ENGLAND TRAGEDIES. John Endicott Giles Corey"
+   },
+   {
+    "i": 3,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduction to The Song of Hiawatha: its sources, the singer Nawadaha, and an invitation to listen.",
+    "anchor": "INTRODUCTION Should you ask me, whence these stories? Whence these"
+   },
+   {
+    "i": 4,
+    "label": "Section V",
+    "recap": "",
+    "note": "",
+    "anchor": "Section V. <END HIAWATHA NOTES> ************* THE COURTSHIP OF MILES"
+   },
+   {
+    "i": 5,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "The Apostles recite the Apostles' Creed in turn, closing the opening drama with its articles of faith.",
+    "anchor": "EPILOGUE THE TWO RECORDING ANGELS ASCENDING THE ANGEL OF GOOD"
+   },
+   {
+    "i": 6,
+    "label": "Prologue — At Ischia",
+    "recap": "",
+    "note": "Prologue at Ischia: Vittoria Colonna and Julia Gonzaga talk on a castle terrace about loss, love, and Michael Angelo.",
+    "anchor": "PROLOGUE AT ISCHIA The Castle Terrace. VITTORIA COLONNA, and JULIA"
+   }
+  ]
+ }
+}

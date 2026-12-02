@@ -1,0 +1,149 @@
+{
+ "id": "78088",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles gave away a clue and the outcome, and the era named a place instead of a time.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the clue the sheriff finds in the rifle",
+   "index": 6,
+   "part_field": "label",
+   "old": "A second shell",
+   "new": "The rifle on the table",
+   "anchor": "And then, quite suddenly, the sheriff swore a tremendous oath"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the mob has broken up before the reader learns it",
+   "index": 11,
+   "part_field": "label",
+   "old": "After the green empties",
+   "new": "A cool breeze",
+   "anchor": "A quarter of an hour later the sheriff went back into the jail"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time",
+   "old": "American Deep South",
+   "new": "Early twentieth-century American South"
+  }
+ ],
+ "page": {
+  "hook": "On a sweltering Southern night, a weary sheriff faces a lynch mob outside his jail, and an unsettling question of guilt.",
+  "era": "American Deep South",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Fast and tight, one hot night in near real time, told in clipped sentences with the sheriff's dialect thoughts running underneath.",
+  "pace": null,
+  "cast": [
+   "The sheriff, pudgy, sweating and stubborn, less interested in courage than in never losing a prisoner",
+   "Sam Blake, unconscious in a cell and reeking of moonshine, everyone's idea of the killer",
+   "Pete Brown, the dead man's nephew and the only person who saw the shooting",
+   "Preacher Bayles, cool and persuasive, arguing with a crowd that will not listen",
+   "Sears, a bearded father raging outside the jail door"
+  ],
+  "themes": [
+   "justice",
+   "doubt",
+   "mob",
+   "stubbornness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A hot night at the jail",
+    "recap": "A sheriff sits sweating in his office with a revolver on the desk while a crowd gathers outside in the dark.",
+    "note": "",
+    "anchor": "It was very hot when the sheriff sucked meditatively at his pipe in the"
+   },
+   {
+    "i": 1,
+    "label": "The preacher outside",
+    "recap": "A preacher argues with the crowd, and one voice answers him with a claim about how the killer was caught.",
+    "note": "",
+    "anchor": "A little murmur, different from the buzzing of the mob. A voice"
+   },
+   {
+    "i": 2,
+    "label": "Open and shut",
+    "recap": "The sheriff goes over the shooting in his mind: a man filling his pipe on a store porch, one shot, one body in the dust.",
+    "note": "",
+    "anchor": "The killing had happened down in Bethel. And the sheriff, just by luck,"
+   },
+   {
+    "i": 3,
+    "label": "The blacksmith shop",
+    "recap": "The suspect was found sprawled unconscious across the road, tripped by scrap iron, with his rifle beside him.",
+    "note": "",
+    "anchor": "And they’d found Sam Blake in the disused blacksmith shop just across"
+   },
+   {
+    "i": 4,
+    "label": "The only witness",
+    "recap": "The dead man's nephew, who watched the killing from his barbershop, repeats his account over and over.",
+    "note": "",
+    "anchor": "That was Pete Brown, the nephew of the dead man"
+   },
+   {
+    "i": 5,
+    "label": "The prisoner's cell",
+    "recap": "Checking on his prisoner, the sheriff finds him reeking of moonshine and too far gone to know anything.",
+    "note": "",
+    "anchor": "The sheriff waddled back into the jail proper. He unlocked a cell and"
+   },
+   {
+    "i": 6,
+    "label": "A second shell",
+    "recap": "Something about the rifle on the table stops the sheriff cold, and he opens the bolt.",
+    "note": "",
+    "anchor": "And then, quite suddenly, the sheriff swore a tremendous oath"
+   },
+   {
+    "i": 7,
+    "label": "Playing for time",
+    "recap": "With a doctor sent for and the crowd waiting, the sheriff realises he has almost no time to work anything out.",
+    "note": "",
+    "anchor": "The sheriff had to guess, and guess quickly. Doc Paulson would be"
+   },
+   {
+    "i": 8,
+    "label": "A phone call",
+    "recap": "He gives his deputy an errand designed to split the crowd and buy himself an hour.",
+    "note": "",
+    "anchor": "The sheriff took down the receiver. It was his deputy talking, half a"
+   },
+   {
+    "i": 9,
+    "label": "The long wait",
+    "recap": "The waiting stretches on until a car comes roaring back down the road and the sheriff takes up his gun.",
+    "note": "",
+    "anchor": "Time passed very slowly. Twice the mob grew restless, as its increasing"
+   },
+   {
+    "i": 10,
+    "label": "Two men admitted",
+    "recap": "The sheriff lets exactly two men inside, bars the door behind them, and one of them goes straight down the corridor.",
+    "note": "",
+    "anchor": "Pete Brown’s eyes were bright when the sheriff let them in the jail"
+   },
+   {
+    "i": 11,
+    "label": "After the green empties",
+    "recap": "Alone again, the sheriff raises the window and lets a cool breeze in on his forehead.",
+    "note": "",
+    "anchor": "A quarter of an hour later the sheriff went back into the jail"
+   }
+  ]
+ }
+}

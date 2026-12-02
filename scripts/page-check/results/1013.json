@@ -1,0 +1,163 @@
+{
+ "id": "1013",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Wrong era. Two cast lines and one part title spoiled Cavor's fate. Two recaps did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "set in 1899, still Victorian",
+   "old": "Edwardian England, Kent village",
+   "new": "Late Victorian England, Kent village"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals Cavor's later fate among Selenites",
+   "index": 3,
+   "old": "Phi-oo, a big-headed Selenite administrator assigned to instruct Cavor",
+   "new": "Phi-oo, a big-headed Selenite of the moon's caverns"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals Cavor survives and sends messages",
+   "index": 5,
+   "old": "Julius Wendigee, a Dutch electrician who receives Cavor's messages",
+   "new": "Julius Wendigee, a Dutch electrician experimenting with signals"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the two men's separation",
+   "index": 4,
+   "part_field": "label",
+   "old": "Alone and Searching",
+   "new": "The Great Pit",
+   "anchor": "Presently we saw that the cavern before us opened upon"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with both men escaping through caverns",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Out of the tunnels and into open daylight, Bedford must search the strange landscape for their lost sphere.",
+   "new": "Bedford and Cavor fight their way upward through the caverns past a vast pit, hoping to reach daylight and their lost sphere.",
+   "anchor": "Presently we saw that the cavern before us opened upon"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is only Cavor's last message",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Years later, fragments of Cavor's transmissions arrive through a Dutch electrician, describing life among the Selenites.",
+   "new": "Cavor's last message to Earth arrives in broken fragments, as unseen dangers close in around him.",
+   "anchor": "XXVI. The Last Message Cavor sent to the Earth On"
+  }
+ ],
+ "page": {
+  "hook": "A narrator recounts how a chance meeting with an eccentric little scientist in a quiet Kentish village drew him into strange adventures.",
+  "era": "Edwardian England, Kent village",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "funny"
+  ],
+  "pacing": "Talky and comic at first, it quickens into a gripping run of landings, captures and escapes, then slows into reflection and a fragmentary, quoted close.",
+  "pace": 4,
+  "cast": [
+   "Bedford, the narrator, a failed businessman turned speculator and would-be playwright",
+   "Cavor, a rotund, absent-minded scientist experimenting in a Kentish village",
+   "Selenites, insectlike inhabitants of the moon's caverns",
+   "Phi-oo, a big-headed Selenite administrator assigned to instruct Cavor",
+   "The Grand Lunar, the supreme ruler of the Selenites",
+   "Julius Wendigee, a Dutch electrician who receives Cavor's messages"
+  ],
+  "themes": [
+   "science",
+   "ambition",
+   "discovery",
+   "isolation",
+   "society"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Quiet Retreat",
+    "recap": "Bedford, a failed businessman, rents a remote Kent bungalow to finish a play, but an odd neighbour begins to disturb his solitude.",
+    "note": "",
+    "anchor": "As I sit down to write here amidst the shadows"
+   },
+   {
+    "i": 1,
+    "label": "Cavor's Experiment",
+    "recap": "Bedford is drawn into the scientist Cavor's secret work, which produces an unexpected result that shakes the countryside and Cavor's house.",
+    "note": "",
+    "anchor": "But Cavor’s fears were groundless, so far as the actual"
+   },
+   {
+    "i": 2,
+    "label": "The Long Voyage",
+    "recap": "The two men travel through space in their sphere, and as the moon draws near they must survive the approach and landing.",
+    "note": "",
+    "anchor": "I remember how one day Cavor suddenly opened six of"
+   },
+   {
+    "i": 3,
+    "label": "Beneath the Surface",
+    "recap": "Seized by strange beings under the ground, Bedford and Cavor are marched along a cavern path toward a dangerous crossing.",
+    "note": "",
+    "anchor": "Just for a moment that hostile pause endured. I suppose"
+   },
+   {
+    "i": 4,
+    "label": "Alone and Searching",
+    "recap": "Out of the tunnels and into open daylight, Bedford must search the strange landscape for their lost sphere.",
+    "note": "",
+    "anchor": "Presently we saw that the cavern before us opened upon"
+   },
+   {
+    "i": 5,
+    "label": "Back to the Crater",
+    "recap": "Bedford wakes in the crater and searches for Cavor, while the sun sinks toward the long lunar night.",
+    "note": "",
+    "anchor": "My thoughts became vague and cloudy, no longer leading in"
+   },
+   {
+    "i": 6,
+    "label": "A Scrap of Paper",
+    "recap": "Bedford finds Cavor's cap and a blood-smeared note saying Cavor is hurt and hunted, and must decide what to do.",
+    "note": "",
+    "anchor": "It was a little piece of paper crumpled tightly, as"
+   },
+   {
+    "i": 7,
+    "label": "A Stranger on the Sand",
+    "recap": "Bedford's sphere falls into the sea off the English coast, and he wakes to find a stranger on the beach.",
+    "note": "",
+    "anchor": "My line of flight was about parallel with the surface"
+   },
+   {
+    "i": 8,
+    "label": "Keeping Quiet",
+    "recap": "Bedford decides to hide his identity and his journey, weighing how to live an ordinary life with the gold he carries.",
+    "note": "",
+    "anchor": "Once I had put that issue on one side, I"
+   },
+   {
+    "i": 9,
+    "label": "Messages from Afar",
+    "recap": "Years later, fragments of Cavor's transmissions arrive through a Dutch electrician, describing life among the Selenites.",
+    "note": "",
+    "anchor": "XXVI. The Last Message Cavor sent to the Earth On"
+   }
+  ]
+ }
+}

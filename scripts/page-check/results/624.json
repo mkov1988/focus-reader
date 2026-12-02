@@ -1,0 +1,126 @@
+{
+ "id": "624",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era named the 1850s instead of 1887 and 2000, and one recap gave away West's confession to Edith.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the story is set in 1887 and 2000; 1857 is only his birth year",
+   "old": "Boston 1850s, looking to 2000",
+   "new": "Boston, 1887 and 2000"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells that he confesses his feelings, which is how this part comes out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Lonely and unsettled after a Sunday sermon, West finds himself unable to keep his feelings for Edith to himself.",
+   "new": "Lonely and unsettled after a Sunday sermon, West wrestles with his place in the new world and his growing feelings for Edith.",
+   "anchor": "I never could tell just why, but Sunday afternoon during"
+  }
+ ],
+ "page": {
+  "hook": "A wealthy Bostonian describes a world of idle privilege and then looks back on it from a future century.",
+  "era": "Boston 1850s, looking to 2000",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A slow, talky book of long explanatory conversations and reflection, broken now and then by West's bewilderment and brief, tender scenes, with a sharper pull at the very end.",
+  "pace": 2,
+  "cast": [
+   "Julian West, a rich, educated Bostonian of 1887 and the narrator",
+   "Dr. Leete, a learned, kindly physician who takes West into his home",
+   "Edith Leete, Dr. Leete's beautiful, compassionate daughter",
+   "Mrs. Leete, Dr. Leete's gracious, well-read wife",
+   "Dr. Pillsbury, an irregular mesmerist who treats West's insomnia",
+   "Edith Bartlett, West's betrothed, from a wealthy family"
+  ],
+  "themes": [
+   "Utopia",
+   "Equality",
+   "Labor",
+   "Society",
+   "Progress"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Strange Claim",
+    "recap": "A rich young Bostonian introduces himself and asks the reader to accept an unlikely claim about his birth in 1857.",
+    "note": "",
+    "anchor": "I first saw the light in the city of Boston"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger's House",
+    "recap": "West wakes in an unfamiliar room with a kindly stranger and struggles to understand where he is and how he came to be there.",
+    "note": "",
+    "anchor": "There was a rustle of garments and I opened my"
+   },
+   {
+    "i": 2,
+    "label": "Into the Streets",
+    "recap": "Alone and shaken, West wanders the unfamiliar streets of the city, and his hold on his own sense of who he is begins to slip.",
+    "note": "",
+    "anchor": "When I awoke I felt greatly refreshed, and lay a"
+   },
+   {
+    "i": 3,
+    "label": "Books and Sleepless Nights",
+    "recap": "After a day of shocks, West cannot rest, and his hosts offer him comfort and books that tie him to the world he has lost.",
+    "note": "",
+    "anchor": "As Edith had promised he should do, Dr. Leete accompanied"
+   },
+   {
+    "i": 4,
+    "label": "The Great Warehouse",
+    "recap": "West tours a vast warehouse and presses Dr. Leete on how the nation's work is directed and who holds final authority.",
+    "note": "",
+    "anchor": "I found the processes at the warehouse quite as interesting"
+   },
+   {
+    "i": 5,
+    "label": "Choosing the Leaders",
+    "recap": "West questions how officials are chosen, and Dr. Leete explains how the heads of the labor system come to their posts.",
+    "note": "",
+    "anchor": "\"By suffrage!\" I exclaimed. \"Is not that ruinous to the"
+   },
+   {
+    "i": 6,
+    "label": "The Underground Room",
+    "recap": "West and Edith revisit the buried chamber where he was found, and he reflects on how remote his old life now feels.",
+    "note": "",
+    "anchor": "That afternoon Edith casually inquired if I had yet revisited"
+   },
+   {
+    "i": 7,
+    "label": "A Secret Kept",
+    "recap": "West presses Edith about something he half-overheard on arriving, but she blushes and will not say what it was.",
+    "note": "",
+    "anchor": "That evening, as I sat with Edith in the music"
+   },
+   {
+    "i": 8,
+    "label": "A Sunday Melancholy",
+    "recap": "Lonely and unsettled after a Sunday sermon, West finds himself unable to keep his feelings for Edith to himself.",
+    "note": "",
+    "anchor": "I never could tell just why, but Sunday afternoon during"
+   },
+   {
+    "i": 9,
+    "label": "A Troubled Morning",
+    "recap": "West faces a morning that tests everything he has come to feel about his place, his past and the city around him.",
+    "note": "",
+    "anchor": "\"It's a little after the time you told me to"
+   }
+  ]
+ }
+}

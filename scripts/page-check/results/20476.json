@@ -1,0 +1,127 @@
+{
+ "id": "20476",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and added a second mood; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mid-nineteenth-century America"
+  },
+  {
+   "field": "moods",
+   "kind": "broken",
+   "why": "only one mood; at least two required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "philosophical"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "A nineteenth-century collection of hymns gathered for worship, praise, and quiet devotion.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Brief, self-contained devotional hymns arranged by topic give a measured, steady reading with no narrative drive, one theme giving way to the next.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "devotion",
+   "worship",
+   "faith",
+   "hope",
+   "praise"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Compilers' Preface",
+    "recap": "The compilers explain that the book aims to improve on other hymnals and to serve a liberal, progressive Christianity.",
+    "note": "",
+    "anchor": "In presenting this work to the public, the compilers would"
+   },
+   {
+    "i": 1,
+    "label": "Introduction and Close of Worship",
+    "recap": "The first hymns call worshippers to approach God humbly and to feel his presence at the opening and close of worship.",
+    "note": "",
+    "anchor": "1 When before thy throne we kneel, Filled with awe"
+   },
+   {
+    "i": 2,
+    "label": "God's Character and Providence",
+    "recap": "Hymns on the existence and nature of God, shown through creation, calling the restless to acknowledge and adore him.",
+    "note": "",
+    "anchor": "1 There is a God--all nature speaks, Through earth, and"
+   },
+   {
+    "i": 3,
+    "label": "The Scriptures",
+    "recap": "Hymns praising God's law and word as a power that converts the soul and guides the ignorant.",
+    "note": "",
+    "anchor": "1 God's perfect law converts the soul, Reclaims from false"
+   },
+   {
+    "i": 4,
+    "label": "Hymns on the Passion",
+    "recap": "A run of hymns follows Jesus from Gethsemane through the trial and crucifixion to his resurrection and ascension.",
+    "note": "",
+    "anchor": "\"He steadfastly set his face to go to Jerusalem.\" 1"
+   },
+   {
+    "i": 5,
+    "label": "The Gospel Invitation",
+    "recap": "Hymns of open invitation call the hungry, thirsty, and weary to the gospel feast and to rest in Christ.",
+    "note": "",
+    "anchor": "1 Let every mortal ear attend, And every heart rejoice;"
+   },
+   {
+    "i": 6,
+    "label": "Mourning and Heavenly Consolation",
+    "recap": "Hymns on death and mourning that describe heaven as a land of rest where toils and tears end.",
+    "note": "",
+    "anchor": "1 Heaven is the land where troubles cease, Where toils"
+   },
+   {
+    "i": 7,
+    "label": "The Church and Its Occasions",
+    "recap": "Hymns for church ordinances and occasions such as baptism, communion, dedications, ordinations, Sabbath schools, and missionary and temperance causes.",
+    "note": "",
+    "anchor": "1 This stone to thee in faith we lay,-- We"
+   },
+   {
+    "i": 8,
+    "label": "National Hymn",
+    "recap": "A patriotic hymn praises the land of liberty and the pilgrims' heritage and asks God to keep the nation free.",
+    "note": "",
+    "anchor": "1 My country 'tis of thee, Sweet land of liberty,"
+   },
+   {
+    "i": 9,
+    "label": "Social and Family Worship",
+    "recap": "Hymns on the joy of meeting in common worship, farewells, and family devotion, with morning and evening prayers.",
+    "note": "",
+    "anchor": "1 O, it is joy in one to meet Whom"
+   },
+   {
+    "i": 10,
+    "label": "Martyrs and Doxologies",
+    "recap": "Verses honor the martyrs and the early church, and the book closes with doxologies praising God.",
+    "note": "",
+    "anchor": "1 The triumphs of the martyred saints The joyous lay"
+   }
+  ]
+ }
+}

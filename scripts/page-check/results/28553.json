@@ -1,0 +1,235 @@
+{
+ "id": "28553",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The notes for chapters XVI–XIX were each shifted one chapter late. The era was empty and the preface had no note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Edwardian Britain, early 1900s"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "preface has no note",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The author explains why he wrote the book and what it will cover.",
+   "anchor": "PREFACE. How does it work? This question has been put"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter, not talking-machines",
+   "index": 16,
+   "part_field": "note",
+   "old": "How wind arises, barometers and weather, and how divers, pumps, tyres, guns, and flying work.",
+   "new": "Talking-machines: the phonograph and gramophone, their recorders and reproducers, and how records are made.",
+   "anchor": "Chapter XVI. TALKING-MACHINES. The phonograph--The recorder--The reproducer--The gramophone--The making of records--Cylinder records--Gramophone records. In the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the hydraulics chapter, not wind and air",
+   "index": 17,
+   "part_field": "note",
+   "old": "Siphons, pumps and the heart, the hydraulic press, household water fittings, filters, and water turbines.",
+   "new": "How wind arises, barometers and weather, and how divers, air-pumps, tyres, air-guns, balloons, and flying machines work.",
+   "anchor": "Chapter XVII. WHY THE WIND BLOWS. Why the wind blows--Land and sea breezes--Light air and moisture--The barometer--The column barometer--The wheel barometer--A very simple barometer--The aneroid barometer--Barometers and weather--The diving-bell--The diving-dress--Air-pumps--Pneumatic tyres--The air-gun--The self-closing door-stop--The action of wind on oblique surfaces--The balloon--The flying-machine. When a child's"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes heating and lighting, not hydraulics",
+   "index": 18,
+   "part_field": "note",
+   "old": "Domestic hot-water systems, lamps and gasworks, gas governors and meters, and incandescent mantles.",
+   "new": "Hydraulics: siphons, pumps and the heart, the hydraulic press, household water fittings, filters, and water engines.",
+   "anchor": "Chapter XVIII. HYDRAULIC MACHINERY. The siphon--The bucket pump--The force-pump--The most marvellous pump--The blood channels--The course of the blood--The hydraulic press--Household water-supply fittings--The ball-cock--The water-meter--Water-supply systems--The household filter--Gas traps--Water engines--The cream separator--The \"hydro.\" In the last"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes clocks and other mechanisms, not heating and lighting",
+   "index": 19,
+   "part_field": "note",
+   "old": "History and mechanics of clocks and watches, locks, cycle gearing, farm machines, and tides and sun heat.",
+   "new": "Domestic hot-water systems, how lamps work, gasworks, gas governors and meters, and incandescent gas lighting.",
+   "anchor": "Chapter XIX. HEATING AND LIGHTING. The hot-water supply--The tank system--The cylinder system--How a lamp works--Gas and gasworks--Automatic stoking--A gas governor--The gas meter--Incandescent gas lighting. HOT-WATER"
+  }
+ ],
+ "page": {
+  "hook": "Plain-language explanations of the steam, engines, and everyday machines that run the modern world.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Plain, explanatory prose moves through one mechanism after another with diagrams and examples, unhurried but steady, with little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "steam",
+   "electricity",
+   "machines",
+   "light",
+   "sound"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. How does it work? This question has been put"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Steam boilers: how steam forms and builds pressure, boiler types, furnaces, draught, safety valves, gauges, and injectors.",
+    "anchor": "Chapter I. THE STEAM-ENGINE. What is steam?--The mechanical energy of steam--The boiler--The circulation of water in a boiler--The enclosed furnace--The multitubular boiler--Fire-tube boilers--Other types of boilers--Aids to combustion--Boiler fittings--The safety-valve--The water-gauge--The steam-gauge--The water supply to a boiler. WHAT IS STEAM?"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Reciprocating steam engines: cylinders, valves, expansion, compound engines, reversing gears, and speed governors.",
+    "anchor": "Chapter II. THE CONVERSION OF HEAT ENERGY INTO MECHANICAL MOTION. Reciprocating engines--Double-cylinder engines--The function of the fly-wheel--The cylinder--The slide-valve--The eccentric--\"Lap\" of the valve: expansion of steam--How the cut-off is managed--Limit of expansive working--Compound engines--Arrangement of expansion engines--Compound locomotives--Reversing gears--\"Linking-up\"--Piston-valves--Speed governors--Marine-speed governors--The condenser. Having treated at"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Steam turbines: reaction and action types, the De Laval and Parsons designs, and why ships use them.",
+    "anchor": "Chapter III. THE STEAM TURBINE. How a turbine works--The De Laval turbine--The Parsons turbine--Description of the Parsons turbine--The expansive action of steam in a Parsons turbine--Balancing the thrust--Advantages of the marine turbine. More than two"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Petrol engines and motor cars: the four-stroke cycle, carburettor, ignition, gearbox, silencer, and brakes.",
+    "anchor": "Chapter IV. THE INTERNAL-COMBUSTION ENGINE. The meaning of the term--Action of the internal-combustion engine--The motor car--The starting-handle--The engine--The carburetter--Ignition of the charge--Advancing the spark--Governing the engine--The clutch--The gear-box--The compensating gear--The silencer--The brakes--Speed of cars. THE"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Electricity basics: magnetism, lines of force, electromagnets, electric bells, and the induction coil.",
+    "anchor": "Chapter V. ELECTRICAL APPARATUS. What is electricity?--Forms of electricity--Magnetism--The permanent magnet--Lines of force--Electro-magnets--The electric bell--The induction coil--The condenser--Transformation of current--Uses of the induction coil. WHAT"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Electric telegraphy: needle and sounding instruments, relays, recording printers, and high-speed transmission.",
+    "anchor": "Chapter VI. THE ELECTRIC TELEGRAPH. Needle instruments--Influence of current on the magnetic needle--Method of reversing the current--Sounding instruments--Telegraphic relays--Recording telegraphs--High-speed telegraphy. Take a small pocket"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Wireless telegraphy: transmitter and coherer receiver, tuning, and a timeline of early milestones.",
+    "anchor": "Chapter VII. WIRELESS TELEGRAPHY. The transmitting apparatus--The receiving apparatus--Syntonic transmission--The advance of wireless telegraphy. In"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The telephone: Bell and carbon transmitters, subscriber circuits, exchanges, and submarine telephony.",
+    "anchor": "Chapter VIII. THE TELEPHONE. The Bell telephone--The Edison transmitter--The granular carbon transmitter--General arrangement of a telephone circuit--Double-line circuits--Telephone exchanges--Submarine telephony. For the purposes of everyday"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Dynamos and motors: generating current, winding types, power transmission, electric traction, lamps, arc lighting, and electroplating.",
+    "anchor": "Chapter IX. DYNAMOS AND ELECTRIC MOTORS. A simple dynamo--Continuous-current dynamos--Multipolar dynamos--Exciting the field magnets--Alternating current dynamos--The transmission of power--The electric motor--Electric lighting--The incandescent lamp--Arc lamps--\"Series\" and \"parallel\" arrangement of lamps--Current for electric lamps--Electroplating. In previous"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Railway brakes: vacuum and Westinghouse air brakes, how they developed and operate, and their safety features.",
+    "anchor": "Chapter X. RAILWAY BRAKES. The Vacuum Automatic brake--The Westinghouse air-brake. In the early days of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Railway signalling: the block system, interlocking, train staffs, power-operated signals, and automatic signals.",
+    "anchor": "Chapter XI. RAILWAY SIGNALLING. The block system--Position of signals--Interlocking the signals--Locking gear--Points--Points and signals in combination--Working the block system--Series of signalling operations--Single line signals--The train staff--Train staff and ticket--Electric train staff system--Interlocking--Signalling operations--Power signalling--Pneumatic signalling--Automatic signalling. Under certain conditions--namely, at"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Optics: how lenses form images, focus, colour and spherical defects, the camera, the eye, and spectacles.",
+    "anchor": "Chapter XII. OPTICS. Lenses--The image cast by a convex lens--Focus--Relative position of object and lens--Correction of lenses for colour--Spherical aberration--Distortion of image--The human eye--The use of spectacles--The blind spot. Light"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Microscopes, telescopes, magic-lanterns, and the bioscope, with the principles of magnification.",
+    "anchor": "Chapter XIII. THE MICROSCOPE, THE TELESCOPE, AND THE MAGIC-LANTERN. The simple microscope--Use of the simple microscope in the telescope--The terrestrial telescope--The Galilean telescope--The prismatic telescope--The reflecting telescope--The parabolic mirror--The compound microscope--The magic-lantern--The bioscope--The plane mirror. In Fig. 119 is represented"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The ear and hearing, then how piano strings, hammers, and dampers produce musical notes.",
+    "anchor": "Chapter XIV. SOUND AND MUSICAL INSTRUMENTS. Nature of sound--The ear--Musical instruments--The vibration of strings--The sounding-board and the frame of a piano--The strings--The striking mechanism--The quality of a note. Sound differs"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "How air columns and reeds make sound in organs, flutes, and the human voice, including organ construction.",
+    "anchor": "Chapter XV. WIND INSTRUMENTS. Longitudinal vibration--Columns of air--Resonance of columns of air--Length and tone--The open pipe--The overtones of an open pipe--Where overtones are used--The arrangement of the pipes and pedals--Separate sound-boards--Varieties of stops--Tuning pipes and reeds--The bellows--Electric and pneumatic actions--The largest organ in the world--Human reeds. LONGITUDINAL VIBRATION. In stringed"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "How wind arises, barometers and weather, and how divers, pumps, tyres, guns, and flying work.",
+    "anchor": "Chapter XVI. TALKING-MACHINES. The phonograph--The recorder--The reproducer--The gramophone--The making of records--Cylinder records--Gramophone records. In the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Siphons, pumps and the heart, the hydraulic press, household water fittings, filters, and water turbines.",
+    "anchor": "Chapter XVII. WHY THE WIND BLOWS. Why the wind blows--Land and sea breezes--Light air and moisture--The barometer--The column barometer--The wheel barometer--A very simple barometer--The aneroid barometer--Barometers and weather--The diving-bell--The diving-dress--Air-pumps--Pneumatic tyres--The air-gun--The self-closing door-stop--The action of wind on oblique surfaces--The balloon--The flying-machine. When a child's"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Domestic hot-water systems, lamps and gasworks, gas governors and meters, and incandescent mantles.",
+    "anchor": "Chapter XVIII. HYDRAULIC MACHINERY. The siphon--The bucket pump--The force-pump--The most marvellous pump--The blood channels--The course of the blood--The hydraulic press--Household water-supply fittings--The ball-cock--The water-meter--Water-supply systems--The household filter--Gas traps--Water engines--The cream separator--The \"hydro.\" In the last"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "History and mechanics of clocks and watches, locks, cycle gearing, farm machines, and tides and sun heat.",
+    "anchor": "Chapter XIX. HEATING AND LIGHTING. The hot-water supply--The tank system--The cylinder system--How a lamp works--Gas and gasworks--Automatic stoking--A gas governor--The gas meter--Incandescent gas lighting. HOT-WATER"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Watch and clock mechanisms and locks, then cycle gearing, farm machinery, and natural phenomena.",
+    "anchor": "Chapter XX. VARIOUS MECHANISMS. CLOCKS AND WATCHES:--A short history of timepieces--The construction of timepieces--The driving power--The escapement--Compensating pendulums--The spring balance--The cylinder escapement--The lever escapement--Compensated balance-wheels--Keyless winding mechanism for watches--The hour hand train. LOCKS:--The Chubb lock--The Yale lock. THE CYCLE:--The gearing of a cycle--The free wheel--The change-speed gear. AGRICULTURAL MACHINES:--The threshing-machine--Mowing-machines. SOME NATURAL PHENOMENA:--Why sun-heat varies in intensity--The tides--Why high tide varies daily. CLOCKS AND WATCHES. A SHORT HISTORY OF TIMEPIECES. The oldest device for measuring time is the sun-dial. That"
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "41910",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes for parts 0, 1 and 3 did not match the text where those parts begin. Two part titles (2 and 3) were cut off or garbled.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with sources on St. Peter, not preparation for Christianity",
+   "index": 0,
+   "part_field": "note",
+   "old": "Non-Christian sources: Jewish and pagan writers and the earliest evidence of the world that prepared the way for Christianity.",
+   "new": "Ancient and modern sources on St. Peter and the early claims of the Roman bishop.",
+   "anchor": "II. NON-CHRISTIAN: 1.--Eusebius, _Eccl. Hist._ Many eds. 2.--Socrates, _Eccl. Hist._"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text lists works on Constantine and the Empire, not general Church histories",
+   "index": 1,
+   "part_field": "note",
+   "old": "Collections: the major sourcebooks of primary documents, plus the most important general Church historians and reference works.",
+   "new": "Sources on Constantine and the Church's new place in the Roman Empire.",
+   "anchor": "III. COLLECTIONS: 1.--Henderson, _Select Historical Documents of the Middle Ages_."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-citation",
+   "index": 2,
+   "part_field": "label",
+   "old": "I. England, Ireland, And Scotland. See Gross, _sources And",
+   "new": "England, Ireland, and Scotland",
+   "anchor": "I. ENGLAND, IRELAND, AND SCOTLAND. See Gross, _Sources and Lit."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled outline numbering",
+   "index": 3,
+   "part_field": "label",
+   "old": "III. V.--Results Of The Creation Of The Holy Roman Empire.",
+   "new": "The Decline of the Carolingian Empire",
+   "anchor": "III. V.--Results of the creation of the Holy Roman Empire. VI.--Sources. The Empire created by"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins on the empire's breakup under later Carolingians",
+   "index": 3,
+   "part_field": "note",
+   "old": "Effects of the Holy Roman Empire on Germany, Italy, and the Papacy, and three competing theories of empire and church.",
+   "new": "Why Charles the Great's empire broke apart under the later Carolingians.",
+   "anchor": "III. V.--Results of the creation of the Holy Roman Empire. VI.--Sources. The Empire created by"
+  }
+ ],
+ "page": {
+  "hook": "A readable history of how the early Church shaped Western civilization.",
+  "era": "Medieval Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A steady, citation-heavy expository history that moves through institutions, councils, and popes in brisk summary, livelier only in the persecution, Constantine, and papal-confrontation chapters.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Church",
+   "Papacy",
+   "Empire",
+   "Monasticism",
+   "Authority"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "II. Non-Christian:",
+    "recap": "",
+    "note": "Non-Christian sources: Jewish and pagan writers and the earliest evidence of the world that prepared the way for Christianity.",
+    "anchor": "II. NON-CHRISTIAN: 1.--Eusebius, _Eccl. Hist._ Many eds. 2.--Socrates, _Eccl. Hist._"
+   },
+   {
+    "i": 1,
+    "label": "III. Collections:",
+    "recap": "",
+    "note": "Collections: the major sourcebooks of primary documents, plus the most important general Church historians and reference works.",
+    "anchor": "III. COLLECTIONS: 1.--Henderson, _Select Historical Documents of the Middle Ages_."
+   },
+   {
+    "i": 2,
+    "label": "I. England, Ireland, And Scotland. See Gross, _sources And",
+    "recap": "",
+    "note": "Source list for early England, Ireland, and Scotland: primary chronicles, collections, and modern studies.",
+    "anchor": "I. ENGLAND, IRELAND, AND SCOTLAND. See Gross, _Sources and Lit."
+   },
+   {
+    "i": 3,
+    "label": "III. V.--Results Of The Creation Of The Holy Roman Empire.",
+    "recap": "",
+    "note": "Effects of the Holy Roman Empire on Germany, Italy, and the Papacy, and three competing theories of empire and church.",
+    "anchor": "III. V.--Results of the creation of the Holy Roman Empire. VI.--Sources. The Empire created by"
+   }
+  ]
+ }
+}

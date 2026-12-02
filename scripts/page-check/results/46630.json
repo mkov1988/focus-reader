@@ -1,0 +1,357 @@
+{
+ "id": "46630",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Many chapter titles were cut off, one mid-chapter split was mislabeled 'Conclusion' with no note, and notes for parts 14–16 were shifted by one chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I — Introduction. The Position Of The Controversy Between The",
+   "new": "Chapter I — Introduction. The Position Of The Controversy",
+   "anchor": "CHAPTER I. INTRODUCTION. THE POSITION OF THE CONTROVERSY BETWEEN THE OPPONENTS AND THE DEFENDERS OF CHRISTIANITY. Although every portion of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter III — The Supernatural Elements Contained In The New Testament: In",
+   "new": "Chapter III — The Supernatural Elements Contained In The New Testament",
+   "anchor": "CHAPTER III. THE SUPERNATURAL ELEMENTS CONTAINED IN THE NEW TESTAMENT: IN WHAT DO THEY CONSIST? AND WHAT VIEW DO ITS WRITERS TAKE RESPECTING THEM? Before"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a conclusion; continues Chapter III mid-argument",
+   "index": 3,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Chapter III (continued) — Miracles As Evidence",
+   "anchor": "conclusion. I must now proceed to consider whether the writers"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "missing note; empty recap instead",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Asks whether the New Testament writers rest Christianity's truth on miracles alone.",
+   "anchor": "conclusion. I must now proceed to consider whether the writers"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter V — The Antecedent Improbability Of Miracles.—The Unknown And",
+   "new": "Chapter V — The Antecedent Improbability Of Miracles: The Unknown And Unknowable God",
+   "anchor": "CHAPTER V. THE ANTECEDENT IMPROBABILITY OF MIRACLES.—THE UNKNOWN AND UNKNOWABLE GOD. The proof on _à"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter VIII — The Objection That The Defenders Of Christianity Assume",
+   "new": "Chapter VIII — The Objection That Defenders Assume Facts Known Only By Revelation",
+   "anchor": "CHAPTER VIII. THE OBJECTION THAT THE DEFENDERS OF CHRISTIANITY ASSUME CERTAIN FACTS THE TRUTH OF WHICH CAN ONLY BE KNOWN BY REVELATION, AND THEN REASON FROM THOSE FACTS TO THE TRUTH OF THE BIBLE, CONSIDERED. It has been objected that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter XVI — General Objections To Miracles As Credentials Of A",
+   "new": "Chapter XVI — General Objections To Miracles As Credentials Of A Revelation",
+   "anchor": "CHAPTER XVI. GENERAL OBJECTIONS TO MIRACLES AS CREDENTIALS OF A REVELATION. While considering this subject,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes a different chapter",
+   "index": 14,
+   "part_field": "note",
+   "old": "Explains why ancient, ecclesiastical, and spiritualist marvels are rejected while New Testament miracles are judged on evidence.",
+   "new": "Answers objections that miracles are common, ceased with the rise of science, or are useless as credentials.",
+   "anchor": "CHAPTER XVI. GENERAL OBJECTIONS TO MIRACLES AS CREDENTIALS OF A REVELATION. While considering this subject,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter XVII — The Historical Evidence On Which The Great Facts Of",
+   "new": "Chapter XVII — The Historical Evidence On Which The Great Facts Of Christianity Rest",
+   "anchor": "CHAPTER XVII. THE HISTORICAL EVIDENCE ON WHICH THE GREAT FACTS OF CHRISTIANITY REST—GENERAL CONSIDERATIONS. It"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to previous chapter",
+   "index": 15,
+   "part_field": "note",
+   "old": "Answers objections that miracles are common, ceased with the rise of science, or are useless as credentials.",
+   "new": "Presents the Resurrection as the key historical fact and sets out rules of evidence for testing historical claims.",
+   "anchor": "CHAPTER XVII. THE HISTORICAL EVIDENCE ON WHICH THE GREAT FACTS OF CHRISTIANITY REST—GENERAL CONSIDERATIONS. It"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to previous chapter",
+   "index": 16,
+   "part_field": "note",
+   "old": "Presents the Resurrection as the key historical fact and sets out rules of evidence for testing historical claims.",
+   "new": "Weighs the Church's continued existence and Paul's Epistles as historical witnesses to the facts of primitive Christianity.",
+   "anchor": "CHAPTER XVIII. THE TESTIMONY OF THE CHURCH, AND OF ST. PAUL’S EPISTLES, TO THE FACTS OF PRIMITIVE CHRISTIANITY. THEIR HISTORICAL VALUE CONSIDERED. I have in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter XXI — The Historical Value Of The Gospels As Deduced From Previous",
+   "new": "Chapter XXI — The Historical Value Of The Gospels As Deduced From Previous Considerations",
+   "anchor": "CHAPTER XXI. THE HISTORICAL VALUE OF THE GOSPELS AS DEDUCED FROM PREVIOUS CONSIDERATIONS. I have"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 6,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter VII — The Allegation That No Testimony Can Prove The Truth Of A Supernatural Event"
+  },
+  {
+   "field": "part",
+   "index": 10,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XI — Possession: Is The Theory That It Was Madness Subversive Of The Gospels?"
+  },
+  {
+   "field": "part",
+   "index": 11,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XII — Possession, If An Objective Reality, Neither Incredible Nor Contrary To Mental Science"
+  },
+  {
+   "field": "part",
+   "index": 13,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIV — The Love Of The Marvellous: Its Bearing On The Value Of Testimony To Miracles"
+  },
+  {
+   "field": "part",
+   "index": 16,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XVIII — The Testimony Of The Church, And Of St. Paul's Epistles, To Primitive Christianity"
+  },
+  {
+   "field": "part",
+   "index": 17,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIX — The Evidence Of The Epistles To Our Lord's Life And The Resurrection"
+  },
+  {
+   "field": "part",
+   "index": 20,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXII — The Historical Character Of The Gospels As Deduced From Their Internal Structure"
+  }
+ ],
+ "page": {
+  "hook": "A churchman sets out to test whether the New Testament's supernatural claims can stand as honest history.",
+  "era": "London, 1875 theological controversy",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, formal argument in long paragraphs, with numbered points and quoted critics, so it reads slowly and stays in abstract reasoning rather than incident.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "miracles",
+   "faith",
+   "evidence",
+   "resurrection",
+   "testimony"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Introduction. The Position Of The Controversy Between The",
+    "recap": "",
+    "note": "Frames the dispute over whether the Gospels' supernatural events are historical, and why the Resurrection is central.",
+    "anchor": "CHAPTER I. INTRODUCTION. THE POSITION OF THE CONTROVERSY BETWEEN THE OPPONENTS AND THE DEFENDERS OF CHRISTIANITY. Although every portion of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — Definitions Of Terms",
+    "recap": "",
+    "note": "Defines nature, law, force, and miracle; argues a miracle needs advance announcement and a moral agent's will.",
+    "anchor": "CHAPTER II. DEFINITIONS OF TERMS. Nothing has more contributed to"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III — The Supernatural Elements Contained In The New Testament: In",
+    "recap": "",
+    "note": "Shows how the New Testament writers present Jesus's works as signs with moral and spiritual weight.",
+    "anchor": "CHAPTER III. THE SUPERNATURAL ELEMENTS CONTAINED IN THE NEW TESTAMENT: IN WHAT DO THEY CONSIST? AND WHAT VIEW DO ITS WRITERS TAKE RESPECTING THEM? Before"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. I must now proceed to consider whether the writers"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV — Miracles, What Do They Prove?",
+    "recap": "",
+    "note": "Argues miracles attest a divine commission but cannot alone prove moral or doctrinal truths.",
+    "anchor": "CHAPTER IV. MIRACLES, WHAT DO THEY PROVE? Having considered the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V — The Antecedent Improbability Of Miracles.—The Unknown And",
+    "recap": "",
+    "note": "Argues atheism and pantheism rule out revelation, and defends the coherence of a personal, knowable God.",
+    "anchor": "CHAPTER V. THE ANTECEDENT IMPROBABILITY OF MIRACLES.—THE UNKNOWN AND UNKNOWABLE GOD. The proof on _à"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII — The Allegation That No Testimony Can Prove The Truth Of A",
+    "recap": "",
+    "note": "Examines Hume's argument that no testimony can establish a miracle, and argues experience and evidence do not support it.",
+    "anchor": "CHAPTER VII. THE ALLEGATION THAT NO TESTIMONY CAN PROVE THE TRUTH OF A SUPERNATURAL EVENT. Hume’s position, which affirmed that"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII — The Objection That The Defenders Of Christianity Assume",
+    "recap": "",
+    "note": "Answers the charge that defenders reason in a circle from assumptions about a failed creation and the fall.",
+    "anchor": "CHAPTER VIII. THE OBJECTION THAT THE DEFENDERS OF CHRISTIANITY ASSUME CERTAIN FACTS THE TRUTH OF WHICH CAN ONLY BE KNOWN BY REVELATION, AND THEN REASON FROM THOSE FACTS TO THE TRUTH OF THE BIBLE, CONSIDERED. It has been objected that"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX — Demoniacal Miracles—General Considerations",
+    "recap": "",
+    "note": "Argues the New Testament describes few demonic miracles, and its lying wonders need not be real marvels.",
+    "anchor": "CHAPTER IX. DEMONIACAL MIRACLES—GENERAL CONSIDERATIONS. It has been objected that"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X — The Existence And Miracles Of Satan",
+    "recap": "",
+    "note": "Considers Satan's existence and permitted power, arguing evil is no special objection and Satan's action is limited.",
+    "anchor": "CHAPTER X. THE EXISTENCE AND MIRACLES OF SATAN. I fully"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI — Possession: Is The Theory That It Was Madness Subversive Of",
+    "recap": "",
+    "note": "Asks whether treating possession as madness undermines the Gospels or Christ's truthfulness, and argues it does not.",
+    "anchor": "CHAPTER XI. POSSESSION: IS THE THEORY THAT IT WAS MADNESS SUBVERSIVE OF THE HISTORICAL VALUE OF THE GOSPELS OR INCONSISTENT WITH THE VERACITY OF CHRIST? There can be no doubt"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII — Possession, If An Objective Reality, Neither Incredible Nor",
+    "recap": "",
+    "note": "Argues possession by an outside agency is not incredible, since mental science has not explained all the mind's origins.",
+    "anchor": "CHAPTER XII. POSSESSION, IF AN OBJECTIVE REALITY, NEITHER INCREDIBLE NOR CONTRARY TO THE ASCERTAINED TRUTHS OF MENTAL SCIENCE. I now"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII — The Alleged Credulity Of The Followers Of Jesus",
+    "recap": "",
+    "note": "Rebuts the charge that Jesus's followers were highly credulous, comparing the Gospels with apocryphal and later writings.",
+    "anchor": "CHAPTER XIII. THE ALLEGED CREDULITY OF THE FOLLOWERS OF JESUS. The allegation that the followers"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV — The Love Of The Marvellous—Its Bearing On The Value Of",
+    "recap": "",
+    "note": "Argues love of the marvellous does not undermine miracle testimony, since wonder has a legitimate place in the mind.",
+    "anchor": "CHAPTER XIV. THE LOVE OF THE MARVELLOUS—ITS BEARING ON THE VALUE OF TESTIMONY TO MIRACLES. It has been objected that"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XVI — General Objections To Miracles As Credentials Of A",
+    "recap": "",
+    "note": "Explains why ancient, ecclesiastical, and spiritualist marvels are rejected while New Testament miracles are judged on evidence.",
+    "anchor": "CHAPTER XVI. GENERAL OBJECTIONS TO MIRACLES AS CREDENTIALS OF A REVELATION. While considering this subject,"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVII — The Historical Evidence On Which The Great Facts Of",
+    "recap": "",
+    "note": "Answers objections that miracles are common, ceased with the rise of science, or are useless as credentials.",
+    "anchor": "CHAPTER XVII. THE HISTORICAL EVIDENCE ON WHICH THE GREAT FACTS OF CHRISTIANITY REST—GENERAL CONSIDERATIONS. It"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVIII — The Testimony Of The Church, And Of St. Paul’S Epistles, To",
+    "recap": "",
+    "note": "Presents the Resurrection as the key historical fact and sets out rules of evidence for testing historical claims.",
+    "anchor": "CHAPTER XVIII. THE TESTIMONY OF THE CHURCH, AND OF ST. PAUL’S EPISTLES, TO THE FACTS OF PRIMITIVE CHRISTIANITY. THEIR HISTORICAL VALUE CONSIDERED. I have in"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIX — The Evidence Furnished By The Epistles To The Facts Of Our",
+    "recap": "",
+    "note": "Argues Paul's letters show early readers knew details of Jesus's life and held the Resurrection as foundational.",
+    "anchor": "CHAPTER XIX. THE EVIDENCE FURNISHED BY THE EPISTLES TO THE FACTS OF OUR LORD’S LIFE, AND TO THE TRUTH OF THE RESURRECTION. I have proved"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XX — The Resurrection Of Jesus Christ An Historical Fact",
+    "recap": "",
+    "note": "Argues the Resurrection is an historical fact, rejecting theories of delusion, enthusiasm, and surviving swoon.",
+    "anchor": "CHAPTER XX. THE RESURRECTION OF JESUS CHRIST AN HISTORICAL FACT. I have proved in the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XXI — The Historical Value Of The Gospels As Deduced From Previous",
+    "recap": "",
+    "note": "Argues the Gospels are religious memoirs, so their variations do not undermine their historical reliability.",
+    "anchor": "CHAPTER XXI. THE HISTORICAL VALUE OF THE GOSPELS AS DEDUCED FROM PREVIOUS CONSIDERATIONS. I have"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXII — The Historical Character Of The Gospels As Deduced From",
+    "recap": "",
+    "note": "Examines verbal identities, incidental harmonies, and the consistent characters of Jesus and Peter as signs of historical truth.",
+    "anchor": "CHAPTER XXII. THE HISTORICAL CHARACTER OF THE GOSPELS AS DEDUCED FROM THEIR INTERNAL STRUCTURE. This"
+   }
+  ]
+ }
+}

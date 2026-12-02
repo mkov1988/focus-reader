@@ -1,0 +1,151 @@
+{
+ "id": "76352",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One cast line had the time direction wrong; a recap and the final part title gave away outcomes.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Templeton was sent into the future, not back in time",
+   "index": 3,
+   "old": "Templeton, a retired police inspector who went back armed and never returned",
+   "new": "Templeton, a retired police inspector who went forward armed and never returned"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells what the search turns up",
+   "index": 10,
+   "part_field": "recap",
+   "old": "They comb the library indexes for any record of the men he came to find, and he recognises a face in one of the pictures.",
+   "new": "They comb the library indexes for any record of the men he came to find.",
+   "anchor": "Whatever interest might lie in the spectacle of Titanic conflict"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals that he gets home",
+   "index": 11,
+   "part_field": "label",
+   "old": "Back by the fire",
+   "new": "The last chapter",
+   "anchor": "Having been provided with this useful garment, I sat once more"
+  }
+ ],
+ "page": {
+  "hook": "A skeptical man agrees to be projected half a million years into the future, into a strange world of amphibian folk and unknown perils.",
+  "era": "Far-future Earth",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Steady and often slow, with long stretches of the narrator arguing with himself; the author breaks away regularly to philosophise about science, courage and fear.",
+  "pace": null,
+  "cast": [
+   "The narrator, a hard-up businessman with a woodman's axe and a dry tongue",
+   "Professor Danby, who insists that the future, unlike the past, can be visited",
+   "Bryant, the quiet member of the circle who finally explains what happened",
+   "Templeton, a retired police inspector who went back armed and never returned",
+   "Harry Brett, the first man laid on the slab, who simply did not come out"
+  ],
+  "themes": [
+   "evolution",
+   "otherness",
+   "curiosity",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The wager by the fire",
+    "recap": "Around a fireside a professor and his friends explain that two men have vanished from a sealed room, and the narrator is offered money to follow them.",
+    "note": "",
+    "anchor": "Bryant leant forward, and knocked the ashes out of his pipe"
+   },
+   {
+    "i": 1,
+    "label": "The empty dawn",
+    "recap": "He wakes in absolute darkness on smooth paving under familiar stars, and waits through an unnaturally long and silent night for a sunrise.",
+    "note": "",
+    "anchor": "The room which the Professor had constructed for his experiments was circular"
+   },
+   {
+    "i": 2,
+    "label": "Something on the road",
+    "recap": "A swift furred figure runs down the opal path and is caught by one of the green growths that line it, and the narrator has to decide whether to intervene.",
+    "note": "",
+    "anchor": "She did not see me until she was level with the gap"
+   },
+   {
+    "i": 3,
+    "label": "The edge of the chasm",
+    "recap": "Following the pavement for hours he reaches a gorge thousands of feet deep, with no visible way across.",
+    "note": "",
+    "anchor": "The cliff-wall ended, and ran back in a black and barren hill"
+   },
+   {
+    "i": 4,
+    "label": "The spiral descent",
+    "recap": "Driven off the surface, he takes a vast engineered tunnel that turns downward without end, and finds food and water left in a niche.",
+    "note": "",
+    "anchor": "Very fearfully I went forward"
+   },
+   {
+    "i": 5,
+    "label": "Meeting the Amphibians",
+    "recap": "Battered and starving beside the sea, he watches a long column of the furred people cross the water toward him on an invisible bridge.",
+    "note": "",
+    "anchor": "I awakened at last to a confused memory only"
+   },
+   {
+    "i": 6,
+    "label": "Talk in the golden wood",
+    "recap": "Travelling inland with a companion, he learns by wordless thought about her ocean life and the rules her Leaders lay down.",
+    "note": "",
+    "anchor": "I could not say if the others slept"
+   },
+   {
+    "i": 7,
+    "label": "Night in the stronghold",
+    "recap": "Shut inside a hall by a door he does not understand, he takes stock of what his companion has scouted about the Killers' preparations.",
+    "note": "",
+    "anchor": "But it is the unknown that terrifies"
+   },
+   {
+    "i": 8,
+    "label": "The peril of the lake",
+    "recap": "Watching huge creatures feed in the shallows, the pair must decide whether to go round the water or through it.",
+    "note": "",
+    "anchor": "We watched for some minutes while the giant leviathans"
+   },
+   {
+    "i": 9,
+    "label": "Questioning a living book",
+    "recap": "Inside the underground world they interrogate a living volume that answers questions but cannot explain anything it has not been told.",
+    "note": "",
+    "anchor": "It was with a common impulse of curiosity that we first went"
+   },
+   {
+    "i": 10,
+    "label": "Searching the records",
+    "recap": "They comb the library indexes for any record of the men he came to find, and he recognises a face in one of the pictures.",
+    "note": "",
+    "anchor": "Whatever interest might lie in the spectacle of Titanic conflict"
+   },
+   {
+    "i": 11,
+    "label": "Back by the fire",
+    "recap": "He returns to the same room and the same fire minutes after leaving it, and finds he cannot make the story sound believable.",
+    "note": "",
+    "anchor": "Having been provided with this useful garment, I sat once more"
+   }
+  ]
+ }
+}

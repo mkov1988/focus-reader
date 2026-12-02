@@ -1,0 +1,146 @@
+{
+ "id": "78126",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice and era were wrong, and part 3's recap gave away how the second summoning turns out.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Crabbe narrates his own story as 'I'; these are not letters",
+   "old": "letters",
+   "new": "first-person"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "The story takes place in ancient Egypt and mythic Greece, not 1910s Armenia",
+   "old": "1910s Armenia expedition",
+   "new": "Mythic ancient Egypt and Greece"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away what the summoning costs him",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A far greater summoning costs him his familiar, his senses and his sense of time.",
+   "new": "With crystal orb, silver cup and emerald potion ready, he and his familiar prepare to summon a Great One from the Outer Immensity.",
+   "anchor": "And anon I addressed myself to my task, placing the crystal orb"
+  }
+ ],
+ "page": {
+  "hook": "A box of ancient papyri from an Armenian rock-tomb unlocks the strange former lives of one Mr. Nicholas Crabbe.",
+  "era": "1910s Armenia expedition",
+  "voice": "letters",
+  "moods": [
+   "adventurous",
+   "eerie",
+   "whimsical"
+  ],
+  "pacing": "Dense and deliberately archaic, thick with Homeric formulas, catalogues of gods and joke footnotes, though the set pieces move fast.",
+  "pace": null,
+  "cast": [
+   "Nicholas Crabbe, an English scholar of magic, proud, wily and nursing old grievances",
+   "Amenemhat, a priest of Tanis called back from the dead, courteous, cautious and better read than his master",
+   "Nesamun, the strong young Egyptian boatman who steers the hired barge",
+   "Yokkho, the boy slave with a battered harp and an unsettling gift for seeing things in a drop of ink",
+   "Adam Howley, the Oxford professor whose fussy footnotes annotate every page of the papyri"
+  ],
+  "themes": [
+   "magic",
+   "reincarnation",
+   "pride",
+   "wandering"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Up the sacred river",
+    "recap": "He sails from Alexandria to hunt tombs, and comes away with papyri, a silver cup and a magic staff.",
+    "note": "",
+    "anchor": "Arrived at the end of my patience, I acted very suddenly."
+   },
+   {
+    "i": 1,
+    "label": "The first summoning",
+    "recap": "In a buried temple court he cuts a circle, endures a searing ordeal, and calls a dead priest back into a body.",
+    "note": "",
+    "anchor": "But I had determined to do my magic in an inner court"
+   },
+   {
+    "i": 2,
+    "label": "The hidden stair",
+    "recap": "A small weathered pillar on an empty plain turns in its socket and opens a stair beneath Thebes.",
+    "note": "",
+    "anchor": "But when, at length, we were come to the ruined capital of the"
+   },
+   {
+    "i": 3,
+    "label": "The second ordeal",
+    "recap": "A far greater summoning costs him his familiar, his senses and his sense of time.",
+    "note": "",
+    "anchor": "And anon I addressed myself to my task, placing the crystal orb"
+   },
+   {
+    "i": 4,
+    "label": "A city where ruins were",
+    "recap": "He climbs out onto the same plain and finds the ruined city standing whole and crowded below him.",
+    "note": "",
+    "anchor": "So, at last, I stepped up through the secret trap-door on to the"
+   },
+   {
+    "i": 5,
+    "label": "The galley in the way",
+    "recap": "A rebel captain's oared galley bars his barge on the river and orders him to stop.",
+    "note": "",
+    "anchor": "But, between us and that city, I espied a long and lofty galley,"
+   },
+   {
+    "i": 6,
+    "label": "What the priest was told",
+    "recap": "His friend comes out of a trance and reveals what the gods have decided about his ancestry and his next road.",
+    "note": "",
+    "anchor": "And, at length, he descended from his pulpit; and, having led me a"
+   },
+   {
+    "i": 7,
+    "label": "Bargaining at Delphi",
+    "recap": "He haggles his way past a greedy treasurer and hears the priestess deliver an oracle in the secret tongue.",
+    "note": "",
+    "anchor": "Thus, then, I came to the fane in the laurel-grove; and I counted"
+   },
+   {
+    "i": 8,
+    "label": "Fennel on the fire",
+    "recap": "On a black beach he builds an altar, makes a costly sacrifice and burns fennel until a presence draws near.",
+    "note": "",
+    "anchor": "But I went to Tainaron, where the hollow ship lay at anchor in"
+   },
+   {
+    "i": 9,
+    "label": "Before the court of heaven",
+    "recap": "He is brought before the assembled gods to have an unprecedented request argued on his behalf.",
+    "note": "",
+    "anchor": "The Hora Eirene, warden of the gate, challenged us: whom Golden Helen"
+   },
+   {
+    "i": 10,
+    "label": "The wall and the champion",
+    "recap": "Gods and heroes storm a defended wall while he fights a Roman champion on the battlements.",
+    "note": "",
+    "anchor": "Then the Father and King of gods and men thundered appallingly from"
+   },
+   {
+    "i": 11,
+    "label": "Following the star",
+    "recap": "A queen records how the king armed himself, took a crystal casket from the treasury, and rode away south-west.",
+    "note": "",
+    "anchor": "Yesterday, at dawn, our strange and very dear son Nikolaos Diadokhos"
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "61142",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Walter's cast line gave away that the duplicate comes to life, and part 3's recap took the stunned Walter for the figure.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Reveals that the duplicate comes to life, which happens later",
+   "index": 0,
+   "old": "Walter Everest, a young chemist whose electric duplicate has come to life",
+   "new": "Walter Everest, a young chemist finishing his late father's electric invention"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The man in the chair is the stunned Walter, not the figure",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Jack and Stella turn the seated figure round and find it beginning to move and speak, which leaves them badly shaken.",
+   "new": "Jack and Stella wheel out the chair from the cupboard, not realising the dazed man waking in it is Walter himself.",
+   "anchor": "(_They fetch out chair with WALTER seated on it and"
+  }
+ ],
+ "page": {
+  "hook": "A visitor finds his chemist friend sleeping off a rough night and hears odd talk about a locked cupboard.",
+  "era": "Present-day London, a morning",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "Fast, farcical and full of slapstick, with quick exits, telegrams and mistaken identities driving the action from start to finish.",
+  "pace": 4,
+  "cast": [
+   "Walter Everest, a young chemist whose electric duplicate has come to life",
+   "Jack Strange, a young physician and Walter's friend",
+   "Stella, Jack's sister and Walter's fiancée",
+   "Mrs. Anderson, Walter's flustered landlady",
+   "Jobbins, a stout, shabby private detective and inquiry agent",
+   "Cyril Davidson, the automaton copy of Walter, dressed in a black frock coat"
+  ],
+  "themes": [
+   "farce",
+   "identity",
+   "inheritance",
+   "invention",
+   "deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Morning at Walter's Rooms",
+    "recap": "Jack and the landlady wait for Walter, who comes home stumbling and hungover, carrying a worrying letter and hinting at trouble.",
+    "note": "",
+    "anchor": "MRS. ANDERSON. It’s as I thought, sir, the pore young"
+   },
+   {
+    "i": 1,
+    "label": "The Will and the Stepmother",
+    "recap": "Jack explains the terms of the late father's will and warns that an adventurer is about to marry Walter's stepmother.",
+    "note": "",
+    "anchor": "JACK. I have some news for you about your stepmother,"
+   },
+   {
+    "i": 2,
+    "label": "The Figure in the Cupboard",
+    "recap": "Walter shows his unfinished electric duplicate, which he means to use in a scheme to stop the wedding.",
+    "note": "",
+    "anchor": "WALTER. In that cupboard there is a figure exactly like"
+   },
+   {
+    "i": 3,
+    "label": "The Figure Stirs",
+    "recap": "Jack and Stella turn the seated figure round and find it beginning to move and speak, which leaves them badly shaken.",
+    "note": "",
+    "anchor": "(_They fetch out chair with WALTER seated on it and"
+   },
+   {
+    "i": 4,
+    "label": "Enter the Detective",
+    "recap": "A private detective named Jobbins arrives and is sent to look for Walter with only a photograph and a vague address.",
+    "note": "",
+    "anchor": "(_JOBBINS enters, hat in hand and umbrella under arm; he"
+   },
+   {
+    "i": 5,
+    "label": "The Automaton Wanders",
+    "recap": "With the others out of the room, the figure roams the flat in a strange, jerky state and the household grows more confused.",
+    "note": "",
+    "anchor": "(_AUTOMATON enters D. in F., in black frock-coat, but now"
+   },
+   {
+    "i": 6,
+    "label": "Chasing the Automaton",
+    "recap": "Walter shuts the figure in the china cupboard and hurries to change his coat, but it gets loose and comes after him.",
+    "note": "",
+    "anchor": "Stella, Stella, I’ve locked it in the china cupboard. I"
+   },
+   {
+    "i": 7,
+    "label": "A Feigned Death",
+    "recap": "Walter is caught and bound, and pretends to die to put the others at ease, which sets up one more confusion.",
+    "note": "",
+    "anchor": "(_WALTER, who has been watching them as well as he"
+   }
+  ]
+ }
+}

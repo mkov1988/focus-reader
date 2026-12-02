@@ -1,0 +1,112 @@
+{
+ "id": "40426",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice was wrong (the book is in letters), and the last part's title gave away the happy outcome.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "after the opening chapter, the book is told almost entirely in Jerusha's letters",
+   "old": "third-person",
+   "new": "letters"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the happy outcome right after the confession",
+   "index": 7,
+   "part_field": "label",
+   "old": "A Joyful Morning",
+   "new": "The Morning After",
+   "anchor": "Did you sleep last night? I didn’t. Not a single"
+  }
+ ],
+ "page": {
+  "hook": "A spirited orphan dreads the asylum's monthly inspections, dreaming of a life beyond its iron gates while wondering who might help her.",
+  "era": "New England orphan asylum, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "romantic"
+  ],
+  "pacing": "Told in letters, the book moves briskly, with short, sharply comic entries and a warm, quick voice that carries the reader through Jerusha's college years.",
+  "pace": 4,
+  "cast": [
+   "Jerusha \"Judy\" Abbott, a bright, witty orphan raised in the John Grier Home",
+   "Daddy-Long-Legs, an anonymous, tall Trustee who offers to fund Jerusha's education",
+   "Mrs. Lippett, the strict matron of the John Grier Home",
+   "Sallie McBride, Jerusha's warm, funny college friend",
+   "Julia Rutledge Pendleton, a wealthy, proud college classmate",
+   "Jervis Pendleton, Julia's uncle, a generous and lively man"
+  ],
+  "themes": [
+   "independence",
+   "education",
+   "gratitude",
+   "identity",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Dreaded Wednesday",
+    "recap": "On the orphanage's monthly inspection day, the eldest girl, Jerusha, gets through a wearying routine until she is called to the matron's office.",
+    "note": "",
+    "anchor": "The first Wednesday in every month was a Perfectly Awful"
+   },
+   {
+    "i": 1,
+    "label": "The Terms of Kindness",
+    "recap": "Jerusha is offered a chance at college from an unseen Trustee, but on the condition that she writes him letters he will never answer.",
+    "note": "",
+    "anchor": "“That is his wish. Whether anything will come of it,"
+   },
+   {
+    "i": 2,
+    "label": "Letters to a Stranger",
+    "recap": "Newly arrived at college, Jerusha writes her first letter to the unknown benefactor, curious and playful about a man she has never met.",
+    "note": "",
+    "anchor": "Here I am! I traveled yesterday for four hours in"
+   },
+   {
+    "i": 3,
+    "label": "Triumphs and Setbacks",
+    "recap": "Jerusha is proud of a published poem, but a crowded campus life and trouble with her examinations test her confidence.",
+    "note": "",
+    "anchor": "Jerusha Abbott has commenced to be an author. A poem"
+   },
+   {
+    "i": 4,
+    "label": "A Grim Notice",
+    "recap": "Jerusha learns she may have to spend the summer back at the asylum, and she protests strongly in her next letter.",
+    "note": "",
+    "anchor": "DEAR SIR: I am in receipt of a letter from"
+   },
+   {
+    "i": 5,
+    "label": "Summer at the Farm",
+    "recap": "Sent to a quiet farm for the summer, Jerusha feels lonely and resentful, yet she meets new people and finds unexpected pleasures.",
+    "note": "",
+    "anchor": "It has been nearly two months since I wrote, which"
+   },
+   {
+    "i": 6,
+    "label": "A Difficult Confession",
+    "recap": "Jerusha tells her benefactor about a painful romance she has turned down and asks for his frank advice on what to do.",
+    "note": "",
+    "anchor": "Your note written in your own hand--and a pretty wobbly"
+   },
+   {
+    "i": 7,
+    "label": "A Joyful Morning",
+    "recap": "Jerusha writes in wonder after a meeting that has changed how she sees things, while worrying tenderly about someone's health and the future.",
+    "note": "",
+    "anchor": "Did you sleep last night? I didn’t. Not a single"
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "4723",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was missing, and pacing wrongly called Berkeley's plain style ornate; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early 1700s Ireland"
+  },
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "Berkeley's prose is known for plainness, not ornament",
+   "old": "Dense, argumentative prose moves through numbered sections with repeated objections and replies, so it reads slowly and ornately.",
+   "new": "Dense, argumentative prose moves through short numbered sections with repeated objections and replies, so it reads slowly though its style is plain and clear."
+  }
+ ],
+ "page": {
+  "hook": "Berkeley dismantles the idea of matter itself, arguing that to be is only to be perceived.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative prose moves through numbered sections with repeated objections and replies, so it reads slowly and ornately.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "perception",
+   "matter",
+   "God",
+   "language",
+   "knowledge"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface to the Reader",
+    "recap": "Berkeley asks readers to withhold judgment until they have read the whole work carefully, and defends his unfamiliar opinions against hasty dismissal.",
+    "note": "",
+    "anchor": "What I here make public has, after a long and"
+   },
+   {
+    "i": 1,
+    "label": "Abstract Ideas as Error",
+    "recap": "The Introduction identifies the supposed power of forming abstract general ideas as a chief source of error in every branch of knowledge.",
+    "note": "",
+    "anchor": "6. A CHIEF SOURCE OF ERROR IN ALL PARTS OF"
+   },
+   {
+    "i": 2,
+    "label": "Language and Its Misuse",
+    "recap": "Berkeley traces how words, assumed to each carry one fixed meaning, helped make the doctrine of abstract ideas seem plausible.",
+    "note": "",
+    "anchor": "18. I come now to consider the SOURCE OF THIS"
+   },
+   {
+    "i": 3,
+    "label": "Objects of Human Knowledge",
+    "recap": "Part One sorts the objects of knowledge into sensations, the perceiving mind, and ideas of memory and imagination, using the table and the apple as examples.",
+    "note": "",
+    "anchor": "1. OBJECTS OF HUMAN KNOWLEDGE.--It is evident to any one"
+   },
+   {
+    "i": 4,
+    "label": "Denying Philosophers' Matter",
+    "recap": "Berkeley argues he denies only unperceived matter as philosophers conceive it, not the things we ordinarily see and touch.",
+    "note": "",
+    "anchor": "35. THE EXISTENCE OF MATTER, AS UNDERSTOOD BY PHILOSOPHERS, DENIED.[Vide"
+   },
+   {
+    "i": 5,
+    "label": "Consequences of the Tenets",
+    "recap": "After answering objections, Berkeley turns to what follows from his principles, including the claim that disputes over matter and infinite divisibility fall away.",
+    "note": "",
+    "anchor": "85. CONSEQUENCES OF THE PRECEDING TENETS.--Having done with the Objections,"
+   },
+   {
+    "i": 6,
+    "label": "Knowing God Through Nature",
+    "recap": "Berkeley argues that God's existence is more evident than that of other minds, since nature's effects reveal a single sustaining Spirit.",
+    "note": "",
+    "anchor": "147. THE EXISTENCE OF GOD MORE EVIDENT THAN THAT OF"
+   }
+  ]
+ }
+}

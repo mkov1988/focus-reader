@@ -1,0 +1,67 @@
+{
+ "id": "48433",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice changed from third-person to other because the book is a treatise, not a narrative. Everything else is fine.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "an expository treatise in the author's own voice, not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "Kant investigates beauty, the sublime, and how judgments of taste can claim universality.",
+  "era": "18th-century philosophy",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A slow, dense treatise of long abstract sentences and technical distinctions, relieved only by occasional examples such as storms, rivers, reindeer and flowers.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "beauty",
+   "judgement",
+   "purposiveness",
+   "freedom",
+   "morality"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Kant explains the scope of the Critique and why judgement needs its own a priori principle, distinct from understanding and reason.",
+    "anchor": "PREFACE We may call the faculty of cognition from principles"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Divides philosophy into theoretical and practical parts, places judgement between understanding and reason, and links nature with freedom through purposiveness.",
+    "anchor": "INTRODUCTION I. OF THE DIVISION OF PHILOSOPHY We proceed quite"
+   },
+   {
+    "i": 2,
+    "label": "Part I",
+    "recap": "",
+    "note": "Analyses the judgement of taste and the beautiful by quality, quantity, relation and modality, then treats the sublime, genius and the fine arts.",
+    "anchor": "PART I CRITIQUE OF THE AESTHETICAL JUDGEMENT FIRST DIVISION ANALYTIC"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "The Critique of Teleological Judgement: purposiveness in organisms, mechanism versus design, man as nature's final purpose, and the moral proof of God.",
+    "anchor": "PART II CRITIQUE OF THE TELEOLOGICAL JUDGEMENT § 61. _Of"
+   }
+  ]
+ }
+}

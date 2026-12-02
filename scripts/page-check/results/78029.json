@@ -1,0 +1,142 @@
+{
+ "id": "78029",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two fixes: the yacht recap said the trick failed when it worked, and the last part's title gave away his decision about the letter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the trick works; Darville is put aboard the steamer, and the crew only needs an excuse for the false flares",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A yacht fires distress signals to stop a passing mail-steamer, and the trick goes wrong in a way its crew has to talk their way out of.",
+   "new": "A yacht fires distress signals so Darville can be put aboard a passing mail-steamer, and its captain must now explain the false alarm.",
+   "anchor": "The captain had carried out the orders of his owner, while the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away what he decides to do with the letter",
+   "index": 11,
+   "part_field": "label",
+   "old": "A letter unopened",
+   "new": "A letter in her hand",
+   "anchor": "When they met next morning they stood in silence, but she dare not"
+  }
+ ],
+ "page": {
+  "hook": "A famous novelist conceals a daring secret life as intrigue gathers around a mysterious woman on sunlit, beautiful Corfu.",
+  "era": "1920s Corfu",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "romantic",
+   "adventurous"
+  ],
+  "pacing": "Fast and light, in short hotel-and-telegram chapters that hop between Corfu, London and the Alps; the plotting is brisk but the middle stretches sag into repeated lovers' quarrels.",
+  "pace": null,
+  "cast": [
+   "Seton Darville, a world-famous novelist who is lonelier and far less idle than he looks",
+   "Joan Caborn, a charming Englishwoman abroad who keeps a secret she says would make him hate her",
+   "George Caborn, her smooth Anglo-Greek husband, whom Darville openly despises",
+   "Edris Temperley, a bright athletic young woman who loves mountains and writes him letters",
+   "Bennett, the ex-naval secretary who carries dispatch-cases across Europe without asking questions"
+  ],
+  "themes": [
+   "deception",
+   "jealousy",
+   "loyalty",
+   "espionage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Winter in Corfu",
+    "recap": "A famous novelist idles away a warm winter on a Greek island, chatting with a married woman he cannot quite make sense of.",
+    "note": "",
+    "anchor": "A stout, thick-set, clean-shaven Englishman, with round face, iron-gray hair, wide jaws"
+   },
+   {
+    "i": 1,
+    "label": "A declaration upstairs",
+    "recap": "Over coffee and cigarettes the novelist presses his affection on his friend, and she refuses him while hinting at a secret she will not name.",
+    "note": "",
+    "anchor": "So he invited her up to his pleasant sitting-room, where she threw"
+   },
+   {
+    "i": 2,
+    "label": "Six hours asleep",
+    "recap": "While he sleeps far longer than he meant to, somebody quietly opens his dispatch-case, and he wakes suspecting his wine.",
+    "note": "",
+    "anchor": "In his unconsciousness he was unaware of the fact that about two hours later"
+   },
+   {
+    "i": 3,
+    "label": "Flares at sea",
+    "recap": "A yacht fires distress signals to stop a passing mail-steamer, and the trick goes wrong in a way its crew has to talk their way out of.",
+    "note": "",
+    "anchor": "The captain had carried out the orders of his owner, while the"
+   },
+   {
+    "i": 4,
+    "label": "Watching a Kensington house",
+    "recap": "Two shabby-looking loiterers take turns keeping a quiet London street under observation until somebody finally comes out.",
+    "note": "",
+    "anchor": "In Earl’s Court Road, at the corner of Longridge Road, a tall,"
+   },
+   {
+    "i": 5,
+    "label": "The hidden department",
+    "recap": "Behind the novelist's public fame sits an unmarked office of coded telegrams and travelling agents, and we see how it works.",
+    "note": "",
+    "anchor": "With a couple of sandwiches and a glass of sherry in lieu"
+   },
+   {
+    "i": 6,
+    "label": "Briefing the agents",
+    "recap": "At a secret conference he lays out what he has learned about a couple he has been circling, and warns his men what it may cost them.",
+    "note": "",
+    "anchor": "In a few terse, well-chosen words Darville explained why they were in"
+   },
+   {
+    "i": 7,
+    "label": "A snapshot of a stranger",
+    "recap": "Sorting holiday photographs with a young friend, he passes over a picture she stops to admire, and she asks to meet the man in it.",
+    "note": "",
+    "anchor": "One snapshot he passed by as without interest to her. It was"
+   },
+   {
+    "i": 8,
+    "label": "Walks by a winter sea",
+    "recap": "A short seaside visit stretches out into days of walks and unanswered questions between a middle-aged man and a much younger woman.",
+    "note": "",
+    "anchor": "The week-end visit of Edris lengthened into more than a week."
+   },
+   {
+    "i": 9,
+    "label": "Up to the refuge hut",
+    "recap": "A climbing party sets off into the snow while the man left behind watches the mountain through a telescope and fails to see them.",
+    "note": "",
+    "anchor": "Next day, soon after dawn, Edris and Karl set out to climb"
+   },
+   {
+    "i": 10,
+    "label": "Dispatches from London",
+    "recap": "His secretary arrives at the Alpine hotel with papers requiring decisions, and for an hour the lovesick man becomes a spymaster again.",
+    "note": "",
+    "anchor": "On the following Tuesday at half-past six in the evening Edris had"
+   },
+   {
+    "i": 11,
+    "label": "A letter unopened",
+    "recap": "A letter arrives that neither of them wants to read, and what he decides to do with it sets the temper of everything after.",
+    "note": "",
+    "anchor": "When they met next morning they stood in silence, but she dare not"
+   }
+  ]
+ }
+}

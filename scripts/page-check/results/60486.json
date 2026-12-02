@@ -1,0 +1,143 @@
+{
+ "id": "60486",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The pacing line gave away the bankruptcy, the first recap called the children Lady Selina's late brother-in-law's instead of her late sister's, and one part title revealed a dismissal.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the bankruptcy, a mid-book event",
+   "old": "Talky, ornate and morally reflective at the start, the book speeds up through the winter crises and the bankruptcy, then slows into a reflective close.",
+   "new": "Talky, ornate and morally reflective at the start, the book quickens through a run of eventful crises, then slows into a reflective close."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the children are her late sister's; their father is alive",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Lady Selina stirs suspicion of the new bride among her late brother-in-law's children before Clemence arrives at the Belgrave Square house.",
+   "new": "Lady Selina stirs suspicion of the new bride among her late sister's children before Clemence arrives at the Belgrave Square house.",
+   "anchor": "“My dear girls, I can indeed enter into your feelings,”"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals a dismissal that happens in this part",
+   "index": 1,
+   "part_field": "label",
+   "old": "Dismissal and Debts",
+   "new": "The War of Independence",
+   "anchor": "Arabella marked with secret satisfaction on the following morning the"
+  }
+ ],
+ "page": {
+  "hook": "A grieving household receives a new stepmother, and polite society quietly takes sides.",
+  "era": "Victorian English townhouse, Belgrave Square",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Talky, ornate and morally reflective at the start, the book speeds up through the winter crises and the bankruptcy, then slows into a reflective close.",
+  "pace": 3,
+  "cast": [
+   "Clemence Effingham, the young country-bred second wife of a banker, gentle, devout and conscientious",
+   "Vincent Effingham, the banker's young son, proud and prejudiced against his step-mother at first",
+   "Arabella Effingham, the proud elder daughter who resents her step-mother",
+   "Louisa Effingham, the younger daughter, vain and fond of pleasure",
+   "Lady Selina Mountjoy, the worldly aunt who runs the household and schemes against Clemence",
+   "Captain Thistlewood, Clemence's blunt, warm-hearted old sea-captain uncle"
+  ],
+  "themes": [
+   "pride",
+   "duty",
+   "sacrifice",
+   "worldliness",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Cold Welcome",
+    "recap": "Lady Selina stirs suspicion of the new bride among her late brother-in-law's children before Clemence arrives at the Belgrave Square house.",
+    "note": "",
+    "anchor": "“My dear girls, I can indeed enter into your feelings,”"
+   },
+   {
+    "i": 1,
+    "label": "Dismissal and Debts",
+    "recap": "Clemence deals with the governess Lady Selina chose, Arabella's temper flares, and Clemence faces unpaid dressmaker bills she is ashamed to confess.",
+    "note": "",
+    "anchor": "Arabella marked with secret satisfaction on the following morning the"
+   },
+   {
+    "i": 2,
+    "label": "A Night Vigil",
+    "recap": "After a tragedy on the ice, Clemence keeps watch over a frightened, feverish Louisa while others gossip below.",
+    "note": "",
+    "anchor": "Fiercely raged the wind through that night; angrily it shook"
+   },
+   {
+    "i": 3,
+    "label": "A Visitor With News",
+    "recap": "A man of business brings alarming news to the household, and Lady Selina calculates what it may mean for her own position.",
+    "note": "",
+    "anchor": "“Bankrupt! stopped payment!” exclaimed Lady Selina, as Mr. Mark repeated"
+   },
+   {
+    "i": 4,
+    "label": "A Matter of Conscience",
+    "recap": "Clemence weighs the fortune settled on her against her duty, and her thinking meets fierce resistance from Lady Selina.",
+    "note": "",
+    "anchor": "Mr. Gray, as Clemence expected, viewed the subject of retaining"
+   },
+   {
+    "i": 5,
+    "label": "A Stepson's Comfort",
+    "recap": "Vincent comforts his step-mother as she faces the loss of her grand life and the need to start over.",
+    "note": "",
+    "anchor": "Lady Selina cast a triumphant glance at Clemence, and going"
+   },
+   {
+    "i": 6,
+    "label": "Walking the London Streets",
+    "recap": "Clemence goes from shop to shop in London to sell her jewels, meeting low offers and suspicious looks.",
+    "note": "",
+    "anchor": "Rapidly she walked through the streets, like one who dreads"
+   },
+   {
+    "i": 7,
+    "label": "Willow Cottage",
+    "recap": "The family settles into a bare cottage beside a railway, where Clemence and Vincent meet poverty cheerfully and Martha keeps house.",
+    "note": "",
+    "anchor": "It is a bright wintry evening. The orb of the"
+   },
+   {
+    "i": 8,
+    "label": "Snow and Silence",
+    "recap": "Illness is reported in the town while winter closes in, and Clemence is left alone with a sick child far from help.",
+    "note": "",
+    "anchor": "As Martha on the next morning took in the breakfast,"
+   },
+   {
+    "i": 9,
+    "label": "Into the Dark",
+    "recap": "Effingham returns from France, learns where Clemence has gone, and hurries after her through the dark.",
+    "note": "",
+    "anchor": "Three gentlemen are travelling from London on that dreary wintry"
+   },
+   {
+    "i": 10,
+    "label": "Years Later",
+    "recap": "Seven years on, the family's worldly ambitions are tested as Lady Selina's household faces a sudden change.",
+    "note": "",
+    "anchor": "Lady Selina had succeeded in making “a most eligible marriage”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "9800",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part notes and one title did not match their text: part 7 is the start of the Essay on Criticism, and part 13 introduces the Epistle to Arbuthnot.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part begins the Essay on Criticism itself, not its conclusion",
+   "index": 7,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "An Essay on Criticism",
+   "anchor": "Conclusion. AN ESSAY ON CRITICISM 'Tis hard to say, if"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text here is the poem from its opening lines, not its closing lines",
+   "index": 7,
+   "part_field": "note",
+   "old": "Closing lines of the Essay on Criticism praise honest, modest critics and the ancient poets who upheld good sense.",
+   "new": "The full verse text of the Essay on Criticism, on taste, judgment, the rules of the ancients and the faults of critics.",
+   "anchor": "Conclusion. AN ESSAY ON CRITICISM 'Tis hard to say, if"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This introduction is to the Epistle to Arbuthnot, not the Essay on Man",
+   "index": 13,
+   "part_field": "note",
+   "old": "Introduction to the Essay on Man: its aim, its debt to Bolingbroke, and its claim to lasting value.",
+   "new": "Introduction to the Epistle to Arbuthnot, Pope's personal satire and the most important of his poems after The Rape of the Lock.",
+   "anchor": "INTRODUCTION Next to 'The Rape of the Lock', I think,"
+  }
+ ],
+ "page": {
+  "hook": "A stolen lock of hair sparks a mock-heroic war of wit in Pope's dazzling comic epic.",
+  "era": "18th-century England",
+  "voice": "verse",
+  "moods": [
+   "funny",
+   "whimsical",
+   "romantic"
+  ],
+  "pacing": "Prose introductions and notes are reflective and scholarly, while the verse, especially The Rape of the Lock, is ornate, brisk and witty.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "satire",
+   "vanity",
+   "wit",
+   "criticism",
+   "society"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE It has been the aim of the editor in"
+   },
+   {
+    "i": 1,
+    "label": "Canto I",
+    "recap": "",
+    "note": "Belinda wakes, a guardian Sylph warns her of danger, and her morning toilet is performed.",
+    "anchor": "CANTO I What dire offence from am'rous causes springs, What"
+   },
+   {
+    "i": 2,
+    "label": "Canto II",
+    "recap": "",
+    "note": "A boat party sails the Thames while the Baron plots to seize Belinda's lock.",
+    "anchor": "CANTO II Not with more glories, in th' etherial plain,"
+   },
+   {
+    "i": 3,
+    "label": "Canto III",
+    "recap": "",
+    "note": "Belinda plays ombre, then the Baron cuts the lock and the Sylph is split.",
+    "anchor": "CANTO III Close by those meads, for ever crown'd with"
+   },
+   {
+    "i": 4,
+    "label": "Canto IV",
+    "recap": "",
+    "note": "Spleen's cave, Umbriel's bag of sorrows, and Belinda's grief over her lost lock.",
+    "anchor": "CANTO IV But anxious cares the pensive nymph oppress'd, And"
+   },
+   {
+    "i": 5,
+    "label": "Canto V",
+    "recap": "",
+    "note": "Speeches of reproach and defence lead to a battle, and the lock rises to become a star.",
+    "anchor": "CANTO V She said: the pitying audience melt in tears."
+   },
+   {
+    "i": 6,
+    "label": "Part I",
+    "recap": "",
+    "note": "Part I of the Essay on Criticism: rules drawn from ancient poets, and the value of studying Homer and Virgil.",
+    "anchor": "PART I Introduction. That 'tis as great a fault to"
+   },
+   {
+    "i": 7,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Closing lines of the Essay on Criticism praise honest, modest critics and the ancient poets who upheld good sense.",
+    "anchor": "Conclusion. AN ESSAY ON CRITICISM 'Tis hard to say, if"
+   },
+   {
+    "i": 8,
+    "label": "Canto I",
+    "recap": "",
+    "note": "Notes on the opening formula, Caryl, Sol, and Pope's fashionable classical diction.",
+    "anchor": "CANTO I What dire offence from am'rous causes springs, What"
+   },
+   {
+    "i": 9,
+    "label": "Canto II",
+    "recap": "",
+    "note": "Notes on Sylphs, French romances, the Baron's altar, and parallels with Homer.",
+    "anchor": "CANTO II Not with more glories, in th' etherial plain,"
+   },
+   {
+    "i": 10,
+    "label": "Canto III",
+    "recap": "",
+    "note": "Notes on Hampton Court, tea, snuff, the ombre game, and coffee-house references.",
+    "anchor": "CANTO III Close by those meads, for ever crown'd with"
+   },
+   {
+    "i": 11,
+    "label": "Canto IV",
+    "recap": "",
+    "note": "Notes on Spleen, the Gnome's bag, Thalestris's rage, and Sir Plume.",
+    "anchor": "CANTO IV But anxious cares the pensive nymph oppress'd, And"
+   },
+   {
+    "i": 12,
+    "label": "Canto V",
+    "recap": "",
+    "note": "Notes on the Baron's oath, Clarissa's speech, the battle, and the lock's star.",
+    "anchor": "CANTO V She said: the pitying audience melt in tears."
+   },
+   {
+    "i": 13,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introduction to the Essay on Man: its aim, its debt to Bolingbroke, and its claim to lasting value.",
+    "anchor": "INTRODUCTION Next to 'The Rape of the Lock', I think,"
+   }
+  ]
+ }
+}

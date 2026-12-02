@@ -1,0 +1,115 @@
+{
+ "id": "11136",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was missing, and part 5's title and note described the end of the previous part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Enlightenment France, 1755"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "rich man's compact comes just before this part; here the results are drawn out",
+   "index": 5,
+   "part_field": "label",
+   "old": "Rich Men Forge the Compact",
+   "new": "Laws, Nations and Governments",
+   "anchor": "Such was, or must have been, had man been left"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after the compact, with its results and the rise of government",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A wealthy man persuades his neighbours to unite under laws that protect their holdings, binding the weak and favoring the strong.",
+   "new": "How laws born of the rich man's scheme spread across nations, and how magistrates and the various forms of government arose.",
+   "anchor": "Such was, or must have been, had man been left"
+  }
+ ],
+ "page": {
+  "hook": "Rousseau asks how inequality first arose among men, and what we lost leaving the state of nature.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Talky and deliberative, the discourse moves slowly through long reasoned paragraphs, classical allusions and hypothetical scenes toward its conclusions.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "inequality",
+   "property",
+   "freedom",
+   "pity",
+   "society"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Opening Address to the Judges",
+    "recap": "Rousseau addresses the academy and all of humanity, promising to plead the cause of mankind honestly and to inquire into the origin of inequality.",
+    "note": "",
+    "anchor": "'Tis of man I am to speak; and the very"
+   },
+   {
+    "i": 1,
+    "label": "Imagining Natural Man",
+    "recap": "Setting aside the physical history of man, Rousseau pictures natural man as solitary, healthy and free of social vices, guided by self-preservation and pity.",
+    "note": "",
+    "anchor": "However important it may be, in order to form a"
+   },
+   {
+    "i": 2,
+    "label": "Difficulties of Language's Origin",
+    "recap": "Rousseau asks how languages could first arise among people with no fixed homes, property or shared need, and how reason and pride slowly developed.",
+    "note": "",
+    "anchor": "I must now beg leave to stop one moment to"
+   },
+   {
+    "i": 3,
+    "label": "The First Claim to Land",
+    "recap": "The man who fenced off ground and called it his own is taken as the founder of civil society, and Rousseau traces the slow steps leading there.",
+    "note": "",
+    "anchor": "The first man, who, after enclosing a piece of ground,"
+   },
+   {
+    "i": 4,
+    "label": "Metals, Grain, and Ruin",
+    "recap": "Metalworking and agriculture transform human life, bringing property, division of labor, rivalry and growing dependence.",
+    "note": "",
+    "anchor": "Metallurgy and agriculture were the two arts whose invention produced"
+   },
+   {
+    "i": 5,
+    "label": "Rich Men Forge the Compact",
+    "recap": "A wealthy man persuades his neighbours to unite under laws that protect their holdings, binding the weak and favoring the strong.",
+    "note": "",
+    "anchor": "Such was, or must have been, had man been left"
+   },
+   {
+    "i": 6,
+    "label": "Hereditary Power and Its Abuses",
+    "recap": "Elected offices become permanent family estates, and a weary, dependent people accept their own subjection in exchange for peace.",
+    "note": "",
+    "anchor": "In these various modes of government the offices at first"
+   },
+   {
+    "i": 7,
+    "label": "The Closing Circle of Inequality",
+    "recap": "Unchecked inequality ends in despotism, where only the strongest rules, and Rousseau contrasts this with the original state of nature.",
+    "note": "",
+    "anchor": "This is the last term of inequality, the extreme point"
+   }
+  ]
+ }
+}

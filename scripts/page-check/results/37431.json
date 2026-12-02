@@ -1,0 +1,111 @@
+{
+ "id": "37431",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Ball recap hinted at Charlotte's news; last part's title and recap did not match its Longbourn opening.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at Charlotte's engagement, which this part reveals",
+   "index": 3,
+   "part_field": "recap",
+   "old": "At the ball, Darcy and Elizabeth spar in public while Charlotte has news of her own to share.",
+   "new": "At the Netherfield ball, Darcy and Elizabeth spar in public while Mr. Collins and Mrs. Bennet chase their own hopes.",
+   "anchor": "_The Conservatory or Orangery at Netherfield. On one side, an"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens at Longbourn, not with news arriving from home",
+   "index": 5,
+   "part_field": "label",
+   "old": "News From Home",
+   "new": "The Lawn at Longbourn",
+   "anchor": "_The Lawn and Shrubbery at Longbourn._ MRS. BENNET _is seated"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens at Longbourn with Mrs. Bennet, not Darcy at Hunsford",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Darcy comes to Elizabeth at Hunsford with something he has long held back, and then troubling word reaches her from home.",
+   "new": "Back at Longbourn, Mrs. Bennet nurses her nerves in the garden while the family waits uneasily for word of troubling events.",
+   "anchor": "_The Lawn and Shrubbery at Longbourn._ MRS. BENNET _is seated"
+  }
+ ],
+ "page": {
+  "hook": "Jane Austen's familiar marriage plot is reshaped for the stage, with sharp dialogue about proud suitors and clever sisters.",
+  "era": "Regency England, Hertfordshire country estates",
+  "voice": "play",
+  "moods": [
+   "romantic",
+   "funny"
+  ],
+  "pacing": "Brisk and dialogue-driven, with quick comic exchanges and sharp social barbs that carry the plot along at a steady clip.",
+  "pace": 4,
+  "cast": [
+   "Elizabeth Bennet, quick, lively second daughter with sharp judgment",
+   "Mr. Darcy, proud, reserved friend of Bingley from Derbyshire",
+   "Jane Bennet, gentle eldest daughter of the family",
+   "Mrs. Bennet, anxious mother of five daughters, set on marrying them well",
+   "Mr. Bennet, witty, detached father who prefers his library",
+   "Mr. Bingley, cheerful wealthy young man newly arrived at Netherfield"
+  ],
+  "themes": [
+   "pride",
+   "prejudice",
+   "marriage",
+   "class",
+   "family"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Drawing-room Gossip",
+    "recap": "Mrs. Bennet hears a rich bachelor has taken Netherfield and presses her husband to call on him, hoping to find matches for their daughters.",
+    "note": "",
+    "anchor": "_The drawing-room at Longbourn. At the back, wide glass doors"
+   },
+   {
+    "i": 1,
+    "label": "Callers at Longbourn",
+    "recap": "Bingley and his proud friend Darcy visit the Bennets, and the friends disagree over the charming officer Wickham.",
+    "note": "",
+    "anchor": "[_They run off, laughing. There is a short pause. Then_"
+   },
+   {
+    "i": 2,
+    "label": "A Cousin's Suit",
+    "recap": "Mr. Collins, heir to the Bennet estate, presses his suit on Elizabeth, and the family's hopes and tempers are in play.",
+    "note": "",
+    "anchor": "[_A titter is heard from the recess where the girls"
+   },
+   {
+    "i": 3,
+    "label": "The Netherfield Ball",
+    "recap": "At the ball, Darcy and Elizabeth spar in public while Charlotte has news of her own to share.",
+    "note": "",
+    "anchor": "_The Conservatory or Orangery at Netherfield. On one side, an"
+   },
+   {
+    "i": 4,
+    "label": "Visit to the Parsonage",
+    "recap": "Elizabeth stays with her friend Charlotte at Hunsford, where she hears a story that stirs her suspicions about Darcy.",
+    "note": "",
+    "anchor": "_The parlour of_ MR. COLLINS'S _parsonage at Hunsford. At the"
+   },
+   {
+    "i": 5,
+    "label": "News From Home",
+    "recap": "Darcy comes to Elizabeth at Hunsford with something he has long held back, and then troubling word reaches her from home.",
+    "note": "",
+    "anchor": "_The Lawn and Shrubbery at Longbourn._ MRS. BENNET _is seated"
+   }
+  ]
+ }
+}

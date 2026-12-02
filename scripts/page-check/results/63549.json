@@ -1,0 +1,125 @@
+{
+ "id": "63549",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and moods misdescribed the book as a quiet domestic tragedy; one recap gave away the captain's secret and the boys' choice.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening; the book is a boys' polar adventure",
+   "old": "A ship carpenter in a small Maine town keeps carving while poverty closes in on his household.",
+   "new": "A poor Maine carpenter's son and a friendless cabin boy set out on a northern expedition that carries them toward the polar ice."
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "cozy and tragic don't fit an adventure of dangers and escapes",
+   "old": [
+    "cozy",
+    "tragic"
+   ],
+   "new": [
+    "adventurous",
+    "thrilling"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the captain's secret plan and what the boys do",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Will and Tom hide aboard the Golden Moose, not knowing its captain has a secret and risky voyage in mind.",
+   "new": "Far from camp, Will and Tom come upon Captain Morris's ship, the Golden Moose, and must decide how to get back to Watertown.",
+   "anchor": "Tom Dalton stood grimly silent for a moment or two"
+  }
+ ],
+ "page": {
+  "hook": "A ship carpenter in a small Maine town keeps carving while poverty closes in on his household.",
+  "era": "Small Maine seaport, late 1800s",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "tragic"
+  ],
+  "pacing": "The book moves briskly through a steady run of dangers, escapes and reversals, in plain, direct prose with plenty of dialogue.",
+  "pace": 4,
+  "cast": [
+   "Will Bertram, an eager, venturesome younger son of a poor Watertown carpenter",
+   "Solomon Bertram, an aging ship carpenter and carver, burdened by debt",
+   "Captain Stephen Morris, a rough, cruel ship owner holding the Bertrams' mortgage",
+   "Tom Dalton, a friendless cabin boy abused by his captain",
+   "Robert Hunter, a menagerie agent recruiting for a northern expedition",
+   "Alan Bertram, Will's elder brother, captain of the lost ship Albatross"
+  ],
+  "themes": [
+   "adventure",
+   "family",
+   "courage",
+   "survival",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Carver's Workroom",
+    "recap": "Solomon Bertram, a poor Watertown carpenter, struggles with debt while his son Will comes home with money he has earned.",
+    "note": "",
+    "anchor": "All day long that same monotonous sound, chip, chip--chip, chip,"
+   },
+   {
+    "i": 1,
+    "label": "Down at the Wharf",
+    "recap": "Will delivers a carved figurehead to the ship Golden Moose and sees its captain, Morris, threaten the cabin boy, Tom Dalton.",
+    "note": "",
+    "anchor": "Will Bertram dodged aside as he was walking along the"
+   },
+   {
+    "i": 2,
+    "label": "A Dangerous Wager",
+    "recap": "A stranger offers Will money for a risky climb to a bird stuck on a tower spire, and Will must decide whether to take it.",
+    "note": "",
+    "anchor": "An exciting divertisement for the time being took his thoughts"
+   },
+   {
+    "i": 3,
+    "label": "An Offer of Work",
+    "recap": "Mr. Hunter proposes paid work for Will on a northern animal-collecting expedition, and the family must weigh the risks against their need for money.",
+    "note": "",
+    "anchor": "“And now to business,” continued the stranger, “for I didn’t"
+   },
+   {
+    "i": 4,
+    "label": "Into the Woods",
+    "recap": "Weeks into the wilderness, Will and Tom wander far from camp as night and bad weather close in.",
+    "note": "",
+    "anchor": "It was just about a month after leaving Watertown when,"
+   },
+   {
+    "i": 5,
+    "label": "Below Decks",
+    "recap": "Will and Tom hide aboard the Golden Moose, not knowing its captain has a secret and risky voyage in mind.",
+    "note": "",
+    "anchor": "Tom Dalton stood grimly silent for a moment or two"
+   },
+   {
+    "i": 6,
+    "label": "Among the Ice",
+    "recap": "The whaler Arctic is caught among drifting ice fields, and the boys find themselves cut off from the ship.",
+    "note": "",
+    "anchor": "Far as the eye could reach a scene of bewildering"
+   },
+   {
+    "i": 7,
+    "label": "The Settlement",
+    "recap": "Will searches a whaling settlement for the crew of the Albatross, hoping his missing brother might be among them.",
+    "note": "",
+    "anchor": "A casual inquiry had revealed the fact that the crew"
+   }
+  ]
+ }
+}

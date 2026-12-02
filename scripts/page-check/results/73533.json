@@ -1,0 +1,144 @@
+{
+ "id": "73533",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a pacing line and an Atlakvitha recap that gave away endings, and a Hamthesmol recap that did not match where its text begins.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names the dragon's death and Guthrun's revenge instead of describing how the book reads",
+   "old": "A slow, scholarly read of dense verse and heavy annotation, quickening in vivid episodes such as the stolen hammer, the dragon's death and Guthrun's revenge.",
+   "new": "A slow, scholarly read of dense verse and heavy annotation, quickening in vivid narrative episodes such as Thor's hunt for his stolen hammer and the poems of Sigurth."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the poem ends: the brothers' deaths and Guthrun's fiery revenge",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Atli lures Gunnar and Hogni to his hall, where the brothers die and Guthrun takes vengeance by fire.",
+   "new": "Atli sends a crafty messenger to invite Gunnar and Hogni to his hall, hiding treachery behind the offer of gifts.",
+   "anchor": "1. Atli sent | of old to Gunnar A keen-witted"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here begins mid-poem at the confrontation, not the setting out",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Guthrun's sons Hamther and Sorli set out to avenge Svanhild and defy King Jormunrek.",
+   "new": "Guthrun's sons Hamther and Sorli confront King Jormunrek in his hall to avenge their sister Svanhild.",
+   "anchor": "25. Then did Hamther speak forth, | the haughty of"
+  }
+ ],
+ "page": {
+  "hook": "The great Norse mythological poems, from the world's creation to its fiery doom.",
+  "era": "mythic Norse world",
+  "voice": "verse",
+  "moods": [
+   "grim",
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "A slow, scholarly read of dense verse and heavy annotation, quickening in vivid episodes such as the stolen hammer, the dragon's death and Guthrun's revenge.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "fate",
+   "vengeance",
+   "wisdom",
+   "gods",
+   "gold"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "The editor explains the Edda's scholarly history, its uncertain compiler, the meaning of the name, the dating of the poems, and the translation's conventions.",
+    "note": "",
+    "anchor": "There is scarcely any literary work of great importance which"
+   },
+   {
+    "i": 1,
+    "label": "Voluspo",
+    "recap": "Othin summons a wise-woman, who recounts the world's past from its creation and foretells its final destruction.",
+    "note": "",
+    "anchor": "At the beginning of the collection in the Codex Regius"
+   },
+   {
+    "i": 2,
+    "label": "Hovamol",
+    "recap": "A patchwork of proverbs and counsels attributed to Othin, with later additions woven in.",
+    "note": "",
+    "anchor": "This poem follows the Voluspo in the Codex Regius, but"
+   },
+   {
+    "i": 3,
+    "label": "Hymiskvitha",
+    "recap": "Notes on a poem about Thor's journey to win a giant's cauldron, judged a uneven piece stitched from older Thor material.",
+    "note": "",
+    "anchor": "The poem is a distinctly inferior piece of work, obviously"
+   },
+   {
+    "i": 4,
+    "label": "Lokasenna",
+    "recap": "Loki enters Ægir's feast and trades insults with the gods and goddesses, who answer with little effect.",
+    "note": "",
+    "anchor": "Ægir, who was also called Gymir, had prepared ale for"
+   },
+   {
+    "i": 5,
+    "label": "Thrymskvitha",
+    "recap": "Thor's hammer is stolen by the giant Thrym, and the gods disguise Thor as the bride Freyja to recover it.",
+    "note": "",
+    "anchor": "1. Wild was Vingthor | when he awoke, And when"
+   },
+   {
+    "i": 6,
+    "label": "Völundarkvitha",
+    "recap": "The smith Völund lives in Ulfdalir after his swan-maiden wife leaves, and King Nithuth's men come to seize him.",
+    "note": "",
+    "anchor": "There was a king in Sweden named Nithuth. He had"
+   },
+   {
+    "i": 7,
+    "label": "Reginsmol",
+    "recap": "Regin raises Sigurth and tells of Andvari's cursed gold, the killing of Hreithmar, and his wish for a share.",
+    "note": "",
+    "anchor": "Sigurth went to Hjalprek’s stud and chose for himself a"
+   },
+   {
+    "i": 8,
+    "label": "Fafnismol",
+    "recap": "Sigurth digs a trench on the dragon Fafnir's trail and speaks with the dying dragon about the treasure.",
+    "note": "",
+    "anchor": "Sigurth and Regin went up to the Gnitaheith, and found"
+   },
+   {
+    "i": 9,
+    "label": "Guthrunarkvitha",
+    "recap": "Guthrun sits beside her dead husband, unable to weep, while women come one by one to offer comfort.",
+    "note": "",
+    "anchor": "Guthrun sat by the dead Sigurth; she did not weep"
+   },
+   {
+    "i": 10,
+    "label": "Atlakvitha",
+    "recap": "Atli lures Gunnar and Hogni to his hall, where the brothers die and Guthrun takes vengeance by fire.",
+    "note": "",
+    "anchor": "1. Atli sent | of old to Gunnar A keen-witted"
+   },
+   {
+    "i": 11,
+    "label": "Hamthesmol",
+    "recap": "Guthrun's sons Hamther and Sorli set out to avenge Svanhild and defy King Jormunrek.",
+    "note": "",
+    "anchor": "25. Then did Hamther speak forth, | the haughty of"
+   }
+  ]
+ }
+}

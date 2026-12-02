@@ -1,0 +1,101 @@
+{
+ "id": "21399",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed the moods: the book is not tragic. Everything else is fine.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "the tale ends happily, so it is not tragic",
+   "old": [
+    "tragic",
+    "cozy"
+   ],
+   "new": [
+    "cozy",
+    "whimsical"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "A hungry, friendless boy finds a kind man and a harsh girl, and his new home tests his hopes and manners.",
+  "era": "Nineteenth-century Philadelphia town",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "cozy"
+  ],
+  "pacing": "Plain, simple telling with short sentences and repetition, moving briskly through a few clear episodes and then hurrying toward its close.",
+  "pace": 3,
+  "cast": [
+   "Dick, a poor orphan boy of about six, hungry and grieving his mother",
+   "The man, a kind but not wealthy householder who takes Dick in",
+   "The girl, the man's household helper, who is harsh with Dick",
+   "Jack, a sailor who carries the household's goods to far-off lands",
+   "Puss, Dick's gray cat and his one companion",
+   "The king, a ruler in a distant land with no cats and many rats"
+  ],
+  "themes": [
+   "kindness",
+   "goodness",
+   "poverty",
+   "reward",
+   "perseverance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Boy on the Step",
+    "recap": "A hungry, grieving orphan boy collapses on a stranger's doorstep on a June day, too weak to go any further.",
+    "note": "",
+    "anchor": "Once on a time, a poor boy was seen to"
+   },
+   {
+    "i": 1,
+    "label": "Sliding into Badness",
+    "recap": "Dick, harshly treated and without guidance, begins to lie and steal, and the man who took him in grows deeply worried.",
+    "note": "",
+    "anchor": "Dick had no one now to show him how to"
+   },
+   {
+    "i": 2,
+    "label": "A Cat for Company",
+    "recap": "Dick saves a gray cat from some boys and finds in her the only affection left in his life.",
+    "note": "",
+    "anchor": "Poor Dick had now no one to love him but"
+   },
+   {
+    "i": 3,
+    "label": "The Ringing Bell",
+    "recap": "In the dark before dawn, Dick has left the house and hears a bell that stirs memories of his mother's last prayer.",
+    "note": "",
+    "anchor": "It put him in mind of the time when his"
+   },
+   {
+    "i": 4,
+    "label": "Learning to Be Good",
+    "recap": "Dick sets out to change his ways and works hard, while the people of the house slowly begin to treat him differently.",
+    "note": "",
+    "anchor": "It was hard work for Dick to give up all"
+   },
+   {
+    "i": 5,
+    "label": "Jack Sets Sail",
+    "recap": "Jack prepares a sea voyage to sell goods in far-off lands, and everyone in the house must choose what to send with him.",
+    "note": "",
+    "anchor": "One day a man, by the name of Jack, came"
+   },
+   {
+    "i": 6,
+    "label": "Rats at the King's Table",
+    "recap": "In a distant land, Jack finds a royal court overrun with rats and mice and a king eager for any help.",
+    "note": "",
+    "anchor": "The man who took the cat, had, as was said,"
+   }
+  ]
+ }
+}

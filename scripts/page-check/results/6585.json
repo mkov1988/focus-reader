@@ -1,0 +1,77 @@
+{
+ "id": "6585",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described only the first essay, and the last part's note left out the works that follow True History.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first essay, not the whole volume",
+   "old": "A sharp satirist mocks the humiliations of educated men who live as paid hangers-on to wealthy patrons.",
+   "new": "Lucian's sharp satire ranges from patrons' hangers-on and rival philosophers to a fake prophet and the True History, a gleefully absurd voyage tale."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part runs to the end but the note covers only True History",
+   "index": 3,
+   "part_field": "note",
+   "old": "Escape from the whale into the Blessed Isles, Dream Isle and sea-battles, ending at Ogygia and the Ass-shanks.",
+   "new": "True History's second book, then mock speeches, the Phalaris letters, Alexander the oracle-monger, pantomime, and Lexiphanes.",
+   "anchor": "BOOK II I now began to find life in the"
+  }
+ ],
+ "page": {
+  "hook": "A sharp satirist mocks the humiliations of educated men who live as paid hangers-on to wealthy patrons.",
+  "era": "Second-century Roman Empire, Greek satire",
+  "voice": "other",
+  "moods": [
+   "funny",
+   "philosophical"
+  ],
+  "pacing": "Ornate and talky, with long rhetorical sentences and digressive anecdotes; the True History stretch is brisker, while the essays, speeches and dialogues move at a deliberate pace.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "satire",
+   "dependence",
+   "philosophy",
+   "truth",
+   "fame"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Contents of the volume, then essays on dependence, greetings, philosophy, fame, and writing history.",
+    "anchor": "VOLUME II CONTENTS OF VOL. II THE DEPENDENT SCHOLAR APOLOGY"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Preface admitting the work is deliberate lies, a parody of tall-tale travel writers that invites readers' disbelief.",
+    "anchor": "INTRODUCTION Athletes and physical trainers do not limit their attention"
+   },
+   {
+    "i": 2,
+    "label": "Book I",
+    "recap": "",
+    "note": "Voyage through storm, airborne journey, moon war with the sun, then the narrator is swallowed by a whale.",
+    "anchor": "BOOK I Starting on a certain date from the Pillars"
+   },
+   {
+    "i": 3,
+    "label": "Book II",
+    "recap": "",
+    "note": "Escape from the whale into the Blessed Isles, Dream Isle and sea-battles, ending at Ogygia and the Ass-shanks.",
+    "anchor": "BOOK II I now began to find life in the"
+   }
+  ]
+ }
+}

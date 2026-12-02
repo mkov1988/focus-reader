@@ -1,0 +1,157 @@
+{
+ "id": "50742",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles and recaps described the fights, but the text at those points begins after each fight is already over.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after the lake fight, with Beowulf back presenting trophies",
+   "index": 7,
+   "part_field": "label",
+   "old": "Beneath the Lake",
+   "new": "Trophies and Counsel",
+   "anchor": "Beowulf spake, the son of Ecgtheow: 'Lo, son of Healfdene,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after the lake fight, with Beowulf back presenting trophies",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The hero dives into the monster-haunted water to face a foe in her own hall, needing a weapon that will bite.",
+   "new": "Beowulf brings Hrothgar trophies from the monster-mere and tells of his hard fight, and the old king answers with gifts and counsel.",
+   "anchor": "Beowulf spake, the son of Ecgtheow: 'Lo, son of Healfdene,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after the dragon fight, with the king's wound burning",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Old King's Last Fight",
+   "new": "By the Cliff Wall",
+   "anchor": "Then the wound which the Earth-dragon had formerly dealt him"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after the dragon fight, with the king's wound burning",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A dragon guarding a hoard burns the land, and the aged king goes out to fight it with one loyal companion.",
+   "new": "The dragon's venom seethes in the old king's wound as he sits by the barrow wall, and young Wiglaf tends his lord.",
+   "anchor": "Then the wound which the Earth-dragon had formerly dealt him"
+  }
+ ],
+ "page": {
+  "hook": "A hero crosses the sea to face a hall-haunting monster, and later a dragon, in the great Anglo-Saxon epic.",
+  "era": "legendary Scandinavia",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Long, ornate, formulaic passages of kennings and digressions slow the telling, but the episodes themselves are concrete and steadily eventful.",
+  "pace": 3,
+  "cast": [
+   "Beowulf, a Geat prince and hero who comes to help Hrothgar",
+   "Hrothgar, the aging Danish king whose great hall is terrorized",
+   "Grendel, a monstrous demon-creature who attacks the hall at night",
+   "Unferth, a Danish thane who mocks Beowulf at the feast",
+   "Wealtheow, Hrothgar's queen, who offers Beowulf the cup",
+   "Wiglaf, a young Waegmunding thane who stands with Beowulf against the dragon"
+  ],
+  "themes": [
+   "heroism",
+   "fate",
+   "glory",
+   "loyalty",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Founders and a Prince",
+    "recap": "The poem opens with a Danish king's funeral at sea and the birth of an heir whose fame begins to spread.",
+    "note": "",
+    "anchor": "Now we have heard, by inquiry, of the glory of"
+   },
+   {
+    "i": 1,
+    "label": "A Hall Built",
+    "recap": "King Hrothgar raises a great mead-hall for his people, but something in the dark resents the joy within it.",
+    "note": "",
+    "anchor": "Moreover the Danish Beowulf, [6] the dear King of his"
+   },
+   {
+    "i": 2,
+    "label": "Twelve Years of Terror",
+    "recap": "A monster preys on the hall night after night, and the Danes can find no remedy for their ruin.",
+    "note": "",
+    "anchor": "Then he went visiting the high house after nightfall, to"
+   },
+   {
+    "i": 3,
+    "label": "Across the Sea",
+    "recap": "A young Geat hero sails with chosen companions to Denmark, where a coast-guard challenges the strangers on the shore.",
+    "note": "",
+    "anchor": "Then the thane of Hygelac, [10] the good man of"
+   },
+   {
+    "i": 4,
+    "label": "Boasts Over Mead",
+    "recap": "At the feast a Danish thane mocks the newcomer over an old swimming contest, and the guest answers him.",
+    "note": "",
+    "anchor": "Spake then Unferth, the son of Eglaf, who sat at"
+   },
+   {
+    "i": 5,
+    "label": "Night Watch",
+    "recap": "Hrothgar leaves the hall in the stranger's care, and the hero lies down unarmed to wait for what comes in the dark.",
+    "note": "",
+    "anchor": "Then Hrothgar departed with his troop of heroes, he the"
+   },
+   {
+    "i": 6,
+    "label": "A Mother's Revenge",
+    "recap": "The hall is struck again and a trusted counselor is lost, so the king asks the hero to help track the attacker.",
+    "note": "",
+    "anchor": "Hrothgar spake, he the Lord of the Danes: 'Ask not"
+   },
+   {
+    "i": 7,
+    "label": "Beneath the Lake",
+    "recap": "The hero dives into the monster-haunted water to face a foe in her own hall, needing a weapon that will bite.",
+    "note": "",
+    "anchor": "Beowulf spake, the son of Ecgtheow: 'Lo, son of Healfdene,"
+   },
+   {
+    "i": 8,
+    "label": "Homecoming and Warnings",
+    "recap": "The hero returns to his own king, reports his deeds, and foretells future feuds among the Danes and their rivals.",
+    "note": "",
+    "anchor": "'Till the day on which they risked their own and"
+   },
+   {
+    "i": 9,
+    "label": "The Old King's Last Fight",
+    "recap": "A dragon guarding a hoard burns the land, and the aged king goes out to fight it with one loyal companion.",
+    "note": "",
+    "anchor": "Then the wound which the Earth-dragon had formerly dealt him"
+   },
+   {
+    "i": 10,
+    "label": "Treasure and Mourning",
+    "recap": "The Geats take stock of the dragon's hoard and prepare a funeral by the sea for their king.",
+    "note": "",
+    "anchor": "Then was it quite clear to them that the affair"
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "24518",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was too narrow, several part notes did not match their text, and the last title was cut off.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book spans the Crusades to 1840s London",
+   "old": "early modern Europe",
+   "new": "medieval to nineteenth-century Europe"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part runs well past the preface, into the bubbles",
+   "index": 1,
+   "part_field": "note",
+   "old": "Mackay's preface on the recurring madness of crowds and the subjects the volume will treat.",
+   "new": "The preface, then the Mississippi scheme, the South Sea Bubble, tulip mania and the first alchymists.",
+   "anchor": "PREFACE. In reading the history of nations, we find that,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "short section on medieval alchymists, not prophecies or magnetism",
+   "index": 2,
+   "part_field": "note",
+   "old": "Alchymists, prophecies of the world's end, fortune-telling and magnetism, from Delisle and Cagliostro to Puysegur's elm.",
+   "new": "How medieval scholars of nature, such as Albertus Magnus, came to be seen as magicians.",
+   "anchor": "chap. xviii. [Illustration: ALBERTUS MAGNUS.] Such stories as these shew"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers far more than alchymists, up to Volume II",
+   "index": 3,
+   "part_field": "note",
+   "old": "Sketches of alchymists and their alleged feats, from medieval scholars to the seventeenth century, with sceptical commentary.",
+   "new": "Alchymists from Albertus Magnus to Cagliostro, then prophecies of the world's end, fortune-telling and magnetism.",
+   "anchor": "chap. xvii. Albertus Magnus was made Bishop of Ratisbon in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers all the Crusades and most of the witch mania",
+   "index": 4,
+   "part_field": "note",
+   "old": "Title page and contents of the second volume, then the opening of the Crusades.",
+   "new": "Title pages of the second volume, then the Crusades and the witch mania across Europe.",
+   "anchor": "VOLUME II. [Illustration: VIEW IN THE THE HARZ MOUNTAINS.] LONDON:"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 5,
+   "part_field": "label",
+   "old": "Conclusion — The Accused Person Was One Jane Wenham, Better Known As The",
+   "new": "The Witch of Walkerne and Later Follies",
+   "anchor": "conclusion. The accused person was one Jane Wenham, better known"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the earlier witch trials come before this part, and the rest of the book is missing",
+   "index": 5,
+   "part_field": "note",
+   "old": "Witch beliefs, the North Berwick and Hopkins trials, the decline of prosecutions, ending with Jane Wenham's case.",
+   "new": "The last of the witch trials, then slow poisoners, haunted houses, city crazes, admired thieves, duels and relics.",
+   "anchor": "conclusion. The accused person was one Jane Wenham, better known"
+  }
+ ],
+ "page": {
+  "hook": "The wild manias and follies of crowds, from stock bubbles to tulip fever and doomsday prophecies.",
+  "era": "early modern Europe",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Brisk, anecdotal and wry, the book moves through separate episodes of crowd folly in lively paragraphs, slowing only for long catalogues of trial details and reflective arguments.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "delusion",
+   "credulity",
+   "speculation",
+   "superstition",
+   "fanaticism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Title pages, epigraph, illustrations list and contents for the first volume.",
+    "anchor": "VOLUME I. [Illustration: THE BUBBLERS' ARMS--PROSPERITY.] LONDON: OFFICE OF THE"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Mackay's preface on the recurring madness of crowds and the subjects the volume will treat.",
+    "anchor": "PREFACE. In reading the history of nations, we find that,"
+   },
+   {
+    "i": 2,
+    "label": "Chap XVIII",
+    "recap": "",
+    "note": "Alchymists, prophecies of the world's end, fortune-telling and magnetism, from Delisle and Cagliostro to Puysegur's elm.",
+    "anchor": "chap. xviii. [Illustration: ALBERTUS MAGNUS.] Such stories as these shew"
+   },
+   {
+    "i": 3,
+    "label": "Chap XVII",
+    "recap": "",
+    "note": "Sketches of alchymists and their alleged feats, from medieval scholars to the seventeenth century, with sceptical commentary.",
+    "anchor": "chap. xvii. Albertus Magnus was made Bishop of Ratisbon in"
+   },
+   {
+    "i": 4,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Title page and contents of the second volume, then the opening of the Crusades.",
+    "anchor": "VOLUME II. [Illustration: VIEW IN THE THE HARZ MOUNTAINS.] LONDON:"
+   },
+   {
+    "i": 5,
+    "label": "Conclusion — The Accused Person Was One Jane Wenham, Better Known As The",
+    "recap": "",
+    "note": "Witch beliefs, the North Berwick and Hopkins trials, the decline of prosecutions, ending with Jane Wenham's case.",
+    "anchor": "conclusion. The accused person was one Jane Wenham, better known"
+   }
+  ]
+ }
+}

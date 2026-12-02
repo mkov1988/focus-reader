@@ -1,0 +1,150 @@
+{
+ "id": "4583",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and a mid-Part 11 section was titled and described as the book's conclusion.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Eighteenth-century Enlightenment Britain"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is mid-Part 11, not a conclusion",
+   "index": 11,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Part 11, continued",
+   "anchor": "conclusion. If every thing in the universe be conducted by"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Pamphilus's verdict comes at the end of Part 12, not here",
+   "index": 11,
+   "part_field": "note",
+   "old": "Pamphilus concludes that Philo's principles seem more probable than Demea's, though Cleanthes comes closer to the truth.",
+   "new": "Philo finishes his causes of evil, nature's frugality and its loose workmanship, and weighs what they suggest about the creator's goodness.",
+   "anchor": "conclusion. If every thing in the universe be conducted by"
+  }
+ ],
+ "page": {
+  "hook": "Three friends argue, with wit and unease, whether reason can prove anything about God.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Talky and ornate, with long learned speeches and classical quotations and little action; the only shifts come as new arguments enter and Demea finally leaves.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "reason",
+   "faith",
+   "design",
+   "evil",
+   "skepticism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part 1",
+    "recap": "",
+    "note": "Demea explains why he delays teaching natural theology to children; Philo and Cleanthes question his method and the role of skepticism.",
+    "anchor": "PART 1 After I joined the company, whom I found"
+   },
+   {
+    "i": 1,
+    "label": "Part 2",
+    "recap": "",
+    "note": "Demea stresses God's incomprehensibility; Cleanthes sets out the design argument from the world's adjusted order.",
+    "anchor": "PART 2 I must own, CLEANTHES, said DEMEA, that nothing"
+   },
+   {
+    "i": 2,
+    "label": "Part 3",
+    "recap": "",
+    "note": "Cleanthes defends design through analogies to books and speech; Philo presses the limits of such analogies.",
+    "anchor": "PART 3 How the most absurd argument, replied CLEANTHES, in"
+   },
+   {
+    "i": 3,
+    "label": "Part 4",
+    "recap": "",
+    "note": "Cleanthes accuses mystics of atheism; Philo argues that neither matter nor mind alone explains order.",
+    "anchor": "PART 4 It seems strange to me, said CLEANTHES, that"
+   },
+   {
+    "i": 4,
+    "label": "Part 5",
+    "recap": "",
+    "note": "Philo stresses the weakness of analogy: the vast scale of the cosmos, many possible gods, and endless regress.",
+    "anchor": "PART 5 But to show you still more inconveniences, continued"
+   },
+   {
+    "i": 5,
+    "label": "Part 6",
+    "recap": "",
+    "note": "Philo offers the world-soul theory; Cleanthes objects, and the world's eternity is debated through the spread of plants.",
+    "anchor": "PART 6 It must be a slight fabric, indeed, said"
+   },
+   {
+    "i": 6,
+    "label": "Part 7",
+    "recap": "",
+    "note": "Philo argues the world resembles a plant or animal more than a machine, and proposes an alternative origin.",
+    "anchor": "PART 7 But here, continued PHILO, in examining the ancient"
+   },
+   {
+    "i": 7,
+    "label": "Part 8",
+    "recap": "",
+    "note": "Philo offers an Epicurean account of chance; Demea objects that matter cannot move itself, and Philo replies.",
+    "anchor": "PART 8 What you ascribe to the fertility of my"
+   },
+   {
+    "i": 8,
+    "label": "Part 9",
+    "recap": "",
+    "note": "Demea offers an a priori proof of God; Cleanthes attacks it, and Philo adds a note on necessity.",
+    "anchor": "PART 9 But if so many difficulties attend the argument"
+   },
+   {
+    "i": 9,
+    "label": "Part 10",
+    "recap": "",
+    "note": "Demea and Philo catalogue human misery; Cleanthes doubts it, and Philo presses the problem of evil until Demea leaves.",
+    "anchor": "PART 10 It is my opinion, I own, replied DEMEA,"
+   },
+   {
+    "i": 10,
+    "label": "Part 11",
+    "recap": "",
+    "note": "Cleanthes proposes a finitely benevolent creator; Philo traces the world's evils to four causes of imperfection.",
+    "anchor": "PART 11 I scruple not to allow, said CLEANTHES, that"
+   },
+   {
+    "i": 11,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Pamphilus concludes that Philo's principles seem more probable than Demea's, though Cleanthes comes closer to the truth.",
+    "anchor": "conclusion. If every thing in the universe be conducted by"
+   },
+   {
+    "i": 12,
+    "label": "Part 12",
+    "recap": "",
+    "note": "With Demea gone, Cleanthes and Philo debate religion's moral effects, superstition, and whether belief brings comfort or fear.",
+    "anchor": "PART 12 After DEMEA's departure, CLEANTHES and PHILO continued the"
+   }
+  ]
+ }
+}

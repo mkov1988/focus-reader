@@ -1,0 +1,142 @@
+{
+ "id": "60312",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a hook that wrongly called the friends Australian, an escape spoiled in the pacing line, Davelli's invisible cars in the cast, and a last part title that gave away the search's outcome.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the friends are newcomers, the narrator an Englishman raised in Wales, not Australians",
+   "old": "Two Australian friends recall a strange event they once witnessed and have never dared to tell.",
+   "new": "Two friends recall a strange adventure in the Australian wilds, one so uncanny they have never dared to tell it."
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals that the friends escape",
+   "old": "A leisurely recollection soon turns eerie and tense, with a talky stretch of explanation midway before a brisk, eventful escape and a hard search across the plains.",
+   "new": "A leisurely recollection soon turns eerie and tense, with a talky stretch of explanation midway before a brisk, eventful final stretch."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "gives away his invisible cars, a mystery the book uncovers",
+   "index": 2,
+   "old": "Signor Niccolo Davelli, the commanding master of a hidden valley who flies invisible cars",
+   "new": "Signor Niccolo Davelli, the commanding master of a hidden valley"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title says the search succeeds",
+   "index": 9,
+   "part_field": "label",
+   "old": "Finding the Wire",
+   "new": "Searching for the Wire",
+   "anchor": "I had crossed the second belt of timber, and I"
+  }
+ ],
+ "page": {
+  "hook": "Two Australian friends recall a strange event they once witnessed and have never dared to tell.",
+  "era": "Late 1800s Australian goldfields and outback",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "A leisurely recollection soon turns eerie and tense, with a talky stretch of explanation midway before a brisk, eventful escape and a hard search across the plains.",
+  "pace": 4,
+  "cast": [
+   "Robert Easterley, the narrator, a young Oxford-educated Englishman who sets down the account",
+   "Jack Wilbraham, his athletic, loyal friend who shares the account",
+   "Signor Niccolo Davelli, the commanding master of a hidden valley who flies invisible cars",
+   "Gioro, a gentlemanly Aboriginal guide who has worked among white men",
+   "Mr. Fetherston, a survey-party leader who scorns queer stories",
+   "James Redpath, a Welsh youth who vanished years ago"
+  ],
+  "themes": [
+   "mystery",
+   "disease",
+   "will",
+   "friendship",
+   "wilderness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Gippsland Recollection",
+    "recap": "Two friends at a seaside hotel hear talk of a distant gold-field and recognise a place where they once witnessed something uncanny.",
+    "note": "",
+    "anchor": "When I first heard the name of Kimberley[1] it did"
+   },
+   {
+    "i": 1,
+    "label": "A Welsh Boyhood",
+    "recap": "The narrator recalls his Welsh village, where a schoolmate's disappearance followed a strange shadow and the presence of a sinister, unloved young man.",
+    "note": "",
+    "anchor": "Before I begin my story I must give you some"
+   },
+   {
+    "i": 2,
+    "label": "Northward With the Surveyors",
+    "recap": "The two friends join a survey party heading for the overland telegraph wire, and their Aboriginal guide Gioro offers to take them to his tribe.",
+    "note": "",
+    "anchor": "Jack and I had intended to go on to Melbourne"
+   },
+   {
+    "i": 3,
+    "label": "The Seed Beds Observed",
+    "recap": "From a hovering car the narrator watches germs being cultivated in great beds, while Davelli presses him to join his side.",
+    "note": "",
+    "anchor": "As I lay awake the events of the last few"
+   },
+   {
+    "i": 4,
+    "label": "A Light in the Chamber",
+    "recap": "Confined and watched at night, the two men see a glowing shape gather in their room and wonder whether it brings help.",
+    "note": "",
+    "anchor": "That night we lay both of us in the outer"
+   },
+   {
+    "i": 5,
+    "label": "A Luminous Visitor",
+    "recap": "A shining figure forms from the bubbling fluid and presents himself as a guide and friend to the two captives.",
+    "note": "",
+    "anchor": "As I looked, the bubbling fluid became consolidated and assumed,"
+   },
+   {
+    "i": 6,
+    "label": "Secret Seed-Beds",
+    "recap": "The visitor explains that Davelli's kind grow germs in hidden places and spread disease among men, and describes their larger aims.",
+    "note": "",
+    "anchor": "“But this Davelli has lately taken up a line of"
+   },
+   {
+    "i": 7,
+    "label": "Trial of Wills",
+    "recap": "Davelli tries again to bend Bob through his gaze, and Bob must hold his will against appetite, pain and the lure of forbidden knowledge.",
+    "note": "",
+    "anchor": "Just then Davelli came up, and I silently committed myself"
+   },
+   {
+    "i": 8,
+    "label": "The Night Flight",
+    "recap": "The friends slip from their quarters, take a car and head east toward the telegraph wire, knowing pursuit may follow.",
+    "note": "",
+    "anchor": "When we saw the light settle down before the door"
+   },
+   {
+    "i": 9,
+    "label": "Finding the Wire",
+    "recap": "Exhausted and almost out of food, Bob searches the plains on foot for the telegraph line while Jack lies ill by the water.",
+    "note": "",
+    "anchor": "I had crossed the second belt of timber, and I"
+   }
+  ]
+ }
+}

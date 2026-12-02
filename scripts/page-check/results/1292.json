@@ -1,0 +1,102 @@
+{
+ "id": "1292",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 1's recap called Marwood's hatred of Mirabell hidden when she states it openly, and the last part's title gave away the ending's twist.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Marwood's hatred is openly professed, not hidden",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Mrs. Fainall and Mrs. Marwood complain about men and marriage, and Marwood's hidden hatred of Mirabell comes to light.",
+   "new": "Mrs. Fainall and Mrs. Marwood complain about men and marriage, and each declares she hates Mirabell.",
+   "anchor": "MRS. FAIN. Ay, ay, dear Marwood, if we will be"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the final trump card",
+   "index": 5,
+   "part_field": "label",
+   "old": "The Box and the Deed",
+   "new": "Witnesses Called",
+   "anchor": "MIRA. You may remember, gentlemen, I once requested your hands"
+  }
+ ],
+ "page": {
+  "hook": "Witty, scheming lovers and a jealous dowager collide in Congreve's dazzling comedy of Restoration London.",
+  "era": "Restoration London",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "The play moves briskly through witty banter and tangled schemes, with plots turning on disguises and overheard talk.",
+  "pace": 4,
+  "cast": [
+   "Mirabell, a witty gentleman in love with Millamant who schemes to win her and her fortune",
+   "Millamant, a witty fine lady and niece of Lady Wishfort",
+   "Fainall, a gambler and cunning husband of Mrs. Fainall",
+   "Lady Wishfort, a vain widow and aunt of Millamant",
+   "Mrs. Marwood, a scheming friend of Fainall who hates Mirabell",
+   "Foible, Lady Wishfort's maid and an ally of Mirabell"
+  ],
+  "themes": [
+   "marriage",
+   "deception",
+   "wit",
+   "money",
+   "vanity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cards and Quarrels",
+    "recap": "Mirabell, sour after a card game, is teased by Fainall about his quarrel with Millamant and with her aunt, Lady Wishfort.",
+    "note": "",
+    "anchor": "MIRABELL _and_ FAINALL _rising from cards_. BETTY _waiting_. MIRA. You"
+   },
+   {
+    "i": 1,
+    "label": "Bitter Confidences",
+    "recap": "Mrs. Fainall and Mrs. Marwood complain about men and marriage, and Marwood's hidden hatred of Mirabell comes to light.",
+    "note": "",
+    "anchor": "MRS. FAIN. Ay, ay, dear Marwood, if we will be"
+   },
+   {
+    "i": 2,
+    "label": "A Widow's Vanity",
+    "recap": "Lady Wishfort frets over her complexion and her missing maid while she waits to receive a suitor, Sir Rowland.",
+    "note": "",
+    "anchor": "LADY. I have no more patience. If I have not"
+   },
+   {
+    "i": 3,
+    "label": "A Maid Called to Account",
+    "recap": "Lady Wishfort confronts her maid Foible over her part in Mirabell's scheme, and the plot is in danger.",
+    "note": "",
+    "anchor": "LADY. Out of my house, out of my house, thou"
+   },
+   {
+    "i": 4,
+    "label": "Fainall's Demands",
+    "recap": "Fainall threatens to expose his wife and ruin Lady Wishfort unless he gets his wife's fortune and Millamant's share.",
+    "note": "",
+    "anchor": "LADY. This insolence is beyond all precedent, all parallel. Must"
+   },
+   {
+    "i": 5,
+    "label": "The Box and the Deed",
+    "recap": "Mirabell produces a box and a legal deed whose terms will bear on the fortunes of everyone involved.",
+    "note": "",
+    "anchor": "MIRA. You may remember, gentlemen, I once requested your hands"
+   }
+  ]
+ }
+}

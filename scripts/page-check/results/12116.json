@@ -1,0 +1,133 @@
+{
+ "id": "12116",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, Harriet's title was cut off, and two recaps gave away how their episodes end.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mid-1800s Germany"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the boys are punished",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Boys mock a dark-skinned boy, and the tall Agrippa punishes them by dipping them in his giant inkstand.",
+   "new": "Boys mock a dark-skinned boy out walking, and the tall Agrippa comes out to warn them to stop.",
+   "anchor": "As he had often done before, The woolly-headed Black-a-moor One"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the episode ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A hunter sleeps under a tree, and a hare takes his gun and spectacles and turns the tables on him.",
+   "new": "A hunter without his spectacles sleeps under a tree, and the hare he is hunting creeps up and takes his gun.",
+   "anchor": "He finds it hard, without a pair Of spectacles, to"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "The Dreadful Story of Harriet and the Matches"
+  }
+ ],
+ "page": {
+  "hook": "Gleefully grim rhymes and pictures warn naughty children of comically dreadful fates.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "funny",
+   "eerie"
+  ],
+  "pacing": "Short rhymed episodes move briskly in a sing-song, darkly comic tone, each one a self-contained cautionary tale that can be read on its own.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "disobedience",
+   "punishment",
+   "childhood",
+   "consequences",
+   "warning"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Story of Cruel Frederick",
+    "recap": "Frederick whips the family dog Tray and torments animals, and the dog bites him in return.",
+    "note": "",
+    "anchor": "The trough was full, and faithful Tray Came out to"
+   },
+   {
+    "i": 1,
+    "label": "The Dreadful Story of Harriet and",
+    "recap": "Left alone at home, Harriet plays with matches despite warnings from the cats, and the verse follows what her carelessness brings.",
+    "note": "",
+    "anchor": "It almost makes me cry to tell What foolish Harriet"
+   },
+   {
+    "i": 2,
+    "label": "The Story of the Inky Boys",
+    "recap": "Boys mock a dark-skinned boy, and the tall Agrippa punishes them by dipping them in his giant inkstand.",
+    "note": "",
+    "anchor": "As he had often done before, The woolly-headed Black-a-moor One"
+   },
+   {
+    "i": 3,
+    "label": "The Man That Went Out Shooting",
+    "recap": "A hunter sleeps under a tree, and a hare takes his gun and spectacles and turns the tables on him.",
+    "note": "",
+    "anchor": "He finds it hard, without a pair Of spectacles, to"
+   },
+   {
+    "i": 4,
+    "label": "The Story of Little Suck-a-Thumb",
+    "recap": "Conrad is warned by his mother that a tailor cuts off the thumbs of boys who suck them, then is left alone.",
+    "note": "",
+    "anchor": "One day Mamma said \"Conrad dear, I must go out"
+   },
+   {
+    "i": 5,
+    "label": "Augustus Who Would Not Have Any",
+    "recap": "Plump, healthy Augustus refuses his soup, and his stubborn refusal grows day by day.",
+    "note": "",
+    "anchor": "Augustus was a chubby lad; Fat ruddy cheeks Augustus had:"
+   },
+   {
+    "i": 6,
+    "label": "The Story of Fidgety Philip",
+    "recap": "Philip rocks and wriggles at the dinner table, ignoring his father's rebuke, with chaotic results for the meal.",
+    "note": "",
+    "anchor": "\"Let me see if Philip can Be a little gentleman;"
+   },
+   {
+    "i": 7,
+    "label": "The Story of Johnny Head-In-Air",
+    "recap": "Johnny gazes at the sky wherever he goes and walks toward the riverbank without looking where he is going.",
+    "note": "",
+    "anchor": "Once, with head as high as ever, Johnny walked beside"
+   },
+   {
+    "i": 8,
+    "label": "The Story of Flying Robert",
+    "recap": "Robert ignores advice to stay indoors in the rain and goes out with his red umbrella as a storm blows up.",
+    "note": "",
+    "anchor": "When the rain comes tumbling down In the country or"
+   }
+  ]
+ }
+}

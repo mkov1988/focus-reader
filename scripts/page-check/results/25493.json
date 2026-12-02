@@ -1,0 +1,109 @@
+{
+ "id": "25493",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The voice, hook and pacing called the book letters; it is told in alternating diaries.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the book is told in two alternating diaries, not letters",
+   "old": "letters",
+   "new": "diary"
+  },
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "calls the diary entries letters and leaves out the second diarist",
+   "old": "A young woman writes lively letters from a tour of English cathedral towns with her aunt, teasing the reader warmly.",
+   "new": "A tour of English cathedral towns, told in the alternating diaries of a lively American girl and a young artist, under her aunt's watchful eye."
+  },
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "the book has diary entries, not letters",
+   "old": "Brisk and light, the story moves through short diary entries and letters, pairing comic set pieces with gentle romantic tension in a witty, plain voice.",
+   "new": "Brisk and light, the story moves through short alternating diary entries, pairing comic set pieces with gentle romantic tension in a witty, plain voice."
+  }
+ ],
+ "page": {
+  "hook": "A young woman writes lively letters from a tour of English cathedral towns with her aunt, teasing the reader warmly.",
+  "era": "1890s England, cathedral towns tour",
+  "voice": "letters",
+  "moods": [
+   "cozy",
+   "romantic"
+  ],
+  "pacing": "Brisk and light, the story moves through short diary entries and letters, pairing comic set pieces with gentle romantic tension in a witty, plain voice.",
+  "pace": 4,
+  "cast": [
+   "Kitty Schuyler, young New Yorker keeping a lively travel diary",
+   "Jack Copley, Cambridge architect sketching the cathedrals",
+   "Aunt Celia Van Tyck, rigid High Church Boston chaperone",
+   "Mrs. Benedict, a widowed tourist who keeps interrupting",
+   "Roderick Abbott, a shipboard admirer of Kitty",
+   "Papa Schuyler, Kitty's father, far away in America"
+  ],
+  "themes": [
+   "courtship",
+   "travel",
+   "misunderstanding",
+   "propriety",
+   "romance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Iron Itinerary Begins",
+    "recap": "Kitty starts her travel diary at Winchester, bored and restless under her aunt's strictly planned tour of English cathedrals.",
+    "note": "",
+    "anchor": "We are doing the English cathedral towns, Aunt Celia and"
+   },
+   {
+    "i": 1,
+    "label": "The Lost Shoe",
+    "recap": "A young man helps Kitty out of a small mishap, and she is flustered, teasing him while refusing his help.",
+    "note": "",
+    "anchor": "I went off on a long tramp this afternoon, and"
+   },
+   {
+    "i": 2,
+    "label": "Addison's Walk at Oxford",
+    "recap": "At Oxford Jack tries to win over Kitty's formidable aunt and be properly introduced, while the touring party keeps moving on.",
+    "note": "",
+    "anchor": "It was here in Oxford that a grain of common-sense"
+   },
+   {
+    "i": 3,
+    "label": "Luncheon at Lincoln",
+    "recap": "Jack is invited to lunch with the party, and Kitty wonders how serious his attentions really are.",
+    "note": "",
+    "anchor": "We walked up Steep Hill this morning to see the"
+   },
+   {
+    "i": 4,
+    "label": "A Boat on the Ouse",
+    "recap": "Kitty and Jack spend time on the river at York, sparring over a talkative fellow tourist who keeps getting in their way.",
+    "note": "",
+    "anchor": "On crossing Lendal Bridge we saw the river Ouse running"
+   },
+   {
+    "i": 5,
+    "label": "The Bull in the Meadow",
+    "recap": "At Durham a sudden fright in a field puts Kitty and Jack in a moment that tests how guarded she has been.",
+    "note": "",
+    "anchor": "We were coming home from evensong, Kitty and I. (I"
+   },
+   {
+    "i": 6,
+    "label": "Canterbury Confession",
+    "recap": "At Canterbury Jack has something he wants to tell Kitty, and she is in a teasing mood.",
+    "note": "",
+    "anchor": "I was never sure enough of Kitty, at first, to"
+   }
+  ]
+ }
+}

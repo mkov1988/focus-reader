@@ -1,0 +1,121 @@
+{
+ "id": "2232",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook hinted at a killing, Ferdinand wrongly called the elder brother, and part 5's recap did not match its text.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "'murderous' hints at a killing to come",
+   "old": "A widowed duchess secretly marries beneath her rank, igniting her brothers' murderous rage.",
+   "new": "A widowed duchess secretly marries beneath her rank, defying her powerful brothers in a dark Jacobean tragedy of court intrigue."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Ferdinand is not the elder brother",
+   "index": 3,
+   "old": "Ferdinand, Duke of Calabria and the Duchess's violent elder brother",
+   "new": "Ferdinand, Duke of Calabria and the Duchess's hot-tempered brother"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Bosola, not Delio warning Antonio",
+   "index": 4,
+   "part_field": "recap",
+   "old": "In Rome the Cardinal courts his mistress Julia, while Delio cautions Antonio that powerful enemies are drawing near.",
+   "new": "Bosola thinks he has uncovered the Duchess's secret and sends word to her brothers, while in Rome the Cardinal keeps his mistress Julia.",
+   "anchor": "Why, now 'tis most apparent; this precise fellow Is the"
+  }
+ ],
+ "page": {
+  "hook": "A widowed duchess secretly marries beneath her rank, igniting her brothers' murderous rage.",
+  "era": "Renaissance Italy",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "The play moves through quick, eventful scenes of intrigue and sudden violence, alternating with talky, ornate exchanges of courtly wit and grim moralising.",
+  "pace": 4,
+  "cast": [
+   "Duchess of Malfi, a widow of high rank who defies her brothers' wishes",
+   "Antonio, steward of the Duchess's household and a worthy courtier",
+   "Bosola, a bitter former galley-slave hired as the Duchess's horse-master",
+   "Ferdinand, Duke of Calabria and the Duchess's violent elder brother",
+   "Cardinal, the Duchess's brother, a corrupt and scheming churchman",
+   "Delio, Antonio's loyal friend"
+  ],
+  "themes": [
+   "power",
+   "corruption",
+   "revenge",
+   "love",
+   "death"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Return to Court",
+    "recap": "Antonio comes back from France and, with his friend Delio, weighs up the court's officials, including the sour Bosola and the Duchess's powerful brothers.",
+    "note": "",
+    "anchor": "DELIO. You are welcome to your country, dear Antonio; You"
+   },
+   {
+    "i": 1,
+    "label": "A Spy Is Hired",
+    "recap": "Ferdinand and the Cardinal set Bosola to watch their widowed sister, since they do not want her to marry again.",
+    "note": "",
+    "anchor": "FERDINAND. Your inclination to shed blood rides post Before my"
+   },
+   {
+    "i": 2,
+    "label": "A Widow's Choice",
+    "recap": "The brothers lecture the Duchess on remarriage and warn her, but she is determined to follow her own wishes in matters of the heart.",
+    "note": "",
+    "anchor": "FERDINAND. You are my sister; This was my father's poniard,"
+   },
+   {
+    "i": 3,
+    "label": "Apricots",
+    "recap": "Bosola watches the Duchess closely as her household is thrown into alarm by a sudden illness and fears of foul play.",
+    "note": "",
+    "anchor": "BOSOLA. One would suspect it for a shop of witchcraft,"
+   },
+   {
+    "i": 4,
+    "label": "Rome and Warnings",
+    "recap": "In Rome the Cardinal courts his mistress Julia, while Delio cautions Antonio that powerful enemies are drawing near.",
+    "note": "",
+    "anchor": "Why, now 'tis most apparent; this precise fellow Is the"
+   },
+   {
+    "i": 5,
+    "label": "Secrets Come Out",
+    "recap": "Ferdinand learns of what the Duchess has hidden, and her household faces the anger of her brothers and a perilous future.",
+    "note": "",
+    "anchor": "ANTONIO. Our noble friend, my most beloved Delio! O, you"
+   },
+   {
+    "i": 6,
+    "label": "The Cost of Service",
+    "recap": "Bosola, uneasy in his masters' employ, must face the brutal consequences of the work he has done for them.",
+    "note": "",
+    "anchor": "BOSOLA. O, she 's gone again! there the cords of"
+   },
+   {
+    "i": 7,
+    "label": "Final Reckoning",
+    "recap": "Betrayals and secrets spread through the brothers' circle as Bosola, torn and resolved, moves toward settling accounts.",
+    "note": "",
+    "anchor": "CARDINAL. O, by no means; The noise, and change of"
+   }
+  ]
+ }
+}

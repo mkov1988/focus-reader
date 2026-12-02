@@ -1,0 +1,152 @@
+{
+ "id": "52501",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing and two late cast lines hinted at the ending; part 4's title and recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "mentions the late messages, hinting at how the expedition ends",
+   "old": "A steady run of set pieces, from a comic meeting to a launch, a hard landing and an underground chase, ending in slower, talkier fragmentary messages.",
+   "new": "A steady run of vivid set pieces, from a comic meeting to a launch, a hard landing and an underground chase, before a closing stretch that turns slower and talkier."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "only met late; reveals Cavor's fate among the Selenites",
+   "index": 4,
+   "old": "Phi-oo, a large-headed Selenite who teaches Cavor their language",
+   "new": ""
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "only met late; his messages reveal how the expedition ends",
+   "index": 5,
+   "old": "Wendigee, a Dutch electrician who receives radio messages",
+   "new": ""
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens still underground, at a great shaft",
+   "index": 4,
+   "part_field": "label",
+   "old": "Out Into the Sunlight",
+   "new": "The Great Shaft",
+   "anchor": "Presently we saw that the cavern before us opened on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "they are not yet on the surface where this part begins",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Free of the underground passages and on the crater surface, the two must decide how to search for their lost sphere before night falls.",
+   "new": "Fleeing through the caverns, Bedford and Cavor come upon a vast vertical pit and must find a way up toward the surface and their sphere.",
+   "anchor": "Presently we saw that the cavern before us opened on"
+  }
+ ],
+ "page": {
+  "hook": "A ruined businessman, writing in Italian sunshine, recalls how a chance encounter pulled him into an extraordinary venture.",
+  "era": "Edwardian England, then the Moon",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "whimsical"
+  ],
+  "pacing": "A steady run of set pieces, from a comic meeting to a launch, a hard landing and an underground chase, ending in slower, talkier fragmentary messages.",
+  "pace": 4,
+  "cast": [
+   "Bedford, the narrator, a bankrupt young playwright who takes a bungalow in Kent",
+   "Cavor, a short, absent-minded scientist who hums on the footpath nearby",
+   "Spargus, a former sailor who cooks and works metal at Cavor's house",
+   "Selenites, insectlike inhabitants of the moon",
+   "Phi-oo, a large-headed Selenite who teaches Cavor their language",
+   "Wendigee, a Dutch electrician who receives radio messages"
+  ],
+  "themes": [
+   "ambition",
+   "science",
+   "greed",
+   "isolation",
+   "war"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Quiet Retreat",
+    "recap": "Bedford, a broke young would-be playwright, rents a bungalow in Kent to finish a play, but a humming stranger on the footpath keeps disturbing him.",
+    "note": "",
+    "anchor": "As I sit down to write here amidst the shadows"
+   },
+   {
+    "i": 1,
+    "label": "Plans for a Sphere",
+    "recap": "Cavor describes a new substance and a sphere that could carry two men through space, and Bedford, swept up by the prospect, joins the design.",
+    "note": "",
+    "anchor": "I remember the occasion very distinctly when Cavor told me"
+   },
+   {
+    "i": 2,
+    "label": "Nearing the Moon",
+    "recap": "The two travellers close in on the moon, and their landing is violent enough to threaten their lives as the sphere is dragged across the landscape.",
+    "note": "",
+    "anchor": "I remember how one day Cavor suddenly opened six of"
+   },
+   {
+    "i": 3,
+    "label": "The Plank over the Abyss",
+    "recap": "Seized by strange insectlike beings, Bedford and Cavor are driven onto a narrow plank above a bottomless chasm, and Bedford resists.",
+    "note": "",
+    "anchor": "Just for a moment that hostile pause endured. I suppose"
+   },
+   {
+    "i": 4,
+    "label": "Out Into the Sunlight",
+    "recap": "Free of the underground passages and on the crater surface, the two must decide how to search for their lost sphere before night falls.",
+    "note": "",
+    "anchor": "Presently we saw that the cavern before us opened on"
+   },
+   {
+    "i": 5,
+    "label": "A Gold-Veined Hollow",
+    "recap": "Drained and listless, Bedford rests in a hollow veined with gold, with the sphere still missing and the crater stretching around him.",
+    "note": "",
+    "anchor": "In a little while it seemed to me as though"
+   },
+   {
+    "i": 6,
+    "label": "A Hesitation Inside",
+    "recap": "Bedford at last finds the sphere and climbs in, but something keeps him there when he might be signalling to his companion.",
+    "note": "",
+    "anchor": "I thought of nothing but the sphere until I reached"
+   },
+   {
+    "i": 7,
+    "label": "Racing the Shadow",
+    "recap": "As a shadow spreads across the crater and the lunar night closes in, Bedford leaps desperately across the ground back toward the sphere.",
+    "note": "",
+    "anchor": "Before me the pale serpent-girdled section of the sun sank"
+   },
+   {
+    "i": 8,
+    "label": "The Long Drop",
+    "recap": "After drifting through space, Bedford falls toward the earth and must try to bring the sphere down safely.",
+    "note": "",
+    "anchor": "My line of flight was about parallel with the surface"
+   },
+   {
+    "i": 9,
+    "label": "Messages from Afar",
+    "recap": "Years later, garbled signals describe an audience before the Selenite ruler, who presses the sender about the warlike ways of men.",
+    "note": "",
+    "anchor": "The penultimate message describes, with occasionally even elaborate detail, the"
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "76796",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was wrong, one recap did not match its part, and one part title gave away where the narrator wakes up.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the novel was published in 1914 and is set before the war, not in the 1920s",
+   "old": "1920s London",
+   "new": "Edwardian London"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with a woman leading him to the yard, so he is not alone",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A scribbled note sends him to a mineral water factory where the yard is dark and nobody else seems to be about.",
+   "new": "A woman leads him at night through back streets to the gate of a disused mineral water factory, where he has been called out.",
+   "anchor": "She piloted me round a corner into a narrow by-street, near the end"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the title shows in advance that he has been carried off aboard a barge",
+   "index": 7,
+   "part_field": "label",
+   "old": "Waking aboard a barge",
+   "new": "A strange awakening",
+   "anchor": "Awakening in a strange place is always a memorable experience;"
+  }
+ ],
+ "page": {
+  "hook": "A medical student's midnight walk down a lonely lane ends at a dead man's body, launching a case for Dr. Thorndyke.",
+  "era": "1920s London",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Unhurried and companionable, with long stretches of Hampstead scenery and technical talk between sudden bursts of real danger.",
+  "pace": null,
+  "cast": [
+   "Humphrey Jardine, a newly qualified doctor happier rambling on Hampstead Heath than sitting in a consulting room",
+   "Dr. John Thorndyke, his lecturer in medical jurisprudence, calm, exact and endlessly curious about odd cases",
+   "Dr. Batson, a breathless, badly short-sighted general practitioner who does everything at a gallop",
+   "Mrs. Letitia Samway, a handsome black-haired landlady with strangely pale, cat-like eyes",
+   "Sylvia, a self-possessed young painter he keeps meeting on the Heath",
+   "Dr. Jervis, Thorndyke's cheerful, joking colleague"
+  ],
+  "themes": [
+   "mystery",
+   "deception",
+   "evidence",
+   "devotion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A midnight walk",
+    "recap": "A newly qualified doctor takes his usual late walk up a dark Highgate lane and finds something lying across the path.",
+    "note": "",
+    "anchor": "It was past eleven o’clock when I let myself out of my lodgings at"
+   },
+   {
+    "i": 1,
+    "label": "The morning after",
+    "recap": "He returns to the lane in daylight and searches the ground and fences for anything the night had hidden.",
+    "note": "",
+    "anchor": "I awoke on the following morning to a dim consciousness of something"
+   },
+   {
+    "i": 2,
+    "label": "The girl with the paintbox",
+    "recap": "Sketching the spot for a keepsake, he finally speaks to the young painter he has passed on the Heath for months.",
+    "note": "",
+    "anchor": "I have mentioned that Millfield Lane was one of my favourite haunts;"
+   },
+   {
+    "i": 3,
+    "label": "A lesson in the museum",
+    "recap": "In the hospital museum he falls into talk with his lecturer, Dr. Thorndyke, and is offered a week standing in for a busy practitioner.",
+    "note": "",
+    "anchor": "There was only one person in the great room; but he was a very"
+   },
+   {
+    "i": 4,
+    "label": "A house of mourning",
+    "recap": "He goes with his principal to certify a lodger's death and meets the dead man's striking, pale-eyed landlady.",
+    "note": "",
+    "anchor": "Gayton Street, at which we shortly arrived, was a grey and dingy"
+   },
+   {
+    "i": 5,
+    "label": "An urgent night call",
+    "recap": "A scribbled note sends him to a mineral water factory where the yard is dark and nobody else seems to be about.",
+    "note": "",
+    "anchor": "She piloted me round a corner into a narrow by-street, near the end"
+   },
+   {
+    "i": 6,
+    "label": "A council of war",
+    "recap": "Thorndyke arrives to question him closely and to lay the known facts side by side.",
+    "note": "",
+    "anchor": "At four o’clock punctually to the minute, Dr. Thorndyke arrived, and,"
+   },
+   {
+    "i": 7,
+    "label": "Waking aboard a barge",
+    "recap": "He comes to in a bunk far out at sea, aboard a sailing barge whose crew politely disbelieve every word of his story.",
+    "note": "",
+    "anchor": "Awakening in a strange place is always a memorable experience;"
+   },
+   {
+    "i": 8,
+    "label": "Chambers in the Temple",
+    "recap": "Calling at Thorndyke's chambers, he is received by a small, precise manservant who takes an unusual interest in him.",
+    "note": "",
+    "anchor": "I ascended the “first pair” of stairs, which brought me to an open oak"
+   },
+   {
+    "i": 9,
+    "label": "Waylaid on the Heath",
+    "recap": "Mrs. Samway admits she has been lying in wait for him and asks for a private word.",
+    "note": "",
+    "anchor": "If I had had any intention of avoiding Mrs. Samway, that intention"
+   },
+   {
+    "i": 10,
+    "label": "The case explained",
+    "recap": "Over tea, Thorndyke takes his colleagues step by step through how the whole affair was contrived.",
+    "note": "",
+    "anchor": "As soon as we were alone, Jervis opened the subject by voicing his and"
+   },
+   {
+    "i": 11,
+    "label": "Last words",
+    "recap": "The narrator closes with a note on how matters finally settled and on the person he cannot stop remembering.",
+    "note": "",
+    "anchor": "There is little more to tell. This has been a history of coincidences"
+   }
+  ]
+ }
+}

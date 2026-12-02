@@ -1,0 +1,151 @@
+{
+ "id": "77",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Pacing gave away the flight, the next-to-last recap told how its part ends, and the last part title gave away the ending.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "reveals the late flight from the house",
+   "old": "A leisurely, talkative book of long narrator's asides and garden idylls, with brief comic and dramatic bursts, quickening toward the storm, the flight and the final reunion.",
+   "new": "A leisurely, talkative book of long narrator's asides and garden idylls, with brief comic and dramatic bursts, quickening noticeably in its final stretch."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Phoebe comes back to the house, where Holgrave has news for her, and feelings between them come into the open.",
+   "new": "Phoebe comes back to the strangely silent house, where Holgrave meets her with grave news.",
+   "anchor": "Phœbe, coming so suddenly from the sunny daylight, was altogether"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the ending",
+   "index": 11,
+   "part_field": "label",
+   "old": "Leaving the Gables",
+   "new": "Afterward",
+   "anchor": "The sudden death of so prominent a member of the"
+  }
+ ],
+ "page": {
+  "hook": "An ancient family curse still shadows a decaying mansion and the fading Pyncheons who dwell within.",
+  "era": "19th-century New England",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A leisurely, talkative book of long narrator's asides and garden idylls, with brief comic and dramatic bursts, quickening toward the storm, the flight and the final reunion.",
+  "pace": 2,
+  "cast": [
+   "Hepzibah Pyncheon, a proud, near-sighted old maid opening a cent-shop in the family house",
+   "Clifford Pyncheon, Hepzibah's brother, long imprisoned and faded, returning home",
+   "Phoebe Pyncheon, a cheerful young country cousin who comes to stay",
+   "Holgrave, a young daguerreotypist with radical opinions who lodges in one of the gables",
+   "Judge Jaffrey Pyncheon, a prosperous, smiling, grasping kinsman",
+   "Uncle Venner, a patched, cheerful old odd-jobs man and neighborhood philosopher"
+  ],
+  "themes": [
+   "Legacy",
+   "Guilt",
+   "Decay",
+   "Inheritance",
+   "Love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Old House",
+    "recap": "The narrator introduces the weathered, many-gabled Pyncheon house and its great elm, and hints at a long-running burden carried by the family.",
+    "note": "",
+    "anchor": "Halfway down a by-street of one of our New England"
+   },
+   {
+    "i": 1,
+    "label": "Before Sunrise",
+    "recap": "Hepzibah Pyncheon, a lonely recluse, rises before dawn, dreading a day that will force her to face the world.",
+    "note": "",
+    "anchor": "It still lacked half an hour of sunrise, when Miss"
+   },
+   {
+    "i": 2,
+    "label": "A Country Cousin",
+    "recap": "Phoebe, a bright young cousin from the country, wakes in the neglected house and begins to lift its gloom.",
+    "note": "",
+    "anchor": "At the touch of those lips of light, Phœbe quietly"
+   },
+   {
+    "i": 3,
+    "label": "A Visitor in Black",
+    "recap": "Judge Pyncheon calls at the shop with smooth benevolence, which is unsettled by an unexpected meeting with Phoebe.",
+    "note": "",
+    "anchor": "As the child went down the steps, a gentleman ascended"
+   },
+   {
+    "i": 4,
+    "label": "Quiet Days",
+    "recap": "Hepzibah's efforts to cheer her brother Clifford fail, while Phoebe quietly becomes the warmth of the household.",
+    "note": "",
+    "anchor": "Truly was there something high, generous, and noble in the"
+   },
+   {
+    "i": 5,
+    "label": "The Arched Window",
+    "recap": "Clifford watches the street from the arched window, and a rush of feeling nearly carries him out into it.",
+    "note": "",
+    "anchor": "From the inertness, or what we may term the vegetative"
+   },
+   {
+    "i": 6,
+    "label": "The Carpenter's Summons",
+    "recap": "In a legend of the past, Matthew Maule is called to the Pyncheon house, and a bargain over the old quarrel draws in Alice.",
+    "note": "",
+    "anchor": "There was a message brought, one day, from the worshipful"
+   },
+   {
+    "i": 7,
+    "label": "Storm and Ultimatum",
+    "recap": "With Phoebe away and the house in gloom, the Judge returns to demand a secret from Clifford, threatening him with confinement.",
+    "note": "",
+    "anchor": "Several days passed over the Seven Gables, heavily and drearily"
+   },
+   {
+    "i": 8,
+    "label": "Out Into the Rain",
+    "recap": "Hepzibah and Clifford slip out of the gloomy town and board a train, entering a world they have long avoided.",
+    "note": "",
+    "anchor": "They met few people abroad, even on passing from the"
+   },
+   {
+    "i": 9,
+    "label": "The Old Parlor",
+    "recap": "Judge Pyncheon lingers alone in the old parlor, ignoring his appointments and a dinner that could advance his political ambitions.",
+    "note": "",
+    "anchor": "Judge Pyncheon, while his two relatives have fled away with"
+   },
+   {
+    "i": 10,
+    "label": "Phoebe Returns",
+    "recap": "Phoebe comes back to the house, where Holgrave has news for her, and feelings between them come into the open.",
+    "note": "",
+    "anchor": "Phœbe, coming so suddenly from the sunny daylight, was altogether"
+   },
+   {
+    "i": 11,
+    "label": "Leaving the Gables",
+    "recap": "Public talk moves on, and the household settles its future with the old house and the family's long history.",
+    "note": "",
+    "anchor": "The sudden death of so prominent a member of the"
+   }
+  ]
+ }
+}

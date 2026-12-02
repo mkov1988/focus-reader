@@ -1,0 +1,143 @@
+{
+ "id": "30107",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and part 4's title and recap did not match its opening on competition and custom.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mid-19th-century Britain"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins on competition versus custom, not wages",
+   "index": 4,
+   "part_field": "label",
+   "old": "Wages and Competition",
+   "new": "Competition and Custom",
+   "anchor": "Political economists generally, and English political economists above others, have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text weighs competition against custom; no wages fund here",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Wages are tied to the ratio of the wages fund to workers, with competition treated as the main regulator of pay.",
+   "new": "Mill argues that economists overstate competition and neglect custom as a force shaping prices, rents, and other terms of exchange.",
+   "anchor": "Political economists generally, and English political economists above others, have"
+  }
+ ],
+ "page": {
+  "hook": "John Stuart Mill's foundational treatise on the principles of political economy, for students.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, expository, and talky, moving steadily through definitions, arguments, worked examples, and notes at an unhurried pace with no narrative tension.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "wealth",
+   "labor",
+   "capital",
+   "trade",
+   "taxation"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface and Aims",
+    "recap": "The editor explains why he abridged Mill's treatise, what he kept, and how he marked his own additions for American students.",
+    "note": "",
+    "anchor": "An experience of five years with Mr. Mill’s treatise in"
+   },
+   {
+    "i": 1,
+    "label": "Origins of Economic Thought",
+    "recap": "A historical sketch arguing that systematic economic understanding is recent, tracing early glimpses of monetary theory from the ancients onward.",
+    "note": "",
+    "anchor": "Systematic study for an understanding of the laws of political"
+   },
+   {
+    "i": 2,
+    "label": "Capital Limits Industry",
+    "recap": "Book I's chapter on capital argues that the productive labor a country can employ is bounded by its existing capital.",
+    "note": "",
+    "anchor": "The first of these propositions is, that industry is limited"
+   },
+   {
+    "i": 3,
+    "label": "Limits of Land",
+    "recap": "Land is limited in extent and productiveness, and these limits cap how far production can grow as population presses on it.",
+    "note": "",
+    "anchor": "Land differs from the other elements of production, labor, and"
+   },
+   {
+    "i": 4,
+    "label": "Wages and Competition",
+    "recap": "Wages are tied to the ratio of the wages fund to workers, with competition treated as the main regulator of pay.",
+    "note": "",
+    "anchor": "Political economists generally, and English political economists above others, have"
+   },
+   {
+    "i": 5,
+    "label": "Cost of Production Sets Value",
+    "recap": "Mill explains that a commodity must repay its cost of production with ordinary profit, or producers will stop making it.",
+    "note": "",
+    "anchor": "When the production of a commodity is the effect of"
+   },
+   {
+    "i": 6,
+    "label": "Credit as Transferred Capital",
+    "recap": "Mill holds that credit only moves capital from lender to borrower, and examines money, credit, and paper currencies.",
+    "note": "",
+    "anchor": "1. Credit not a creation but a Transfer of the means of Production. Credit"
+   },
+   {
+    "i": 7,
+    "label": "Why Goods Cross Borders",
+    "recap": "Chapters on international trade ask why goods are imported from afar and what fixes the terms of exchange between countries.",
+    "note": "",
+    "anchor": "Some things it is physically impossible to produce, except in"
+   },
+   {
+    "i": 8,
+    "label": "Profits Edging Toward Minimum",
+    "recap": "Mill considers progress, falling profits in rich countries, and the prospects of the laboring classes.",
+    "note": "",
+    "anchor": "We now arrive at the fundamental proposition which this chapter"
+   },
+   {
+    "i": 9,
+    "label": "Taxes on Commodities Explained",
+    "recap": "Book V on government's role examines taxation, including taxes on goods and direct versus indirect taxes.",
+    "note": "",
+    "anchor": "By taxes on commodities are commonly meant those which are"
+   },
+   {
+    "i": 10,
+    "label": "Protection to Native Industry",
+    "recap": "Mill reviews protectionist doctrines and their rebuttals, from native industry to diversity of industries.",
+    "note": "",
+    "anchor": "Of these false theories, the most notable is the doctrine"
+   },
+   {
+    "i": 11,
+    "label": "Value Examination Questions",
+    "recap": "Reading lists on tariffs, examination questions across political economy, and footnotes on economists close the volume.",
+    "note": "",
+    "anchor": "118. There are three forms of difficulty of attainment. State"
+   }
+  ]
+ }
+}

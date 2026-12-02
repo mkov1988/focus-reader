@@ -1,0 +1,123 @@
+{
+ "id": "16097",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook implied the clubhouse is found, and part 4's title and recap described bargaining for a steamer the text already shows under way.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "says the shades find their clubhouse, giving away how the chase ends",
+   "old": "Famous shades in the afterlife discover their stolen clubhouse and the women who sailed away with it.",
+   "new": "Famous shades of the afterlife, led by Sherlock Holmes, chase the pirates who stole their clubhouse with the women still aboard."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Holmes already commanding the steamer, not bargaining for it",
+   "index": 4,
+   "part_field": "label",
+   "old": "Bargaining for a Steamer",
+   "new": "Aboard the Gehenna",
+   "anchor": "It was about twenty-four hours after the events narrated in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Holmes already commanding the steamer, not bargaining for it",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The ferryman haggles over the price of a steamer, and the stranger suggests an unusual way to get one without paying.",
+   "new": "Holmes takes command of the steamer Gehenna and sets out with the club members after the House-boat across unknown seas.",
+   "anchor": "It was about twenty-four hours after the events narrated in"
+  }
+ ],
+ "page": {
+  "hook": "Famous shades in the afterlife discover their stolen clubhouse and the women who sailed away with it.",
+  "era": "The afterlife, Styx-side clubhouse",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "funny",
+   "adventurous"
+  ],
+  "pacing": "Brisk comic dialogue and running jokes keep it light and quick, though long speeches from the stranger and the ladies' chatter occasionally slow it.",
+  "pace": 3,
+  "cast": [
+   "Sir Walter Raleigh, club president who leads the members in the search",
+   "Sherlock Holmes, mysterious stranger who claims to be a detective",
+   "Captain Kidd, pirate who has taken the club's House-boat",
+   "Mrs. Noah, ancient matron among the women aboard the House-boat",
+   "Socrates, cheerful philosopher and member of the club",
+   "Xanthippe, sharp-tongued wife of Socrates, aboard the House-boat"
+  ],
+  "themes": [
+   "humor",
+   "pursuit",
+   "afterlife",
+   "women",
+   "adventure"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Club Gathers",
+    "recap": "The Associated Shades find their club-house gone, seized with the women aboard, and gather at the river demanding that something be done.",
+    "note": "",
+    "anchor": "The House-boat of the Associated Shades, formerly located upon the"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger and a Cigar",
+    "recap": "A newcomer claims he can read a man's history from a discarded cigar end and starts to explain what he knows of the thieves.",
+    "note": "",
+    "anchor": "\"I have made a hobby of the study of cigar"
+   },
+   {
+    "i": 2,
+    "label": "Plans and Subscriptions",
+    "recap": "The stranger lays out a plan of pursuit, a message arrives from the missing boat, and the club collects money for a ship.",
+    "note": "",
+    "anchor": "\"Well, Mr. Holmes,\" said Sir Walter Raleigh, after three rousing"
+   },
+   {
+    "i": 3,
+    "label": "Life Aboard",
+    "recap": "On the stolen House-boat the women pass the time with billiards and fashion papers while a pirate crew keeps watch over them.",
+    "note": "",
+    "anchor": "Meanwhile the ladies were not having such a bad time,"
+   },
+   {
+    "i": 4,
+    "label": "Bargaining for a Steamer",
+    "recap": "The ferryman haggles over the price of a steamer, and the stranger suggests an unusual way to get one without paying.",
+    "note": "",
+    "anchor": "It was about twenty-four hours after the events narrated in"
+   },
+   {
+    "i": 5,
+    "label": "A Pirate Seeks Introductions",
+    "recap": "The pirate captain tries to win over the women aboard, who will not speak to a man who has not been properly introduced.",
+    "note": "",
+    "anchor": "\"Excuse me, your Majesty,\" remarked Helen of Troy as Cleopatra"
+   },
+   {
+    "i": 6,
+    "label": "The Rock at Sea",
+    "recap": "A distress signal draws the pursuers to a lonely island, where they meet stranded men and begin questioning them.",
+    "note": "",
+    "anchor": "When Captain Holmes arrived upon deck he seized his glass,"
+   },
+   {
+    "i": 7,
+    "label": "Under New Command",
+    "recap": "The women take control of the House-boat and try to sail it away, with the pursuing ship still somewhere on the water.",
+    "note": "",
+    "anchor": "If there was anxiety on board of the _Gehenna_ as"
+   }
+  ]
+ }
+}

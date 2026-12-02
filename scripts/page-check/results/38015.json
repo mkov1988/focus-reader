@@ -1,0 +1,194 @@
+{
+ "id": "38015",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three part titles were cut-off text fragments; one part was mislabelled Book VII and had no note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of the opening sentence",
+   "index": 4,
+   "part_field": "label",
+   "old": "Conclusion — If We Strip His Theory Of The Necessary Influence Of The",
+   "new": "Conclusion",
+   "anchor": "CONCLUSION. If we strip his theory of the necessary influence"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of a footnote, not a preface",
+   "index": 9,
+   "part_field": "label",
+   "old": "Preface — The Story Does Not Seem Very Probable, Seeing That",
+   "new": "Notes on Assaying Gold and Silver",
+   "anchor": "Preface. The story does not seem very probable, seeing that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title has a cut-off fragment of a footnote attached",
+   "index": 11,
+   "part_field": "label",
+   "old": "Book IX — The German Term In The Glossary For _panes Ex Pyrite_ Is",
+   "new": "Book IX",
+   "anchor": "Book IX. The German term in the Glossary for _panes"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this text is part of Book X on parting metals, not Book VII",
+   "index": 13,
+   "part_field": "label",
+   "old": "Book VII",
+   "new": "Book X (continued)",
+   "anchor": "BOOK VII. Since the Sixth Book has described the iron"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "More ways of parting gold from silver, using sulphur, antimony and cementation, and refining the precious metals.",
+   "anchor": "BOOK VII. Since the Sixth Book has described the iron"
+  }
+ ],
+ "page": {
+  "hook": "The Renaissance masterwork of mining and metallurgy, translated by a future president and his wife.",
+  "era": "16th-century Europe",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, plain and technical, moving slowly through procedures, measurements and classical asides, with long scholarly footnotes and reference matter rather than any narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "mining",
+   "metallurgy",
+   "craft",
+   "science",
+   "Renaissance"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Biography of Agricola: his scholarly and public life in Saxony, his character, and his place among early scientists.",
+    "anchor": "INTRODUCTION. BIOGRAPHY.[1] Georgius Agricola was born at Glauchau, in Saxony,"
+   },
+   {
+    "i": 1,
+    "label": "Book I",
+    "recap": "",
+    "note": "Defends mining against critics as useful, profitable, honourable and moral, quoting classical writers at length.",
+    "anchor": "BOOK I. Many persons hold the opinion that the metal"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "The miner's qualities, choosing sites, prospecting, share-holding, natural signs of veins, and the divining rod.",
+    "anchor": "BOOK II. Qualities which the perfect miner should possess and"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Opens the discussion of veins: their shapes, widths and directions, and the compass used to fix them.",
+    "anchor": "BOOK III. Previously I have given much information concerning the"
+   },
+   {
+    "i": 4,
+    "label": "Conclusion — If We Strip His Theory Of The Necessary Influence Of The",
+    "recap": "",
+    "note": "The editors' assessment of Agricola's ore-deposit theory, its origins, and its place in later geology.",
+    "anchor": "CONCLUSION. If we strip his theory of the necessary influence"
+   },
+   {
+    "i": 5,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Mining areas, meer sizes, tunnel rights, ownership shares, contributions, and the duties of mining officials.",
+    "anchor": "BOOK IV. The third book has explained the various and"
+   },
+   {
+    "i": 6,
+    "label": "Book V",
+    "recap": "",
+    "note": "Underground mining: shafts, tunnels, timbering, fire-setting, drainage, ventilation, and surveying to connect workings.",
+    "anchor": "BOOK V. In the last book I have explained the"
+   },
+   {
+    "i": 7,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Miners' iron tools, buckets, wheelbarrows and trucks, then the windlasses, whims and pumps used to haul and drain.",
+    "anchor": "Book VI. [14] Fire-setting as an aid to breaking rock"
+   },
+   {
+    "i": 8,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Assaying ores, metals and coins: furnaces, crucibles, cupels, fluxes, and tests for gold, silver, copper, lead and tin.",
+    "anchor": "BOOK VII. Since the Sixth Book has described the iron"
+   },
+   {
+    "i": 9,
+    "label": "Preface — The Story Does Not Seem Very Probable, Seeing That",
+    "recap": "",
+    "note": "Assaying gold and silver: touch-needle tables, weight systems, balances, and historical notes on assay practice.",
+    "anchor": "Preface. The story does not seem very probable, seeing that"
+   },
+   {
+    "i": 10,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Ore preparation: sorting, breaking, roasting, stamping, sifting, and washing ore by many methods.",
+    "anchor": "BOOK VIII. Questions of assaying were explained in the last"
+   },
+   {
+    "i": 11,
+    "label": "Book IX — The German Term In The Glossary For _panes Ex Pyrite_ Is",
+    "recap": "",
+    "note": "Preparing for smelting: the blast-furnace building, its walls, roof, water tanks and bellows housing.",
+    "anchor": "Book IX. The German term in the Glossary for _panes"
+   },
+   {
+    "i": 12,
+    "label": "Book X",
+    "recap": "",
+    "note": "Parting gold and silver: aqua valens recipes, then the furnace and method for distilling it.",
+    "anchor": "BOOK X. Questions as to the methods of smelting ores"
+   },
+   {
+    "i": 13,
+    "label": "Book VII",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK VII. Since the Sixth Book has described the iron"
+   },
+   {
+    "i": 14,
+    "label": "Book XI",
+    "recap": "",
+    "note": "Separating silver from copper and iron: the refinery plan, liquation furnaces, and drying of exhausted copper cakes.",
+    "anchor": "BOOK XI. Different methods of parting gold from silver, and,"
+   },
+   {
+    "i": 15,
+    "label": "Book XII",
+    "recap": "",
+    "note": "Salt, nitrum, saltpetre, alum, vitriol, sulphur, bitumen and glass-making, with their methods and furnaces.",
+    "anchor": "BOOK XII. Previously I have dealt with the methods of"
+   }
+  ]
+ }
+}

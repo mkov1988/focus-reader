@@ -1,0 +1,127 @@
+{
+ "id": "1728",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The pacing line mentioned the edition's front matter, and the games recap named the wrong taunter.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions the edition's prefatory matter",
+   "old": "Heavy prefatory matter and long speeches slow the opening, but the voyages and the homecoming move briskly, building to a sudden, violent climax and a quieter close.",
+   "new": "Long speeches and unhurried scene-setting slow the opening, but the voyages and the homecoming move briskly, building to a tense climax and a quieter close."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Laodamas invites the guest politely; Euryalus is the one who taunts",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Among the Phaeacians, Laodamas taunts their silent guest into joining the sports, and the stranger's pride is roused.",
+   "new": "Among the Phaeacians, the young men invite their silent guest to join the sports, and a taunt from Euryalus rouses the stranger's pride.",
+   "anchor": "“Come, my friends, let us ask the stranger whether he"
+  }
+ ],
+ "page": {
+  "hook": "A weary hero's ten-year voyage home, past monsters and gods, told in stately English prose.",
+  "era": "ancient Greece",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Heavy prefatory matter and long speeches slow the opening, but the voyages and the homecoming move briskly, building to a sudden, violent climax and a quieter close.",
+  "pace": 3,
+  "cast": [
+   "Odysseus, the absent king of Ithaca, held far from home",
+   "Telemachus, his young son, troubled by the wooers in the house",
+   "Penelope, Odysseus's wife, besieged by suitors",
+   "Athene, grey-eyed goddess who guides and disguises mortals",
+   "Antinous, the proudest and most insolent of the wooers",
+   "Nausicaa, Phaeacian princess who finds a stranger on the shore"
+  ],
+  "themes": [
+   "homecoming",
+   "loyalty",
+   "cunning",
+   "hospitality",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Opening Invocation",
+    "recap": "The poet calls on the Muse to sing of a man who wanders far after Troy has fallen and loses his companions.",
+    "note": "",
+    "anchor": "Tell me, Muse, of that man, so ready at need,"
+   },
+   {
+    "i": 1,
+    "label": "Telemachus Speaks Out",
+    "recap": "Telemachus appeals to the people of Ithaca against the wooers who are wasting his house, and the wooers answer him with scorn.",
+    "note": "",
+    "anchor": "“Old man, he is not far off, and soon shalt"
+   },
+   {
+    "i": 2,
+    "label": "Nausicaa's Dream",
+    "recap": "Athene visits the Phaeacian princess Nausicaa in a dream and sends her toward the river, where a shipwrecked stranger lies hidden.",
+    "note": "",
+    "anchor": "So there he lay asleep, the steadfast goodly Odysseus, fordone"
+   },
+   {
+    "i": 3,
+    "label": "A Challenge at the Games",
+    "recap": "Among the Phaeacians, Laodamas taunts their silent guest into joining the sports, and the stranger's pride is roused.",
+    "note": "",
+    "anchor": "“Come, my friends, let us ask the stranger whether he"
+   },
+   {
+    "i": 4,
+    "label": "A Gift from Aeolus",
+    "recap": "On his long voyage, Odysseus is given a bag of winds by Aeolus to speed his fleet toward home.",
+    "note": "",
+    "anchor": "“Then we came to the isle Aeolian, where dwelt Aeolus,"
+   },
+   {
+    "i": 5,
+    "label": "Word to Telemachus",
+    "recap": "Athene urges Telemachus to leave Sparta at once, warning him that wooers lie in wait on the sea road home.",
+    "note": "",
+    "anchor": "Now Pallas Athene went to the wide land of Lacedaemon,"
+   },
+   {
+    "i": 6,
+    "label": "At the Swineherd's Hut",
+    "recap": "Telemachus returns to the swineherd's hut, where a disguised beggar waits among the hounds and the loyal herdsman.",
+    "note": "",
+    "anchor": "Now these twain, Odysseus and the goodly swineherd, within the"
+   },
+   {
+    "i": 7,
+    "label": "A Sleepless Night",
+    "recap": "Odysseus lies awake in the porch, angered by the suitors' abuse, and Athene comes to steady his resolve.",
+    "note": "",
+    "anchor": "But the goodly Odysseus laid him down to sleep in"
+   },
+   {
+    "i": 8,
+    "label": "Trial in the Hall",
+    "recap": "Odysseus, long disguised, turns on the suitors in his own hall, where they have no weapons at hand.",
+    "note": "",
+    "anchor": "Then Odysseus of many counsels stripped him of his rags"
+   },
+   {
+    "i": 9,
+    "label": "Father and Townsfolk",
+    "recap": "Odysseus goes to his aged father's farm, while the townsfolk gather in anger over the suitors' fate.",
+    "note": "",
+    "anchor": "The Ithacans bury the wooers, and sitting in council resolve"
+   }
+  ]
+ }
+}

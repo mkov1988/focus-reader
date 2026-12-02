@@ -1,0 +1,537 @@
+{
+ "id": "45001",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty and voice was wrong. The first part was mislabelled and its note talked about the listing instead of the book. Many chapter titles were cut off mid-phrase or garbled.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Sixteenth-century Protestant Reformation"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Calvin argues in his own voice, as \"I\" and \"we\"",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents and opening matter, not Book III Chapter I",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I — What Is Declared Concerning Christ Rendered Profitable To Us",
+   "new": "Contents And Prefatory Address",
+   "anchor": "Chapter I. What Is Declared Concerning Christ Rendered Profitable To"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the listing instead of the book",
+   "index": 0,
+   "part_field": "note",
+   "old": "Covers how knowing God and knowing ourselves are linked; the listed title belongs to a later part.",
+   "new": "The table of contents and Calvin's prefatory address to the King of France.",
+   "anchor": "Chapter I. What Is Declared Concerning Christ Rendered Profitable To"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter VII — The Testimony Of The Spirit Necessary To Confirm The",
+   "new": "Chapter VII — The Testimony Of The Spirit Necessary To Confirm The Scripture",
+   "anchor": "Chapter VII. The Testimony Of The Spirit Necessary To Confirm The Scripture, In Order To The Complete Establishment Of Its Authority. The Suspension Of Its Authority On The Judgment Of The Church, An Impious Fiction. Before I proceed any further,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter XV — The State Of Man At His Creation, The Faculties Of The Soul,",
+   "new": "Chapter XV — The State Of Man At His Creation",
+   "anchor": "Chapter XV. The State Of Man At His Creation, The Faculties Of The Soul, The Divine Image, Free Will, And The Original Purity Of His Nature. We must now treat"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chapter XVIII — God Uses The Agency Of The Impious, And Inclines Their",
+   "new": "Chapter XVIII — God Uses The Agency Of The Impious To Execute His Judgments",
+   "anchor": "Chapter XVIII. God Uses The Agency Of The Impious, And Inclines Their Minds To Execute His Judgments, Yet Without The Least Stain Of His Perfect Purity. A question of greater"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 13,
+   "part_field": "label",
+   "old": "Book II — On The Knowledge Of God The Redeemer In Christ, Which Was",
+   "new": "Book II — On The Knowledge Of God The Redeemer In Christ",
+   "anchor": "BOOK II. ON THE KNOWLEDGE OF GOD THE REDEEMER IN CHRIST, WHICH WAS REVEALED FIRST TO THE FATHERS UNDER THE LAW, AND SINCE TO US IN THE GOSPEL. Argument. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter II — Man, In His Present State, Despoiled Of Freedom Of Will, And",
+   "new": "Chapter II — Man, In His Present State, Despoiled Of Freedom Of Will",
+   "anchor": "Chapter II. Man, In His Present State, Despoiled Of Freedom Of Will, And Subjected To A Miserable Slavery. Since we"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter VII — The Law Given, Not To Confine The Ancient People To Itself,",
+   "new": "Chapter VII — The Law Given To Encourage The Hope Of Salvation In Christ",
+   "anchor": "Chapter VII. The Law Given, Not To Confine The Ancient People To Itself, But To Encourage Their Hope Of Salvation In Christ, Till The Time Of His Coming. From the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capital after apostrophe",
+   "index": 25,
+   "part_field": "label",
+   "old": "Chapter XIII — Christ’S Assumption Of Real Humanity",
+   "new": "Chapter XIII — Christ's Assumption Of Real Humanity",
+   "anchor": "Chapter XIII. Christ’s Assumption Of Real Humanity. The arguments for"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off and garbled",
+   "index": 27,
+   "part_field": "label",
+   "old": "Chapter XV — The Consideration Of Christ’S Three Offices, Prophetical,",
+   "new": "Chapter XV — Christ's Three Offices: Prophetical, Regal, And Sacerdotal",
+   "anchor": "Chapter XV. The Consideration Of Christ’s Three Offices, Prophetical, Regal, And Sacerdotal, Necessary To Our Knowing The End Of His Mission From The Father, And The Benefits Which He Confers On Us. It is a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 29,
+   "part_field": "label",
+   "old": "Book III — On The Manner Of Receiving The Grace Of Christ, The Benefits",
+   "new": "Book III — On The Manner Of Receiving The Grace Of Christ",
+   "anchor": "BOOK III. ON THE MANNER OF RECEIVING THE GRACE OF CHRIST, THE BENEFITS WHICH WE DERIVE FROM IT, AND THE EFFECTS WHICH FOLLOW IT. Argument. The two former books relate"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 38,
+   "part_field": "label",
+   "old": "Chapter XIII — Two Things Necessary To Be Observed In Gratuitous",
+   "new": "Chapter XIII — Two Things Necessary To Be Observed In Gratuitous Justification",
+   "anchor": "Chapter XIII. Two Things Necessary To Be Observed In Gratuitous Justification. Here are two things"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 4,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter VI — The Guidance And Teaching Of The Scripture Necessary To Lead To The Knowledge Of God The Creator"
+  },
+  {
+   "field": "part",
+   "index": 7,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter IX — The Fanaticism Which Discards The Scripture, Under The Pretence Of Immediate Revelations"
+  },
+  {
+   "field": "part",
+   "index": 8,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIII — One Divine Essence, Containing Three Persons; Taught In The Scriptures From The Beginning"
+  },
+  {
+   "field": "part",
+   "index": 9,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIV — The True God Distinguished From All Fictitious Ones By The Creation Of The World"
+  },
+  {
+   "field": "part",
+   "index": 11,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XVII — The Proper Application Of This Doctrine To Render It Useful To Us"
+  },
+  {
+   "field": "part",
+   "index": 15,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter III — Every Thing That Proceeds From The Corrupt Nature Of Man Worthy Of Condemnation"
+  },
+  {
+   "field": "part",
+   "index": 17,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter V — A Refutation Of The Objections Commonly Urged In Support Of Free Will"
+  },
+  {
+   "field": "part",
+   "index": 21,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter IX — Christ, Though Known To The Jews Under The Law, Yet Clearly Revealed Only In The Gospel"
+  },
+  {
+   "field": "part",
+   "index": 24,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XII — The Necessity Of Christ Becoming Man In Order To Fulfil The Office Of Mediator"
+  },
+  {
+   "field": "part",
+   "index": 26,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIV — The Union Of The Two Natures Constituting The Person Of The Mediator"
+  },
+  {
+   "field": "part",
+   "index": 28,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XVII — Christ Truly And Properly Said To Have Merited The Grace Of God And Salvation For Us"
+  },
+  {
+   "field": "part",
+   "index": 37,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XII — A Consideration Of The Divine Tribunal, Necessary To A Conviction Of Gratuitous Justification"
+  }
+ ],
+ "page": {
+  "hook": "Calvin's monumental treatise on knowing God and ourselves, a cornerstone of Protestant thought.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal theological argument with long chains of scriptural and patristic citation, moving slowly and methodically through one doctrinal point after another.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "God",
+   "grace",
+   "faith",
+   "Scripture",
+   "sin"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — What Is Declared Concerning Christ Rendered Profitable To Us",
+    "recap": "",
+    "note": "Covers how knowing God and knowing ourselves are linked; the listed title belongs to a later part.",
+    "anchor": "Chapter I. What Is Declared Concerning Christ Rendered Profitable To"
+   },
+   {
+    "i": 1,
+    "label": "Book I — On The Knowledge Of God The Creator",
+    "recap": "",
+    "note": "Opens Book I on God the Creator, with an outline of the book's plan and topics.",
+    "anchor": "BOOK I. ON THE KNOWLEDGE OF GOD THE CREATOR. Argument. The first book treats of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — The Nature And Tendency Of The Knowledge Of God",
+    "recap": "",
+    "note": "True knowledge of God is practical, arising from awareness of his benefits and inspiring piety and reverence.",
+    "anchor": "Chapter II. The Nature And Tendency Of The Knowledge Of God. By the knowledge of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III — The Human Mind Naturally Endued With The Knowledge Of God",
+    "recap": "",
+    "note": "Every person has a natural sense of God that ignorance or wickedness cannot fully erase.",
+    "anchor": "Chapter III. The Human Mind Naturally Endued With The Knowledge Of God. We lay it"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VI — The Guidance And Teaching Of The Scripture Necessary To Lead",
+    "recap": "",
+    "note": "Nature leaves people confused, so Scripture is needed to guide them to the Creator.",
+    "anchor": "Chapter VI. The Guidance And Teaching Of The Scripture Necessary To Lead To The Knowledge Of God The Creator. Though"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VII — The Testimony Of The Spirit Necessary To Confirm The",
+    "recap": "",
+    "note": "Scripture's authority rests on the Spirit's inward witness, not on the Church's approval.",
+    "anchor": "Chapter VII. The Testimony Of The Spirit Necessary To Confirm The Scripture, In Order To The Complete Establishment Of Its Authority. The Suspension Of Its Authority On The Judgment Of The Church, An Impious Fiction. Before I proceed any further,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VIII — Rational Proofs To Establish The Belief Of The Scripture",
+    "recap": "",
+    "note": "Offers rational proofs for Scripture, such as antiquity, miracles and prophecy, while holding that faith rests on the Spirit.",
+    "anchor": "Chapter VIII. Rational Proofs To Establish The Belief Of The Scripture. Without this certainty, better"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IX — The Fanaticism Which Discards The Scripture, Under The",
+    "recap": "",
+    "note": "Rejects private revelations that set Scripture aside, insisting the Spirit confirms the written word.",
+    "anchor": "Chapter IX. The Fanaticism Which Discards The Scripture, Under The Pretence Of Resorting To Immediate Revelations, Subversive Of Every Principle Of Piety. Persons who, abandoning"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XIII — One Divine Essence, Containing Three Persons; Taught In The",
+    "recap": "",
+    "note": "Scripture teaches one divine essence in three Persons, and proves the deity of the Son and the Spirit.",
+    "anchor": "Chapter XIII. One Divine Essence, Containing Three Persons; Taught In The Scriptures From The Beginning. What is taught in the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XIV — The True God Clearly Distinguished In The Scripture From All",
+    "recap": "",
+    "note": "Creation shows the one true God, apart from invented deities; also treats angels and devils.",
+    "anchor": "Chapter XIV. The True God Clearly Distinguished In The Scripture From All Fictitious Ones By The Creation Of The World. Although Isaiah(290) brings a just"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XV — The State Of Man At His Creation, The Faculties Of The Soul,",
+    "recap": "",
+    "note": "Man's original state: the soul, the image of God, its faculties, and free will before the fall.",
+    "anchor": "Chapter XV. The State Of Man At His Creation, The Faculties Of The Soul, The Divine Image, Free Will, And The Original Purity Of His Nature. We must now treat"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XVII — The Proper Application Of This Doctrine To Render It Useful",
+    "recap": "",
+    "note": "God's preservation and government of all things, and how believers should use the doctrine.",
+    "anchor": "Chapter XVII. The Proper Application Of This Doctrine To Render It Useful To Us. As"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XVIII — God Uses The Agency Of The Impious, And Inclines Their",
+    "recap": "",
+    "note": "Explains how God uses the wicked and Satan to carry out his judgments without any stain of their sin.",
+    "anchor": "Chapter XVIII. God Uses The Agency Of The Impious, And Inclines Their Minds To Execute His Judgments, Yet Without The Least Stain Of His Perfect Purity. A question of greater"
+   },
+   {
+    "i": 13,
+    "label": "Book II — On The Knowledge Of God The Redeemer In Christ, Which Was",
+    "recap": "",
+    "note": "Opens Book II and outlines its plan: the fall, redemption in Christ, his offices, and free will.",
+    "anchor": "BOOK II. ON THE KNOWLEDGE OF GOD THE REDEEMER IN CHRIST, WHICH WAS REVEALED FIRST TO THE FATHERS UNDER THE LAW, AND SINCE TO US IN THE GOSPEL. Argument. The"
+   },
+   {
+    "i": 14,
+    "label": "Chapter II — Man, In His Present State, Despoiled Of Freedom Of Will, And",
+    "recap": "",
+    "note": "Fallen man has lost free will and is held in bondage to sin, against philosophers and other writers.",
+    "anchor": "Chapter II. Man, In His Present State, Despoiled Of Freedom Of Will, And Subjected To A Miserable Slavery. Since we"
+   },
+   {
+    "i": 15,
+    "label": "Chapter III — Every Thing That Proceeds From The Corrupt Nature Of Man",
+    "recap": "",
+    "note": "Nothing that proceeds from corrupt human nature is good, so all of it deserves condemnation.",
+    "anchor": "Chapter III. Every Thing That Proceeds From The Corrupt Nature Of Man Worthy Of Condemnation. But man cannot be better"
+   },
+   {
+    "i": 16,
+    "label": "Chapter IV — The Operation Of God In The Hearts Of Men",
+    "recap": "",
+    "note": "Describes God's inward work on human minds and hearts, including understanding given to the faithful.",
+    "anchor": "Chapter IV. The Operation Of God In The Hearts Of Men. It has now, I"
+   },
+   {
+    "i": 17,
+    "label": "Chapter V — A Refutation Of The Objections Commonly Urged In Support Of",
+    "recap": "",
+    "note": "Answers common objections to the denial of free will, including those about necessity, merit and exhortation.",
+    "anchor": "Chapter V. A Refutation Of The Objections Commonly Urged In Support Of Free Will. Enough"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VI — Redemption For Lost Man To Be Sought In Christ",
+    "recap": "",
+    "note": "After the fall, redemption must be sought in Christ, the only Mediator in every age.",
+    "anchor": "Chapter VI. Redemption For Lost Man To Be Sought In Christ. The whole human race"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VII — The Law Given, Not To Confine The Ancient People To Itself,",
+    "recap": "",
+    "note": "The law was given to point the Jews toward Christ and sustain their hope of salvation.",
+    "anchor": "Chapter VII. The Law Given, Not To Confine The Ancient People To Itself, But To Encourage Their Hope Of Salvation In Christ, Till The Time Of His Coming. From the"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VIII — An Exposition Of The Moral Law",
+    "recap": "",
+    "note": "Explains the moral law's purposes and expounds the Ten Commandments one by one, including the sabbath.",
+    "anchor": "Chapter VIII. An Exposition Of The Moral Law Here I"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IX — Christ, Though Known To The Jews Under The Law, Yet Clearly",
+    "recap": "",
+    "note": "Christ was known under the law but is clearly revealed only in the gospel.",
+    "anchor": "Chapter IX. Christ, Though Known To The Jews Under The Law, Yet Clearly Revealed Only In The Gospel. As it"
+   },
+   {
+    "i": 22,
+    "label": "Chapter X — The Similarity Of The Old And New Testaments",
+    "recap": "",
+    "note": "The Old and New Testaments share one covenant, one mediator and one hope of eternal life.",
+    "anchor": "Chapter X. The Similarity Of The Old And New Testaments. From the preceding observations it"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XI — The Difference Of The Two Testaments",
+    "recap": "",
+    "note": "Lists differences between the Testaments, all of administration rather than substance, and defends God's constancy.",
+    "anchor": "Chapter XI. The Difference Of The Two Testaments. What, then,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XII — The Necessity Of Christ Becoming Man In Order To Fulfil The",
+    "recap": "",
+    "note": "Explains why the Mediator had to be both true God and true man.",
+    "anchor": "Chapter XII. The Necessity Of Christ Becoming Man In Order To Fulfil The Office Of Mediator. It was of great"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XIII — Christ’S Assumption Of Real Humanity",
+    "recap": "",
+    "note": "Refutes Marcionite and Manichaean denials of Christ's real humanity and defends his descent from Adam, Abraham and David.",
+    "anchor": "Chapter XIII. Christ’s Assumption Of Real Humanity. The arguments for"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XIV — The Union Of The Two Natures Constituting The Person Of The",
+    "recap": "",
+    "note": "Explains how the divine and human natures form one person, rejecting Nestorius and Eutyches and attacking Servetus.",
+    "anchor": "Chapter XIV. The Union Of The Two Natures Constituting The Person Of The Mediator. When"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XV — The Consideration Of Christ’S Three Offices, Prophetical,",
+    "recap": "",
+    "note": "Presents Christ's offices as prophet, king and priest, and what each gives believers; also treats his ascension and reign.",
+    "anchor": "Chapter XV. The Consideration Of Christ’s Three Offices, Prophetical, Regal, And Sacerdotal, Necessary To Our Knowing The End Of His Mission From The Father, And The Benefits Which He Confers On Us. It is a"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XVII — Christ Truly And Properly Said To Have Merited The Grace Of",
+    "recap": "",
+    "note": "Argues that Christ truly merited grace for believers, grounded in God's free mercy.",
+    "anchor": "Chapter XVII. Christ Truly And Properly Said To Have Merited The Grace Of God And Salvation For Us. We must"
+   },
+   {
+    "i": 29,
+    "label": "Book III — On The Manner Of Receiving The Grace Of Christ, The Benefits",
+    "recap": "",
+    "note": "Opens Book III, showing the Spirit unites believers to Christ, and outlines its topics.",
+    "anchor": "BOOK III. ON THE MANNER OF RECEIVING THE GRACE OF CHRIST, THE BENEFITS WHICH WE DERIVE FROM IT, AND THE EFFECTS WHICH FOLLOW IT. Argument. The two former books relate"
+   },
+   {
+    "i": 30,
+    "label": "Chapter II — Faith Defined, And Its Properties Described",
+    "recap": "",
+    "note": "Defines faith as certain knowledge of God's goodness, founded on the free promise in Christ, and rejects implicit faith.",
+    "anchor": "Chapter II. Faith Defined, And Its Properties Described. All these"
+   },
+   {
+    "i": 31,
+    "label": "Chapter III — On Repentance",
+    "recap": "",
+    "note": "Repentance springs from faith and consists of mortifying the flesh and quickening the spirit; also treats confession, satisfaction and indulgences.",
+    "anchor": "Chapter III. On Repentance. Though we have already shown, in"
+   },
+   {
+    "i": 32,
+    "label": "Chapter VII — Summary Of The Christian Life. Self‐Denial",
+    "recap": "",
+    "note": "The Christian life begins with self-denial, renouncing self-love so that the believer lives for God.",
+    "anchor": "Chapter VII. Summary Of The Christian Life. Self‐Denial. Although the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter VIII — Bearing The Cross, Which Is A Branch Of Self‐Denial",
+    "recap": "",
+    "note": "Bearing the cross: God's trials humble believers, test their patience and correct their sins.",
+    "anchor": "Chapter VIII. Bearing The Cross, Which Is A Branch Of Self‐Denial. But it becomes a"
+   },
+   {
+    "i": 34,
+    "label": "Chapter IX — Meditation On The Future Life",
+    "recap": "",
+    "note": "Urges contempt for the present world and meditation on the life to come.",
+    "anchor": "Chapter IX. Meditation On The Future Life. With whatever kind"
+   },
+   {
+    "i": 35,
+    "label": "Chapter X — The Right Use Of The Present Life And Its Supports",
+    "recap": "",
+    "note": "Teaches moderate use of earthly goods, grounded in gratitude, stewardship and faithfulness to one's calling.",
+    "anchor": "Chapter X. The Right Use Of The Present Life And Its Supports. By such principles,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XI — Justification By Faith. The Name And Thing Defined",
+    "recap": "",
+    "note": "Justification is God's acceptance of sinners through pardon and imputed righteousness; answers Osiander's essential righteousness.",
+    "anchor": "Chapter XI. Justification By Faith. The Name And Thing Defined. I think I have already"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XII — A Consideration Of The Divine Tribunal, Necessary To A",
+    "recap": "",
+    "note": "Pictures God's tribunal, where no one can stand, and calls sinners to humility and renouncing self-confidence.",
+    "anchor": "Chapter XII. A Consideration Of The Divine Tribunal, Necessary To A Serious Conviction Of Gratuitous Justification. Though it appears, from"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XIII — Two Things Necessary To Be Observed In Gratuitous",
+    "recap": "",
+    "note": "Free justification keeps God's glory intact and gives believers peace of conscience, resting on faith alone.",
+    "anchor": "Chapter XIII. Two Things Necessary To Be Observed In Gratuitous Justification. Here are two things"
+   }
+  ]
+ }
+}

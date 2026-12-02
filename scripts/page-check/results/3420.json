@@ -1,0 +1,157 @@
+{
+ "id": "3420",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong; Chapter 12's note described Chapter 13; Chapter 13 had no note.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Wollstonecraft argues in her own voice, using \"I\" throughout",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "women's follies and the closing call belong to Chapter 13",
+   "index": 12,
+   "part_field": "note",
+   "old": "Proposes public day schools where boys and girls learn together; ends with women's follies as products of ignorance and a call to emancipation.",
+   "new": "Argues that private education has limits and proposes national day schools where boys and girls learn together.",
+   "anchor": "CHAPTER 12. ON NATIONAL EDUCATION. The good effects resulting from"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing (empty recap field instead)",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "Catalogues follies that women's ignorance produces and closes on the moral gains a revolution in female manners would bring.",
+   "anchor": "CHAPTER 13. SOME INSTANCES OF THE FOLLY WHICH THE IGNORANCE OF WOMEN GENERATES; WITH CONCLUDING REFLECTIONS ON THE MORAL IMPROVEMENT THAT A REVOLUTION IN FEMALE MANNERS MIGHT NATURALLY BE EXPECTED"
+  }
+ ],
+ "page": {
+  "hook": "Wollstonecraft's blazing argument that women, given real education, are men's rational equals.",
+  "era": "18th-century England",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate argument in long periods with pointed digressions and quoted authorities, moving at a measured, unhurried pace from one point to the next.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "education",
+   "reason",
+   "equality",
+   "virtue",
+   "dependence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Laments poor female education, rejects frivolous feminine ideals, and announces the plan to treat women as rational creatures.",
+    "anchor": "INTRODUCTION. After considering the historic page, and viewing the living"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Defines reason, virtue and knowledge as the basis of human dignity; criticizes kings, armies and clergy for undermining them.",
+    "anchor": "CHAPTER 1. THE RIGHTS AND INVOLVED DUTIES OF MANKIND CONSIDERED. In the present state of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Rejects separate moral standards for the sexes; attacks Rousseau, Milton and Gregory for keeping women ignorant.",
+    "anchor": "CHAPTER 2. THE PREVAILING OPINION OF A SEXUAL CHARACTER DISCUSSED. To account for, and excuse"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Argues that bodily strength aids the mind, criticizes mistaken notions of female beauty, and urges women to govern themselves.",
+    "anchor": "CHAPTER 3. THE SAME SUBJECT CONTINUED. Bodily strength from being"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Traces how ignorance, idleness, dependence and marriage keep women from reason and virtue.",
+    "anchor": "CHAPTER 4. OBSERVATIONS ON THE STATE OF DEGRADATION TO WHICH WOMAN IS REDUCED BY VARIOUS CAUSES. That woman is naturally"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Begins a critique of writers who make women objects of pity, starting with Rousseau on education and submission.",
+    "anchor": "CHAPTER 5. ANIMADVERSIONS ON SOME OF THE WRITERS WHO HAVE RENDERED WOMEN OBJECTS OF PITY, BORDERING ON CONTEMPT. The opinions"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Holds that narrow early training fixes women's habits of thought on dress, pleasing men and first impressions.",
+    "anchor": "CHAPTER 6. THE EFFECT WHICH AN EARLY ASSOCIATION OF IDEAS HAS UPON THE CHARACTER. Educated"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Modesty is a rational virtue, distinct from bashfulness and humility, growing from reflection and the reserve knowledge gives.",
+    "anchor": "CHAPTER 7. MODESTY COMPREHENSIVELY CONSIDERED AND NOT AS A SEXUAL VIRTUE. Modesty! Sacred offspring of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Concern for reputation replaces real morality in women, while men's vices harm chastity, children, marriage and society.",
+    "anchor": "CHAPTER 8. MORALITY UNDERMINED BY SEXUAL NOTIONS OF THE IMPORTANCE OF A GOOD REPUTATION. It"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "Inherited wealth, rank and dependence corrupt both sexes; argues for equality and women's independence through work and civil rights.",
+    "anchor": "CHAPTER 9. OF THE PERNICIOUS EFFECTS WHICH ARISE FROM THE UNNATURAL DISTINCTIONS ESTABLISHED IN SOCIETY. >From the respect paid to"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Parental affection is often blind and selfish; it should rest on reason, and mothers should nurse and educate their own children.",
+    "anchor": "CHAPTER 10. PARENTAL AFFECTION. Parental affection is, perhaps, the blindest"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Filial duty should rest on reason, not arbitrary authority; parents earn respect through care and their children's education.",
+    "anchor": "CHAPTER 11. DUTY TO PARENTS. There seems to be an"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Proposes public day schools where boys and girls learn together; ends with women's follies as products of ignorance and a call to emancipation.",
+    "anchor": "CHAPTER 12. ON NATIONAL EDUCATION. The good effects resulting from"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 13. SOME INSTANCES OF THE FOLLY WHICH THE IGNORANCE OF WOMEN GENERATES; WITH CONCLUDING REFLECTIONS ON THE MORAL IMPROVEMENT THAT A REVOLUTION IN FEMALE MANNERS MIGHT NATURALLY BE EXPECTED"
+   }
+  ]
+ }
+}

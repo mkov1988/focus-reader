@@ -1,0 +1,113 @@
+{
+ "id": "28885",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era hinted at the dream ending; part 6 recap skipped its opening with the Duchess.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "spoiler",
+   "why": "'dreamland' hints at the ending, where it was all a dream",
+   "old": "Victorian dreamland",
+   "new": "Victorian, a fantastical underground world"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with Alice walking with the Duchess, not the Gryphon",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Alice is taken by the Gryphon to hear the Mock Turtle describe his schooling.",
+   "new": "Alice strolls with a suddenly friendly Duchess, then is sent off with the Gryphon to hear the Mock Turtle's story.",
+   "anchor": "\"YOU can't think how glad I am to see you"
+  }
+ ],
+ "page": {
+  "hook": "A bored girl follows a waistcoated rabbit down a hole into a world where nothing obeys the ordinary rules.",
+  "era": "Victorian dreamland",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "funny"
+  ],
+  "pacing": "Strange events come briskly at first, the middle slows into long absurd dialogue and riddles, and the trial speeds on to a sudden end.",
+  "pace": 4,
+  "cast": [
+   "Alice, a curious girl bored on a riverbank beside her sister",
+   "White Rabbit, a fussy rabbit in a waistcoat with a pocket watch",
+   "Cheshire Cat, a grinning cat that vanishes and reappears",
+   "Hatter, a hatter at the mad tea-party",
+   "Duchess, a sharp-chinned woman in a smoky kitchen with a baby",
+   "Caterpillar, a hookah-smoking blue caterpillar who asks who Alice is"
+  ],
+  "themes": [
+   "curiosity",
+   "nonsense",
+   "identity",
+   "growing",
+   "authority"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Rabbit in the Field",
+    "recap": "Bored on a riverbank, Alice notices a talking White Rabbit with a pocket watch and chases it down a rabbit-hole.",
+    "note": "",
+    "anchor": "There was nothing so _very_ remarkable in that; nor did"
+   },
+   {
+    "i": 1,
+    "label": "Size and Strange Bottles",
+    "recap": "Alice, shut in a hall of locked doors, finds that a bottle and a cake change her size and leave her stranded.",
+    "note": "",
+    "anchor": "And so it was indeed: she was now only ten"
+   },
+   {
+    "i": 2,
+    "label": "Drying Off",
+    "recap": "Alice and a crowd of damp animals try to dry themselves, but talk of the Mouse's history stirs up a quarrel.",
+    "note": "",
+    "anchor": "At last the Mouse, who seemed to be a person"
+   },
+   {
+    "i": 3,
+    "label": "A Smoky Kitchen",
+    "recap": "Alice enters the Duchess's noisy, pepper-filled kitchen, where she is handed a baby and meets a grinning cat.",
+    "note": "",
+    "anchor": "FOR a minute or two she stood looking at the"
+   },
+   {
+    "i": 4,
+    "label": "Tea Without End",
+    "recap": "Alice sits down at a table with the March Hare, the Hatter and the Dormouse, where riddles and nonsense rule the conversation.",
+    "note": "",
+    "anchor": "THERE was a table set out under a tree in"
+   },
+   {
+    "i": 5,
+    "label": "The Queen's Garden",
+    "recap": "Alice enters a garden of painting gardeners and a royal procession, and is made to join the Queen's strange game of croquet.",
+    "note": "",
+    "anchor": "A LARGE rose-tree stood near the entrance of the garden:"
+   },
+   {
+    "i": 6,
+    "label": "Lessons by the Sea",
+    "recap": "Alice is taken by the Gryphon to hear the Mock Turtle describe his schooling.",
+    "note": "",
+    "anchor": "\"YOU can't think how glad I am to see you"
+   },
+   {
+    "i": 7,
+    "label": "The Court Assembles",
+    "recap": "A trial begins over stolen tarts, with the King and Queen presiding and Alice among those called to testify.",
+    "note": "",
+    "anchor": "THE King and Queen of Hearts were seated on their"
+   }
+  ]
+ }
+}

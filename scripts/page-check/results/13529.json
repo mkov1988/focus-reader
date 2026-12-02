@@ -1,0 +1,369 @@
+{
+ "id": "13529",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Parts 1-13 are table-of-contents entries mislabeled as chapters; the Chapter XII note understated the period covered.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Contents: Chapter II",
+   "anchor": "CHAPTER II. STATE OF EUROPE IN 1660.--SECOND ANGLO-DUTCH WAR, 1665-1667.--SEA"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Contents: Chapter III",
+   "anchor": "CHAPTER III. WAR OF ENGLAND AND FRANCE IN ALLIANCE AGAINST"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter IV",
+   "new": "Contents: Chapter IV",
+   "anchor": "CHAPTER IV. ENGLISH REVOLUTION.--WAR OF THE LEAGUE OF AUGSBURG, 1688-1697.--SEA"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter V",
+   "new": "Contents: Chapter V",
+   "anchor": "CHAPTER V. WAR OF THE SPANISH SUCCESSION, 1702-1713.--SEA BATTLE OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter VI",
+   "new": "Contents: Chapter VI",
+   "anchor": "CHAPTER VI. THE REGENCY IN FRANCE.--ALBERONI IN SPAIN.--POLICIES OF WALPOLE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter VII",
+   "new": "Contents: Chapter VII",
+   "anchor": "CHAPTER VII. WAR BETWEEN GREAT BRITAIN AND SPAIN, 1739.--WAR OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter VIII",
+   "new": "Contents: Chapter VIII",
+   "anchor": "CHAPTER VIII. SEVEN YEARS' WAR, 1756-1763.--ENGLAND'S OVERWHELMING POWER AND CONQUESTS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter IX",
+   "new": "Contents: Chapter IX",
+   "anchor": "CHAPTER IX. COURSE OF EVENTS FROM THE PEACE OF PARIS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter X",
+   "new": "Contents: Chapter X",
+   "anchor": "CHAPTER X. MARITIME WAR IN NORTH AMERICA AND WEST INDIES,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter XI",
+   "new": "Contents: Chapter XI",
+   "anchor": "CHAPTER XI. MARITIME WAR IN EUROPE, 1779-1782. Objectives of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter XII",
+   "new": "Contents: Chapter XII",
+   "anchor": "CHAPTER XII. EVENTS IN THE EAST INDIES, 1778-1781.--SUFFREN SAILS FROM"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chapter XIII",
+   "new": "Contents: Chapter XIII",
+   "anchor": "CHAPTER XIII. EVENTS IN THE WEST INDIES AFTER THE SURRENDER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the contents entry, not the chapter",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter XIV",
+   "new": "Contents: Chapter XIV",
+   "anchor": "CHAPTER XIV. CRITICAL DISCUSSION OF THE MARITIME WAR OF 1778."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter runs through Suffren's 1782-1783 campaign, not just to 1781",
+   "index": 25,
+   "part_field": "note",
+   "old": "Covers the Eastern campaign to 1781: Suffren's sailing from Brest, Porto Praya, and his first clash with Hughes.",
+   "new": "Covers the East Indies from 1778 and Suffren's campaign against Hughes in the Indian seas, 1781-1783.",
+   "anchor": "CHAPTER XII. EVENTS IN THE EAST INDIES, 1778-1781.--SUFFREN SAILS FROM"
+  }
+ ],
+ "page": {
+  "hook": "The classic argument that command of the sea has decided the fate of nations and empires.",
+  "era": "1660-1783 naval history",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "thrilling",
+   "philosophical"
+  ],
+  "pacing": "A dense, ornate and argumentative naval history that alternates brisk battle narrative with long reflections, quoted authorities and digressions, moving steadily but rarely building momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Navies",
+   "Strategy",
+   "Empire",
+   "Trade",
+   "War"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "States the author's aim: to examine sea power's effect on the general history of Europe and America.",
+    "anchor": "PREFACE. The definite object proposed in this work is an"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Covers Europe in 1660, the Second Anglo-Dutch War, and the battles of Lowestoft and the Four Days.",
+    "anchor": "CHAPTER II. STATE OF EUROPE IN 1660.--SECOND ANGLO-DUTCH WAR, 1665-1667.--SEA"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Covers the Anglo-French war against the Dutch, 1672-1674, including Solebay, the Texel, and Stromboli.",
+    "anchor": "CHAPTER III. WAR OF ENGLAND AND FRANCE IN ALLIANCE AGAINST"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Covers the English Revolution and the War of the League of Augsburg, with Beachy Head and La Hougue.",
+    "anchor": "CHAPTER IV. ENGLISH REVOLUTION.--WAR OF THE LEAGUE OF AUGSBURG, 1688-1697.--SEA"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers the War of the Spanish Succession, 1702-1713, and the battle of Malaga.",
+    "anchor": "CHAPTER V. WAR OF THE SPANISH SUCCESSION, 1702-1713.--SEA BATTLE OF"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers the French Regency, Alberoni in Spain, and the policies of Walpole and Fleury, 1715-1739.",
+    "anchor": "CHAPTER VI. THE REGENCY IN FRANCE.--ALBERONI IN SPAIN.--POLICIES OF WALPOLE"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers the war between Britain and Spain, the Austrian Succession, and the actions of Matthews, Anson, and Hawke.",
+    "anchor": "CHAPTER VII. WAR BETWEEN GREAT BRITAIN AND SPAIN, 1739.--WAR OF"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers the Seven Years' War and England's naval conquests, including the actions of Byng, Hawke, and Pocock.",
+    "anchor": "CHAPTER VIII. SEVEN YEARS' WAR, 1756-1763.--ENGLAND'S OVERWHELMING POWER AND CONQUESTS"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Covers events from the Peace of Paris to 1778, the start of the American war, and Ushant.",
+    "anchor": "CHAPTER IX. COURSE OF EVENTS FROM THE PEACE OF PARIS"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers the maritime war in North America and the West Indies, 1778-1781, including Grenada and Chesapeake Bay.",
+    "anchor": "CHAPTER X. MARITIME WAR IN NORTH AMERICA AND WEST INDIES,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Covers the maritime war in Europe, 1779-1782, including the allied attempts against Gibraltar.",
+    "anchor": "CHAPTER XI. MARITIME WAR IN EUROPE, 1779-1782. Objectives of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Covers the East Indies, 1778-1783, and Suffren's campaign against Hughes.",
+    "anchor": "CHAPTER XII. EVENTS IN THE EAST INDIES, 1778-1781.--SUFFREN SAILS FROM"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Covers the West Indies after Yorktown, De Grasse against Hood, and the battle of the Saints.",
+    "anchor": "CHAPTER XIII. EVENTS IN THE WEST INDIES AFTER THE SURRENDER"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Critically discusses the maritime war of 1778: its objectives, bases, and naval policies.",
+    "anchor": "CHAPTER XIV. CRITICAL DISCUSSION OF THE MARITIME WAR OF 1778."
+   },
+   {
+    "i": 14,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Examines the elements of sea power: geography, conformation, territory, population, national character, and government.",
+    "anchor": "CHAPTER I. DISCUSSION OF THE ELEMENTS OF SEA POWER. The first and most obvious light"
+   },
+   {
+    "i": 15,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Sets out the state of Europe in 1660 and opens the historical survey with Charles II and Louis XIV.",
+    "anchor": "CHAPTER II. STATE OF EUROPE IN 1660.--SECOND ANGLO-DUTCH WAR, 1665-1667.--SEA"
+   },
+   {
+    "i": 16,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Covers the 1672-1678 war against Holland: Solebay, the Texel, Stromboli, and the Peace of Nimeguen.",
+    "anchor": "CHAPTER III. WAR OF ENGLAND AND FRANCE IN ALLIANCE AGAINST"
+   },
+   {
+    "i": 17,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Covers the English Revolution, the League of Augsburg war, and the sea battles of Beachy Head and La Hougue.",
+    "anchor": "CHAPTER IV. ENGLISH REVOLUTION.--WAR OF THE LEAGUE OF AUGSBURG, 1688-1697.--SEA"
+   },
+   {
+    "i": 18,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Opens the Spanish Succession dispute, the partition treaties, and the alliances that led to war in 1702.",
+    "anchor": "CHAPTER V. WAR OF THE SPANISH SUCCESSION, 1702-1713.--SEA BATTLE OF"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers Regency diplomacy, Alberoni's Spain, Walpole's peace policy, and the contraband quarrel behind the 1739 war.",
+    "anchor": "CHAPTER VI. THE REGENCY IN FRANCE.--ALBERONI IN SPAIN.--POLICIES OF WALPOLE"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers the War of the Austrian Succession: Toulon, Anson's voyage, Hawke's convoy action, and the 1748 peace.",
+    "anchor": "CHAPTER VII. WAR BETWEEN GREAT BRITAIN AND SPAIN, 1739.--WAR OF"
+   },
+   {
+    "i": 21,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers the Seven Years' War: British sea mastery in Canada, Quiberon, India, Havana, and Manila, and France's naval collapse.",
+    "anchor": "CHAPTER VIII. SEVEN YEARS' WAR, 1756-1763.--ENGLAND'S OVERWHELMING POWER AND CONQUESTS"
+   },
+   {
+    "i": 22,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Covers Choiseul's rebuilding of the French navy and the early naval war, ending with the indecisive battle off Ushant.",
+    "anchor": "CHAPTER IX. COURSE OF EVENTS FROM THE PEACE OF PARIS"
+   },
+   {
+    "i": 23,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers the naval war in North America and the West Indies, 1778-1781: d'Estaing, Howe, Rodney, and Chesapeake Bay.",
+    "anchor": "CHAPTER X. MARITIME WAR IN NORTH AMERICA AND WEST INDIES,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Covers the naval war in Europe, 1779-1782: the Armed Neutrality, the relief of Gibraltar, and the allied cruises.",
+    "anchor": "CHAPTER XI. MARITIME WAR IN EUROPE, 1779-1782. Objectives of the"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Covers the Eastern campaign to 1781: Suffren's sailing from Brest, Porto Praya, and his first clash with Hughes.",
+    "anchor": "CHAPTER XII. EVENTS IN THE EAST INDIES, 1778-1781.--SUFFREN SAILS FROM"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Covers West Indies naval events after Yorktown, including De Grasse's clashes with Hood and the battle of the Saints.",
+    "anchor": "CHAPTER XIII. EVENTS IN THE WEST INDIES AFTER THE SURRENDER"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Critiques the 1778 maritime war: its objectives, and why the enemy's fleet should have been the target.",
+    "anchor": "CHAPTER XIV. CRITICAL DISCUSSION OF THE MARITIME WAR OF 1778."
+   }
+  ]
+ }
+}

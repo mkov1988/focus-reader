@@ -1,0 +1,150 @@
+{
+ "id": "78",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a wrong detail in the hook (not a shipwreck), an era that covers only the start, and a part 9 title and recap that spoiled the fire and did not match the Baltimore opening.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the infant is not shipwrecked; mutineers maroon his parents",
+   "old": "A shipwrecked infant, raised by apes in the jungle, grows into a legend.",
+   "new": "An English lord's infant son, orphaned on a lonely African shore and raised by apes, grows into a legend of the jungle."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most of the story takes place years after 1888",
+   "old": "1880s West African jungle",
+   "new": "1888 to 1909, West Africa"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the fire that comes later in this part",
+   "index": 9,
+   "part_field": "label",
+   "old": "Fire Over Wisconsin",
+   "new": "Back in Baltimore",
+   "anchor": "A taxicab drew up before an oldfashioned residence upon the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens in Baltimore, not on a farm, and the recap reveals the coming fire",
+   "index": 9,
+   "part_field": "recap",
+   "old": "On a Wisconsin farm, Canler presses Jane to marry him at once while a forest fire closes in.",
+   "new": "Back in America, Canler calls on Professor Porter to press his claim on Jane, who feels bound to him by her father's debts.",
+   "anchor": "A taxicab drew up before an oldfashioned residence upon the"
+  }
+ ],
+ "page": {
+  "hook": "A shipwrecked infant, raised by apes in the jungle, grows into a legend.",
+  "era": "1880s West African jungle",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "A framing prelude, a sea mutiny and a long jungle childhood give way to brisk rescues and chases, with plain prose and action in short bursts between slower stretches.",
+  "pace": 4,
+  "cast": [
+   "Tarzan, orphaned infant son of an English lord, raised among apes in the African jungle",
+   "Jane Porter, young American woman from Baltimore who travels to Africa with her father",
+   "John Clayton, English lord who sails to Africa with his young wife and is marooned",
+   "Kala, a she-ape who adopts the orphaned boy and raises him",
+   "Kerchak, the tyrannical king of the ape tribe",
+   "Paul D'Arnot, French naval lieutenant who comes ashore with a search party"
+  ],
+  "themes": [
+   "identity",
+   "nature",
+   "civilization",
+   "love",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Strange Tale Told",
+    "recap": "A narrator explains that he heard an unlikely story from a host and checked it against old papers and official records.",
+    "note": "",
+    "anchor": "I had this story from one who had no business"
+   },
+   {
+    "i": 1,
+    "label": "Trouble Aboard Ship",
+    "recap": "The Claytons, bound for Africa, find the crew of the Fuwalda brutal and dangerous, and an officer's cruelty leads to open violence.",
+    "note": "",
+    "anchor": "It was on the morning of the second day that"
+   },
+   {
+    "i": 2,
+    "label": "Set Ashore Alone",
+    "recap": "Black Michael plans to land the Claytons with their goods on an unknown coast, leaving them with little hope of rescue.",
+    "note": "",
+    "anchor": "On the fifth day following the murder of the ship’s"
+   },
+   {
+    "i": 3,
+    "label": "Learning the Written Word",
+    "recap": "Years later, the boy raised by apes teaches himself to read from his father's books and begins to understand the wider world.",
+    "note": "",
+    "anchor": "After what seemed an eternity to the little sufferer he"
+   },
+   {
+    "i": 4,
+    "label": "A Pull Toward Home",
+    "recap": "The young man deals with his rivals among the apes, yet feels a growing pull toward the cabin and his own kind.",
+    "note": "",
+    "anchor": "It was not yet dark when he reached the tribe,"
+   },
+   {
+    "i": 5,
+    "label": "A Lioness at the Window",
+    "recap": "Clayton, lost in the jungle, is led toward the cabin, where Jane Porter and her maid are menaced by a lioness.",
+    "note": "",
+    "anchor": "When Clayton heard the report of the firearm he fell"
+   },
+   {
+    "i": 6,
+    "label": "Shaken Survivors",
+    "recap": "Jane and Clayton, shaken by the lioness attack, wonder who the strange forest man is who has helped them.",
+    "note": "",
+    "anchor": "Clayton called several times, but there was no reply, and"
+   },
+   {
+    "i": 7,
+    "label": "Jungle Pursuit Begins",
+    "recap": "A cruel ape, driven from his tribe, seizes Jane in the forest, and Tarzan sets out after them.",
+    "note": "",
+    "anchor": "From the time Tarzan left the tribe of great anthropoids"
+   },
+   {
+    "i": 8,
+    "label": "The Search Resumes",
+    "recap": "A French relief party returns from the native village with D'Arnot still missing, while Jane and Clayton quarrel over the forest man.",
+    "note": "",
+    "anchor": "When dawn broke upon the little camp of Frenchmen in"
+   },
+   {
+    "i": 9,
+    "label": "Fire Over Wisconsin",
+    "recap": "On a Wisconsin farm, Canler presses Jane to marry him at once while a forest fire closes in.",
+    "note": "",
+    "anchor": "A taxicab drew up before an oldfashioned residence upon the"
+   },
+   {
+    "i": 10,
+    "label": "Confrontation at the Hotel",
+    "recap": "Tarzan arrives to confront Canler's plans, and Professor Porter and Clayton learn more about the treasure and the forest man.",
+    "note": "",
+    "anchor": "At the sight of Jane, cries of relief and delight"
+   }
+  ]
+ }
+}

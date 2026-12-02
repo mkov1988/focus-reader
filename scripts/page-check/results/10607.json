@@ -1,0 +1,118 @@
+{
+ "id": "10607",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two recaps had wrong facts (the bells rhyme and Ding, Dong, Bell), and one part title was cut off.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Oranges and Lemons is not a debtor's name; the bells ask an unnamed debtor for five shillings",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The bells of London churches each call out a complaint about money owed by a debtor named Oranges and Lemons.",
+   "new": "The bells of London churches each chime a line, pressing a debtor for five shillings and asking when he will pay.",
+   "anchor": "\"You owe me five shillings,\" Say the bells of St."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Tommy Lin put pussy in the well and Johnny Stout pulled her out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Pussy has fallen into the well, and two boys pull her out, one of them scolded for drowning her.",
+   "new": "Pussy is in the well: Tommy Lin put her in, Johnny Stout pulled her out, and naughty Tommy is scolded.",
+   "anchor": "Ding, dong, bell, Pussy's in the well! Who put her"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 7,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off",
+   "new": "When the Snow Is on the Ground"
+  }
+ ],
+ "page": {
+  "hook": "Beloved nursery rhymes gathered for the youngest listeners, brimming with singsong charm and gentle mischief.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "Each rhyme is brief and self-contained, so the reading moves briskly from one to the next in a light, plain, sing-song rhythm.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "childhood",
+   "play",
+   "animals",
+   "rhythm",
+   "mischief"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Little Bo-Peep",
+    "recap": "A shepherdess loses her sheep, which come home with their tails missing, and she sets about tidying the tails.",
+    "note": "",
+    "anchor": "Little Bo-Peep has lost her sheep, And can't tell where"
+   },
+   {
+    "i": 1,
+    "label": "Pat-a-Cake",
+    "recap": "A baker's man bakes a cake for Tommy and marks it with a T, in a traditional hand-clapping game.",
+    "note": "",
+    "anchor": "Pat-a-cake, pat-a-cake, Baker's man! So I do, master, As fast"
+   },
+   {
+    "i": 2,
+    "label": "Heigh-Ho, the Carrion Crow",
+    "recap": "A crow watches a tailor at work, and a bungled shot by the tailor leads to a comic mishap.",
+    "note": "",
+    "anchor": "A carrion crow sat on an oak, Fol de riddle,"
+   },
+   {
+    "i": 3,
+    "label": "Miss Muffet",
+    "recap": "A girl eating curds and whey is startled when a spider sits down beside her.",
+    "note": "",
+    "anchor": "Little Miss Muffet Sat on a tuffet, Eating of curds"
+   },
+   {
+    "i": 4,
+    "label": "The House That Jack Built",
+    "recap": "A cumulative chain of verses traces the malt in Jack's house through the rat, cat, dog, and others.",
+    "note": "",
+    "anchor": "This is the house that Jack built. This is the malt That lay in"
+   },
+   {
+    "i": 5,
+    "label": "The Bells",
+    "recap": "The bells of London churches each call out a complaint about money owed by a debtor named Oranges and Lemons.",
+    "note": "",
+    "anchor": "\"You owe me five shillings,\" Say the bells of St."
+   },
+   {
+    "i": 6,
+    "label": "Ding, Dong, Bell",
+    "recap": "Pussy has fallen into the well, and two boys pull her out, one of them scolded for drowning her.",
+    "note": "",
+    "anchor": "Ding, dong, bell, Pussy's in the well! Who put her"
+   },
+   {
+    "i": 7,
+    "label": "When the Snow Is on the",
+    "recap": "A robin struggles through winter cold and hunger, and the closing verse suggests scattering crumbs to help him survive.",
+    "note": "",
+    "anchor": "The little robin grieves When the snow is on the"
+   }
+  ]
+ }
+}

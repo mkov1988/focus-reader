@@ -1,0 +1,2270 @@
+{
+ "id": "3361",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed three part notes that don't match their letters and one that gets the father's view of the Spanish terms wrong.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The letter opens on the failed naval expedition and the state of affairs at home.",
+   "index": 208,
+   "part_field": "note",
+   "old": "Advice on business and pleasure, with an apothecary anecdote.",
+   "new": "Reports the failed Rochefort expedition and the lamentable state of public affairs at home.",
+   "anchor": "LETTER CCIX BLACKHEATH, October 10, 1757 MY DEAR FRIEND: It"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Sir Charles Williams's madness comes up in a later letter, not this one.",
+   "index": 210,
+   "part_field": "note",
+   "old": "Reports Sir Charles Williams's madness and the Hanover campaign.",
+   "new": "Newcastle singles out the son's dispatches for praise; news of the Hanover campaign.",
+   "anchor": "LETTER CCXI BATH, October 26, 1757. MY DEAR FRIEND: I"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The letter calls the Spanish terms a tolerable bargain, not a cause for complaint.",
+   "index": 249,
+   "part_field": "note",
+   "old": "Complaints about the peace terms and the Spanish treaty.",
+   "new": "Judges the preliminary peace terms with Spain a tolerably good bargain.",
+   "anchor": "LETTER CCLI BATH, November 13, 1762. MY DEAR FRIEND: I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The letter is about ceremony at Ratisbon, not a Lords debate.",
+   "index": 253,
+   "part_field": "note",
+   "old": "Closing letters on the House of Lords debate over the peace.",
+   "new": "Advice on ceremony and etiquette as the son settles into his post at Ratisbon.",
+   "anchor": "LETTER CCLVI BLACKHEATH, July 14, 1763 MY DEAR FRIEND: Yesterday"
+  }
+ ],
+ "page": {
+  "hook": "A worldly father's frank letters school his son in manners, learning, and life abroad.",
+  "era": "18th-century Europe",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Short, talky letters in measured, ornate eighteenth-century prose, full of aphorisms, anecdotes and quoted Latin and French; later letters shift toward political gossip and health complaints.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "manners",
+   "education",
+   "ambition",
+   "worldliness",
+   "fatherhood"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Letter I",
+    "recap": "",
+    "note": "Compares the understanding to a carriage; rebukes laziness and inattention and urges care over small things.",
+    "anchor": "LETTER I BATH, October 9, O. S. 1746 DEAR BOY:"
+   },
+   {
+    "i": 1,
+    "label": "Letter II",
+    "recap": "",
+    "note": "Asks about the Swiss cantons' government and magistrates; notes lost letters and gives a Rotterdam address.",
+    "anchor": "LETTER II DEAR BOY: You are by this time (I"
+   },
+   {
+    "i": 2,
+    "label": "Letter III",
+    "recap": "",
+    "note": "Announces his new office as secretary of state; asks about company, German study and virtue.",
+    "anchor": "LETTER III LONDON, December 2, O.S. 1746. DEAR BOY: I"
+   },
+   {
+    "i": 3,
+    "label": "Letter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER IV LONDON, December 9, O. S. 1746. DEAR BOY:"
+   },
+   {
+    "i": 4,
+    "label": "Letter V",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER V LONDON, February 24, O. S. 1747 SIR: In"
+   },
+   {
+    "i": 5,
+    "label": "Letter VI",
+    "recap": "",
+    "note": "Praises reports of the son's polish; argues good breeding and manner can outshine virtue and learning.",
+    "anchor": "LETTER VI LONDON, March 6, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 6,
+    "label": "Letter VII",
+    "recap": "",
+    "note": "Calls pleasure a rock; confesses his own youthful vices were fashion-driven and describes true pleasures.",
+    "anchor": "LETTER VII LONDON, March 27, O. S. 1747. DEAR BOY:"
+   },
+   {
+    "i": 7,
+    "label": "Letter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER VIII LONDON, April 3, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 8,
+    "label": "Letter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER IX LONDON, April 14, O. S. 1747. DEAR BOY:"
+   },
+   {
+    "i": 9,
+    "label": "Letter X",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER X LONDON, June 30, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 10,
+    "label": "Letter XI",
+    "recap": "",
+    "note": "Recommends Cicero, d'Ossat, Sevigne and Bussy-Rabutin as models of letter writing.",
+    "anchor": "LETTER XI LONDON, July 20, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 11,
+    "label": "Letter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XII LONDON, July 30, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 12,
+    "label": "Letter XIII",
+    "recap": "",
+    "note": "Letter of introduction at Munich; court etiquette compared across Vienna, France, Spain and England.",
+    "anchor": "LETTER XIII LONDON, August 21, O. S. 1747. DEAR BOY:"
+   },
+   {
+    "i": 13,
+    "label": "Letter XIV",
+    "recap": "",
+    "note": "Condemns persecution for honest error; argues lying, equivocating and boasting are mean and always found out.",
+    "anchor": "LETTER XIV LONDON, September 21, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 14,
+    "label": "Letter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XV LONDON, October 2, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 15,
+    "label": "Letter XVI",
+    "recap": "",
+    "note": "Warns against unguarded friendships and bad company; advises keeping company above one's station.",
+    "anchor": "LETTER XVI LONDON, October 9, O. S. 1747. DEAR BOY:"
+   },
+   {
+    "i": 16,
+    "label": "Letter XVII",
+    "recap": "",
+    "note": "Rules for pleasing in company: take its tone, avoid long stories and egotism, attend to small things.",
+    "anchor": "LETTER XVII LONDON, October 16, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 17,
+    "label": "Letter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XVIII LONDON, October 30, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 18,
+    "label": "Letter XIX",
+    "recap": "",
+    "note": "Urges use of spare minutes; says German history should centre on German states and genealogy.",
+    "anchor": "LETTER XIX LONDON, November 6, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 19,
+    "label": "Letter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XX LONDON, November 24, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 20,
+    "label": "Letter XXI",
+    "recap": "",
+    "note": "On the value of time; proposes a bargain of obedience until eighteen; reading poets in snatches.",
+    "anchor": "LETTER XXI LONDON, December 15, O. S. 1747 DEAR Boy:"
+   },
+   {
+    "i": 21,
+    "label": "Letter XXII",
+    "recap": "",
+    "note": "Says his affection rests on merit, not nature; warns against quarrels and easy reconciliations.",
+    "anchor": "LETTER XXII LONDON, December 18, O. S. 1747. DEAR Boy:"
+   },
+   {
+    "i": 22,
+    "label": "Letter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXIII LONDON, December 29, O. S. 1747 DEAR BOY:"
+   },
+   {
+    "i": 23,
+    "label": "Letter XXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXIV January 2, O. S. 1748. DEAR BOY: I"
+   },
+   {
+    "i": 24,
+    "label": "Letter XXV",
+    "recap": "",
+    "note": "Proposes possible careers and lists the qualities politics needs: temper, patience, discretion.",
+    "anchor": "LETTER XXV LONDON, January 15, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 25,
+    "label": "Letter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXVI LONDON, January 29, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 26,
+    "label": "Letter XXVII",
+    "recap": "",
+    "note": "He resigns the seals as Secretary of State; urges the son to make himself necessary.",
+    "anchor": "LETTER XXVII LONDON, February 9, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 27,
+    "label": "Letter XXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXVIII LONDON, February 13, O. S. 1748 DEAR BOY:"
+   },
+   {
+    "i": 28,
+    "label": "Letter XXIX",
+    "recap": "",
+    "note": "Writing from Bath, reflects on his wasted youth; urges learning and fair attention to religions.",
+    "anchor": "LETTER XXIX BATH, February 18, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 29,
+    "label": "Letter XXX",
+    "recap": "",
+    "note": "Warns against the vices of learning: pedantry, dogmatism, idolizing the ancients and showing off.",
+    "anchor": "LETTER XXX BATH, February 22, O. S. 1748. DEAR Boy:"
+   },
+   {
+    "i": 30,
+    "label": "Letter XXXI",
+    "recap": "",
+    "note": "Tells the son to study treaties and German states; gives a sample entry on Hanover.",
+    "anchor": "LETTER XXXI BATH, March 1, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 31,
+    "label": "Letter XXXII",
+    "recap": "",
+    "note": "Urges sacrifice to the Graces; warns against loud laughter and awkward habits.",
+    "anchor": "LETTER XXXII BATH, March 9, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 32,
+    "label": "Letter XXXIII",
+    "recap": "",
+    "note": "Gives rules for reading modern history from the fifteenth century; asks military questions.",
+    "anchor": "LETTER XXXIII LONDON, March 25, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 33,
+    "label": "Letter XXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXXIV LONDON, March 27, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 34,
+    "label": "Letter XXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXXV LONDON, April 1, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 35,
+    "label": "Letter XXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XXXVI LONDON, April 15, O. S. 1748 DEAR BOY:"
+   },
+   {
+    "i": 36,
+    "label": "Letter XXXVII",
+    "recap": "",
+    "note": "Argues the Reformation arose from Luther's disappointed greed; discusses the uncertainty of history.",
+    "anchor": "LETTER XXXVII LONDON, April 26, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 37,
+    "label": "Letter XXXVIII",
+    "recap": "",
+    "note": "Says courts are not uniquely false; warns against commonplace jokes about priests and marriage.",
+    "anchor": "LETTER XXXVIII LONDON, May 10, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 38,
+    "label": "Letter XXXIX",
+    "recap": "",
+    "note": "Advises on dealing with rank: converse with kings easily and without fear.",
+    "anchor": "LETTER XXXIX LONDON, May 31, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 39,
+    "label": "Letter XL",
+    "recap": "",
+    "note": "Stresses the next two years and lists the knowledge needed: classics, languages, history, geography, manners.",
+    "anchor": "LETTER XL LONDON, May 27, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 40,
+    "label": "Letter XLI",
+    "recap": "",
+    "note": "Ranks great historical events from Christianity and the Goths to the Reformation and English revolutions.",
+    "anchor": "LETTER XLI LONDON, May 31, O. S. 1748 DEAR BOY:"
+   },
+   {
+    "i": 41,
+    "label": "Letter XLII",
+    "recap": "",
+    "note": "Chides poor enunciation; describes graceful speaking and urges attention to carriage and dress.",
+    "anchor": "LETTER XLII LONDON, June 21, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 42,
+    "label": "Letter XLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XLIII LONDON, July 1, O. S. 1748. DEAR Boy:"
+   },
+   {
+    "i": 43,
+    "label": "Letter XLIV",
+    "recap": "",
+    "note": "Asks the son to be civil to Lord Pulteney; advises attentions to women.",
+    "anchor": "LETTER XLIV. CHELTENHAM, July 6, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 44,
+    "label": "Letter XLV",
+    "recap": "",
+    "note": "Distinguishes lazy from trifling minds; urges mastery of useful subjects and distinct speech.",
+    "anchor": "LETTER XLV LONDON, July, 20, O. S. 1748 DEAR BOY:"
+   },
+   {
+    "i": 45,
+    "label": "Letter XLVI",
+    "recap": "",
+    "note": "Reports Duval's view of the son's rapid speech; describes the Teutonic Order and Malta.",
+    "anchor": "LETTER XLVI LONDON, August 2, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 46,
+    "label": "Letter XLVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XLVII LONDON, August 23, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 47,
+    "label": "Letter XLVIII",
+    "recap": "",
+    "note": "Advises judging historians critically; discusses French power and the balance of Europe.",
+    "anchor": "LETTER XLVIII LONDON, August 30, O. S. 1748 DEAR BOY:"
+   },
+   {
+    "i": 48,
+    "label": "Letter XLIX",
+    "recap": "",
+    "note": "Urges German letters and study of character; discusses La Rochefoucauld, La Bruyere and women.",
+    "anchor": "LETTER XLIX LONDON, September 5, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 49,
+    "label": "Letter L",
+    "recap": "",
+    "note": "Quotes Cardinal de Retz on popular assemblies, surprise at past events and keeping secrets.",
+    "anchor": "LETTER L LONDON, September 13, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 50,
+    "label": "Letter LI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LI LONDON, September 20, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 51,
+    "label": "Letter LII",
+    "recap": "",
+    "note": "Critiques crusaders and casuists; advice on Latin style, reasoning and conversation.",
+    "anchor": "LETTER LII LONDON, September 27, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 52,
+    "label": "Letter LIII",
+    "recap": "",
+    "note": "Defines good company; warns against low company and adopting vices; confesses his own youthful errors.",
+    "anchor": "LETTER LIII BATH, October 12, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 53,
+    "label": "Letter LIV",
+    "recap": "",
+    "note": "Rules for conduct in company: talk, vanity, mimicry, swearing and the Graces.",
+    "anchor": "LETTER LIV BATH, October 19, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 54,
+    "label": "Letter LV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LV BATH, October 29, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 55,
+    "label": "Letter LVI",
+    "recap": "",
+    "note": "Illustrates the Graces by Marlborough's success; praises Locke's book on education.",
+    "anchor": "LETTER LVI LONDON, November 18, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 56,
+    "label": "Letter LVII",
+    "recap": "",
+    "note": "Mr. Eliot's father has died; the son is urged to follow Eliot's example of deep study.",
+    "anchor": "LETTER LVII LONDON, November 29, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 57,
+    "label": "Letter LVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LVIII LONDON, December 6, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 58,
+    "label": "Letter LIX",
+    "recap": "",
+    "note": "Asks for weekly letters, mentions Duval's challenge, and balances morning study with evening company.",
+    "anchor": "LETTER LIX LONDON, December 13, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 59,
+    "label": "Letter LX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LX LONDON, December 20, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 60,
+    "label": "Letter LXI",
+    "recap": "",
+    "note": "Urges study of Berlin's military and legal institutions and meeting Maupertuis.",
+    "anchor": "LETTER LXI LONDON, December 30, O. S. 1748. DEAR BOY:"
+   },
+   {
+    "i": 61,
+    "label": "Letter LXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXII LONDON, January 10, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 62,
+    "label": "Letter LXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXIII LONDON, January 24, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 63,
+    "label": "Letter LXIV",
+    "recap": "",
+    "note": "Praises the son's Berlin reception; plans his time among Dresden, Vienna, Venice and Turin.",
+    "anchor": "LETTER LXIV LONDON, February 7, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 64,
+    "label": "Letter LXV",
+    "recap": "",
+    "note": "Warns about the Turin academy and sets conditions for the son's year there.",
+    "anchor": "LETTER LXV LONDON, February 28, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 65,
+    "label": "Letter LXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXVI DEAR BOY: I direct this letter to your"
+   },
+   {
+    "i": 66,
+    "label": "Letter LXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXVII LONDON, April 12, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 67,
+    "label": "Letter LXVIII",
+    "recap": "",
+    "note": "Advice on temper, dissimulation and a young man's conduct in company.",
+    "anchor": "LETTER LXVIII LONDON, April 19, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 68,
+    "label": "Letter LXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXIX LONDON, April 27, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 69,
+    "label": "Letter LXX",
+    "recap": "",
+    "note": "Warns about dissipated English companions and how to behave with them.",
+    "anchor": "LETTER LXX LONDON, May 15, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 70,
+    "label": "Letter LXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXI LONDON, May 22, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 71,
+    "label": "Letter LXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXII LONDON, June 16, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 72,
+    "label": "Letter LXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXIII LONDON, June 22, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 73,
+    "label": "Letter LXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXIV LONDON, July 6, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 74,
+    "label": "Letter LXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXV LONDON, July 20, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 75,
+    "label": "Letter LXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXVI LONDON, July 30, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 76,
+    "label": "Letter LXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXVII LONDON, August 7, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 77,
+    "label": "Letter LXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXVIII LONDON, August 20, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 78,
+    "label": "Letter LXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXIX LONDON, August 21, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 79,
+    "label": "Letter LXXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXX LONDON, September 5, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 80,
+    "label": "Letter LXXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXI LONDON, September 12, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 81,
+    "label": "Letter LXXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXII LONDON, September 22, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 82,
+    "label": "Letter LXXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXIII LONDON, September 27, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 83,
+    "label": "Letter LXXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXIV LONDON, October 2, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 84,
+    "label": "Letter LXXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXV LONDON, October 9, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 85,
+    "label": "Letter LXXXVI",
+    "recap": "",
+    "note": "Venice is a better base than Verona; stresses capitals, practical knowledge and architecture.",
+    "anchor": "LETTER LXXXVI LONDON, October 17, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 86,
+    "label": "Letter LXXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER LXXXVII LONDON, October 24, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 87,
+    "label": "Letter LXXXVIII",
+    "recap": "",
+    "note": "Defines good-breeding as sense, good nature and self-denial, and its respect toward different company.",
+    "anchor": "LETTER LXXXVIII LONDON, November 3, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 88,
+    "label": "Letter LXXXIX",
+    "recap": "",
+    "note": "Natural, local and polished good-breeding; dancing, dress and why charm with women helps a man rise.",
+    "anchor": "LETTER LXXXIX LONDON, November 14, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 89,
+    "label": "Letter XC",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XC DEAR Boy: My last was upon the subject"
+   },
+   {
+    "i": 90,
+    "label": "Letter XCI",
+    "recap": "",
+    "note": "Style is the dress of thoughts; urges reading Quintilian and Cicero to become an orator.",
+    "anchor": "LETTER XCI LONDON, November 24, O. S. 1749. DEAR Boy:"
+   },
+   {
+    "i": 91,
+    "label": "Letter XCII",
+    "recap": "",
+    "note": "Takes up a censor's role; warns against ridicule and nicknames; quotes a Venetian lady's portrait of the son.",
+    "anchor": "LETTER XCII LONDON, November 27, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 92,
+    "label": "Letter XCIII",
+    "recap": "",
+    "note": "Public speaking depends on eloquence; cites Cowper, Townshend and Argyle and urges careful diction.",
+    "anchor": "LETTER XCIII LONDON, December 5, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 93,
+    "label": "Letter XCIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XCIV LONDON, December 9, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 94,
+    "label": "Letter XCV",
+    "recap": "",
+    "note": "Praises Bolingbroke's eloquence with a candid account of his youthful vices and ambition.",
+    "anchor": "LETTER XCV LONDON; December 12, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 95,
+    "label": "Letter XCVI",
+    "recap": "",
+    "note": "Rome plan: mornings with Harte, evenings in good company, no English circle, study of ruins and Jesuits.",
+    "anchor": "LETTER XCVI LONDON, December 16, O. S. 1749. DEAR Boy:"
+   },
+   {
+    "i": 96,
+    "label": "Letter XCVII",
+    "recap": "",
+    "note": "Knowing mankind through the predominant passion; examples of Mazarin and Richelieu.",
+    "anchor": "LETTER XCVII LONDON, December 19, O. S. 1749. DEAR BOY:"
+   },
+   {
+    "i": 97,
+    "label": "Letter XCVIII",
+    "recap": "",
+    "note": "Lesser virtues win love; Caesar versus Cato and Charles XII versus Henry IV.",
+    "anchor": "LETTER XCVIII DEAR BOY: Great talents and great virtues (if"
+   },
+   {
+    "i": 98,
+    "label": "Letter XCIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XCIX LONDON, December 26, O. S. 1749. MY DEAR"
+   },
+   {
+    "i": 99,
+    "label": "Letter C",
+    "recap": "",
+    "note": "Religion and character: keep appearances, avoid libertines, never lie, guard a spotless reputation.",
+    "anchor": "LETTER C LONDON, January 8, O. S. 1750 DEAR BOY:"
+   },
+   {
+    "i": 100,
+    "label": "Letter CI",
+    "recap": "",
+    "note": "Advice on entering company; recounts his own awkward early days and a lady's lesson in manners.",
+    "anchor": "LETTER CI LONDON, January 11, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 101,
+    "label": "Letter CII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CII LONDON, January 18, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 102,
+    "label": "Letter CIII",
+    "recap": "",
+    "note": "Courting women with small gallantries; letters of introduction to Milan's fashionable ladies.",
+    "anchor": "LETTER CIII LONDON, January 25, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 103,
+    "label": "Letter CIV",
+    "recap": "",
+    "note": "Economy of time and money; avoid frivolous reading, keep method and rise early.",
+    "anchor": "LETTER CIV LONDON, February 5, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 104,
+    "label": "Letter CV",
+    "recap": "",
+    "note": "On Dante, Tasso and Ariosto; warns against false wit and concetti.",
+    "anchor": "LETTER CV LONDON, February 8, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 105,
+    "label": "Letter CVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CVI LONDON, February 22, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 106,
+    "label": "Letter CVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CVII LONDON, March 8, O. S. 1750 Young as"
+   },
+   {
+    "i": 107,
+    "label": "Letter CVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CVIII LONDON, March 19, O. S. 1750. MY DEAR"
+   },
+   {
+    "i": 108,
+    "label": "Letter CIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CIX LONDON, March 29, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 109,
+    "label": "Letter CX",
+    "recap": "",
+    "note": "Paris cautions: the Academy's company, English coffeehouses, swindling sharpers, morals and money.",
+    "anchor": "LETTER CX LONDON, April 26, O. S. 1756. MY DEAR"
+   },
+   {
+    "i": 110,
+    "label": "Letter CXI",
+    "recap": "",
+    "note": "Keep to French society rather than English circles; discretion and the dangers of duels.",
+    "anchor": "LETTER CXI LONDON, April 30, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 111,
+    "label": "Letter CXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXII LONDON, May 8, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 112,
+    "label": "Letter CXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXIII LONDON, May 17, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 113,
+    "label": "Letter CXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXIV LONDON, May 24., O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 114,
+    "label": "Letter CXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXV LONDON, June 5, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 115,
+    "label": "Letter CXVI",
+    "recap": "",
+    "note": "Montesquieu on monarchical education and honor; how court life shapes manners.",
+    "anchor": "LETTER CXVI LONDON, June 11, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 116,
+    "label": "Letter CXVII",
+    "recap": "",
+    "note": "Frank account of the son's defects, chiefly unclear speech and poor handwriting, with a plan to fix them.",
+    "anchor": "LETTER CXVII LONDON, July 9, O. S. 1750. MY DEAR"
+   },
+   {
+    "i": 117,
+    "label": "Letter CXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXVIII. LONDON, August 6, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 118,
+    "label": "Letter CXIX",
+    "recap": "",
+    "note": "Recommends Lord Huntingdon and Lady Hervey as guides at Paris; sets reading in French history.",
+    "anchor": "LETTER CXIX LONDON, October 22, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 119,
+    "label": "Letter CXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXX LONDON, November 1, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 120,
+    "label": "Letter CXXI",
+    "recap": "",
+    "note": "Money terms for Paris: allowance granted; gaming and tavern debts forbidden; warning on mistresses and health.",
+    "anchor": "LETTER CXXI LONDON, November 8, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 121,
+    "label": "Letter CXXII",
+    "recap": "",
+    "note": "Summary advice for Paris: gentlemanly pleasures, Greek, the theatre, avoiding quarrels, weekly letters.",
+    "anchor": "LETTER CXXII MY DEAR FRIEND: I have sent you so"
+   },
+   {
+    "i": 122,
+    "label": "Letter CXXIII",
+    "recap": "",
+    "note": "Dress, cleanliness, care of teeth and nails, and the small manners of a gentleman.",
+    "anchor": "LETTER CXXIII LONDON, November 12, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 123,
+    "label": "Letter CXXIV",
+    "recap": "",
+    "note": "French commerce and the Navigation Act; a spelling lesson; manner matters as much as matter.",
+    "anchor": "LETTER CXXIV LONDON, November 19, O. S. 1750 MY DEAR"
+   },
+   {
+    "i": 124,
+    "label": "Letter CXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXV LONDON, December 24, 1750 DEAR FRIEND: At length"
+   },
+   {
+    "i": 125,
+    "label": "Letter CXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXVI LONDON, January 8, O.S. 1751 MY DEAR FRIEND:"
+   },
+   {
+    "i": 126,
+    "label": "Letter CXXVII",
+    "recap": "",
+    "note": "Character as foundation; reading on the English constitution; winning Lord Albemarle's good opinion.",
+    "anchor": "LETTER CXXVII LONDON, January 14, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 127,
+    "label": "Letter CXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXVIII LONDON, January 21, O. S.. 1751 MY DEAR"
+   },
+   {
+    "i": 128,
+    "label": "Letter CXXIX",
+    "recap": "",
+    "note": "The son's poor handwriting, the danger of haste, and keeping old friends while making new ones.",
+    "anchor": "LETTER CXXIX LONDON, August 28, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 129,
+    "label": "Letter CXXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXX LONDON, February 4, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 130,
+    "label": "Letter CXXXI",
+    "recap": "",
+    "note": "The theatre as a lesson in delivery; eloquence in Parliament; posture, carving and dress.",
+    "anchor": "LETTER CXXXI LONDON, February 11, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 131,
+    "label": "Letter CXXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXXII LONDON, February 28, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 132,
+    "label": "Letter CXXXIII",
+    "recap": "",
+    "note": "A formal sermon on joining gentleness of manners with firmness of mind.",
+    "anchor": "LETTER CXXXIII MY DEAR FRIEND: I mentioned to you, some"
+   },
+   {
+    "i": 133,
+    "label": "Letter CXXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXXIV LONDON, March 11, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 134,
+    "label": "Letter CXXXV",
+    "recap": "",
+    "note": "Describes his calendar-reform speech; argues eloquence moves a crowd more than matter does.",
+    "anchor": "LETTER CXXXV LONDON, March 18, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 135,
+    "label": "Letter CXXXVI",
+    "recap": "",
+    "note": "Pleasures as a school for a diplomat; the value of courts and women.",
+    "anchor": "LETTER CXXXVI LONDON, March 25, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 136,
+    "label": "Letter CXXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXXVII LONDON, April 7, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 137,
+    "label": "Letter CXXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXXVIII LONDON, April 15, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 138,
+    "label": "Letter CXXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXXXIX LONDON, April 22, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 139,
+    "label": "Letter CXL",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXL LONDON, May 2, O. S. 1751 DEAR FRIEND:"
+   },
+   {
+    "i": 140,
+    "label": "Letter CXLI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXLI LONDON, May 6, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 141,
+    "label": "Letter CXLII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXLII LONDON, May 10, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 142,
+    "label": "Letter CXLIII",
+    "recap": "",
+    "note": "Anticipates the reunion; fears about the son's air, enunciation and style.",
+    "anchor": "LETTER CXLIII LONDON, May 16, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 143,
+    "label": "Letter CXLIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXLIV LONDON, May 23, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 144,
+    "label": "Letter CXLV",
+    "recap": "",
+    "note": "Madame de Lambert's advice to a son on pleasing, the value of courts and good breeding.",
+    "anchor": "LETTER CXLV GREENWICH, June 6, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 145,
+    "label": "Letter CXLVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXLVI GREENWICH, June 10, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 146,
+    "label": "Letter CXLVII",
+    "recap": "",
+    "note": "Rules of propriety in conversation with kings, equals, women, servants and the aged.",
+    "anchor": "LETTER CXLVII GREENWICH, June 13, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 147,
+    "label": "Letter CXLVIII",
+    "recap": "",
+    "note": "How to see and hear with purpose when travelling; political institutions; court small talk.",
+    "anchor": "LETTER CXLVIII GREENWICH, June 20, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 148,
+    "label": "Letter CXLIX",
+    "recap": "",
+    "note": "Frank account of his own youth and passion to please; dress and manner are essential.",
+    "anchor": "LETTER CXLIX LONDON, June 24, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 149,
+    "label": "Letter CL",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CL GREENWICH, June 30, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 150,
+    "label": "Letter CLI",
+    "recap": "",
+    "note": "Claims good clothes matter more than Greek, with a joke on the son's neglect of fashion.",
+    "anchor": "LETTER CLI GREENWICH, July 8, O. S. 1751. MY DEAR"
+   },
+   {
+    "i": 151,
+    "label": "Letter CLII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLII GREENWICH, July 15, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 152,
+    "label": "Letter CLIII",
+    "recap": "",
+    "note": "Rules for business letters: clarity, precise pronouns, simple elegance, correct spelling.",
+    "anchor": "LETTER CLIII LONDON, December 19, O. S. 1751--[Note the date,"
+   },
+   {
+    "i": 153,
+    "label": "Letter CLIV",
+    "recap": "",
+    "note": "French parliaments, their chambers and the Estates-General's history.",
+    "anchor": "LETTER CLIV LONDON, December 30, O. S. 1751 MY DEAR"
+   },
+   {
+    "i": 154,
+    "label": "Letter CLV",
+    "recap": "",
+    "note": "Learning through conversation: French offices, taxes, inheritance, marriage contracts; a request on the Sorbonne.",
+    "anchor": "LETTER CLV LONDON, January 2, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 155,
+    "label": "Letter CLVI",
+    "recap": "",
+    "note": "The Sorbonne's founding and disputes; Jesuit origins, reach and methods; Catholic rituals to observe.",
+    "anchor": "LETTER CLVI LONDON, January 6, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 156,
+    "label": "Letter CLVII",
+    "recap": "",
+    "note": "Critiques the tragedy Varon; compares English and French theatre; dismisses opera.",
+    "anchor": "LETTER CLVII LONDON, January 23, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 157,
+    "label": "Letter CLVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLVIII LONDON, February 6, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 158,
+    "label": "Letter CLIX",
+    "recap": "",
+    "note": "Recommends Bolingbroke's history; the proper use of memory; health advice for fevers.",
+    "anchor": "LETTER CLIX LONDON, February 14, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 159,
+    "label": "Letter CLX",
+    "recap": "",
+    "note": "Perfection as the aim; the art of pleasing; questions on the Paris parliament.",
+    "anchor": "LETTER CLX LONDON, February 20, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 160,
+    "label": "Letter CLXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXI LONDON, March 2, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 161,
+    "label": "Letter CLXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXII LONDON, March 5, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 162,
+    "label": "Letter CLXIII",
+    "recap": "",
+    "note": "Knowledge of the world versus book learning; the Imperial election and French meddling.",
+    "anchor": "LETTER CLXIII LONDON, March 16, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 163,
+    "label": "Letter CLXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXIV LONDON, April 73, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 164,
+    "label": "Letter CLXV",
+    "recap": "",
+    "note": "Address and worldliness; controlling temper and countenance; leaving French acquaintances warmly.",
+    "anchor": "LETTER CLXV LONDON, April 30, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 165,
+    "label": "Letter CLXVI",
+    "recap": "",
+    "note": "German court customs; attentive listening; avoiding idleness; carrying maps and travel books.",
+    "anchor": "LETTER CLXVI LONDON, May 11, O. S. 1752. DEAR FRIEND:"
+   },
+   {
+    "i": 166,
+    "label": "Letter CLXVII",
+    "recap": "",
+    "note": "Graces as the road to favor, with courtiers raised by manners rather than merit.",
+    "anchor": "LETTER CLXVII LONDON, May 27, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 167,
+    "label": "Letter CLXVIII",
+    "recap": "",
+    "note": "Reading history era by era from Munster through Utrecht; an orderly reading life.",
+    "anchor": "LETTER CLXVIII LONDON, May 31, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 168,
+    "label": "Letter CLXIX",
+    "recap": "",
+    "note": "Why skilled negotiators are men of the world, not scholars; d'Harcourt and d'Estrades.",
+    "anchor": "LETTER CLXIX LONDON, June, O. S. 1752. MY DEAR FRIEND:"
+   },
+   {
+    "i": 169,
+    "label": "Letter CLXX",
+    "recap": "",
+    "note": "Hanover lodgings and contacts; speaking German; a nose-wiping anecdote.",
+    "anchor": "LETTER CLXX LONDON, June 23, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 170,
+    "label": "Letter CLXXI",
+    "recap": "",
+    "note": "Hanover strategy: pleasing the Duke of Newcastle, avoiding drink and gaming.",
+    "anchor": "LETTER CLXXI LONDON, June 26, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 171,
+    "label": "Letter CLXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXII MY DEAR FRIEND: Versatility as a courtier may"
+   },
+   {
+    "i": 172,
+    "label": "Letter CLXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXIII LONDON, July 21, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 173,
+    "label": "Letter CLXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXIV LONDON, August 4, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 174,
+    "label": "Letter CLXXV",
+    "recap": "",
+    "note": "Letter introducing the son to Voltaire; praise for the history of Louis XIV.",
+    "anchor": "LETTER CLXXV TO MONSIEUR DE VOLTAIRE, NOW STAYING AT BERLIN."
+   },
+   {
+    "i": 175,
+    "label": "Letter CLXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXVI LONDON, September 19, 1752, MY DEAR FRIEND: Since"
+   },
+   {
+    "i": 176,
+    "label": "Letter CLXXVII",
+    "recap": "",
+    "note": "Acquiring the European manner; fashionable condolences and congratulations; Berlin conduct.",
+    "anchor": "LETTER CLXXVII LONDON, September 22, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 177,
+    "label": "Letter CLXXVIII",
+    "recap": "",
+    "note": "Preparing for parliament and foreign service; studying great orators; the skills of negotiation.",
+    "anchor": "LETTER CLXXVIII LONDON, September 26, 1752 MY DEAR FRIEND: As"
+   },
+   {
+    "i": 178,
+    "label": "Letter CLXXIX",
+    "recap": "",
+    "note": "Handling rivals with civility; the Abbe de la Ville anecdote; hating with good breeding.",
+    "anchor": "LETTER CLXXIX LONDON, September 29, 1752. MY DEAR FRIEND: There"
+   },
+   {
+    "i": 179,
+    "label": "Letter CLXXX",
+    "recap": "",
+    "note": "Judgments on Voltaire's poems; objections to Homer, Virgil, Milton and Tasso.",
+    "anchor": "LETTER CLXXX BATH, October 4, 1752 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 180,
+    "label": "Letter CLXXXI",
+    "recap": "",
+    "note": "Popularity and pride; mauvaise honte; Ormond and Marlborough as cases.",
+    "anchor": "LETTER CLXXXI BATH, November 11, O. S. 1752 MY DEAR"
+   },
+   {
+    "i": 181,
+    "label": "Letter CLXXXII",
+    "recap": "",
+    "note": "Vanity as a spur to pleasing; his own confession of ambition.",
+    "anchor": "LETTER CLXXXII BATH, November 16, O. S. 1752. MY DEAR"
+   },
+   {
+    "i": 182,
+    "label": "Letter CLXXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXXIII BATH, November 28, 1752 MY DEAR FRIEND: Since"
+   },
+   {
+    "i": 183,
+    "label": "Letter CLXXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXXIV Christmas Day, 1752 MY DEAR FRIEND: A tyrant"
+   },
+   {
+    "i": 184,
+    "label": "Letter CLXXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXXV LONDON, New Years' Day, 1753 MY DEAR FRIEND:"
+   },
+   {
+    "i": 185,
+    "label": "Letter CLXXXVI",
+    "recap": "",
+    "note": "Maxims on youthful spirit and experience; seeming ignorant to gain information.",
+    "anchor": "LETTER CLXXXVI LONDON, January 15, 1753 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 186,
+    "label": "Letter CLXXXVII",
+    "recap": "",
+    "note": "Men of book knowledge versus men of the world; becoming a Proteus; the art of rising.",
+    "anchor": "LETTER CLXXXVII LONDON, May 27, O. S. 1753. MY DEAR"
+   },
+   {
+    "i": 187,
+    "label": "Letter CLXXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CLXXXVIII BATH, October 3, 1753 MY DEAR FRIEND: You"
+   },
+   {
+    "i": 188,
+    "label": "Letter CLXXXIX",
+    "recap": "",
+    "note": "Courtly manners and countenance; the Shaftesbury anecdote on how praise and conformity win favor.",
+    "anchor": "LETTER CLXXXIX BATH, October 19, 1753 MY DEAR FRIEND: Of"
+   },
+   {
+    "i": 189,
+    "label": "Letter CXC",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXC LONDON, November 20, 1753 MY DEAR FRIEND: Two"
+   },
+   {
+    "i": 190,
+    "label": "Letter CXCI",
+    "recap": "",
+    "note": "Gossip about the Manheim court; remarks on the Jews and the Clergy.",
+    "anchor": "LETTER CXCI LONDON, November 26, 1753 DEAR FRIEND: Fine doings"
+   },
+   {
+    "i": 191,
+    "label": "Letter CXCII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXCII LONDON, December 25, 1753 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 192,
+    "label": "Letter CXCIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXCIII LONDON, January 15, 1754 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 193,
+    "label": "Letter CXCIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXCIV LONDON, February 1, 1754 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 194,
+    "label": "Letter CXCV",
+    "recap": "",
+    "note": "Arranges a parliamentary seat for his son; advice on becoming a speaker.",
+    "anchor": "LETTER CXCV LONDON, February 12, 1754. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 195,
+    "label": "Letter CXCVI",
+    "recap": "",
+    "note": "Advice on speaking in Parliament, the mechanics of eloquence and the House's vanity.",
+    "anchor": "LETTER CXCVI LONDON, February 15, 1754 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 196,
+    "label": "Letter CXCVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXCVII LONDON, February 26, 1754. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 197,
+    "label": "Letter CXCVIII",
+    "recap": "",
+    "note": "News of ministerial change after Pelham's death; Fox's and Yorke's promotions.",
+    "anchor": "LETTER CXCVIII LONDON, March 8, 1754 MY DEAR FRIEND: A"
+   },
+   {
+    "i": 198,
+    "label": "Letter CXCIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CXCIX LONDON, March 15, 1754 MY DEAR FRIEND: We"
+   },
+   {
+    "i": 199,
+    "label": "Letter CC",
+    "recap": "",
+    "note": "Decorum, Voltaire, the importance of eloquence, and the son's first Commons speech.",
+    "anchor": "LETTER CC LONDON, March 26, 1754 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 200,
+    "label": "Letter CCI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCI LONDON, April 5, 1754 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 201,
+    "label": "Letter CCII",
+    "recap": "",
+    "note": "Advice after the son's first speech: persevere and take committee work.",
+    "anchor": "LETTER CCII BATH, November 27, 1754 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 202,
+    "label": "Letter CCIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCIII BATH, November 15, 1756 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 203,
+    "label": "Letter CCIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCIV BATH, December 14, 1756. MY DEAR FRIEND: What"
+   },
+   {
+    "i": 204,
+    "label": "Letter CCV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCV BATH, January 12, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 205,
+    "label": "Letter CCVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCVI BLACKHEATH, September 17, 1757 MY DEAR FRIEND: Lord"
+   },
+   {
+    "i": 206,
+    "label": "Letter CCVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCVII BLACKHEATH, September 23, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 207,
+    "label": "Letter CCVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCVIII BLACKHEATH, September 30, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 208,
+    "label": "Letter CCIX",
+    "recap": "",
+    "note": "Advice on business and pleasure, with an apothecary anecdote.",
+    "anchor": "LETTER CCIX BLACKHEATH, October 10, 1757 MY DEAR FRIEND: It"
+   },
+   {
+    "i": 209,
+    "label": "Letter CCX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCX LONDON, October 17, 1757. MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 210,
+    "label": "Letter CCXI",
+    "recap": "",
+    "note": "Reports Sir Charles Williams's madness and the Hanover campaign.",
+    "anchor": "LETTER CCXI BATH, October 26, 1757. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 211,
+    "label": "Letter CCXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXII BATH, November 4, 1757 MY DEAR FRIEND: The"
+   },
+   {
+    "i": 212,
+    "label": "Letter CCXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXIII BATH, November 20, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 213,
+    "label": "Letter CCXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXIV BATH, November 26, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 214,
+    "label": "Letter CCXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXV BATH, December 31, 1757 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 215,
+    "label": "Letter CCXVI",
+    "recap": "",
+    "note": "Advice on diplomatic dress and social conduct at courts.",
+    "anchor": "LETTER CCXVI LONDON, February 8, 1758. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 216,
+    "label": "Letter CCXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXVII LONDON, February 24, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 217,
+    "label": "Letter CCXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXVIII LONDON, March 4, 1758. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 218,
+    "label": "Letter CCXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXIX LONDON, March 22, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 219,
+    "label": "Letter CCXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXX LONDON, April 25, 1758. DEAR FRIEND: I am"
+   },
+   {
+    "i": 220,
+    "label": "Letter CCXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXI BLACKHEATH, May 18, O. S. 1758. MY DEAR"
+   },
+   {
+    "i": 221,
+    "label": "Letter CCXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXII BLACKHEATH, May 30, 1758. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 222,
+    "label": "Letter CCXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXIII BLACKHEATH, June 13, 1758. MY DEAR FRIEND: The"
+   },
+   {
+    "i": 223,
+    "label": "Letter CCXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXIV BLACKHEATH, June 27, 1758. MY DEAR FRIEND: You"
+   },
+   {
+    "i": 224,
+    "label": "Letter CCXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXV BLACKHEATH, June 30, 1758. MY DEAR FRIEND: This"
+   },
+   {
+    "i": 225,
+    "label": "Letter CCXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXVI BLACKHEATH, July 18, 1758. MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 226,
+    "label": "Letter CCXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXVII BLACKHEATH, August 1, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 227,
+    "label": "Letter CCXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXVIII BLACKHEATH, August 29, 1758. MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 228,
+    "label": "Letter CCXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXIX BLACKHEATH, September 5, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 229,
+    "label": "Letter CCXXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXX BLACKHEATH, September 8, 1758. MY DEAR FRIEND: This"
+   },
+   {
+    "i": 230,
+    "label": "Letter CCXXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXI BLACKHEATH, September 22, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 231,
+    "label": "Letter CCXXXII",
+    "recap": "",
+    "note": "Advice on the son's fever and the question of returning home.",
+    "anchor": "LETTER CCXXXII LONDON, September 26, 1758 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 232,
+    "label": "Letter CCXXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXIII BATH, October 18, 1758. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 233,
+    "label": "Letter CCXXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXIV BATH, October 28, 1758. MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 234,
+    "label": "Letter CCXXXV",
+    "recap": "",
+    "note": "On Prince Ferdinand's Garter and the King of Prussia.",
+    "anchor": "LETTER CCXXXV LONDON, November 21, 1758. MY DEAR FRIEND: You"
+   },
+   {
+    "i": 235,
+    "label": "Letter CCXXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXVI LONDON, December 15, 1758. MY DEAR FRIEND: It"
+   },
+   {
+    "i": 236,
+    "label": "Letter CCXXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXVII LONDON, New-year's Day, 1759 MY DEAR FRIEND: 'Molti"
+   },
+   {
+    "i": 237,
+    "label": "Letter CCXXXVIII",
+    "recap": "",
+    "note": "Advice on learning exchange rates; Prussian prospects.",
+    "anchor": "LETTER CCXXXVIII LONDON, February 2, 1759 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 238,
+    "label": "Letter CCXXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXXXIX LONDON, February 27, 1759 MY DEAR FRIEND: In"
+   },
+   {
+    "i": 239,
+    "label": "Letter CCXL",
+    "recap": "",
+    "note": "Advice on learning Spanish; the Garter commission.",
+    "anchor": "LETTER CCXL LONDON, March 16, 1759 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 240,
+    "label": "Letter CCXLI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLI LONDON, March 30, 1759 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 241,
+    "label": "Letter CCXLII",
+    "recap": "",
+    "note": "Views on the war and on Harte's Gustavus Adolphus.",
+    "anchor": "LETTER CCXLII LONDON, April 16, 1759 MY DEAR FRIEND: With"
+   },
+   {
+    "i": 242,
+    "label": "Letter CCXLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLIII LONDON, April 27, 1759 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 243,
+    "label": "Letter CCXLIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLIV BLACKHEATH, May 16, 1759 MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 244,
+    "label": "Letter CCXLV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLV BLACKHEATH, June 15, 1759 MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 245,
+    "label": "Letter CCXLVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLVI BLACKHEATH, June 25, 1759 MY DEAR FRIEND: The"
+   },
+   {
+    "i": 246,
+    "label": "Letter CCXLVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLVII BATH, February 26, 1761. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 247,
+    "label": "Letter CCXLVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLVIII BATH, November 21, 1761. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 248,
+    "label": "Letter CCXLIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXLIX BATH, December 6, 1761. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 249,
+    "label": "Letter CCLI",
+    "recap": "",
+    "note": "Complaints about the peace terms and the Spanish treaty.",
+    "anchor": "LETTER CCLI BATH, November 13, 1762. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 250,
+    "label": "Letter CCLII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLII BATH, November 27, 1762. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 251,
+    "label": "Letter CCLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLIII BATH, December 13, 1762. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 252,
+    "label": "Letter CCLIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLIV BATH, December 13, 1762. MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 253,
+    "label": "Letter CCLVI",
+    "recap": "",
+    "note": "Closing letters on the House of Lords debate over the peace.",
+    "anchor": "LETTER CCLVI BLACKHEATH, July 14, 1763 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 254,
+    "label": "Letter CCLVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLVII BLACKHEATH, August 1, 1763. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 255,
+    "label": "Letter CCLVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLVIII BLACKHEATH, August 22, 1763 MY DEAR FRIEND: You"
+   },
+   {
+    "i": 256,
+    "label": "Letter CCLIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLIX BLACKHEATH, September 1, 1763 MY DEAR FRIEND: Great"
+   },
+   {
+    "i": 257,
+    "label": "Letter CCLX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLX BLACKHEATH, September 30, 1763 MY DEAR FRIEND: You"
+   },
+   {
+    "i": 258,
+    "label": "Letter CCLXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXI BLACKHEATH, October 17, 1763 MY DEAR FRIEND: The"
+   },
+   {
+    "i": 259,
+    "label": "Letter CCLXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXII BATH, November 24, 1763 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 260,
+    "label": "Letter CCLXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXIII BATH, December 3, 1763. MY DEAR FRIEND: Last"
+   },
+   {
+    "i": 261,
+    "label": "Letter CCLXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXIV BATH, December 18, 1763 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 262,
+    "label": "Letter CCLXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXV BATH, December 24, 1763. DEAR FRIEND: I confess"
+   },
+   {
+    "i": 263,
+    "label": "Letter CCLXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXVI BATH, December 31, 1763 MY DEAR FRIEND: Gravenkop"
+   },
+   {
+    "i": 264,
+    "label": "Letter CCLXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXVII BLACKHEATH, July 20, 1764. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 265,
+    "label": "Letter CCLXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXVIII BLACKHEATH, July 27,1764 MY DEAR FRIEND: I received,"
+   },
+   {
+    "i": 266,
+    "label": "Letter CCLXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXIX BLACKHEATH, September 3, 1764. DEAR FRIEND: I have"
+   },
+   {
+    "i": 267,
+    "label": "Letter CCLXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXX BLACKHEATH, September 14, 1764 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 268,
+    "label": "Letter CCLXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXI BLACKHEATH, October 4, 1764. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 269,
+    "label": "Letter CCLXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXII LONDON, October 19, 1764. MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 270,
+    "label": "Letter CCLXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXIII BATH, November 10, 1764. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 271,
+    "label": "Letter CCLXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXIV LONDON, February 26, 1765 MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 272,
+    "label": "Letter CCLXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXV LONDON, April 22, 1765 MY DEAR FRIEND: The"
+   },
+   {
+    "i": 273,
+    "label": "Letter CCLXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXVI BLACKHEATH, July 2, 1765 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 274,
+    "label": "Letter CCLXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXVII BLACKHEATH, July 15, 1765 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 275,
+    "label": "Letter CCLXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXVIII BLACKHEATH, August 17, 1765 MY DEAR FRIEND: You"
+   },
+   {
+    "i": 276,
+    "label": "Letter CCLXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXIX BLACKHEATH, August 25, 1765 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 277,
+    "label": "Letter CCLXXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXX MY DEAR FRIEND: Your great character of Prince"
+   },
+   {
+    "i": 278,
+    "label": "Letter CCLXXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXI LONDON, October 25, 1765 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 279,
+    "label": "Letter CCLXXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXII BATH, November 28, 1765 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 280,
+    "label": "Letter CCLXXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXIII LONDON, December 27, 1765. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 281,
+    "label": "Letter CCLXXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXIV LONDON, February 11, 1766 MY DEAR FRIEND: I"
+   },
+   {
+    "i": 282,
+    "label": "Letter CCLXXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXV LONDON, March 17, 1766. MY DEAR FRIEND: You"
+   },
+   {
+    "i": 283,
+    "label": "Letter CCLXXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXVI BLACKHEATH, June 13, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 284,
+    "label": "Letter CCLXXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXVII BLACKHEATH, July 11, 1766. MY DEAR FRIEND: You"
+   },
+   {
+    "i": 285,
+    "label": "Letter CCLXXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXVIII BLACKHEATH, August 1, 1766. MY DEAR FRIEND: The"
+   },
+   {
+    "i": 286,
+    "label": "Letter CCLXXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCLXXXIX BLACKHEATH, August 14, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 287,
+    "label": "Letter CCXC",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXC BLACKHEATH, September 12, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 288,
+    "label": "Letter CCXCI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCI BLACKHEATH, September 30, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 289,
+    "label": "Letter CCXCII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCII LONDON, October 29, 7766. MY DEAR FRIEND: The"
+   },
+   {
+    "i": 290,
+    "label": "Letter CCXCIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCIII BATH, November 15, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 291,
+    "label": "Letter CCXCIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCIV BATH, December 9, 1766. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 292,
+    "label": "Letter CCXCV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCV LONDON, February 13, 1767. MY DEAR FRIEND: It"
+   },
+   {
+    "i": 293,
+    "label": "Letter CCXCVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCVI LONDON, March 3, 1767 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 294,
+    "label": "Letter CCXCVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCVII LONDON, April 6, 1767. MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 295,
+    "label": "Letter CCXCVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCVIII LONDON, May 5, 1767, MY DEAR FRIEND: By"
+   },
+   {
+    "i": 296,
+    "label": "Letter CCXCIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCXCIX LONDON, June 1, 1767. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 297,
+    "label": "Letter CCC",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCC BLACKHEATH, JULY 2, 1767. MY DEAR FRIEND: Though"
+   },
+   {
+    "i": 298,
+    "label": "Letter CCCI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCI BLACKHEATH, July 9, 1767. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 299,
+    "label": "Letter CCCII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCII LONDON, October 30, 1767. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 300,
+    "label": "Letter CCCIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCIII LONDON, November 3, 1767. MY DEAR FRIEND: Your"
+   },
+   {
+    "i": 301,
+    "label": "Letter CCCIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCIV BATH, September 19, 1767. MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 302,
+    "label": "Letter CC",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CC LONDON, March 26, 1754 MY DEAR FRIEND: Yesterday"
+   },
+   {
+    "i": 303,
+    "label": "Letter CCCVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCVI LONDON, January 29, 1768. MY DEAR FRIEND: Two"
+   },
+   {
+    "i": 304,
+    "label": "Letter CCCVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCVII LONDON, March 12, 1768. MY DEAR FRIEND: The"
+   },
+   {
+    "i": 305,
+    "label": "Letter CCCVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCVIII LONDON, March 15, 1768. MY DEAR FRIEND: This"
+   },
+   {
+    "i": 306,
+    "label": "Letter CCCIX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCIX LONDON, April 12, 1768. MY DEAR FRIEND: I"
+   },
+   {
+    "i": 307,
+    "label": "Letter CCCX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCX BATH, October 17, 1768. MY DEAR FRIEND. Your"
+   },
+   {
+    "i": 308,
+    "label": "Letter CCCXI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXI TO MRS. STANHOPE, THEN AT PARIS LONDON, March"
+   },
+   {
+    "i": 309,
+    "label": "Letter CCCXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXIV BATH, October 11, 1769. MADAM: Nobody can be"
+   },
+   {
+    "i": 310,
+    "label": "Letter CCCXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXVI BATH, November 5, 1769. MADAM: I remember very"
+   },
+   {
+    "i": 311,
+    "label": "Letter CCCXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXVII BATH, October 9, 1770. MADAM: I am extremely"
+   },
+   {
+    "i": 312,
+    "label": "Letter CCCXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXVIII BATH, November 4,1770 MADAM: The post has been"
+   },
+   {
+    "i": 313,
+    "label": "Letter CCCXX",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER CCCXX TO CHARLES AND PHILIP STANHOPE I RECEIVED a"
+   }
+  ]
+ }
+}

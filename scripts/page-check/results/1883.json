@@ -1,0 +1,148 @@
+{
+ "id": "1883",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Hook described only the title story, era was a place not a time, and one recap did not match its opening.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "presents a story collection as a single tale",
+   "old": "A landowner and his estranged wife clash over how to save famine-stricken peasants.",
+   "new": "Chekhov's stories of Russian lives, from a feuding landowner couple to a vain artist's wife and an ailing professor, told with quiet irony and compassion."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "a place, not an era, and not all stories are rural",
+   "old": "rural Russia",
+   "new": "Late 19th-century Russia"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with him going to say he is leaving",
+   "index": 2,
+   "part_field": "recap",
+   "old": "He goes to his wife's study to take over her relief records, and the tension between them sharpens.",
+   "new": "After their quarrel, he goes down to tell his wife he is going away, and the tension between them sharpens.",
+   "anchor": "After lunch I rubbed my hands, and thought I must"
+  }
+ ],
+ "page": {
+  "hook": "A landowner and his estranged wife clash over how to save famine-stricken peasants.",
+  "era": "rural Russia",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "grim",
+   "romantic"
+  ],
+  "pacing": "Long, talky scenes of brooding and bickering alternate with brisk outbursts and short provincial vignettes, so the collection moves at an unhurried, steady pace.",
+  "pace": 3,
+  "cast": [
+   "Pavel Andreitch, a landowner writing a railway history, who feels bound to take charge of famine relief",
+   "Natalya Gavrilovna, his estranged wife, who runs relief work from her downstairs rooms",
+   "Yevgraf Ivanovitch Shiryaev, a small farmer quick to rage and given to sighing over money",
+   "Olga Ivanovna, a young woman who craves celebrated artist friends and marries a plain doctor",
+   "Nikolay Stepanovitch, an ailing elderly professor and narrator, wearied by sleepless nights",
+   "Katya, a former actress and young family friend of the professor"
+  ],
+  "themes": [
+   "marriage",
+   "duty",
+   "loneliness",
+   "family",
+   "illusion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Letter Arrives",
+    "recap": "A landowner writing a railway history receives an anonymous letter about hunger in a distant village and feels uneasily pressed to act.",
+    "note": "",
+    "anchor": "“Not far from you--that is to say, in the village"
+   },
+   {
+    "i": 1,
+    "label": "An Invitation Upstairs",
+    "recap": "He asks his estranged wife to a consultation about relief work, and old resentments surface between them.",
+    "note": "",
+    "anchor": "“_Tres faciunt collegium_,” I said gaily. “What if we were"
+   },
+   {
+    "i": 2,
+    "label": "The Study Papers",
+    "recap": "He goes to his wife's study to take over her relief records, and the tension between them sharpens.",
+    "note": "",
+    "anchor": "After lunch I rubbed my hands, and thought I must"
+   },
+   {
+    "i": 3,
+    "label": "Dinner at the Farm",
+    "recap": "A stern farmer sits down to dinner with his family while his student son needs money, and tempers grow short.",
+    "note": "",
+    "anchor": "YEVGRAF IVANOVITCH SHIRYAEV, a small farmer, whose father, a parish"
+   },
+   {
+    "i": 4,
+    "label": "A Wedding Among Artists",
+    "recap": "Olga Ivanovna marries a plain doctor, surrounded by the famous artist friends whose company she craves.",
+    "note": "",
+    "anchor": "ALL Olga Ivanovna’s friends and acquaintances were at her wedding."
+   },
+   {
+    "i": 5,
+    "label": "Sleepless Nights",
+    "recap": "A retired professor, weary and unable to sleep, takes stock of his household's money worries and his absent daughter.",
+    "note": "",
+    "anchor": "THERE is in Russia an emeritus Professor Nikolay Stepanovitch, a"
+   },
+   {
+    "i": 6,
+    "label": "Evenings at the Villa",
+    "recap": "A sick professor spends his evenings at a young friend's villa, trading sharp remarks about colleagues, students and science over cards and wine.",
+    "note": "",
+    "anchor": "Coming in to us, he slowly takes off his gloves"
+   },
+   {
+    "i": 7,
+    "label": "Journey to Harkov",
+    "recap": "At his wife's request, the professor travels to Harkov to check on a suitor, feeling ill and bitter about his emptied life.",
+    "note": "",
+    "anchor": "As it would be useless to contend against my present"
+   },
+   {
+    "i": 8,
+    "label": "News of a Visitor",
+    "recap": "A letter announces that a grand uncle will visit the family's country house, and the household scrambles to prepare.",
+    "note": "",
+    "anchor": "AT the beginning of April in 1870 my mother, Klavdia"
+   },
+   {
+    "i": 9,
+    "label": "Shelter from Weather",
+    "recap": "Two hunters shelter in a peasant's barn and swap stories, beginning with a village woman who has never left her village.",
+    "note": "",
+    "anchor": "AT the furthest end of the village of Mironositskoe some"
+   },
+   {
+    "i": 10,
+    "label": "Lunch by the Window",
+    "recap": "With rain at the windows, guests at lunch talk of a cook's troubled romance, and one begins a long story about love.",
+    "note": "",
+    "anchor": "AT lunch next day there were very nice pies, crayfish,"
+   },
+   {
+    "i": 11,
+    "label": "The Newspaper List",
+    "recap": "A middle-class family's sleepy evening is interrupted when the husband picks up the newspaper to check the lottery list for their ticket.",
+    "note": "",
+    "anchor": "IVAN DMITRITCH, a middle-class man who lived with his family"
+   }
+  ]
+ }
+}

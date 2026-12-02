@@ -1,0 +1,952 @@
+{
+ "id": "12410",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook mentioned the edition's annotations. One note did not match its text and one note's wording depended on that error. Many part notes were empty, and one note described the text instead of the book.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition's annotation",
+   "old": "The medieval Venetian traveller's marvel-filled account of Cathay's cities, rivers and far Eastern kingdoms, richly annotated.",
+   "new": "The medieval Venetian traveller's marvel-filled account of Cathay's cities, rivers and far Eastern kingdoms."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is a note on farming and löss soil, not Kenjanfu",
+   "index": 4,
+   "part_field": "note",
+   "old": "Kenjanfu, the capital ruled by Mangalai, with its palace and silk trade.",
+   "new": "A note on north China's farming and its self-renewing löss soil.",
+   "anchor": "chap. xli. Agriculture may be said in N. China to"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Kenjanfu is not described earlier",
+   "index": 8,
+   "part_field": "note",
+   "old": "Kenjanfu described again, with its palace, silk and Mangalai's rule.",
+   "new": "Kenjanfu, with its palace, silk and Mangalai's rule.",
+   "anchor": "CHAPTER XLI. CONCERNING THE CITY OF KENJANFU. And when you"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 80,
+   "part_field": "note",
+   "old": "",
+   "new": "The Christian islands called Male and Female, where men and women live apart.",
+   "anchor": "CHAPTER XXXI. DISCOURSETH OF THE TWO ISLANDS CALLED MALE AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 81,
+   "part_field": "note",
+   "old": "",
+   "new": "Scotra, a Christian island with an archbishop, ambergris and salt fish.",
+   "anchor": "CHAPTER XXXII. CONCERNING THE ISLAND OF SCOTRA. When you leave"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 82,
+   "part_field": "note",
+   "old": "",
+   "new": "Madeigascar, a great island ruled by four elders.",
+   "anchor": "CHAPTER XXXIII. CONCERNING THE ISLAND OF MADEIGASCAR. Madeigascar is an"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 83,
+   "part_field": "note",
+   "old": "",
+   "new": "Zanghibar and its stout people, with a closing word on India as a whole.",
+   "anchor": "CHAPTER XXXIV. CONCERNING THE ISLAND OF ZANGHIBAR. A WORD ON"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 84,
+   "part_field": "note",
+   "old": "",
+   "new": "Abash, or Middle India, with its six kings, some Christian and some Saracen.",
+   "anchor": "CHAPTER XXXV. TREATING OF THE GREAT PROVINCE OF ABASH WHICH"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 85,
+   "part_field": "note",
+   "old": "",
+   "new": "Aden, its Soldan, and its port for the Indian trade.",
+   "anchor": "CHAPTER XXXVI. ACCOUNT OF THE CITY OF JUJU. When you"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 86,
+   "part_field": "note",
+   "old": "",
+   "new": "Esher, a port city under the Soldan of Aden.",
+   "anchor": "CHAPTER XXXVII. THE KINGDOM OF TAIANFU. After riding then those"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 87,
+   "part_field": "note",
+   "old": "",
+   "new": "Dufar, a fine seaport still within the province of Aden.",
+   "anchor": "CHAPTER XXXVIII. CONCERNING THE CASTLE OF CAICHU. On leaving Pianfu"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 88,
+   "part_field": "note",
+   "old": "",
+   "new": "Calatu and its gulf, a city subject to Hormos.",
+   "anchor": "CHAPTER XXXIX. HOW PRESTER JOHN TREATED THE GOLDEN KING HIS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 89,
+   "part_field": "note",
+   "old": "",
+   "new": "A return to Hormos and its Melic.",
+   "anchor": "CHAPTER XL. CONCERNING THE GREAT RIVER CARAMORAN AND THE CITY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "written about the text, not the book",
+   "index": 106,
+   "part_field": "note",
+   "old": "Begins the war between Alau and Barca, continuing beyond this chapter's opening.",
+   "new": "The war between Alau and Barca over a border province, and their battles.",
+   "anchor": "CHAPTER XXV. CONCERNING THE KINGDOM OF MELIBAR. Melibar is a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 107,
+   "part_field": "note",
+   "old": "",
+   "new": "How Totamangu came to rule the Tartars of the Ponent.",
+   "anchor": "CHAPTER XXIX. CONCERNING THE KINGDOM OF SEMENAT. Semenat is a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 108,
+   "part_field": "note",
+   "old": "",
+   "new": "The book's closing words, and why the Greater Sea is left undescribed.",
+   "anchor": "CHAPTER XXXIV. AND LAST CONCLUSION.[1] And now ye have heard"
+  }
+ ],
+ "page": {
+  "hook": "The medieval Venetian traveller's marvel-filled account of Cathay's cities, rivers and far Eastern kingdoms, richly annotated.",
+  "era": "13th-century Asia",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A talky, catalogue-like travelogue of cities, customs and trade, enlivened by a few vivid episodes, then dense editorial notes and reference matter in the closing stretch.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "travel",
+   "trade",
+   "empire",
+   "customs",
+   "geography"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part II",
+    "recap": "",
+    "note": "Opens the overland journey west and southwest of Cathay.",
+    "anchor": "PART II. _Journey to the West and South-West of Cathay._"
+   },
+   {
+    "i": 1,
+    "label": "Part III",
+    "recap": "",
+    "note": "Heads the southward journey through eastern Cathay and Manzi.",
+    "anchor": "PART III. _Journey Southward through Eastern Provinces of Cathay and"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Juju, the bridge city where the road forks west into Cathay and south toward Manzi.",
+    "anchor": "CHAPTER XXXVI. ACCOUNT OF THE CITY OF JUJU. When you"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Taianfu's wine and silk, Pianfu's trade, and the hunting preserve near Acbaluc.",
+    "anchor": "CHAPTER XXXVII. THE KINGDOM OF TAIANFU. After riding then those"
+   },
+   {
+    "i": 4,
+    "label": "Chap XLI",
+    "recap": "",
+    "note": "Kenjanfu, the capital ruled by Mangalai, with its palace and silk trade.",
+    "anchor": "chap. xli. Agriculture may be said in N. China to"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "The castle of Caichu, its painted hall of Golden Kings, and the Golden King's legend.",
+    "anchor": "CHAPTER XXXVIII. CONCERNING THE CASTLE OF CAICHU. On leaving Pianfu"
+   },
+   {
+    "i": 6,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Prester John holds the captured Golden King, has him herd cattle, then sends him home.",
+    "anchor": "CHAPTER XXXIX. HOW PRESTER JOHN TREATED THE GOLDEN KING HIS"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "The Caramoran River and the trade city of Cachanfu beyond it.",
+    "anchor": "CHAPTER XL. CONCERNING THE GREAT RIVER CARAMORAN AND THE CITY"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Kenjanfu described again, with its palace, silk and Mangalai's rule.",
+    "anchor": "CHAPTER XLI. CONCERNING THE CITY OF KENJANFU. And when you"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Cuncun, a wearisome forested mountain province reached after three days' travel west.",
+    "anchor": "CHAPTER XLII. CONCERNING THE PROVINCE OF CUNCUN, WHICH IS RIGHT"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Acbalec Manzi, a level province of ginger and grain, followed by more mountains.",
+    "anchor": "CHAPTER XLIII. CONCERNING THE PROVINCE OF ACBALEC MANZI. After you"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Sindafu, a divided walled city on a great river, with a toll-bridge and trade.",
+    "anchor": "CHAPTER XLIV. CONCERNING THE PROVINCE AND CITY OF SINDAFU. When"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Tebet's ravaged lands, burning canes, and a travellers' marriage custom.",
+    "anchor": "CHAPTER XLV. CONCERNING THE PROVINCE OF TEBET. After those five"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Further Tebet: gold dust, coral, great mastiffs and falcons.",
+    "anchor": "CHAPTER XLVI. FURTHER DISCOURSE CONCERNING TEBET. This province, called Tebet,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Caindu: lake pearls, turquoise, the lending of wives, and salt as small change.",
+    "anchor": "CHAPTER XLVII. CONCERNING THE PROVINCE OF CAINDU. CAINDU is a"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Carajan, its capital Yachi, salt, shell money and raw-meat eating customs.",
+    "anchor": "CHAPTER XLVIII. CONCERNING THE PROVINCE OF CARAJAN. When you have"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "The second city of Carajan, its gold, and giant serpents hunted with hidden blades.",
+    "anchor": "CHAPTER XLIX. CONCERNING A FURTHER PART OF THE PROVINCE OF"
+   },
+   {
+    "i": 17,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Zardandan's gold-toothed people, their customs, and sick-curing rites by conjurors.",
+    "anchor": "CHAPTER L. CONCERNING THE PROVINCE OF ZARDANDAN. When you have"
+   },
+   {
+    "i": 18,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "The Mien king vows vengeance against the Great Kaan and marches toward Vochan.",
+    "anchor": "CHAPTER LI. WHEREIN IS RELATED HOW THE KING OF MIEN"
+   },
+   {
+    "i": 19,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "The Vochan battle: Tartars tie their horses, shoot the elephants, and rout the Mien army.",
+    "anchor": "CHAPTER LII. OF THE BATTLE THAT WAS FOUGHT BY THE"
+   },
+   {
+    "i": 20,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "A long downhill ride, a silver-for-gold market, and wild country leading toward Amien.",
+    "anchor": "CHAPTER LIII. OF THE GREAT DESCENT THAT LEADS TOWARDS THE"
+   },
+   {
+    "i": 21,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "The city of Mien with its gold and silver towers, and the tale of the jugglers who took it.",
+    "anchor": "CHAPTER LIV. CONCERNING THE CITY OF MIEN, AND THE TWO"
+   },
+   {
+    "i": 22,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "Bangala: wild cattle, cotton and spices, and a trade in eunuchs and slaves.",
+    "anchor": "CHAPTER LV. CONCERNING THE PROVINCE OF BANGALA. Bangala is a"
+   },
+   {
+    "i": 23,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "Caugigu, a king with hundreds of wives, and people tattooed in patterned designs.",
+    "anchor": "CHAPTER LVI. DISCOURSES OF THE PROVINCE OF CAUGIGU. Caugigu is"
+   },
+   {
+    "i": 24,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Anin, a province of horses and silver ornaments, with eastward travel distances.",
+    "anchor": "CHAPTER LVII. CONCERNING THE PROVINCE OF ANIN. Anin is a"
+   },
+   {
+    "i": 25,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Coloman: tall brown-skinned soldiers, bones kept in mountain caves, and porcelain-shell money.",
+    "anchor": "CHAPTER LVIII. CONCERNING THE PROVINCE OF COLOMAN. Coloman is a"
+   },
+   {
+    "i": 26,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Cuiju along a river: lions, hunting dogs, silk trade, and the road back to Sindafu.",
+    "anchor": "CHAPTER LIX. CONCERNING THE PROVINCE OF CUIJU. Cuiju is a"
+   },
+   {
+    "i": 27,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Cacanfu and Changlu: burning the dead, and salt made from earth.",
+    "anchor": "CHAPTER LX. CONCERNING THE CITIES OF CACANFU AND OF CHANGLU."
+   },
+   {
+    "i": 28,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "Chinangli and Tadinfu, and Litan's rebellion, put down by two Mongol Barons.",
+    "anchor": "CHAPTER LXI. CONCERNING THE CITY OF CHINANGLI, AND THAT OF"
+   },
+   {
+    "i": 29,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "Sinjumatu, where a river is split to carry boats east and west.",
+    "anchor": "CHAPTER LXII. CONCERNING THE NOBLE CITY OF SINJUMATU. On leaving"
+   },
+   {
+    "i": 30,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Linju and Piju: rich river cities, abundant game, and the entrance into Manzi.",
+    "anchor": "CHAPTER LXIII. CONCERNING THE CITIES OF LINJU AND PIJU. On"
+   },
+   {
+    "i": 31,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Siju and the Caramoran river, with a fleet of 15,000 vessels for the Kaan's troops.",
+    "anchor": "CHAPTER LXIV. CONCERNING THE CITY OF SIJU, AND THE GREAT"
+   },
+   {
+    "i": 32,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "King Facfur of Manzi, the astrologers' warning, and Bayan Hundred-Eyes taking Kinsay.",
+    "anchor": "CHAPTER LXV. HOW THE GREAT KAAN CONQUERED THE PROVINCE OF"
+   },
+   {
+    "i": 33,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "Coiganju: a large river city of shipping, salt and government, with heavy revenue.",
+    "anchor": "CHAPTER LXVI. CONCERNING THE CITY OF COIGANJU. Coiganju is, as"
+   },
+   {
+    "i": 34,
+    "label": "Chapter LXVII",
+    "recap": "",
+    "note": "Paukin and Cayu: causeway cities with silk, plentiful fish and very cheap game.",
+    "anchor": "CHAPTER LXVII. OF THE CITIES OF PAUKIN AND CAYU. When"
+   },
+   {
+    "i": 35,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "Tiju, Tinju and Yanju: salt production, the nearby sea, and Marco governing Yanju three years.",
+    "anchor": "CHAPTER LXVIII. OF THE CITIES OF TIJU, TINJU, AND YANJU."
+   },
+   {
+    "i": 36,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Nanghin province of silk, cheap grain and lions, with a short opening toward Saianfu.",
+    "anchor": "CHAPTER LXIX. CONCERNING THE CITY OF NANGHIN. Nanghin is a"
+   },
+   {
+    "i": 37,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "Polo's engineers build trebuchets whose stones frighten Saianfu's garrison into surrender.",
+    "anchor": "CHAPTER LXX. CONCERNING THE VERY NOBLE CITY OF SAIANFU, AND"
+   },
+   {
+    "i": 38,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "Sinju's shipping and trade, the vast Kian river, and cane tow-lines hauling boats upstream.",
+    "anchor": "CHAPTER LXXI. CONCERNING THE CITY OF SINJU AND THE GREAT"
+   },
+   {
+    "i": 39,
+    "label": "Chapter LXXII",
+    "recap": "",
+    "note": "Caiju, a rice port on the Kiang, its canal to Cambaluc, and an island monastery.",
+    "anchor": "CHAPTER LXXII. CONCERNING THE CITY OF CAIJU. Caiju is a"
+   },
+   {
+    "i": 40,
+    "label": "Chapter LXXIII",
+    "recap": "",
+    "note": "Chinghianfu, whose two Nestorian churches were founded by a Christian governor sent by the Kaan.",
+    "anchor": "CHAPTER LXXIII. OF THE CITY OF CHINGHIANFU. Chinghianfu is a"
+   },
+   {
+    "i": 41,
+    "label": "Chapter LXXIV",
+    "recap": "",
+    "note": "Chinginju, where Alan soldiers are slain by townspeople and Bayan's reprisal destroys the city.",
+    "anchor": "CHAPTER LXXIV. OF THE CITY OF CHINGINJU AND THE SLAUGHTER"
+   },
+   {
+    "i": 42,
+    "label": "Chapter LXXV",
+    "recap": "",
+    "note": "Suju's bridges, silk, rhubarb and ginger, with brief notes on smaller Manzi cities.",
+    "anchor": "CHAPTER LXXV. OF THE NOBLE CITY OF SUJU. Suju is"
+   },
+   {
+    "i": 43,
+    "label": "Chapter LXXVI",
+    "recap": "",
+    "note": "Kinsay's twelve guilds, lake palaces, baths, fire watch, hospitals and the Kaan's garrisons.",
+    "anchor": "CHAPTER LXXVI. DESCRIPTION OF THE GREAT CITY OF KINSAY, WHICH"
+   },
+   {
+    "i": 44,
+    "label": "Chapter LXXVII",
+    "recap": "",
+    "note": "Kinsay's markets, pleasure boats, courtesans, and King Facfur's former palace.",
+    "anchor": "CHAPTER LXXVII. [FURTHER PARTICULARS CONCERNING THE GREAT CITY OF KINSAY.{1}]"
+   },
+   {
+    "i": 45,
+    "label": "Chapter LXXVIII",
+    "recap": "",
+    "note": "Kinsay's salt and trade revenues, with the Polos' assessment of the vast sums collected.",
+    "anchor": "CHAPTER LXXVIII. TREATING OF THE GREAT YEARLY REVENUE THAT THE"
+   },
+   {
+    "i": 46,
+    "label": "Chapter LXXIX",
+    "recap": "",
+    "note": "A southeast journey through Tanpiju, Vuju, Ghiuju, Changshan and Cuju.",
+    "anchor": "CHAPTER LXXIX. OF THE CITY OF TANPIJU AND OTHERS. When"
+   },
+   {
+    "i": 47,
+    "label": "Chapter LXXX",
+    "recap": "",
+    "note": "The kingdom of Fuju, its cannibal hill tribes, Kelinfu's bridges, and Unken's sugar refining.",
+    "anchor": "CHAPTER LXXX. CONCERNING THE KINGDOM OF FUJU. On leaving Cuju,"
+   },
+   {
+    "i": 48,
+    "label": "Chapter LXXXI",
+    "recap": "",
+    "note": "Fuju's great river, its sugar and pearl trade, and Indian ships arriving by way of Zayton.",
+    "anchor": "CHAPTER LXXXI. CONCERNING THE GREATNESS OF THE CITY OF FUJU."
+   },
+   {
+    "i": 49,
+    "label": "Chapter LXXXII",
+    "recap": "",
+    "note": "Zayton's haven, customs and freight charges, porcelain at Tyunju, and a closing note on India.",
+    "anchor": "CHAPTER LXXXII. OF THE CITY AND GREAT HAVEN OF ZAYTON."
+   },
+   {
+    "i": 50,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Merchant ships of Manzi for the Indian seas: construction, crews, cabins and repair.",
+    "anchor": "CHAPTER I. OF THE MERCHANT SHIPS OF MANZI THAT SAIL"
+   },
+   {
+    "i": 51,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Chipangu (Japan): its wealth, gold-roofed palace and pearls, and the Kaan's fleet sent against it.",
+    "anchor": "CHAPTER II. DESCRIPTION OF THE ISLAND OF CHIPANGU, AND THE"
+   },
+   {
+    "i": 52,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Aftermath of the invasion: the shipwrecked army's fate, invulnerable amulets, and notes on Kublai's Japan campaigns.",
+    "anchor": "CHAPTER III. WHAT FURTHER CAME OF THE GREAT KAAN’S EXPEDITION"
+   },
+   {
+    "i": 53,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Many-armed idols, cannibalism on Eastern islands, the Sea of Chin, and the route back to Zayton.",
+    "anchor": "CHAPTER IV. CONCERNING THE FASHION OF THE IDOLS. Now you"
+   },
+   {
+    "i": 54,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Chamba: its tribute of elephants, the king's large family, and notes on Champa.",
+    "anchor": "CHAPTER V. OF THE GREAT COUNTRY CALLED CHAMBA. You must"
+   },
+   {
+    "i": 55,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The great island of Java: its spices and treasure, and Kublai's failed attempt.",
+    "anchor": "CHAPTER VI. CONCERNING THE GREAT ISLAND OF JAVA. When you"
+   },
+   {
+    "i": 56,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Sondur, Condur and Locac, with notes identifying them as Pulo Condore and Siam.",
+    "anchor": "CHAPTER VII. WHEREIN THE ISLES OF SONDUR AND CONDUR ARE"
+   },
+   {
+    "i": 57,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Pentam island and the city of Malaiur, with notes on the straits.",
+    "anchor": "CHAPTER VIII. OF THE ISLAND CALLED PENTAM, AND THE CITY"
+   },
+   {
+    "i": 58,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Java the Less (Sumatra): its eight kingdoms, the unicorn, and fake pygmies.",
+    "anchor": "CHAPTER IX. CONCERNING THE ISLAND OF JAVA THE LESS. THE"
+   },
+   {
+    "i": 59,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Samara's wine-palms and Dagroian's funeral cannibalism, with notes on Sumatran cities.",
+    "anchor": "CHAPTER X. THE KINGDOMS OF SAMARA AND DAGROIAN. So you"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Lambri and Fansur: camphor, brazil, tailed men and flour-bearing trees.",
+    "anchor": "CHAPTER XI. OF THE KINGDOMS OF LAMBRI AND FANSUR. When"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Necuveran, an island of naked people rich in woods and spices; notes on the Nicobars.",
+    "anchor": "CHAPTER XII. CONCERNING THE ISLAND OF NECUVERAN. When you leave"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Angamanain, a large island of dog-headed cannibals; notes on the Andamans.",
+    "anchor": "CHAPTER XIII. CONCERNING THE ISLAND OF ANGAMANAIN. Angamanain is a"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Ceylon's size and king, its great ruby, and notes on its name and history.",
+    "anchor": "CHAPTER XIV. CONCERNING THE ISLAND OF SEILAN. When you leave"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Sagamoni Borcan's legend of a renouncing prince, Adam's relics, and the Kaan's embassy.",
+    "anchor": "CHAPTER XV. THE SAME CONTINUED. THE HISTORY OF SAGAMONI BORCAN"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Maabar, its five brother kings, and the pearl fishery in the gulf off Ceylon.",
+    "anchor": "CHAPTER XVI. CONCERNING THE GREAT PROVINCE OF MAABAR, WHICH IS"
+   },
+   {
+    "i": 66,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Maabar customs: nakedness, the king's jewels and wives, self-sacrifice rites, horse trade and diet.",
+    "anchor": "CHAPTER XVII. CONTINUES TO SPEAK OF THE PROVINCE OF MAABAR."
+   },
+   {
+    "i": 67,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The shrine of St. Thomas, its pilgrims and miracles, and the legend of his death.",
+    "anchor": "CHAPTER XVIII. DISCOURSING OF THE PLACE WHERE LIETH THE BODY"
+   },
+   {
+    "i": 68,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Mutfili, its queen, and diamonds gathered from torrents and by eagles.",
+    "anchor": "CHAPTER XIX. CONCERNING THE KINGDOM OF MUTFILI. When you leave"
+   },
+   {
+    "i": 69,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Lar, the Abraiaman merchants, their omens, and their ascetic and dietary customs.",
+    "anchor": "CHAPTER XX. CONCERNING THE PROVINCE OF LAR WHENCE THE BRAHMINS"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Cail, its king, a mother who restrains her sons, and betel chewing.",
+    "anchor": "CHAPTER XXI. CONCERNING THE CITY OF CAIL. Cail is a"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Coilum: brazil, ginger, pepper, indigo, heat, and local marriage customs.",
+    "anchor": "CHAPTER XXII. OF THE KINGDOM OF COILUM. When you quit"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Comari near Cape Comorin, its wild beasts, and the low Pole Star.",
+    "anchor": "CHAPTER XXIII. OF THE COUNTRY CALLED COMARI. Comari is a"
+   },
+   {
+    "i": 73,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Eli, with no harbour, and its habit of plundering ships blown off course.",
+    "anchor": "CHAPTER XXIV. CONCERNING THE KINGDOM OF ELI. Eli is a"
+   },
+   {
+    "i": 74,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Melibar: corsair fleets, spices and trade, and Chinese links to the coast.",
+    "anchor": "CHAPTER XXV. CONCERNING THE KINGDOM OF MELIBAR. Melibar is a"
+   },
+   {
+    "i": 75,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Gozurat: pirates, tall cotton trees, and embroidered leather goods.",
+    "anchor": "CHAPTER XXVI. CONCERNING THE KINGDOM OF GOZURAT. Gozurat is a"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Tana: brown incense, trade, and corsairs who share plunder with the king.",
+    "anchor": "CHAPTER XXVII. CONCERNING THE KINGDOM OF TANA. Tana is a"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Cambaet, a trading land of indigo, buckram and hides, with no pirates.",
+    "anchor": "CHAPTER XXVIII. CONCERNING THE KINGDOM OF CAMBAET. Cambaet is a"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Semenat, a trading realm, and the temple and famous gates of Somnath.",
+    "anchor": "CHAPTER XXIX. CONCERNING THE KINGDOM OF SEMENAT. Semenat is a"
+   },
+   {
+    "i": 79,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Kesmacoran, its mixed people, and where India ends to the west.",
+    "anchor": "CHAPTER XXX. CONCERNING THE KINGDOM OF KESMACORAN. Kesmacoran is a"
+   },
+   {
+    "i": 80,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXI. DISCOURSETH OF THE TWO ISLANDS CALLED MALE AND"
+   },
+   {
+    "i": 81,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXII. CONCERNING THE ISLAND OF SCOTRA. When you leave"
+   },
+   {
+    "i": 82,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIII. CONCERNING THE ISLAND OF MADEIGASCAR. Madeigascar is an"
+   },
+   {
+    "i": 83,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIV. CONCERNING THE ISLAND OF ZANGHIBAR. A WORD ON"
+   },
+   {
+    "i": 84,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXV. TREATING OF THE GREAT PROVINCE OF ABASH WHICH"
+   },
+   {
+    "i": 85,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVI. ACCOUNT OF THE CITY OF JUJU. When you"
+   },
+   {
+    "i": 86,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVII. THE KINGDOM OF TAIANFU. After riding then those"
+   },
+   {
+    "i": 87,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVIII. CONCERNING THE CASTLE OF CAICHU. On leaving Pianfu"
+   },
+   {
+    "i": 88,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIX. HOW PRESTER JOHN TREATED THE GOLDEN KING HIS"
+   },
+   {
+    "i": 89,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XL. CONCERNING THE GREAT RIVER CARAMORAN AND THE CITY"
+   },
+   {
+    "i": 90,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Book IV opens with Caidu, the Great Kaan's rebellious nephew, and their long feud.",
+    "anchor": "CHAPTER I. OF THE MERCHANT SHIPS OF MANZI THAT SAIL"
+   },
+   {
+    "i": 91,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Battles between Caidu's forces and the Great Kaan's sons, told in formulaic terms.",
+    "anchor": "CHAPTER II. DESCRIPTION OF THE ISLAND OF CHIPANGU, AND THE"
+   },
+   {
+    "i": 92,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Caidu's daughter Aijaruc, who challenges suitors to wrestling and wins their horses.",
+    "anchor": "CHAPTER IV. CONCERNING THE FASHION OF THE IDOLS. Now you"
+   },
+   {
+    "i": 93,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Abaga sends his son Argon to guard the frontier against Caidu.",
+    "anchor": "CHAPTER V. OF THE GREAT COUNTRY CALLED CHAMBA. You must"
+   },
+   {
+    "i": 94,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argon learns of his father's death and his uncle's seizure of the throne.",
+    "anchor": "CHAPTER VI. CONCERNING THE GREAT ISLAND OF JAVA. When you"
+   },
+   {
+    "i": 95,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Acomat's defiant reply to Argon's envoys demanding the throne.",
+    "anchor": "CHAPTER XI. OF THE KINGDOMS OF LAMBRI AND FANSUR. When"
+   },
+   {
+    "i": 96,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Battle between Argon and Acomat, ending with Argon taken prisoner.",
+    "anchor": "CHAPTER XII. CONCERNING THE ISLAND OF NECUVERAN. When you leave"
+   },
+   {
+    "i": 97,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "An aged baron moves to free the captive Argon from his chains.",
+    "anchor": "CHAPTER XIII. CONCERNING THE ISLAND OF ANGAMANAIN. Angamanain is a"
+   },
+   {
+    "i": 98,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Argon's captors swear fealty, kill the Melic, and Argon regains command.",
+    "anchor": "CHAPTER XIV. CONCERNING THE ISLAND OF SEILAN. When you leave"
+   },
+   {
+    "i": 99,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Argon's barons pay homage; his reign and death are briefly recounted.",
+    "anchor": "CHAPTER XVII. CONTINUES TO SPEAK OF THE PROVINCE OF MAABAR."
+   },
+   {
+    "i": 100,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Kiacatu seizes the throne after Argon's death and is later poisoned.",
+    "anchor": "CHAPTER XVIII. DISCOURSING OF THE PLACE WHERE LIETH THE BODY"
+   },
+   {
+    "i": 101,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Baidu takes the throne, then is defeated and killed by Casan.",
+    "anchor": "CHAPTER XIX. CONCERNING THE KINGDOM OF MUTFILI. When you leave"
+   },
+   {
+    "i": 102,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "King Conchi of the far north, his felt-idol religion, and dog-sledge travel over marsh and ice.",
+    "anchor": "CHAPTER XX. CONCERNING THE PROVINCE OF LAR WHENCE THE BRAHMINS"
+   },
+   {
+    "i": 103,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "The Land of Darkness, a northern region of perpetual gloom, and its silent fur trade.",
+    "anchor": "CHAPTER XXI. CONCERNING THE CITY OF CAIL. Cail is a"
+   },
+   {
+    "i": 104,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Rosia: its tall Christian people, rich furs and silver mines, and the province of Lac.",
+    "anchor": "CHAPTER XXII. OF THE KINGDOM OF COILUM. When you quit"
+   },
+   {
+    "i": 105,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The Tartars of the Ponent and the succession of their lords, from Sain onward.",
+    "anchor": "CHAPTER XXIV. CONCERNING THE KINGDOM OF ELI. Eli is a"
+   },
+   {
+    "i": 106,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Begins the war between Alau and Barca, continuing beyond this chapter's opening.",
+    "anchor": "CHAPTER XXV. CONCERNING THE KINGDOM OF MELIBAR. Melibar is a"
+   },
+   {
+    "i": 107,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIX. CONCERNING THE KINGDOM OF SEMENAT. Semenat is a"
+   },
+   {
+    "i": 108,
+    "label": "Chapter XXXIV — And Last",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIV. AND LAST CONCLUSION.[1] And now ye have heard"
+   }
+  ]
+ }
+}

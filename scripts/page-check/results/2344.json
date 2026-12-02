@@ -1,0 +1,103 @@
+{
+ "id": "2344",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook said the parcel was sent to Holmes, and the cast named the culprit.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the parcel goes to Miss Cushing, not to Holmes",
+   "old": "On a sweltering August day, a letter and a parcel arrive for Holmes, and a shocking delivery promises a puzzle no one expected.",
+   "new": "On a sweltering August day, Holmes takes up the case of a strange parcel mailed to a quiet spinster in Croydon."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "names the culprit, who only appears in the closing statement",
+   "index": 5,
+   "old": "Jim Browner, a Liverpool ship's steward with a hard-drinking, violent temper",
+   "new": ""
+  }
+ ],
+ "page": {
+  "hook": "On a sweltering August day, a letter and a parcel arrive for Holmes, and a shocking delivery promises a puzzle no one expected.",
+  "era": "Victorian London, August heat",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "A slow, talky opening gives way to brisk dialogue and grim deduction, closing on a long, urgent confession that keeps the short story moving.",
+  "pace": 4,
+  "cast": [
+   "Sherlock Holmes, consulting detective who reads people's thoughts from their faces",
+   "Dr. Watson, his friend and narrator, a former army doctor",
+   "Lestrade, a sharp, ferret-like Scotland Yard detective",
+   "Miss Susan Cushing, a placid, retired spinster living in Croydon",
+   "Sarah Cushing, Miss Cushing's sister, living in Wallington",
+   "Jim Browner, a Liverpool ship's steward with a hard-drinking, violent temper"
+  ],
+  "themes": [
+   "jealousy",
+   "deduction",
+   "family",
+   "guilt",
+   "revenge"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Stifling August Morning",
+    "recap": "Holmes and Watson idle in a hot Baker Street flat, bored by the summer and with no case to occupy them.",
+    "note": "",
+    "anchor": "It was a blazing hot day in August. Baker Street"
+   },
+   {
+    "i": 1,
+    "label": "A Newspaper Paragraph",
+    "recap": "Holmes has Watson read aloud a newspaper report about a strange packet sent to a retired spinster in Croydon.",
+    "note": "",
+    "anchor": "\"It was very superficial, my dear Watson, I assure you."
+   },
+   {
+    "i": 2,
+    "label": "Examining the Yellow Box",
+    "recap": "In the garden, Holmes studies the string, wrapper, box and grisly contents, and insists the matter is no practical joke.",
+    "note": "",
+    "anchor": "It was a small shed in the narrow garden which"
+   },
+   {
+    "i": 3,
+    "label": "Questions for Miss Cushing",
+    "recap": "Holmes questions the placid Miss Cushing about her household and family, growing suddenly intent as he studies her.",
+    "note": "",
+    "anchor": "\"I am coming to be of the same opinion, Miss"
+   },
+   {
+    "i": 4,
+    "label": "A Day of Inquiry",
+    "recap": "After a day of inquiries, Holmes privately passes a name to Lestrade and insists his own part be kept quiet.",
+    "note": "",
+    "anchor": "\"That is the name,\" he said. \"You cannot effect an"
+   },
+   {
+    "i": 5,
+    "label": "Reasoning Backward",
+    "recap": "Over cigars, Holmes explains to Watson the chain of small clues that led him to his conclusion.",
+    "note": "",
+    "anchor": "\"The case,\" said Sherlock Holmes as we chatted over our"
+   },
+   {
+    "i": 6,
+    "label": "A Written Statement",
+    "recap": "Lestrade brings a sworn statement from the man he arrested, explaining the quarrel behind the packet.",
+    "note": "",
+    "anchor": "\"Hum! The investigation really was a very simple one,\" remarked"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "17393",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, corrected the introduction note's date and removed its edition reference, and retitled part 2 to the poem that actually begins there.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian England, 1850s"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the reclassification came thirteen years after 1855; also mentions the edition",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The 1898 editors explain how Browning in 1855 separated his simpler lyrics from the blank-verse character monologues, and describe the editorial conventions used in this text.",
+   "new": "An introduction on how Browning later sorted his simpler lyrics apart from the character monologues of Men and Women.",
+   "anchor": "Thirteen years after the publication, in 1855, of the Poems,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the Valladolid text is How It Strikes a Contemporary",
+   "index": 2,
+   "part_field": "label",
+   "old": "Johannes Agricola in Meditation",
+   "new": "How It Strikes a Contemporary",
+   "anchor": "You saw go up and down Valladolid, A man of"
+  }
+ ],
+ "page": {
+  "hook": "Browning's dramatic monologues, where painters, priests, and lovers reveal themselves in unguarded speech.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Talky and unhurried: the editors' prose is discursive and ornate, and the monologues shift between brisk dialogue and long, dense reflection.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "art",
+   "doubt",
+   "mortality",
+   "love"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editors' Introduction",
+    "recap": "The 1898 editors explain how Browning in 1855 separated his simpler lyrics from the blank-verse character monologues, and describe the editorial conventions used in this text.",
+    "note": "",
+    "anchor": "Thirteen years after the publication, in 1855, of the Poems,"
+   },
+   {
+    "i": 1,
+    "label": "Transcendentalism",
+    "recap": "A poet urges a fellow poet to give up bare abstract thought for the concrete images of song, pointing to a boy's face above a harp.",
+    "note": "",
+    "anchor": "Stop playing, poet! May a brother speak? 'Tis you speak,"
+   },
+   {
+    "i": 2,
+    "label": "Johannes Agricola in Meditation",
+    "recap": "A townsman recalls a watchful, secretive man of Valladolid who seemed to report every act to the King, and whose true life stayed unknown.",
+    "note": "",
+    "anchor": "You saw go up and down Valladolid, A man of"
+   },
+   {
+    "i": 3,
+    "label": "An Epistle of Karshish",
+    "recap": "An Arab physician writes to his master about a patient, Lazarus, who claims to have been raised from the dead and lives in a strange calm.",
+    "note": "",
+    "anchor": "Karshish, the picker-up of learning's crumbs, The not-incurious in God's"
+   },
+   {
+    "i": 4,
+    "label": "Fra Lippo Lippi",
+    "recap": "A monk-painter caught by night watchmen talks his way out, defending his realism and his youthful life against the Church's ideals of the soul.",
+    "note": "",
+    "anchor": "1 am poor brother Lippo, by your leave! You need"
+   },
+   {
+    "i": 5,
+    "label": "Bishop Blougram's Apology",
+    "recap": "Over wine, a bishop argues with a skeptical young writer that faith suits his worldly life better than doubt, and defends his comfortable position.",
+    "note": "",
+    "anchor": "No more wine? then we'll push back chairs and talk."
+   },
+   {
+    "i": 6,
+    "label": "Cleon",
+    "recap": "A Greek poet answers a royal patron's letter on fame and death, arguing that his achievements are great but that mortality brings bitter regret.",
+    "note": "",
+    "anchor": "Cleon the poet (from the sprinkled isles, Lily on lily,"
+   },
+   {
+    "i": 7,
+    "label": "One Word More",
+    "recap": "Browning addresses his wife as he closes the collection, contrasting public praise of his poems with the private love that inspired them.",
+    "note": "",
+    "anchor": "I There they are, my fifty men and women Naming"
+   }
+  ]
+ }
+}

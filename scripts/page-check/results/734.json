@@ -1,0 +1,157 @@
+{
+ "id": "734",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Three part titles were cut off or garbled, one note described the previous chapter, and the era was too narrow for the volume's span.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Justinian's buildings are covered in the previous chapter, not this one",
+   "index": 2,
+   "part_field": "note",
+   "old": "Justinian's building program, then Belisarius's conquest of Africa and the reconquest of Italy, including the siege of Rome.",
+   "new": "Belisarius's character and campaigns: the conquest of Vandal Africa and the reconquest of Sicily, Naples and Rome, including the siege of Rome.",
+   "anchor": "Chapter XLI: Conquests Of Justinian, Character Of Balisarius.—Part I. Conquests Of Justinian In The West.—Character And First Campaigns Of Belisarius—He Invades And Subdues The Vandal Kingdom Of Africa—His Triumph.—The Gothic War.—He Recovers Sicily, Naples, And Rome.—Siege Of Rome By The Goths.—Their Retreat And Losses.—Surrender Of Ravenna.—Glory Of Belisarius.—His Domestic Shame And Misfortunes. When Justinian ascended"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter XLIII — Last Victory And Death Of Belisarius, Death Of",
+   "new": "Chapter XLIII — Last Victory And Death Of Belisarius, Death Of Justinian.—Part I",
+   "anchor": "Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part I. Rebellions Of Africa.—Restoration Of The Gothic Kingdom By Totila.—Loss And Recovery Of Rome.—Final Conquest Of Italy By Narses.—Extinction Of The Ostrogoths.—Defeat Of The Franks And Alemanni.—Last Victory, Disgrace, And Death Of Belisarius.—Death And Character Of Justinian.—Comet, Earthquakes, And Plague. The review of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled footnote fragment, not a title",
+   "index": 6,
+   "part_field": "label",
+   "old": "Section 61 — W",
+   "new": "Chapter XLIV — Idea Of The Roman Jurisprudence (continued)",
+   "anchor": "Section 61—W.] 106 (return) [ By Justinian, the old law,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter XLVIII — Succession And Characters Of The Greek Emperors.—Part",
+   "new": "Chapter XLVIII — Succession And Characters Of The Greek Emperors.—Part I",
+   "anchor": "Chapter XLVIII: Succession And Characters Of The Greek Emperors.—Part I. Plan Of The Two Last Volumes.—Succession And Characters Of The Greek Emperors Of Constantinople, From The Time Of Heraclius To The Latin Conquest. I have"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the volume runs from the late 5th century to the 12th",
+   "old": "6th-century Rome and Byzantium",
+   "new": "Late antiquity to medieval Byzantium"
+  }
+ ],
+ "page": {
+  "hook": "Gibbon traces Gothic Italy, Justinian's reign, and the empire's long twilight in the East.",
+  "era": "6th-century Rome and Byzantium",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "Gibbon's ornate, learned prose moves in broad summaries and long digressions on law, doctrine and peoples, quickening into vivid battles, intrigues and anecdotes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "empire",
+   "war",
+   "law",
+   "faith",
+   "power"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter XXXIX — Gothic Kingdom Of Italy.—Part I",
+    "recap": "",
+    "note": "Theodoric's rise, conquest of Italy and peaceful rule; Boethius and the king's remorse and death.",
+    "anchor": "Chapter XXXIX: Gothic Kingdom Of Italy.—Part I. Zeno And Anastasius,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XL — Reign Of Justinian.—Part I",
+    "recap": "",
+    "note": "Justin's and Justinian's rise, Theodora's career, the circus factions, and the Nika sedition in Constantinople.",
+    "anchor": "Chapter XL: Reign Of Justinian.—Part I. Elevation Of Justin The Elder.—Reign Of Justinian.—I. The Empress Theodora.—II. Factions Of The Circus, And Sedition Of Constantinople.—III. Trade And Manufacture Of Silk.—IV. Finances And Taxes.—V. Edifices Of Justinian.—Church Of St. Sophia.—Fortifications And Frontiers Of The Eastern Empire.—Abolition Of The Schools Of Athens, And The Consulship Of Rome. The"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XLI — Conquests Of Justinian, Character Of Balisarius.—Part I",
+    "recap": "",
+    "note": "Justinian's building program, then Belisarius's conquest of Africa and the reconquest of Italy, including the siege of Rome.",
+    "anchor": "Chapter XLI: Conquests Of Justinian, Character Of Balisarius.—Part I. Conquests Of Justinian In The West.—Character And First Campaigns Of Belisarius—He Invades And Subdues The Vandal Kingdom Of Africa—His Triumph.—The Gothic War.—He Recovers Sicily, Naples, And Rome.—Siege Of Rome By The Goths.—Their Retreat And Losses.—Surrender Of Ravenna.—Glory Of Belisarius.—His Domestic Shame And Misfortunes. When Justinian ascended"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XLII — State Of The Barbaric World.—Part I",
+    "recap": "",
+    "note": "Surveys the Lombards, Sclavonians, Bulgarians, Turks and Avars, then Chosroes's Persian wars, the Lazic war and Ethiopia.",
+    "anchor": "Chapter XLII: State Of The Barbaric World.—Part I. State Of The Barbaric World.—Establishment Of The Lombards On the Danube.—Tribes And Inroads Of The Sclavonians.—Origin, Empire, And Embassies Of The Turks.—The Flight Of The Avars.—Chosroes I, Or Nushirvan, King Of Persia.—His Prosperous Reign And Wars With The Romans.—The Colchian Or Lazic War.—The Æthiopians. Our estimate of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XLIII — Last Victory And Death Of Belisarius, Death Of",
+    "recap": "",
+    "note": "African revolts, Totila's revival of the Gothic kingdom, the loss of Rome, and Belisarius's failed relief; later Narses defeats Totila.",
+    "anchor": "Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian.—Part I. Rebellions Of Africa.—Restoration Of The Gothic Kingdom By Totila.—Loss And Recovery Of Rome.—Final Conquest Of Italy By Narses.—Extinction Of The Ostrogoths.—Defeat Of The Franks And Alemanni.—Last Victory, Disgrace, And Death Of Belisarius.—Death And Character Of Justinian.—Comet, Earthquakes, And Plague. The review of the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XLIV — Idea Of The Roman Jurisprudence.—Part I",
+    "recap": "",
+    "note": "Roman law from the Kings to Justinian's codification under Tribonian, with paternal power, marriage, property and contracts.",
+    "anchor": "Chapter XLIV: Idea Of The Roman Jurisprudence.—Part I. Idea Of The Roman Jurisprudence.—The Laws Of The Kings—The Twelve Of The Decemvirs.—The Laws Of The People.—The Decrees Of The Senate.—The Edicts Of The Magistrates And Emperors—Authority Of The Civilians.—Code, Pandects, Novels, And Institutes Of Justinian:—I. Rights Of Persons.—II. Rights Of Things.—III. Private Injuries And Actions.—IV. Crimes And Punishments. Note: In the"
+   },
+   {
+    "i": 6,
+    "label": "Section 61 — W",
+    "recap": "",
+    "note": "Continues Roman civil and criminal law: guardianship, succession, contracts, and the courts.",
+    "anchor": "Section 61—W.] 106 (return) [ By Justinian, the old law,"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XLV — State Of Italy Under The Lombards.—Part I",
+    "recap": "",
+    "note": "The Lombard conquest under Alboin, his murder, Justin II and Tiberius, the exarchate, and Gregory the Great.",
+    "anchor": "Chapter XLV: State Of Italy Under The Lombards.—Part I. Reign Of The Younger Justin.—Embassy Of The Avars.—Their Settlement On The Danube.—Conquest Of Italy By The Lombards.—Adoption And Reign Of Tiberius.—Of Maurice.—State Of Italy Under The Lombards And The Exarchs.—Of Ravenna.—Distress Of Rome.—Character And Pontificate Of Gregory The First. During the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XLVI — Troubles In Persia.—Part I",
+    "recap": "",
+    "note": "Persian succession and Hormouz's tyranny, Chosroes's restoration, Maurice's fall to Phocas, and Heraclius's war with Persia.",
+    "anchor": "Chapter XLVI: Troubles In Persia.—Part I. Revolutions On Persia After The Death Of Chosroes On Nushirvan.—His Son Hormouz, A Tyrant, Is Deposed.—Usurpation Of Baharam.—Flight And Restoration Of Chosroes II.—His Gratitude To The Romans.—The Chagan Of The Avars.—Revolt Of The Army Against Maurice.—His Death.—Tyranny Of Phocas.—Elevation Of Heraclius.—The Persian War.—Chosroes Subdues Syria, Egypt, And Asia Minor.—Siege Of Constantinople By The Persians And Avars.—Persian Expeditions.—Victories And Triumph Of Heraclius. The conflict of Rome and Persia was prolonged from the death of Craesus"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XLVII — Ecclesiastical Discord.—Part I",
+    "recap": "",
+    "note": "The doctrinal quarrels over Christ's nature: Nestorius, Chalcedon, Justinian's persecutions, and the Monophysite and Monothelite churches.",
+    "anchor": "Chapter XLVII: Ecclesiastical Discord.—Part I. Theological History Of The Doctrine Of The Incarnation.—The Human And Divine Nature Of Christ.—Enmity Of The Patriarchs Of Alexandria And Constantinople.—St. Cyril And Nestorius. —Third General Council Of Ephesus.—Heresy Of Eutyches.—Fourth General Council Of Chalcedon.—Civil And Ecclesiastical Discord.—Intolerance Of Justinian.—The Three Chapters.—The Monothelite Controversy.—State Of The Oriental Sects:—I. The Nestorians.—II. The Jacobites.—III. The Maronites.—IV. The Armenians.—V. The Copts And Abyssinians. After the extinction of paganism, the Christians in peace and piety might have enjoyed their"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XLVIII — Succession And Characters Of The Greek Emperors.—Part",
+    "recap": "",
+    "note": "Greek emperors from Heraclius's heirs through Basil the Macedonian, the Comneni and the fall of Andronicus.",
+    "anchor": "Chapter XLVIII: Succession And Characters Of The Greek Emperors.—Part I. Plan Of The Two Last Volumes.—Succession And Characters Of The Greek Emperors Of Constantinople, From The Time Of Heraclius To The Latin Conquest. I have"
+   }
+  ]
+ }
+}

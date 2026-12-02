@@ -1,0 +1,143 @@
+{
+ "id": "1162",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps had wrong facts: the opening one said Standing claims innocence, and the last one said he was condemned for an escape attempt.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Standing never claims he was wrongly convicted",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Darrell Standing, awaiting hanging, tells of strange memories of other times and places and presents himself as a wrongly convicted man.",
+   "new": "Darrell Standing, awaiting hanging, tells of strange memories of other times and places that he has carried since childhood.",
+   "anchor": "All my life I have had an awareness of other"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "His death sentence is not for an escape attempt",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Condemned to hang, Standing looks back on his escape attempt and the prison's handling of his final days.",
+   "new": "In the death cell under constant watch, Standing explains why he faces the gallows and writes as his last days run out.",
+   "anchor": "My time grows very short. All the manuscript I have"
+  }
+ ],
+ "page": {
+  "hook": "A condemned prisoner sits in his cell and reflects on strange memories of other lives that have haunted him since childhood.",
+  "era": "Early 1900s California prison",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "eerie"
+  ],
+  "pacing": "Talky prison reflection alternates with brutal torture scenes and vivid, ornate past-life episodes, and the late chapters turn slow and meditative.",
+  "pace": 3,
+  "cast": [
+   "Darrell Standing, condemned former agronomy professor who claims memories of past lives",
+   "Warden Atherton, San Quentin warden who tortures prisoners in the jacket",
+   "Ed Morrell, solitary prisoner who taught Standing the self-hypnosis trick",
+   "Jake Oppenheimer, fellow solitary lifer who raps messages and doubts the visions",
+   "Cecil Winwood, poet-forger who invents a dynamite plot to win favor",
+   "Jesse Fancher, boy in an emigrant wagon train in Standing's visions"
+  ],
+  "themes": [
+   "confinement",
+   "reincarnation",
+   "cruelty",
+   "defiance",
+   "memory"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Memories of Other Lives",
+    "recap": "Darrell Standing, awaiting hanging, tells of strange memories of other times and places and presents himself as a wrongly convicted man.",
+    "note": "",
+    "anchor": "All my life I have had an awareness of other"
+   },
+   {
+    "i": 1,
+    "label": "The Incorrigible Prisoner",
+    "recap": "Standing, who hates wasted labor, is punished again and again in prison, while the forger Cecil Winwood sets up a fake prison-break plot.",
+    "note": "",
+    "anchor": "I am Darrell Standing. They are going to take me"
+   },
+   {
+    "i": 2,
+    "label": "Questioned in the Dungeons",
+    "recap": "With the plot exposed, the lifers are beaten and questioned about dynamite that does not exist, and Standing must face the Warden alone.",
+    "note": "",
+    "anchor": "In the meanwhile obtained the horror of the dungeons, after"
+   },
+   {
+    "i": 3,
+    "label": "Jesse on the Desert Road",
+    "recap": "In a trance Standing's mind passes into a boy named Jesse, travelling with a dusty emigrant wagon train under a sense of doom.",
+    "note": "",
+    "anchor": "Now that I had learned the trick the way was"
+   },
+   {
+    "i": 4,
+    "label": "Released From the Jacket",
+    "recap": "Standing wakes after ten days in the strait-jacket and mocks Warden Atherton, who threatens him with more confinement.",
+    "note": "",
+    "anchor": "When, at the conclusion of my first ten days’ term"
+   },
+   {
+    "i": 5,
+    "label": "A Sailor's Earlier Life",
+    "recap": "A past life begins: an English sailor is marooned on Pacific islands, then wrecked on the coast of an unknown Asian land.",
+    "note": "",
+    "anchor": "I was once Adam Strang, an Englishman. The period of"
+   },
+   {
+    "i": 6,
+    "label": "Chess, Kimchi, and Doubt",
+    "recap": "In solitary, rapped talk turns to doubts about past lives, as Oppenheimer challenges Standing's claims and his knowledge of Asian chess.",
+    "note": "",
+    "anchor": "Warden Atherton, when he thinks of me, must feel anything"
+   },
+   {
+    "i": 7,
+    "label": "Another Past Life",
+    "recap": "Standing recalls a boyhood among Norse raiders, a childhood of violence, and a path toward Roman service and Jerusalem.",
+    "note": "",
+    "anchor": "You, my reader, will remember, far back at the beginning"
+   },
+   {
+    "i": 8,
+    "label": "The Inscribed Oar",
+    "recap": "Standing reads an inscription carved on an oar, telling of a Maryland sailor's shipwreck, and relives it in trance.",
+    "note": "",
+    "anchor": "Next to Oppenheimer and Morrell, who rotted with me through"
+   },
+   {
+    "i": 9,
+    "label": "Warden's Ultimatum",
+    "recap": "Standing defies Warden Atherton, who answers by double-jacketing him while a Senate committee investigates the prison.",
+    "note": "",
+    "anchor": "The time came when I humbled Warden Atherton to unconditional"
+   },
+   {
+    "i": 10,
+    "label": "Reflections on the Human Past",
+    "recap": "In Murderers' Row at Folsom, Standing claims memories of many lives from prehistory onward, and says woman has always drawn him.",
+    "note": "",
+    "anchor": "Pascal somewhere says: “In viewing the march of human evolution,"
+   },
+   {
+    "i": 11,
+    "label": "The Last Cell",
+    "recap": "Condemned to hang, Standing looks back on his escape attempt and the prison's handling of his final days.",
+    "note": "",
+    "anchor": "My time grows very short. All the manuscript I have"
+   }
+  ]
+ }
+}

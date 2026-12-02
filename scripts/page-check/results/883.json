@@ -1,0 +1,152 @@
+{
+ "id": "883",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a wrong profession in one cast line, and a part title and recap that gave away the secretary's dismissal.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Lightwood is a solicitor, so 'fellow barrister' is wrong; Eugene alone is the barrister",
+   "index": 3,
+   "old": "Eugene Wrayburn, his idle, gloomy friend and fellow barrister",
+   "new": "Eugene Wrayburn, his idle, gloomy friend, a barrister"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how its own part comes out (the dismissal)",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Boffin, poisoned by suspicion, publicly dismisses his secretary and accuses him of scheming for Bella's money.",
+   "new": "Boffin, poisoned by suspicion, turns openly hostile toward his secretary, and Bella watches the change in him with alarm.",
+   "anchor": "But, one morning long afterwards to be remembered, it was"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 9,
+   "part_field": "label",
+   "kind": "spoiler",
+   "why": "title gives away the confrontation that happens in this part",
+   "new": "A Dark Morning for the Golden Dustman"
+  }
+ ],
+ "page": {
+  "hook": "A father and daughter trawl the Thames for grim salvage, opening Dickens's sweeping tale of money and identity.",
+  "era": "Victorian London",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Sprawling and richly satirical, it alternates sharp comic dialogue with grim river scenes and domestic drama, moving at a steady, unhurried pace across many interwoven plots.",
+  "pace": 3,
+  "cast": [
+   "Lizzie Hexam, a devoted young woman who rows the Thames with her father",
+   "Gaffer Hexam, a hook-nosed river scavenger who searches the water for bodies",
+   "Mortimer Lightwood, a languid young solicitor",
+   "Eugene Wrayburn, his idle, gloomy friend and fellow barrister",
+   "Bella Wilfer, a pretty, proud young woman living in genteel poverty",
+   "Mr Boffin, a kindly, unlettered retired dustman who has come into a fortune"
+  ],
+  "themes": [
+   "money",
+   "identity",
+   "class",
+   "love",
+   "deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Scavengers on the Thames",
+    "recap": "A father and daughter row the dirty river at dusk, searching the tide for something valuable and dreadful.",
+    "note": "",
+    "anchor": "In these times of ours, though concerning the exact year"
+   },
+   {
+    "i": 1,
+    "label": "A Stall and a Reading",
+    "recap": "Silas Wegg, a stall-keeper with a wooden leg, is offered paid reading work by an eccentric old man named Boffin.",
+    "note": "",
+    "anchor": "Over against a London house, a corner house not far"
+   },
+   {
+    "i": 2,
+    "label": "A Veneering Wedding",
+    "recap": "The Veneerings stage a grand wedding for the Lammles, but the guests soon see how hollow the show is.",
+    "note": "",
+    "anchor": "There is excitement in the Veneering mansion. The mature young"
+   },
+   {
+    "i": 3,
+    "label": "An Educational Character",
+    "recap": "Charley Hexam, rising from a rough school, is walked by his teacher Bradley Headstone to visit his sister Lizzie.",
+    "note": "",
+    "anchor": "The school at which young Charley Hexam had first learned"
+   },
+   {
+    "i": 4,
+    "label": "Wegg Makes a Bargain",
+    "recap": "Silas Wegg and Venus agree to search the dust mounds together for hidden money, while Wegg resents being passed over.",
+    "note": "",
+    "anchor": "The arrangement between Mr Boffin and his literary man, Mr"
+   },
+   {
+    "i": 5,
+    "label": "A Frightened Refusal",
+    "recap": "Mrs Boffin learns that little Johnny is gravely ill, and Betty, dreading the workhouse, bolts rather than let him be taken.",
+    "note": "",
+    "anchor": "‘So bad as that!’ cried Mrs Boffin. ‘And Betty Higden"
+   },
+   {
+    "i": 6,
+    "label": "A Churchyard Reckoning",
+    "recap": "Bradley presses his proposal on Lizzie among the graves, and his feelings about Wrayburn grow plain.",
+    "note": "",
+    "anchor": "Bradley Headstone held fast by that other interview he was"
+   },
+   {
+    "i": 7,
+    "label": "Spying in the Mounds",
+    "recap": "Wegg and Venus creep after Boffin into the dust-heaps at night and watch him dig, then quarrel over a will.",
+    "note": "",
+    "anchor": "He was going to dig, with whatsoever object, for he"
+   },
+   {
+    "i": 8,
+    "label": "Pursuing the Schoolmaster",
+    "recap": "Eugene reveals he has been baiting a watchful schoolmaster through London, and takes Lightwood out on the chase.",
+    "note": "",
+    "anchor": "‘Ay! Sometimes the schoolmaster and the pupil are both abroad."
+   },
+   {
+    "i": 9,
+    "label": "Boffin Turns on Rokesmith",
+    "recap": "Boffin, poisoned by suspicion, publicly dismisses his secretary and accuses him of scheming for Bella's money.",
+    "note": "",
+    "anchor": "But, one morning long afterwards to be remembered, it was"
+   },
+   {
+    "i": 10,
+    "label": "Sickroom Vigil",
+    "recap": "Eugene lies broken and barely conscious in a darkened room while Lightwood and Jenny keep watch over him.",
+    "note": "",
+    "anchor": "A darkened and hushed room; the river outside the windows"
+   },
+   {
+    "i": 11,
+    "label": "Home Revealed at Last",
+    "recap": "John takes Bella to a grand house, where Mrs Boffin has a surprise waiting for them both.",
+    "note": "",
+    "anchor": "Behold Mr and Mrs Boffin, beaming! Behold Mrs Boffin clapping"
+   }
+  ]
+ }
+}

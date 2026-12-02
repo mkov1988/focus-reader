@@ -1,0 +1,127 @@
+{
+ "id": "375",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Several labels and lines gave away the fall and escape, and the last recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names an escape instead of describing how the book reads",
+   "old": "A short, tense story told in sensory bursts of suspense and escape, set in ornate, measured prose, with brief reflective stretches that never slow its momentum.",
+   "new": "A short, tense story told in vivid sensory bursts, set in ornate, measured prose, with brief reflective stretches that never slow its momentum."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "a firing squad gives away the fall and flight",
+   "index": 5,
+   "old": "Lieutenant, who commands the firing squad on the shore",
+   "new": ""
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the rope breaks and he lands in the creek",
+   "index": 3,
+   "part_field": "label",
+   "old": "Into the Water",
+   "new": "The Fall",
+   "anchor": "As Peyton Farquhar fell straight downward through the bridge he"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals he reaches the bank",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Far Bank",
+   "new": "The Current",
+   "anchor": "Suddenly he felt himself whirled round and round—spinning like a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens at his home gate, not in the woods",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Lost in the strange woods, Farquhar presses on, longing to reach his wife and home.",
+   "new": "Farquhar finds himself at the gate of his own home on a bright morning, and his wife comes down the walk to meet him.",
+   "anchor": "Doubtless, despite his suffering, he had fallen asleep while walking,"
+  }
+ ],
+ "page": {
+  "hook": "A condemned planter faces hanging on a Civil War bridge, and time bends strangely.",
+  "era": "Civil War Alabama",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "A short, tense story told in sensory bursts of suspense and escape, set in ornate, measured prose, with brief reflective stretches that never slow its momentum.",
+  "pace": 5,
+  "cast": [
+   "Peyton Farquhar, a well-to-do Alabama planter condemned to hang at the bridge",
+   "Captain, the Federal officer who oversees the hanging",
+   "Sergeant, who directs the two private soldiers and stands on the plank",
+   "Mrs. Farquhar, Peyton's wife, who serves water to a rider at the gate",
+   "Gray-clad rider, a horseman who stops at the Farquhar gate with news of the bridge",
+   "Lieutenant, who commands the firing squad on the shore"
+  ],
+  "themes": [
+   "time",
+   "death",
+   "war",
+   "perception",
+   "escape"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Bridge",
+    "recap": "A bound man stands on a railroad bridge above swift water while Federal soldiers and their officer prepare to hang him.",
+    "note": "",
+    "anchor": "A man stood upon a railroad bridge in northern Alabama,"
+   },
+   {
+    "i": 1,
+    "label": "A Planter's Longing",
+    "recap": "Peyton Farquhar, a Southern planter, chafes at civilian life and longs for military distinction while serving the Confederate cause.",
+    "note": "",
+    "anchor": "Peyton Farquhar was a well to do planter, of an"
+   },
+   {
+    "i": 2,
+    "label": "A Rider at the Gate",
+    "recap": "A gray-clad horseman stops at the planter's gate and talks of repairs at Owl Creek bridge and a harsh order against civilian interference.",
+    "note": "",
+    "anchor": "“The Yanks are repairing the railroads,” said the man, “and"
+   },
+   {
+    "i": 3,
+    "label": "Into the Water",
+    "recap": "Farquhar finds himself underwater with the noose still on him and struggles to free his hands and reach the surface.",
+    "note": "",
+    "anchor": "As Peyton Farquhar fell straight downward through the bridge he"
+   },
+   {
+    "i": 4,
+    "label": "The Far Bank",
+    "recap": "Farquhar reaches the far bank, dazed and half-blind, while soldiers search for him and the woods seem strangely beautiful.",
+    "note": "",
+    "anchor": "Suddenly he felt himself whirled round and round—spinning like a"
+   },
+   {
+    "i": 5,
+    "label": "The Road Home",
+    "recap": "Lost in the strange woods, Farquhar presses on, longing to reach his wife and home.",
+    "note": "",
+    "anchor": "Doubtless, despite his suffering, he had fallen asleep while walking,"
+   }
+  ]
+ }
+}

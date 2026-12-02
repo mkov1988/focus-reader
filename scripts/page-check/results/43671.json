@@ -1,0 +1,146 @@
+{
+ "id": "43671",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part recaps did not match where their parts begin, and the cholera part's title described only an opening anecdote.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with the 1733 influenza, not the 1550s",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Surveys English influenzas and agues, from the sicknesses of the 1550s to the epidemics of 1733, 1780-85 and 1837, with mortality tables.",
+   "new": "Surveys English influenzas and agues from the epidemic of 1733 through those of 1780-85 and 1837, with mortality tables.",
+   "anchor": "The next influenza was three years after that of 1729--in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with infant summer diarrhoea, not scarlet fever",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Examines scarlet fever and diphtheria death-rates, then infant summer diarrhoea and dysentery in the bills of mortality and registration returns.",
+   "new": "Examines infant summer diarrhoea, cholera morbus and dysentery in London from Sydenham's time, through the bills of mortality and registration returns.",
+   "anchor": "Summer Diarrhoea of Infants in London, 17th century. In the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title names one anecdote, not the cholera history",
+   "index": 11,
+   "part_field": "label",
+   "old": "Liverpool Dock Vessels",
+   "new": "Asiatic Cholera in Britain",
+   "anchor": "“One morning a mate and one or two men, who"
+  }
+ ],
+ "page": {
+  "hook": "A meticulous chronicle of the fevers, poxes, and epidemics that shaped Britain from the end of the plague onward.",
+  "era": "post-1666 Britain",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Dense, scholarly and statistical, with long quotations and mortality tables, moving unhurriedly through one epidemic disease after another, with occasional vivid case histories.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "epidemics",
+   "fever",
+   "medicine",
+   "poverty",
+   "smallpox"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface on Plan and Difficulties",
+    "recap": "The author explains why this volume is harder to write than the first and what he has chosen to include and leave out.",
+    "note": "",
+    "anchor": "This volume is the continuation of ‘A History of Epidemics"
+   },
+   {
+    "i": 1,
+    "label": "Why Plague Finally Vanished",
+    "recap": "Asks why plague, long established in Britain, disappeared, weighing burial practice, rising wealth and the Great Fire as explanations.",
+    "note": "",
+    "anchor": "Plague had been the grand infective disease of Britain from"
+   },
+   {
+    "i": 2,
+    "label": "Assize Gaol Fever Deaths",
+    "recap": "Covers gaol fever in prisons, including the deaths of judges and officials on the Western Circuit in 1730, and later typhus and ship-fever.",
+    "note": "",
+    "anchor": "Oglethorpe’s committee had done some good since they first met"
+   },
+   {
+    "i": 3,
+    "label": "Scotland's Relapsing Fever",
+    "recap": "Describes the return of relapsing fever to Scotland in 1842 to 1844 and how it challenged ideas about Irish origins and bleeding.",
+    "note": "",
+    "anchor": "The epidemic of 1836-39 had been typhus of a specially"
+   },
+   {
+    "i": 4,
+    "label": "Famine Fever of 1817",
+    "recap": "Follows Irish dysentery and typhus through the famine fever of 1817-18 and on to the potato blight of 1845-46.",
+    "note": "",
+    "anchor": "The winter of 1815-16 had been unusually prolonged, so that"
+   },
+   {
+    "i": 5,
+    "label": "The Influenza of 1733",
+    "recap": "Surveys English influenzas and agues, from the sicknesses of the 1550s to the epidemics of 1733, 1780-85 and 1837, with mortality tables.",
+    "note": "",
+    "anchor": "The next influenza was three years after that of 1729--in"
+   },
+   {
+    "i": 6,
+    "label": "Webster's Earthquake Theory of Influenza",
+    "recap": "Tests the theory that influenza follows earthquakes and volcanic disturbances, and weighs evidence from ships' crews and remote islands.",
+    "note": "",
+    "anchor": "Precisely the same order was followed by the influenza twenty"
+   },
+   {
+    "i": 7,
+    "label": "Smallpox Rises in Britain",
+    "recap": "Traces smallpox as a feared disease under the Stuarts, Sydenham's treatment, and the arrival of inoculation in England.",
+    "note": "",
+    "anchor": "The history of smallpox in Britain is that of a"
+   },
+   {
+    "i": 8,
+    "label": "Cowpox Enters the Debate",
+    "recap": "Covers smallpox mortality from the 1720s onward, the rise of cowpox and vaccination, the 1840 legislation and the epidemics of 1837-40 and 1871-72.",
+    "note": "",
+    "anchor": "Much has been said, in previous sections of this chapter,"
+   },
+   {
+    "i": 9,
+    "label": "Measles Entwined With Smallpox",
+    "recap": "Covers measles from its early pairing with smallpox to the epidemic of 1808, then whooping-cough and the 18th-century throat epidemics.",
+    "note": "",
+    "anchor": "In the earliest English writings on medicine, measles is the"
+   },
+   {
+    "i": 10,
+    "label": "Summer Diarrhoea of Infants",
+    "recap": "Examines scarlet fever and diphtheria death-rates, then infant summer diarrhoea and dysentery in the bills of mortality and registration returns.",
+    "note": "",
+    "anchor": "Summer Diarrhoea of Infants in London, 17th century. In the"
+   },
+   {
+    "i": 11,
+    "label": "Liverpool Dock Vessels",
+    "recap": "Follows Asiatic cholera across Britain from 1832 to 1866, including the Manchester hospital riot, Newcastle in 1853, and its origins in Bengal.",
+    "note": "",
+    "anchor": "“One morning a mate and one or two men, who"
+   }
+  ]
+ }
+}

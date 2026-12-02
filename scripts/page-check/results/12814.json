@@ -1,0 +1,113 @@
+{
+ "id": "12814",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong (the tales are third-person), and Kanag was wrongly described as hired rather than sent by his parents.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the tales are told in third person",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "he is sent by his parents, not hired",
+   "index": 1,
+   "old": "The restless son, a young watchman hired to guard the family rice field",
+   "new": "Kanag, a son sent by his parents to guard the family rice field"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "his parents send him; he is not hired",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A lonely son is hired to guard the rice field, grows restless, and his parents struggle to keep him at home.",
+   "new": "Kanag's parents send him to guard the ripening rice from wild pigs, but he grows restless and his parents struggle to keep him there.",
+   "anchor": "When the rice [60] had grown tall and it was"
+  }
+ ],
+ "page": {
+  "hook": "Journey into the wonder-world of Philippine folklore, where heroes talk with jars and stars.",
+  "era": "Philippine islands",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Steady and plain, the book moves through short, episodic tales in a simple, often repetitive voice, broken now and then by ornate travel description and scholarly notes.",
+  "pace": 3,
+  "cast": [
+   "The husband, a man sent far away to find oranges for his sick wife",
+   "The restless son, a young watchman hired to guard the family rice field",
+   "The poor village boy, a dreamer who longs for a palace",
+   "The king's brother, a prince who sets out against four monsters",
+   "The hawk and the hen, a suitor and the hen who accepts his ring"
+  ],
+  "themes": [
+   "Folklore",
+   "Courtship",
+   "Journeys",
+   "Origins",
+   "Monsters"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Oranges Far Away",
+    "recap": "A sick wife longs for oranges from a distant place, and her husband sets out on a journey past omens and dangerous guardians.",
+    "note": "",
+    "anchor": "Aponibolinayen was sick with a headache, and she lay on"
+   },
+   {
+    "i": 1,
+    "label": "The Rice Field Watchman",
+    "recap": "A lonely son is hired to guard the rice field, grows restless, and his parents struggle to keep him at home.",
+    "note": "",
+    "anchor": "When the rice [60] had grown tall and it was"
+   },
+   {
+    "i": 2,
+    "label": "A Silent Welcome",
+    "recap": "A family takes a silent greeting for agreement and carries costly gifts to a house that never agreed to a match.",
+    "note": "",
+    "anchor": "When Siagon was about eight years old his parents began"
+   },
+   {
+    "i": 3,
+    "label": "The Moon's Pottery",
+    "recap": "A young watcher stands near the Moon as it moulds a copper pot, and a sudden blow provokes a father's anger.",
+    "note": "",
+    "anchor": "One day the Moon, who was a woman named Kabigat,"
+   },
+   {
+    "i": 4,
+    "label": "Four Monsters of Mindanao",
+    "recap": "Four monsters ravage the peoples of Mindanao, and a distant king's brother sets out to confront them.",
+    "note": "",
+    "anchor": "A long, long time ago Mindanao was covered with water,"
+   },
+   {
+    "i": 5,
+    "label": "A Poor Boy's Dream",
+    "recap": "A poor village boy dreams of a palace and is ordered to fetch a princess from across unknown lands.",
+    "note": "",
+    "anchor": "Benito was an only son who lived with his father"
+   },
+   {
+    "i": 6,
+    "label": "The Hawk's Ring",
+    "recap": "A hawk courts a hen and leaves a ring as her pledge, while her careless choices put the promise at risk.",
+    "note": "",
+    "anchor": "A hawk flying about in the sky one day decided"
+   }
+  ]
+ }
+}

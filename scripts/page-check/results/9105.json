@@ -1,0 +1,114 @@
+{
+ "id": "9105",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled in the missing era and fixed the misspelled theme \"selflove\"; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "17th-century France"
+  },
+  {
+   "field": "themes",
+   "kind": "broken",
+   "why": "\"selflove\" is misspelled",
+   "old": [
+    "selflove",
+    "vanity",
+    "virtue",
+    "interest",
+    "society"
+   ],
+   "new": [
+    "self-love",
+    "vanity",
+    "virtue",
+    "interest",
+    "society"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "Sharp, cynical maxims that unmask self-love lurking behind our every virtue.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Short numbered maxims alternate with longer editorial notes and essays, so it reads quickly in small doses, in an ornate, epigrammatic style.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "selflove",
+   "vanity",
+   "virtue",
+   "interest",
+   "society"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Translators' Preface",
+    "recap": "The translators explain why earlier English versions fell short and which French text and aims guide their own edition.",
+    "note": "",
+    "anchor": "{Translators'} Some apology must be made for an attempt \"to"
+   },
+   {
+    "i": 1,
+    "label": "Ancestry of the House",
+    "recap": "The introduction traces La Rochefoucauld's noble family back to the feudal lord whose estate gave it its name.",
+    "note": "",
+    "anchor": "This Francois, the second Duc de la Rochefoucauld, Prince de"
+   },
+   {
+    "i": 2,
+    "label": "Early Years at Court",
+    "recap": "Covers the young nobleman's life at court, his exile at Blois, and his intrigues against Richelieu and Mazarin.",
+    "note": "",
+    "anchor": "La Rochefoucauld's early education was neglected; his father, occupied in"
+   },
+   {
+    "i": 3,
+    "label": "Disappointment and Civil Unrest",
+    "recap": "Describes his unrewarded hopes under the regency, his part in the Fronde, and a new romance, leading toward his last years.",
+    "note": "",
+    "anchor": "Meanwhile, Richelieu died. Rochefoucauld returned to Court, and found Anne"
+   },
+   {
+    "i": 4,
+    "label": "The Maxims",
+    "recap": "The numbered maxims begin with the claim that virtues are vices in disguise, then treat passion, interest and self-love, each with translators' notes and parallel quotations.",
+    "note": "",
+    "anchor": "Our virtues are most frequently but vices disguised. [This epigraph"
+   },
+   {
+    "i": 5,
+    "label": "Supplements of Rejected Maxims",
+    "recap": "Restores maxims he rejected, adds manuscript extracts and fifty maxims from the 1693 edition, opening with a long study of self-love.",
+    "note": "",
+    "anchor": "[The following reflections are extracted from the first two editions"
+   },
+   {
+    "i": 6,
+    "label": "Reflections on Various Subjects",
+    "recap": "Longer reflections begin on confidence and sincerity, and on how far friends can be trusted with secrets, then take up character and taste.",
+    "note": "",
+    "anchor": "REFLECTIONS ON VARIOUS SUBJECTS, BY THE DUKE DE LA ROCHEFOUCAULD"
+   },
+   {
+    "i": 7,
+    "label": "On Conversation and Manners",
+    "recap": "The closing reflections cover society, good conversation, listening, falsehood, air and manner, and the dangers of talking too much about oneself.",
+    "note": "",
+    "anchor": "The reason why so few persons are agreeable in conversation"
+   }
+  ]
+ }
+}

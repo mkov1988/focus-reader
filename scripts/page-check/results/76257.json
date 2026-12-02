@@ -1,0 +1,160 @@
+{
+ "id": "76257",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was wrong, and three recaps told how their own parts end; otherwise ok.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "main action is contemporary with the 1922 novel, ten years after the prologue",
+   "old": "1910s France and England",
+   "new": "1920s England, after French prologue"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the execution goes wrong",
+   "index": 0,
+   "part_field": "recap",
+   "old": "A drunken night before an execution ends in a small mechanical mistake at the scaffold.",
+   "new": "A tipsy executioner and his assistants feast in Toulouse on the night before an Englishman is due to die.",
+   "anchor": "M. Pallion entertained his three assistants to dinner at the Coq"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the meeting ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A ruined man keeps a midnight rendezvous with a stranger in a darkened car and accepts an offer.",
+   "new": "A ruined man keeps a stormy rendezvous with an unknown stranger in a darkened car and hears what is wanted of him.",
+   "anchor": "The man who paced slowly by the high iron railings shivered, though"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how Thalia answers the offer",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Thalia keeps her own appointment with the veiled driver, listens to his terms, and takes his money.",
+   "new": "Thalia keeps her own appointment with the hidden figure in the closed car and listens to what he wants of her.",
+   "anchor": "At three minutes to ten the following night, a closed car drove"
+  }
+ ],
+ "page": {
+  "hook": "A botched execution in Toulouse sows a decade of terror, as a masked blackmailing society grips London, in Edgar Wallace's mystery.",
+  "era": "1910s France and England",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "eerie"
+  ],
+  "pacing": "Very fast: forty-three short chapters, almost all plot and dialogue, each one ending on a jolt.",
+  "pace": null,
+  "cast": [
+   "Thalia Drummond, a poised young secretary who says exactly what she thinks and gives away nothing.",
+   "Jack Beardmore, a millionaire's son, decent, easily wounded, and unable to stop thinking about her.",
+   "Derrick Yale, a private detective who claims he can read a person's history by holding their belongings.",
+   "Inspector Parr, a short, blank-faced policeman whose superiors have run out of patience with him.",
+   "James Beardmore, a hard old prospector who has faced worse things than a threatening letter.",
+   "Harvey Froyant, a mean, sharp-featured landowner terrified of being marked next."
+  ],
+  "themes": [
+   "fear",
+   "money",
+   "disguise",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A birthday in Toulouse",
+    "recap": "A drunken night before an execution ends in a small mechanical mistake at the scaffold.",
+    "note": "",
+    "anchor": "M. Pallion entertained his three assistants to dinner at the Coq"
+   },
+   {
+    "i": 1,
+    "label": "An appointment at eleven",
+    "recap": "A ruined man keeps a midnight rendezvous with a stranger in a darkened car and accepts an offer.",
+    "note": "",
+    "anchor": "The man who paced slowly by the high iron railings shivered, though"
+   },
+   {
+    "i": 2,
+    "label": "The card at breakfast",
+    "recap": "A rich old prospector shows his son a demand for money stamped with a crimson circle and laughs it off.",
+    "note": "",
+    "anchor": "Jack retrieved the message from the floor, where it had fallen, and"
+   },
+   {
+    "i": 3,
+    "label": "The summer house",
+    "recap": "Jack seeks out his neighbour's secretary, who tells him plainly and calmly to keep his distance.",
+    "note": "",
+    "anchor": "He stopped by a big elm tree on the lip of the valley and cast"
+   },
+   {
+    "i": 4,
+    "label": "A visitor on foot",
+    "recap": "A land speculator arrives across the fields and is unnerved by something the others cannot see.",
+    "note": "",
+    "anchor": "Jack Beardmore looked round, scanning the country. The only human"
+   },
+   {
+    "i": 5,
+    "label": "A walk in the park",
+    "recap": "An old man goes out for a stroll on his own grounds while two men watch him from the terrace.",
+    "note": "",
+    "anchor": "The morning train had come and gone. They could see the trail of white"
+   },
+   {
+    "i": 6,
+    "label": "The pawnbroker's counter",
+    "recap": "A pledged gold idol drags Thalia into a police enquiry that Jack cannot bear to witness.",
+    "note": "",
+    "anchor": "Thalia Drummond a thief! It was incredible, impossible! And yet he"
+   },
+   {
+    "i": 7,
+    "label": "An offer in the dark",
+    "recap": "Thalia keeps her own appointment with the veiled driver, listens to his terms, and takes his money.",
+    "note": "",
+    "anchor": "At three minutes to ten the following night, a closed car drove"
+   },
+   {
+    "i": 8,
+    "label": "Supper for two",
+    "recap": "Thalia accepts a rich man's dinner invitation and finds the door of the supper room locked.",
+    "note": "",
+    "anchor": "He took both her hands in his and led her into the little gold"
+   },
+   {
+    "i": 9,
+    "label": "A letter to the Cabinet",
+    "recap": "The Circle raises its demands from private fortunes to the nation, naming hostages if refused.",
+    "note": "",
+    "anchor": "That morning every member of the Government had received a"
+   },
+   {
+    "i": 10,
+    "label": "The marked minister",
+    "recap": "A named hostage entertains Thalia in his armoury while waiting out the hour of his threatened death.",
+    "note": "",
+    "anchor": "That afternoon Mr. Raphael Willings prepared for a visitor. His house"
+   },
+   {
+    "i": 11,
+    "label": "The rifled office",
+    "recap": "A detective returns to his office to find every drawer open and his private papers gone.",
+    "note": "",
+    "anchor": "Yale learnt no more details than those he had already read, and took"
+   }
+  ]
+ }
+}

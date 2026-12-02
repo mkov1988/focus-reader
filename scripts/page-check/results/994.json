@@ -1,0 +1,103 @@
+{
+ "id": "994",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era field named a place instead of a time; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time period",
+   "old": "Aran Islands, Ireland",
+   "new": "Early 1900s, Aran Islands"
+  }
+ ],
+ "page": {
+  "hook": "On a windswept Irish island, a mother faces the sea's relentless claim on her sons.",
+  "era": "Aran Islands, Ireland",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A short one-act play of tense, plain exchanges and broken speeches that moves quickly, building an ominous, steady dread toward its quiet close.",
+  "pace": 4,
+  "cast": [
+   "Maurya, an old island mother who has lost many men to the sea",
+   "Cathleen, her daughter of about twenty who keeps the house and spins",
+   "Nora, her younger daughter, quick to notice details",
+   "Bartley, Maurya's son who plans to sail to the Galway fair to sell horses",
+   "Michael, Maurya's son, missing at sea, whose clothes may have come from Donegal",
+   "A young priest, who has news from the mainland"
+  ],
+  "themes": [
+   "grief",
+   "fate",
+   "sea",
+   "family",
+   "endurance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Cottage Kitchen Morning",
+    "recap": "Cathleen and Nora, alone in the island cottage, receive word and a bundle from Donegal that may concern their missing brother, and must keep it from their mother.",
+    "note": "",
+    "anchor": "An Island off the West of Ireland. (Cottage kitchen, with"
+   },
+   {
+    "i": 1,
+    "label": "Rope and Argument",
+    "recap": "Bartley hurries in for rope and gear, set on sailing today, while his mother pleads with him to stay home.",
+    "note": "",
+    "anchor": "BARTLEY. _Comes in and looks round the room. Speaking sadly"
+   },
+   {
+    "i": 2,
+    "label": "Bartley Rides Away",
+    "recap": "Bartley leaves on horseback for the sea, and Maurya is left at the door, troubled that she has not given him her blessing.",
+    "note": "",
+    "anchor": "MAURYA. _Crying out as he is in the door._—He’s gone"
+   },
+   {
+    "i": 3,
+    "label": "Bread for the Road",
+    "recap": "Cathleen sends Maurya down to the well with bread, giving the girls a chance to open the bundle and study the clothes.",
+    "note": "",
+    "anchor": "MAURYA. _Taking a stick Nora gives her._—In the big world"
+   },
+   {
+    "i": 4,
+    "label": "Counting the Stitches",
+    "recap": "Nora examines a stocking from the bundle, trying to learn whether the clothes belong to their lost brother, and the sisters decide what to do with them.",
+    "note": "",
+    "anchor": "NORA. _Who has taken up the stocking and counted the"
+   },
+   {
+    "i": 5,
+    "label": "What Maurya Saw",
+    "recap": "Maurya returns from the well shaken, and tells her daughters of something she saw on the road that frightens them.",
+    "note": "",
+    "anchor": "MAURYA. _Speaking very slowly._—I’ve seen the fearfulest thing any person"
+   },
+   {
+    "i": 6,
+    "label": "Neighbours at the Door",
+    "recap": "Islanders gather at the cottage door, bringing word from the shore that changes everything for the household.",
+    "note": "",
+    "anchor": "[_She pauses again with her hand stretched out towards the"
+   },
+   {
+    "i": 7,
+    "label": "The Last of the Water",
+    "recap": "Maurya, worn out by years of sorrow, speaks over the household with a calm she has not known before.",
+    "note": "",
+    "anchor": "MAURYA. _Raising her head and speaking as if she did"
+   }
+  ]
+ }
+}

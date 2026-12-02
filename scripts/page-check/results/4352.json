@@ -1,0 +1,61 @@
+{
+ "id": "4352",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One fix: the era was blank, so it now gives the book's time and place; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "France, 1900"
+  }
+ ],
+ "page": {
+  "hook": "A philosopher dissects why we laugh, finding the comic in life gone mechanical.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "funny",
+   "contemplative"
+  ],
+  "pacing": "A talky, reflective essay in ornate phrasing that moves at a measured pace from vivid examples to general laws.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "laughter",
+   "society",
+   "rigidity",
+   "comedy",
+   "habit"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Treats laughter as a living thing; the comic is human, shows mechanical rigidity in bodies and gestures, and acts as a social corrective.",
+    "anchor": "CHAPTER I THE COMIC IN GENERAL--THE COMIC ELEMENT IN FORMS AND MOVEMENTS--EXPANSIVE FORCE OF THE COMIC. What does laughter mean?"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Comic situations drawn from childhood games and stage devices of repetition, reversal and interference, followed by comic words, wit and wordplay.",
+    "anchor": "CHAPTER II THE COMIC ELEMENT IN SITUATIONS AND THE COMIC ELEMENT IN WORDS I We"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Comic character: unsociability, absentmindedness, vanity and professional habits, with dream-like logic and laughter's sharp corrective effect.",
+    "anchor": "CHAPTER III THE COMIC IN CHARACTER I We have followed"
+   }
+  ]
+ }
+}

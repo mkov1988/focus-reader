@@ -1,0 +1,106 @@
+{
+ "id": "5720",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a time, and one recap misread the speaker as a dying man rather than his brother's killer.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time",
+   "old": "rural Shropshire, England",
+   "new": "Late Victorian England, 1890s"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "speaker is not dying; he has killed his brother Maurice",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A dying man speaks his last words to his friend after a fatal quarrel in the hayfield, and asks to be remembered at home.",
+   "new": "A young man bids Terence and his home farewell after stabbing his brother Maurice in the hayfield, knowing he cannot return.",
+   "anchor": "\"Farewell to barn and stack and tree, Farewell to Severn"
+  }
+ ],
+ "page": {
+  "hook": "Wistful lyric poems of young men, lost friends, and the green hills of Shropshire.",
+  "era": "rural Shropshire, England",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "tragic",
+   "pastoral"
+  ],
+  "pacing": "Each poem is short, compressed and plain in diction, so the collection reads as a steady run of lyrics with occasional small narrative scenes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "mortality",
+   "youth",
+   "loss",
+   "homeland",
+   "fate"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Beacons for the Jubilee",
+    "recap": "Beacons blaze across the shires to mark fifty years of the Queen, and the poem remembers the soldiers who gave their lives.",
+    "note": "",
+    "anchor": "From Clee to heaven the beacon burns, The shires have"
+   },
+   {
+    "i": 1,
+    "label": "Leaving Home for War",
+    "recap": "A lad is sent off to war, with his town promising to remember him whether he returns a hero or not.",
+    "note": "",
+    "anchor": "Leave your home behind, lad, And reach your friends your"
+   },
+   {
+    "i": 2,
+    "label": "Ploughman and Blackbird",
+    "recap": "A ploughman is persuaded by a blackbird's song that rising each morning is pointless, since everyone lies down in the end.",
+    "note": "",
+    "anchor": "When smoke stood up from Ludlow, And mist blew off"
+   },
+   {
+    "i": 3,
+    "label": "A Killer's Farewell",
+    "recap": "A dying man speaks his last words to his friend after a fatal quarrel in the hayfield, and asks to be remembered at home.",
+    "note": "",
+    "anchor": "\"Farewell to barn and stack and tree, Farewell to Severn"
+   },
+   {
+    "i": 4,
+    "label": "The Welsh Marches",
+    "recap": "The border between Shropshire and Wales carries ancient wars and wrongs that the speaker feels still burning inside him.",
+    "note": "",
+    "anchor": "High the vanes of Shrewsbury gleam Islanded in Severn stream;"
+   },
+   {
+    "i": 5,
+    "label": "Leaving Shropshire by Train",
+    "recap": "The speaker rides away from his county by train and speaks to his hand, vowing to keep his home's name from shame in London.",
+    "note": "",
+    "anchor": "As through the wild green hills of Wyre The train"
+   },
+   {
+    "i": 6,
+    "label": "Soul's Restless Plea",
+    "recap": "The speaker urges his soul to be still, reflecting on the injustices of the world and why he was ever born into them.",
+    "note": "",
+    "anchor": "Be still, my soul, be still; the arms you bear"
+   },
+   {
+    "i": 7,
+    "label": "Mocking the Poet's Verse",
+    "recap": "A friend scolds the speaker's gloomy verse, and the speaker answers with a defence of ale and of unwelcome truths.",
+    "note": "",
+    "anchor": "\"Terence, this is stupid stuff: You eat your victuals fast"
+   }
+  ]
+ }
+}

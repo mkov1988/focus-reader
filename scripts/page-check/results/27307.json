@@ -1,0 +1,131 @@
+{
+ "id": "27307",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing, a part title and its recap gave away the late encounter; the second officer was really the first mate.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "tells the reader the ending turns violent",
+   "old": "The story moves steadily through discovery and long reflective talk about a vanished civilization, then turns quick and violent in its final stretch.",
+   "new": "The story moves steadily through discovery and long reflective talk about a vanished civilization, quickening as the journey goes on."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "the text calls him the first mate",
+   "index": 5,
+   "old": "Kuzundam, the second officer of the Zlōtuhb",
+   "new": "Kuzundam, the first mate of the Zlōtuhb"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals signs of living people before the part begins",
+   "index": 6,
+   "part_field": "label",
+   "old": "Fresh Footprints",
+   "new": "The March Inland",
+   "anchor": "Little did I realize this morning when we left the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals who the party meets at the temple",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Following recent footprints, the armed party climbs toward a great temple and finds someone waiting there.",
+   "new": "An armed landing party sets out on foot toward a great temple, and a startling discovery along the way unsettles them all.",
+   "anchor": "Little did I realize this morning when we left the"
+  }
+ ],
+ "page": {
+  "hook": "Sailors aboard a heavy old ship sight land after a long, hungry voyage across an empty sea.",
+  "era": "Year 2951, ship at sea",
+  "voice": "diary",
+  "moods": [
+   "adventurous",
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "The story moves steadily through discovery and long reflective talk about a vanished civilization, then turns quick and violent in its final stretch.",
+  "pace": 3,
+  "cast": [
+   "Khan-li, Prince of Dimph-Yoo-Chur and admiral in the Persian Navy, who narrates the journal",
+   "Nōfūhl, an aged Persian scholar of history and languages",
+   "Lev-el-Hedyd, a reckless comrade on the landing party",
+   "Bhoz-jā-khāz, a member of the landing party prone to rash behavior",
+   "Ad-el-pate, a powerful wrestler who joins the landing party",
+   "Kuzundam, the second officer of the Zlōtuhb"
+  ],
+  "themes": [
+   "ruin",
+   "greed",
+   "civilization",
+   "discovery",
+   "decline"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "First Sight of Land",
+    "recap": "After a month at sea on a heavy old ship, the crew sights a distant coast and hopes rise as they approach.",
+    "note": "",
+    "anchor": "Grip-til-lah was first to see it, and when he shouted"
+   },
+   {
+    "i": 1,
+    "label": "The Harbor at Dawn",
+    "recap": "The narrator wakes to a harbor watched over by an enormous statue, with a vast, silent city stretching beyond it.",
+    "note": "",
+    "anchor": "What a change has come over Nōfūhl! He is the"
+   },
+   {
+    "i": 2,
+    "label": "A Sealed House",
+    "recap": "The party enters a closed mansion full of decaying luxuries and tries to make sense of the people who lived there.",
+    "note": "",
+    "anchor": "By landing higher up the river we explored a part"
+   },
+   {
+    "i": 3,
+    "label": "A Comrade's Night",
+    "recap": "An injured companion tells of an uncanny scene he saw in a ruined hall, and the narrator must decide what to believe.",
+    "note": "",
+    "anchor": "Praise Allah! my dear comrade is alive! This morning we"
+   },
+   {
+    "i": 4,
+    "label": "Lost in the Park",
+    "recap": "Wandering a overgrown park, the party comes upon a strange monument that puzzles the learned among them.",
+    "note": "",
+    "anchor": "In the afternoon we found it necessary to traverse a"
+   },
+   {
+    "i": 5,
+    "label": "Once More to Sea",
+    "recap": "The scholar urges the party to sail on to another city, pointing out the wrecks of a great naval battle along the way.",
+    "note": "",
+    "anchor": "Once more we are on the sea; two days from"
+   },
+   {
+    "i": 6,
+    "label": "Fresh Footprints",
+    "recap": "Following recent footprints, the armed party climbs toward a great temple and finds someone waiting there.",
+    "note": "",
+    "anchor": "Little did I realize this morning when we left the"
+   },
+   {
+    "i": 7,
+    "label": "Homeward",
+    "recap": "The party sails for Persia, and the narrator thinks about what he will present when he arrives.",
+    "note": "",
+    "anchor": "This time for Persia, bearing our wounded and the ashes"
+   }
+  ]
+ }
+}

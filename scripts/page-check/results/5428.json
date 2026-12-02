@@ -1,0 +1,114 @@
+{
+ "id": "5428",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty, and two part titles were cut off mid-phrase.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early nineteenth-century England"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 4,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "On the Literature, Arts and Manners of the Athenians"
+  },
+  {
+   "field": "part",
+   "index": 6,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "new": "A Defence of Poetry: Reason and Imagination"
+  }
+ ],
+ "page": {
+  "hook": "Shelley's luminous essays on love, life, and poetry's power to remake the world.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Dense, abstract and talky, the essays move by argument rather than action, in ornate, rhythmic prose that rises to lyrical passages.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "love",
+   "imagination",
+   "poetry",
+   "mortality",
+   "reform"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "On Love",
+    "recap": "A short essay asking what love is, answering that it is a longing to find our inner world echoed in other beings and in all things.",
+    "note": "",
+    "anchor": "What is love? Ask him who lives, what is life?"
+   },
+   {
+    "i": 1,
+    "label": "On a Future State",
+    "recap": "Shelley weighs the common belief in an afterlife against the view that thought depends on the body and ends with it.",
+    "note": "",
+    "anchor": "It has been the persuasion of an immense majority of"
+   },
+   {
+    "i": 2,
+    "label": "Against Capital Punishment",
+    "recap": "A fragment arguing that a reformer should oppose execution, since it feeds revenge and cruelty in those who watch it.",
+    "note": "",
+    "anchor": "The first law which it becomes a Reformer to propose"
+   },
+   {
+    "i": 3,
+    "label": "Speculations on Metaphysics",
+    "recap": "Shelley argues that we can think only what we have perceived, and that thoughts differ in force rather than in kind.",
+    "note": "",
+    "anchor": "It is an axiom in mental philosophy, that we can"
+   },
+   {
+    "i": 4,
+    "label": "On the Literature, the Arts and",
+    "recap": "A fragment praising the art and thought of Pericles' Athens and lamenting that modern history dwells on kings and titles instead of people.",
+    "note": "",
+    "anchor": "The period which intervened between the birth of Pericles and"
+   },
+   {
+    "i": 5,
+    "label": "Preface to the Banquet of Plato",
+    "recap": "Shelley introduces Plato's Banquet as the finest of Plato's works and describes its setting at a dinner party at Agathon's house.",
+    "note": "",
+    "anchor": "The dialogue entitled The Banquet was selected by the translator"
+   },
+   {
+    "i": 6,
+    "label": "A Defence of Poetry: Reason and",
+    "recap": "The opening of the Defence separates reason, which compares thoughts, from imagination, which shapes them into new wholes.",
+    "note": "",
+    "anchor": "According to one mode of regarding those two classes of"
+   },
+   {
+    "i": 7,
+    "label": "A Defence of Poetry: Unacknowledged Legislators",
+    "recap": "The closing pages praise the present age of English writers and call poets the unacknowledged legislators of the world.",
+    "note": "",
+    "anchor": "The second part will have for its object an application"
+   }
+  ]
+ }
+}

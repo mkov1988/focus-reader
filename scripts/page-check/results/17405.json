@@ -1,0 +1,146 @@
+{
+ "id": "17405",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed the garbled Chapter VII title and replaced 'thrilling', which misdescribes a calm treatise; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitalization in title",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter VII — ManœUvering",
+   "new": "Chapter VII — Manœuvering",
+   "anchor": "VII. MANŒUVERING 1. Sun Tzŭ said: In war, the general"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a terse treatise of maxims is not thrilling",
+   "old": [
+    "philosophical",
+    "thrilling"
+   ],
+   "new": [
+    "philosophical",
+    "contemplative"
+   ]
+  }
+ ],
+ "page": {
+  "hook": "The oldest treatise on war, distilling strategy, deception, and victory.",
+  "era": "ancient China",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "thrilling"
+  ],
+  "pacing": "Short numbered maxims, each standing alone, make the treatise terse, plain and unhurried, easy to read in small pieces.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "strategy",
+   "deception",
+   "discipline",
+   "leadership",
+   "foreknowledge"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — Laying Plans",
+    "recap": "",
+    "note": "War's importance, five constant factors, seven comparisons for forecasting outcomes, and the principle that all warfare rests on deception.",
+    "anchor": "I. LAYING PLANS 1. Sun Tzŭ said: The art of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — Waging War",
+    "recap": "",
+    "note": "The heavy costs of armies and long campaigns, and the advantage of foraging on the enemy and rewarding captures.",
+    "anchor": "II. WAGING WAR 1. Sun Tzŭ said: In the operations"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III — Attack By Stratagem",
+    "recap": "",
+    "note": "Winning without fighting, the danger of besieging walled cities, five essentials for victory, and the harm of ruler interference.",
+    "anchor": "III. ATTACK BY STRATAGEM 1. Sun Tzŭ said: In the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV — Tactical Dispositions",
+    "recap": "",
+    "note": "Securing oneself against defeat before seeking victory, and the measures of estimation, calculation and balancing.",
+    "anchor": "IV. TACTICAL DISPOSITIONS 1. Sun Tzŭ said: The good fighters"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V — Energy",
+    "recap": "",
+    "note": "Energy and momentum in battle, combining direct and indirect methods, and timing and decisiveness of a strike.",
+    "anchor": "V. ENERGY 1. Sun Tzŭ said: The control of a"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI — Weak Points And Strong",
+    "recap": "",
+    "note": "Advantage in position and timing, striking weak points, avoiding strong ones, and shaping tactics like flowing water.",
+    "anchor": "VI. WEAK POINTS AND STRONG 1. Sun Tzŭ said: Whoever"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII — ManœUvering",
+    "recap": "",
+    "note": "Maneuvering an army safely, the dangers of forced marches, signals by gongs, drums and flags, and reading morale.",
+    "anchor": "VII. MANŒUVERING 1. Sun Tzŭ said: In war, the general"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII — Variation Of Tactics",
+    "recap": "",
+    "note": "Adapting tactics to ground and circumstance, the five dangerous faults of generals, and blending advantage with disadvantage.",
+    "anchor": "VIII. VARIATION OF TACTICS 1. Sun Tzŭ said: In war,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX — The Army On The March",
+    "recap": "",
+    "note": "Camping, crossing rivers and marshes, reading the enemy's intent from birds, dust and speech, and soldier discipline.",
+    "anchor": "IX. THE ARMY ON THE MARCH 1. Sun Tzŭ said:"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X — Terrain",
+    "recap": "",
+    "note": "Six kinds of terrain, six calamities caused by the general, and the need to know both enemy and self.",
+    "anchor": "X. TERRAIN 1. Sun Tzŭ said: We may distinguish six"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI — The Nine Situations",
+    "recap": "",
+    "note": "Nine kinds of ground with prescribed conduct for each, keeping soldiers committed, and the art of deception.",
+    "anchor": "XI. THE NINE SITUATIONS 1. Sun Tzŭ said: The art"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII — The Attack By Fire",
+    "recap": "",
+    "note": "Five ways to attack with fire, favorable weather and wind, and the warning that anger must never start a war.",
+    "anchor": "XII. THE ATTACK BY FIRE 1. Sun Tzŭ said: There"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII — The Use Of Spies",
+    "recap": "",
+    "note": "The cost of war, five classes of spies, rewarding converted spies, and foreknowledge as the sovereign's most precious faculty.",
+    "anchor": "XIII. THE USE OF SPIES 1. Sun Tzŭ said: Raising"
+   }
+  ]
+ }
+}

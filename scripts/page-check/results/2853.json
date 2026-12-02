@@ -1,0 +1,144 @@
+{
+ "id": "2853",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 3 recap did not match where the part begins; part 11 title gave away who enters the arena.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins after he has already found Lygia at the gathering",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Vinicius goes to a night gathering of hooded worshippers outside the city, hoping at last to find Lygia.",
+   "new": "At a night gathering of Christians outside the city, Vinicius at last sees Lygia and resolves to follow her and take her.",
+   "anchor": "EVERY drop of blood quivered in the young patrician at"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away Ursus appearing in the arena",
+   "index": 11,
+   "part_field": "label",
+   "old": "The Giant in the Arena",
+   "new": "The Last Evening Games",
+   "anchor": "Evening exhibitions, rare up to that period and given only"
+  }
+ ],
+ "page": {
+  "hook": "Love and faith collide with cruelty as Christianity rises in Nero's Rome.",
+  "era": "Nero's Rome",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "tragic",
+   "thrilling"
+  ],
+  "pacing": "Ornate, talky and digressive at the start, it tightens into tense pursuits, then builds through vivid public spectacle and prison scenes to a quicker, grimmer close.",
+  "pace": 3,
+  "cast": [
+   "Marcus Vinicius, young Roman tribune, impetuous and besotted with Lygia",
+   "Lygia, Lygian hostage raised in the house of Aulus Plautius, modest and blue-eyed",
+   "Petronius, Nero's witty, worldly arbiter of taste and Vinicius's uncle",
+   "Ursus, huge, loyal Lygian servant who guards Lygia",
+   "Nero, the vain, capricious emperor who loves applause",
+   "Chilo Chilonides, Greek self-styled philosopher and informer for hire"
+  ],
+  "themes": [
+   "love",
+   "faith",
+   "cruelty",
+   "power",
+   "sacrifice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Languid Morning Bath",
+    "recap": "Petronius, Nero's arbiter of taste, receives his nephew Vinicius, newly home from the Parthian war, at the baths.",
+    "note": "",
+    "anchor": "PETRONIUS woke only about midday, and as usual greatly wearied."
+   },
+   {
+    "i": 1,
+    "label": "Preparing for the Feast",
+    "recap": "Lygia, torn between fear and curiosity, is dressed by Acte for Nero's feast, where the court and a man who wants her wait.",
+    "note": "",
+    "anchor": "ONCE the highest heads in Rome inclined before Acte, the"
+   },
+   {
+    "i": 2,
+    "label": "Chilo Bargains for Gold",
+    "recap": "Chilo, a self-styled Greek philosopher, haggles for money from Petronius and Vinicius, claiming he can find Lygia through a secret fish sign.",
+    "note": "",
+    "anchor": "“I am a philosopher, lord, and a philosopher cannot be"
+   },
+   {
+    "i": 3,
+    "label": "Night Beyond the Walls",
+    "recap": "Vinicius goes to a night gathering of hooded worshippers outside the city, hoping at last to find Lygia.",
+    "note": "",
+    "anchor": "EVERY drop of blood quivered in the young patrician at"
+   },
+   {
+    "i": 4,
+    "label": "A Harsh Reckoning",
+    "recap": "Crispus condemns Lygia's love for Vinicius, and she flees in despair to kneel before the Apostle Peter.",
+    "note": "",
+    "anchor": "At times, it is true, she was self-deceived, thinking that"
+   },
+   {
+    "i": 5,
+    "label": "Road to Antium",
+    "recap": "Crowds line the road as Nero's retinue leaves for Antium, and Vinicius must part from Lygia.",
+    "note": "",
+    "anchor": "IT was known in Rome that Cæsar wished to see"
+   },
+   {
+    "i": 6,
+    "label": "Flight Through the Flames",
+    "recap": "Vinicius, half-dead from smoke, runs through the burning streets in search of Lygia and tries to learn where she has gone.",
+    "note": "",
+    "anchor": "The hour had come now in which he must think"
+   },
+   {
+    "i": 7,
+    "label": "In Poppæa's Atrium",
+    "recap": "Priests and Chilo stand before Nero's court and lay blame on the Christians, naming Lygia and Vinicius.",
+    "note": "",
+    "anchor": "PETRONIUS went home. Nero and Tigellinus went to Poppæa’s atrium,"
+   },
+   {
+    "i": 8,
+    "label": "The Amphitheatre Opens",
+    "recap": "The games begin, while Vinicius searches the cells for Lygia and Petronius prepares a secret plan.",
+    "note": "",
+    "anchor": "Large spaces were given therefore for people and for animals."
+   },
+   {
+    "i": 9,
+    "label": "Storm-Soaked Night Errand",
+    "recap": "Vinicius and Petronius set out through the rain-soaked city, hoping to reach Lygia before the prisoners are carried away.",
+    "note": "",
+    "anchor": "Vinicius went home. Petronius was waiting for him in the"
+   },
+   {
+    "i": 10,
+    "label": "Final Nights in Prison",
+    "recap": "Vinicius visits Lygia in her cell each night, and the two grow resigned to what awaits them.",
+    "note": "",
+    "anchor": "FOR three days, or rather three nights, nothing disturbed their"
+   },
+   {
+    "i": 11,
+    "label": "The Giant in the Arena",
+    "recap": "Ursus enters the arena, and Vinicius, desperate for a miracle, watches as Lygia is brought in bound.",
+    "note": "",
+    "anchor": "Evening exhibitions, rare up to that period and given only"
+   }
+  ]
+ }
+}

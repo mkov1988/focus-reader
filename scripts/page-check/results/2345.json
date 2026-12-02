@@ -1,0 +1,135 @@
+{
+ "id": "2345",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two parts did not match their text: the signalling scene comes before part 3, and the flat door in part 5 is found open, not forced.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the signalling happens earlier; this part opens as the light goes out",
+   "index": 3,
+   "part_field": "label",
+   "old": "Lights Across the Street",
+   "new": "A Message Cut Short",
+   "anchor": "The light had suddenly gone out, the glimmering square of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the signals come before this part; it begins when they stop",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Holmes and Watson watch a candle flashing signals from a window opposite, and an answering message passes between the two buildings.",
+   "new": "The signalling window suddenly goes dark mid-message, and Holmes fears for whoever was sending the warning.",
+   "anchor": "The light had suddenly gone out, the glimmering square of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the door is found ajar, not forced",
+   "index": 5,
+   "part_field": "label",
+   "old": "Forcing the Door",
+   "new": "The Third-Floor Flat",
+   "anchor": "The door of the left-hand flat upon the third landing"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "they do not break in; the door stands open",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The party breaks into a flat in the dark building, and a trail leads them deeper into the rooms.",
+   "new": "The party enters a dark, open flat in the building and finds a fresh track of blood across the floor.",
+   "anchor": "The door of the left-hand flat upon the third landing"
+  }
+ ],
+ "page": {
+  "hook": "A landlady begs Holmes to help with a lodger who never leaves his rooms and speaks only in printed notes.",
+  "era": "Victorian London, Baker Street lodgings",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "eerie"
+  ],
+  "pacing": "A dry, talky opening gives way to a quick, tense stretch of night signals and pursuit, and the short tale closes briskly.",
+  "pace": 4,
+  "cast": [
+   "Sherlock Holmes, consulting detective who takes up the landlady's complaint",
+   "Dr. Watson, his companion and the narrator",
+   "Mrs. Warren, anxious landlady of a Bloomsbury lodging house",
+   "The lodger, a silent tenant who communicates only by printed slips",
+   "Gregson, Scotland Yard detective",
+   "Leverton, American detective from Pinkerton's agency"
+  ],
+  "themes": [
+   "secrecy",
+   "loyalty",
+   "justice",
+   "fear",
+   "vengeance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Landlady's Request",
+    "recap": "Mrs. Warren calls on Holmes, uneasy about a lodger who never leaves his rooms and speaks only through written slips of paper.",
+    "note": "",
+    "anchor": "\"Well, Mrs. Warren, I cannot see that you have any"
+   },
+   {
+    "i": 1,
+    "label": "Trouble at the Door",
+    "recap": "Mrs. Warren returns with alarming news of an attack on her husband, which she believes is linked to her strange lodger.",
+    "note": "",
+    "anchor": "\"It's a police matter, Mr. Holmes!\" she cried. \"I'll have"
+   },
+   {
+    "i": 2,
+    "label": "The Box-Room Vigil",
+    "recap": "Holmes and Watson hide in the house to observe the lodger, hoping to learn who is really living in the rooms.",
+    "note": "",
+    "anchor": "It was an excellent hiding-place which she had arranged. The"
+   },
+   {
+    "i": 3,
+    "label": "Lights Across the Street",
+    "recap": "Holmes and Watson watch a candle flashing signals from a window opposite, and an answering message passes between the two buildings.",
+    "note": "",
+    "anchor": "The light had suddenly gone out, the glimmering square of"
+   },
+   {
+    "i": 4,
+    "label": "Detectives on the Stair",
+    "recap": "Holmes meets two detectives outside the flats who are pursuing their own case, and the men resolve to enter the building together.",
+    "note": "",
+    "anchor": "As we walked rapidly down Howe Street I glanced back"
+   },
+   {
+    "i": 5,
+    "label": "Forcing the Door",
+    "recap": "The party breaks into a flat in the dark building, and a trail leads them deeper into the rooms.",
+    "note": "",
+    "anchor": "The door of the left-hand flat upon the third landing"
+   },
+   {
+    "i": 6,
+    "label": "An Explanation",
+    "recap": "The lodger tells of her flight from New York and a deadly secret society that has shaped her husband's life.",
+    "note": "",
+    "anchor": "Half an hour later we were seated, all four, in"
+   },
+   {
+    "i": 7,
+    "label": "Weighing the Matter",
+    "recap": "The officers consider what they have been told and what the law should make of it.",
+    "note": "",
+    "anchor": "\"Well, Mr. Gregson,\" said the American, looking across at the"
+   }
+  ]
+ }
+}

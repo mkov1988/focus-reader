@@ -1,0 +1,80 @@
+{
+ "id": "16966",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Last part's title was a garbled fragment and its note described the wrong section; era was empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled fragment of the opening sentence",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — Warburton Long Ago Stated Some Of Them Fully And",
+   "new": "Notes",
+   "anchor": "conclusion. Warburton long ago stated some of them fully and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is in the appended notes, starting with the Player's speech in Hamlet, not the Macbeth lectures",
+   "index": 2,
+   "part_field": "note",
+   "old": "Covers Macbeth's relief scenes, the Porter, Lady Macbeth's prose sleepwalking, and appended notes on the other tragedies.",
+   "new": "Appended notes on particular points in the four tragedies, beginning with Hamlet and the Player's speech.",
+   "anchor": "conclusion. Warburton long ago stated some of them fully and"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "field left empty",
+   "old": "",
+   "new": "Edwardian England, published 1904"
+  }
+ ],
+ "page": {
+  "hook": "A classic study of Shakespeare's four great tragedies and the minds within them.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, reflective critical prose that moves through argument and close reading of quoted passages rather than incident, measured and steady throughout.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "tragedy",
+   "character",
+   "fate",
+   "conscience",
+   "evil"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the lectures' origins in Bradley's teaching, how to read them, and the Globe edition used for quotations.",
+    "anchor": "PREFACE These lectures are based on a selection from materials"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sets out the book's single aim: deepening dramatic appreciation of the four tragedies, not literary history or biography.",
+    "anchor": "INTRODUCTION In these lectures I propose to consider the four"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — Warburton Long Ago Stated Some Of Them Fully And",
+    "recap": "",
+    "note": "Covers Macbeth's relief scenes, the Porter, Lady Macbeth's prose sleepwalking, and appended notes on the other tragedies.",
+    "anchor": "conclusion. Warburton long ago stated some of them fully and"
+   }
+  ]
+ }
+}

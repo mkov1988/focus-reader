@@ -1,0 +1,273 @@
+{
+ "id": "10616",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and the missing note for Book IV, Chapter IV; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "England, 1690"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing; empty recap given instead",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Answers the objection that knowledge of ideas may be unreal: simple ideas, mathematics and morality give real knowledge.",
+   "anchor": "CHAPTER IV. OF THE REALITY OF KNOWLEDGE. 1. Objection. 'Knowledge"
+  }
+ ],
+ "page": {
+  "hook": "Locke examines how words carry ideas, and how language both builds and betrays human understanding.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Slow and dense, a long formal argument in numbered sections, relieved only now and then by concrete examples such as gold, the changeling, and the candle.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "language",
+   "knowledge",
+   "reason",
+   "certainty",
+   "truth"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Language as God's gift for society; articulate sounds become signs of ideas and are made general.",
+    "anchor": "CHAPTER I. OF WORDS OR LANGUAGE IN GENERAL. 1. Man"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Words immediately signify the speaker's own ideas, and their meaning rests on arbitrary imposition.",
+    "anchor": "CHAPTER II. OF THE SIGNIFICATION OF WORDS. 1. Words are"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "General terms and abstraction, and how species and essences arise from abstract ideas that men name.",
+    "anchor": "CHAPTER III. OF GENERAL TERMS. 1. The greatest Part of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Names of simple ideas cannot be defined and are less doubtful than names of mixed modes and substances.",
+    "anchor": "CHAPTER IV. OF THE NAMES OF SIMPLE IDEAS. 1. Names"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Mixed modes are arbitrary mental combinations, shaped by the convenience of communication and fixed by names.",
+    "anchor": "CHAPTER V. OF THE NAMES OF MIXED MODES AND RELATIONS."
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Names of substances, nominal versus real essence, and why species are human sortings of things.",
+    "anchor": "CHAPTER VI. OF THE NAMES OF SUBSTANCES. 1. The common"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Particles mark the connections the mind makes between ideas and propositions, and have varied uses.",
+    "anchor": "CHAPTER VII. OF PARTICLES. 1. Particles connect Parts, or whole"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Simple ideas have abstract and concrete names; substances have almost no abstract names.",
+    "anchor": "CHAPTER VIII. OF ABSTRACT AND CONCRETE TERMS. 1. Abstract Terms"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Words are imperfect because the ideas behind them vary; names of mixed modes and substances are most doubtful.",
+    "anchor": "CHAPTER IX. OF THE IMPERFECTION OF WORDS. 1. Words are"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Wilful abuses of words: empty words, inconstant use, affected obscurity, and taking words for things.",
+    "anchor": "CHAPTER X. OF THE ABUSE OF WORDS. 1. Woeful abuse"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Remedies for misusing words: determinate ideas, common usage, declared meanings, and consistent use of terms.",
+    "anchor": "CHAPTER XI. OF THE REMEDIES OF THE FOREGOING IMPERFECTIONS AND"
+   },
+   {
+    "i": 11,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Book IV synopsis: knowledge, probability, and the scope of certainty about ideas, substances, and existence.",
+    "anchor": "BOOK IV OF KNOWLEDGE AND PROBABILITY SYNOPSIS OF THE FOURTH"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Knowledge is the perceived agreement or disagreement of ideas, in four sorts: identity, relation, coexistence, existence.",
+    "anchor": "CHAPTER I. OF WORDS OR LANGUAGE IN GENERAL. 1. Man"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Intuitive and demonstrative knowledge, their degrees of clarity, and sensitive knowledge of particular external things.",
+    "anchor": "CHAPTER II. OF THE SIGNIFICATION OF WORDS. 1. Words are"
+   },
+   {
+    "i": 14,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The extent of knowledge is limited by our ideas, perception, and gaps concerning substances, morality, and existence.",
+    "anchor": "CHAPTER III. OF GENERAL TERMS. 1. The greatest Part of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IV — Of The Reality Of Knowledge",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. OF THE REALITY OF KNOWLEDGE. 1. Objection. 'Knowledge"
+   },
+   {
+    "i": 16,
+    "label": "Chapter V — Of Truth In General",
+    "recap": "",
+    "note": "Truth is the joining or separating of signs as the things signified agree or disagree; mental and verbal.",
+    "anchor": "CHAPTER V. OF TRUTH IN GENERAL. 1. What Truth is."
+   },
+   {
+    "i": 17,
+    "label": "Chapter VI — Of Universal Propositions: Their Truth And Certainty",
+    "recap": "",
+    "note": "Universal propositions are certain only where ideas show necessary connexion; substances yield few such truths.",
+    "anchor": "CHAPTER VI. OF UNIVERSAL PROPOSITIONS: THEIR TRUTH AND CERTAINTY. 1."
+   },
+   {
+    "i": 18,
+    "label": "Chapter VII — Of Maxims",
+    "recap": "",
+    "note": "Maxims are self-evident but of little use for discovery; they mainly silence disputants.",
+    "anchor": "CHAPTER VII. OF MAXIMS 1. Maxims or Axioms are Self-evident"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VIII — Of Trifling Propositions",
+    "recap": "",
+    "note": "Identical propositions are certainly true but add no knowledge; they merely affirm a word of itself.",
+    "anchor": "CHAPTER VIII. OF TRIFLING PROPOSITIONS. 1. Some Propositions bring no"
+   },
+   {
+    "i": 20,
+    "label": "Chapter IX — Of Our Threefold Knowledge Of Existence",
+    "recap": "",
+    "note": "We know our own existence intuitively, God by demonstration, and other things through sensation.",
+    "anchor": "CHAPTER IX. OF OUR THREEFOLD KNOWLEDGE OF EXISTENCE. 1. General"
+   },
+   {
+    "i": 21,
+    "label": "Chapter X — Of Our Knowledge Of The Existence Of A God",
+    "recap": "",
+    "note": "From our own existence, an eternal, powerful, knowing being must exist, and it cannot be mere matter.",
+    "anchor": "CHAPTER X. OF OUR KNOWLEDGE OF THE EXISTENCE OF A"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Knowledge of other things comes only through sensation, and its certainty suffices for human needs.",
+    "anchor": "CHAPTER XI. OF THE REMEDIES OF THE FOREGOING IMPERFECTIONS AND"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XII — Of The Improvement Of Our Knowledge",
+    "recap": "",
+    "note": "Knowledge grows by comparing clear ideas and by experience, not by building on received maxims.",
+    "anchor": "CHAPTER XII. OF THE IMPROVEMENT OF OUR KNOWLEDGE 1. Knowledge"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Knowledge depends on our faculties and objects, and clear perception of agreement is unavoidable.",
+    "anchor": "CHAPTER XIII. SOME FURTHER CONSIDERATIONS CONCERNING OUR KNOWLEDGE. 1. Our"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XIV — Of Judgment",
+    "recap": "",
+    "note": "Because knowledge is short, judgment supplies the guidance where certainty is unavailable.",
+    "anchor": "CHAPTER XIV. OF JUDGMENT. 1. Our Knowledge being short, we"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XV — Of Probability",
+    "recap": "",
+    "note": "Probability is apparent agreement on fallible proofs; its grounds include experience and testimony.",
+    "anchor": "CHAPTER XV. OF PROBABILITY. 1. Probability is the appearance of"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XVI — Of The Degrees Of Assent",
+    "recap": "",
+    "note": "Assent should follow probability; the chapter urges charity and open-mindedness toward differing opinions.",
+    "anchor": "CHAPTER XVI. OF THE DEGREES OF ASSENT. 1. Our Assent"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XVII — Of Reason",
+    "recap": "",
+    "note": "Reason is the faculty of finding and ordering proofs; Locke questions whether syllogism is its proper instrument.",
+    "anchor": "CHAPTER XVII. OF REASON 1. Various Significations of the word"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The boundaries of faith and reason: revelation cannot overturn clear evidence from our ideas.",
+    "anchor": "CHAPTER XVIII. OF FAITH AND REASON, AND THEIR DISTINCT PROVINCES."
+   },
+   {
+    "i": 30,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Error is wrong assent, caused by lack of proofs, skill, will, and wrong measures of probability.",
+    "anchor": "CHAPTER XX. OF WRONG ASSENT, OR ERROR. 1. Causes of"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "All science divides into natural philosophy, practical ethics, and the doctrine of signs, or logic.",
+    "anchor": "CHAPTER XXI. OF THE DIVISION OF THE SCIENCES. 1. Science"
+   }
+  ]
+ }
+}

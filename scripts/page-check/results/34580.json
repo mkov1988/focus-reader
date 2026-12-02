@@ -1,0 +1,126 @@
+{
+ "id": "34580",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and removed a wrong 'Part Three' reference from the last recap.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1840s Germany"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "book has two parts; this opens 'The Unique One'",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Part Three contrasts the ancient pursuit of the holy spirit with the modern pursuit of the glorified body, and where each must end.",
+   "new": "Stirner contrasts the ancient pursuit of the holy spirit with the modern pursuit of the glorified body, and where each must end.",
+   "anchor": "Pre-Christian and Christian times pursue opposite goals; the former wants"
+  }
+ ],
+ "page": {
+  "hook": "A fierce argument that the only thing you truly own is yourself, and everything else is illusion.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate, aphoristic polemic that argues rather than narrates, so it reads slowly and rewards patient, repeated attention.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "egoism",
+   "freedom",
+   "ownership",
+   "power",
+   "individuality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Publisher's Preface",
+    "recap": "The publisher traces the revival of interest in Stirner's long-forgotten book and explains why an English translation is timely.",
+    "note": "",
+    "anchor": "For more than twenty years I have entertained the design"
+   },
+   {
+    "i": 1,
+    "label": "All Things Are Nothing to Me",
+    "recap": "Stirner rejects every outside cause, from God to humanity, and asks why the self is never anyone's concern.",
+    "note": "",
+    "anchor": "What is not supposed, to be my concern[2]! First and"
+   },
+   {
+    "i": 2,
+    "label": "Morality and Possession",
+    "recap": "Stirner argues that a morality built on Man as supreme being becomes a new religion, leaving moral people as possessed as the pious.",
+    "note": "",
+    "anchor": "Yet all this applies, more or less, only to \"civic"
+   },
+   {
+    "i": 3,
+    "label": "Political Liberalism",
+    "recap": "Stirner examines the bourgeois revolution and argues that the nation and the State become new masters over individuals.",
+    "note": "",
+    "anchor": "After the chalice of so-called absolute monarchy had been drained"
+   },
+   {
+    "i": 4,
+    "label": "Humane Liberalism",
+    "recap": "Stirner critiques the liberalism that would make everyone a human being and treat private particulars as unhuman.",
+    "note": "",
+    "anchor": "As liberalism is completed in self-criticising, \"critical\"[83] liberalism, in which"
+   },
+   {
+    "i": 5,
+    "label": "Ownness Against Freedom",
+    "recap": "Desire for freedom is traced to bodily wants, and Stirner argues that freedom alone leaves a person empty, while ownness is the true state.",
+    "note": "",
+    "anchor": "\"Does not the spirit thirst for freedom?\"--Alas, not my spirit"
+   },
+   {
+    "i": 6,
+    "label": "Intercourse Among Egoists",
+    "recap": "Stirner argues that states and families bind individuals, while only free unions of self-owning persons leave them free.",
+    "note": "",
+    "anchor": "In society the human demand at most can be satisfied,"
+   },
+   {
+    "i": 7,
+    "label": "Legality and the Criminal",
+    "recap": "A State built on respect for law makes the egoist a criminal whenever his advantage runs against the State's.",
+    "note": "",
+    "anchor": "The best State will clearly be that which has the"
+   },
+   {
+    "i": 8,
+    "label": "Enjoyment of Life",
+    "recap": "Stirner contrasts the religious search for true life with the enjoyment of life that consumes itself, proposing the latter as the egoist's aim.",
+    "note": "",
+    "anchor": "We stand at the boundary of a period. The world"
+   },
+   {
+    "i": 9,
+    "label": "Ancient and Modern Goals",
+    "recap": "Part Three contrasts the ancient pursuit of the holy spirit with the modern pursuit of the glorified body, and where each must end.",
+    "note": "",
+    "anchor": "Pre-Christian and Christian times pursue opposite goals; the former wants"
+   },
+   {
+    "i": 10,
+    "label": "Index Introduction",
+    "recap": "The translator explains the purpose and limits of the index and hopes it will help readers find remembered passages.",
+    "note": "",
+    "anchor": "The following index to this translation of \"_Der Einzige und"
+   }
+  ]
+ }
+}

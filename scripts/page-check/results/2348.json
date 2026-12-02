@@ -1,0 +1,123 @@
+{
+ "id": "2348",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The cast line for Philip Green spoiled his motive, and part 3's title and recap described the earlier fight and placed it in the wrong town.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals his purpose, which is a later surprise",
+   "index": 5,
+   "old": "Hon. Philip Green, bearded Englishman who is searching for Lady Frances",
+   "new": "Hon. Philip Green, a tall, rough-looking bearded Englishman seen asking after Lady Frances"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the fight ends before this part begins",
+   "index": 3,
+   "part_field": "label",
+   "old": "Fight on the Street",
+   "new": "Holmes Takes Over",
+   "anchor": "An hour afterwards, Sherlock Holmes, in his usual garb and"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the fight was in Montpellier, not Baden, and it happens in the earlier part",
+   "index": 3,
+   "part_field": "recap",
+   "old": "At Baden, Watson confronts a violent bearded Englishman, and Holmes appears unexpectedly as the situation turns dangerous.",
+   "new": "In Montpellier, Holmes explains his sudden arrival and questions the bearded Englishman about his interest in Lady Frances.",
+   "anchor": "An hour afterwards, Sherlock Holmes, in his usual garb and"
+  }
+ ],
+ "page": {
+  "hook": "Holmes sends Watson on a fashionable trip after a wealthy noblewoman who has stopped writing home.",
+  "era": "Victorian London then Lausanne, Switzerland",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "Brisk and eventful, with quick exchanges and rising tension through a chase, a fight, a search and a race against the clock.",
+  "pace": 5,
+  "cast": [
+   "Sherlock Holmes, consulting detective who sends Watson abroad and then takes charge of the search",
+   "Dr. Watson, his friend and narrator, sent to trace the missing lady",
+   "Lady Frances Carfax, wealthy and devout woman who has vanished after leaving Lausanne",
+   "Miss Dobney, Lady Frances's old governess, who asks Holmes to find her",
+   "Marie Devine, Lady Frances's former maid, now engaged and living in Montpellier",
+   "Hon. Philip Green, bearded Englishman who is searching for Lady Frances"
+  ],
+  "themes": [
+   "disappearance",
+   "deception",
+   "pursuit",
+   "greed",
+   "rescue"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Dull Afternoon",
+    "recap": "Holmes teases Watson over a idle afternoon and sets him an errand hinting at a woman who has gone missing.",
+    "note": "",
+    "anchor": "\"But why Turkish?\" asked Mr. Sherlock Holmes, gazing fixedly at"
+   },
+   {
+    "i": 1,
+    "label": "A Missing Lady",
+    "recap": "Holmes explains that wealthy Lady Frances Carfax has stopped writing home, and Watson is asked to trace her through her maid and bank.",
+    "note": "",
+    "anchor": "\"One of the most dangerous classes in the world,\" said"
+   },
+   {
+    "i": 2,
+    "label": "Trail Through Lausanne",
+    "recap": "Watson follows the lady's movements abroad and hears of a bearded stranger who may be following her too.",
+    "note": "",
+    "anchor": "Two days later found me at the Hotel National at"
+   },
+   {
+    "i": 3,
+    "label": "Fight on the Street",
+    "recap": "At Baden, Watson confronts a violent bearded Englishman, and Holmes appears unexpectedly as the situation turns dangerous.",
+    "note": "",
+    "anchor": "An hour afterwards, Sherlock Holmes, in his usual garb and"
+   },
+   {
+    "i": 4,
+    "label": "A Suspect Missionary",
+    "recap": "Holmes casts doubt on a clergyman connected to the lady and fears she is in real danger.",
+    "note": "",
+    "anchor": "\"It shows, my dear Watson, that we are dealing with"
+   },
+   {
+    "i": 5,
+    "label": "Pawnbroker's Trail",
+    "recap": "A pawned pendant gives the pair a lead to the suspicious couple, along with a troubling sign of a coffin.",
+    "note": "",
+    "anchor": "For two days the Hon. Philip Green (he was, I"
+   },
+   {
+    "i": 6,
+    "label": "Forced Entry at Poultney",
+    "recap": "Holmes confronts a man at a house in Poultney Square and presses a search with no legal warrant.",
+    "note": "",
+    "anchor": "He had rung loudly at the door of a great"
+   },
+   {
+    "i": 7,
+    "label": "Race to the Funeral",
+    "recap": "With the funeral hour approaching, Holmes and Watson race to act before it is too late.",
+    "note": "",
+    "anchor": "Five minutes had not passed before we were flying in"
+   }
+  ]
+ }
+}

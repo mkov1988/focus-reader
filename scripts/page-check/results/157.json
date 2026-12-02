@@ -1,0 +1,144 @@
+{
+ "id": "157",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice was wrong for a book told in letters, the hook described only the first chapter, and part 5's title and recap did not match its text.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "almost the whole book is Jerusha's letters to her sponsor",
+   "old": "third-person",
+   "new": "letters"
+  },
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening day, not what the book is about",
+   "old": "An orphan girl who has never stepped inside an ordinary home must keep her wits and humor through a dreaded monthly day.",
+   "new": "An orphan girl sent to college by an unknown benefactor writes him witty, heartfelt letters as she discovers the wide world for the first time."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with exams ending and a summer on a farm",
+   "index": 5,
+   "part_field": "label",
+   "old": "A Visitor on Campus",
+   "new": "Three Months on a Farm",
+   "anchor": "PS. I looked in the glass this morning and found"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with exams ending and a summer on a farm",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Jervis Pendleton, the uncle of a classmate, visits the college, and Jerusha finds his company unexpectedly easy and delightful.",
+   "new": "Freshman year ends, and Jerusha is sent to spend the summer on a Connecticut farm, her first taste of country life.",
+   "anchor": "PS. I looked in the glass this morning and found"
+  }
+ ],
+ "page": {
+  "hook": "An orphan girl who has never stepped inside an ordinary home must keep her wits and humor through a dreaded monthly day.",
+  "era": "Early 1900s American orphanage",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Told in lively, funny letters, the book moves briskly from one short episode to the next across four years, with a warm, light touch throughout.",
+  "pace": 4,
+  "cast": [
+   "Jerusha Abbott, a seventeen-year-old orphan at the John Grier Home with a quick wit and big hopes",
+   "Daddy-Long-Legs (John Smith), the anonymous Trustee who offers to pay for Jerusha's education",
+   "Jervis Pendleton, a charming, unconventional uncle of one of Jerusha's classmates",
+   "Sallie McBride, a warm, cheerful classmate who becomes Jerusha's friend",
+   "Julia Pendleton, a wealthy, aloof classmate from a grand New York family",
+   "Mrs. Lippett, the strict matron of the John Grier Home"
+  ],
+  "themes": [
+   "independence",
+   "education",
+   "gratitude",
+   "love",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Blue Wednesday",
+    "recap": "Jerusha, the oldest orphan at the John Grier Home, gets through the dreaded monthly visit of the trustees and is summoned to the matron's office.",
+    "note": "",
+    "anchor": "The first Wednesday in every month was a Perfectly Awful"
+   },
+   {
+    "i": 1,
+    "label": "A Summons to the Office",
+    "recap": "Mrs. Lippett has startling news for Jerusha about an unknown Trustee who has taken an interest in her future, on one strict condition.",
+    "note": "",
+    "anchor": "Jerusha's anxious frown gave place to quick laughter. She was"
+   },
+   {
+    "i": 2,
+    "label": "First Letters from College",
+    "recap": "Newly arrived at college, Jerusha writes to her anonymous sponsor and describes a strange new world full of things she has never known.",
+    "note": "",
+    "anchor": "Here I am! I travelled yesterday for four hours in"
+   },
+   {
+    "i": 3,
+    "label": "Friends and Small Triumphs",
+    "recap": "Jerusha makes her first friends, joins the basketball team and shares her wit with her unseen benefactor in a steady stream of letters.",
+    "note": "",
+    "anchor": "I'm in the basket-ball team and you ought to see"
+   },
+   {
+    "i": 4,
+    "label": "Setbacks and Sickbed",
+    "recap": "Jerusha struggles with her studies and falls ill, and her doubts about whether she truly belongs grow.",
+    "note": "",
+    "anchor": "Julia Pendleton dropped in this evening to pay a social"
+   },
+   {
+    "i": 5,
+    "label": "A Visitor on Campus",
+    "recap": "Jervis Pendleton, the uncle of a classmate, visits the college, and Jerusha finds his company unexpectedly easy and delightful.",
+    "note": "",
+    "anchor": "PS. I looked in the glass this morning and found"
+   },
+   {
+    "i": 6,
+    "label": "Holidays Away from Home",
+    "recap": "Jerusha spends Christmas with a classmate's family and discovers what an ordinary, warm household feels like.",
+    "note": "",
+    "anchor": "Seventh hour--I must run to rehearsal. I'm to be in"
+   },
+   {
+    "i": 7,
+    "label": "Summer on the Farm",
+    "recap": "Jerusha spends a summer at a Connecticut farm, writing stories and enjoying country life, while a familiar face turns up unexpectedly.",
+    "note": "",
+    "anchor": "During our week of rain I sat up in the"
+   },
+   {
+    "i": 8,
+    "label": "Pages and Ambitions",
+    "recap": "Now a senior, Jerusha tries to get her writing published while her letters reveal how her hopes and feelings have changed.",
+    "note": "",
+    "anchor": "President Cuyler made a speech this evening about the modern"
+   },
+   {
+    "i": 9,
+    "label": "The Last Letters",
+    "recap": "As her college years end, Jerusha faces a hard choice about her future and about the sponsor she has never met.",
+    "note": "",
+    "anchor": "Your note written in your own hand--and a pretty wobbly"
+   }
+  ]
+ }
+}

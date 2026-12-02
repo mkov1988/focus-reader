@@ -1,0 +1,98 @@
+{
+ "id": "1531",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: the first recap wrongly made Roderigo bitter about Cassio's promotion; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Roderigo's grievance is Desdemona's marriage, not Cassio's promotion",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Iago and Roderigo, both bitter at Othello's choice of Cassio as lieutenant, resolve to rouse the senator Brabantio against the Moor in the night.",
+   "new": "Iago, bitter at being passed over for Cassio, and Roderigo, who loves Desdemona, resolve to rouse the senator Brabantio against the Moor at night.",
+   "anchor": "RODERIGO. Tush, never tell me, I take it much unkindly"
+  }
+ ],
+ "page": {
+  "hook": "A bitter Venetian passed over for promotion vents his resentment to a companion and vows to repay the slight.",
+  "era": "Venice and Cyprus, late Renaissance",
+  "voice": "play",
+  "moods": [
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "The opening moves fast with sharp street dialogue, the council scenes slow into formal speeches, and the Cyprus half tightens into tense, intricate plotting that builds relentlessly.",
+  "pace": 4,
+  "cast": [
+   "Othello, a Moorish general serving Venice, newly and secretly married",
+   "Iago, Othello's ancient, resentful at being passed over for promotion",
+   "Desdemona, Brabantio's daughter, who has married Othello against her father's wishes",
+   "Cassio, a young officer whom Othello has made his lieutenant",
+   "Emilia, Iago's wife and Desdemona's attendant",
+   "Roderigo, a Venetian gentleman in love with Desdemona who funds Iago's schemes"
+  ],
+  "themes": [
+   "jealousy",
+   "deceit",
+   "race",
+   "honor",
+   "trust"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Grievance in the Dark",
+    "recap": "Iago and Roderigo, both bitter at Othello's choice of Cassio as lieutenant, resolve to rouse the senator Brabantio against the Moor in the night.",
+    "note": "",
+    "anchor": "RODERIGO. Tush, never tell me, I take it much unkindly"
+   },
+   {
+    "i": 1,
+    "label": "Summoned Before the Council",
+    "recap": "The Duke and senators weigh news of a Turkish fleet bound for Cyprus, while Brabantio arrives with a grave accusation against Othello.",
+    "note": "",
+    "anchor": "The Duke and Senators sitting at a table; Officers attending."
+   },
+   {
+    "i": 2,
+    "label": "The General Speaks",
+    "recap": "Othello answers Brabantio's charge by telling how his courtship unfolded, and the Duke must settle the dispute before Desdemona is called.",
+    "note": "",
+    "anchor": "OTHELLO. Her father lov’d me, oft invited me, Still question’d"
+   },
+   {
+    "i": 3,
+    "label": "Waiting on the Shore",
+    "recap": "After a storm, watchers on the Cyprus shore anxiously await word of Othello's fleet as the travellers begin to arrive.",
+    "note": "",
+    "anchor": "SCENE I. A seaport in Cyprus. A Platform. Enter Montano"
+   },
+   {
+    "i": 4,
+    "label": "A Night of Wine",
+    "recap": "Iago sets about getting Cassio to drink, hoping to trouble his standing and open a gap for his own ambitions.",
+    "note": "",
+    "anchor": "HERALD. It is Othello’s pleasure, our noble and valiant general,"
+   },
+   {
+    "i": 5,
+    "label": "Seeking a Friend at Court",
+    "recap": "Cassio tries to regain his post through Desdemona while Iago works to undermine him, and a courtesan's attention adds complication.",
+    "note": "",
+    "anchor": "CASSIO. Masters, play here, I will content your pains, Something"
+   },
+   {
+    "i": 6,
+    "label": "Hints and a Handkerchief",
+    "recap": "Iago feeds Othello's growing unease with insinuation and a small token, and Othello's mind turns toward drastic resolve.",
+    "note": "",
+    "anchor": "IAGO. Or to be naked with her friend in bed"
+   }
+  ]
+ }
+}

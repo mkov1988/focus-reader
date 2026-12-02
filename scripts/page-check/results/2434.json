@@ -1,0 +1,113 @@
+{
+ "id": "2434",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps fixed: one named the wrong host for the light-at-sea story, one described an audience that begins before its part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the governor of the Strangers' House tells this story, not the island's scholars",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Hosted by the island's scholars, the narrator hears how the people came to know the Christian faith through a strange event at sea long ago.",
+   "new": "Lodged in the Strangers' House, the narrator hears from its governor how the people came to know the Christian faith through a strange event at sea.",
+   "anchor": "\"About twenty years after the ascension of our Saviour, it"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part begins partway through the elder's description, after the audience has already started",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The narrator is granted a private audience with a senior member of Salomon's House, who describes the institution's purpose and its many facilities.",
+   "new": "The elder of Salomon's House goes on describing the institution's many houses, chambers, and devices for studying and imitating nature.",
+   "anchor": "\"We have also great and spacious houses where we imitate"
+  }
+ ],
+ "page": {
+  "hook": "A becalmed ship finds an unknown land, where a courteous and devout people guard a hidden house of learning.",
+  "era": "Imagined Pacific island, 1600s",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "adventurous"
+  ],
+  "pacing": "Long, ornate, and talky, with the action mostly reported as conversation and description rather than played out in scene.",
+  "pace": 2,
+  "cast": [
+   "Narrator, an unnamed European sailor whose ship is lost at sea and who tells the tale",
+   "Governor of the Strangers' House, a Christian priest who receives the ship's company",
+   "Joabin, a Jewish merchant of the city who talks with the narrator",
+   "Father of Salomon's House, a venerable scholar of the island's house of learning"
+  ],
+  "themes": [
+   "knowledge",
+   "utopia",
+   "science",
+   "faith",
+   "hospitality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Becalmed at Sea",
+    "recap": "After a long voyage from Peru, a European ship is stalled by failing winds and running out of food, and its crew fears they will die at sea.",
+    "note": "",
+    "anchor": "We sailed from Peru, (where we had continued for the"
+   },
+   {
+    "i": 1,
+    "label": "Oath and Admission",
+    "recap": "On an unknown shore, the strangers are told they may land only if they swear they are not pirates, and their sick are promised care.",
+    "note": "",
+    "anchor": "When we were come within six yards of their boat,"
+   },
+   {
+    "i": 2,
+    "label": "A Light on the Water",
+    "recap": "Hosted by the island's scholars, the narrator hears how the people came to know the Christian faith through a strange event at sea long ago.",
+    "note": "",
+    "anchor": "\"About twenty years after the ascension of our Saviour, it"
+   },
+   {
+    "i": 3,
+    "label": "The Lawgiver's Decree",
+    "recap": "The narrator asks why the island has stayed closed to outsiders and learns of the ancient king's laws on foreigners.",
+    "note": "",
+    "anchor": "\"There reigned in this land, about nineteen hundred years ago,"
+   },
+   {
+    "i": 4,
+    "label": "Feast of the Family",
+    "recap": "The narrator is invited to a ceremonial feast honoring a large family and watches the rites, customs, and gifts of the occasion.",
+    "note": "",
+    "anchor": "One day there were two of our company bidden to"
+   },
+   {
+    "i": 5,
+    "label": "Talk of Chastity",
+    "recap": "The narrator befriends a merchant named Joabin, who explains the island's marriage customs and sexual morals and compares them with those of Europe.",
+    "note": "",
+    "anchor": "To this he said, \"You have reason for to commend"
+   },
+   {
+    "i": 6,
+    "label": "Houses of Wonders",
+    "recap": "The narrator is granted a private audience with a senior member of Salomon's House, who describes the institution's purpose and its many facilities.",
+    "note": "",
+    "anchor": "\"We have also great and spacious houses where we imitate"
+   },
+   {
+    "i": 7,
+    "label": "The Last Audience",
+    "recap": "The audience draws to a close as the elder prepares to send the narrator away with a charge concerning what he has learned.",
+    "note": "",
+    "anchor": "And when he had said this, he stood up; and"
+   }
+  ]
+ }
+}

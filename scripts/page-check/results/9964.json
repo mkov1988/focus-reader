@@ -1,0 +1,134 @@
+{
+ "id": "9964",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed the era, which had the voyage going the wrong way, and the last part title, which hinted at the ending.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the voyage starts from Marseilles, not toward it",
+   "old": "Early 1900s sea travel to Marseilles",
+   "new": "Early 1900s, Mediterranean and Caucasus"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'Final Weeks' hints at how O'Malley ends",
+   "index": 10,
+   "part_field": "label",
+   "old": "Final Weeks in London",
+   "new": "A Foggy Room in London",
+   "anchor": "And so by slow degrees he went, leaving the outer"
+  }
+ ],
+ "page": {
+  "hook": "A narrator fondly sketches an Irish friend whose strong first impressions never failed to stir his curiosity.",
+  "era": "Early 1900s sea travel to Marseilles",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Ornate, reflective and talky, with long dialogues and lyrical passages that slow the action, though tension builds in the cabin scenes and the journey to the mountains has more purpose.",
+  "pace": 2,
+  "cast": [
+   "Terence O'Malley, an impulsive Irish roving journalist who distrusts civilization and craves wild, instinctive life",
+   "The big Russian, a huge, silent, bearded stranger who seems to take up more room than his body",
+   "Dr. Heinrich Stahl, a German ship's doctor, half scientist and half mystic, who studies unusual minds",
+   "The Russian's son, a fair-haired boy who moves with a wild, free grace",
+   "The narrator, O'Malley's friend, who later hears and records the story",
+   "Rostom, a devout Georgian peasant who serves as O'Malley's guide in the mountains"
+  ],
+  "themes": [
+   "Nature",
+   "Instinct",
+   "Consciousness",
+   "Civilization",
+   "Wildness"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Restless Dreamer",
+    "recap": "The narrator introduces his friend Terence O'Malley, a wandering, impulsive Irishman who distrusts civilization and longs for a deeper, more instinctive way of living.",
+    "note": "",
+    "anchor": "O'Malley himself is an individuality that invites consideration from the"
+   },
+   {
+    "i": 1,
+    "label": "Two Strangers at Marseilles",
+    "recap": "Boarding a crowded steamer, O'Malley notices a huge bearded man and his young son, and a silent, intense exchange of looks leaves him shaken.",
+    "note": "",
+    "anchor": "March had passed shouting away, and April was whispering deliciously"
+   },
+   {
+    "i": 2,
+    "label": "Rail in the Mist",
+    "recap": "In the rainy dusk, O'Malley follows the strangers along the deck, feeling a strange sense of belonging and an invitation he cannot easily refuse.",
+    "note": "",
+    "anchor": "Thus it was that Genoa had been made and the"
+   },
+   {
+    "i": 3,
+    "label": "A Doctor's Confession",
+    "recap": "The ship's doctor, Stahl, admits he has studied the big Russian for years and warns O'Malley about the stranger's influence.",
+    "note": "",
+    "anchor": "And it was some hours later, while the ship made"
+   },
+   {
+    "i": 4,
+    "label": "Night in the Cabin",
+    "recap": "Sharing a cabin with the strangers, O'Malley feels his personality expand, while Stahl's warnings grow harder for him to hear.",
+    "note": "",
+    "anchor": "In the stateroom he found, without surprise somehow, that his"
+   },
+   {
+    "i": 5,
+    "label": "Waiting in the Bows",
+    "recap": "Near Greece, O'Malley waits alone in the bows at night for the detachment Stahl warned him of, half sure it is coming.",
+    "note": "",
+    "anchor": "Escaping from everybody, at length, he made his way into"
+   },
+   {
+    "i": 6,
+    "label": "Talk in the Cabin",
+    "recap": "O'Malley and Stahl discuss his strange sense of merging with the Earth, and Stahl offers his own explanation of what is happening to him.",
+    "note": "",
+    "anchor": "\"Dispersed about the whole earth I felt, deliciously extended and"
+   },
+   {
+    "i": 7,
+    "label": "Morning at Trebizond",
+    "recap": "With the ship in port, O'Malley wakes after a strange night to find the vessel nearly empty and the big Russian nowhere aboard.",
+    "note": "",
+    "anchor": "But at Trebizond, a few hours before Batoum, Dr. Stahl"
+   },
+   {
+    "i": 8,
+    "label": "Reunion in the Mountains",
+    "recap": "Travelling deep into the Caucasus with a Georgian guide, O'Malley meets his Russian friend again, and the meeting feels like a long-expected summons.",
+    "note": "",
+    "anchor": "And here it was this warm June evening--June 15th it"
+   },
+   {
+    "i": 9,
+    "label": "Homeward Steamer",
+    "recap": "On the voyage home, O'Malley watches the peasants and wealthy passengers, listens to an American talk of profiting from the land, and dwells on what he has seen.",
+    "note": "",
+    "anchor": "Summer blazed everywhere and the sea lay like a blue"
+   },
+   {
+    "i": 10,
+    "label": "Final Weeks in London",
+    "recap": "In a foggy Paddington room, O'Malley speaks of the pull of the Earth and of the people who call him.",
+    "note": "",
+    "anchor": "And so by slow degrees he went, leaving the outer"
+   }
+  ]
+ }
+}

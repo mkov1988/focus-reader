@@ -1,0 +1,111 @@
+{
+ "id": "76539",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Kronk's cast line gave away his guilt early; pacing wrongly said the story takes one night.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "flags Kronk as the villain before the book reveals it",
+   "index": 4,
+   "old": "Aaron Kronk, a sinister medium with hypnotic power",
+   "new": "Aaron Kronk, a medium the doctor bested a few weeks before"
+  },
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "story spans several days, not one night",
+   "old": "Brisk and eventful, with sharp action and plain dialogue set against thick, ornate Gothic narration that builds dread through a single long night.",
+   "new": "Brisk and eventful, with sharp action and plain dialogue set against thick, ornate Gothic narration that steadily builds dread."
+  }
+ ],
+ "page": {
+  "hook": "A nameless, deadly terror preys on a Louisiana swamp village, and only a rum-soaked doctor's forbidden books hint at what stalks the night.",
+  "era": "1930s Louisiana swamplands",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "thrilling"
+  ],
+  "pacing": "Brisk and eventful, with sharp action and plain dialogue set against thick, ornate Gothic narration that builds dread through a single long night.",
+  "pace": 4,
+  "cast": [
+   "Hugo Lamontaine, red-bearded physician and occultist, a former soldier of fortune",
+   "Noel Pelletier, the village schoolmaster who loves his pupil Evelyn",
+   "Evelyn l'Brest, a young woman of the village, the schoolmaster's sweetheart",
+   "Pierre Le Front, the village constable, timid but loyal",
+   "Aaron Kronk, a sinister medium with hypnotic power",
+   "Jules Delatour, the village drunkard who claims to have seen the horror"
+  ],
+  "themes": [
+   "terror",
+   "greed",
+   "superstition",
+   "love",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Plague Over the Village",
+    "recap": "Death keeps visiting the swamp village of La Foubelle, and its frightened people shut themselves indoors.",
+    "note": "",
+    "anchor": "Death stalked through the little village of La Foubelle at"
+   },
+   {
+    "i": 1,
+    "label": "Rum and a Desperate Plea",
+    "recap": "The schoolmaster begs the village physician to save his sweetheart, and the physician hints at a dangerous remedy that would involve him.",
+    "note": "",
+    "anchor": "Doctor Lamontaine, sipping rum from a battered tin cup and"
+   },
+   {
+    "i": 2,
+    "label": "The Doctor's Rounds",
+    "recap": "As the physician makes his rounds, his wild past and his hold over the superstitious villagers are sketched under a growing sense of doom.",
+    "note": "",
+    "anchor": "Rum-guzzler though he was, a soldier of fortune--a wild, barbaric"
+   },
+   {
+    "i": 3,
+    "label": "A Scream in the Dark",
+    "recap": "A scream from a cottage sends the physician and the constable into the night, where they glimpse a fleeing face and give chase.",
+    "note": "",
+    "anchor": "Again he was halted by an agonized scream. It came"
+   },
+   {
+    "i": 4,
+    "label": "Why This Village?",
+    "recap": "The physician wonders why a hostile stranger would target a village that never harmed him, and the constable offers a troubling idea.",
+    "note": "",
+    "anchor": "It was apparent to Lamontaine that Aaron Kronk was the"
+   },
+   {
+    "i": 5,
+    "label": "The Long Night Begins",
+    "recap": "Exhausted, the physician dozes and wakes under a hostile will, with something pressing on his chest and stealing his breath.",
+    "note": "",
+    "anchor": "Lamontaine was weary--horribly so. All of the night before he"
+   },
+   {
+    "i": 6,
+    "label": "Locked In",
+    "recap": "Shut in a dark room with the sick schoolmaster and the unseen threat, the physician must find a way to defend them.",
+    "note": "",
+    "anchor": "The monstrosity hovered, bat-like, over the form of the little"
+   },
+   {
+    "i": 7,
+    "label": "Explanations",
+    "recap": "With the immediate danger past, the physician explains what lay behind the village's troubles, though the constable has trouble believing it.",
+    "note": "",
+    "anchor": "\"It is easily explained, once we understand,\" Lamontaine said enigmatically,"
+   }
+  ]
+ }
+}

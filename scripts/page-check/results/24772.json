@@ -1,0 +1,117 @@
+{
+ "id": "24772",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Moods did not fit the book, and Ermengarde was wrongly called bookish; everything else is ok.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "no romance in the story, and tragic misstates its tone",
+   "old": [
+    "tragic",
+    "romantic"
+   ],
+   "new": [
+    "grim",
+    "whimsical",
+    "cozy"
+   ]
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Ermengarde dislikes reading; she is not bookish",
+   "index": 3,
+   "old": "Ermengarde St. John, a dull, bookish pupil who looks up to Sara",
+   "new": "Ermengarde St. John, a dull, good-natured pupil who looks up to Sara"
+  }
+ ],
+ "page": {
+  "hook": "A proud little girl, sent to a dull London seminary, clings to her finery and her doll while her grand world begins to change.",
+  "era": "Victorian London boarding school, 1880s",
+  "voice": "third-person",
+  "moods": [
+   "tragic",
+   "romantic"
+  ],
+  "pacing": "A steady, wry opening of setting and backstory gives way to a quicker pace as Sara's fortunes fall, then settles into a warm, hopeful close.",
+  "pace": 3,
+  "cast": [
+   "Sara Crewe, a clever, proud, imaginative girl pupil at Miss Minchin's school",
+   "Miss Minchin, the cold, grasping headmistress of the Select Seminary",
+   "Emily, Sara's wax-faced doll and silent confidante",
+   "Ermengarde St. John, a dull, bookish pupil who looks up to Sara",
+   "The Indian Gentleman, a wealthy, ailing invalid living next door",
+   "Anne, a starving, ragged beggar-girl on the street"
+  ],
+  "themes": [
+   "imagination",
+   "pride",
+   "kindness",
+   "poverty",
+   "fortune"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Square of Sameness",
+    "recap": "Miss Minchin's grim London school is introduced, along with the brass plate that stirs up resentment in young Sara Crewe.",
+    "note": "",
+    "anchor": "In the first place, Miss Minchin lived in London. Her"
+   },
+   {
+    "i": 1,
+    "label": "News from Abroad",
+    "recap": "A letter arrives with grave news about Sara's father and his affairs, and her place at the school is thrown into doubt.",
+    "note": "",
+    "anchor": "But about the middle of the third year a letter"
+   },
+   {
+    "i": 2,
+    "label": "Life Under Miss Minchin",
+    "recap": "Sara is set to errands and given lessons at odd hours, and she meets her new circumstances with sharp, guarded pride.",
+    "note": "",
+    "anchor": "From that day her life changed entirely. Sometimes she used"
+   },
+   {
+    "i": 3,
+    "label": "Borrowed Books and Bargains",
+    "recap": "Hungry for books, Sara strikes a bargain with the dull, kindly Ermengarde, who has plenty of volumes she does not want to read.",
+    "note": "",
+    "anchor": "None of Miss Minchin's young ladies were very remarkable for"
+   },
+   {
+    "i": 4,
+    "label": "A Cold, Hungry Errand",
+    "recap": "On a miserable wet afternoon, cold and starving, Sara finds a coin in the gutter and must decide what to do with it.",
+    "note": "",
+    "anchor": "That very afternoon Sara had an opportunity of proving to"
+   },
+   {
+    "i": 5,
+    "label": "A Surprise Upstairs",
+    "recap": "Returning to her attic after a hard day, Sara finds something unexpected waiting and must decide whether it can be real.",
+    "note": "",
+    "anchor": "Can you imagine it--can you believe it? I find it"
+   },
+   {
+    "i": 6,
+    "label": "Questions Answered",
+    "recap": "A lawyer and a neighbour arrive with explanations about Sara's father and the mystery surrounding her, and her future is up for discussion.",
+    "note": "",
+    "anchor": "But she found out the very next day, in the"
+   },
+   {
+    "i": 7,
+    "label": "Buns for the Populace",
+    "recap": "Sara visits the baker-woman with a request on behalf of hungry children, and a familiar face from the street turns up again.",
+    "note": "",
+    "anchor": "The next morning a carriage drew up before the door"
+   }
+  ]
+ }
+}

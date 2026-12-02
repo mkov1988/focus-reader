@@ -1,0 +1,253 @@
+{
+ "id": "76392",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were garbled fragments, and three part notes did not match their text (the Introduction continuation, Book IV, and the quotation index).",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut off mid-quote",
+   "index": 7,
+   "part_field": "label",
+   "old": "Book III — (110), “How Much Is Unaccomplished Of My Plan, Though Not Of",
+   "new": "Introduction: Dating the Work",
+   "anchor": "Book III. (110), “how much is unaccomplished of my plan,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the editor's introduction weighing when the work was written, not Seneca's preface",
+   "index": 7,
+   "part_field": "note",
+   "old": "Preface to Book III: the aging author hurries on with a vast task he has not finished.",
+   "new": "The editor weighs Seneca's own remarks as evidence for when the work was begun and written.",
+   "anchor": "Book III. (110), “how much is unaccomplished of my plan,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens Book IV, with Lucilius governing Sicily",
+   "index": 11,
+   "part_field": "label",
+   "old": "Preface",
+   "new": "Book IV",
+   "anchor": "PREFACE You tell me you are delighted, Lucilius, my most"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Book III's preface; this part covers flattery, the Nile, hail and snow",
+   "index": 11,
+   "part_field": "note",
+   "old": "Seneca justifies studying nature late in life and urges virtue, self-mastery, and steadiness against fortune.",
+   "new": "A warning against flattery, then the Nile's summer flood and the causes of hail, snow and rain.",
+   "anchor": "PREFACE You tell me you are delighted, Lucilius, my most"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled index line",
+   "index": 22,
+   "part_field": "label",
+   "old": "Book IV — Pref., 17 (165). Virg. _aen._ Iv. 373",
+   "new": "Index of Quotations",
+   "anchor": "Book IV. Pref., 17 (165). Virg. _Aen._ iv. 373. Pref.,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is a whole index of quoted poets, not one Virgil line",
+   "index": 22,
+   "part_field": "note",
+   "old": "Index entry for a Virgil line from Aeneid IV cited in the Book IV preface.",
+   "new": "A list of the classical poets quoted in the work, arranged by book and chapter.",
+   "anchor": "Book IV. Pref., 17 (165). Virg. _Aen._ iv. 373. Pref.,"
+  }
+ ],
+ "page": {
+  "hook": "Seneca's ancient inquiry into meteors, halos and rainbows is rendered for modern readers with careful explanatory notes.",
+  "era": "Rome under Nero, natural philosophy",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned, and digressive, this reads slowly, with long moral asides and careful refutations of rival theories, relieved by brisk editorial notes and index entries.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "Stoicism",
+   "fate",
+   "water",
+   "wisdom"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book II",
+    "recap": "",
+    "note": "Contents for Book II: the nature of air, thunder and lightning, and whether omens and fate can be changed.",
+    "anchor": "BOOK II [THE NATURE OF AIR. THUNDER AND LIGHTNING] [I.-XI."
+   },
+   {
+    "i": 1,
+    "label": "Book III",
+    "recap": "",
+    "note": "Contents for Book III: rivers and springs, the sea, and a digression on the universal deluge.",
+    "anchor": "BOOK III ON FORMS OF WATER PREFACE Having begun a"
+   },
+   {
+    "i": 2,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Contents for Book IV: flattery in the preface, the Nile's flood, the origins of hail and snow.",
+    "anchor": "BOOK IV CONTAINING A DISCUSSION OF SNOW, HAIL, AND RAIN."
+   },
+   {
+    "i": 3,
+    "label": "Book V",
+    "recap": "",
+    "note": "Contents for Book V: the definition and causes of winds, their names and directions, and their uses.",
+    "anchor": "BOOK V TREATING OF WINDS AND MOVEMENT OF THE ATMOSPHERE"
+   },
+   {
+    "i": 4,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Contents for Book VI: earthquakes, earlier theories, the author's air-based account, and consolation about death.",
+    "anchor": "BOOK VI TREATING OF EARTHQUAKES CHAP. PAGE I. Earthquake at"
+   },
+   {
+    "i": 5,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Contents for Book VII: comets, earlier explanations, rival schools, and the author's doubts and hopes.",
+    "anchor": "BOOK VII TREATING OF COMETS I. Phenomena, however wonderful, are"
+   },
+   {
+    "i": 6,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor's introduction on Seneca's life and writings, and the work's date, structure, method, and medieval influence.",
+    "anchor": "INTRODUCTION SENECA I. LIFE Lucius Annaeus Seneca was the second"
+   },
+   {
+    "i": 7,
+    "label": "Book III — (110), “How Much Is Unaccomplished Of My Plan, Though Not Of",
+    "recap": "",
+    "note": "Preface to Book III: the aging author hurries on with a vast task he has not finished.",
+    "anchor": "Book III. (110), “how much is unaccomplished of my plan,"
+   },
+   {
+    "i": 8,
+    "label": "Book I",
+    "recap": "",
+    "note": "A preface on nature's wonders, then explanations of meteors, halos, rainbows, and mock suns.",
+    "anchor": "BOOK I [METEORS, HALO, RAINBOW, MOCK SUN, ETC.] PREFACE Lucilius,"
+   },
+   {
+    "i": 9,
+    "label": "Book II",
+    "recap": "",
+    "note": "The atmosphere, thunder and lightning, the nature of bolts, and whether lightning foretells fate.",
+    "anchor": "BOOK II [THE NATURE OF AIR. THUNDER AND LIGHTNING] I Every inquiry into the nature"
+   },
+   {
+    "i": 10,
+    "label": "Book III",
+    "recap": "",
+    "note": "Springs and rivers, the Nile's unusual nature, medicinal waters, and the Stoic prophecy of a coming world-flood.",
+    "anchor": "BOOK III WHICH TREATS OF THE DIFFERENT FORMS OF WATER"
+   },
+   {
+    "i": 11,
+    "label": "Preface",
+    "recap": "",
+    "note": "Seneca justifies studying nature late in life and urges virtue, self-mastery, and steadiness against fortune.",
+    "anchor": "PREFACE You tell me you are delighted, Lucilius, my most"
+   },
+   {
+    "i": 12,
+    "label": "Book V",
+    "recap": "",
+    "note": "Winds: definition, formation, Etesian and local winds, their names, and the purpose they serve.",
+    "anchor": "BOOK V WHICH TREATS OF WINDS AND ATMOSPHERIC MOVEMENT IN"
+   },
+   {
+    "i": 13,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Earthquakes: the recent Pompeii shock, consolation for fear, and early theories blaming water, fire, air, or earth.",
+    "anchor": "BOOK VI WHICH TREATS OF EARTHQUAKES I We have just"
+   },
+   {
+    "i": 14,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Comets: whether they are planets or fires, with refutations of Epigenes, Artemidorus, Apollonius and the Stoics.",
+    "anchor": "BOOK VII WHICH TREATS OF COMETS I No man is"
+   },
+   {
+    "i": 15,
+    "label": "Book I",
+    "recap": "",
+    "note": "Meteors, halos and the rainbow, followed by a moral digression on the history of mirrors.",
+    "anchor": "BOOK I In this part of his Essay the author"
+   },
+   {
+    "i": 16,
+    "label": "Book II",
+    "recap": "",
+    "note": "The atmosphere, thunder and lightning, their portents, and the Stoic doctrine of fate.",
+    "anchor": "BOOK II In this division of his work the author"
+   },
+   {
+    "i": 17,
+    "label": "Book III",
+    "recap": "",
+    "note": "Springs, rivers and underground waters, and the flood that will end the world.",
+    "anchor": "BOOK III The subjects comprised in this section of the"
+   },
+   {
+    "i": 18,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Flattery, the Nile's source and annual rise, hail and snow, and a closing attack on luxury.",
+    "anchor": "BOOK IV This section of the treatise begins with a"
+   },
+   {
+    "i": 19,
+    "label": "Book V",
+    "recap": "",
+    "note": "Winds: their origins, land and sea breezes, Etesian winds, and the traditional names of the winds.",
+    "anchor": "BOOK V The movements of the atmosphere form the subject"
+   },
+   {
+    "i": 20,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Earthquakes: causes from water, fire and air, kinds of movement, and the Campanian shock of 63.",
+    "anchor": "BOOK VI This is, perhaps, the most valuable part of"
+   },
+   {
+    "i": 21,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Book VII summary: comet theories refuted, Seneca's own view, and a lament over neglected philosophy.",
+    "anchor": "BOOK VII After a brief introduction, marked by no little"
+   },
+   {
+    "i": 22,
+    "label": "Book IV — Pref., 17 (165). Virg. _aen._ Iv. 373",
+    "recap": "",
+    "note": "Index entry for a Virgil line from Aeneid IV cited in the Book IV preface.",
+    "anchor": "Book IV. Pref., 17 (165). Virg. _Aen._ iv. 373. Pref.,"
+   }
+  ]
+ }
+}

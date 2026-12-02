@@ -1,0 +1,126 @@
+{
+ "id": "1254",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 4 title and recap described the previous scene instead of the pastry shop; part 7 recap hinted at the ending.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins in Ragueneau's pastry shop at dawn, not night streets",
+   "index": 4,
+   "part_field": "label",
+   "old": "Night Streets of Paris",
+   "new": "The Pastry-Cook's Shop",
+   "anchor": "Ragueneau's cook and pastry-shop. A large kitchen at the corner"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap describes the end of the previous act, not this part",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Cyrano and a band of friends cross moonlit Paris toward the Porte de Nesle, where a hundred men lie in wait for Lignière.",
+   "new": "At dawn in Ragueneau's pastry shop, among hungry poets, Cyrano waits anxiously for a private meeting Roxane has asked for.",
+   "anchor": "Ragueneau's cook and pastry-shop. A large kitchen at the corner"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "failing health hints at how the final act ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Many years on, Cyrano visits Roxane every week in a convent garden, though his health is failing.",
+   "new": "Fifteen years on, Roxane lives among the nuns of a convent, and Cyrano still visits her faithfully every week.",
+   "anchor": "Fifteen years later, in 1655. Park of the Sisters of"
+  }
+ ],
+ "page": {
+  "hook": "A brilliant swordsman-poet with a monstrous nose loves in secret, lending his words to another.",
+  "era": "1640 Paris, France",
+  "voice": "play",
+  "moods": [
+   "romantic",
+   "tragic",
+   "adventurous"
+  ],
+  "pacing": "Lively and witty, with rapid stage business and sharp verse exchanges, moving in bursts of bravado, romance and a final quiet stretch.",
+  "pace": 4,
+  "cast": [
+   "Cyrano de Bergerac, a witty Gascon cadet with a huge nose and a gift for swordplay and verse",
+   "Christian de Neuvillette, a handsome but tongue-tied young cadet newly arrived from Touraine",
+   "Roxane, a clever, refined lady and Cyrano's cousin",
+   "Count de Guiche, a powerful nobleman who wants to win Roxane",
+   "Le Bret, Cyrano's loyal friend who worries about his recklessness",
+   "Ragueneau, a pastry-cook who loves poets"
+  ],
+  "themes": [
+   "love",
+   "identity",
+   "honor",
+   "words",
+   "sacrifice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Crowded Theatre",
+    "recap": "Rowdy spectators, pages and pickpockets fill the Hôtel de Bourgogne while the audience waits impatiently for the evening's play to begin.",
+    "note": "",
+    "anchor": "The Characters CYRANO DE BERGERAC CHRISTIAN DE NEUVILLETTE COUNT DE"
+   },
+   {
+    "i": 1,
+    "label": "A Face in the Box",
+    "recap": "Young Christian, smitten, notices a lady in her box and learns who she is, while a warning arrives about the poet Lignière.",
+    "note": "",
+    "anchor": "The same, all but Lignière. De Guiche, Valvert, then Montfleury."
+   },
+   {
+    "i": 2,
+    "label": "The Actor Silenced",
+    "recap": "Cyrano interrupts the performance, threatening the actor Montfleury and defying the whole theatre to stop him.",
+    "note": "",
+    "anchor": "(An air on the drone-pipes is heard, and Montfleury enters,"
+   },
+   {
+    "i": 3,
+    "label": "A Nose Insulted",
+    "recap": "A viscount sneers at Cyrano's nose, and Cyrano answers with a torrent of wit and a duel conducted in verse.",
+    "note": "",
+    "anchor": "MONTFLEURY (to the marquises): Come to my help, my lords!"
+   },
+   {
+    "i": 4,
+    "label": "Night Streets of Paris",
+    "recap": "Cyrano and a band of friends cross moonlit Paris toward the Porte de Nesle, where a hundred men lie in wait for Lignière.",
+    "note": "",
+    "anchor": "Ragueneau's cook and pastry-shop. A large kitchen at the corner"
+   },
+   {
+    "i": 5,
+    "label": "Beneath the Balcony",
+    "recap": "Christian, handsome but tongue-tied, relies on Cyrano's borrowed words to court Roxane at her balcony in the moonlight.",
+    "note": "",
+    "anchor": "A small square in the old Marais. Old houses. A"
+   },
+   {
+    "i": 6,
+    "label": "The Siege",
+    "recap": "The cadets go hungry at the siege of Arras, while Cyrano keeps carrying letters across the lines to Roxane.",
+    "note": "",
+    "anchor": "Post occupied by company of Carbon de Castel-Jaloux at the"
+   },
+   {
+    "i": 7,
+    "label": "Years Later",
+    "recap": "Many years on, Cyrano visits Roxane every week in a convent garden, though his health is failing.",
+    "note": "",
+    "anchor": "Fifteen years later, in 1655. Park of the Sisters of"
+   }
+  ]
+ }
+}
