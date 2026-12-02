@@ -1,0 +1,272 @@
+{
+ "id": "26495",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 12 was a mid-chapter split mislabelled 'Conclusion' with no note; part 24's note misnamed the four methods.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Note was missing (empty recap)",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Examines the maxim said to underlie all syllogistic reasoning and proposes a truer account.",
+   "anchor": "conclusion. Whether or not the foregoing is an adequate account"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Omits concomitant variations; the joint method is not one of the four",
+   "index": 24,
+   "part_field": "note",
+   "old": "Sets out the methods of agreement, difference, the joint method and residues, with their rules.",
+   "new": "Sets out the methods of agreement, difference, residues and concomitant variations, with the joint method and their rules.",
+   "anchor": "CHAPTER VIII. OF THE FOUR METHODS OF EXPERIMENTAL INQUIRY. § 1. The simplest and most"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 12,
+   "part_field": "label",
+   "kind": "mismatch",
+   "why": "Mid-chapter split, not a conclusion",
+   "new": "Chapter II — Of Ratiocination, Or Syllogism (continued)"
+  }
+ ],
+ "page": {
+  "hook": "Mill's systematic account of reasoning, evidence and scientific method, beginning with names and propositions.",
+  "era": "Mid-1800s Britain, logic and science",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract argument in long paragraphs with quotations and worked examples, so it reads slowly and rewards careful attention.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "logic",
+   "language",
+   "induction",
+   "causation",
+   "evidence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Third Edition",
+    "recap": "",
+    "note": "Replies to critics of earlier editions; the conclusions stand, with minor corrections.",
+    "anchor": "PREFACE TO THE THIRD EDITION. Several criticisms, of a more"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Defines logic as the science and art of reasoning, and marks what the book covers and leaves out.",
+    "anchor": "INTRODUCTION. § 1. There is as great diversity among authors"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I — Of The Necessity Of Commencing With An Analysis Of Language",
+    "recap": "",
+    "note": "Argues that logic must begin with the analysis of language, since words shape how people reason.",
+    "anchor": "CHAPTER I. OF THE NECESSITY OF COMMENCING WITH AN ANALYSIS OF LANGUAGE. § 1. It"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II — Of Names",
+    "recap": "",
+    "note": "Sorts names into general and singular, concrete and abstract, connotative and denotative, positive and negative, relative.",
+    "anchor": "CHAPTER II. OF NAMES. § 1. “A name,” says Hobbes,(4)"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III — Of The Things Denoted By Names",
+    "recap": "",
+    "note": "Lists everything that can be named, reduced to a few classes: feelings, substances and attributes.",
+    "anchor": "CHAPTER III. OF THE THINGS DENOTED BY NAMES. § 1."
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV — Of Propositions",
+    "recap": "",
+    "note": "Covers the form of propositions: affirmative and negative, simple and complex, universal and particular.",
+    "anchor": "CHAPTER IV. OF PROPOSITIONS. § 1. In treating of Propositions,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V — Of The Import Of Propositions",
+    "recap": "",
+    "note": "Asks what a proposition asserts: existence, coexistence, sequence, causation or resemblance.",
+    "anchor": "CHAPTER V. OF THE IMPORT OF PROPOSITIONS. § 1. An"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI — Of Propositions Merely Verbal",
+    "recap": "",
+    "note": "Treats propositions that concern only the meaning of words, which show usage rather than fact.",
+    "anchor": "CHAPTER VI. OF PROPOSITIONS MERELY VERBAL. § 1. As a"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII — Of The Nature Of Classification, And The Five Predicables",
+    "recap": "",
+    "note": "Explains classification, genus, species, differentia, property and accident.",
+    "anchor": "CHAPTER VII. OF THE NATURE OF CLASSIFICATION, AND THE FIVE PREDICABLES. § 1. In examining"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII — Of Definition",
+    "recap": "",
+    "note": "Explains how names are defined and when a definition states a fact.",
+    "anchor": "CHAPTER VIII. OF DEFINITION. § 1. One necessary part of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter I — Of Inference, Or Reasoning, In General",
+    "recap": "",
+    "note": "Argues that inference runs from particular cases to particular cases.",
+    "anchor": "CHAPTER I. OF INFERENCE, OR REASONING, IN GENERAL. § 1."
+   },
+   {
+    "i": 11,
+    "label": "Chapter II — Of Ratiocination, Or Syllogism",
+    "recap": "",
+    "note": "Restates the forms of the syllogism and questions its basic principle.",
+    "anchor": "CHAPTER II. OF RATIOCINATION, OR SYLLOGISM. § 1. The analysis"
+   },
+   {
+    "i": 12,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. Whether or not the foregoing is an adequate account"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III — Of The Functions, And Logical Value, Of The Syllogism",
+    "recap": "",
+    "note": "Asks whether the syllogism proves anything new and what its value is.",
+    "anchor": "CHAPTER III. OF THE FUNCTIONS, AND LOGICAL VALUE, OF THE SYLLOGISM. § 1. We have"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV — Of Trains Of Reasoning, And Deductive Sciences",
+    "recap": "",
+    "note": "Explains long trains of reasoning and why deductive sciences such as geometry exist.",
+    "anchor": "CHAPTER IV. OF TRAINS OF REASONING, AND DEDUCTIVE SCIENCES. § 1. In our analysis of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V — Of Demonstration, And Necessary Truths",
+    "recap": "",
+    "note": "Argues that the certainty of mathematics comes from assumptions and experience, not a special necessity of the mind.",
+    "anchor": "CHAPTER V. OF DEMONSTRATION, AND NECESSARY TRUTHS. § 1. If,"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI — The Same Subject Continued",
+    "recap": "",
+    "note": "Argues that arithmetic and algebra rest on observed facts, and that deductive sciences use assumptions not exactly true.",
+    "anchor": "CHAPTER VI. THE SAME SUBJECT CONTINUED. § 1. In the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter I — Preliminary Observations On Induction In General",
+    "recap": "",
+    "note": "Introduces induction as inference from known cases to unknown ones.",
+    "anchor": "CHAPTER I. PRELIMINARY OBSERVATIONS ON INDUCTION IN GENERAL. § 1."
+   },
+   {
+    "i": 18,
+    "label": "Chapter II — Of Inductions Improperly So Called",
+    "recap": "",
+    "note": "Separates true induction from simple counting and from mere description of observed facts.",
+    "anchor": "CHAPTER II. OF INDUCTIONS IMPROPERLY SO CALLED. § 1. Induction,"
+   },
+   {
+    "i": 19,
+    "label": "Chapter III — Of The Ground Of Induction",
+    "recap": "",
+    "note": "Asks what justifies generalizing from observed cases.",
+    "anchor": "CHAPTER III. OF THE GROUND OF INDUCTION. § 1. Induction"
+   },
+   {
+    "i": 20,
+    "label": "Chapter IV — Of Laws Of Nature",
+    "recap": "",
+    "note": "Explains laws of nature as simple uniformities, from which more complex ones follow.",
+    "anchor": "CHAPTER IV. OF LAWS OF NATURE. § 1. In the"
+   },
+   {
+    "i": 21,
+    "label": "Chapter V — Of The Law Of Universal Causation",
+    "recap": "",
+    "note": "Defines cause as the unconditional antecedent, or the sum of its conditions.",
+    "anchor": "CHAPTER V. OF THE LAW OF UNIVERSAL CAUSATION. § 1."
+   },
+   {
+    "i": 22,
+    "label": "Chapter VI — Of The Composition Of Causes",
+    "recap": "",
+    "note": "Explains when causes add together like forces and when they combine into a new kind of effect.",
+    "anchor": "CHAPTER VI. OF THE COMPOSITION OF CAUSES. § 1. To"
+   },
+   {
+    "i": 23,
+    "label": "Chapter VII — Of Observation And Experiment",
+    "recap": "",
+    "note": "Explains how observing differs from experimenting, and why experiment gives more control.",
+    "anchor": "CHAPTER VII. OF OBSERVATION AND EXPERIMENT. § 1. It results"
+   },
+   {
+    "i": 24,
+    "label": "Chapter VIII — Of The Four Methods Of Experimental Inquiry",
+    "recap": "",
+    "note": "Sets out the methods of agreement, difference, the joint method and residues, with their rules.",
+    "anchor": "CHAPTER VIII. OF THE FOUR METHODS OF EXPERIMENTAL INQUIRY. § 1. The simplest and most"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IX — Miscellaneous Examples Of The Four Methods",
+    "recap": "",
+    "note": "Gives worked examples of the methods from chemistry, electricity and the theory of dew.",
+    "anchor": "CHAPTER IX. MISCELLANEOUS EXAMPLES OF THE FOUR METHODS. § 1."
+   },
+   {
+    "i": 26,
+    "label": "Chapter X — Of Plurality Of Causes; And Of The Intermixture Of Effects",
+    "recap": "",
+    "note": "Explains why one effect can have several causes, and how combined causes can mix their effects.",
+    "anchor": "CHAPTER X. OF PLURALITY OF CAUSES; AND OF THE INTERMIXTURE OF EFFECTS. § 1. In"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XI — Of The Deductive Method",
+    "recap": "",
+    "note": "Describes finding the law of each cause, calculating their joint effect, and checking the result.",
+    "anchor": "CHAPTER XI. OF THE DEDUCTIVE METHOD. § 1. The mode"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XII — Of The Explanation Of Laws Of Nature",
+    "recap": "",
+    "note": "Explains how laws are accounted for by resolving them into simpler or more general laws.",
+    "anchor": "CHAPTER XII. OF THE EXPLANATION OF LAWS OF NATURE. § 1. The deductive operation by"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XIII — Miscellaneous Examples Of The Explanation Of Laws Of Nature",
+    "recap": "",
+    "note": "Gives examples of explaining laws, including Liebig on chemical action, respiration and salt.",
+    "anchor": "CHAPTER XIII. MISCELLANEOUS EXAMPLES OF THE EXPLANATION OF LAWS OF NATURE. § 1. Some of"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "1001",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Minos was placed at the wrong spot, and one part title gave away the count's fate.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Minos guards the second circle, not the entrance to Hell",
+   "index": 2,
+   "old": "Minos: the snarling judge at the entrance who assigns each soul its depth with a coil of his tail.",
+   "new": "Minos: the snarling judge at the head of the second circle who assigns each soul its depth with a coil of his tail."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the count's story ends",
+   "index": 10,
+   "part_field": "label",
+   "old": "The tower of famine",
+   "new": "The count in the ice",
+   "anchor": "Thou hast to know I was Count Ugolino, And this one was Ruggieri"
+  }
+ ],
+ "page": {
+  "hook": "A man lost in a wood at midlife is led down through the pit itself, where every punishment mirrors the crime.",
+  "era": "Medieval Florence and the afterlife",
+  "voice": "verse",
+  "moods": [
+   "grim",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Dense and slow; three-line stanzas packed with Italian names, local politics and classical allusions, vivid in image but demanding without notes.",
+  "pace": 1,
+  "cast": [
+   "Dante: the frightened narrator, lost at midlife and easily overwhelmed by what he is shown.",
+   "Virgil: the Roman poet sent as his guide, patient and firm, quietly sad about his own place here.",
+   "Minos: the snarling judge at the entrance who assigns each soul its depth with a coil of his tail.",
+   "Charon: the white-haired ferryman who does not want a living passenger in his boat.",
+   "Francesca: a woman blown endlessly on the wind, who explains how a book undid her."
+  ],
+  "themes": [
+   "justice",
+   "sin",
+   "memory",
+   "mercy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Lost in the wood",
+    "recap": "Halfway through life the poet finds himself off the path, blocked by three beasts, until a shade offers another road.",
+    "note": "",
+    "anchor": "Midway upon the journey of our life I found myself within a"
+   },
+   {
+    "i": 1,
+    "label": "Words on the gate",
+    "recap": "He reads the inscription carved above a gateway and asks his guide what it means.",
+    "note": "",
+    "anchor": "These words in sombre colour I beheld Written upon the summit of a"
+   },
+   {
+    "i": 2,
+    "label": "The ferryman",
+    "recap": "On the bank of a dark river an old boatman objects loudly to carrying a passenger who is still alive.",
+    "note": "",
+    "anchor": "And lo! towards us coming in a boat An old man, hoary with"
+   },
+   {
+    "i": 3,
+    "label": "The endless wind",
+    "recap": "In a lightless place a storm drives crowds of souls forever, and the guide names the famous among them.",
+    "note": "",
+    "anchor": "The infernal hurricane that never rests Hurtles the spirits onward in its rapine"
+   },
+   {
+    "i": 4,
+    "label": "Two on the wind",
+    "recap": "Two spirits who travel together come at his call, and one of them tells him how it began with a book.",
+    "note": "",
+    "anchor": "As turtle-doves, called onward by desire, With open and steady wings to the"
+   },
+   {
+    "i": 5,
+    "label": "The thorn wood",
+    "recap": "Entering a trackless wood of poisonous thorns, he snaps off a twig and something bleeds and speaks.",
+    "note": "",
+    "anchor": "Not foliage green, but of a dusky colour, Not branches smooth, but gnarled"
+   },
+   {
+    "i": 6,
+    "label": "The beast with a kind face",
+    "recap": "A creature with a just man's face, a serpent's body and a scorpion's tail hauls itself onto the stone brink.",
+    "note": "",
+    "anchor": "And that uncleanly image of deceit Came up and thrust ashore its head"
+   },
+   {
+    "i": 7,
+    "label": "The boiling pitch",
+    "recap": "A ditch of black boiling pitch is patrolled by devils with hooks, and one arrives with a fresh burden.",
+    "note": "",
+    "anchor": "As in the Arsenal of the Venetians Boils in the winter the tenacious"
+   },
+   {
+    "i": 8,
+    "label": "The last voyage",
+    "recap": "A voice inside a flame tells how it talked an old crew into sailing past the edge of the known world.",
+    "note": "",
+    "anchor": "But I put forth on the high open sea With one sole ship"
+   },
+   {
+    "i": 9,
+    "label": "Figures in the mist",
+    "recap": "What look like towers in the gloom turn out to be enormous chained bodies standing in the well of the pit.",
+    "note": "",
+    "anchor": "Therefore a longer journey did we make, Turned to the left, and a"
+   },
+   {
+    "i": 10,
+    "label": "The tower of famine",
+    "recap": "A count frozen into ice interrupts his gnawing to tell why he hates the man beside him.",
+    "note": "",
+    "anchor": "Thou hast to know I was Count Ugolino, And this one was Ruggieri"
+   },
+   {
+    "i": 11,
+    "label": "The bottom and the climb",
+    "recap": "At the frozen floor stands the emperor of this kingdom, and the way out lies straight past him.",
+    "note": "",
+    "anchor": "As, when there breathes a heavy fog, or when Our hemisphere is darkening"
+   }
+  ]
+ }
+}

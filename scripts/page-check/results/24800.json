@@ -1,0 +1,136 @@
+{
+ "id": "24800",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's title was a cut-off sentence fragment, and part 7's note wrongly said it finishes the fossil evidence.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a mid-sentence fragment of the text",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — But Although A Great Deal Must Thus Be Necessarily Lost On",
+   "new": "Plan of the Exposition",
+   "anchor": "conclusion. But although a great deal must thus be necessarily"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the fossil evidence ends in Chapter V; this part opens on geographical distribution",
+   "index": 7,
+   "part_field": "note",
+   "old": "Finishes the fossil evidence, then covers geographical distribution: barriers, islands and isolation.",
+   "new": "Argues from geographical distribution, including barriers, islands and isolation, that species descend with change.",
+   "anchor": "CHAPTER VI. GEOGRAPHICAL DISTRIBUTION. The argument from geology is the"
+  }
+ ],
+ "page": {
+  "hook": "A systematic exposition of Darwin's theory of evolution, written for general readers rather than naturalists.",
+  "era": "Late Victorian Britain, 1890s science",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow and argumentative, in long reasoned paragraphs of plain academic prose that build the case step by step, with few breaks.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "evolution",
+   "evidence",
+   "selection",
+   "adaptation",
+   "method"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains where the lectures came from and the plan of the volumes.",
+    "anchor": "PREFACE Several years ago Lord Rosebery founded, in the University"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that Darwin's chief contribution was his method of joining facts to theory.",
+    "anchor": "CHAPTER I. INTRODUCTORY. Among the many and unprecedented changes that"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — But Although A Great Deal Must Thus Be Necessarily Lost On",
+    "recap": "",
+    "note": "Says the book will argue for evolution in logical form, using fewer facts.",
+    "anchor": "conclusion. But although a great deal must thus be necessarily"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues that classification by resemblance points to descent from common ancestors.",
+    "anchor": "CHAPTER II. CLASSIFICATION. The first line of direct evidence in"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues from adapted structures, vestigial organs and blind cave animals that species descend with change.",
+    "anchor": "CHAPTER III. MORPHOLOGY. The theory of evolution supposes that hereditary"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues that each animal's development before birth repeats its ancestors' forms.",
+    "anchor": "CHAPTER IV. EMBRYOLOGY. We will next consider what of late"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues that the fossil record is incomplete but shows progress from simple to complex.",
+    "anchor": "CHAPTER V. PALÆONTOLOGY. The present Chapter will be devoted to"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Finishes the fossil evidence, then covers geographical distribution: barriers, islands and isolation.",
+    "anchor": "CHAPTER VI. GEOGRAPHICAL DISTRIBUTION. The argument from geology is the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Explains natural selection, separates it from the older Lamarckian idea, and sets out its facts and logic.",
+    "anchor": "CHAPTER VII. THE THEORY OF NATURAL SELECTION. Thus far we"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Gives the main arguments for natural selection, including breeding, protective colouring and mimicry.",
+    "anchor": "CHAPTER VIII. EVIDENCES OF THE THEORY OF NATURAL SELECTION. I"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Answers objections to natural selection, starting with Owen and the charge that selection is a mere metaphor.",
+    "anchor": "CHAPTER IX. CRITICISMS OF THE THEORY OF NATURAL SELECTION. I"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers sexual selection and its objections, then closing remarks on beauty, design and religion, and an appendix on fossils.",
+    "anchor": "CHAPTER X. THE THEORY OF SEXUAL SELECTION, AND CONCLUDING REMARKS. Although the explanatory value of"
+   }
+  ]
+ }
+}

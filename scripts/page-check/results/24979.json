@@ -1,0 +1,126 @@
+{
+ "id": "24979",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: part 7's recap led with temple destruction, but that part opens with Hypatia.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Hypatia, not temple destruction",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Temples are destroyed under imperial edicts, and a learned woman in Alexandria becomes the target of a violent crowd.",
+   "new": "An account of Hypatia, the learned philosopher of Alexandria, and the hostile crowd that turned against her.",
+   "anchor": "There was a woman in Alexandria named Hypatia"
+  }
+ ],
+ "page": {
+  "hook": "A scholarly source book of primary texts tracing church history from the apostolic age through the early councils.",
+  "era": "Ancient Rome and the early church",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow and documentary: quoted letters, canons, edicts and creeds with short editorial headnotes, plain throughout, with a few vivid passages such as the martyrdom at Carthage.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Persecution",
+   "Doctrine",
+   "Authority",
+   "Monasticism",
+   "Councils"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Rome Burns, Blame Falls",
+    "recap": "A fire in Rome leads Nero to blame the city's Christians, and many are put to death.",
+    "note": "",
+    "anchor": "The Neronian persecution took place A. D. 64. The occasion was the great"
+   },
+   {
+    "i": 1,
+    "label": "Claims of Christian Reach",
+    "recap": "Tertullian boasts that Christians now fill every part of Roman life, leaving only the temples.",
+    "note": "",
+    "anchor": "We are but of yesterday, and we have filled every place among you"
+   },
+   {
+    "i": 2,
+    "label": "Apostolic Writings and the Canon",
+    "recap": "Gnostics cite apostle-attributed books, and the Church must decide which writings count as Scripture.",
+    "note": "",
+    "anchor": "The Gnostics used in support of their doctrines writings which they"
+   },
+   {
+    "i": 3,
+    "label": "Martyrs Enter the Arena",
+    "recap": "Perpetua and her companions are brought into the amphitheatre at Carthage before a crowd.",
+    "note": "",
+    "anchor": "The day of their victory dawned, and they proceeded from the prison into"
+   },
+   {
+    "i": 4,
+    "label": "Baptism Outside the Church",
+    "recap": "Rome and North Africa disagree over whether baptism given by schismatics counts as valid.",
+    "note": "",
+    "anchor": "In the great persecutions schisms arose in connection with the"
+   },
+   {
+    "i": 5,
+    "label": "The Great Persecution",
+    "recap": "The Empire's reorganization sets the stage for the harshest persecution, whose edicts are quoted.",
+    "note": "",
+    "anchor": "The last of the persecutions was closely connected with the increased"
+   },
+   {
+    "i": 6,
+    "label": "Bishops, Councils and Appeals",
+    "recap": "Canons limit the powers of rural bishops and regulate how bishops and clergy may appeal their cases.",
+    "note": "",
+    "anchor": "Canon 10. The holy synod decrees that those"
+   },
+   {
+    "i": 7,
+    "label": "A Philosopher in Alexandria",
+    "recap": "Temples are destroyed under imperial edicts, and a learned woman in Alexandria becomes the target of a violent crowd.",
+    "note": "",
+    "anchor": "There was a woman in Alexandria named Hypatia"
+   },
+   {
+    "i": 8,
+    "label": "The Ephesus Dispute",
+    "recap": "Rival bishops clash over Nestorius, and each side holds a council that condemns the other.",
+    "note": "",
+    "anchor": "The Council of Ephesus was called to settle the dispute which had arisen"
+   },
+   {
+    "i": 9,
+    "label": "Gregory the Great's Reign",
+    "recap": "Gregory guides the Roman see through disputes in Gaul, Constantinople, Italy and among the Lombards.",
+    "note": "",
+    "anchor": "As Pope his career was even more brilliant."
+   },
+   {
+    "i": 10,
+    "label": "The Synod of Whitby",
+    "recap": "Northumbrian kings gather a synod to settle disputes over Easter and the tonsure.",
+    "note": "",
+    "anchor": "The controversy having been started concerning Easter, the tonsure, and other ecclesiastical matters,"
+   },
+   {
+    "i": 11,
+    "label": "Rule of Benedict",
+    "recap": "The Rule of Benedict sorts monks into four kinds and sets out how a cloister should be run.",
+    "note": "",
+    "anchor": "It is manifest that there are four kinds of monks."
+   }
+  ]
+ }
+}

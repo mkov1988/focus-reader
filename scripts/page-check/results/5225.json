@@ -1,0 +1,160 @@
+{
+ "id": "5225",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Removed an edition reference from pacing, a recap that told how its part ends, and a last part whose title and recap did not match its text.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "bracketed patches belong to this edition, not the book",
+   "old": "Fragmentary and abrupt: the text survives in pieces, with bracketed patches filling the gaps, so it lurches from set-piece to set-piece. The enormous dinner is the slowest and by far the funniest stretch.",
+   "new": "Fragmentary and abrupt: the text survives in pieces, so it lurches from set-piece to set-piece. The enormous dinner is the slowest and by far the funniest stretch."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the night comes out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Drunk and lost at midnight, the friends find their way back by a trick of the boy's, and the night ends badly.",
+   "new": "Drunk and lost at midnight, the friends try to find their way back through dark, unfamiliar streets, helped by a trick of the boy's.",
+   "anchor": "There was no torch to light the way for us, as we wandered"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens on growing suspicion, not a will reading",
+   "index": 11,
+   "part_field": "label",
+   "old": "The reading of the will",
+   "new": "The legacy hunters grow suspicious",
+   "anchor": "So carelessly did Eumolpus reel off these extravagances"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the will rather than the suspicion that opens the part",
+   "index": 11,
+   "part_field": "recap",
+   "old": "A will with a monstrous condition attached is read out to the heirs, and the townspeople begin watching their guests rather closely.",
+   "new": "Eumolpus's promises grow so wild that the fortune-hunters start doubting them, and the friends' long fraud in Crotona comes under close scrutiny.",
+   "anchor": "So carelessly did Eumolpus reel off these extravagances"
+  }
+ ],
+ "page": {
+  "hook": "Rome at its most shameless: three chancers, one monstrous banquet, and a run of luck that will not hold.",
+  "era": "First-century Rome and southern Italy",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "Fragmentary and abrupt: the text survives in pieces, with bracketed patches filling the gaps, so it lurches from set-piece to set-piece. The enormous dinner is the slowest and by far the funniest stretch.",
+  "pace": 3,
+  "cast": [
+   "Encolpius, the drifting narrator, quick-tongued and quicker to get himself into trouble",
+   "Ascyltos, his travelling companion, rival and permanent provocation",
+   "Giton, the beautiful boy both men call brother and neither will give up",
+   "Agamemnon, a professor of rhetoric who dines wherever he can get himself invited",
+   "Trimalchio, a spectacularly rich former slave who cannot stop showing you what he owns",
+   "Eumolpus, an old poet who will recite at the slightest excuse and at unbearable length"
+  ],
+  "themes": [
+   "appetite",
+   "pretension",
+   "luck",
+   "desire"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A rant about the schools",
+    "recap": "The narrator holds forth in a portico on how the schools have rotted eloquence and stuffed young men with nonsense.",
+    "note": "",
+    "anchor": "Even these heroics could be endured if they made easier the road to"
+   },
+   {
+    "i": 1,
+    "label": "Lost in the city",
+    "recap": "Absorbed in a professor's reply, the narrator loses his companion, then loses himself in streets he does not know.",
+    "note": "",
+    "anchor": "I was listening so attentively to this speech that I did not notice"
+   },
+   {
+    "i": 2,
+    "label": "The helpful old woman",
+    "recap": "An obliging vegetable seller offers to show him the way home and leads him somewhere else entirely.",
+    "note": "",
+    "anchor": "I took her for a prophetess until, when presently we came to a"
+   },
+   {
+    "i": 3,
+    "label": "The door bursts open",
+    "recap": "Back at the lodging a private reunion is interrupted by a jeering friend with a strap in his hand.",
+    "note": "",
+    "anchor": "After having had the whole town under my eyes, I returned to the"
+   },
+   {
+    "i": 4,
+    "label": "Beware the dog",
+    "recap": "Arriving at a rich freedman's house, the guests edge along a hallway painted end to end with their host's own life story.",
+    "note": "",
+    "anchor": "I almost fell backwards and broke my legs while staring at all this"
+   },
+   {
+    "i": 5,
+    "label": "The host arrives",
+    "recap": "The master of the house is carried in among cushions, loaded with rings and jewellery, and the dinner properly begins.",
+    "note": "",
+    "anchor": "We were in the midst of these delicacies when, to the sound of music"
+   },
+   {
+    "i": 6,
+    "label": "Chalk marks in the dark",
+    "recap": "Drunk and lost at midnight, the friends find their way back by a trick of the boy's, and the night ends badly.",
+    "note": "",
+    "anchor": "There was no torch to light the way for us, as we wandered"
+   },
+   {
+    "i": 7,
+    "label": "Dividing the boy",
+    "recap": "A joke about splitting their belongings turns into drawn swords, and the boy at the centre of it makes an offer of his own.",
+    "note": "",
+    "anchor": "I thought this was a parting joke till he whipped out his sword"
+   },
+   {
+    "i": 8,
+    "label": "Aboard by night",
+    "recap": "Persuaded to leave town, the narrator packs in a hurry and boards a ship after dark with the boy and an old poet.",
+    "note": "",
+    "anchor": "Giton and I pack together whatever we have for the voyage"
+   },
+   {
+    "i": 9,
+    "label": "A story about women",
+    "recap": "To keep the company amused, the old poet offers a tale he swears happened within his own memory.",
+    "note": "",
+    "anchor": "But in a little while, Eumolpus, mouthpiece of the distressed"
+   },
+   {
+    "i": 10,
+    "label": "Living on credit",
+    "recap": "In a town full of legacy hunters the friends eat magnificently on a reputation they invented, and the narrator starts calculating the risk.",
+    "note": "",
+    "anchor": "For a long time affairs at Crotona ran along in this manner"
+   },
+   {
+    "i": 11,
+    "label": "The reading of the will",
+    "recap": "A will with a monstrous condition attached is read out to the heirs, and the townspeople begin watching their guests rather closely.",
+    "note": "",
+    "anchor": "So carelessly did Eumolpus reel off these extravagances"
+   }
+  ]
+ }
+}

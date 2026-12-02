@@ -1,0 +1,98 @@
+{
+ "id": "23800",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One part title was garbled text from the middle of Chapter IV; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment taken from the text mid-chapter",
+   "index": 5,
+   "part_field": "label",
+   "old": "Introduction — The Second Subject Is Simpler, But No Less Joyous. The",
+   "new": "Chapter IV (continued)",
+   "anchor": "introduction. The second subject is simpler, but no less joyous."
+  }
+ ],
+ "page": {
+  "hook": "A critic's study of American composers, their music and their lives, with portraits and musical autographs.",
+  "era": "American classical music, around 1900",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow and talky: a general argument gives way to a long catalogue of composers, each with a short biography and a brief judgment of their works.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "music",
+   "America",
+   "criticism",
+   "nationalism",
+   "biography"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "The author explains how he researched the book and why he wrote it.",
+    "anchor": "FOREWORD. One day there came into Robert Schumann's ken the"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "A general survey of American music, its German roots, Puritan opposition and missing national style.",
+    "anchor": "CHAPTER I. A GENERAL SURVEY. Coddling is no longer the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Profiles of MacDowell, Kelley, Loomis, Nevin, Sousa, Schoenefeld, Arnold and Page, the early innovators.",
+    "anchor": "CHAPTER II. THE INNOVATORS. _Edward Alexander MacDowell._ [Illustration: Autograph of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Profiles of academic composers, from Paine and Buck to Hadley, Foerster, Converse and Coerne.",
+    "anchor": "CHAPTER III. THE ACADEMICS. _John Knowles Paine._ [Illustration: JOHN KNOWLES"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Survey of music centers, Boston, New York, Cincinnati and San Francisco, then Goldmark of Colorado.",
+    "anchor": "CHAPTER IV. THE COLONISTS. Art does not prosper as hermit."
+   },
+   {
+    "i": 5,
+    "label": "Introduction — The Second Subject Is Simpler, But No Less Joyous. The",
+    "recap": "",
+    "note": "Brockway's symphony, Shelley's church works and other New York and Boston composers, reviewed one by one.",
+    "anchor": "introduction. The second subject is simpler, but no less joyous."
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "American women composers, chiefly Amy Beach and Margaret Ruthven Lang, with their main works.",
+    "anchor": "CHAPTER V. THE WOMEN COMPOSERS. This is not the place"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Foreign-born composers who settled in America, and a closing prophecy that America will lead world music.",
+    "anchor": "CHAPTER VI. THE FOREIGN COMPOSERS. Ours is so young, and"
+   }
+  ]
+ }
+}

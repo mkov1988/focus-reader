@@ -1,0 +1,156 @@
+{
+ "id": "23155",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Parts 3 and 5 had titles and recaps that did not match the text where they begin; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with military adventurers, not settlers",
+   "index": 3,
+   "part_field": "label",
+   "old": "Next Came the Settlers",
+   "new": "The Military Adventurer",
+   "anchor": "Next, in chronological order, after the missionary, came the military"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with military adventurers, not settlers",
+   "index": 3,
+   "part_field": "recap",
+   "old": "After the explorers, the author turns to the settlers who cleared the land and stayed.",
+   "new": "After the missionaries, the author turns to military adventurers like La Salle, whose grand expeditions left little lasting mark.",
+   "anchor": "Next, in chronological order, after the missionary, came the military"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the Indians after the 1815 peace, not outlaws",
+   "index": 5,
+   "part_field": "label",
+   "old": "When the Law Was Absent",
+   "new": "After the Peace of 1815",
+   "anchor": "At the conclusion of peace between England and America, in eighteen"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the Indians after the 1815 peace, not outlaws",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Outlaws escape the courts on the frontier, and local groups take up the work of justice.",
+   "new": "After the 1815 peace, the Indians lose their British allies, and the frontier faces a new kind of conflict.",
+   "anchor": "At the conclusion of peace between England and America, in eighteen"
+  }
+ ],
+ "page": {
+  "hook": "Sketches of frontier types along the Mississippi valley, from the Indian and voyageur to the politician.",
+  "era": "Mississippi valley frontier, 1850s",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Long essays of reflection and historical argument, slow and ornate, broken by a few vivid tales of travel, marriage and frontier justice.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "frontier",
+   "justice",
+   "character",
+   "settlement",
+   "river"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A River and a Life",
+    "recap": "The author compares the Mississippi to a human life and to the course of history.",
+    "note": "",
+    "anchor": "The valley of a river like the channel of a man's career, does not"
+   },
+   {
+    "i": 1,
+    "label": "On the Native Character",
+    "recap": "The author sets out to describe the Indian character and why he thinks it has been misunderstood.",
+    "note": "",
+    "anchor": "In a work which professes to trace, even indistinctly, the reclamation"
+   },
+   {
+    "i": 2,
+    "label": "The Church Explorers",
+    "recap": "The author sets the French priests who explored the West against the knights of old.",
+    "note": "",
+    "anchor": "The shapeless knight-errantry of the thirteenth and fourteenth centuries, rich as it was"
+   },
+   {
+    "i": 3,
+    "label": "Next Came the Settlers",
+    "recap": "After the explorers, the author turns to the settlers who cleared the land and stayed.",
+    "note": "",
+    "anchor": "Next, in chronological order, after the missionary, came the military"
+   },
+   {
+    "i": 4,
+    "label": "The Armed Frontier Men",
+    "recap": "The author describes the armed companies raised to defend the frontier settlements.",
+    "note": "",
+    "anchor": "The progress of our country may be traced and measured, by the"
+   },
+   {
+    "i": 5,
+    "label": "When the Law Was Absent",
+    "recap": "Outlaws escape the courts on the frontier, and local groups take up the work of justice.",
+    "note": "",
+    "anchor": "At the conclusion of peace between England and America, in eighteen"
+   },
+   {
+    "i": 6,
+    "label": "A Stranger Takes Command",
+    "recap": "Nine young regulators lose their captain and meet a stranger who offers to lead them against a man named Cutler.",
+    "note": "",
+    "anchor": "They were standing in a group, consulting eagerly about their course,"
+   },
+   {
+    "i": 7,
+    "label": "Aftermath at the Creek",
+    "recap": "After the night's action, the regulators must decide what to do with the dead man and the stolen money.",
+    "note": "",
+    "anchor": "The regulators hastily dug a grave on the bank of the creek,"
+   },
+   {
+    "i": 8,
+    "label": "The Stratagem",
+    "recap": "A violent man loses a coveted tract of land to a neighbor's son and plots a way to drive him off.",
+    "note": "",
+    "anchor": "Robert Elwood emigrated from Kentucky to Illinois, about the year in"
+   },
+   {
+    "i": 9,
+    "label": "Odd Justice on the Frontier",
+    "recap": "Frontier justices of the peace rule quickly and harshly, often by methods no law book allows.",
+    "note": "",
+    "anchor": "A certain justice, in the same state of Illinois, was one day trying,"
+   },
+   {
+    "i": 10,
+    "label": "The Peddler's Trade",
+    "recap": "Before stores existed, a traveling merchant brought goods to isolated households and won their trust.",
+    "note": "",
+    "anchor": "Neither steam-engines nor patent cook-stoves were yet known, as necessary"
+   },
+   {
+    "i": 11,
+    "label": "The Early Politician",
+    "recap": "A portrait of the early western politician, his looks, dress, habits, and the way he won votes.",
+    "note": "",
+    "anchor": "In a country where the popular breath sways men to its purposes or"
+   }
+  ]
+ }
+}

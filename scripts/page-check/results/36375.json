@@ -1,0 +1,456 @@
+{
+ "id": "36375",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Five part titles were cut-off sentences, and one note mentioned the Pokegama mission and battle, which belong to the previous chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 27,
+   "part_field": "label",
+   "old": "Section 8 — P. Tierney Taught The First School. Lindsey Mckee Was The",
+   "new": "Polk County Towns, Continued",
+   "anchor": "section 8. P. Tierney taught the first school. Lindsey McKee"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 29,
+   "part_field": "label",
+   "old": "Section 15 — The History Of The Town, As Far As We Were Able To Obtain",
+   "new": "Hudson and St. Croix County Towns",
+   "anchor": "section 15. The history of the town, as far as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 31,
+   "part_field": "label",
+   "old": "Section 3 — George P. Walker Was The First Settler. He Built The First",
+   "new": "Pierce County Towns",
+   "anchor": "section 3. George P. Walker was the first settler. He"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Pokegama belongs to the Pine County chapter, not this one",
+   "index": 35,
+   "part_field": "note",
+   "old": "Kanabec county's boundaries, early settlers, county seat and towns, after the Pokegama mission and its battle.",
+   "new": "Kanabec, Isanti and Mille Lacs counties: boundaries, early settlers, county seats and towns.",
+   "anchor": "CHAPTER XI. KANABEC COUNTY. Kanabec county, prior to 1849, was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 38,
+   "part_field": "label",
+   "old": "Section 25 — In 1852 He Was Married To Mrs. Margaret Boyce, His Second",
+   "new": "Taylor's Falls Biographies, Continued",
+   "anchor": "section 25. In 1852 he was married to Mrs. Margaret"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from the text",
+   "index": 51,
+   "part_field": "label",
+   "old": "Section 26 — The Main Part Of The House Was Torn To Pieces And",
+   "new": "The Cottage Grove Cyclone",
+   "anchor": "section 26. The main part of the house was torn"
+  }
+ ],
+ "page": {
+  "hook": "A pioneer's memoir of Midwest settlement, opening with his family's emigration from England in 1638.",
+  "era": "Wisconsin and Minnesota frontier, 1836-1886",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Plain and talky: a short memoir of the author's youth, then long runs of county histories and biographies full of dates, lists and names, with a few vivid episodes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Pioneers",
+   "Frontier",
+   "Settlement",
+   "Lumber",
+   "Rivers"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. At the age of nineteen years, I landed on"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The author's 1836 journey from Maine to Prairie du Chien, with the mining town of Dubuque on the way.",
+    "anchor": "CHAPTER I. GOING WEST. 1 Lakes Huron and Michigan 3"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "In 1844 the author and his family leave Prairie du Chien and settle at Stillwater on the St. Croix.",
+    "anchor": "CHAPTER II. STILLWATER AND ST. CROIX COUNTY. From Prairie du"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III. BIOGRAPHIES. Joseph Renshaw Brown 52 Paul Carli 53"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV POLK COUNTY Description and History 82 Franklin Steele,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V. POLK COUNTY--CONTINUED. BIOGRAPHIES. Gov. William Holcombe 103 William"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. ST. CROIX COUNTY. Organization, 1840 144 Division, 1848"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII PIERCE COUNTY. Descriptive 196 History, First Events 197"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII. BURNETT, WASHBURN, SAWYER AND BARRON COUNTIES. BURNETT COUNTY."
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X. PINE COUNTY. History 260 Description 260 First Events"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI. KANABEC, ISANTI, AND MILLE LACS COUNTIES. KANABEC COUNTY."
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII. CHISAGO COUNTY. Location, Surface, Scenery 298 Chisago Lake"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII. BIOGRAPHICAL. Jesse Taylor 336 Joshua L. Taylor 336"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIV. WASHINGTON COUNTY. Organization in 1849 355 First Board"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV. WASHINGTON COUNTY--CONTINUED. CITY OF STILLWATER. Stillwater in 1850"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVI. STEARNS, ANOKA AND SHERBURNE COUNTIES. STEARNS COUNTY. Organization"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII. BENTON, MORRISON AND CROW WING COUNTIES. BENTON COUNTY."
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII. AITKIN, CARLTON, ST. LOUIS, LAKE AND COOK COUNTIES."
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX. HENNEPIN COUNTY. Organization and History, Towns 497 Fort"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX. RAMSEY COUNTY. Organization, First Officers 532 St. Paul"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXI. BIOGRAPHICAL. Henry Hastings Sibley 553 Alexander Ramsey 556"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII. MISCELLANEOUS BIOGRAPHIES. Pierre Bottineau 606 Andrew G. Chatfield"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I. Going West.--In June, 1836, I again visited the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. STILLWATER AND ST. CROIX COUNTY. In September, 1844,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Short biographies of early Stillwater settlers, lumbermen, river pilots and officials.",
+    "anchor": "CHAPTER III. BIOGRAPHIES. JOSEPH RENSHAW BROWN, one of the best"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Polk county's land and early history, the liquor trade, frontier killings and Indian incidents.",
+    "anchor": "CHAPTER IV. POLK COUNTY--DESCRIPTION AND HISTORY. Polk county contains 700,000"
+   },
+   {
+    "i": 26,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Biographies of St. Croix Falls and Polk county pioneers, then short histories of Alden, Apple River and other towns.",
+    "anchor": "CHAPTER V. BIOGRAPHIES. The biographical histories of the early settlers"
+   },
+   {
+    "i": 27,
+    "label": "Section 8 — P. Tierney Taught The First School. Lindsey Mckee Was The",
+    "recap": "",
+    "note": "Town histories of Laketown, Lincoln, Luck and Milltown, then Osceola and St. Croix Falls village.",
+    "anchor": "section 8. P. Tierney taught the first school. Lindsey McKee"
+   },
+   {
+    "i": 28,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "St. Croix county's creation in 1840, its first county seat and officers, and an 1848 tax roll.",
+    "anchor": "CHAPTER VI. ST. CROIX COUNTY. Jan. 9, 1840, the Wisconsin"
+   },
+   {
+    "i": 29,
+    "label": "Section 15 — The History Of The Town, As Far As We Were Able To Obtain",
+    "recap": "",
+    "note": "Hudson city and St. Croix county townships: government, schools, industries, banks and biographies.",
+    "anchor": "section 15. The history of the town, as far as"
+   },
+   {
+    "i": 30,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Pierce County: its boundaries, organization, county seat changes, finances, schools and railroads.",
+    "anchor": "CHAPTER VII. PIERCE COUNTY. This county, named in honor of"
+   },
+   {
+    "i": 31,
+    "label": "Section 3 — George P. Walker Was The First Settler. He Built The First",
+    "recap": "",
+    "note": "Pierce County towns from El Paso onward, including Ellsworth, Prescott, River Falls and the Normal School.",
+    "anchor": "section 3. George P. Walker was the first settler. He"
+   },
+   {
+    "i": 32,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Burnett, Washburn, Sawyer and Barron counties: organization, pine barrens, murders, a Chippewa mission and cranberry marshes.",
+    "anchor": "CHAPTER VIII. BURNETT, WASHBURN, SAWYER AND BARRON COUNTIES. BURNETT COUNTY. Burnett county was named in"
+   },
+   {
+    "i": 33,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Ashland, Bayfield and Douglas counties: Apostle Islands history, the growth of Ashland and Superior, and early biographies.",
+    "anchor": "CHAPTER IX. ASHLAND, BAYFIELD AND DOUGLAS COUNTIES. ASHLAND COUNTY. Ashland"
+   },
+   {
+    "i": 34,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Pine County: its organization, lumbering, county seat, finances and early mills.",
+    "anchor": "CHAPTER X. PINE COUNTY. Prior to the organization of Minnesota"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Kanabec county's boundaries, early settlers, county seat and towns, after the Pokegama mission and its battle.",
+    "anchor": "CHAPTER XI. KANABEC COUNTY. Kanabec county, prior to 1849, was"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Chisago county's lakes, the Dalles, early settlers, county seat moves, and its towns and villages.",
+    "anchor": "CHAPTER XII. CHISAGO COUNTY. LOCATION--SURFACE--SCENERY. Chisago county, located on the"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Biographies of Taylor's Falls pioneers, merchants, soldiers and officials, with village history and early churches.",
+    "anchor": "CHAPTER XIII. BIOGRAPHICAL. JESSE TAYLOR, the first permanent settler of"
+   },
+   {
+    "i": 38,
+    "label": "Section 25 — In 1852 He Was Married To Mrs. Margaret Boyce, His Second",
+    "recap": "",
+    "note": "Biography of Thomas F. Morton, a Taylor's Falls farmer and Union soldier.",
+    "anchor": "section 25. In 1852 he was married to Mrs. Margaret"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Washington county's early history, first court and division, and its towns from Afton to Marine.",
+    "anchor": "CHAPTER XIV. WASHINGTON COUNTY. The early history of Washington county"
+   },
+   {
+    "i": 40,
+    "label": "Section 26",
+    "recap": "",
+    "note": "More Washington county towns and settlers, including Point Douglas, Denmark and Lakeland.",
+    "anchor": "section 26. JOHN ATKINSON was born in Lewiston, Maine, April"
+   },
+   {
+    "i": 41,
+    "label": "Section 27",
+    "recap": "",
+    "note": "Forest Lake, Grant, White Bear and Marine: early settlers, mills and first events.",
+    "anchor": "section 27. MAHTOMEDI Was platted in July, 1883; proprietors, Mahtomedi"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Stillwater city: government, banks, churches, prison, fires and leading businessmen.",
+    "anchor": "CHAPTER XV. WASHINGTON COUNTY--CONTINUED. CITY OF STILLWATER. The organization of"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Stearns, Anoka and Sherburne counties: founding, towns, early settlers and notable residents.",
+    "anchor": "CHAPTER XVI. STEARNS, ANOKA AND SHERBURNE COUNTIES. STEARNS COUNTY. Stearns"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Benton and Morrison counties: organization, towns, early settlers and the Little Falls water power.",
+    "anchor": "CHAPTER XVII. BENTON COUNTY. At the organization of Minnesota Territory"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Aitkin, Carlton and St. Louis counties: organization, towns and early residents.",
+    "anchor": "CHAPTER XVIII. AITKIN COUNTY. This county consists of an oblong"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Hennepin County, Fort Snelling, St. Anthony Falls and Minneapolis, with mill statistics and biographies.",
+    "anchor": "CHAPTER XIX. HENNEPIN COUNTY. Hennepin county was organized March 6,"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Ramsey County and St. Paul: early settlers, first newspapers, population and business statistics, and White Bear.",
+    "anchor": "CHAPTER XX. RAMSEY COUNTY. Ramsey county, named in honor of"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Biographical sketches of Minnesota pioneers, officials and businessmen, including Sibley, Ramsey, Rice and Folsom.",
+    "anchor": "CHAPTER XXI. BIOGRAPHICAL. HENRY HASTINGS SIBLEY.--The father of Gen. Sibley,"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Dakota County and the start of Goodhue County, with their towns and local biographies.",
+    "anchor": "CHAPTER XXII. DAKOTA COUNTY. This county, a rich farming district,"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Short biographies of Minnesota judges, lawmakers, officers and other public men.",
+    "anchor": "CHAPTER XXIII. MISCELLANEOUS BIOGRAPHIES. PIERRE BOTTINEAU was born in the"
+   },
+   {
+    "i": 51,
+    "label": "Section 26 — The Main Part Of The House Was Torn To Pieces And",
+    "recap": "",
+    "note": "The 1877 Cottage Grove cyclone and the damage it did to Washington County farms and homes.",
+    "anchor": "section 26. The main part of the house was torn"
+   }
+  ]
+ }
+}

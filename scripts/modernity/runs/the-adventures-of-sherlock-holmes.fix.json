@@ -1,0 +1,112 @@
+{
+ "slug": "the-adventures-of-sherlock-holmes",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "But For The Grace": [
+   "'months to live' overstates — Turner's doctor says 'it is a question whether I shall live a month'. Also the beat ends by telling us Holmes 'says the quiet part' rather than landing it; the quote field carries the punch. Span 462 words."
+  ],
+  "Wrong Bird": [
+   "Confirmed the two-barred-tails line is the sister Maggie's, as the beat says."
+  ],
+  "Get Out": [
+   "spice is 1 but the beat contains no profanity at all — should be 0."
+  ],
+  "She Left Before The Soup": [
+   "'married at noon' is invented — the paper says the ceremony 'occurred on the previous morning'. Everything else (ten minutes at table, ulster and bonnet, footman refusing to credit it was his mistress) is verbatim-accurate."
+  ],
+  "Fifty Grand On A Crown": [
+   "'by tonight' is a loose rendering of 'it is very essential that the money should be paid at once' — fine. Thirty-nine enormous beryls and the unreplaceable/scandal framing are verbatim."
+  ],
+  "Cut Your Hair Or No Job": [
+   "'four times the going rate' is wrong: she had £4 a month (£48/year) with Colonel Spence Munro and is offered £100 (later £120) — roughly double, not four times. Also the salary talk sits ~50 lines before the anchor, outside the span. Everything else (one child, any dress they hand you, sit where told, cut your hair, he asks to inspect a few more young ladies) is exact."
+  ]
+ },
+ "beats": [
+  {
+   "title": "But For The Grace",
+   "action": "fix",
+   "why": "Doctor gives Turner under a month, not months; ending now lands the line",
+   "beat": {
+    "title": "But For The Grace",
+    "modern": "he waited behind a tree, listened to the man plan to marry his daughter off like livestock, and something in him snapped. he confesses, signs it, and Holmes puts the paper in his pocket instead of handing it to police, because the man might not last a month and the innocent son can be cleared another way. then, after the old man shuffles out, Holmes says the quiet part: that could have been him.",
+    "quote": "There, but for the grace of God, goes Sherlock Holmes.",
+    "anchor": "When I went down there I found him talking with his son",
+    "endAnchor": "There, but for the grace of God, goes Sherlock Holmes.",
+    "spice": 0,
+    "warnings": [
+     "death",
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Wrong Bird",
+   "action": "keep",
+   "why": "Note confirms the beat; text checked and it matches"
+  },
+  {
+   "title": "Get Out",
+   "action": "fix",
+   "why": "No profanity, so spice is 0; span now runs to Holmes's 'too terribly frightened' reasoning",
+   "beat": {
+    "title": "Get Out",
+    "modern": "long silence. just the man sobbing and Holmes tapping the table with his fingertips. then he stands, opens the door, and says get out. no police, no charge, and the man is gone down the stairs in about four seconds flat. the innocent man walks free anyway, and Holmes reckons the fear was the whole sentence.",
+    "quote": "No more words. Get out!",
+    "anchor": "There was a long silence, broken only by his heavy breathing",
+    "endAnchor": "Send him to gaol now, and you make him a gaol-bird for life.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "She Left Before The Soup",
+   "action": "fix",
+   "why": "Ceremony was in the morning, not at noon",
+   "beat": {
+    "title": "She Left Before The Soup",
+    "modern": "married that morning. at the wedding breakfast the bride says she feels suddenly unwell and goes up to her room. maid says she grabbed a coat and a bonnet and went straight back down. a footman watched a lady walk out of the house and decided it could not possibly be her. it was. gone from her own wedding party inside ten minutes.",
+    "anchor": "when she complained of a sudden indisposition and retired to her room",
+    "endAnchor": "credit that it was his mistress, believing her to be with the company.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Fifty Grand On A Crown",
+   "action": "fix",
+   "why": "Span ended before the scandal warning and the trip home it retells",
+   "beat": {
+    "title": "Fifty Grand On A Crown",
+    "modern": "a name he refuses to say out loud walks into the bank needing fifty thousand by tonight. collateral: the Beryl Coronet. thirty nine enormous beryls, national treasure, cannot be replaced, would cause a public scandal if it got so much as scratched. he sets it on the desk like a coat. and the banker takes it HOME. to his house. where people live.",
+    "anchor": "You have doubtless heard of the Beryl Coronet?",
+    "endAnchor": "taken it upstairs and locked it in the bureau of my dressing-room.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": false
+   },
+   "problems": []
+  },
+  {
+   "title": "Cut Your Hair Or No Job",
+   "action": "fix",
+   "why": "£100 vs £48 a year is about double, not four times; anchor moved back to cover the salary",
+   "beat": {
+    "title": "Cut Your Hair Or No Job",
+    "modern": "governess interview. a hundred a year, double what her last job paid. duties: mind one child, wear any dress they hand you, sit exactly where they tell you to sit, and cut your hair short before you arrive. she says no to the hair. he loses interest instantly and asks to see other candidates. chat, the hair WAS the job.",
+    "anchor": "I had £ 4 a month in my last place with Colonel Spence Munro.",
+    "endAnchor": "Miss Stoper, I had best inspect a few more of your young ladies.",
+    "spice": 0,
+    "warnings": [],
+    "standalone": true
+   },
+   "problems": []
+  }
+ ]
+}

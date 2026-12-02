@@ -1,0 +1,134 @@
+{
+ "id": "23640",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era described only Socrates; one Spinoza recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book covers many philosophers, not just Socrates",
+   "old": "Hubbard's sketch of Socrates, a stonecutter's son who preferred endless argument in the streets to steady work.",
+   "new": "Hubbard's lively, opinionated sketches of great thinkers from Socrates and Aristotle to Spinoza, Voltaire and Thoreau, told through their homes and habits."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book spans ancient Greece to 1800s",
+   "old": "Athens, Greece, around 470 BCE",
+   "new": "Ancient Greece to nineteenth century"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after Spinoza is already cast out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Spinoza, a young Jew, questions the rabbis' teaching and risks his place among his own people.",
+   "new": "Cast out by the Jewish congregation and nearly killed, Spinoza is shunned by his family and must make a life apart.",
+   "anchor": "Spinoza did not withdraw from the Jewish Congregation--he was thrust"
+  }
+ ],
+ "page": {
+  "hook": "Hubbard's sketch of Socrates, a stonecutter's son who preferred endless argument in the streets to steady work.",
+  "era": "Athens, Greece, around 470 BCE",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "Plain and talky, moving briskly from one short life sketch to the next, with anecdotes and sharp asides at each philosopher's expense.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Philosophy",
+   "Wisdom",
+   "Biography",
+   "Doubt",
+   "Living"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Stonecutter's Son",
+    "recap": "Socrates, a stonecutter's boy in Athens, grows up listening to the city argue and prefers talk to steady work.",
+    "note": "",
+    "anchor": "It was four hundred seventy years before Christ that Socrates was born."
+   },
+   {
+    "i": 1,
+    "label": "A Tutor to Rome",
+    "recap": "The Roman philosopher Seneca takes on the teaching of a young prince in a city full of ambition and danger.",
+    "note": "",
+    "anchor": "True Americans and patriotic, who live in York State, often refer you to"
+   },
+   {
+    "i": 2,
+    "label": "Aristotle at the Court",
+    "recap": "A Macedonian boy becomes a student of Plato, then tutors a prince who will conquer the East.",
+    "note": "",
+    "anchor": "The Sublime Porte recently issued a request to the American Bible"
+   },
+   {
+    "i": 3,
+    "label": "The Grandfather's Villa",
+    "recap": "A boy grows up in a Roman consul's house, is marked out as a future ruler, and takes up plain living.",
+    "note": "",
+    "anchor": "Annius Verus was one of the great men of Rome."
+   },
+   {
+    "i": 4,
+    "label": "Visions and Common Sense",
+    "recap": "A brilliant engineer and scientist claims to visit the spirit world and writes down what he sees there.",
+    "note": "",
+    "anchor": "A bucolic citizen of East Aurora, on being questioned by a visitor"
+   },
+   {
+    "i": 5,
+    "label": "Jews Hunted in Spain",
+    "recap": "Spanish Jews hide their faith and are hunted, until the Dutch Republic offers them refuge in Amsterdam.",
+    "note": "",
+    "anchor": "After attending service at a Catholic Church, Jews would go home and in"
+   },
+   {
+    "i": 6,
+    "label": "A Student Challenges the Rabbis",
+    "recap": "Spinoza, a young Jew, questions the rabbis' teaching and risks his place among his own people.",
+    "note": "",
+    "anchor": "Spinoza did not withdraw from the Jewish Congregation--he was thrust"
+   },
+   {
+    "i": 7,
+    "label": "A Boy Who Doubts",
+    "recap": "Comte, a restless boy in France, argues that the schooling of his day is wrong and gets into trouble.",
+    "note": "",
+    "anchor": "Auguste Comte was born at Montpelier, France, in Seventeen Hundred"
+   },
+   {
+    "i": 8,
+    "label": "A Young Poet's Trouble",
+    "recap": "Voltaire, a witty young poet, is punished for mocking powerful people in his verses.",
+    "note": "",
+    "anchor": "The man, Francois Marie Arouet, known to us as Voltaire"
+   },
+   {
+    "i": 9,
+    "label": "A Learned Woman's Company",
+    "recap": "Voltaire meets Madame du Chatelet, a learned woman, and their work and lives become closely bound together.",
+    "note": "",
+    "anchor": "Madame du Chatelet--the divine Emilie--was twenty-seven and Voltaire"
+   },
+   {
+    "i": 10,
+    "label": "Thoreau's Woodland Experiment",
+    "recap": "Thoreau starts a small cabin on Emerson's land by Walden Pond, aiming to live simply apart from society.",
+    "note": "",
+    "anchor": "It was in March, Eighteen Hundred Forty-five, that Thoreau began"
+   }
+  ]
+ }
+}

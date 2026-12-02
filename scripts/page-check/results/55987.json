@@ -1,0 +1,111 @@
+{
+ "id": "55987",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era too narrow for a volume spanning 1850-1888; one part title was garbled letter text; two part notes had the wrong years.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume is mostly Darwin and botany letters, 1850-1888, not just European travel",
+   "old": "Botanist Asa Gray writes home from England and the Continent, describing gardens, cathedrals and old towns.",
+   "new": "Botanist Asa Gray's letters from 1850 to 1888, to Darwin, Hooker and friends, on evolution, plants and travels abroad."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "covers 1850 to 1888, mostly America",
+   "old": "England and Europe, 1850s",
+   "new": "America and Europe, 1850-1888"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "letter text misread as a chapter heading",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter I — What A Charming Book It Is! You Are Right In Issuing It In",
+   "new": "Darwin's Orchid Book",
+   "anchor": "chapter i. What a charming book it is! You are"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter runs 1868 to 1880, including America",
+   "index": 3,
+   "part_field": "note",
+   "old": "Gray's 1868 to 1869 trip to Europe and Egypt, with Kew, Darwin and a Nile voyage.",
+   "new": "Gray's travels in Europe, Egypt and America from 1868 to 1880, with letters on botany and Darwin.",
+   "anchor": "CHAPTER VII. TRAVEL IN EUROPE AND AMERICA. 1868-1880. Dr. Gray"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "chapter begins in 1880, not 1879",
+   "index": 4,
+   "part_field": "note",
+   "old": "Letters of 1879 to 1888: travel, Aster work, trips to Europe and Mexico, his death, and an appendix.",
+   "new": "Letters of 1880 to 1888: travel, Aster work, trips to Europe and Mexico, his death, and an appendix.",
+   "anchor": "CHAPTER VIII. FINAL JOURNEYS AND WORK. 1880-1888. Dr. Gray sailed"
+  }
+ ],
+ "page": {
+  "hook": "Botanist Asa Gray writes home from England and the Continent, describing gardens, cathedrals and old towns.",
+  "era": "England and Europe, 1850s",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Plain and talky, with travel news, botany and family detail moving steadily across nearly forty years, ending in a dry appendix.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "botany",
+   "friendship",
+   "travel",
+   "evolution",
+   "science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Gray's 1850 voyage to Europe, then letters on botany, travel and his museum plans through the 1850s.",
+    "anchor": "CHAPTER V. SECOND JOURNEY IN EUROPE.--CORRESPONDENCE. 1850-1859. Dr. Gray sailed"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Letters from 1860 on Darwin's Origin of Species and the civil war years, to Darwin, Hooker and others.",
+    "anchor": "CHAPTER VI. LETTERS TO DARWIN AND OTHERS. 1860-1868. As before"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I — What A Charming Book It Is! You Are Right In Issuing It In",
+    "recap": "",
+    "note": "A letter praising Darwin's orchid book, which Gray reads in its first sheets.",
+    "anchor": "chapter i. What a charming book it is! You are"
+   },
+   {
+    "i": 3,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Gray's 1868 to 1869 trip to Europe and Egypt, with Kew, Darwin and a Nile voyage.",
+    "anchor": "CHAPTER VII. TRAVEL IN EUROPE AND AMERICA. 1868-1880. Dr. Gray"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Letters of 1879 to 1888: travel, Aster work, trips to Europe and Mexico, his death, and an appendix.",
+    "anchor": "CHAPTER VIII. FINAL JOURNEYS AND WORK. 1880-1888. Dr. Gray sailed"
+   }
+  ]
+ }
+}

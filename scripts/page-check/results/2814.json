@@ -1,0 +1,161 @@
+{
+ "id": "2814",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice was wrong for most of the book, the Ivy Day recap miscast the caretaker, and the concert part's title and recap gave away its outcome.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "only the first three stories are first-person; the rest are third-person",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Old Jack is the caretaker, not a canvasser",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Two canvassers wait in a cold committee room for a candidate who has not paid them, and their talk turns to politics and drink.",
+   "new": "An old caretaker and a canvasser wait in a cold committee room for a candidate who has not paid, and talk turns to politics and drink.",
+   "anchor": "Old Jack raked the cinders together with a piece of cardboard and"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the concert quarrel ends",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Hasty Exit",
+   "new": "In the Concert Hall",
+   "anchor": "He went out at once. Mrs Kearney wrapped the cloak round her daughter"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Mrs Kearney leaves a concert hall with her daughter after a sharp exchange with Mr Holohan.",
+   "new": "Mrs Kearney, her daughter beside her, faces Mr Holohan as her dispute with the concert committee comes to a head.",
+   "anchor": "He went out at once. Mrs Kearney wrapped the cloak round her daughter"
+  }
+ ],
+ "page": {
+  "hook": "A boy in Dublin keeps vigil over a sick priest's lit window, unable to stop thinking about him.",
+  "era": "Dublin, Ireland, 1890s",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Plain and quiet, a run of short Dublin stories that move briskly in some scenes and slow into long talk, dinner and church scenes in others.",
+  "pace": 3,
+  "cast": [
+   "Gabriel Conroy, a teacher and reviewer, nephew of the Morkan sisters",
+   "Gretta Conroy, Gabriel's wife",
+   "Mr Kernan, a commercial traveller of the old school",
+   "Mrs Mooney, a boarding-house keeper who controls her house",
+   "Maria, a small, cheerful laundry worker",
+   "Mr Cunningham, a respected friend who knows Catholic matters well"
+  ],
+  "themes": [
+   "paralysis",
+   "Dublin",
+   "family",
+   "religion",
+   "escape"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Watched Window",
+    "recap": "A boy hears that the old priest who taught him has suffered a stroke, and he keeps watch over the house where the man lies.",
+    "note": "",
+    "anchor": "There was no hope for him this time: it was the third stroke."
+   },
+   {
+    "i": 1,
+    "label": "The Quiet Street",
+    "recap": "A boy longs for an older girl on his street and promises to bring her something from a bazaar, though he must first win his uncle's money.",
+    "note": "",
+    "anchor": "North Richmond Street, being blind, was a quiet street except at the"
+   },
+   {
+    "i": 2,
+    "label": "Cars Speeding Into Dublin",
+    "recap": "A young man who has put his money into a French motor venture joins a rowdy party of wealthy friends after the race.",
+    "note": "",
+    "anchor": "The cars came scudding in towards Dublin, running evenly like pellets"
+   },
+   {
+    "i": 3,
+    "label": "A Morning of Reckoning",
+    "recap": "A landlady moves to force a lodger to marry her daughter, and the lodger is caught between fear of ruin and his own guilt.",
+    "note": "",
+    "anchor": "It was a bright Sunday morning of early summer, promising heat, but"
+   },
+   {
+    "i": 4,
+    "label": "Maria's Evening Out",
+    "recap": "A laundry worker sets out on her evening off to visit her brother's family, hoping to bring them a special treat.",
+    "note": "",
+    "anchor": "Maria was a very, very small person indeed but she had a very long"
+   },
+   {
+    "i": 5,
+    "label": "Men by the Fire",
+    "recap": "Two canvassers wait in a cold committee room for a candidate who has not paid them, and their talk turns to politics and drink.",
+    "note": "",
+    "anchor": "Old Jack raked the cinders together with a piece of cardboard and"
+   },
+   {
+    "i": 6,
+    "label": "A Hasty Exit",
+    "recap": "Mrs Kearney leaves a concert hall with her daughter after a sharp exchange with Mr Holohan.",
+    "note": "",
+    "anchor": "He went out at once. Mrs Kearney wrapped the cloak round her daughter"
+   },
+   {
+    "i": 7,
+    "label": "A Man on the Floor",
+    "recap": "A well-dressed man lies hurt at the foot of a bar's stairs while bystanders and a constable try to help him.",
+    "note": "",
+    "anchor": "Two gentlemen who were in the lavatory at the time tried to lift him"
+   },
+   {
+    "i": 8,
+    "label": "A Visit at Home",
+    "recap": "Mr Kernan's friends visit him in bed and talk of a retreat they plan to make together.",
+    "note": "",
+    "anchor": "Two nights after his friends came to see him."
+   },
+   {
+    "i": 9,
+    "label": "Gathering at the Church",
+    "recap": "Mr Kernan joins his friends in a packed Jesuit church to hear a priest preach to businessmen.",
+    "note": "",
+    "anchor": "The transept of the Jesuit Church in Gardiner Street was almost full;"
+   },
+   {
+    "i": 10,
+    "label": "The Morkans' Dance Night",
+    "recap": "The Misses Morkan's yearly dance is under way, and Gabriel and his wife have not yet arrived.",
+    "note": "",
+    "anchor": "Lily, the caretaker’s daughter, was literally run off her feet."
+   },
+   {
+    "i": 11,
+    "label": "A Song Recalled",
+    "recap": "After the party, Gabriel and his wife Gretta are together, and a song heard earlier stays on her mind.",
+    "note": "",
+    "anchor": "I am thinking about a person long ago who used to sing that song."
+   }
+  ]
+ }
+}

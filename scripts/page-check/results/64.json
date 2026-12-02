@@ -1,0 +1,161 @@
+{
+ "id": "64",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Xodar's cast line gave away his later change; part 5's title and recap gave away the end of the chase; the last recap described how the book ends.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals his later change of heart",
+   "index": 4,
+   "old": "Xodar: a proud black pirate officer whose certainties about his own gods begin to crack.",
+   "new": "Xodar: a proud black pirate officer, scornful of every race but his own."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the chase ends",
+   "index": 5,
+   "part_field": "label",
+   "old": "Rammed in mid air",
+   "new": "Pursuit in the air",
+   "anchor": "Now I realized why the black pirate had kept me engrossed with"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how its own part comes out",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A stolen flier is run down by a battleship, and the little craft's passengers are quickly overwhelmed and bound.",
+   "new": "Fleeing in a stolen flier with a captive pirate, he realizes too late that a battleship is closing in overhead.",
+   "anchor": "Now I realized why the black pirate had kept me engrossed with"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "describes how the book ends",
+   "index": 11,
+   "part_field": "recap",
+   "old": "With fighting spreading through the halls he is reunited with the woman he crossed worlds for, and must decide where she will be safest; the book ends on a deliberately unresolved note.",
+   "new": "With fighting spreading through the halls he is reunited with the woman he crossed worlds for, and must decide where she will be safest.",
+   "anchor": "The sounds of conflict, the clash of arms, the shouting and the"
+  }
+ ],
+ "page": {
+  "hook": "A swordsman is flung back to Mars and lands in the one valley every Martian believes is paradise, from which nobody returns.",
+  "era": "1880s Earth and imagined Mars",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Relentless and fast, a chase or a duel or an escape in almost every chapter, broken only by short bursts of exotic description and a heavy load of invented Martian names.",
+  "pace": 5,
+  "cast": [
+   "John Carter: a Virginian fighting man of no known age, who has spent ten years praying to be sent back to Mars.",
+   "Tars Tarkas: the towering green Jeddak of Thark, ferocious in battle and the narrator's oldest Martian friend.",
+   "Thuvia: a red Martian woman found chained among beasts, quick-witted and fiercely grateful.",
+   "Phaidor: the beautiful, imperious daughter of a holy chieftain, entirely unused to being refused.",
+   "Xodar: a proud black pirate officer whose certainties about his own gods begin to crack.",
+   "Dejah Thoris: the Princess of Helium, the narrator's wife, lost to him for a decade."
+  ],
+  "themes": [
+   "faith",
+   "deception",
+   "loyalty",
+   "rescue"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The call of Mars",
+    "recap": "After ten lonely years on Earth the narrator feels the old pull of the red planet and wakes beneath a strange forest canopy.",
+    "note": "",
+    "anchor": "As I stood upon the bluff before my cottage on that clear cold"
+   },
+   {
+    "i": 1,
+    "label": "The herd in the meadow",
+    "recap": "Hidden behind a tree, he studies a herd of tall, single-eyed creatures grazing between the forest and the sea.",
+    "note": "",
+    "anchor": "Odd, grotesque shapes they were; unlike anything that I had ever seen"
+   },
+   {
+    "i": 2,
+    "label": "The chamber of mystery",
+    "recap": "Trapped in a rocky room with his old friend, he learns at last where on Mars he has landed and what the place means to Martian faith.",
+    "note": "",
+    "anchor": "For moments after that awful laugh had ceased reverberating through the"
+   },
+   {
+    "i": 3,
+    "label": "Chained in the dark",
+    "recap": "He wakes among chained prisoners and penned beasts, and a young red Martian woman offers to show him the secret of the wall.",
+    "note": "",
+    "anchor": "It was the sound of conflict that aroused me once more to"
+   },
+   {
+    "i": 4,
+    "label": "Raiders from the sky",
+    "recap": "Black-skinned raiders drop out of the night in small fliers and fight the temple guards among the gardens and statues.",
+    "note": "",
+    "anchor": "I looked, and there, above us, I saw shadowy bodies flitting hither"
+   },
+   {
+    "i": 5,
+    "label": "Rammed in mid air",
+    "recap": "A stolen flier is run down by a battleship, and the little craft's passengers are quickly overwhelmed and bound.",
+    "note": "",
+    "anchor": "Now I realized why the black pirate had kept me engrossed with"
+   },
+   {
+    "i": 6,
+    "label": "A love refused",
+    "recap": "A proud young woman who has offered herself is turned down and lays out an elaborate revenge in reply.",
+    "note": "",
+    "anchor": "The tale did not seem to please her. Like a tigress she"
+   },
+   {
+    "i": 7,
+    "label": "Mapping the escape",
+    "recap": "In a prison cell two captives scratch maps on the floor and time the pace of the sentries outside.",
+    "note": "",
+    "anchor": "Early the next morning Xodar and I commenced work upon our plans"
+   },
+   {
+    "i": 8,
+    "label": "Through the pits",
+    "recap": "Pressed against the wall of a side corridor, he shadows guards escorting his chained friend back to a cell.",
+    "note": "",
+    "anchor": "The party came rapidly toward the opening of the passageway in which"
+   },
+   {
+    "i": 9,
+    "label": "Trial in the temple",
+    "recap": "He and his companions are marched down a crowded hall to stand before thirty-one judges and answer for blasphemy.",
+    "note": "",
+    "anchor": "A few moments before the appointed time on the following morning a"
+   },
+   {
+    "i": 10,
+    "label": "The fleet goes south",
+    "recap": "Battleship after battleship lifts from its dock and forms a long thin line running south into the night.",
+    "note": "",
+    "anchor": "Two hours after leaving my palace at Helium, or about midnight, Kantos"
+   },
+   {
+    "i": 11,
+    "label": "Fire in the temple",
+    "recap": "With fighting spreading through the halls he is reunited with the woman he crossed worlds for, and must decide where she will be safest; the book ends on a deliberately unresolved note.",
+    "note": "",
+    "anchor": "The sounds of conflict, the clash of arms, the shouting and the"
+   }
+  ]
+ }
+}

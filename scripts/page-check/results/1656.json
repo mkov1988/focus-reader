@@ -1,0 +1,139 @@
+{
+ "id": "1656",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition's introduction; one recap gave away how its part ends.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions an edition's introduction, not the book",
+   "old": "Short and conversational, deliberately rambling, with one long scholarly introduction to skip before the speech itself begins.",
+   "new": "Short and conversational, one speaker talking at length in a deliberately rambling, ironic style, broken by brief exchanges and the jury's interruptions."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Asked what punishment he deserves, he considers the options with unsettling cheerfulness before his friends intervene.",
+   "new": "Asked what punishment he deserves, he weighs the options with unsettling cheerfulness.",
+   "anchor": "And so he proposes death as the penalty. And what shall I propose"
+  }
+ ],
+ "page": {
+  "hook": "An old man stands trial for his life and refuses, calmly and wickedly, to beg for it.",
+  "era": "Athens, 399 BC",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Short and conversational, deliberately rambling, with one long scholarly introduction to skip before the speech itself begins.",
+  "pace": 3,
+  "cast": [
+   "Socrates: a poor, seventy-year-old Athenian who has spent his life asking people awkward questions.",
+   "Meletus: the young man who brought the charge, eager and easily tangled in his own words.",
+   "Anytus and Lycon: the influential men backing the prosecution on behalf of craftsmen and orators.",
+   "Chaerephon: an impetuous old friend whose trip to the oracle at Delphi started everything.",
+   "The jury: hundreds of Athenian citizens who interrupt, mutter, and finally vote."
+  ],
+  "themes": [
+   "wisdom",
+   "integrity",
+   "mortality",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Opening the defence",
+    "recap": "The speaker asks the court to forgive his plain, unpractised way of talking and to judge only whether what he says is true.",
+    "note": "",
+    "anchor": "How you, O Athenians, have been affected by my accusers, I cannot tell"
+   },
+   {
+    "i": 1,
+    "label": "The old slander",
+    "recap": "He sums up the rumours that have followed him for years and denies studying the heavens or taking money for teaching.",
+    "note": "",
+    "anchor": "I will begin at the beginning, and ask what is the accusation"
+   },
+   {
+    "i": 2,
+    "label": "A question at Delphi",
+    "recap": "He tells how an impetuous friend once went to the oracle and came back with an answer that puzzled him.",
+    "note": "",
+    "anchor": "I will refer you to a witness who is worthy of credit"
+   },
+   {
+    "i": 3,
+    "label": "Testing the reputedly wise",
+    "recap": "He describes questioning poets and craftsmen about their own work and what he concluded from their replies.",
+    "note": "",
+    "anchor": "After the politicians, I went to the poets; tragic, dithyrambic, and all sorts."
+   },
+   {
+    "i": 4,
+    "label": "Why the young follow him",
+    "recap": "He explains that idle young men imitate his questioning, and that the anger this causes has landed on him.",
+    "note": "",
+    "anchor": "There is another thing:—young men of the richer classes, who have not much"
+   },
+   {
+    "i": 5,
+    "label": "Questioning the accuser",
+    "recap": "He calls his prosecutor forward and begins asking who exactly improves the young people of Athens.",
+    "note": "",
+    "anchor": "Come hither, Meletus, and let me ask a question of you."
+   },
+   {
+    "i": 6,
+    "label": "On fearing death",
+    "recap": "Answering the charge that his way of life is reckless, he argues that no one knows whether death is an evil.",
+    "note": "",
+    "anchor": "Some one will say: And are you not ashamed, Socrates, of a course"
+   },
+   {
+    "i": 7,
+    "label": "The gadfly",
+    "recap": "He compares himself to a stinging fly set upon a large, sleepy horse, and says the city will not easily find another.",
+    "note": "",
+    "anchor": "And now, Athenians, I am not going to argue for my own sake"
+   },
+   {
+    "i": 8,
+    "label": "Two dangerous orders",
+    "recap": "He recalls two occasions, under different governments, when he refused to take part in what he thought unlawful.",
+    "note": "",
+    "anchor": "I can give you convincing evidence of what I say, not words only"
+   },
+   {
+    "i": 9,
+    "label": "Naming his own penalty",
+    "recap": "Asked what punishment he deserves, he considers the options with unsettling cheerfulness before his friends intervene.",
+    "note": "",
+    "anchor": "And so he proposes death as the penalty. And what shall I propose"
+   },
+   {
+    "i": 10,
+    "label": "A word to the majority",
+    "recap": "He tells those who voted against him what he expects will follow, and why silencing critics rarely works.",
+    "note": "",
+    "anchor": "And now, O men who have condemned me, I would fain prophesy to you"
+   },
+   {
+    "i": 11,
+    "label": "Two ideas of dying",
+    "recap": "Turning to the friends who supported him, he sets out two possibilities about death and takes comfort from both.",
+    "note": "",
+    "anchor": "Let us reflect in another way, and we shall see that there is"
+   }
+  ]
+ }
+}

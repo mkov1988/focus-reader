@@ -1,0 +1,50 @@
+{
+ "slug": "dracula",
+ "model": "opus",
+ "date": "2026-12-02",
+ "notes": {
+  "Kill Me If I Turn": [
+   "the last line reads as Mina asking whether Jonathan must promise; in the book he asks her ('And must I, too, make such a promise, oh, my wife?') and she answers. Substance is right, attribution is flipped, and the exchange sits after the endAnchor"
+  ],
+  "One Word On The Tomb": [
+   "span (83 words) covers only the DRACULA tomb; the staking of the three women, which is half the beat, happens before the anchor"
+  ]
+ },
+ "beats": [
+  {
+   "title": "Kill Me If I Turn",
+   "action": "fix",
+   "why": "In the book Jonathan asks Mina whether he must promise too, and she answers. The beat had her asking him. The span also stopped before this exchange, so I moved the endAnchor to cover her answer.",
+   "beat": {
+    "title": "Kill Me If I Turn",
+    "modern": "Mina made all five of us swear it. one at a time, on our knees in front of her. that if she changes, if it is better she dies than lives, we drive a stake through her and cut off her head without a moment's delay. the Texan went first and added that if he is ever even DOUBTFUL, he'll take it that the time has come. then I asked if I had to promise too. yes. me most of all. she wants it to be my hand.",
+    "quote": "You must promise me, one and all--even you, my beloved husband--that, should the time come, you will kill me.",
+    "anchor": "Then I shall tell you plainly what I want, for there must be no",
+    "endAnchor": "our souls are knit into one, for all life and all time.",
+    "spice": 0,
+    "warnings": [
+     "death"
+    ],
+    "standalone": true
+   },
+   "problems": []
+  },
+  {
+   "title": "One Word On The Tomb",
+   "action": "fix",
+   "why": "The note's location is wrong: the staking comes after the anchor, not before. The beat still had the order wrong. Van Helsing finds the three, seals Dracula's empty tomb with the Wafer first, then stakes them. I reordered the beat and widened the span to cover all of it.",
+   "beat": {
+    "title": "One Word On The Tomb",
+    "modern": "then he went into the castle alone and found them. all three, asleep, and so beautiful he nearly couldn't. then the last tomb, bigger and grander than all of them, one word cut into it. empty. he sealed it with the Host first so the owner can never come home to it again. THEN he did to those three what Arthur did to Lucy. three times over. an old man, by himself, in the dark.",
+    "anchor": "I knew that there were at least three graves to find",
+    "endAnchor": "fixed its entrances that never more can the Count enter there Un-Dead.",
+    "spice": 0,
+    "warnings": [
+     "violence"
+    ],
+    "standalone": false
+   },
+   "problems": []
+  }
+ ]
+}
