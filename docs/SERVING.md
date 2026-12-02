@@ -65,12 +65,38 @@ place that holds everything the app can ask for:
   (backup: docs/BACKUP.md; backup-r2.mjs covers books, covers, and audio)
 ```
 
-Why the static copy stays even though the bucket has everything: static
-assets are free and unmetered; every Function invocation (the R2 door) counts
-against the Workers free plan's daily request quota. The hot set — what most
-opens and every shelf paint hit — stays static, the bucket is the source of
-truth and serves the rest. A deploy that misses a static cover or text no
-longer deletes it from production: the door answers from the bucket.
+Why the static copy stays even though the bucket has everything: a static
+answer costs no R2 read, and a deploy that misses a static cover or text no
+longer deletes it from production (the door answers from the bucket).
+
+**It does not make those requests free (checked against Cloudflare's docs,
+2026-12-02).** Once a project has Functions, a request on a Function's route
+invokes the Function even when a static file sits at that path; the
+Function's `ASSETS.fetch` is what serves the static copy. Pages counts a
+request as static, and so free and unlimited, only "when it does not invoke
+Functions". `functions/books/[id].js` and `functions/covers/[id].js` own every
+`/books/*` and `/covers/*` path, so every book open and every cover on every
+shelf paint is a Functions request, billed as a Workers request: on the
+Workers Free plan, 100,000 a day across the account, reset at midnight UTC.
+A shelf paints dozens of covers, so a few thousand active readers a day can
+reach it.
+
+What happens past the quota is a dashboard setting (Pages project → Settings
+→ Runtime → Fail open / closed): "fail open" keeps serving static assets as
+if the Functions were not there (the hot set and the JSON files work, the
+long tail and narration audio do not); "fail closed" returns an error page.
+The docs do not say which is the default, so check it.
+
+Fixes, cheapest first, before the first public APK:
+
+1. Workers Paid, $5 a month for the account: 10 million requests a month
+   included, then $0.30 a million, and no daily cap. Static stays free.
+2. Set "fail open" either way, so the hot set survives a bad day.
+3. Only if the bill matters later: serve the hot set from a path no Function
+   owns (for example `/static/books/<id>.txt`) and have the app ask there
+   first. `_routes.json` cannot exclude the 1,401 static ids one by one: it
+   allows 100 rules in all, with trailing wildcards. That is an app change,
+   so it belongs with the custom domain change below.
 
 ## The three URLs shipped inside APKs
 
