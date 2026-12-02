@@ -1,0 +1,126 @@
+{
+ "id": "70458",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was missing, and the last part's note described text that comes before that part.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Victorian Britain, 1871"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the summing up, not souls of objects",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Follows ideas of souls in animals, plants and objects, and sums up animism's development from savagery to civilization.",
+   "new": "Sums up the doctrine of souls and traces its development from the lowest cultures to civilized thought.",
+   "anchor": "It remains to sum up in few words the doctrine"
+  }
+ ],
+ "page": {
+  "hook": "A foundational Victorian survey tracing how belief, myth, and custom evolve across human societies.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Slow, learned and discursive, the book piles up examples and quotations from many peoples into long arguments, with occasional vivid tales breaking the flow.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "culture",
+   "survival",
+   "myth",
+   "animism",
+   "evolution"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Prefaces to the Work",
+    "recap": "The author introduces his earlier work, his debts to other writers, and his reasons for presenting so much detailed evidence.",
+    "note": "",
+    "anchor": "The present volumes, uniform with the previous volume of ‘Researches"
+   },
+   {
+    "i": 1,
+    "label": "Culture as a Subject of Law",
+    "recap": "Defines culture and argues that human thought and action follow definite causes and can be studied scientifically, like natural history.",
+    "note": "",
+    "anchor": "Culture or Civilization, taken in its wide ethnographic sense, is"
+   },
+   {
+    "i": 2,
+    "label": "Customs That Outlast Their Purpose",
+    "recap": "Explains how old habits and beliefs persist as survivals in later societies, from children's games and proverbs to folk beliefs about drowning.",
+    "note": "",
+    "anchor": "When a custom, an art, or an opinion is fairly"
+   },
+   {
+    "i": 3,
+    "label": "Magic and Association of Ideas",
+    "recap": "Argues that magic, omens, divination, witchcraft and spiritualism rest on mistaking mental connection for real connection.",
+    "note": "",
+    "anchor": "The principal key to the understanding of Occult Science is"
+   },
+   {
+    "i": 4,
+    "label": "Mill on Counting",
+    "recap": "Examines how finger-counting produced numeral words and number systems, testing the claim that arithmetic rests on sensory experience.",
+    "note": "",
+    "anchor": "Mr. J. S. Mill, in his ‘System of Logic,’ takes"
+   },
+   {
+    "i": 5,
+    "label": "Myth and the Imagination",
+    "recap": "Begins the study of myth, criticizing allegorical and euhemerist readings and asking how old fancies arose from experience of nature.",
+    "note": "",
+    "anchor": "Among those opinions which are produced by a little knowledge,"
+   },
+   {
+    "i": 6,
+    "label": "Children of Heaven and Earth",
+    "recap": "Presents nature-myths, beginning with the Maori legend of Heaven and Earth forced apart, and eclipse and sun-devouring monster tales.",
+    "note": "",
+    "anchor": "It seems long ago and often to have come into"
+   },
+   {
+    "i": 7,
+    "label": "Philosophical Myths",
+    "recap": "Turns to explanatory myths, misread records, and tales of monstrous and ape-like races, ending with principles on myth and history.",
+    "note": "",
+    "anchor": "Although the attempt to reduce to rule and system the"
+   },
+   {
+    "i": 8,
+    "label": "Animism Defined",
+    "recap": "Defines Animism as belief in spiritual beings and begins the doctrine of souls, including the ghost-soul, shadow, and breath.",
+    "note": "",
+    "anchor": "I propose here, under the name of Animism, to investigate"
+   },
+   {
+    "i": 9,
+    "label": "Sacrifice for the Dead",
+    "recap": "Traces funeral human sacrifice across the world as following from belief that the dead need attendants in the next life.",
+    "note": "",
+    "anchor": "Departing from the body at the time of death, the"
+   },
+   {
+    "i": 10,
+    "label": "Summing Up the Doctrine",
+    "recap": "Follows ideas of souls in animals, plants and objects, and sums up animism's development from savagery to civilization.",
+    "note": "",
+    "anchor": "It remains to sum up in few words the doctrine"
+   }
+  ]
+ }
+}

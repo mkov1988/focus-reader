@@ -1,0 +1,130 @@
+{
+ "id": "50316",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, one part title gave away the frog's betrayal, and one recap told how its fable ends.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Seventeenth-century France"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the frog's betrayal",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Treacherous Frog Guide",
+   "new": "The Frog and the Rat",
+   "anchor": "Merlin said well, that those who often cheat Will sometimes"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the fable ends",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A Spider complains to Jupiter that a Swallow steals the flies from her web, and the Swallow soon takes the Spider too.",
+   "new": "A Spider complains to Jupiter that a Swallow keeps stealing the flies from her web.",
+   "anchor": "\"O Jupiter! who from thy regal brow Drew forth Minerva,"
+  }
+ ],
+ "page": {
+  "hook": "La Fontaine's beloved fables in English verse, where crafty animals lay bare the follies of humankind.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "funny",
+   "contemplative"
+  ],
+  "pacing": "The biographical essay and Æsop's life read slowly and ornately, while the fables themselves are brisk, rhymed, plainly moralising short pieces that move quickly from one tale to the next.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "folly",
+   "vanity",
+   "prudence",
+   "justice",
+   "mortality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Essay on La Fontaine",
+    "recap": "A biography of La Fontaine covering his idle youth, debts, patrons such as Fouquet and Madame de la Sablière, and his slow rise as a fabulist.",
+    "note": "",
+    "anchor": "There are some writers the facts about whom can never"
+   },
+   {
+    "i": 1,
+    "label": "Life of Æsop",
+    "recap": "A legendary account of Æsop's birth, slavery, cleverness and death at Delphi, introducing the tradition the fables draw on.",
+    "note": "",
+    "anchor": "We have no certain records concerning the births of either"
+   },
+   {
+    "i": 2,
+    "label": "The Grasshopper and the Ant",
+    "recap": "The opening fable: a singing grasshopper, starved by the cold, begs a prudent ant for a loan of grain.",
+    "note": "",
+    "anchor": "The Grasshopper, so blithe and gay, Sang the summer time"
+   },
+   {
+    "i": 3,
+    "label": "The Oak and the Reed",
+    "recap": "A short fable setting the proud oak against the humble reed that bends before a fierce wind.",
+    "note": "",
+    "anchor": "The Oak said one day to a river Reed, \"You"
+   },
+   {
+    "i": 4,
+    "label": "The Treacherous Frog Guide",
+    "recap": "A Frog invites a Rat to dinner, then ties him to her leg and drags him toward the bottom of the pool.",
+    "note": "",
+    "anchor": "Merlin said well, that those who often cheat Will sometimes"
+   },
+   {
+    "i": 5,
+    "label": "Death Comes to the Old Man",
+    "recap": "A century-old man begs Death for more time to settle his affairs, and Death answers that the warnings were plentiful.",
+    "note": "",
+    "anchor": "Death never yet surprised the sage, Who's always ready for"
+   },
+   {
+    "i": 6,
+    "label": "The Spider and the Swallow",
+    "recap": "A Spider complains to Jupiter that a Swallow steals the flies from her web, and the Swallow soon takes the Spider too.",
+    "note": "",
+    "anchor": "\"O Jupiter! who from thy regal brow Drew forth Minerva,"
+   },
+   {
+    "i": 7,
+    "label": "Shipwrecked Exiles on Shore",
+    "recap": "Four shipwrecked travellers, stripped of everything, debate how they might earn a living in a foreign land.",
+    "note": "",
+    "anchor": "A Merchant, Shepherd, Lord, and a King's Son, Adventuring to"
+   },
+   {
+    "i": 8,
+    "label": "The Miser's Hoard",
+    "recap": "A miser guards his gold behind locked doors, while a mischievous ape has begun throwing the coins into the sea.",
+    "note": "",
+    "anchor": "A Man was a Miser; every one knows That his"
+   },
+   {
+    "i": 9,
+    "label": "The Gazelle's Rescue",
+    "recap": "A gazelle is caught by hunters, and her companions, a crow, a rat and a tortoise, set out to free her.",
+    "note": "",
+    "anchor": "A Rat, a Gazelle, and a Tortoise and Crow Lived"
+   }
+  ]
+ }
+}

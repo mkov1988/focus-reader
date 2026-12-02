@@ -1,0 +1,153 @@
+{
+ "id": "754",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and three part recaps described chapters that come before their part begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Prehistory to 1920; written 1921"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Moses, Phoenicians, Persia and Greece come before this part; it opens on Carthage",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Moses, the Phoenicians, Persia, and Greece lead into Rome's expansion and its rivalry with the trading city of Carthage.",
+   "new": "Carthage and Rome struggle for the Mediterranean, and Rome grows from republic into empire.",
+   "anchor": "THE little Phoenician trading post of Kart-hadshat stood on a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the chapter on Jesus comes before this part, which opens on Rome's fall",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Rome's decline, the life of Jesus, the rise of the Church, Islam, Charlemagne, feudalism, and the Crusades.",
+   "new": "Rome's slow fall, the rise of the Church, Islam, Charlemagne, feudalism, and the Crusades.",
+   "anchor": "THE text-books of ancient History give the date 476 as"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "industry, science and emancipation come before this part, which opens on colonial expansion",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Industry, science, and emancipation give way to colonial expansion and the road to the First World War, closing with reflections on progress.",
+   "new": "Great powers act like business enterprises, build colonial empires and drift toward the First World War, closing with reflections on progress.",
+   "anchor": "After this short but necessary excursion, we return to the"
+  }
+ ],
+ "page": {
+  "hook": "A warm, sweeping retelling of human history for young readers, climbing time's tower for the long view.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "Brisk, plainly worded and wry, it sweeps across centuries with asides and moral judgments, reading as a steady, unhurried survey rather than a dramatised tale.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "history",
+   "progress",
+   "tolerance",
+   "power",
+   "civilisation"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Setting the Stage",
+    "recap": "The author recalls climbing Rotterdam's church tower as a way into history, then traces life on Earth from the first cell to early humans.",
+    "note": "",
+    "anchor": "WE live under the shadow of a gigantic question mark."
+   },
+   {
+    "i": 1,
+    "label": "Life on the Nile",
+    "recap": "Early civilisations arise in fertile river valleys, covering Egyptian writing, the pyramids, and Mesopotamian cuneiform, with questions about gods, death, and the stars.",
+    "note": "",
+    "anchor": "THE history of man is the record of a hungry"
+   },
+   {
+    "i": 2,
+    "label": "Carthage and Rome",
+    "recap": "Moses, the Phoenicians, Persia, and Greece lead into Rome's expansion and its rivalry with the trading city of Carthage.",
+    "note": "",
+    "anchor": "THE little Phoenician trading post of Kart-hadshat stood on a"
+   },
+   {
+    "i": 3,
+    "label": "The Twilight of Rome",
+    "recap": "Rome's decline, the life of Jesus, the rise of the Church, Islam, Charlemagne, feudalism, and the Crusades.",
+    "note": "",
+    "anchor": "THE text-books of ancient History give the date 476 as"
+   },
+   {
+    "i": 4,
+    "label": "The Medieval City",
+    "recap": "The rise of medieval cities and the question of whether crowded towns can bring lasting progress.",
+    "note": "",
+    "anchor": "THE early part of the Middle Ages had been an"
+   },
+   {
+    "i": 5,
+    "label": "Burghers Reap the Harvest",
+    "recap": "The Crusades open new trade, and free-city townsmen win charters and profits once held by castle lords.",
+    "note": "",
+    "anchor": "The Crusades had prepared the soil for a new crop."
+   },
+   {
+    "i": 6,
+    "label": "Italian Trade Routes",
+    "recap": "Italian cities become the hub of trade with Asia and Africa, and the Renaissance turns to classical learning, with voyages in search of new sea routes.",
+    "note": "",
+    "anchor": "THERE were three good reasons why the Italian cities should"
+   },
+   {
+    "i": 7,
+    "label": "The Reformation Re-examined",
+    "recap": "Luther, indulgences, and the religious wars that split Europe, viewed beyond flattering myths.",
+    "note": "",
+    "anchor": "OF course you have heard of the Reformation. You think"
+   },
+   {
+    "i": 8,
+    "label": "England's Parliament Struggle",
+    "recap": "The Stuart kings' claim to divine right collides with Parliament, followed by Russia, Prussia, and the mercantile system.",
+    "note": "",
+    "anchor": "CAESAR, the earliest explorer of north-western Europe, had crossed the"
+   },
+   {
+    "i": 9,
+    "label": "Philosophers Stir France",
+    "recap": "Voltaire, Rousseau, and Montesquieu challenge the old order, leading through the French Revolution and Napoleon's rise and fall.",
+    "note": "",
+    "anchor": "When Voltaire, the courageous old philosopher, playwright, historian and novelist,"
+   },
+   {
+    "i": 10,
+    "label": "Undoing the Upheaval",
+    "recap": "The Congress of Vienna tries to restore Europe's old order, followed by national independence movements and the unification of Italy and Germany.",
+    "note": "",
+    "anchor": "To undo the damage done by the great Napoleonic flood"
+   },
+   {
+    "i": 11,
+    "label": "Empires Carve Up the World",
+    "recap": "Industry, science, and emancipation give way to colonial expansion and the road to the First World War, closing with reflections on progress.",
+    "note": "",
+    "anchor": "After this short but necessary excursion, we return to the"
+   }
+  ]
+ }
+}

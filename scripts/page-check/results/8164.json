@@ -1,0 +1,157 @@
+{
+ "id": "8164",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The pacing line and two recaps treat the Reggie Pepper stories as Bertie-and-Jeeves tales, and the George Lattaker title and recap gave away the twin scheme.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "wrong",
+   "why": "half the stories are Reggie Pepper tales with no Jeeves",
+   "old": "Brisk, slangy first-person comedy built from separate episodes, each one a quick farce of escalating muddle that Jeeves tidies up.",
+   "new": "Brisk, slangy first-person comedy built from separate episodes, each one a quick farce of escalating muddle told in a chatty, offhand voice."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this story's narrator is Reggie Pepper, not Bertie",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Freddie's romance is in trouble, and Bertie plans a clumsy rescue that involves a small child.",
+   "new": "Freddie's romance is in trouble, and his pal Reggie plans a clumsy rescue that involves a small child.",
+   "anchor": "I don’t want to bore you, don’t you know, and"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the title gives away the twin scheme",
+   "index": 7,
+   "part_field": "label",
+   "old": "Twin Trouble",
+   "new": "Trouble at Monte Carlo",
+   "anchor": "I think one of the rummiest affairs I was ever"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the twin scheme and names the wrong narrator's role",
+   "index": 7,
+   "part_field": "recap",
+   "old": "George's engagement falls apart in a scandal, and a scheme involving a supposed twin is set in motion.",
+   "new": "At Monte Carlo, George Lattaker's engagement is threatened by a scandal, and Reggie tries to rally round and save it.",
+   "anchor": "I think one of the rummiest affairs I was ever"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "this story's narrator is Reggie Pepper, not Bertie",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Elizabeth asks Bertie to get hold of a painting, and a night-time expedition is planned.",
+   "new": "Elizabeth asks Reggie to get hold of a painting, and a night-time expedition is planned.",
+   "anchor": "Have you ever thought about—and, when I say thought about,"
+  }
+ ],
+ "page": {
+  "hook": "A well-meaning young gentleman and his impossibly clever valet, forever tangled in comic scrapes.",
+  "era": "1910s London and New York",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "Brisk, slangy first-person comedy built from separate episodes, each one a quick farce of escalating muddle that Jeeves tidies up.",
+  "pace": 4,
+  "cast": [
+   "Jeeves, Bertie's valet, a brilliant and imperturbable manservant",
+   "Bertie Wooster, the narrator, a wealthy and easygoing young Englishman in New York",
+   "Corky (Bruce Corcoran), an aspiring artist and Bertie's friend",
+   "Alexander Worple, Corky's rich, pig-headed uncle who loves birds",
+   "Lady Malvern, a formidable lady who writes books on India",
+   "Bicky (Francis Bickersteth), an impoverished friend of Bertie's"
+  ],
+  "themes": [
+   "friendship",
+   "loyalty",
+   "class",
+   "scheming",
+   "romance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Meet Jeeves",
+    "recap": "Bertie, a well-off young gentleman, introduces his valet Jeeves, whose advice on clothes and horses he always follows.",
+    "note": "",
+    "anchor": "Jeeves—my man, you know—is really a most extraordinary chap. So"
+   },
+   {
+    "i": 1,
+    "label": "Corky's Trouble",
+    "recap": "Corky arrives with his fiancée and dreads his rich uncle, who disapproves of his artistic life.",
+    "note": "",
+    "anchor": "So when Corky trickled into my apartment one afternoon, shooing"
+   },
+   {
+    "i": 2,
+    "label": "The Portrait Commission",
+    "recap": "Corky takes on a commissioned portrait while his uncle's favour and his own future remain uncertain.",
+    "note": "",
+    "anchor": "Of course, as I saw after I had had a"
+   },
+   {
+    "i": 3,
+    "label": "An Unwelcome Houseguest",
+    "recap": "Lady Malvern leaves her meek, bookish son Motty with Bertie, who must look after the young man in New York.",
+    "note": "",
+    "anchor": "I’m not absolutely certain of my facts, but I rather"
+   },
+   {
+    "i": 4,
+    "label": "The Duke Arrives",
+    "recap": "Bicky's stingy duke uncle comes to town, and Bicky and Bertie need to find a way to get money out of him.",
+    "note": "",
+    "anchor": "Sometimes of a morning, as I’ve sat in bed sucking"
+   },
+   {
+    "i": 5,
+    "label": "A Forgotten Birthday",
+    "recap": "Bobbie forgets his wife's birthday, and the marriage is suddenly in crisis.",
+    "note": "",
+    "anchor": "I want to tell you all about dear old Bobbie"
+   },
+   {
+    "i": 6,
+    "label": "Freddie's Predicament",
+    "recap": "Freddie's romance is in trouble, and Bertie plans a clumsy rescue that involves a small child.",
+    "note": "",
+    "anchor": "I don’t want to bore you, don’t you know, and"
+   },
+   {
+    "i": 7,
+    "label": "Twin Trouble",
+    "recap": "George's engagement falls apart in a scandal, and a scheme involving a supposed twin is set in motion.",
+    "note": "",
+    "anchor": "I think one of the rummiest affairs I was ever"
+   },
+   {
+    "i": 8,
+    "label": "A Midnight Errand",
+    "recap": "Elizabeth asks Bertie to get hold of a painting, and a night-time expedition is planned.",
+    "note": "",
+    "anchor": "Have you ever thought about—and, when I say thought about,"
+   },
+   {
+    "i": 9,
+    "label": "The Aunt's Letter",
+    "recap": "Rocky receives a letter from his aunt demanding that he live in New York, and Jeeves devises a clever plan.",
+    "note": "",
+    "anchor": "Now that it’s all over, I may as well admit"
+   }
+  ]
+ }
+}

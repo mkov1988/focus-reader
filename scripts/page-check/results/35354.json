@@ -1,0 +1,183 @@
+{
+ "id": "35354",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and several part titles and notes described material that comes before the part begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early twentieth century"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "law is treated before this part begins",
+   "index": 2,
+   "part_field": "label",
+   "old": "Law and Conscience",
+   "new": "Conscience",
+   "anchor": "575. Definition.--Conscience is an act of judgment on the part"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on conscience, not law",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Treats natural, divine, ecclesiastical, and civil law, then opens the question of conscience and how it is defined.",
+   "new": "Defines conscience and its kinds, and how one should act when conscience is doubtful.",
+   "anchor": "575. Definition.--Conscience is an act of judgment on the part"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "hope falls in this part, before charity",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Begins special moral theology with the duties of all states of life, the virtue of faith, and sins against it.",
+   "new": "Begins special moral theology with the duties of all states of life, the virtues of faith and hope, and sins against them.",
+   "anchor": "743. In the First Part of this work, the means"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on charity; hope comes earlier",
+   "index": 4,
+   "part_field": "label",
+   "old": "Hope and Charity",
+   "new": "Charity",
+   "anchor": "1105. Definition.--The word “charity” (_carum_, what is held dear, highly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on charity; hope comes earlier",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Treats the virtue of hope, then charity toward God and neighbor, almsgiving, correction, and sins against love and peace.",
+   "new": "Treats charity toward God and neighbor, almsgiving, fraternal correction, and sins against love and peace.",
+   "anchor": "1105. Definition.--The word “charity” (_carum_, what is held dear, highly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "lying comes before this part begins",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Covers lying, then fortitude, temperance, sobriety, and the sins against chastity and their consequences.",
+   "new": "Covers fortitude, temperance, sobriety, and the sins against chastity and their consequences.",
+   "anchor": "2437. The Virtue of Fortitude.--This virtue ranks next after justice"
+  }
+ ],
+ "page": {
+  "hook": "A systematic Catholic treatise on the principles governing human conduct, built on Aquinas.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, systematic and expository, moving through numbered definitions, distinctions, scriptural citations and short case examples at a slow, measured pace.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "morality",
+   "virtue",
+   "law",
+   "conscience",
+   "sacraments"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Purpose of the Work",
+    "recap": "The authors explain their aim of a complete, systematic moral theology based on Aquinas and the best modern authorities.",
+    "note": "",
+    "anchor": "The purpose of the present work is to give a"
+   },
+   {
+    "i": 1,
+    "label": "Human Acts and Morality",
+    "recap": "Covers man's last end, human acts, and how the morality of acts is measured, including imputability, habits, virtues, and vices.",
+    "note": "",
+    "anchor": "63. In order that an act be a means by"
+   },
+   {
+    "i": 2,
+    "label": "Law and Conscience",
+    "recap": "Treats natural, divine, ecclesiastical, and civil law, then opens the question of conscience and how it is defined.",
+    "note": "",
+    "anchor": "575. Definition.--Conscience is an act of judgment on the part"
+   },
+   {
+    "i": 3,
+    "label": "Faith and Special Duties",
+    "recap": "Begins special moral theology with the duties of all states of life, the virtue of faith, and sins against it.",
+    "note": "",
+    "anchor": "743. In the First Part of this work, the means"
+   },
+   {
+    "i": 4,
+    "label": "Hope and Charity",
+    "recap": "Treats the virtue of hope, then charity toward God and neighbor, almsgiving, correction, and sins against love and peace.",
+    "note": "",
+    "anchor": "1105. Definition.--The word “charity” (_carum_, what is held dear, highly"
+   },
+   {
+    "i": 5,
+    "label": "War, Scandal, Cooperation",
+    "recap": "Sets out conditions for just war, duelling and sedition, then scandal and cooperation in another's sin.",
+    "note": "",
+    "anchor": "1386. In order that the cause of war be just,"
+   },
+   {
+    "i": 6,
+    "label": "Prudence and Justice",
+    "recap": "Introduces the cardinal virtues, then justice and its species, restitution, and vices against justice.",
+    "note": "",
+    "anchor": "1626. After the theological virtues, which offer to God the"
+   },
+   {
+    "i": 7,
+    "label": "Life, Property, Judgment",
+    "recap": "Covers capital punishment, self-defense, killing the innocent, theft and restitution, and the duties of judges.",
+    "note": "",
+    "anchor": "1826. The Right of Self-Defense.--The second case of lawful homicide"
+   },
+   {
+    "i": 8,
+    "label": "Sins of Speech and Commerce",
+    "recap": "Covers insult, defamation, whispering, fraud, usury, and gambling, then begins the virtue of religion.",
+    "note": "",
+    "anchor": "2028. Defamation.--Defamation (backbiting) is the unjust blackening of the reputation"
+   },
+   {
+    "i": 9,
+    "label": "Oaths, Superstition, Truthfulness",
+    "recap": "Treats vows, oaths, superstition, sacrilege, simony, associated virtues, and the virtue of truthfulness.",
+    "note": "",
+    "anchor": "2245. Oaths.--An oath is the calling upon God to witness"
+   },
+   {
+    "i": 10,
+    "label": "Fortitude, Temperance, Purity",
+    "recap": "Covers lying, then fortitude, temperance, sobriety, and the sins against chastity and their consequences.",
+    "note": "",
+    "anchor": "2437. The Virtue of Fortitude.--This virtue ranks next after justice"
+   },
+   {
+    "i": 11,
+    "label": "The Sacraments and Marriage",
+    "recap": "Covers baptism, the Eucharist, penance, orders, and marriage law, ending with an index to the volumes.",
+    "note": "",
+    "anchor": "2686. The Sacrament of Baptism.--The first and most essential Sacrament"
+   }
+  ]
+ }
+}

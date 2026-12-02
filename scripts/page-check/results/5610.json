@@ -1,0 +1,139 @@
+{
+ "id": "5610",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a time; one recap gave away how its part ends.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not a time period",
+   "old": "Northern Italy, lakeside",
+   "new": "Turn of the twentieth century"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the visit turns out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "He arrives with the Cardinal's mislaid snuff-box and, meeting an unusually cool greeting, lets pride ruin the visit.",
+   "new": "He arrives with the Cardinal's mislaid snuff-box and finds her at the door, pale and unusually cool towards him.",
+   "anchor": "He met her in the broad gravelled carriage-sweep, before the great hall-door"
+  }
+ ],
+ "page": {
+  "hook": "An English writer renting an Italian villa loses his heart to a graceful stranger across the river who turns out to be his landlady.",
+  "era": "Northern Italy, lakeside",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "Leisurely and talky. Long painted descriptions of garden, lake and mountain alternate with pages of light fencing dialogue, and very little actually happens between them.",
+  "pace": null,
+  "cast": [
+   "Peter Marchdale: a young Englishman renting a villa in Lombardy, a novelist who publishes under a pen name",
+   "The Duchessa di Santangiolo: his landlady, a young widow who owns the castle and the country round it",
+   "Marietta Cignolesi: his small, fierce, devout old housekeeper, endlessly patient with his nonsense",
+   "Emilia Manfredi: a girl of fourteen or so, brought up at the castle as good as adopted",
+   "Cardinal Udeschini: a little white-haired churchman in a shabby cassock, humorous and unassuming"
+  ],
+  "themes": [
+   "love",
+   "class",
+   "faith",
+   "wit"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Coffee by the river",
+    "recap": "An Englishman newly installed in a rented Italian villa takes his coffee at the water's edge and is interrupted by a voice from the far bank.",
+    "note": "",
+    "anchor": "So he sat by the rustic table, on a rustic bench, under the willow"
+   },
+   {
+    "i": 1,
+    "label": "Who is my landlady?",
+    "recap": "He tries to get a straight answer out of his housekeeper about the woman who owns the castle across the river.",
+    "note": "",
+    "anchor": "Old Marietta--the bravest of small figures, in her neat black-and-white"
+   },
+   {
+    "i": 2,
+    "label": "A surprisingly jolly garden",
+    "recap": "He explores the garden at dawn and then spends days haunting the riverside and the village hoping for another glimpse of her.",
+    "note": "",
+    "anchor": "There were some fine old trees, lindens, acacias, chestnuts, a"
+   },
+   {
+    "i": 3,
+    "label": "Sparrows and finches",
+    "recap": "Feeding the birds turns into a friendly argument about whether the world divides into snatchers and the snatched-from.",
+    "note": "",
+    "anchor": "But a score or so of sparrows, vulture-like, lurked under cover of the"
+   },
+   {
+    "i": 4,
+    "label": "A pig and a book",
+    "recap": "She catches him dining a rescued piglet, then produces a novel she has been reading and asks what he knows of its author.",
+    "note": "",
+    "anchor": "Francois wore a wide blue ribbon round his pink and chubby neck"
+   },
+   {
+    "i": 5,
+    "label": "Two children on the road",
+    "recap": "On the highroad he and she meet a barefoot boy and girl walking an impossible distance, and try to help them.",
+    "note": "",
+    "anchor": "Far down the long white road, against the blue velvet sky, between the"
+   },
+   {
+    "i": 6,
+    "label": "An invitation to dinner",
+    "recap": "A note from the castle invites him to meet her uncle, and he frets over having brought no dress coat to Italy.",
+    "note": "",
+    "anchor": "It is astonishing, what men will prize, what men will treasure"
+   },
+   {
+    "i": 7,
+    "label": "The storm",
+    "recap": "A sudden thunderstorm drives three drenched walkers to his gate, and he gives them a fire, brandy and tea in his kitchen.",
+    "note": "",
+    "anchor": "It was three o'clock or thereabouts; and Peter was reading in his garden"
+   },
+   {
+    "i": 8,
+    "label": "Dinner at the castle",
+    "recap": "Inside her great house among her other guests, the distance between them feels wider than the river ever did.",
+    "note": "",
+    "anchor": "On Thursday, as he approached the castle, the last fires of sunset were"
+   },
+   {
+    "i": 9,
+    "label": "Should he tell her?",
+    "recap": "He spends a whole evening arguing himself in circles over whether to confess what he has been keeping back.",
+    "note": "",
+    "anchor": "Peter, we may suppose, returned to Villa Floriano that afternoon in a state"
+   },
+   {
+    "i": 10,
+    "label": "The snuff-box returned",
+    "recap": "He arrives with the Cardinal's mislaid snuff-box and, meeting an unusually cool greeting, lets pride ruin the visit.",
+    "note": "",
+    "anchor": "He met her in the broad gravelled carriage-sweep, before the great hall-door"
+   },
+   {
+    "i": 11,
+    "label": "The same view again",
+    "recap": "Walking up to the castle at sunset, he finds a lady on a marble bench and a conversation that begins exactly where the first one did.",
+    "note": "",
+    "anchor": "He crossed the Aco, and struck bravely forward, up the smooth lawns"
+   }
+  ]
+ }
+}

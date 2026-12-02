@@ -1,0 +1,589 @@
+{
+ "id": "53720",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes from Chapter XXXIX (Part III) through Chapter LI were shifted one chapter out of step, part 39's title was a cut-off footnote, and the Chapter LVI note described the wrong section; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off footnote fragment; the part begins at Chapter XXXIX (Part III)",
+   "index": 39,
+   "part_field": "label",
+   "old": "Chap X",
+   "new": "Chapter XXXIX (Part III)",
+   "anchor": "Chap. X.) [2] Of the over-extolled Lord Byron. [3] Merely"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XL, not the continuation of Chapter XXXIX",
+   "index": 39,
+   "part_field": "note",
+   "old": "Six temperaments and kinds of love, as a framework for judging passion across nations.",
+   "new": "More on quarrelsome love and on remedies against love.",
+   "anchor": "Chap. X.) [2] Of the over-extolled Lord Byron. [3] Merely"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter; this one sets out the six temperaments",
+   "index": 40,
+   "part_field": "note",
+   "old": "Love in France: the role of vanity and the scarcity of great passions.",
+   "new": "Six temperaments and how each colours love, as a framework for comparing nations.",
+   "anchor": "CHAPTER XL Every kind of love and every kind of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter; this one opens the section on France",
+   "index": 41,
+   "part_field": "note",
+   "old": "France continued: true and false honour, and society's mockery of admiration and passion.",
+   "new": "Love in France: vanity, and why French women are less powerful and less loved.",
+   "anchor": "CHAPTER XLI OF NATIONS WITH REGARD TO LOVE. FRANCE I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Italy; this chapter continues on France",
+   "index": 42,
+   "part_field": "note",
+   "old": "Italy: utility over honour, leisure and mistrust that favour passion, and the spirit of music.",
+   "new": "France continued: Paris, honour and ridicule as enemies of passion.",
+   "anchor": "CHAPTER XLII FRANCE (_continued_) I beg leave to speak ill"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Rome; this chapter is on Italy",
+   "index": 43,
+   "part_field": "note",
+   "old": "Rome: passionate, clear-sighted and base men, rich foreigners, and the candour of Roman love.",
+   "new": "Italy: utility over honour, leisure and mistrust that favour passion, and the spirit of music.",
+   "anchor": "CHAPTER XLIII ITALY(27) Italy's good fortune is that it has"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes England; this chapter is on Rome",
+   "index": 44,
+   "part_field": "note",
+   "old": "England: how pride and modesty shape love, with comparisons to Valencian ballet dancers.",
+   "new": "Rome: passionate, clear-sighted and base men, rich foreigners, and the candour of Roman love.",
+   "anchor": "CHAPTER XLIV ROME Only at Rome[1] can a respectable woman,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the continuation; this chapter opens on England",
+   "index": 45,
+   "part_field": "note",
+   "old": "England continued, with Ireland, Scotland and Sunday; English cant and hypocrisy.",
+   "new": "England: how pride and modesty shape love, with comparisons to Valencian ballet dancers.",
+   "anchor": "CHAPTER XLV ENGLAND(31) I have lived a good deal of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Spain; this chapter continues on England and Ireland",
+   "index": 46,
+   "part_field": "note",
+   "old": "Spain: Andalusian houses and women, and the Spanish character as a living Middle Ages.",
+   "new": "England continued, with Ireland, Scotland and Sunday; English cant and hypocrisy.",
+   "anchor": "CHAPTER XLVI ENGLAND--(_continued_) I love England too much and I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Germany; this chapter is on Spain",
+   "index": 47,
+   "part_field": "note",
+   "old": "German love: enthusiasm and sentiment, with Viennese and Leipzig anecdotes and German marriages.",
+   "new": "Spain: Andalusian houses and women, and the Spanish character as a living Middle Ages.",
+   "anchor": "CHAPTER XLVII SPAIN(36) Andalusia is one of the most charming"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Florence; this chapter is on German love",
+   "index": 48,
+   "part_field": "note",
+   "old": "Public love affairs in Florence, the Italian temperament, and the patriotism of the antechamber.",
+   "new": "German love: enthusiasm and sentiment, with Viennese and Leipzig anecdotes and German marriages.",
+   "anchor": "CHAPTER XLVIII GERMAN LOVE(37) If the Italian, always agitated between"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the United States; this chapter is a day in Florence",
+   "index": 49,
+   "part_field": "note",
+   "old": "Love in the United States: reasonable, secure and unhappy, with no passion or art.",
+   "new": "Public love affairs in Florence, the Italian temperament, and the patriotism of the antechamber.",
+   "anchor": "CHAPTER XLIX A DAY IN FLORENCE FLORENCE, _February_ 12, 1819."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Provence; this chapter is on the United States",
+   "index": 50,
+   "part_field": "note",
+   "old": "Love in Provence before 1328: its formal codes of courtship and the conquest that ended them.",
+   "new": "Love in the United States: reasonable, secure and unhappy, with no passion or art.",
+   "anchor": "CHAPTER L LOVE IN THE UNITED STATES(41) A free government"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the following tale; this chapter covers Provence's codes of love",
+   "index": 51,
+   "part_field": "note",
+   "old": "Twelfth-century Provence: a translated tale of Raymond, William of Cabstaing and Marguerite.",
+   "new": "Love in Provence from 1100 to 1328: its formal codes of courtship and the conquest that ended them.",
+   "anchor": "CHAPTER LI LOVE IN PROVENCE UP TO THE CONQUEST OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note is about women's education; the text here is on marriage",
+   "index": 53,
+   "part_field": "note",
+   "old": "Objections to women's education continued: the faults of their upbringing and what education could give.",
+   "new": "Marriage: why fidelity without love goes against nature, and how societies try to enforce it.",
+   "anchor": "CHAPTER LVI (Part II) ON MARRIAGE The fidelity of married"
+  }
+ ],
+ "page": {
+  "hook": "Stendhal dissects love itself, from first spark to the crystallizing of desire.",
+  "era": "nineteenth-century Europe",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "A talky, aphoristic essay that digresses through anecdotes, quotations and dated notes, in plain prose that is best taken a chapter at a time.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "passion",
+   "jealousy",
+   "marriage",
+   "nations"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opening book: the kinds of love, how love is born, crystallisation, doubt, and jealousy.",
+    "anchor": "BOOK I CHAPTER I. Of Love . . . ."
+   },
+   {
+    "i": 1,
+    "label": "Book II",
+    "recap": "",
+    "note": "Second book: love among nations, the education of women, marriage, and Werther against Don Juan.",
+    "anchor": "BOOK II XL. . . . . . . ."
+   },
+   {
+    "i": 2,
+    "label": "Book III",
+    "recap": "",
+    "note": "Scattered fragments: short maxims and notes on love.",
+    "anchor": "BOOK III Scattered Fragments. . . . . . ."
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The four kinds of love: passion-love, gallant love, physical love and vanity-love.",
+    "anchor": "CHAPTER I OF LOVE My aim is to comprehend that"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The stages by which love is born, from admiration and hope to the first and second crystallisation.",
+    "anchor": "CHAPTER II OF THE BIRTH OF LOVE This is what"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "How hope and the second crystallisation sustain love, and how small hopes can still begin it.",
+    "anchor": "CHAPTER III OF HOPE A very small degree of hope"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "A recap of the seven stages of love and the intervals between them.",
+    "anchor": "CHAPTER IV In a soul completely detached--a girl living in"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Love comes involuntarily like a fever; timidity under ridicule proves a great passion.",
+    "anchor": "CHAPTER V Man is not free to avoid doing that"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Crystallisation at work in intimacy, gaming, politics and hatred, with examples.",
+    "anchor": "CHAPTER VI THE CRYSTALS OF SALZBURG Crystallisation scarcely ceases at"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Women attach themselves through favours, so their second crystallisation is stronger; reason set against emotion.",
+    "anchor": "CHAPTER VII DIFFERENCES BETWEEN THE BIRTH OF LOVE IN THE"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Girls of eighteen and women of twenty-eight in love, with a debate between a clever woman and the author.",
+    "anchor": "CHAPTER VIII This was her favoured fairy realm, and here"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Anecdotes on how lovers see perfection, and how beauty and ugliness affect love.",
+    "anchor": "CHAPTER X In proof of crystallisation I shall content myself"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Beauty defined as the look of an aptitude for pleasure, varying with each person's desires.",
+    "anchor": "CHAPTER XI Crystallisation having once begun, we enjoy with delight"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Why each new beauty pleases, and the general conditions of happiness in love.",
+    "anchor": "CHAPTER XII FURTHER CONSIDERATION OF CRYSTALLISATION Why do we enjoy"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The first step into love, how society and misfortune help it, and the decline of court life.",
+    "anchor": "CHAPTER XIII OF THE FIRST STEP; OF THE FASHIONABLE WORLD;"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Beauty in nature and art recalls the beloved; memory and imagination feed longing.",
+    "anchor": "CHAPTER XIV The following point, which will be disputed, I"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Moments when a passionate lover seems to stop loving as crystallisation briefly ceases.",
+    "anchor": "CHAPTER XV Suddenly in the midst of the most violent"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Music and the beloved, with the author's Perpignan notes on perfect music.",
+    "anchor": "CHAPTER XVI In a small port, the name of which"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Love dethrones beauty: memory and comparison make a lover find ugly features beautiful.",
+    "anchor": "CHAPTER XVII BEAUTY DETHRONED BY LOVE Alberic meets in a"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Limits of beauty: actors and famous ugly men loved by audiences, and the role of imagination.",
+    "anchor": "CHAPTER XVIII LIMITATIONS OF BEAUTY An analogy is to be"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "More on beauty's limits: fashion, dancers, Mirabeau, and how attention finds beauty.",
+    "anchor": "CHAPTER XIX LIMITATIONS OF BEAUTY--(_continued_) A woman of quick fancy"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Why extremely lovely women discourage crystallisation, and beauty's effect on the unpassioned.",
+    "anchor": "CHAPTER XX Perhaps men who are not susceptible to the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Love at first sight, with criticism of formal introductions and marriage customs, and a Gil Blas passage.",
+    "anchor": "CHAPTER XXI LOVE AT FIRST SIGHT Imaginative souls are sensitive"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Infatuation, the curiosity of the very jaded and very young, and the collapse of idealised love.",
+    "anchor": "CHAPTER XXII OF INFATUATION The most fastidious spirits are very"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The thunderbolt: Wilhelmina's sudden passion for a captain and the conditions that allow it.",
+    "anchor": "CHAPTER XXIII THE THUNDERBOLT FROM THE BLUE(11) So ridiculous an"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Suspense before visits, lovers' awkwardness, and the pain of short meetings.",
+    "anchor": "CHAPTER XXIV VOYAGE IN AN UNKNOWN LAND I advise the"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "How women judge men on introduction, with Madame de Struve and a wager over a colonel.",
+    "anchor": "CHAPTER XXV THE INTRODUCTION To see the subtlety and sureness"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Modesty as a civilising force, its cost in pride and falsehood, and nine points on how it works.",
+    "anchor": "CHAPTER XXVI OF MODESTY In Madagascar, a woman exposes without"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Feminine pride and its quarrels, with cases from Dante's Pia and an Italian castle.",
+    "anchor": "CHAPTER XXVIII OF FEMININE PRIDE All their lives women hear"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Women's courage, its secrecy and cost to their happiness, and Delfante's despair.",
+    "anchor": "CHAPTER XXIX OF WOMEN'S COURAGE I tell thee, proud Templar,"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Women's pride and social advice that harms their happiness.",
+    "anchor": "CHAPTER XXX A PECULIAR AND MOURNFUL SPECTACLE Women with their"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Salviati's diary: despair at a woman's coldness and reflections on passion.",
+    "anchor": "CHAPTER XXXI EXTRACT FROM THE DIARY OF SALVIATI Ingenium nobis"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Intimacy, the first hand-clasp, and naturalness as the basis of happiness in love.",
+    "anchor": "CHAPTER XXXII OF INTIMATE INTERCOURSE The greatest happiness that love"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Why confiding in friends harms friendship and breeds envy; advice to write confidences down.",
+    "anchor": "CHAPTER XXXIV OF CONFIDENCES There is no form of insolence"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Jealousy turns crystallisation into torment; remedies, rivals and Salviati's reflections.",
+    "anchor": "CHAPTER XXXV OF JEALOUSY When you are in love, as"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Men's jealousy continued: how a lover may win back a mistress who has left him.",
+    "anchor": "CHAPTER XXXVI OF JEALOUSY--(continued) Now for the woman suspected of"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Roxana: women's jealousy, how infidelity differs between the sexes, and the husband's rival.",
+    "anchor": "CHAPTER XXXVII ROXANA As for women's jealousy--they are suspicious, they"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Pique as wounded vanity, in tragic and comic forms, with Spanish and Italian examples.",
+    "anchor": "CHAPTER XXXVIII OF SELF-ESTEEM PIQUED[1] Pique is a manifestation of"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "When quarrels sustain love, including the story of the Duchesse de Berri and Riom.",
+    "anchor": "CHAPTER XXXIX OF QUARRELSOME LOVE It is of two kinds:"
+   },
+   {
+    "i": 39,
+    "label": "Chap X",
+    "recap": "",
+    "note": "Six temperaments and kinds of love, as a framework for judging passion across nations.",
+    "anchor": "Chap. X.) [2] Of the over-extolled Lord Byron. [3] Merely"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Love in France: the role of vanity and the scarcity of great passions.",
+    "anchor": "CHAPTER XL Every kind of love and every kind of"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "France continued: true and false honour, and society's mockery of admiration and passion.",
+    "anchor": "CHAPTER XLI OF NATIONS WITH REGARD TO LOVE. FRANCE I"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Italy: utility over honour, leisure and mistrust that favour passion, and the spirit of music.",
+    "anchor": "CHAPTER XLII FRANCE (_continued_) I beg leave to speak ill"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Rome: passionate, clear-sighted and base men, rich foreigners, and the candour of Roman love.",
+    "anchor": "CHAPTER XLIII ITALY(27) Italy's good fortune is that it has"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "England: how pride and modesty shape love, with comparisons to Valencian ballet dancers.",
+    "anchor": "CHAPTER XLIV ROME Only at Rome[1] can a respectable woman,"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "England continued, with Ireland, Scotland and Sunday; English cant and hypocrisy.",
+    "anchor": "CHAPTER XLV ENGLAND(31) I have lived a good deal of"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Spain: Andalusian houses and women, and the Spanish character as a living Middle Ages.",
+    "anchor": "CHAPTER XLVI ENGLAND--(_continued_) I love England too much and I"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "German love: enthusiasm and sentiment, with Viennese and Leipzig anecdotes and German marriages.",
+    "anchor": "CHAPTER XLVII SPAIN(36) Andalusia is one of the most charming"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Public love affairs in Florence, the Italian temperament, and the patriotism of the antechamber.",
+    "anchor": "CHAPTER XLVIII GERMAN LOVE(37) If the Italian, always agitated between"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "Love in the United States: reasonable, secure and unhappy, with no passion or art.",
+    "anchor": "CHAPTER XLIX A DAY IN FLORENCE FLORENCE, _February_ 12, 1819."
+   },
+   {
+    "i": 50,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Love in Provence before 1328: its formal codes of courtship and the conquest that ended them.",
+    "anchor": "CHAPTER L LOVE IN THE UNITED STATES(41) A free government"
+   },
+   {
+    "i": 51,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "Twelfth-century Provence: a translated tale of Raymond, William of Cabstaing and Marguerite.",
+    "anchor": "CHAPTER LI LOVE IN PROVENCE UP TO THE CONQUEST OF"
+   },
+   {
+    "i": 52,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "Arabia: the Bedouin model of love, Arab poetry and manners, and fragments of lovers' tales.",
+    "anchor": "CHAPTER LIII ARABIA 'Tis beneath the dusky tent of the"
+   },
+   {
+    "i": 53,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "Objections to women's education continued: the faults of their upbringing and what education could give.",
+    "anchor": "CHAPTER LVI (Part II) ON MARRIAGE The fidelity of married"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Virtue so called: why Stendhal rejects religious virtue and mere self-interested virtue.",
+    "anchor": "CHAPTER LVII OF VIRTUE, SO CALLED Myself, I honour with"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Marriage in Europe: German diary extracts, Swiss customs, and proposed divorce reforms.",
+    "anchor": "CHAPTER LVIII STATE OF EUROPE WITH REGARD TO MARRIAGE So"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "Werther and Don Juan: two ways of loving weighed for happiness, including Don Juan's old age.",
+    "anchor": "CHAPTER LIX WERTHER AND DON JUAN Among young people, when"
+   },
+   {
+    "i": 57,
+    "label": "Book III",
+    "recap": "",
+    "note": "Scattered fragments: short aphorisms on love, character, vanity and passion, plus essays, a dialogue and an appendix on Courts of Love.",
+    "anchor": "BOOK III Scattered Fragments. . . . . . ."
+   }
+  ]
+ }
+}

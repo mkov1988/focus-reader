@@ -1,0 +1,70 @@
+{
+ "id": "21210",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One garbled Roman numeral in the first part title; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Roman numeral garbled as \"Ii\"",
+   "index": 0,
+   "part_field": "label",
+   "old": "I. The Irish Parliament Of James Ii.",
+   "new": "I. The Irish Parliament Of James II.",
+   "anchor": "I. The Irish Parliament of James II. PREFACE. This enquiry"
+  }
+ ],
+ "page": {
+  "hook": "Fiery essays and ballads from a young leader of Young Ireland, championing his country's history, culture, and hope for nationhood.",
+  "era": "19th-century Ireland",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Earnest, ornate and argumentative, the essays and ballads move at an unhurried pace, with quoted documents slowing the early chapters.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nationhood",
+   "history",
+   "patriotism",
+   "repeal",
+   "culture"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "I. The Irish Parliament Of James Ii.",
+    "recap": "",
+    "note": "Defends the 1689 Irish Parliament against hostile English accounts, covering its makeup, its session, and its repeal of the Acts of Settlement.",
+    "anchor": "I. The Irish Parliament of James II. PREFACE. This enquiry"
+   },
+   {
+    "i": 1,
+    "label": "II. Literary And Historical Essays.",
+    "recap": "",
+    "note": "Essays on self-education, a national history, Irish antiquities, art, music, language, travel, Grattan, and Irish history.",
+    "anchor": "II. Literary and Historical Essays. MEANS AND AIDS TO SELF-EDUCATION."
+   },
+   {
+    "i": 2,
+    "label": "III. Political Articles.",
+    "recap": "",
+    "note": "Articles on Repeal, patient organised effort, conciliation, and the Munster murders; demands redress and declares Ireland shall be a nation.",
+    "anchor": "III. Political Articles. NO REDRESS--NO INQUIRY. The British Parliament has"
+   },
+   {
+    "i": 3,
+    "label": "IV. Poetical Works.",
+    "recap": "",
+    "note": "Ballads and songs on Irish history, exile, martyrdom, and hope for a free nation.",
+    "anchor": "IV. Poetical Works. A NATION ONCE AGAIN. I. When boyhood's"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "4397",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era covered only the first book of the saga, and one part title described a waterside walk that isn't in the text.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the complete saga runs from 1886 to 1920",
+   "old": "Victorian London, 1880s",
+   "new": "London, 1886 to 1920"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the walks are in the coppice, not beside water",
+   "index": 6,
+   "part_field": "label",
+   "old": "Walks Beside the Water",
+   "new": "Walks in the Coppice",
+   "anchor": "Two days of rain, and summer set in bland and"
+  }
+ ],
+ "page": {
+  "hook": "The full chronicle of a possessive English family across generations of property and passion.",
+  "era": "Victorian London, 1880s",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "tragic",
+   "contemplative"
+  ],
+  "pacing": "Ornate, ironic and unhurried, lingering on family manners and reflection, with brisker social scenes and confrontations, and quieter lyrical stretches between them.",
+  "pace": 3,
+  "cast": [
+   "Soames Forsyte, a careful solicitor and collector of pictures, proud of his property",
+   "Irene, Soames's beautiful, reserved wife",
+   "Old Jolyon Forsyte, the eighty-year-old patriarch of the family, proud and lonely",
+   "June Forsyte, his spirited granddaughter, newly engaged to Bosinney",
+   "Philip Bosinney, a young architect the family distrusts",
+   "Young Jolyon, Old Jolyon's estranged son, a painter living modestly"
+  ],
+  "themes": [
+   "property",
+   "possession",
+   "marriage",
+   "family",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Family Gathering",
+    "recap": "The Forsytes assemble at old Jolyon's house to celebrate his granddaughter June's engagement, regarding her fiancé, the architect Bosinney, with suspicion.",
+    "note": "",
+    "anchor": "Those privileged to be present at a family festival of"
+   },
+   {
+    "i": 1,
+    "label": "A House to Build",
+    "recap": "Soames decides to build a country house at Robin Hill and hires Bosinney, while his wife Irene stays cold and distant.",
+    "note": "",
+    "anchor": "Soames Forsyte walked out of his green-painted front door three"
+   },
+   {
+    "i": 2,
+    "label": "A Strained Dinner",
+    "recap": "At a near-silent dinner, June, Irene, Bosinney and Soames each guard their feelings beneath polite conversation.",
+    "note": "",
+    "anchor": "Dinner began in silence; the women facing one another, and"
+   },
+   {
+    "i": 3,
+    "label": "Letters Over Costs",
+    "recap": "As the house nears completion, Soames and Bosinney quarrel by letter over money, and Soames looks for old Jolyon's help.",
+    "note": "",
+    "anchor": "James said nothing to his son of this visit to"
+   },
+   {
+    "i": 4,
+    "label": "Gossip and Lawsuit",
+    "recap": "Soames presses his lawsuit against Bosinney while his marriage sits in cold silence and gossip about Irene begins to spread.",
+    "note": "",
+    "anchor": "Many people, no doubt, including the editor of the “Ultra"
+   },
+   {
+    "i": 5,
+    "label": "The Trial",
+    "recap": "Soames's suit over the cost of the house comes to court, with Bosinney's position and the family's fortunes at stake.",
+    "note": "",
+    "anchor": "In the morning of his case, which was second in"
+   },
+   {
+    "i": 6,
+    "label": "Walks Beside the Water",
+    "recap": "Old Jolyon, older and lonely, spends summer afternoons with Irene and his granddaughter Holly, finding unexpected warmth in his life.",
+    "note": "",
+    "anchor": "Two days of rain, and summer set in bland and"
+   },
+   {
+    "i": 7,
+    "label": "A Husband Calls",
+    "recap": "Years later, Soames visits Irene's flat in the evening, hoping to press her toward a reconciliation.",
+    "note": "",
+    "anchor": "On a Tuesday evening after dining at his club Soames"
+   },
+   {
+    "i": 8,
+    "label": "Monty Comes Back",
+    "recap": "Monty Dartie turns up at home unannounced, and Winifred must decide whether to let him stay despite his past.",
+    "note": "",
+    "anchor": "“Gad!” he said: “If you knew the time I’ve had!”"
+   },
+   {
+    "i": 9,
+    "label": "Walking Toward the Gallery",
+    "recap": "In 1920, Soames, now sixty-five, walks through London, brooding on his past and anxious about his daughter Fleur.",
+    "note": "",
+    "anchor": "Soames Forsyte emerged from the Knightsbridge Hotel, where he was"
+   },
+   {
+    "i": 10,
+    "label": "Morning on the Downs",
+    "recap": "Fleur and Jon slip out at dawn, grow close on the Downs, and agree to keep their meetings hidden from their families.",
+    "note": "",
+    "anchor": "When those two young Forsytes emerged from the chine lane,"
+   },
+   {
+    "i": 11,
+    "label": "Walk to Robin Hill",
+    "recap": "Jon takes Fleur to see his home, but they unexpectedly meet his mother Irene, and the encounter is awkward.",
+    "note": "",
+    "anchor": "For Jon—sure of her now, and without separation before him—it"
+   }
+  ]
+ }
+}

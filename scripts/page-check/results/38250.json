@@ -1,0 +1,138 @@
+{
+ "id": "38250",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Angiola's cast line revealed her later imprisonment, and part 6's title and recap gave away the inn attack.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "her imprisonment in Perugia comes later, not when she is first met",
+   "index": 5,
+   "old": "Angiola Castellani, a Florentine ward held prisoner in Perugia",
+   "new": "Angiola Castellani, a young Florentine lady who catches Savelli's eye"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the attack before the part is read",
+   "index": 6,
+   "part_field": "label",
+   "old": "Night Attack at the Inn",
+   "new": "A Loft at the Inn",
+   "anchor": "I should mention that before retiring I had obtained from"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the night turns out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Savelli sleeps in a rough Roman inn until a raid breaks out in the stables and Jacopo holds the entrance.",
+   "new": "Savelli beds down in a rough inn near Rome, lantern trimmed and ready, wary that his enemies may be close behind.",
+   "anchor": "I should mention that before retiring I had obtained from"
+  }
+ ],
+ "page": {
+  "hook": "A Renaissance soldier of fortune, branded a thief at the dinner table, is swept into duels, intrigue, and a fight for his honour.",
+  "era": "1500s Italy",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "romantic"
+  ],
+  "pacing": "A brisk run of reversals, ambushes and rescues in a plain, sometimes ornate voice, with a few leisurely sightseeing stretches in Rome before the action quickens.",
+  "pace": 4,
+  "cast": [
+   "Ugo di Savelli, a Roman nobleman and soldier of fortune who tells the story",
+   "Jacopo, Savelli's boastful, loyal follower and lackey",
+   "Crepin D'Entrangues, a French officer in the army camp at Arezzo",
+   "Niccolo Machiavelli, the Florentine Secretary who makes use of Savelli",
+   "Cardinal George D'Amboise, the French envoy at the Papal court",
+   "Angiola Castellani, a Florentine ward held prisoner in Perugia"
+  ],
+  "themes": [
+   "honour",
+   "revenge",
+   "loyalty",
+   "intrigue",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Accusation at Supper",
+    "recap": "At a camp supper, a comrade publicly calls Savelli a thief, and the room turns on him in a moment.",
+    "note": "",
+    "anchor": "D'Entrangues spoke in clear, distinct tones, that rose above the"
+   },
+   {
+    "i": 1,
+    "label": "Bound and Held Overnight",
+    "recap": "Savelli is bound and locked in a bare room while the army waits to learn whether his word will count for anything.",
+    "note": "",
+    "anchor": "I started at the man's words, and my rage and"
+   },
+   {
+    "i": 2,
+    "label": "Flight Through Montevarchi",
+    "recap": "Savelli, now suspected of theft, must flee the town guards and rely on his speed and wits to stay free.",
+    "note": "",
+    "anchor": "Before I had gone fifty paces, however, I became aware"
+   },
+   {
+    "i": 3,
+    "label": "The Cross of St. Lazare",
+    "recap": "Starving and in debt in Florence, Savelli weighs his last valuable possession, a royal gift, against his honour and pride.",
+    "note": "",
+    "anchor": "I tried every possible means I could think of to"
+   },
+   {
+    "i": 4,
+    "label": "Night Ride to Leghorn",
+    "recap": "Riding out of Florence with Jacopo, Savelli senses that his enemies have marked his road and may lie in wait.",
+    "note": "",
+    "anchor": "It is good to go through the air, with the"
+   },
+   {
+    "i": 5,
+    "label": "Landfall at Ostia",
+    "recap": "After the sea voyage, Savelli and Jacopo reach Ostia and ride toward Rome, where Savelli hopes to seek help from Bayard.",
+    "note": "",
+    "anchor": "In this manner we continued our journey, halting by day"
+   },
+   {
+    "i": 6,
+    "label": "Night Attack at the Inn",
+    "recap": "Savelli sleeps in a rough Roman inn until a raid breaks out in the stables and Jacopo holds the entrance.",
+    "note": "",
+    "anchor": "I should mention that before retiring I had obtained from"
+   },
+   {
+    "i": 7,
+    "label": "Supper Behind Closed Doors",
+    "recap": "Savelli is summoned to a private supper with the cardinal and the Florentine secretary, where a strange ring and a grim jest hint at danger.",
+    "note": "",
+    "anchor": "It was something to do, and passed away a full"
+   },
+   {
+    "i": 8,
+    "label": "Into the Casino Baglioni",
+    "recap": "Savelli enters the guarded house in daylight, bargains with the Cavaliere Paolo, and presses toward Angiola's prison room.",
+    "note": "",
+    "anchor": "The next day as the big gun from the citadel"
+   },
+   {
+    "i": 9,
+    "label": "Years Afterward",
+    "recap": "Years later, a countess writes to a cousin about the quiet life of her husband, the former exile, and their household.",
+    "note": "",
+    "anchor": "It is, as you know, gentle cousin, six years since"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "25980",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The voice was wrong (third-person, not first), one recap misread a campfire as a forest fire, and the last recap did not match the text where that part begins.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "The book is told in the third person, not by Jack",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "It is a campfire, not a forest fire",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Jack and Deerfoot sit by a forest fire worrying over their captured friend Otto, until a stranger named Hay-uta steps out of the woods.",
+   "new": "Jack and Deerfoot sit by a campfire deep in the forest, worrying over their missing friend Otto, until a stranger named Hay-uta steps out of the woods.",
+   "anchor": "Something like a fortnight had gone by, when Deerfoot and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The part opens with the lost horse already found in a Sauk's camp",
+   "index": 9,
+   "part_field": "recap",
+   "old": "With danger easing, the friends look for a lost colt and begin to face the fact that Deerfoot's road may part from theirs.",
+   "new": "With danger easing, the boys find that a lone Sauk has Otto's long-lost horse, and the friends begin to think about the road home.",
+   "anchor": "It was a surprising discovery for Jack Carleton and Otto"
+  }
+ ],
+ "page": {
+  "hook": "On the wild Missouri frontier, young Jack Carleton and the peerless Shawanoe Deerfoot hunt for a lost companion.",
+  "era": "Frontier Missouri, 1780s",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "pastoral"
+  ],
+  "pacing": "Chases, captures and escapes keep it moving at a quick pace, though the narrator often pauses for digressions on Indian customs and for Deerfoot's reflective moments.",
+  "pace": 4,
+  "cast": [
+   "Jack Carleton, a young Kentucky frontiersman searching for his missing friend Otto",
+   "Deerfoot, a Shawanoe youth of remarkable woodcraft and fleetness",
+   "Hay-uta, a Sauk warrior who once fought Deerfoot and now follows him",
+   "Otto Relstaub, a German lad taken captive by unknown men",
+   "Lone Bear, a Pawnee warrior who once lived among the Shawanoes",
+   "Red Wolf, a Pawnee warrior who mocks Lone Bear"
+  ],
+  "themes": [
+   "friendship",
+   "pursuit",
+   "frontier",
+   "loyalty",
+   "courage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Camp Beside the Stream",
+    "recap": "Jack and Deerfoot sit by a forest fire worrying over their captured friend Otto, until a stranger named Hay-uta steps out of the woods.",
+    "note": "",
+    "anchor": "Something like a fortnight had gone by, when Deerfoot and"
+   },
+   {
+    "i": 1,
+    "label": "Toward the Stranger Camp",
+    "recap": "The three friends push west into unfamiliar country and spot a band of Indians who may be connected to the men who took Otto.",
+    "note": "",
+    "anchor": "The expedition on which Jack Carleton entered with his two"
+   },
+   {
+    "i": 2,
+    "label": "Running From the Pawnees",
+    "recap": "Having stirred up the Pawnees, Deerfoot is hunted through the woods by rifles, arrows and a growing party of warriors.",
+    "note": "",
+    "anchor": "Deerfoot the Shawanoe darted among the trees and ran a"
+   },
+   {
+    "i": 3,
+    "label": "Jack Up the Treetop",
+    "recap": "Jack climbs a tree to watch the Pawnee fire, but he is not as hidden as he thinks.",
+    "note": "",
+    "anchor": "When Deerfoot and Hay-uta parted company with Jack Carleton, he"
+   },
+   {
+    "i": 4,
+    "label": "Alone by the Canoe",
+    "recap": "Separated from his friends, Jack must fend for himself against a Pawnee nearby and looks for a way to escape by water.",
+    "note": "",
+    "anchor": "A shiver as if from an electric shock darted from"
+   },
+   {
+    "i": 5,
+    "label": "Hiding by the Bank",
+    "recap": "Jack and Hay-uta crouch in the riverside brush while angry Pawnees search the shore for those responsible for a warrior's death.",
+    "note": "",
+    "anchor": "No good reason could be thought of why Jack and"
+   },
+   {
+    "i": 6,
+    "label": "Signs on the Shore",
+    "recap": "Searching for any trace of Otto, Jack comes upon a clue that tells him his friend may have passed this way.",
+    "note": "",
+    "anchor": "Something on the ground just ahead and a little to"
+   },
+   {
+    "i": 7,
+    "label": "The Pawnee's Account",
+    "recap": "Deerfoot questions a captive Pawnee about Otto and must decide how far to trust what the man says.",
+    "note": "",
+    "anchor": "Without hesitating a moment, the Pawnee made answer: \"Lone Bear"
+   },
+   {
+    "i": 8,
+    "label": "Shots on the Ridge",
+    "recap": "The boys make for a rocky ridge, but pursuing Pawnees open fire and threaten to surround them.",
+    "note": "",
+    "anchor": "Before Otto Relstaub could finish his remark, the crack of"
+   },
+   {
+    "i": 9,
+    "label": "Last Stretch Together",
+    "recap": "With danger easing, the friends look for a lost colt and begin to face the fact that Deerfoot's road may part from theirs.",
+    "note": "",
+    "anchor": "It was a surprising discovery for Jack Carleton and Otto"
+   }
+  ]
+ }
+}

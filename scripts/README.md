@@ -101,6 +101,7 @@ bytes (see ../docs/BACKUP.md for why that makes backups load bearing).
 | hook, voice, era, moods for a listed book with none | `node scripts/deep-starts/lean-queue.mjs` → Workflow `deep-starts/wf-listed-lean.mjs` → `node scripts/deep-starts/check-lean.mjs --all` → `node scripts/deep-starts/merge-lean.mjs` | The opening-pages pass for listed books (the prompt and fields of `wf-chunk-lean.mjs`, the opening 170 lines only). Agents write to `deep-starts/lean-results/` and run the check on their own batch. Ran once, 2026-11-28: 925 books in 24 batches, all passing on the smallest model (haiku). The books it called pure reference works are in `deep-starts/listed-reference.json`. |
 | the same read for search-only books, most downloaded first | `node scripts/deep-starts/popular-queue.mjs --pages 90` → `node scripts/deep-starts/read-books.mjs --popular --count 60` (repeat) → `node scripts/deep-starts/build-listed-chunk.mjs` → `node scripts/merge-deep-pass.mjs <the file it prints>` → `node scripts/deep-starts/build-read-parts.mjs` → `node scripts/build-about-pieces.mjs` under a NEW version name → deploy → the app's `ABOUT_DIR` | Ran 2026-12-01 over the 500 most downloaded search-only books that have a Language level, are in English, are under 600,000 words and had not been read: 498 passed the checks (187 stories; 311 books that are not stories, 134 of them keeping their own chapters), about 145 million tokens, about 90 minutes. `popular-queue.mjs` fetches the ranking the app's search uses (gutendex.com, 32 books a page, about a minute a page; a rerun fetches only pages it lacks) into `deep-starts/popular.json`. `deep-queue.mjs --popular` takes the ranking's pages from the first up to the first one missing, fetches each text once from the Pages site into `mirror/books/` (ignored), and gives up on a book two runs could not get past the checks (`deep-work/<id>/tries`). The ledger is `deep-starts/search-deep.json`. Results reach the phone only through the served pieces, so each such run needs a new piece version (the row above). |
 | parts, pacing, pace, cast for a listed book (a whole-book read) | `node scripts/deep-starts/read-books.mjs --count 150` → `node scripts/deep-starts/build-listed-chunk.mjs` → `node scripts/merge-deep-pass.mjs <the file it prints>` → `npm run build:scenes` → `npm run export:native -- --only=scenes.json,about.json` | The deep pass for listed books with no authored parts, most downloaded first, then the vibe shelf books. Ran 2026-11-28 to 2026-11-30 over all 924 such books: 412 stories, 512 books that are not stories (249 of them keeping their own chapters, 17 reference works left with no parts). Needs `public/books/` (`node scripts/fetch-data-plane.mjs`) and the `claude` CLI. Each book is cut into segments of about 240 KB; a reader (haiku) takes each segment and leaves notes, an editor (sonnet) composes the book from the notes. **Use `read-books.mjs`, not the workflow**: it makes ONE call per segment (the text goes in with the instructions, the reader names the numbered paragraph each beat starts on, and the script cuts the anchor from the served text), about 85,000 tokens a segment and 150 books in 15 to 30 minutes. The workflow form (`deep-queue.mjs \| split-chunk.mjs 8`, then one run of `wf-listed-deep.mjs` per line) did the first 250 books and is kept as the record of them; its readers took eleven turns each and cost about nine times as much. `deep-starts/check-deep.mjs` checks every anchor against the served text (inside its segment, in reading order) before anything is gathered, and `build:scenes` resolves them again. A book that is not a story keeps its own chapters as its parts, each with a plain `note`, and has no cast; pure reference works are not read through. The pace goes to `levels.json`. `deep-starts/listed-deep.json` is the ledger (a story or not, authored parts or its own chapters), and how a resumed run knows where to go on: `deep-queue.mjs --left`, and `--requeue` after a run was cut short (reader notes already made are kept). Working files are in `deep-starts/deep-work/` (ignored). |
+| the page check | `node scripts/page-check/check-pages.mjs` → `node scripts/page-check/apply-page-check.mjs` → `npm run build:scenes` → `node scripts/build-about-pieces.mjs` under a NEW version → deploy → `npm run export:native -- --only=scenes.json,about.json` | A stronger model (opus) reads each pickup page as the app prints it, with the opening words of the text at every part, and fixes only what spoils the book (a hook, cast line or recap that gives away a late event; a part title that gives away its own part), what is wrong (names, relationships, eras, a hook that describes only the first story of a collection), a part whose title or recap does not match its text, and broken fields. One call per book, resumable, results in `page-check/results/<id>.json`; `--revalidate` re-runs the field rules over saved answers. The apply step changes a field only if it still says what the checker saw, and writes `applied.json` and `REPORT.md`. First run 2026-12-02 over all 1,401 listed books and the 829 search-only books read: 5,076 fixes in 1,505 books, served as `about-v4`. Run it again over books a later read adds. |
 | ship | `npm run export:native` | scenes + starts + about into the app |
 
 **What the app says about a book** (`about.json`, the Android pickup page: the
@@ -163,6 +164,29 @@ the app rather than through R2 and the manifest: the Android repo's
 finish → verify chain over the intro text (work dir `narration/work/intro/`,
 ignored like the rest) and copies the verified output into that repo. Nothing
 here needs committing for it; build-manifest.mjs skips the non-numeric id.
+
+## 7. Modernity (classics retold in a modern voice)
+
+Plan and voice: `../docs/modernity-plan.md`, `../docs/modernity-voice.md`.
+The queue is `node scripts/build-modernity-queue.mjs` (writes
+`data-src/modernity-queue.json` and ../MODERNITY-CHECKLIST.md).
+
+| Step | Command | Notes |
+|---|---|---|
+| write and verify | `node scripts/modernity/gen-works.mjs` | The prompts of `wf-chunk.js` as `claude -p` agents with read-only file tools: a generator, then a cold-reader verifier, per work. Resumable (`modernity/runs/<slug>.gen.json`, `.verify.json`); works whose book the rights audit puts in tier C or R go last. |
+| merge | `node scripts/modernity/gen-works.mjs --stitch` → `node scripts/modernity/merge-modernity-run.mjs <the file it prints>` | The merge's quality gate is unchanged. |
+| fix pass | `node scripts/modernity/fix-flagged.mjs` → `--apply` | For the verifiers' notes in `modernity/REPORT.md` that read like a factual slip: an agent with the text fixes the beat or keeps it; a fix lands only if its anchors and quote are verbatim. Ran 2026-12-02: 147 fixed, 50 kept. |
+| build | `npm run build:modernity` → `node scripts/build-modernity-bundle.mjs` | The bundle's filename is its version (now `modernity-v2.json`); the app's constant moves with it. |
+
+## 8. Rights audit (the title list for the lawyer)
+
+`docs/rights-audit/README.md` is the output; LEGAL.md says why. Download the
+mirror's catalogue records (`https://gutenberg.pglaf.org/cache/epub/feeds/rdf-files.tar.bz2`,
+about 127 MB, one file), then `python3 -I scripts/rights/extract-catalog.py <it>`,
+`node scripts/rights/build-rights-audit.mjs`,
+`node scripts/rights/research-unknowns.mjs` (a model with web search, for the
+listed books the catalogue cannot place) and the build again. `AS_OF=<year>`
+judges another launch year.
 
 ## Legal toolkit (read ../LEGAL.md first)
 

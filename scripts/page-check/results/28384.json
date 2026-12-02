@@ -1,0 +1,172 @@
+{
+ "id": "28384",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part's title and recap gave away its anecdote, one part did not match its text, and the last part's title revealed a death.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the incident in this part",
+   "index": 4,
+   "part_field": "label",
+   "old": "A public snub",
+   "new": "The President at Saratoga",
+   "anchor": "While we were still at the United States Hotel, Martin Van Buren"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the incident comes out",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A president crosses a hotel parlour with his hand out, and a formidable widow turns her back on him in front of everyone.",
+   "new": "President Van Buren arrives at her Saratoga hotel just as the formidable Mrs. Clinton is promenading through the crowded parlour.",
+   "anchor": "While we were still at the United States Hotel, Martin Van Buren"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with a Hubert Street neighbour's wedding, not the Kembles",
+   "index": 5,
+   "part_field": "label",
+   "old": "The Kemble drawing-room",
+   "new": "Neighbours and weddings",
+   "anchor": "In close proximity to St. John's Park, during my early life on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap does not describe the text that begins there",
+   "index": 5,
+   "part_field": "recap",
+   "old": "She describes the artistic household that became a second home, and the painters and writers she met in its drawing room.",
+   "new": "She recalls the notable households and marriages of her old Hubert Street neighbourhood, beginning with a wedding in a Frenchman's mansion.",
+   "anchor": "In close proximity to St. John's Park, during my early life on"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals a death before the part is read",
+   "index": 11,
+   "part_field": "label",
+   "old": "A loss, and after",
+   "new": "Later years",
+   "anchor": "In the spring of 1880 the long and painful illness of my"
+  }
+ ],
+ "page": {
+  "hook": "Marian Gouverneur looks back across a long life among American society, from a Long Island farmhouse to Washington drawing rooms and the Civil War years.",
+  "era": "19th-century America",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "cozy",
+   "pastoral"
+  ],
+  "pacing": "Slow and digressive, a steady stream of names, marriages and pedigrees interrupted by sharp little anecdotes; better dipped into than read straight through.",
+  "pace": null,
+  "cast": [
+   "Marian Gouverneur: the narrator, born on a Long Island farm into a family full of Revolutionary stories.",
+   "Her mother: raised by a step-mother she adored, and the source of most of the family's older tales.",
+   "Mrs. De Witt Clinton: an imposing New York hostess with a stammer, a horror of dust, and a very long memory for slights.",
+   "Madame Chegaray: the French schoolmistress who taught herself everything she taught, and asked her pupils to call her Tante.",
+   "Samuel L. Gouverneur, Jr.: her future husband, the last surviving grandson of President Monroe."
+  ],
+  "themes": [
+   "memory",
+   "society",
+   "family",
+   "change"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Long Island farm",
+    "recap": "The author sets her birthplace on the old Rockaway Road and recalls the privateer grandfather and French furniture that came with the house.",
+    "note": "",
+    "anchor": "I do not know of a spot where, had I been accorded"
+   },
+   {
+    "i": 1,
+    "label": "Hubert Street days",
+    "recap": "The family settles beside St. John's Park among the leading households of old New York, where the children had keys to the locked garden.",
+    "note": "",
+    "anchor": "About 1828 my parents moved to New York, and immediately occupied the"
+   },
+   {
+    "i": 2,
+    "label": "A fashionable schoolroom",
+    "recap": "She is moved to a celebrated girls' school kept by a French teacher who asked to be called Tante and governed entirely by affection.",
+    "note": "",
+    "anchor": "I must return to my school days. After several years spent at Miss"
+   },
+   {
+    "i": 3,
+    "label": "Sent to Saratoga",
+    "recap": "Illness sends the young author to a crowded spa hotel in the care of family friends.",
+    "note": "",
+    "anchor": "My health was somewhat impaired by an attack of chills and fever"
+   },
+   {
+    "i": 4,
+    "label": "A public snub",
+    "recap": "A president crosses a hotel parlour with his hand out, and a formidable widow turns her back on him in front of everyone.",
+    "note": "",
+    "anchor": "While we were still at the United States Hotel, Martin Van Buren"
+   },
+   {
+    "i": 5,
+    "label": "The Kemble drawing-room",
+    "recap": "She describes the artistic household that became a second home, and the painters and writers she met in its drawing room.",
+    "note": "",
+    "anchor": "In close proximity to St. John's Park, during my early life on"
+   },
+   {
+    "i": 6,
+    "label": "First sight of the capital",
+    "recap": "A two-day journey brings her to a capital she found a rambling, scrambling half-built village of cheap corner lots.",
+    "note": "",
+    "anchor": "My first visit to Washington was in 1845. I started from New"
+   },
+   {
+    "i": 7,
+    "label": "Marrying into the Monroes",
+    "recap": "She meets the family of President Monroe's son-in-law and recounts the White House wedding and champagne parties behind it.",
+    "note": "",
+    "anchor": "I met my future father-in-law, Samuel L. Gouverneur, Sr., for the first"
+   },
+   {
+    "i": 8,
+    "label": "Passage to China",
+    "recap": "Her husband is made consul at Foo Chow and the family sails east for five months with two very small children.",
+    "note": "",
+    "anchor": "Prior to the Civil War, Mr. Gouverneur received an appointment from"
+   },
+   {
+    "i": 9,
+    "label": "Home to a war",
+    "recap": "She returns from the East to a country wild with war, where a single mild remark can get a man called a secessionist.",
+    "note": "",
+    "anchor": "As the time passed I became somewhat anxious over the delay in Mr."
+   },
+   {
+    "i": 10,
+    "label": "Travelling south",
+    "recap": "A journey to Florida takes her through a Georgia still shrouded in mourning, where old friends cannot speak of their dead sons.",
+    "note": "",
+    "anchor": "In the autumn of the same year I decided to make a"
+   },
+   {
+    "i": 11,
+    "label": "A loss, and after",
+    "recap": "Her husband dies after years of ill health, and she describes feeling like a ship that has lost sight of its moorings.",
+    "note": "",
+    "anchor": "In the spring of 1880 the long and painful illness of my"
+   }
+  ]
+ }
+}

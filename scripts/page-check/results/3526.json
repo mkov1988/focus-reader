@@ -1,0 +1,141 @@
+{
+ "id": "3526",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part title gave away its own event, and one recap did not match the text where its part begins.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "The title reveals the elephant before the part is read.",
+   "index": 4,
+   "part_field": "label",
+   "old": "A team with tusks",
+   "new": "Over a sea of grass",
+   "anchor": "The balloon skimmed this tall grass without bending it, like a gigantic"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The sheik bows down in the dust; he does not fire on the balloon.",
+   "index": 7,
+   "part_field": "recap",
+   "old": "A courteous greeting from the sky is answered with a musket, and the balloon must get clear of an angry town.",
+   "new": "A courteous greeting called down from the sky makes a desert sheik take the travellers for something more than men.",
+   "anchor": "The sheik alone did not budge an inch. He merely grasped his long"
+  }
+ ],
+ "page": {
+  "hook": "Three Englishmen set out to cross unexplored Africa by hydrogen balloon, storms, tribes, and lions be damned.",
+  "era": "Africa, 1862",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "whimsical"
+  ],
+  "pacing": "Brisk adventure interleaved with genuine geography lessons; the set pieces move fast, but Verne stops often to recite the routes and fates of real African explorers.",
+  "pace": null,
+  "cast": [
+   "Dr. Samuel Ferguson, a calm, fatalistic explorer with a secret means of steering by height",
+   "Dick Kennedy, a headstrong Scottish hunter and dead shot who thinks the plan is madness",
+   "Joe, Ferguson's cheerful, fearless servant, game for anything",
+   "Sir Francis M., the society president who launches the venture with a patriotic speech"
+  ],
+  "themes": [
+   "discovery",
+   "friendship",
+   "endurance",
+   "science"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An announcement in London",
+    "recap": "A geographical society hears a proposal so audacious that some members doubt the man behind it exists at all.",
+    "note": "",
+    "anchor": "There was a large audience assembled on the 14th of January, 1862"
+   },
+   {
+    "i": 1,
+    "label": "The Scottish sportsman",
+    "recap": "A crack shot from Leith reads the morning paper, loses his temper entirely, and takes the next train to London.",
+    "note": "",
+    "anchor": "Dr. Ferguson had a friend—not another self, indeed, an _alter ego_"
+   },
+   {
+    "i": 2,
+    "label": "Cast off at Zanzibar",
+    "recap": "On an island off the coast the balloon is christened and released, and a ship's guns salute the travellers away.",
+    "note": "",
+    "anchor": "At last the moment of final leave-taking arrived. The captain and his"
+   },
+   {
+    "i": 3,
+    "label": "The zone of fire",
+    "recap": "A tropical tempest closes in on the becalmed balloon, forcing a choice between the trees below and the lightning above.",
+    "note": "",
+    "anchor": "Silence gradually settled down under the influence of the impending storm"
+   },
+   {
+    "i": 4,
+    "label": "A team with tusks",
+    "recap": "Anchored over an ocean of grass, the travellers find themselves towed across the plain by something very large and unwilling.",
+    "note": "",
+    "anchor": "The balloon skimmed this tall grass without bending it, like a gigantic"
+   },
+   {
+    "i": 5,
+    "label": "A cry in the night",
+    "recap": "Moored to a treetop in pitch darkness, the watch catches sounds that turn out not to be animals at all.",
+    "note": "",
+    "anchor": "The night came on very dark. The doctor had not been able to"
+   },
+   {
+    "i": 6,
+    "label": "The last of the water",
+    "recap": "Becalmed over the desert with the water almost gone, three friends begin to eye one another and the bottle none of them dares touch.",
+    "note": "",
+    "anchor": "There still remained a few drops of water. Each of them knew this"
+   },
+   {
+    "i": 7,
+    "label": "Over hostile walls",
+    "recap": "A courteous greeting from the sky is answered with a musket, and the balloon must get clear of an angry town.",
+    "note": "",
+    "anchor": "The sheik alone did not budge an inch. He merely grasped his long"
+   },
+   {
+    "i": 8,
+    "label": "Attack in mid-air",
+    "recap": "Over a great lake the Victoria is set upon by huge birds, and the covering above the travellers begins to give way.",
+    "note": "",
+    "anchor": "Since its arrival at Lake Tchad, the balloon had struck a current"
+   },
+   {
+    "i": 9,
+    "label": "Alone on the water",
+    "recap": "Separated from the balloon, one of the party strikes out for a distant island and starts working out how to survive.",
+    "note": "",
+    "anchor": "When he had dashed headlong into the lake, his first movement on coming"
+   },
+   {
+    "i": 10,
+    "label": "Horsemen below",
+    "recap": "A band of armed riders picks up the balloon's trail as the gas thins and the car sinks steadily toward them.",
+    "note": "",
+    "anchor": "They had just passed the borders of the forest, and the three friends"
+   },
+   {
+    "i": 11,
+    "label": "Witnesses on the bank",
+    "recap": "French soldiers surveying a river post become the official witnesses to the journey's end, and a certificate is drawn up.",
+    "note": "",
+    "anchor": "The expedition upon the bank of the river had been sent by the governor"
+   }
+  ]
+ }
+}

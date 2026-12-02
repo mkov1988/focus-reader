@@ -1,0 +1,304 @@
+{
+ "id": "3743",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Edition mention in part 0, garbled titles in parts 9, 22, 23, and notes/titles not matching their text in parts 9, 14, 15, 23.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the edition and editor",
+   "index": 0,
+   "part_field": "note",
+   "old": "Title page: Paine's Age of Reason, collected and edited by Moncure Conway, 1796.",
+   "new": "Contents and an introduction on how and when the book was written.",
+   "anchor": "VOLUME IV. (1796) Contents EDITOR’S INTRODUCTION THE AGE OF REASON"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled footnote fragment as title",
+   "index": 9,
+   "part_field": "label",
+   "old": "Part I — There Is No Indication That The Family Was Poor, But The",
+   "new": "Founders of Humble Birth",
+   "anchor": "Part I. There is no indication that the family was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues the New Testament critique",
+   "index": 9,
+   "part_field": "note",
+   "old": "Section heading for Part I chapters on the Creation, science, and Christianity's effect on learning.",
+   "new": "Notes the obscure origins of Moses, Jesus and Mahomet and continues the critique of the Christian story.",
+   "anchor": "Part I. There is no indication that the family was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "youth recollection begins in next part",
+   "index": 14,
+   "part_field": "note",
+   "old": "Paine recounts his youth and learning and compares Christianity with religion inspired by nature.",
+   "new": "Begins comparing Christianity with the religious ideas that nature inspires.",
+   "anchor": "CHAPTER XIII. COMPARISON OF CHRISTIANISM WITH THE RELIGIOUS IDEAS INSPIRED BY NATURE Having thus shewn,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Paine's account of his upbringing, not an introduction",
+   "index": 15,
+   "part_field": "label",
+   "old": "Introduction",
+   "new": "A Quaker Upbringing",
+   "anchor": "introduction. My father being of the quaker profession, it was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens with his youth and education",
+   "index": 15,
+   "part_field": "note",
+   "old": "Introductory matter setting up the astronomical argument on the immensity of space and many worlds.",
+   "new": "Paine recalls his Quaker upbringing and early love of science, leading into astronomy.",
+   "anchor": "introduction. My father being of the quaker profession, it was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled citation fragment as title",
+   "index": 22,
+   "part_field": "label",
+   "old": "Chapter XXXVII — 11-13, Says, “And It Came To Pass, That, When The Army",
+   "new": "On Jeremiah",
+   "anchor": "Chapter xxxvii. 11-13, says, “And it came to pass, that,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled citation fragment as title",
+   "index": 23,
+   "part_field": "label",
+   "old": "Chapter XXI — It Is There Stated, Ver. 1, That Zedekiah Sent Pashur The",
+   "new": "Jeremiah and the Later Prophets",
+   "anchor": "chapter xxi. It is there stated, ver. 1, that Zedekiah"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "comments on the text itself",
+   "index": 23,
+   "part_field": "note",
+   "old": "Zedekiah's envoys and Jeremiah's counsel to surrender to Babylon; the passage breaks off abruptly.",
+   "new": "Zedekiah's envoys and Jeremiah's counsel to surrender to Babylon, then the remaining prophets examined.",
+   "anchor": "chapter xxi. It is there stated, ver. 1, that Zedekiah"
+  }
+ ],
+ "page": {
+  "hook": "Paine's fearless deist manifesto, challenging revealed religion and championing reason over scripture.",
+  "era": "1790s",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and argumentative, moving by numbered reasoning and long scriptural citations from the creed through Old Testament books, prophets and the New Testament, with sharp rhetoric against priests.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "reason",
+   "revelation",
+   "deism",
+   "scripture",
+   "religion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume IV",
+    "recap": "",
+    "note": "Title page: Paine's Age of Reason, collected and edited by Moncure Conway, 1796.",
+    "anchor": "VOLUME IV. (1796) Contents EDITOR’S INTRODUCTION THE AGE OF REASON"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Paine professes his creed: one God, human equality, and every church rejected as human invention.",
+    "anchor": "CHAPTER I. THE AUTHOR’S PROFESSION OF FAITH. It has been"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Revelation is firsthand only; hearsay binds no one, and religions rest on claimed missions.",
+    "anchor": "CHAPTER II. OF MISSIONS AND REVELATIONS. Every national church or"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Jesus is portrayed as a virtuous man; the resurrection account is questioned as unsupported by evidence.",
+    "anchor": "CHAPTER III. CONCERNING THE CHARACTER OF JESUS CHRIST, AND HIS HISTORY. Nothing that is here"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Satan, apple and atonement story is compared with older pagan myths it borrowed from.",
+    "anchor": "CHAPTER IV. OF THE BASES OF CHRISTIANITY. It is upon"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The atonement story and Satan's role are examined and found to dishonor the Almighty.",
+    "anchor": "CHAPTER V. EXAMINATION IN DETAIL OF THE PRECEDING BASES. Putting"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Gratitude to God is directed toward the natural world rather than a sacrificed Creator.",
+    "anchor": "CHAPTER VI. OF THE TRUE THEOLOGY. But if objects for"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Old Testament is called unauthenticated; its prophets are reinterpreted as poets and musicians.",
+    "anchor": "CHAPTER VII. EXAMINATION OF THE OLD TESTAMENT. These books, beginning"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The gospels and the doctrine of redemption are criticized as a pecuniary fabrication.",
+    "anchor": "CHAPTER VIII. OF THE NEW TESTAMENT. Thus much for the"
+   },
+   {
+    "i": 9,
+    "label": "Part I — There Is No Indication That The Family Was Poor, But The",
+    "recap": "",
+    "note": "Section heading for Part I chapters on the Creation, science, and Christianity's effect on learning.",
+    "anchor": "Part I. There is no indication that the family was"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "True revelation is the visible Creation, which no human invention can counterfeit or alter.",
+    "anchor": "CHAPTER IX. IN WHAT THE TRUE REVELATION CONSISTS. But some"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Reason proves God as a first cause, while the Bible says little of his nature.",
+    "anchor": "CHAPTER X. CONCERNING GOD, AND THE LIGHTS CAST ON HIS EXISTENCE AND ATTRIBUTES BY THE BIBLE. The only idea man"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Christianity is called a form of atheism; true theology is the study of nature and science.",
+    "anchor": "CHAPTER XI. OF THE THEOLOGY OF THE CHRISTIANS; AND THE TRUE THEOLOGY. As to the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Christianity is blamed for suppressing science and turning learning into the study of dead languages.",
+    "anchor": "CHAPTER XII. THE EFFECTS OF CHRISTIANISM ON EDUCATION; PROPOSED REFORMS As the Christian system of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Paine recounts his youth and learning and compares Christianity with religion inspired by nature.",
+    "anchor": "CHAPTER XIII. COMPARISON OF CHRISTIANISM WITH THE RELIGIOUS IDEAS INSPIRED BY NATURE Having thus shewn,"
+   },
+   {
+    "i": 15,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introductory matter setting up the astronomical argument on the immensity of space and many worlds.",
+    "anchor": "introduction. My father being of the quaker profession, it was"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Describes the solar system, its planets, and each planet's distance from the Sun.",
+    "anchor": "CHAPTER XIV. SYSTEM OF THE UNIVERSE. That part of the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Many worlds in the solar system give humanity more opportunities to learn science.",
+    "anchor": "CHAPTER XV. ADVANTAGES OF THE EXISTENCE OF MANY WORLDS IN EACH SOLAR SYSTEM It is"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Applies the vastness of the universe to Christian claims of a single world and a single redemption.",
+    "anchor": "CHAPTER XVI. APPLICATION OF THE PRECEDING TO THE SYSTEM OF THE CHRISTIANS But, in the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Mystery, miracle and prophecy are named as the means by which peoples have been deceived.",
+    "anchor": "CHAPTER XVII. OF THE MEANS EMPLOYED IN ALL TIME, AND ALMOST UNIVERSALLY, TO DECEIVE THE PEOPLES Having thus shown the"
+   },
+   {
+    "i": 20,
+    "label": "Preface",
+    "recap": "",
+    "note": "Paine explains his arrest, the rushed writing, his prison illness, and Robespierre's aborted accusation.",
+    "anchor": "PREFACE I have mentioned in the former part of The"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues the Bible lacks authority, beginning with evidence that Moses could not have written his books.",
+    "anchor": "CHAPTER I. THE AUTHOR’S PROFESSION OF FAITH. It has been"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXXVII — 11-13, Says, “And It Came To Pass, That, When The Army",
+    "recap": "",
+    "note": "Jeremiah's arrest at the Benjamin gate, accused of deserting to the Chaldeans.",
+    "anchor": "Chapter xxxvii. 11-13, says, “And it came to pass, that,"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI — It Is There Stated, Ver. 1, That Zedekiah Sent Pashur The",
+    "recap": "",
+    "note": "Zedekiah's envoys and Jeremiah's counsel to surrender to Babylon; the passage breaks off abruptly.",
+    "anchor": "chapter xxi. It is there stated, ver. 1, that Zedekiah"
+   },
+   {
+    "i": 24,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Part Two attacks the New Testament's genealogies, resurrection accounts and ascension as contradictory and unreliable.",
+    "anchor": "CHAPTER II. OF MISSIONS AND REVELATIONS. Every national church or"
+   },
+   {
+    "i": 25,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Revelation is held unverifiable, organized religion condemned, and deism rooted in creation declared sufficient.",
+    "anchor": "CONCLUSION In the former part of ‘The Age of Reason’"
+   }
+  ]
+ }
+}

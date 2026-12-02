@@ -17,6 +17,11 @@ Cloudflare Pages project "focus-reader"  →  https://focus-reader-48z.pages.dev
   │     /covers/<id>.webp    1,468 covers (same)
   │     /starts-v1.json      54,525 deep-catalog story starts (filename IS the version)
   │     /narration-v1.json   which books have narration, by voice (same contract)
+  │     /about-v4/<n>.json   the same, fourth version (2026-12-02), 100 ids a piece:
+  │                          the page check's fixes (spoilers, wrong facts, part
+  │                          titles that did not match their text) and the next
+  │                          search-only books read. The app needs ABOUT_DIR bumped
+  │                          to ask for it
   │     /about-v3/<n>.json   the same, third version (2026-12-01), 100 ids a piece
   │                          (book 1342 is in piece 13): adds parts, pacing and cast
   │                          (or, for a book that is not a story, its own chapters

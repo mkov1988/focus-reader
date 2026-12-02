@@ -1,0 +1,99 @@
+{
+ "id": "383",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap described the scene before its part instead of the arrival at the house; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Part starts with the pair arriving at the house, after the alehouse directions",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Two weary young men, lost on the road, stop at a roadside house and get muddled directions from a mischievous local youth.",
+   "new": "Marlow and Hastings, weary from a long road, arrive at a house they take for an inn, while Marlow dreads meeting the lady he must court.",
+   "anchor": "MARLOW. What a tedious uncomfortable day have we had of"
+  }
+ ],
+ "page": {
+  "hook": "A mistaken country house, a bashful suitor, and a night of comic confusion.",
+  "era": "18th-century England",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "A fast, farcical comedy of mistaken identity, driven by quick, plain exchanges and brisk scenes that keep the confusion building.",
+  "pace": 4,
+  "cast": [
+   "Marlow, a young gentleman, shy with ladies of rank yet bold with barmaids",
+   "Kate Hardcastle, the squire's lively daughter, wary of the suitor chosen for her",
+   "Mr. Hardcastle, a retired country squire who loves old customs",
+   "Tony Lumpkin, Mrs. Hardcastle's mischievous, alehouse-loving son",
+   "Hastings, Marlow's close friend, who secretly loves Miss Neville",
+   "Miss Neville, Mrs. Hardcastle's niece and ward, who loves Hastings"
+  ],
+  "themes": [
+   "Identity",
+   "Courtship",
+   "Class",
+   "Deception",
+   "Mistakes"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Country Household",
+    "recap": "Mr. and Mrs. Hardcastle bicker over town fashions and her unruly son Tony, while a young visitor is awaited as a match for their daughter.",
+    "note": "",
+    "anchor": "MRS. HARDCASTLE. I vow, Mr. Hardcastle, you’re very particular. Is"
+   },
+   {
+    "i": 1,
+    "label": "Two Lost Travellers",
+    "recap": "Two weary young men, lost on the road, stop at a roadside house and get muddled directions from a mischievous local youth.",
+    "note": "",
+    "anchor": "MARLOW. What a tedious uncomfortable day have we had of"
+   },
+   {
+    "i": 2,
+    "label": "Guests Ill at Ease",
+    "recap": "Marlow tires of his hosts while his friend Hastings and Miss Neville work to hide the true purpose of the visit.",
+    "note": "",
+    "anchor": "MARLOW. The assiduities of these good people teaze me beyond"
+   },
+   {
+    "i": 3,
+    "label": "Two Opinions",
+    "recap": "Hardcastle and Kate compare their very different impressions of Marlow, each sure of their own judgment.",
+    "note": "",
+    "anchor": "HARDCASTLE. What could my old friend Sir Charles mean by"
+   },
+   {
+    "i": 4,
+    "label": "Patience Wears Thin",
+    "recap": "Hardcastle, exasperated by his guest's drunken servants and bossy manner, loses patience and confronts him.",
+    "note": "",
+    "anchor": "HARDCASTLE. Zounds! he’ll drive me distracted, if I contain myself"
+   },
+   {
+    "i": 5,
+    "label": "Two Old Friends",
+    "recap": "Sir Charles and Hardcastle laugh over the day's blunders and debate whether their children truly favour each other.",
+    "note": "",
+    "anchor": "HARDCASTLE. Ha! ha! ha! The peremptory tone in which he"
+   },
+   {
+    "i": 6,
+    "label": "The Reckoning",
+    "recap": "Kate confronts Marlow before both fathers, pressing him to account for the contradictions in how he has behaved.",
+    "note": "",
+    "anchor": "MISS HARDCASTLE. In which of your characters, sir, will you"
+   }
+  ]
+ }
+}

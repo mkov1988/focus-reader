@@ -1,0 +1,134 @@
+{
+ "id": "44638",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, and fixed a recap that wrongly said the Broom part opens the alphabetical entries.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "era left empty; the book is from 1884",
+   "old": "",
+   "new": "Victorian England, 1884"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part begins at Broom, not at the start of the alphabetical entries",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Opens the alphabetical plant entries, giving the broom's role in the Plantagenet name and its competing legends.",
+   "new": "In the alphabetical plant entries, gives the broom's role in the Plantagenet name and its competing legends.",
+   "anchor": "=BROOM.=--The English royal line of Plantagenet undoubtedly derived its name"
+  }
+ ],
+ "page": {
+  "hook": "A rich tour through the myths, legends, and superstitions that humankind has woven around trees and flowers.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "whimsical",
+   "pastoral"
+  ],
+  "pacing": "A learned, discursive survey that moves steadily through long quotations and lists, then settles into brisk alphabetical plant entries broken up by occasional longer legends.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "trees",
+   "folklore",
+   "myth",
+   "superstition",
+   "flowers"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Author's Preface and Method",
+    "recap": "The author explains how the plant lore was gathered and arranged, and how Continental and Indian material was added for English readers.",
+    "note": "",
+    "anchor": "Having, some few years ago, been associated in the conduct"
+   },
+   {
+    "i": 1,
+    "label": "Introduction on Tree Reverence",
+    "recap": "Traces how early peoples came to revere trees, linking them to spirits and rites, and how Christian customs absorbed older beliefs.",
+    "note": "",
+    "anchor": "The analogy existing between the vegetable and animal worlds, and"
+   },
+   {
+    "i": 2,
+    "label": "Terrestrial Paradises and Eden",
+    "recap": "Surveys beliefs in earthly paradises among many peoples, then examines the biblical Eden, its trees, and proposed locations.",
+    "note": "",
+    "anchor": "Amongst all peoples, and in all ages, there has lingered"
+   },
+   {
+    "i": 3,
+    "label": "Herbs Sacred to Witches",
+    "recap": "Links Hecate and her daughters with the herbs witches were said to gather for spells and poisons.",
+    "note": "",
+    "anchor": "Hecate, the Grecian goddess of the infernal regions, presided over"
+   },
+   {
+    "i": 4,
+    "label": "Doctrine of Plant Signatures",
+    "recap": "Explains the belief that marks on a plant reveal its medicinal use, and the rules that followed from it.",
+    "note": "",
+    "anchor": "William Coles, in his ‘Art of Simpling’ (a work published"
+   },
+   {
+    "i": 5,
+    "label": "Moon-Timed Sowing",
+    "recap": "Quotes a 1640 gardening book on sowing by the Moon's phases, then Evelyn's doubts about lunar influence on plants.",
+    "note": "",
+    "anchor": "In ‘The Expert Gardener’ (1640)--a work stated to be “faithfully"
+   },
+   {
+    "i": 6,
+    "label": "Trees Over the Dead",
+    "recap": "Traces funeral trees and burial customs involving yews, cypress and others, and plants thought to portend death.",
+    "note": "",
+    "anchor": "The association of certain trees and plants with death and"
+   },
+   {
+    "i": 7,
+    "label": "Broom and Plantagenet Name",
+    "recap": "Opens the alphabetical plant entries, giving the broom's role in the Plantagenet name and its competing legends.",
+    "note": "",
+    "anchor": "=BROOM.=--The English royal line of Plantagenet undoubtedly derived its name"
+   },
+   {
+    "i": 8,
+    "label": "Fern-seed and Midsummer",
+    "recap": "Describes fern-seed said to fall unseen at Midsummer midnight, with the rituals and risks of gathering it.",
+    "note": "",
+    "anchor": "A belief in the mystic power of Fern-seed to make"
+   },
+   {
+    "i": 9,
+    "label": "Glastonbury Thorn",
+    "recap": "Gives the legend of the Glastonbury Thorn, its Christmas blooming, and the dispute after the 1752 calendar change.",
+    "note": "",
+    "anchor": "=GLASTONBURY THORN.=--In Loudon’s _Arboretum Britannicum_, the Glastonbury Thorn is mentioned"
+   },
+   {
+    "i": 10,
+    "label": "Mistletoe Lore Across Cultures",
+    "recap": "Surveys mistletoe's Norse origin story, Druid rites, and later folk beliefs and remedies at length.",
+    "note": "",
+    "anchor": "=MISTLETOE.=--According to Scandinavian mythology, Baldr (the Apollo of the North)"
+   },
+   {
+    "i": 11,
+    "label": "Yew and the Graveyard",
+    "recap": "Links the yew with death and churchyards, its reputed poison, and its use for bows.",
+    "note": "",
+    "anchor": "=YEW.=--The dark and sombre Yew-tree has from the remote past"
+   }
+  ]
+ }
+}

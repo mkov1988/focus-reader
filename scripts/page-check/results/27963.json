@@ -1,0 +1,585 @@
+{
+ "id": "27963",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was empty. The two contents sections were mislabeled as chapters, and one of their notes mentioned the edition. Notes from Chapter XXVII to Chapter XL were shifted onto the wrong chapters, and the last three chapters had no notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Turn of the twentieth century"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the table of contents, not Chapter XV",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter XV",
+   "new": "Contents",
+   "anchor": "CHAPTER XV GENERAL VIEW OF THE FIRST PERIOD OF CHRISTIAN"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The table of contents, listing each chapter and its topics.",
+   "anchor": "CHAPTER XV GENERAL VIEW OF THE FIRST PERIOD OF CHRISTIAN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the rest of the table of contents, not Chapter XL",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter XL",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER XL MODERN EDUCATORS--HERBART 278 1. Life. 2. Experience as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the edition and does not match the text",
+   "index": 2,
+   "part_field": "note",
+   "old": "Notes on the revised edition and the second revision.",
+   "new": "The rest of the table of contents, covering modern educators and national school systems.",
+   "anchor": "CHAPTER XL MODERN EDUCATORS--HERBART 278 1. Life. 2. Experience as"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the Jesuits, but the chapter is on humanist educators",
+   "index": 29,
+   "part_field": "note",
+   "old": "The Jesuit order, its schools and Ratio Studiorum, emulation and criticism, and the opposing Port Royalists.",
+   "new": "Humanist leaders such as Dante, Petrarch, Boccaccio, and Erasmus, and their mission to revive learning.",
+   "anchor": "CHAPTER XXVII HUMANISTIC EDUCATORS =Literature.=--_Spofford_, Library of Historical Characters; _Symonds_,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes another chapter, but this one is on the Reformation",
+   "index": 30,
+   "part_field": "note",
+   "old": "Ascham's double translation, Rabelais's realism, Montaigne's humane views, and a summary of sixteenth-century progress.",
+   "new": "The Reformation's influence on education and the educational work of Luther and Melanchthon.",
+   "anchor": "CHAPTER XXVIII THE REFORMATION AS AN EDUCATIONAL INFLUENCE =Literature.=--_White_, Eighteen"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes another chapter, but this one is on other Protestant educators",
+   "index": 31,
+   "part_field": "note",
+   "old": "Thirty Years' War devastation, the political setting, and early compulsory school laws in Weimar and Gotha.",
+   "new": "Protestant educators who carried on Luther's and Melanchthon's work, and the schools that resulted.",
+   "anchor": "CHAPTER XXIX OTHER PROTESTANT EDUCATORS The educational work of Luther"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes another chapter, but this one is on the Jesuits",
+   "index": 32,
+   "part_field": "note",
+   "old": "Seventeenth-century reformers: Bacon, Ratke, Comenius, Milton, Locke, Fénelon, La Salle, and Rollin, with a summary.",
+   "new": "The Jesuit order, its schools and Ratio Studiorum, and criticism of its methods.",
+   "anchor": "CHAPTER XXX THE JESUITS AND THEIR EDUCATION =Literature.=--_Draper_, Intellectual Development"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Francke, but the chapter is on other sixteenth-century educators",
+   "index": 33,
+   "part_field": "note",
+   "old": "The Pietist movement and Francke's orphan asylum, teacher training, and large institutions at Halle.",
+   "new": "Ascham's double translation, Rabelais's realism, Montaigne's humane views, and a summary of sixteenth-century progress.",
+   "anchor": "CHAPTER XXXI OTHER EDUCATORS OF THE SIXTEENTH CENTURY =Literature.=--_H. M."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter, but this one covers seventeenth-century conditions",
+   "index": 34,
+   "part_field": "note",
+   "old": "Political gains of the eighteenth and nineteenth centuries: abolition of slavery, self-government, science, and religious freedom.",
+   "new": "Thirty Years' War devastation, the political setting, and early compulsory school laws in Weimar and Gotha.",
+   "anchor": "CHAPTER XXXII EDUCATION DURING THE SEVENTEENTH CENTURY =Literature.=--_Taylor_, History of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Rousseau, but the chapter is on seventeenth-century educators",
+   "index": 35,
+   "part_field": "note",
+   "old": "Rousseau's life, his Émile, his stage-by-stage pedagogy, and its praise and criticism.",
+   "new": "Seventeenth-century reformers: Bacon, Ratke, Comenius, Milton, Locke, Fénelon, La Salle, and Rollin, with a summary.",
+   "anchor": "CHAPTER XXXIII EDUCATORS OF THE SEVENTEENTH CENTURY =Literature.=--_Church_, Bacon; _Macaulay_,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Basedow, but the chapter is on Francke and the Pietists",
+   "index": 36,
+   "part_field": "note",
+   "old": "Basedow's Philanthropin at Dessau, why it failed, and Jacotot's method of mastery through fundamental types.",
+   "new": "The Pietist movement and Francke's orphan asylum, teacher training, and large institutions at Halle.",
+   "anchor": "CHAPTER XXXIV AUGUST HERMANN FRANCKE AND THE PIETISTS (1663-1727) =Literature.=--_Rein_,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Pestalozzi, but the chapter is a general view of the eighteenth and nineteenth centuries",
+   "index": 37,
+   "part_field": "note",
+   "old": "Pestalozzi's life, failed farm and industrial school, teaching at Stanz, Burgdorf, and Yverdon, and his principles.",
+   "new": "Political gains of the eighteenth and nineteenth centuries: abolition of slavery, self-government, science, and religious freedom.",
+   "anchor": "CHAPTER XXXV GENERAL VIEW OF THE EIGHTEENTH AND NINETEENTH CENTURIES =Literature.=--_Dyer_, Modern Europe; _Duruy_, The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Froebel, but the chapter is on Rousseau",
+   "index": 38,
+   "part_field": "note",
+   "old": "Froebel's early life, his time with Pestalozzi, and the founding and purpose of the kindergarten.",
+   "new": "Rousseau's life, his Émile, his stage-by-stage pedagogy, and its praise and criticism.",
+   "anchor": "CHAPTER XXXVI MODERN EDUCATORS =Literature.=--_Davidson_, Rousseau; _Graham_, Rousseau; _Morley_, Life"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Herbart, but the chapter is on Basedow",
+   "index": 39,
+   "part_field": "note",
+   "old": "Herbart's life, professorship, practice school at Königsberg, and work making pedagogy a science.",
+   "new": "Basedow's Philanthropin at Dessau, why it failed, and Jacotot's method of mastery through fundamental types.",
+   "anchor": "CHAPTER XXXVII MODERN EDUCATORS (_Continued_) BASEDOW[128] (1723-1790) The name of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Horace Mann, but the chapter is on Pestalozzi",
+   "index": 40,
+   "part_field": "note",
+   "old": "Horace Mann's early life, his work as Massachusetts education secretary, his reports, and his advocacy of the common school.",
+   "new": "Pestalozzi's life, failed farm and industrial school, teaching at Stanz, Burgdorf, and Yverdon, and his principles.",
+   "anchor": "CHAPTER XXXVIII MODERN EDUCATORS (_Continued_) PESTALOZZI (1746-1827) =Literature.=--_De Guimps_, Pestalozzi,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Prussian schools, but the chapter is on Froebel",
+   "index": 41,
+   "part_field": "note",
+   "old": "Prussian school administration, compulsory attendance, common and secondary schools, funding, and teacher training.",
+   "new": "Froebel's early life, his time with Pestalozzi, and the founding and purpose of the kindergarten.",
+   "anchor": "CHAPTER XXXIX MODERN EDUCATORS (_Continued_) FROEBEL (1782-1852) =Literature.=--_Lange_, Collected Writings"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes French schools, but the chapter is on Herbart",
+   "index": 42,
+   "part_field": "note",
+   "old": "French school administration, compulsory attendance, and school levels from mother schools through primary and higher schools.",
+   "new": "Herbart's life, professorship, practice school at Königsberg, and work making pedagogy a science.",
+   "anchor": "CHAPTER XL MODERN EDUCATORS--HERBART 278 1. Life. 2. Experience as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 43,
+   "part_field": "note",
+   "old": "",
+   "new": "Horace Mann's early life, his work as Massachusetts education secretary, his reports, and his advocacy of the common school.",
+   "anchor": "CHAPTER XLI MODERN EDUCATORS (_Continued_) HORACE MANN (1796-1859) =Literature.=--_Mrs. Mary"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 44,
+   "part_field": "note",
+   "old": "",
+   "new": "Germany's school system: administration, compulsory attendance, common and secondary schools, funding, and teacher training.",
+   "anchor": "CHAPTER XLII THE SCHOOL SYSTEM OF GERMANY =Literature.=--_Parsons_, Prussian Schools"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 45,
+   "part_field": "note",
+   "old": "",
+   "new": "French school administration, compulsory attendance, and school levels from mother schools through primary and higher schools.",
+   "anchor": "CHAPTER XLIII THE SCHOOL SYSTEM OF FRANCE =Literature.=--_Parsons_, French Schools"
+  }
+ ],
+ "page": {
+  "hook": "A teacher's survey of how education evolved, from ancient Egypt and Greece through the great reformers of Europe.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A plain, expository survey that moves steadily through names, dates, and quoted authorities in long paragraphs, growing more factual and figure-heavy in the national-systems chapters.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "education",
+   "history",
+   "reform",
+   "teaching",
+   "schooling"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Purpose of the book, its use in teacher training, and the plan of references and notebook work.",
+    "anchor": "PREFACE The importance of a knowledge of the history of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV GENERAL VIEW OF THE FIRST PERIOD OF CHRISTIAN"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Notes on the revised edition and the second revision.",
+    "anchor": "CHAPTER XL MODERN EDUCATORS--HERBART 278 1. Life. 2. Experience as"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Why educational history matters, the plan of study, great educators, and how education differs from schooling.",
+    "anchor": "CHAPTER I INTRODUCTION The history of education begins with the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Chinese education: home life, memorization-based schooling, state examinations, and a critical assessment.",
+    "anchor": "CHAPTER II CHINA =Literature.=--_Martin_, The Chinese; _Clarke_, Ten Great Religions;"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Indian caste education, home and school practice, Brahman teaching, criticism, and the teaching of Buddha.",
+    "anchor": "CHAPTER III INDIA =Literature.=--_Marshman_, History of India; _Ragozin_, Vedic India;"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Persian state education aimed at warfare, its home training, criticism, and Zoroaster's dualist teaching.",
+    "anchor": "CHAPTER IV PERSIA =Literature.=--_Benjamin_, Story of Persia; _Ragozin_, The Story"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Jewish home-centered education, early compulsory school ordinances, the Talmud, and criticism.",
+    "anchor": "CHAPTER V THE JEWS =Literature.=--_Hosmer_, Story of the Jews; _Clarke_,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Egyptian caste system, priestly education, schooling practices, and a summary of oriental education.",
+    "anchor": "CHAPTER VI EGYPT =Literature.=--_Maspero_, Egyptian Archaeology; _Wilkinson_, The Ancient Egyptians;"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Greek geography and history, customs, and the Olympian games as a national educational force.",
+    "anchor": "CHAPTER VII GREECE =Literature.=--_Davidson_, Education of the Greek People; _Felton_,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Athenian ideals, home and schooling, the Sophists, and criticism of Athenian education.",
+    "anchor": "CHAPTER VIII ATHENS =Literature.=--(See general literature for Greece.) _Harrison_, Story"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Socrates and his method, Plato's Republic and educational scheme, and Aristotle's pedagogy.",
+    "anchor": "CHAPTER IX ATHENIAN EDUCATORS =Literature.=--_Bulkley_, Plato's Best Thoughts; _Schwegler_, History"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Spartan military education, its criticism, and the lawgivers Lycurgus and Pythagoras.",
+    "anchor": "CHAPTER X SPARTA =Literature.=--(See general literature for Greece.) _Sankey_, Spartan"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Roman education under Augustus: home, elementary and secondary schooling, practical higher training, and criticism.",
+    "anchor": "CHAPTER XI ROME =Literature.=--_Bryce_, The Holy Roman Empire; _Bury_, The"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Cicero, Seneca, Quintilian's principles and school, and Plutarch and Marcus Aurelius.",
+    "anchor": "CHAPTER XII ROMAN EDUCATORS =Literature.=--(See Literature, Chapter XI.) _Forsyth_, Life"
+   },
+   {
+    "i": 15,
+    "label": "Introduction",
+    "recap": "",
+    "note": "New principles from Christianity and the obstacles early Christians faced in educating their children.",
+    "anchor": "INTRODUCTION Oriental civilization was based on the theory that the"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Christ's life and character, and the methods that made him a great teacher.",
+    "anchor": "CHAPTER XIV THE GREAT TEACHER =Literature.=--The Bible; _Beecher_, Life of"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Key agencies of early Christian education: apostles, Church, monasteries, crusades, and Teutonic peoples.",
+    "anchor": "CHAPTER XV GENERAL VIEW OF THE FIRST PERIOD OF CHRISTIAN"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Catechumen and catechetical schools, with Chrysostom, Basil, Clement, and Origen.",
+    "anchor": "CHAPTER XVI THE FIRST CHRISTIAN SCHOOLS =Literature.=--_White_, Eighteen Christian Centuries;"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The struggle between pagan and Christian education, with Tertullian and Augustine.",
+    "anchor": "CHAPTER XVII CONFLICT BETWEEN PAGAN AND CHRISTIAN EDUCATION =Literature.=--_Lord_, Beacon"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Monasteries, the Benedictines, the seven liberal arts, and their benefits to civilization.",
+    "anchor": "CHAPTER XVIII MONASTIC EDUCATION =Literature.=--_Lord_, Beacon Lights; _Lecky_, History of"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Scholasticism's effort to reconcile philosophy with Christianity, its influence, benefits, and decline.",
+    "anchor": "CHAPTER XIX SCHOLASTICISM =Literature.=--_Fisher_, History of the Reformation; _Lord_, Beacon"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Charlemagne's character, his own learning, the palace school, and his general educational plans.",
+    "anchor": "CHAPTER XX CHARLEMAGNE =Literature.=--_Ferris_, Great Leaders; _Emerton_, Introduction to the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Alfred the Great's reign, his personal learning, and his educational work for England.",
+    "anchor": "CHAPTER XXI ALFRED THE GREAT =Literature.=--_Ferris_, Great Leaders; _Lord_, Beacon"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Knightly education in three periods, the education of women, and criticism of feudal education.",
+    "anchor": "CHAPTER XXII FEUDAL EDUCATION =Literature.=--_Stillé_, Studies in Mediaeval History; _Bulfinch_,"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Causes and main crusades, and their educational value.",
+    "anchor": "CHAPTER XXIII THE CRUSADES AS AN EDUCATIONAL MOVEMENT =Literature.=--_Michaud_, The"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Origins of the early universities, including Salerno, Bologna, and Paris, and their privileges.",
+    "anchor": "CHAPTER XXIV THE RISE OF THE UNIVERSITIES =Literature.=--_Laurie_, Rise of"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Mohammedan history, its five precepts, its schools and learning, and a summary of the Middle Ages.",
+    "anchor": "CHAPTER XXV MOHAMMEDAN EDUCATION =Literature.=--_Warner_, Library of the World's Best"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The Renaissance revival of learning, humanism in Italy, and its spread into Germany.",
+    "anchor": "CHAPTER XXVI THE RENAISSANCE =Literature.=--_Williams_, History of Modern Education; _Quick_,"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The Jesuit order, its schools and Ratio Studiorum, emulation and criticism, and the opposing Port Royalists.",
+    "anchor": "CHAPTER XXVII HUMANISTIC EDUCATORS =Literature.=--_Spofford_, Library of Historical Characters; _Symonds_,"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Ascham's double translation, Rabelais's realism, Montaigne's humane views, and a summary of sixteenth-century progress.",
+    "anchor": "CHAPTER XXVIII THE REFORMATION AS AN EDUCATIONAL INFLUENCE =Literature.=--_White_, Eighteen"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Thirty Years' War devastation, the political setting, and early compulsory school laws in Weimar and Gotha.",
+    "anchor": "CHAPTER XXIX OTHER PROTESTANT EDUCATORS The educational work of Luther"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Seventeenth-century reformers: Bacon, Ratke, Comenius, Milton, Locke, Fénelon, La Salle, and Rollin, with a summary.",
+    "anchor": "CHAPTER XXX THE JESUITS AND THEIR EDUCATION =Literature.=--_Draper_, Intellectual Development"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "The Pietist movement and Francke's orphan asylum, teacher training, and large institutions at Halle.",
+    "anchor": "CHAPTER XXXI OTHER EDUCATORS OF THE SIXTEENTH CENTURY =Literature.=--_H. M."
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Political gains of the eighteenth and nineteenth centuries: abolition of slavery, self-government, science, and religious freedom.",
+    "anchor": "CHAPTER XXXII EDUCATION DURING THE SEVENTEENTH CENTURY =Literature.=--_Taylor_, History of"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Rousseau's life, his Émile, his stage-by-stage pedagogy, and its praise and criticism.",
+    "anchor": "CHAPTER XXXIII EDUCATORS OF THE SEVENTEENTH CENTURY =Literature.=--_Church_, Bacon; _Macaulay_,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Basedow's Philanthropin at Dessau, why it failed, and Jacotot's method of mastery through fundamental types.",
+    "anchor": "CHAPTER XXXIV AUGUST HERMANN FRANCKE AND THE PIETISTS (1663-1727) =Literature.=--_Rein_,"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Pestalozzi's life, failed farm and industrial school, teaching at Stanz, Burgdorf, and Yverdon, and his principles.",
+    "anchor": "CHAPTER XXXV GENERAL VIEW OF THE EIGHTEENTH AND NINETEENTH CENTURIES =Literature.=--_Dyer_, Modern Europe; _Duruy_, The"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Froebel's early life, his time with Pestalozzi, and the founding and purpose of the kindergarten.",
+    "anchor": "CHAPTER XXXVI MODERN EDUCATORS =Literature.=--_Davidson_, Rousseau; _Graham_, Rousseau; _Morley_, Life"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Herbart's life, professorship, practice school at Königsberg, and work making pedagogy a science.",
+    "anchor": "CHAPTER XXXVII MODERN EDUCATORS (_Continued_) BASEDOW[128] (1723-1790) The name of"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Horace Mann's early life, his work as Massachusetts education secretary, his reports, and his advocacy of the common school.",
+    "anchor": "CHAPTER XXXVIII MODERN EDUCATORS (_Continued_) PESTALOZZI (1746-1827) =Literature.=--_De Guimps_, Pestalozzi,"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Prussian school administration, compulsory attendance, common and secondary schools, funding, and teacher training.",
+    "anchor": "CHAPTER XXXIX MODERN EDUCATORS (_Continued_) FROEBEL (1782-1852) =Literature.=--_Lange_, Collected Writings"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "French school administration, compulsory attendance, and school levels from mother schools through primary and higher schools.",
+    "anchor": "CHAPTER XL MODERN EDUCATORS--HERBART 278 1. Life. 2. Experience as"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLI MODERN EDUCATORS (_Continued_) HORACE MANN (1796-1859) =Literature.=--_Mrs. Mary"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLII THE SCHOOL SYSTEM OF GERMANY =Literature.=--_Parsons_, Prussian Schools"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIII THE SCHOOL SYSTEM OF FRANCE =Literature.=--_Parsons_, French Schools"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "England's school system: the laws of 1870, 1899 and 1903, local administration, attendance, funding, and teacher training and pensions.",
+    "anchor": "CHAPTER XLIV THE SCHOOL SYSTEM OF ENGLAND =Literature=.--_Sharpless_, English Education;"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "The United States school system: no national system, state and county administration, attendance, funding, and teacher shortages.",
+    "anchor": "CHAPTER XLV THE SCHOOL SYSTEM OF THE UNITED STATES =Literature.=--_Boone_,"
+   }
+  ]
+ }
+}

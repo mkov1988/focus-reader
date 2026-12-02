@@ -1,0 +1,127 @@
+{
+ "id": "60165",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era field named a place instead of a time, and one recap described events from before its part begins.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time",
+   "old": "American Southwest",
+   "new": "Mythic past, recorded 1880s–1890s"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "corn pair already made; part opens with new couple arriving",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The holy ones shape a first man and woman from ears of corn, and the Navaho people begin.",
+   "new": "Hastséyalti returns with Mirage Boy and Ground-heat Girl to join the corn-made pair, as the Navaho people begin.",
+   "anchor": "381. Early on the fourth morning after his departure Hastséyalti"
+  }
+ ],
+ "page": {
+  "hook": "Navaho origin legends of emergence from lower worlds, war gods, and wandering heroes.",
+  "era": "American Southwest",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "A plain, talky introduction gives way to brisk, ornate legends of tricks, monster hunts and trials, before the book closes with slower scholarly notes, song texts and music analysis.",
+  "pace": 3,
+  "cast": [
+   "Nayénezgani, the elder of two warrior brothers who hunts the monsters",
+   "Estsánatlehi, the Woman Who Changes, a revered goddess and mother figure",
+   "First Man, leader of the wanderers and a chief in the fourth world",
+   "Coyote, the trickster who steals, boasts and is repeatedly punished",
+   "Nohoílpi, a divine gambler who wins slaves and property from the Pueblos",
+   "Spider Woman, a grandmother spirit who gives charms and herbs to a poor Navaho"
+  ],
+  "themes": [
+   "Emergence",
+   "Monsters",
+   "Trickery",
+   "Creation",
+   "Journey"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Rising Through Lower Worlds",
+    "recap": "The first people leave their ruined first world and climb through the lower worlds, quarrelling and being driven out at each stop.",
+    "note": "",
+    "anchor": "136. At To`bilhaski'di (in the middle of the first world),"
+   },
+   {
+    "i": 1,
+    "label": "The Great Gambler",
+    "recap": "A divine gambler wins the Pueblos' property and people, and the Navahos must find a way to free them.",
+    "note": "",
+    "anchor": "209. Some time before, there had descended among the Pueblos,"
+   },
+   {
+    "i": 2,
+    "label": "Hiding the Boys",
+    "recap": "The women hide the two boys from the giant Yéitso, who comes searching for them and is sent off on a false trail.",
+    "note": "",
+    "anchor": "303. The next morning the women made a corncake and"
+   },
+   {
+    "i": 3,
+    "label": "A Plan for the Hunt",
+    "recap": "Nayénezgani's mother reluctantly tells where the monster Téelget lives, and the brothers plan how to approach him.",
+    "note": "",
+    "anchor": "330. When their rejoicings were done, Nayénezgani said to his"
+   },
+   {
+    "i": 4,
+    "label": "Meeting the Hard Powers",
+    "recap": "Nayénezgani goes to find Old Age, Cold, Poverty and Hunger, weighing whether each should be killed.",
+    "note": "",
+    "anchor": "361. Next morning he set out for the north, and"
+   },
+   {
+    "i": 5,
+    "label": "Corn People",
+    "recap": "The holy ones shape a first man and woman from ears of corn, and the Navaho people begin.",
+    "note": "",
+    "anchor": "381. Early on the fourth morning after his departure Hastséyalti"
+   },
+   {
+    "i": 6,
+    "label": "A Ruined Gambler Leaves",
+    "recap": "A gambler who has lost everything plans to abandon his family by sailing away in a hollowed cottonwood log.",
+    "note": "",
+    "anchor": "468. In the morning after this night of thought he"
+   },
+   {
+    "i": 7,
+    "label": "Eagles at Standing Rock",
+    "recap": "Two young men spot a rare war eagle, and the pueblo people send a poor Navaho down a cliff to seize its eaglets.",
+    "note": "",
+    "anchor": "557. Two young men, one from Kintyél and one from"
+   },
+   {
+    "i": 8,
+    "label": "Spider Woman's Errand",
+    "recap": "Spider Woman gives the Navaho hoops, a wand and herbs, then sends him to fight bumblebees and tumble-weeds for the Eagles.",
+    "note": "",
+    "anchor": "581. When he got inside, the Spider Woman showed him"
+   },
+   {
+    "i": 9,
+    "label": "Return to Kintyél",
+    "recap": "He goes back to Kintyél, whose people once left him to die, and offers a cure for the sickness they caught.",
+    "note": "",
+    "anchor": "594. After this he went to visit the pueblo of"
+   }
+  ]
+ }
+}

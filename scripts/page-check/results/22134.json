@@ -1,0 +1,548 @@
+{
+ "id": "22134",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes were missing for the preface and shifted one chapter off in parts 1-17 and 31-37; realigned them.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The editor's purpose in honoring the couple, with an opening tribute and dedication to pastors and workers.",
+   "anchor": "PREFACE. The present volume is a purely pastoral attempt, emanating"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the preface",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opening tribute poem and the editor's dedication of the memoirs to pastors and workers.",
+   "new": "Brief sketch of James Knowles's birth at sea, schooling, apprenticeship, church life, and travels.",
+   "anchor": "CHAPTER I. BRIEF SKETCH OF THE LIFE OF JAMES KNOWLES. \"God bless thee, bairn--my bonnie"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter I",
+   "index": 2,
+   "part_field": "note",
+   "old": "Brief sketch of James Knowles's birth, schooling, apprenticeship, church life, and travels.",
+   "new": "James Knowles's letters to his mother and pastor, and covenants of renewed devotion he recorded.",
+   "anchor": "CHAPTER II. CORRESPONDENCE AND COVENANTS. The following letter was written"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter II",
+   "index": 3,
+   "part_field": "note",
+   "old": "James Knowles's letters to his mother and pastor, and covenants of renewed devotion he recorded.",
+   "new": "Sermon texts James Knowles recorded in his diary from 1858, with notes on sermons he heard.",
+   "anchor": "CHAPTER III. SCRIPTURE TEXTS. 1858. \"I want a meek, a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter III",
+   "index": 4,
+   "part_field": "note",
+   "old": "Sermon texts James Knowles recorded in his diary, with notes on sermons he heard.",
+   "new": "Account of the couple's last hours, with friends' testimony to their faith.",
+   "anchor": "CHAPTER IV. THE LAST HOURS. I often feel impatient, And"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter IV",
+   "index": 5,
+   "part_field": "note",
+   "old": "Account of the couple's last hours and deaths, with friends' testimony to their faith.",
+   "new": "A sermon on the dead who die in the Lord, honoring Elder Knowles's labors.",
+   "anchor": "CHAPTER V. THE DEAD WHO DIE IN THE LORD.[2] \"And"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter V",
+   "index": 6,
+   "part_field": "note",
+   "old": "A sermon on the dead who die in the Lord, honoring Elder Knowles's labors.",
+   "new": "History of the Allen Street Presbyterian Church, its pastors, revivals, and Sabbath-schools.",
+   "anchor": "CHAPTER VI. A BRIEF HISTORICAL SKETCH OF THE ALLEN STREET PRESBYTERIAN CHURCH. How lovely is"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter VI",
+   "index": 7,
+   "part_field": "note",
+   "old": "History of the Allen Street Presbyterian Church, its pastors, revivals, and Sabbath-schools.",
+   "new": "Matilda Knowles's memoir begins: her Irish childhood, emigration, and early church work.",
+   "anchor": "CHAPTER VII. BRIEF MEMOIR OF MATILDA KNOWLES. They walk with"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter VII",
+   "index": 8,
+   "part_field": "note",
+   "old": "Matilda Knowles's memoir begins: orphaned Irish childhood, emigration, and early church work.",
+   "new": "Matilda's own account of the power of prayer, with editorial comments on her visits.",
+   "anchor": "CHAPTER VIII. THE VALUE OF PRAYER. Oh, teach me, Lord,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter VIII",
+   "index": 9,
+   "part_field": "note",
+   "old": "Matilda's diary on the power of prayer, with editorial comments on her visits.",
+   "new": "The story of William, a young consumptive man, and Matilda's care of him.",
+   "anchor": "CHAPTER IX. THE STORY OF WILLIAM THE CONSUMPTIVE. Oh, fill"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter IX",
+   "index": 10,
+   "part_field": "note",
+   "old": "The story of William, a young consumptive man, his conversion, and Matilda's care of him.",
+   "new": "Patient visiting, prayer, and the sowing of seed that brought sinners to Christ.",
+   "anchor": "CHAPTER X. SOWING AND REAPING. Sowing in the morning, sowing"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter X",
+   "index": 11,
+   "part_field": "note",
+   "old": "Patient visiting, prayer, and sowing of seed that brought sinners to Christ.",
+   "new": "Daily visits, sickness among the poor, and the ministry of the Bible woman.",
+   "anchor": "CHAPTER XI. DAILY MISSIONARY WORK. Shall He come and find"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XI",
+   "index": 12,
+   "part_field": "note",
+   "old": "Daily visits, sickness among the poor, and the ministry of the Bible woman.",
+   "new": "Destitute families and reformation, with editorial reflections on loving kindness.",
+   "anchor": "CHAPTER XII. DESTITUTION AND REFORMATION. Oh, use me Lord, use"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XII",
+   "index": 13,
+   "part_field": "note",
+   "old": "Destitute families and reformation, with editorial reflections on loving kindness.",
+   "new": "Small acts of faithfulness among tenement families, with commentary on her method.",
+   "anchor": "CHAPTER XIII. HER FAITHFULNESS IN LITTLE THINGS. There are small"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XIII",
+   "index": 14,
+   "part_field": "note",
+   "old": "Small acts of faithfulness among tenement families, with commentary on her method.",
+   "new": "The influence of kind words, the power of trust, and encouragement amid poverty.",
+   "anchor": "CHAPTER XIV. THE POWER OF INFLUENCE. I cannot do great"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XIV",
+   "index": 15,
+   "part_field": "note",
+   "old": "The influence of kind words, the power of trust, and encouragement amid poverty.",
+   "new": "Miscellaneous diary extracts: flower mission gifts, a converted Jewish girl, a forsaken German woman.",
+   "anchor": "CHAPTER XV. MISCELLANEOUS EXTRACTS FROM HER DIARY. Have you heard"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XV",
+   "index": 16,
+   "part_field": "note",
+   "old": "Miscellaneous diary extracts: flower mission gifts, a converted Jewish girl, a forsaken German woman.",
+   "new": "Visits to the poor and the encouragement she finds in God's provision.",
+   "anchor": "CHAPTER XVI. STRUGGLES AND TRIUMPHS. Oh! land of the blessed,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XVI",
+   "index": 17,
+   "part_field": "note",
+   "old": "Visits to the poor and the encouragement she finds in God's provision.",
+   "new": "Reflections on echoing Christ's life, and her work leading souls to Christ.",
+   "anchor": "CHAPTER XVII. LEADING SOULS TO CHRIST. Hark! through Nature's vast"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note does not match seaside chapter",
+   "index": 31,
+   "part_field": "note",
+   "old": "Consolation for households troubled by conflict, including a mixed Jewish-Christian family.",
+   "new": "A seaside outing for poor mothers and children, and Brainerd's account of revival among Indians.",
+   "anchor": "CHAPTER XXXI. SEA-SIDE EXCURSIONS FOR MOTHERS AND CHILDREN. Sure he,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXI",
+   "index": 32,
+   "part_field": "note",
+   "old": "A seaside outing for poor mothers and children, and Brainerd's account of revival among Indians.",
+   "new": "An intemperate wife who pledges to give up drink, and a man who finds joy in the Bible.",
+   "anchor": "CHAPTER XXXII. THE INTEMPERATE WIFE. If you cannot cross the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXII",
+   "index": 33,
+   "part_field": "note",
+   "old": "An intemperate wife who pledges to give up drink, and a man who finds joy in the Bible.",
+   "new": "A Jewish woman's change of mind and the missionary's love for children and prayer.",
+   "anchor": "CHAPTER XXXIII. HER LOVE OF CHILDREN AND OF PRAYING. He"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXIII",
+   "index": 34,
+   "part_field": "note",
+   "old": "A Jewish woman's change of mind and the missionary's love for children's Sunday-school work.",
+   "new": "A sermon on the conversion of children, and letters from Hammond and Bonar about young believers.",
+   "anchor": "CHAPTER XXXIV. CONVERSION OF CHILDREN. We are so helpless, Lord,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXIV",
+   "index": 35,
+   "part_field": "note",
+   "old": "A sermon on the conversion of children, and letters from Hammond and Bonar about young believers.",
+   "new": "Funeral sermon for Mr. and Mrs. Knowles, on gain in dying and a life of consecration.",
+   "anchor": "CHAPTER XXXV. ASLEEP IN JESUS.[6] Asleep in Jesus; blessed sleep,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXV",
+   "index": 36,
+   "part_field": "note",
+   "old": "Funeral sermon for Mr. and Mrs. Knowles, on gain in dying and a life of consecration.",
+   "new": "Testimonial letters and resolutions from churches, pastors, and friends praising the couple's labors.",
+   "anchor": "CHAPTER XXXVI. TESTIMONIALS AND LETTERS OF CONDOLENCE. I've found a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter XXXVI",
+   "index": 37,
+   "part_field": "note",
+   "old": "Testimonial letters and resolutions from churches, pastors, and friends praising the couple's labors.",
+   "new": "Closing reflections on the lasting lesson of the couple's example.",
+   "anchor": "CONCLUSION. Oh, could I flow like thee, and make thy"
+  }
+ ],
+ "page": {
+  "hook": "A devout memoir of an Irish-born printer and his tireless missionary wife, tracing decades of faith and charity in old New York.",
+  "era": "1800s New York",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Short diary entries, scripture and sermon-like commentary alternate at an unhurried, reflective pace, in plain but ornate devotional prose.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "charity",
+   "prayer",
+   "devotion",
+   "mission"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. The present volume is a purely pastoral attempt, emanating"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Opening tribute poem and the editor's dedication of the memoirs to pastors and workers.",
+    "anchor": "CHAPTER I. BRIEF SKETCH OF THE LIFE OF JAMES KNOWLES. \"God bless thee, bairn--my bonnie"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Brief sketch of James Knowles's birth, schooling, apprenticeship, church life, and travels.",
+    "anchor": "CHAPTER II. CORRESPONDENCE AND COVENANTS. The following letter was written"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "James Knowles's letters to his mother and pastor, and covenants of renewed devotion he recorded.",
+    "anchor": "CHAPTER III. SCRIPTURE TEXTS. 1858. \"I want a meek, a"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Sermon texts James Knowles recorded in his diary, with notes on sermons he heard.",
+    "anchor": "CHAPTER IV. THE LAST HOURS. I often feel impatient, And"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Account of the couple's last hours and deaths, with friends' testimony to their faith.",
+    "anchor": "CHAPTER V. THE DEAD WHO DIE IN THE LORD.[2] \"And"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "A sermon on the dead who die in the Lord, honoring Elder Knowles's labors.",
+    "anchor": "CHAPTER VI. A BRIEF HISTORICAL SKETCH OF THE ALLEN STREET PRESBYTERIAN CHURCH. How lovely is"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "History of the Allen Street Presbyterian Church, its pastors, revivals, and Sabbath-schools.",
+    "anchor": "CHAPTER VII. BRIEF MEMOIR OF MATILDA KNOWLES. They walk with"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Matilda Knowles's memoir begins: orphaned Irish childhood, emigration, and early church work.",
+    "anchor": "CHAPTER VIII. THE VALUE OF PRAYER. Oh, teach me, Lord,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Matilda's diary on the power of prayer, with editorial comments on her visits.",
+    "anchor": "CHAPTER IX. THE STORY OF WILLIAM THE CONSUMPTIVE. Oh, fill"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The story of William, a young consumptive man, his conversion, and Matilda's care of him.",
+    "anchor": "CHAPTER X. SOWING AND REAPING. Sowing in the morning, sowing"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Patient visiting, prayer, and sowing of seed that brought sinners to Christ.",
+    "anchor": "CHAPTER XI. DAILY MISSIONARY WORK. Shall He come and find"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Daily visits, sickness among the poor, and the ministry of the Bible woman.",
+    "anchor": "CHAPTER XII. DESTITUTION AND REFORMATION. Oh, use me Lord, use"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Destitute families and reformation, with editorial reflections on loving kindness.",
+    "anchor": "CHAPTER XIII. HER FAITHFULNESS IN LITTLE THINGS. There are small"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Small acts of faithfulness among tenement families, with commentary on her method.",
+    "anchor": "CHAPTER XIV. THE POWER OF INFLUENCE. I cannot do great"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The influence of kind words, the power of trust, and encouragement amid poverty.",
+    "anchor": "CHAPTER XV. MISCELLANEOUS EXTRACTS FROM HER DIARY. Have you heard"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Miscellaneous diary extracts: flower mission gifts, a converted Jewish girl, a forsaken German woman.",
+    "anchor": "CHAPTER XVI. STRUGGLES AND TRIUMPHS. Oh! land of the blessed,"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Visits to the poor and the encouragement she finds in God's provision.",
+    "anchor": "CHAPTER XVII. LEADING SOULS TO CHRIST. Hark! through Nature's vast"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "A dying mother's concern for her daughter, and an abusive husband who promises to stop drinking.",
+    "anchor": "CHAPTER XVIII. THE DYING MOTHER AND THE INTEMPERATE HUSBAND. I"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Thanks to wealthy supporters, including Mrs. Harper, and a letter from Mrs. Sibley.",
+    "anchor": "CHAPTER XIX. HELP AND LOVING KINDNESS. Oh, give Thine own"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Reaching parents through children, and a rough father who begins reading the Bible.",
+    "anchor": "CHAPTER XX. REACHING THE HEART. Jesus, let me thus be"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "A hard winter of visits to the poor, with reflections on faith and labor.",
+    "anchor": "CHAPTER XXI. WINTER LIFE AND SCENES. Shall He come and"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Bible distribution among poor, Catholic, and Jewish families, and a Beecher quotation on joy.",
+    "anchor": "CHAPTER XXII. CIRCULATING THE SCRIPTURES. O land of the blessed,"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Origin and spread of the Ninety and Nine hymn, and the parable of the lost sheep.",
+    "anchor": "CHAPTER XXIII. THE NINETY AND NINE. When he lived on"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Hopeful cases of families won through aid and prayer, and a diary of answered prayers.",
+    "anchor": "CHAPTER XXIV. ANSWERED PRAYER. I want to go home, to"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Warnings against idolatry, and a pastor's reflection on comforting bereaved parents.",
+    "anchor": "CHAPTER XXV. THE SIN OF IDOLATRY. It is not that"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Luther's revival of Scripture, and a woman who turns from fortune-telling to church.",
+    "anchor": "CHAPTER XXVI. PEACE THROUGH BELIEVING. Oh, the unsearchable riches of"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The joy of believing in God's love, and work among Jewish families who come to faith.",
+    "anchor": "CHAPTER XXVII. DRAWN BY THE CORDS OF LOVE. Blest Saviour,"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Bibles given to Catholic and Jewish families, and a church member's reformed life.",
+    "anchor": "CHAPTER XXVIII. LOVE FOR THE HEBREWS. A weeping sinner kneels,"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Efforts among Jews and the poor, with reflections on thankfulness and God's provision.",
+    "anchor": "CHAPTER XXIX. THANKFULNESS TO GOD. He is a whole Christ--He"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "A missionary who lost touch with a woman and later found her dying in faith.",
+    "anchor": "CHAPTER XXX. LOST, BUT FOUND. Love of Christ, amazing love!"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Consolation for households troubled by conflict, including a mixed Jewish-Christian family.",
+    "anchor": "CHAPTER XXXI. SEA-SIDE EXCURSIONS FOR MOTHERS AND CHILDREN. Sure he,"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "A seaside outing for poor mothers and children, and Brainerd's account of revival among Indians.",
+    "anchor": "CHAPTER XXXII. THE INTEMPERATE WIFE. If you cannot cross the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "An intemperate wife who pledges to give up drink, and a man who finds joy in the Bible.",
+    "anchor": "CHAPTER XXXIII. HER LOVE OF CHILDREN AND OF PRAYING. He"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "A Jewish woman's change of mind and the missionary's love for children's Sunday-school work.",
+    "anchor": "CHAPTER XXXIV. CONVERSION OF CHILDREN. We are so helpless, Lord,"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "A sermon on the conversion of children, and letters from Hammond and Bonar about young believers.",
+    "anchor": "CHAPTER XXXV. ASLEEP IN JESUS.[6] Asleep in Jesus; blessed sleep,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Funeral sermon for Mr. and Mrs. Knowles, on gain in dying and a life of consecration.",
+    "anchor": "CHAPTER XXXVI. TESTIMONIALS AND LETTERS OF CONDOLENCE. I've found a"
+   },
+   {
+    "i": 37,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Testimonial letters and resolutions from churches, pastors, and friends praising the couple's labors.",
+    "anchor": "CONCLUSION. Oh, could I flow like thee, and make thy"
+   }
+  ]
+ }
+}

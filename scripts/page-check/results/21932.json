@@ -1,0 +1,168 @@
+{
+ "id": "21932",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook treated a four-story collection as one novel. One cast line gave away a secret. Three recaps were wrong, mismatched or spoiled their part.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "The book is four separate tales, not one novel about a critic.",
+   "old": "A young critic becomes obsessed with the hidden meaning a celebrated novelist claims runs secretly through all his work.",
+   "new": "Four tales of literary London and private obsession: a novelist's hidden meaning, a beauty's portrait, a writer's struggle, and an uncanny meeting."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Gives away the secret her story turns on.",
+   "index": 2,
+   "old": "Flora Saunt, beautiful young woman with a hidden eyesight problem",
+   "new": "Flora Saunt, dazzling young beauty the narrator meets at Folkestone"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Limbert is himself the editor, and the recap hints at the outcome.",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Jane Highmore reports on trouble at Limbert's magazine, where a quarrel with the editor has put his position in doubt.",
+   "new": "The narrator weighs what to tell Limbert about his new book, while Jane Highmore brings word of trouble at his magazine.",
+   "anchor": "If something less had depended on my impression I daresay"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "She has kept the two apart, not arranged their meeting.",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A new narrator, engaged to a man who once saw his mother's ghost, tries to manage a meeting with a woman who saw her father's.",
+   "new": "The narrator, engaged to a man who once saw his mother's apparition, has secretly kept him from meeting a woman who saw her father's.",
+   "anchor": "When accordingly at five she presented herself I naturally felt"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the part's central turn.",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The narrator visits her fiancé's rooms with grave news, and he insists he saw the other woman that same evening.",
+   "new": "The narrator brings her fiancé news of the other woman's death, and his response unsettles her deeply.",
+   "anchor": "He broke it presently by saying: “There’s absolutely no doubt"
+  }
+ ],
+ "page": {
+  "hook": "A young critic becomes obsessed with the hidden meaning a celebrated novelist claims runs secretly through all his work.",
+  "era": "Literary London, 1890s",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Ornate and talky, with long reflective digressions and action carried mostly by conversation and memory, though the closing scenes sharpen into tense, confrontational exchanges.",
+  "pace": 2,
+  "cast": [
+   "Hugh Vereker, celebrated novelist who hints at a hidden design in all his books",
+   "George Corvick, the narrator's clever critic friend, keen to find Vereker's secret",
+   "Flora Saunt, beautiful young woman with a hidden eyesight problem",
+   "Geoffrey Dawling, awkward young admirer of Flora",
+   "Ray Limbert, struggling novelist the narrator champions",
+   "Mrs. Highmore, prolific novelist who asks the narrator for a review"
+  ],
+  "themes": [
+   "art",
+   "obsession",
+   "secrecy",
+   "ambition",
+   "jealousy"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Review to Write",
+    "recap": "Corvick asks the narrator to review a new novel by the celebrated Hugh Vereker, and the narrator eagerly accepts, confident of his own perceptiveness.",
+    "note": "",
+    "anchor": "I had done a few things and earned a few"
+   },
+   {
+    "i": 1,
+    "label": "A Distant Commission",
+    "recap": "Corvick takes a journalistic post far abroad, and the narrator wonders whether his interest in the novelist Gwendolen Erme is cooling.",
+    "note": "",
+    "anchor": "Six months after Vereker had left England George Corvick, who"
+   },
+   {
+    "i": 2,
+    "label": "Summer at Folkestone",
+    "recap": "A painter back from town meets the striking Flora Saunt and hears gossip about the unsuitable company she keeps.",
+    "note": "",
+    "anchor": "I had been all summer working hard in town and"
+   },
+   {
+    "i": 3,
+    "label": "A Shy Admirer",
+    "recap": "Geoffrey Dawling, an awkward young man, comes to buy a portrait of Flora, and his devotion begins to draw the narrator in.",
+    "note": "",
+    "anchor": "One day in the course of the following June there"
+   },
+   {
+    "i": 4,
+    "label": "A Favour Requested",
+    "recap": "Mrs. Highmore asks the narrator to write a notice of her new novel, which recalls the struggles of his old friend Ray Limbert.",
+    "note": "",
+    "anchor": "Mrs. Highmore’s errand this morning was odd enough to deserve"
+   },
+   {
+    "i": 5,
+    "label": "A Practical Plan",
+    "recap": "Limbert takes an editorship to secure his family's income, but the narrator suspects the arrangement will cost him dearly as an artist.",
+    "note": "",
+    "anchor": "It was bang upon this completeness all the same that"
+   },
+   {
+    "i": 6,
+    "label": "One Long Night",
+    "recap": "The narrator reads Limbert's new novel overnight, dazzled by its brilliance and uneasy about whether anyone will buy it.",
+    "note": "",
+    "anchor": "I held my breath accordingly; I did more--I closed my"
+   },
+   {
+    "i": 7,
+    "label": "News From a Friend",
+    "recap": "Jane Highmore reports on trouble at Limbert's magazine, where a quarrel with the editor has put his position in doubt.",
+    "note": "",
+    "anchor": "If something less had depended on my impression I daresay"
+   },
+   {
+    "i": 8,
+    "label": "Years of Trying",
+    "recap": "Limbert keeps reaching for popular success while holding to his own standards, and the narrator watches him withdraw to the country with his family.",
+    "note": "",
+    "anchor": "A few months were sufficient to show how right I"
+   },
+   {
+    "i": 9,
+    "label": "A Note at Five",
+    "recap": "A new narrator, engaged to a man who once saw his mother's ghost, tries to manage a meeting with a woman who saw her father's.",
+    "note": "",
+    "anchor": "When accordingly at five she presented herself I naturally felt"
+   },
+   {
+    "i": 10,
+    "label": "Rooms at Night",
+    "recap": "The narrator visits her fiancé's rooms with grave news, and he insists he saw the other woman that same evening.",
+    "note": "",
+    "anchor": "He broke it presently by saying: “There’s absolutely no doubt"
+   },
+   {
+    "i": 11,
+    "label": "A Choice Demanded",
+    "recap": "Jealousy takes hold, and the narrator presses her fiancé to say where his loyalty lies.",
+    "note": "",
+    "anchor": "Mine were assuredly urgent, but I found as the days"
+   }
+  ]
+ }
+}
