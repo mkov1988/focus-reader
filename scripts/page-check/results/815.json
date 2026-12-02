@@ -4,16 +4,39 @@
  "checked": "2026-12-02",
  "listed": true,
  "summary": "Four part titles were broken: one taken from a footnote fragment and three cut off mid-phrase. Everything else is fine.",
- "fixes": [],
- "droppedFixes": [
+ "fixes": [
   {
    "field": "part",
-   "index": 5,
-   "part_field": "label",
    "kind": "broken",
    "why": "title copied from a footnote fragment, not a chapter title",
-   "new": "Chapter V — Necessity Of Examining The Condition Of The States—Part II"
+   "index": 5,
+   "part_field": "label",
+   "old": "Chap III — Section 3",
+   "new": "Chapter V — Necessity Of Examining The Condition Of The States—Part II",
+   "anchor": "chap. III. Section 3.] r [ Thus, for example, a"
   },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 17,
+   "part_field": "label",
+   "old": "Chapter XVII — Principal Causes Maintaining The Democratic",
+   "new": "Chapter XVII — Principal Causes Maintaining The Democratic Republic—Part I",
+   "anchor": "Chapter XVII: Principal Causes Maintaining The Democratic Republic—Part I Principal"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 18,
+   "part_field": "label",
+   "old": "Chapter XVIII — Future Condition Of Three Races In The United",
+   "new": "Chapter XVIII — Future Condition Of Three Races In The United States—Part I",
+   "anchor": "Chapter XVIII: Future Condition Of Three Races In The United States—Part I The Present And"
+  }
+ ],
+ "droppedFixes": [
   {
    "field": "part",
    "index": 9,
@@ -21,22 +44,6 @@
    "kind": "broken",
    "why": "title cut off mid-phrase",
    "new": "Chapter IX — Why The People May Strictly Be Said To Govern In The United States"
-  },
-  {
-   "field": "part",
-   "index": 17,
-   "part_field": "label",
-   "kind": "broken",
-   "why": "title cut off mid-phrase",
-   "new": "Chapter XVII — Principal Causes Maintaining The Democratic Republic—Part I"
-  },
-  {
-   "field": "part",
-   "index": 18,
-   "part_field": "label",
-   "kind": "broken",
-   "why": "title cut off mid-phrase",
-   "new": "Chapter XVIII — Future Condition Of Three Races In The United States—Part I"
   }
  ],
  "page": {

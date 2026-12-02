@@ -232,10 +232,16 @@ function ask(prompt) {
                 for (const u of Object.values(r.modelUsage ?? {})) {
                     usage.calls += 1; usage.input += (u.inputTokens ?? 0) + (u.cacheCreationInputTokens ?? 0); usage.cacheRead += u.cacheReadInputTokens ?? 0; usage.output += u.outputTokens ?? 0;
                 }
-                if (r.is_error && /limit/i.test(String(r.result))) limitHit = true;
+                if (r.is_error && /limit/i.test(String(r.result))) {
+                    if (!limitHit) console.log(`  limit: ${String(r.result).slice(0, 300)}`);
+                    limitHit = true;
+                }
                 resolve(r.is_error ? null : String(r.result ?? ''));
             } catch {
-                if (/hit your .*limit|usage limit/i.test(out)) limitHit = true;
+                if (/hit your .*limit|usage limit/i.test(out)) {
+                    if (!limitHit) console.log(`  limit: ${out.slice(0, 300)}`);
+                    limitHit = true;
+                }
                 resolve(null);
             }
         });

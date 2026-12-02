@@ -1,0 +1,102 @@
+{
+ "id": "1524",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era field named a place instead of a time period; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "gives a place, not an era",
+   "old": "Royal castle at Elsinore, Denmark",
+   "new": "Renaissance-era Danish royal court"
+  }
+ ],
+ "page": {
+  "hook": "Two sentinels keep a cold midnight watch at Elsinore, where a dreaded apparition has appeared again to the guard.",
+  "era": "Royal castle at Elsinore, Denmark",
+  "voice": "play",
+  "moods": [
+   "eerie",
+   "tragic"
+  ],
+  "pacing": "Blank verse with long soliloquies and quick exchanges between courtiers, so it is eventful but often talky and ornate.",
+  "pace": 3,
+  "cast": [
+   "Hamlet, Prince of Denmark, the dead king's brooding, grieving son",
+   "Claudius, the King, Hamlet's uncle who has taken the throne",
+   "Gertrude, the Queen, Hamlet's mother, married again soon after her husband's death",
+   "Horatio, Hamlet's scholarly friend from Wittenberg",
+   "Polonius, the Lord Chamberlain, a meddling courtier",
+   "Ophelia, Polonius's daughter, whom Hamlet has courted"
+  ],
+  "themes": [
+   "revenge",
+   "madness",
+   "grief",
+   "corruption",
+   "mortality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The watch on the battlements",
+    "recap": "Two sentries change the midnight watch on the Elsinore platform, uneasy about strange sightings they have made on earlier nights.",
+    "note": "",
+    "anchor": "’Tis now struck twelve. Get thee to bed, Francisco."
+   },
+   {
+    "i": 1,
+    "label": "A figure comes again",
+    "recap": "Horatio is called to the platform to see the apparition for himself and tries to make it speak.",
+    "note": "",
+    "anchor": "Looks it not like the King? Mark it, Horatio."
+   },
+   {
+    "i": 2,
+    "label": "Hamlet alone with his grief",
+    "recap": "Hamlet, alone, wishes he could die, disgusted that his mother remarried so soon after his father's death.",
+    "note": "",
+    "anchor": "O that this too too solid flesh would melt,"
+   },
+   {
+    "i": 3,
+    "label": "Following the silent spirit",
+    "recap": "Hamlet follows a beckoning figure to a remote part of the castle, against the pleas of his friends.",
+    "note": "",
+    "anchor": "Whither wilt thou lead me? Speak, I’ll go no further."
+   },
+   {
+    "i": 4,
+    "label": "Trouble in the queen's chamber",
+    "recap": "Hamlet confronts his mother in her private chamber, and the talk between them turns violent.",
+    "note": "",
+    "anchor": "O what a rash and bloody deed is this!"
+   },
+   {
+    "i": 5,
+    "label": "Laertes demands the truth",
+    "recap": "Laertes bursts in on the King, angry and demanding answers about what has happened in Denmark.",
+    "note": "",
+    "anchor": "How came he dead? I’ll not be juggled with."
+   },
+   {
+    "i": 6,
+    "label": "A match at court",
+    "recap": "The court gathers to watch a fencing match between Hamlet and Laertes, with a wager laid on the result.",
+    "note": "",
+    "anchor": "Come, Hamlet, come, and take this hand from me."
+   },
+   {
+    "i": 7,
+    "label": "The last stretch",
+    "recap": "Horatio is left to explain events to those who arrive, as a foreign prince reaches the Danish court.",
+    "note": "",
+    "anchor": "Now cracks a noble heart. Good night, sweet prince,"
+   }
+  ]
+ }
+}
