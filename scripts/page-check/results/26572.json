@@ -1,0 +1,93 @@
+{
+ "id": "26572",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were cut-off quotations, one note was cut off, and the last note described essays that come before that part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off quotation",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — Joinville Says, “I Send The Book To You, That You And Your",
+   "new": "Joinville and St. Louis",
+   "anchor": "introduction Joinville says, “I send the book to you, that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is cut off mid-list",
+   "index": 1,
+   "part_field": "note",
+   "old": "Joinville's life, his neglected manuscripts, the French of his chronicle, and his frank portrait of St. Louis; also essays on Chasot, Shakespeare, Bacon and",
+   "new": "Joinville's life, manuscripts, French and portrait of St. Louis; then essays on Chasot, Shakespeare, Bacon, Cornwall, Bunsen's Memoirs and his earlier letters.",
+   "anchor": "introduction Joinville says, “I send the book to you, that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from a letter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — I Have Received Thomson’S “Bampton Lectures.” Where Does",
+   "new": "Bunsen's Letters, Continued",
+   "anchor": "conclusion. I have received Thomson’s “Bampton Lectures.” Where does _rife_"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins mid-way through the letters, after the Cornish essays",
+   "index": 2,
+   "part_field": "note",
+   "old": "Essays on Cornish place-names and the Jews, a review of Bunsen's Memoirs, and Bunsen's letters to Müller, 1848–1859.",
+   "new": "The rest of Bunsen's letters to Müller, from late 1853 on: Oxford printing, scholarship, religion and politics.",
+   "anchor": "conclusion. I have received Thomson’s “Bampton Lectures.” Where does _rife_"
+  }
+ ],
+ "page": {
+  "hook": "Max Muller's essays on German literature, Cornish antiquities and Bunsen's letters, written for English readers.",
+  "era": "Germany and England, 1800s",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Learned, discursive essay prose with long historical digressions, quoted passages and translated poems; the Bunsen letters move more briskly, though subjects shift often.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "literature",
+   "language",
+   "antiquity",
+   "friendship",
+   "scholarship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume III",
+    "recap": "",
+    "note": "Opens with the dedication to Palgrave, then essays on German literature, old love-songs, Schiller, Wilhelm Müller and Schleswig-Holstein's Low German poets.",
+    "anchor": "VOLUME III. ESSAYS ON LITERATURE, BIOGRAPHY, AND ANTIQUITIES. NEW YORK:"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — Joinville Says, “I Send The Book To You, That You And Your",
+    "recap": "",
+    "note": "Joinville's life, his neglected manuscripts, the French of his chronicle, and his frank portrait of St. Louis; also essays on Chasot, Shakespeare, Bacon and",
+    "anchor": "introduction Joinville says, “I send the book to you, that"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — I Have Received Thomson’S “Bampton Lectures.” Where Does",
+    "recap": "",
+    "note": "Essays on Cornish place-names and the Jews, a review of Bunsen's Memoirs, and Bunsen's letters to Müller, 1848–1859.",
+    "anchor": "conclusion. I have received Thomson’s “Bampton Lectures.” Where does _rife_"
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "id": "26629",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era named places instead of a time, and several notes gave away how their anecdotes end.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names places, not a time period",
+   "old": "Europe and beyond, folklore accounts",
+   "new": "Early 1900s, drawing on older lore"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away how the anecdote ends",
+   "index": 4,
+   "part_field": "note",
+   "old": "Covers exorcism rites and a failed attempt on a Russian château where a widow's husband and servants were suspected.",
+   "new": "Covers exorcism rites and an attempt on a Russian château where a widow's household was suspected.",
+   "anchor": "CHAPTER V WERWOLVES AND EXORCISM In the preceding chapter I"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals deaths in the tale",
+   "index": 8,
+   "part_field": "note",
+   "old": "German werwolves of the Harz, centred on a forest meeting with a seductive pair and a family's deaths.",
+   "new": "German werwolves of the Harz, centred on a forest meeting with a seductive pair.",
+   "anchor": "CHAPTER IX WERWOLVES IN GERMANY No country in the world"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the tale's outcome",
+   "index": 14,
+   "part_field": "note",
+   "old": "Norwegian and Swedish rites for becoming a werwolf, and Liso's tale of sacrificing her children.",
+   "new": "Norwegian and Swedish rites for becoming a werwolf, and the tale of Liso and her children.",
+   "anchor": "CHAPTER XV WERWOLVES IN NORWAY AND SWEDEN As in Denmark,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals a killing in the tale",
+   "index": 15,
+   "part_field": "note",
+   "old": "Icelandic dual metamorphosis, a Lapland werwolf family, and a Finnish hag who kills a boy.",
+   "new": "Icelandic dual metamorphosis, a Lapland werwolf family, and a Finnish hag's tale.",
+   "anchor": "CHAPTER XVI WERWOLVES IN ICELAND, LAPLAND, AND FINLAND The Bersekir"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals how the marriage turns out",
+   "index": 16,
+   "part_field": "note",
+   "old": "Russian and Siberian werwolves, their invocation rites, and Ivan's ruinous marriage to Breda.",
+   "new": "Russian and Siberian werwolves, their invocation rites, and the tale of Ivan and Breda.",
+   "anchor": "CHAPTER XVII THE WERWOLF IN RUSSIA AND SIBERIA The ideal"
+  }
+ ],
+ "page": {
+  "hook": "A careful inquiry into what a werwolf is, and why belief in such creatures has taken so many forms.",
+  "era": "Europe and beyond, folklore accounts",
+  "voice": "other",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Talky and ornate, with long arguments and footnotes broken up by brisk, vivid anecdotes from country after country; the survey is steady rather than urgent.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "werwolves",
+   "superstition",
+   "spirits",
+   "folklore",
+   "metamorphosis"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines the werwolf, weighs sceptical views, and proposes that lycanthropy comes from malevolent spirits rather than mere delusion.",
+    "anchor": "CHAPTER I WHAT IS A WERWOLF? What is a werwolf?"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Compares wer-tigers and wer-leopards with werwolves, including an Indian totem tale and an Arawak story of children and jaguars.",
+    "anchor": "CHAPTER II WERWOLF METAMORPHOSIS COMPARED WITH OTHER BRANCHES OF LYCANTHROPY"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Separates lycanthropy from reincarnation and recounts a wolf-like pursuer met by a carriage in an Estonian forest.",
+    "anchor": "CHAPTER III THE SPIRITS OF WERWOLVES It seems that there"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Describes rites for gaining lycanthropy, then tells of a Montenegrin guide who tried to use a haunted stream.",
+    "anchor": "CHAPTER IV HOW TO BECOME A WERWOLF As I have"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers exorcism rites and a failed attempt on a Russian château where a widow's husband and servants were suspected.",
+    "anchor": "CHAPTER V WERWOLVES AND EXORCISM In the preceding chapter I"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Collects British and Irish werwolf sightings, old chronicle references, and a family haunted in a Cumberland villa.",
+    "anchor": "CHAPTER VI THE WERWOLF IN THE BRITISH ISLES It is"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "French werwolf tales, including an abbot's rescue, a Huguenot minister's kindness, and a Blois witchcraft revenge.",
+    "anchor": "CHAPTER VII THE WERWOLF IN FRANCE In no country has"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "French trials, the Sergeant Bertrand grave case, and how werwolves differ from vampires and ghouls.",
+    "anchor": "CHAPTER VIII WERWOLVES AND VAMPIRES AND GHOULS Throughout the Middle"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "German werwolves of the Harz, centred on a forest meeting with a seductive pair and a family's deaths.",
+    "anchor": "CHAPTER IX WERWOLVES IN GERMANY No country in the world"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "A Harz brook that bewitches those who drink it, Countess Hilda von Breber's curse, and a grim Magdeburg search.",
+    "anchor": "CHAPTER X A LYCANTHROPOUS BROOK IN THE HARZ MOUNTAINS; OR,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Austrian and Balkan werwolf flowers, the Kloska children's tragedy, and a Tyrolean tale of a diamond tiara.",
+    "anchor": "CHAPTER XI WERWOLVES IN AUSTRIA-HUNGARY AND THE BALKAN PENINSULA THE"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Spanish werwolves are mostly male and hereditary; opens the Pamplona hotel story of a man pursuing a mysterious lady.",
+    "anchor": "CHAPTER XII THE WERWOLF IN SPAIN Werwolves are, perhaps, rather"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Werwolf beliefs, exorcism methods and cases in Belgium and the Netherlands, including a dying Burgomaster.",
+    "anchor": "CHAPTER XIII THE WERWOLF IN BELGIUM AND THE NETHERLANDS Belgium"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Danish werwolves and maras, with tales of husbands exposed and a nightmare-haunting case.",
+    "anchor": "CHAPTER XIV THE WERWOLVES AND MARAS OF DENMARK Since so"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Norwegian and Swedish rites for becoming a werwolf, and Liso's tale of sacrificing her children.",
+    "anchor": "CHAPTER XV WERWOLVES IN NORWAY AND SWEDEN As in Denmark,"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Icelandic dual metamorphosis, a Lapland werwolf family, and a Finnish hag who kills a boy.",
+    "anchor": "CHAPTER XVI WERWOLVES IN ICELAND, LAPLAND, AND FINLAND The Bersekir"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Russian and Siberian werwolves, their invocation rites, and Ivan's ruinous marriage to Breda.",
+    "anchor": "CHAPTER XVII THE WERWOLF IN RUSSIA AND SIBERIA The ideal"
+   }
+  ]
+ }
+}

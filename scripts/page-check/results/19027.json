@@ -1,0 +1,133 @@
+{
+ "id": "19027",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era described only the opening test, not the Venus story; one recap did not match its part and gave away its outcome.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening test; the book is about trouble on Venus",
+   "old": "A cadet's final space test becomes a race for unit honors aboard a rocket cruiser high above Earth.",
+   "new": "Space Cadet Tom Corbett and his unit-mates join a gruff Solar Guard major to investigate a secret armed movement in the jungles of Venus."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most of the book takes place on Venus, not in Earth orbit",
+   "old": "Earth orbit, future space academy",
+   "new": "Far future, Venus and Space Academy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with Connel outside the building; the recap also tells how it turns out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Tom and Roger find themselves face to face with the man behind the Nationalists, who forces them into a secret tunnel.",
+   "new": "Tom and Roger have not come out of the administration building, and Connel and Astro must decide whether to storm it.",
+   "anchor": "\"It's been fifteen minutes,\" announced Connel, \"and they haven't come"
+  }
+ ],
+ "page": {
+  "hook": "A cadet's final space test becomes a race for unit honors aboard a rocket cruiser high above Earth.",
+  "era": "Earth orbit, future space academy",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk and eventful, with short scenes, quick dialogue and frequent action; the jungle travel and planning run a little talkier before a fast, gunfire-filled battle.",
+  "pace": 4,
+  "cast": [
+   "Tom Corbett, curly-haired command cadet of the Polaris unit",
+   "Roger Manning, blond radar and communications cadet of the Polaris unit",
+   "Astro, huge Venusian power-deck cadet of the Polaris unit",
+   "Major Lou Connel, gruff, hard-bitten senior Solar Guard line officer",
+   "Commander Walters, commandant of Space Academy and the Solar Guard",
+   "Captain Steve Strong, Solar Guard officer and the Polaris's regular skipper"
+  ],
+  "themes": [
+   "loyalty",
+   "duty",
+   "rebellion",
+   "teamwork",
+   "courage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Final Test Under Way",
+    "recap": "Tom Corbett's Polaris unit faces a blindfolded orientation test that will decide which unit takes the term's top honors at Space Academy.",
+    "note": "",
+    "anchor": "Seated in front of the scanner screen on the control"
+   },
+   {
+    "i": 1,
+    "label": "Council Weighs a Report",
+    "recap": "Academy and Solar Guard leaders debate whether to investigate a secret group on Venus, and Major Connel volunteers to go.",
+    "note": "",
+    "anchor": "Commander Walters sat in his office, high up in the"
+   },
+   {
+    "i": 2,
+    "label": "A Problem on the Hull",
+    "recap": "Roger notices something unusual clamped to the Polaris, and Connel's crew must work out what it is before the ship is in danger.",
+    "note": "",
+    "anchor": "Tom and Connel arrived on the jet-boat deck to find"
+   },
+   {
+    "i": 3,
+    "label": "Visitors at the Plantation",
+    "recap": "A squadron of helmeted, green-clad men lands at Sinclair's plantation and marches on the house, where Connel is trying to protect the planter.",
+    "note": "",
+    "anchor": "Suddenly the hot wilting silence around the house was shattered"
+   },
+   {
+    "i": 4,
+    "label": "Trouble at Headquarters",
+    "recap": "Commander Walters confronts someone in his own office while Tom races to warn the fleet, and the situation on Venus turns grave.",
+    "note": "",
+    "anchor": "\"Bring that dirty little space crawler in here!\" Captain Strong"
+   },
+   {
+    "i": 5,
+    "label": "Noon Approaches",
+    "recap": "Astro and Connel break into the enemy communications building to put its radar out of action before the planned strike hour.",
+    "note": "",
+    "anchor": "Astro and Major Connel were crouched behind a pile of"
+   },
+   {
+    "i": 6,
+    "label": "Fleet Against Fleet",
+    "recap": "Strong's Solar Guard squadrons engage the Nationalist cruisers, but the enemy may still have forces in reserve.",
+    "note": "",
+    "anchor": "\"Bandit at three o'clock--range twenty miles!\" Aboard the command ship"
+   },
+   {
+    "i": 7,
+    "label": "Into the Base",
+    "recap": "Tom sneaks into the guarded administration building to free Roger while Connel and the Marines prepare a diversion.",
+    "note": "",
+    "anchor": "\"All right,\" said Connel, \"here's what we'll do.\" Quickly the"
+   },
+   {
+    "i": 8,
+    "label": "Inside the Building",
+    "recap": "Tom and Roger find themselves face to face with the man behind the Nationalists, who forces them into a secret tunnel.",
+    "note": "",
+    "anchor": "\"It's been fifteen minutes,\" announced Connel, \"and they haven't come"
+   },
+   {
+    "i": 9,
+    "label": "Taking Stock",
+    "recap": "With the fighting over, officers and cadets review how the Nationalists operated, and the cadets turn to what remains of their summer leave.",
+    "note": "",
+    "anchor": "\"We found Roger trying to keep the slaves away from"
+   }
+  ]
+ }
+}

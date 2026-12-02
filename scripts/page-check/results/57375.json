@@ -1,0 +1,1071 @@
+{
+ "id": "57375",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The notes on the contents-page chapter summaries (parts 0 to 21) described the wrong chapters, three part titles were sentence fragments, many parts had no note, and whimsical did not fit as a mood.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "earnest history of wars, sati and feuds, not whimsical",
+   "old": [
+    "contemplative",
+    "whimsical"
+   ],
+   "new": [
+    "contemplative",
+    "grim",
+    "adventurous"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the Chapter 22 summary on festivals and sword worship",
+   "index": 0,
+   "part_field": "note",
+   "old": "Origins of the Rathor race, the fall of Kanauj, and early sources for Marwar's history.",
+   "new": "Chapter summary: sword worship, the Dasahra war festival and other Rajput rites compared with classical ones.",
+   "anchor": "CHAPTER 22 Festivals continued—Adoration of the sword: its Scythic origin—The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: the journey from Jodhpur by Nandla, Pipar and Merta, with inscriptions, legends and Raja Ajit's family.",
+   "anchor": "CHAPTER 28 Nandla—Bisalpur—Remains of the ancient city—Pachkalia, or Bichkalia—Inscription—Pipar—Inscription confirming"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: Mahadaji Sindhia's wars with the Rathors and Kachhwahas, and the battles of Tonga and Patan.",
+   "anchor": "CHAPTER 29 Mahadaji Sindhia succeeds Jai Apa—Union of the Rathors"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Siahji's Rathor migration, not the Bhattis",
+   "index": 3,
+   "part_field": "note",
+   "old": "Bhatti Rajputs of Jaisalmer, their sieges, and struggles with rival clans.",
+   "new": "Chapter summary: Siahji's migration to the western desert and the first Rathor conquests.",
+   "anchor": "CHAPTER 2 Emigration of Siahji and Setram, grandsons of Jaichand—Their"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Rao Jodha and Jodhpur, not Jaisalmer",
+   "index": 4,
+   "part_field": "note",
+   "old": "Succession disputes and feuds in Jaisalmer, the minister's rise and the Rawal's fall.",
+   "new": "Chapter summary: Rao Jodha founds Jodhpur; his sons, successors and early clashes with the empire.",
+   "anchor": "CHAPTER 3 Accession of Rao Jodha—Transfers the seat of government"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Udai Singh and Marwar's fiefs",
+   "index": 5,
+   "part_field": "note",
+   "old": "Raja Jaswant's imperial service, his intrigues against Aurangzeb, and his death in Kabul.",
+   "new": "Chapter summary: Udai Singh's installation and the order of succession and fiefs in Marwar.",
+   "anchor": "CHAPTER 4 Altered conditions of the Princes of Marwar—Installation of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Raja Sur Singh and Gaj Singh",
+   "index": 6,
+   "part_field": "note",
+   "old": "Jaswant's death, the infant Ajit's survival, and the Rathor war against Aurangzeb.",
+   "new": "Chapter summary: Raja Sur Singh's campaigns and Gaj Singh's service at the Mughal court.",
+   "anchor": "CHAPTER 5 Accession of Raja Sur—His military talents obtain him"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Jaswant's career",
+   "index": 7,
+   "part_field": "note",
+   "old": "Ajit's restoration through Durgadas and the wars that followed Aurangzeb's death.",
+   "new": "Chapter summary: Raja Jaswant's career and his part in the Mughal war of succession.",
+   "anchor": "CHAPTER 6 Raja Jaswant mounts the _gaddi_ of Marwar—His mother"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Ajit's birth and preservation",
+   "index": 8,
+   "part_field": "note",
+   "old": "Ajit's rule, Sayyid alliances, and his murder by his son Abhai Singh.",
+   "new": "Chapter summary: Jaswant's widows, the infant Ajit's preservation, and Aurangzeb's invasion of Marwar.",
+   "anchor": "CHAPTER 7 The pregnant queen of Jaswant prevented from becoming"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about young Ajit and the war with the imperialists",
+   "index": 9,
+   "part_field": "note",
+   "old": "Abhai Singh's accession, his Gujarat campaign, and the bardic histories of Marwar.",
+   "new": "Chapter summary: Ajit shown to the clans and the Rathor war against the imperialists.",
+   "anchor": "CHAPTER 8 The clans petition to see the young Raja—Durjan"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Ajit's reign",
+   "index": 10,
+   "part_field": "note",
+   "old": "Rivalry of Abhai Singh and Bakhta, and the battle of Gangwana with Amber.",
+   "new": "Chapter summary: Ajit amid the Mughal civil wars, the Sayyid ministry and the repeal of the Jizya.",
+   "anchor": "CHAPTER 9 Ajit commanded to reduce Nahan and the rebels"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Abhai Singh and the bards",
+   "index": 11,
+   "part_field": "note",
+   "old": "Ram Singh's succession, his civil war with Bakhta Singh, and Bakhta's poisoning.",
+   "new": "Chapter summary: Abhai Singh's accession, the bards of Rajputana, and his early campaigns.",
+   "anchor": "CHAPTER 10 The parricidal murder of Ajit, the cause of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Abhai Singh's rivalry with Bakhta",
+   "index": 12,
+   "part_field": "note",
+   "old": "Bijai Singh's accession, Mahratta alliances, and the decline of the Rathor feudal oligarchy.",
+   "new": "Chapter summary: Abhai Singh's jealousy of his brother Bakhta and their intrigues with Amber.",
+   "anchor": "CHAPTER 11 Mutual jealousies of the brothers—Abhai Singh dreads the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Ram Singh and Bakhta",
+   "index": 13,
+   "part_field": "note",
+   "old": "Raja Bhim's reign, the dispute over Man Singh and Dhonkal, and the siege of Jodhpur.",
+   "new": "Chapter summary: Ram Singh's quarrel with Bakhta Singh and the civil war that followed.",
+   "anchor": "CHAPTER 12 Ram Singh succeeds—His impetuosity of temper—His uncle, Bakhta"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Bijai Singh's accession",
+   "index": 14,
+   "part_field": "note",
+   "old": "Amir Khan's role, Raja Man's decline, and the British treaty and its aftermath for Marwar.",
+   "new": "Chapter summary: Bijai Singh's accession and his war with Ram Singh and the Mahrattas.",
+   "anchor": "CHAPTER 13 Accession of Bijai Singh—Receives at Merta the homage"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: Raja Bhim's seizure of the throne and his blockade of Man Singh in Jalor.",
+   "anchor": "CHAPTER 14 Raja Bhim seizes upon the _gaddi_—Discomfiture of his"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: Amir Khan's rise in Marwar and the troubles of Raja Man's court.",
+   "anchor": "CHAPTER 15 Amir Khan’s reception at Jodhpur—Engages to extirpate Sawai’s"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: the founding of Bikaner by Bika and the Jat cantons he overcame.",
+   "anchor": "CHAPTER 1 Origin of the State of Bikaner—Bika, the founder—Condition"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Jaisalmer and Yadu origins",
+   "index": 18,
+   "part_field": "note",
+   "old": "Priesthood's influence, temple endowments, Saiva and Jain privileges, and the sanctuary rights of Nathdwara.",
+   "new": "Chapter summary: the name of Jaisalmer and the Yadu origins of the Bhattis.",
+   "anchor": "CHAPTER 1 Jaisalmer—The derivation of its name—The Rajputs of Jaisalmer"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about early Bhatti rulers",
+   "index": 19,
+   "part_field": "note",
+   "old": "Krishna's origin and lineage, Jayadeva's songs, Krishna festivals and shrines, and the Nathdwara pontiff.",
+   "new": "Chapter summary: early Bhatti rulers from Rao Kehar and Tano onward.",
+   "anchor": "CHAPTER 2 Rao Kehar, contemporary of the Caliph Al Walid—His"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the Bhatti chronicle",
+   "index": 20,
+   "part_field": "note",
+   "old": "Value of mythology, India's aboriginal tribes, and the Rajputs' claimed Scythic origins.",
+   "new": "Chapter summary: the Bhatti chronicle from Jaisal's successors and their wars.",
+   "anchor": "CHAPTER 3 Preliminary observations—The early history of the Bhattis not"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Rathors at Jaisalmer and Dudu",
+   "index": 21,
+   "part_field": "note",
+   "old": "Festivals of arms, lamps and seasons, compared with classical and Egyptian rites and Scythic origins.",
+   "new": "Chapter summary: the Rathor settlement at Jaisalmer, Dudu's reign, and the restoration under Gharsi.",
+   "anchor": "CHAPTER 4 The Rathors of Mewa settle amidst the ruins"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 22,
+   "part_field": "note",
+   "old": "",
+   "new": "Chapter summary: Jaisalmer as a Mughal fief, and the reigns of Sabal Singh and Amra Singh.",
+   "anchor": "CHAPTER 5 Jaisalmer becomes a fief of the empire—Changes in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 24,
+   "part_field": "note",
+   "old": "",
+   "new": "The influence of the priesthood, temple endowments and religious privileges in Rajasthan.",
+   "anchor": "CHAPTER 19 =Influence of the Priesthood.=—In all ages the ascendancy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 25,
+   "part_field": "note",
+   "old": "",
+   "new": "Krishna's lineage and legends, his worship, festivals and shrines.",
+   "anchor": "CHAPTER 20 =Krishna.=—Hari, Krishna, familiarly Kanhaiya,[4.20.1] was of the celebrated"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 26,
+   "part_field": "note",
+   "old": "",
+   "new": "Why mythology matters to history, opening an account of Rajput festivals and their classical parallels.",
+   "anchor": "CHAPTER 21 =The Importance of Mythology.=—It has been observed by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title made from a cut-off sentence",
+   "index": 29,
+   "part_field": "label",
+   "old": "Conclusion — The Celebrated Raja Jai Singh Of Amber Had Espoused A",
+   "new": "Chapter 23 (continued)",
+   "anchor": "conclusion. The celebrated Raja Jai Singh of Amber had espoused"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "More tales of Rajput women and their influence at court.",
+   "anchor": "conclusion. The celebrated Raja Jai Singh of Amber had espoused"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title made from a cut-off sentence",
+   "index": 31,
+   "part_field": "label",
+   "old": "Introduction — [644] Of Its Melons And Grapes; And To His Grandson",
+   "new": "Chapter 24 (continued)",
+   "anchor": "introduction [644] of its melons and grapes; and to his"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "Opium and other Rajput habits and their effect on character.",
+   "anchor": "introduction [644] of its melons and grapes; and to his"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "Tod's travel journal of 1819, setting out from Udaipur towards Marwar.",
+   "anchor": "CHAPTER 25 =Leaving Udaipur.=—_October 11, 1819._—Two years had nearly sped"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title made from a footnote fragment",
+   "index": 33,
+   "part_field": "label",
+   "old": "Part I — 154 F.; _comm. Prod._ 686)",
+   "new": "Chapter 25 notes",
+   "anchor": "Part i. 154 f.; _Comm. Prod._ 686).] Footnote 4.25.19: [A"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Notes to the journal chapter on plants, places and measurements.",
+   "anchor": "Part i. 154 f.; _Comm. Prod._ 686).] Footnote 4.25.19: [A"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "The Mer mountaineers of Merwara, their history and customs, and the onward journey.",
+   "anchor": "CHAPTER 26 =The Mer Tribe.=—The Mer or Mera is the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 35,
+   "part_field": "note",
+   "old": "",
+   "new": "Arrival at Jodhpur: the city and fort, the court and Raja Man.",
+   "anchor": "CHAPTER 27 =City and Fort of Jodhpur.=—The sand, since we"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 36,
+   "part_field": "note",
+   "old": "",
+   "new": "The journey from Jodhpur by Nandla, Pipar and Merta, with inscriptions and local history.",
+   "anchor": "CHAPTER 28 =Nāndla.=—_November 19._—We broke ground for Nandla, distant six"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 37,
+   "part_field": "note",
+   "old": "",
+   "new": "Mahadaji Sindhia's wars with the Rajput states in the late eighteenth century.",
+   "anchor": "CHAPTER 29 =Mahādaji Sindhia, A.D. 1759-94. Battle of Lālsot, A.D."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 38,
+   "part_field": "note",
+   "old": "",
+   "new": "Ajmer, its antiquities and history under Hindu and Muslim rule.",
+   "anchor": "CHAPTER 30 =Ajmer.=—Ajmer has been too long the haunt of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 39,
+   "part_field": "note",
+   "old": "",
+   "new": "The name and extent of Marwar and the origins of the Rathors.",
+   "anchor": "CHAPTER 1 =Etymology of Mārwār.=—Marwar is a corruption of Maruwar,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 40,
+   "part_field": "note",
+   "old": "",
+   "new": "The Rathor migration into the desert under Siahji and their first conquests.",
+   "anchor": "CHAPTER 2 =Migration of the Rāthors into Rājputāna.=—In S. 1268"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 41,
+   "part_field": "note",
+   "old": "",
+   "new": "Rao Jodha's founding of Jodhpur, his sons, and the reigns that followed.",
+   "anchor": "CHAPTER 3 =Jodha, A.D. 1444-88. The Foundation of Jodhpur.=—Jodha was"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 42,
+   "part_field": "note",
+   "old": "",
+   "new": "Marwar's vassalage to the Mughals and the organization of its fiefs.",
+   "anchor": "CHAPTER 4 =Vassalage of Mārwār to the Mughals.=—The death of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 43,
+   "part_field": "note",
+   "old": "",
+   "new": "The reigns of Raja Sur Singh and Gaj Singh in imperial service.",
+   "anchor": "CHAPTER 5 =Rāja Sūr Singh, A.D. 1595-1620=.—Sur Singh succeeded in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 44,
+   "part_field": "note",
+   "old": "",
+   "new": "Raja Jaswant Singh's reign and his part in the Mughal wars of succession.",
+   "anchor": "CHAPTER 6 =Rāja Jaswant Singh, A.D. 1638-78.=—Raja Jaswant, who obtained,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 45,
+   "part_field": "note",
+   "old": "",
+   "new": "The infant Ajit's preservation and the Rathor war against Aurangzeb.",
+   "anchor": "CHAPTER 7 =Fate of the Family of Jaswant Singh.=—“When Jaswant"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 46,
+   "part_field": "note",
+   "old": "",
+   "new": "Ajit shown to his clans and the long Rathor struggle against the empire.",
+   "anchor": "CHAPTER 8 =Ajīt Singh produced to the Rāthors, A.D. 1686.=—“In"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 47,
+   "part_field": "note",
+   "old": "",
+   "new": "Ajit's reign amid the Mughal civil wars and the Sayyid ministry.",
+   "anchor": "CHAPTER 9 =Ajīt Singh attacks Nāhan.=—“In 1768 Ajit was sent"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 48,
+   "part_field": "note",
+   "old": "",
+   "new": "The reign of Abhai Singh and the bards of Marwar.",
+   "anchor": "CHAPTER 10 =Mahārāja Abhai Singh, A.D. 1724-50.=—The parricidal murder of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 49,
+   "part_field": "note",
+   "old": "",
+   "new": "Rivalry between Abhai Singh and his brother Bakhta Singh.",
+   "anchor": "CHAPTER 11 =Jealousy of Abhai Singh to Bakht Singh.=—The tranquillity"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 50,
+   "part_field": "note",
+   "old": "",
+   "new": "Ram Singh's short reign and his civil war with Bakhta Singh.",
+   "anchor": "CHAPTER 12 =Rāja Rām Singh, A.D. 1750-52.=—Ram Singh succeeded at"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 51,
+   "part_field": "note",
+   "old": "",
+   "new": "Bijai Singh's long reign and the Mahratta inroads into Marwar.",
+   "anchor": "CHAPTER 13 =Rāja Bijai Singh, A.D. 1753-93.=—Bijai Singh, then in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 52,
+   "part_field": "note",
+   "old": "",
+   "new": "Raja Bhim's seizure of the throne and the rival claim of Man Singh.",
+   "anchor": "CHAPTER 14 =Rāja Bhīm Singh, A.D. 1793-1803.=—The intelligence of Bijai"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 53,
+   "part_field": "note",
+   "old": "",
+   "new": "Amir Khan's power in Marwar under Raja Man, and British intervention.",
+   "anchor": "CHAPTER 15 =Amīr Khān received at Jodhpur.=—Amir Khan was received"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 54,
+   "part_field": "note",
+   "old": "",
+   "new": "Marwar's extent, geography, population, products and revenues.",
+   "anchor": "CHAPTER 16 =Extent of Mārwār.=—The extreme breadth of Marwar lies"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 55,
+   "part_field": "note",
+   "old": "",
+   "new": "Rao Bika's founding of Bikaner and the history of its rulers.",
+   "anchor": "CHAPTER 1 Bikaner holds a secondary rank amongst the principalities"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 63,
+   "part_field": "note",
+   "old": "",
+   "new": "Jaisalmer under Rawal Mulraj, its treaty with the British, and its minister's rule.",
+   "anchor": "CHAPTER 6 =Treaty with the British.=—It was in the Samvat"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 64,
+   "part_field": "note",
+   "old": "",
+   "new": "Jaisalmer's geography, towns, trade, revenues and peoples.",
+   "anchor": "CHAPTER 7 =Geography of Jaisalmer.=—The country still dependent on the"
+  }
+ ],
+ "page": {
+  "hook": "Legends, festivals and histories of the Rajput states of India, set down with careful scholarship by a former political agent.",
+  "era": "Rajasthan, India, nineteenth century",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Dense, digressive and heavily footnoted, mixing ornate scholarly asides and genealogy with brief bursts of battle, intrigue and travel narrative.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Rajputs",
+   "chivalry",
+   "genealogy",
+   "custom",
+   "empire"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "Origins of the Rathor race, the fall of Kanauj, and early sources for Marwar's history.",
+    "anchor": "CHAPTER 22 Festivals continued—Adoration of the sword: its Scythic origin—The"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 28",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 28 Nandla—Bisalpur—Remains of the ancient city—Pachkalia, or Bichkalia—Inscription—Pipar—Inscription confirming"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 29",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 29 Mahadaji Sindhia succeeds Jai Apa—Union of the Rathors"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Bhatti Rajputs of Jaisalmer, their sieges, and struggles with rival clans.",
+    "anchor": "CHAPTER 2 Emigration of Siahji and Setram, grandsons of Jaichand—Their"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Succession disputes and feuds in Jaisalmer, the minister's rise and the Rawal's fall.",
+    "anchor": "CHAPTER 3 Accession of Rao Jodha—Transfers the seat of government"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Raja Jaswant's imperial service, his intrigues against Aurangzeb, and his death in Kabul.",
+    "anchor": "CHAPTER 4 Altered conditions of the Princes of Marwar—Installation of"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Jaswant's death, the infant Ajit's survival, and the Rathor war against Aurangzeb.",
+    "anchor": "CHAPTER 5 Accession of Raja Sur—His military talents obtain him"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Ajit's restoration through Durgadas and the wars that followed Aurangzeb's death.",
+    "anchor": "CHAPTER 6 Raja Jaswant mounts the _gaddi_ of Marwar—His mother"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Ajit's rule, Sayyid alliances, and his murder by his son Abhai Singh.",
+    "anchor": "CHAPTER 7 The pregnant queen of Jaswant prevented from becoming"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Abhai Singh's accession, his Gujarat campaign, and the bardic histories of Marwar.",
+    "anchor": "CHAPTER 8 The clans petition to see the young Raja—Durjan"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "Rivalry of Abhai Singh and Bakhta, and the battle of Gangwana with Amber.",
+    "anchor": "CHAPTER 9 Ajit commanded to reduce Nahan and the rebels"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Ram Singh's succession, his civil war with Bakhta Singh, and Bakhta's poisoning.",
+    "anchor": "CHAPTER 10 The parricidal murder of Ajit, the cause of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Bijai Singh's accession, Mahratta alliances, and the decline of the Rathor feudal oligarchy.",
+    "anchor": "CHAPTER 11 Mutual jealousies of the brothers—Abhai Singh dreads the"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Raja Bhim's reign, the dispute over Man Singh and Dhonkal, and the siege of Jodhpur.",
+    "anchor": "CHAPTER 12 Ram Singh succeeds—His impetuosity of temper—His uncle, Bakhta"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Amir Khan's role, Raja Man's decline, and the British treaty and its aftermath for Marwar.",
+    "anchor": "CHAPTER 13 Accession of Bijai Singh—Receives at Merta the homage"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 14 Raja Bhim seizes upon the _gaddi_—Discomfiture of his"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 15 Amir Khan’s reception at Jodhpur—Engages to extirpate Sawai’s"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 1 Origin of the State of Bikaner—Bika, the founder—Condition"
+   },
+   {
+    "i": 18,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Priesthood's influence, temple endowments, Saiva and Jain privileges, and the sanctuary rights of Nathdwara.",
+    "anchor": "CHAPTER 1 Jaisalmer—The derivation of its name—The Rajputs of Jaisalmer"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Krishna's origin and lineage, Jayadeva's songs, Krishna festivals and shrines, and the Nathdwara pontiff.",
+    "anchor": "CHAPTER 2 Rao Kehar, contemporary of the Caliph Al Walid—His"
+   },
+   {
+    "i": 20,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Value of mythology, India's aboriginal tribes, and the Rajputs' claimed Scythic origins.",
+    "anchor": "CHAPTER 3 Preliminary observations—The early history of the Bhattis not"
+   },
+   {
+    "i": 21,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Festivals of arms, lamps and seasons, compared with classical and Egyptian rites and Scythic origins.",
+    "anchor": "CHAPTER 4 The Rathors of Mewa settle amidst the ruins"
+   },
+   {
+    "i": 22,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 5 Jaisalmer becomes a fief of the empire—Changes in"
+   },
+   {
+    "i": 23,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Jaisalmer's geography, trade, tribes and revenue system, and the wealth of its minister.",
+    "anchor": "CHAPTER 7 Geographical position of Jaisalmer—Its superficial area—List of its"
+   },
+   {
+    "i": 24,
+    "label": "Chapter 19",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 19 =Influence of the Priesthood.=—In all ages the ascendancy"
+   },
+   {
+    "i": 25,
+    "label": "Chapter 20",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 20 =Krishna.=—Hari, Krishna, familiarly Kanhaiya,[4.20.1] was of the celebrated"
+   },
+   {
+    "i": 26,
+    "label": "Chapter 21",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 21 =The Importance of Mythology.=—It has been observed by"
+   },
+   {
+    "i": 27,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "Nauratri sword worship and the nine-day war festival of Mewar, with Dasahra rites and the Toran arch.",
+    "anchor": "CHAPTER 22 =Khadga Sthapana, Sword Worship.=—The festival in which this"
+   },
+   {
+    "i": 28,
+    "label": "Chapter 23",
+    "recap": "",
+    "note": "Rajput character, women's influence, and tales of female loyalty and devotion, from Dewaldai to the Sadhu's wedding.",
+    "anchor": "CHAPTER 23 =The Character of the Rājput. Influence of Custom.=—The"
+   },
+   {
+    "i": 29,
+    "label": "Conclusion — The Celebrated Raja Jai Singh Of Amber Had Espoused A",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. The celebrated Raja Jai Singh of Amber had espoused"
+   },
+   {
+    "i": 30,
+    "label": "Chapter 24",
+    "recap": "",
+    "note": "Female immolation, origins of sati, infanticide and its causes, and the johar rite of collective self-sacrifice.",
+    "anchor": "CHAPTER 24 =The Immolation of Women.=—We now proceed to consider"
+   },
+   {
+    "i": 31,
+    "label": "Introduction — [644] Of Its Melons And Grapes; And To His Grandson",
+    "recap": "",
+    "note": "",
+    "anchor": "introduction [644] of its melons and grapes; and to his"
+   },
+   {
+    "i": 32,
+    "label": "Chapter 25",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 25 =Leaving Udaipur.=—_October 11, 1819._—Two years had nearly sped"
+   },
+   {
+    "i": 33,
+    "label": "Part I — 154 F.; _comm. Prod._ 686)",
+    "recap": "",
+    "note": "",
+    "anchor": "Part i. 154 f.; _Comm. Prod._ 686).] Footnote 4.25.19: [A"
+   },
+   {
+    "i": 34,
+    "label": "Chapter 26",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 26 =The Mer Tribe.=—The Mer or Mera is the"
+   },
+   {
+    "i": 35,
+    "label": "Chapter 27",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 27 =City and Fort of Jodhpur.=—The sand, since we"
+   },
+   {
+    "i": 36,
+    "label": "Chapter 28",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 28 =Nāndla.=—_November 19._—We broke ground for Nandla, distant six"
+   },
+   {
+    "i": 37,
+    "label": "Chapter 29",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 29 =Mahādaji Sindhia, A.D. 1759-94. Battle of Lālsot, A.D."
+   },
+   {
+    "i": 38,
+    "label": "Chapter 30",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 30 =Ajmer.=—Ajmer has been too long the haunt of"
+   },
+   {
+    "i": 39,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 1 =Etymology of Mārwār.=—Marwar is a corruption of Maruwar,"
+   },
+   {
+    "i": 40,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 2 =Migration of the Rāthors into Rājputāna.=—In S. 1268"
+   },
+   {
+    "i": 41,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 3 =Jodha, A.D. 1444-88. The Foundation of Jodhpur.=—Jodha was"
+   },
+   {
+    "i": 42,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 4 =Vassalage of Mārwār to the Mughals.=—The death of"
+   },
+   {
+    "i": 43,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 5 =Rāja Sūr Singh, A.D. 1595-1620=.—Sur Singh succeeded in"
+   },
+   {
+    "i": 44,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 6 =Rāja Jaswant Singh, A.D. 1638-78.=—Raja Jaswant, who obtained,"
+   },
+   {
+    "i": 45,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 7 =Fate of the Family of Jaswant Singh.=—“When Jaswant"
+   },
+   {
+    "i": 46,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 8 =Ajīt Singh produced to the Rāthors, A.D. 1686.=—“In"
+   },
+   {
+    "i": 47,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 9 =Ajīt Singh attacks Nāhan.=—“In 1768 Ajit was sent"
+   },
+   {
+    "i": 48,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 10 =Mahārāja Abhai Singh, A.D. 1724-50.=—The parricidal murder of"
+   },
+   {
+    "i": 49,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 11 =Jealousy of Abhai Singh to Bakht Singh.=—The tranquillity"
+   },
+   {
+    "i": 50,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 12 =Rāja Rām Singh, A.D. 1750-52.=—Ram Singh succeeded at"
+   },
+   {
+    "i": 51,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 13 =Rāja Bijai Singh, A.D. 1753-93.=—Bijai Singh, then in"
+   },
+   {
+    "i": 52,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 14 =Rāja Bhīm Singh, A.D. 1793-1803.=—The intelligence of Bijai"
+   },
+   {
+    "i": 53,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 15 =Amīr Khān received at Jodhpur.=—Amir Khan was received"
+   },
+   {
+    "i": 54,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 16 =Extent of Mārwār.=—The extreme breadth of Marwar lies"
+   },
+   {
+    "i": 55,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 1 Bikaner holds a secondary rank amongst the principalities"
+   },
+   {
+    "i": 56,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Geography, population, soil, products, revenues and feudal forces of Bikaner.",
+    "anchor": "CHAPTER 2 =Geography of Bīkaner.=—This region is but little known"
+   },
+   {
+    "i": 57,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Bhatner's history, the Bhatti migration and Jat rulers, and ancient desert sites.",
+    "anchor": "CHAPTER 3 =Bhatner.=—Bhatner, which now forms an integral part of"
+   },
+   {
+    "i": 58,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Yadu-Bhatti origins, legendary migrations from Central Asia, and early Bhatti genealogies to Tanot.",
+    "anchor": "CHAPTER 1 =Limits of Jaisalmer.=—Jaisalmer is the modern name of"
+   },
+   {
+    "i": 59,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Dating of early Bhatti events, Kehar and successors, Lodorva, and the founding of Jaisalmer in 1156.",
+    "anchor": "CHAPTER 2 =Question of Dates.=—The dates of the varied events"
+   },
+   {
+    "i": 60,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "The Bhatti chronicle from Jaisal's successors through the Alauddin siege and the johar.",
+    "anchor": "CHAPTER 3 Having thus epitomized the Bhatti annals, from the"
+   },
+   {
+    "i": 61,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Rathor settlement at Jaisalmer, the reigns of Dudu and Gharsi, Kehar's adoption, and Chachakdeo's death.",
+    "anchor": "CHAPTER 4 =Rāthor Settlement at Jaisalmer. Dūda Rāwal, A.D. 1295-1306.=—Some"
+   },
+   {
+    "i": 62,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Jaisalmer becomes a Mughal fief; Sabal Singh's disputed accession under imperial patronage.",
+    "anchor": "CHAPTER 5 =Jaisalmer a Mughal Fief.=—We have now reached that"
+   },
+   {
+    "i": 63,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 6 =Treaty with the British.=—It was in the Samvat"
+   },
+   {
+    "i": 64,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 7 =Geography of Jaisalmer.=—The country still dependent on the"
+   }
+  ]
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "id": "27942",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Four parts had empty notes, part 32's note described later chapters, and part 59 was mislabelled as a conclusion.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "More examples of explaining laws by resolving them into simpler, more general ones, starting from Newton's gravitation.",
+   "anchor": "Chapter XIII. Miscellaneous Examples Of The Explanation Of Laws Of Nature. § 1. The most"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "empirical laws and chance are the next chapters' subjects",
+   "index": 32,
+   "part_field": "note",
+   "old": "Progressive effects, empirical laws, and how chance coincidences are told apart from real connections.",
+   "new": "Progressive effects: how a cause acting continuously over time builds up its effect.",
+   "anchor": "Chapter XV. Of Progressive Effects; And Of The Continued Action Of Causes. § 1. In"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "Empirical laws: observed uniformities not yet explained, and how far they can be trusted beyond observed cases.",
+   "anchor": "Chapter XVI. Of Empirical Laws. § 1. Scientific inquirers give"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "Chance and its elimination: how to tell real connections from coincidence.",
+   "anchor": "Chapter XVII. Of Chance And Its Elimination. § 1. Considering,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues the fallacies of confusion chapter, not a conclusion",
+   "index": 59,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Chapter VII, Continued",
+   "anchor": "conclusion. Some good exemplifications of this fallacy are given by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 59,
+   "part_field": "note",
+   "old": "",
+   "new": "More fallacies of confusion, starting with Whately's examples of errors drawn from grammatical forms of words.",
+   "anchor": "conclusion. Some good exemplifications of this fallacy are given by"
+  }
+ ],
+ "page": {
+  "hook": "John Stuart Mill sets out to unite the principles of evidence, reasoning and scientific method in one system.",
+  "era": "Nineteenth-century Britain, logic",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative treatise prose that moves slowly through definitions, distinctions and examples, with long chains of reasoning, quoted rivals and footnotes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "logic",
+   "induction",
+   "causation",
+   "evidence",
+   "science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Third And Fourth Editions",
+    "recap": "",
+    "note": "Mill states the book's aims: to systematize existing ideas about evidence, not to propose a new theory of inquiry.",
+    "anchor": "PREFACE TO THE THIRD AND FOURTH EDITIONS. Several criticisms, of"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Defines logic as the science and art of reasoning toward truth, distinct from metaphysics and mere belief.",
+    "anchor": "INTRODUCTION. § 1. There is as great diversity among authors"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that logic must begin with the analysis of language, since reasoning proceeds through words.",
+    "anchor": "Chapter I. Of The Necessity Of Commencing With An Analysis Of Language. § 1. It"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Classifies names as general or singular, concrete or abstract, connotative or not, and relative.",
+    "anchor": "Chapter II. Of Names. § 1. “A name,” says Hobbes,(7)"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Lists the kinds of namable things: feelings, substances, qualities, relations, and quantity.",
+    "anchor": "Chapter III. Of The Things Denoted By Names. § 1."
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Surveys the forms of propositions: copula, affirmation and negation, compound, hypothetical, universal and particular.",
+    "anchor": "Chapter IV. Of Propositions. § 1. In treating of Propositions,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Asks what propositions assert, rejects Hobbes's theory, and reduces assertions to five kinds of fact.",
+    "anchor": "Chapter V. Of The Import Of Propositions. § 1. An"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Essential and accidental predication; why essential propositions are merely verbal.",
+    "anchor": "Chapter VI. Of Propositions Merely Verbal. § 1. As a"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Classification and the five predicables: genus, species, differentia, proprium, accident, plus real kinds.",
+    "anchor": "Chapter VII. Of The Nature Of Classification, And The Five Predicables. § 1. In examining"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Whether definitions state the meanings of names or facts about things.",
+    "anchor": "Chapter VIII. Of Definition. § 1. One necessary part of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Inference in general, and the difference between induction and ratiocination.",
+    "anchor": "Chapter I. Of Inference, Or Reasoning, In General. § 1."
+   },
+   {
+    "i": 11,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The syllogism: its terms, figures and moods, and reduction of valid reasoning to the first figure.",
+    "anchor": "Chapter II. Of Ratiocination, Or Syllogism. § 1. The analysis"
+   },
+   {
+    "i": 12,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Whether the syllogism yields new truth, using the Duke of Wellington example, and its role in consistency.",
+    "anchor": "Chapter III. Of The Functions And Logical Value Of The Syllogism. § 1. We have"
+   },
+   {
+    "i": 13,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Chains of reasoning and deductive sciences, beginning an analysis of Euclid's fifth proposition.",
+    "anchor": "Chapter IV. Of Trains Of Reasoning, And Deductive Sciences. § 1. In our analysis of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues that demonstration rests on hypothetical premises and that axioms are generalizations from experience.",
+    "anchor": "Chapter V. Of Demonstration, And Necessary Truths. § 1. If,"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Asks whether necessary truth survives scrutiny, testing Whewell and Spencer on inconceivability.",
+    "anchor": "Chapter VI. The Same Subject Continued. § 1. In the"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Examines the view that arithmetic is merely verbal; Mill argues its reasoning is inductive and concerns things.",
+    "anchor": "Chapter VII. Examination Of Some Opinions Opposed To The Preceding Doctrines. § 1. Polemical discussion"
+   },
+   {
+    "i": 17,
+    "label": "Book III",
+    "recap": "",
+    "note": "Opens Book III on induction, with epigraphs from Dugald Stewart and John Herschel.",
+    "anchor": "Book III. OF INDUCTION. “According to the doctrine now stated,"
+   },
+   {
+    "i": 18,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that induction is the central question of logic and that scientific logic applies to every inquiry.",
+    "anchor": "Chapter I. Preliminary Observations On Induction In General. § 1."
+   },
+   {
+    "i": 19,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Separates true induction from perfect enumeration, parity of reasoning, and mere description of observed facts.",
+    "anchor": "Chapter II. Of Inductions Improperly So Called. § 1. Induction,"
+   },
+   {
+    "i": 20,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Induction as a ground of belief, with the uniformity of nature as its ultimate major premise.",
+    "anchor": "Chapter III. Of The Ground Of Induction. § 1. Induction"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Laws of nature as uniformities, distinguished from results that follow from simpler laws.",
+    "anchor": "Chapter IV. Of Laws Of Nature. § 1. In the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Begins the law of universal causation: cause as invariable antecedence, the full set of conditions.",
+    "anchor": "Chapter V. Of The Law Of Universal Causation. § 1."
+   },
+   {
+    "i": 23,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Composition of causes: when causes simply add, and when chemical or vital combinations yield new laws.",
+    "anchor": "Chapter VI. On The Composition Of Causes. § 1. To"
+   },
+   {
+    "i": 24,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Observation and experiment: how the mind breaks phenomena into parts, and why experiment beats passive observation.",
+    "anchor": "Chapter VII. On Observation And Experiment. § 1. It results"
+   },
+   {
+    "i": 25,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The four experimental methods: Agreement, Difference, Residues, Concomitant Variations, each with its canon.",
+    "anchor": "Chapter VIII. Of The Four Methods Of Experimental Inquiry. § 1. The simplest and most"
+   },
+   {
+    "i": 26,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Worked examples of the methods, then Mill's answer to Whewell's objections to them.",
+    "anchor": "Chapter IX. Miscellaneous Examples Of The Four Methods. § 1."
+   },
+   {
+    "i": 27,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Plurality of causes and intermixture of effects; why direct experiment fails in medicine and politics.",
+    "anchor": "Chapter X. Of Plurality Of Causes, And Of The Intermixture Of Effects. § 1. In"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The Deductive Method: induction, ratiocination, and verification, with celestial mechanics as model.",
+    "anchor": "Chapter XI. Of The Deductive Method. § 1. The mode"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Explanation of laws by resolving them into more general laws, with many scientific examples.",
+    "anchor": "Chapter XII. Of The Explanation Of Laws Of Nature. § 1. The deductive operation by"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XIII. Miscellaneous Examples Of The Explanation Of Laws Of Nature. § 1. The most"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Limits of explanation and the proper use of hypotheses, including Newton's method.",
+    "anchor": "Chapter XIV. Of The Limits To The Explanation Of Laws Of Nature; And Of Hypotheses. § 1. The preceding considerations"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Progressive effects, empirical laws, and how chance coincidences are told apart from real connections.",
+    "anchor": "Chapter XV. Of Progressive Effects; And Of The Continued Action Of Causes. § 1. In"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XVI. Of Empirical Laws. § 1. Scientific inquirers give"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XVII. Of Chance And Its Elimination. § 1. Considering,"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Calculation of chances: Laplace's definition, the ratio of favourable cases, and inferring causes from effects.",
+    "anchor": "Chapter XVIII. Of The Calculation Of Chances. § 1. “Probability,”"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "How derivative laws extend beyond observed time and place, using the sunrise and Niagara examples.",
+    "anchor": "Chapter XIX. Of The Extension Of Derivative Laws To Adjacent Cases. § 1. We have"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Analogy as reasoning from resemblance: its forms, the weight of known differences, and its value as a guide.",
+    "anchor": "Chapter XX. Of Analogy. § 1. The word Analogy, as"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Argues that universal causation underlies all inductive methods, is itself an induction, and is well grounded.",
+    "anchor": "Chapter XXI. Of The Evidence Of The Law Of Universal Causation. § 1. We have"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Uniformities of co-existence not resting on causation: kinds, ultimate properties, and the white-crow test.",
+    "anchor": "Chapter XXII. Of Uniformities Of Co-Existence Not Dependent On Causation. § 1. The order of"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Approximate generalizations of the form 'most A are B': gathering evidence and avoiding misuse.",
+    "anchor": "Chapter XXIII. Of Approximate Generalizations, And Probable Evidence. § 1."
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Existence, resemblance and order in place; mathematics as deduction from a few axioms.",
+    "anchor": "Chapter XXIV. Of The Remaining Laws Of Nature. § 1."
+   },
+   {
+    "i": 42,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "When to disbelieve: improbable versus impossible facts, miracles, and why coincidences seem less credible.",
+    "anchor": "Chapter XXV. Of The Grounds Of Disbelief. § 1. The"
+   },
+   {
+    "i": 43,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Opens Book IV on operations subsidiary to induction, with epigraphs from Locke, Cuvier and Comte.",
+    "anchor": "Book IV. OF OPERATIONS SUBSIDIARY TO INDUCTION. “Clear and distinct"
+   },
+   {
+    "i": 44,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Observation versus inference: what is directly perceived and what is concluded, including so-called errors of sense.",
+    "anchor": "Chapter I. Of Observation And Description. § 1. The inquiry"
+   },
+   {
+    "i": 45,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Abstraction: forming general conceptions by comparing particular things, and how clear conceptions serve induction.",
+    "anchor": "Chapter II. Of Abstraction, Or The Formation Of Conceptions. § 1. The metaphysical inquiry into"
+   },
+   {
+    "i": 46,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Naming is not strictly needed for inference, but general names are essential for recording uniformities.",
+    "anchor": "Chapter III. Of Naming, As Subsidiary To Induction. § 1."
+   },
+   {
+    "i": 47,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Requisites of a philosophical language: fixed meanings, names for needed concepts, definitions tied to properties.",
+    "anchor": "Chapter IV. Of The Requisites Of A Philosophical Language, And The Principles Of Definition. § 1. In order that we"
+   },
+   {
+    "i": 48,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "How word meanings shift by extension, narrowing and loss of connotation, with examples like pagan and villain.",
+    "anchor": "Chapter V. On The Natural History Of The Variations In The Meaning Of Terms. § 1. It is not only"
+   },
+   {
+    "i": 49,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Descriptive terminology and nomenclature for kinds; why algebra-like symbolic reasoning suits only mathematics.",
+    "anchor": "Chapter VI. The Principles Of A Philosophical Language Further Considered. § 1. We have, thus"
+   },
+   {
+    "i": 50,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Classification as ordering of ideas: natural versus artificial groups, and Whewell's types and kinds.",
+    "anchor": "Chapter VII. Of Classification, As Subsidiary To Induction. § 1."
+   },
+   {
+    "i": 51,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Classification by series, ordering natural groups by degree of a main phenomenon, mostly via comparative anatomy.",
+    "anchor": "Chapter VIII. Of Classification By Series. § 1. Thus far,"
+   },
+   {
+    "i": 52,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Introduces fallacies, arguing that studying bad reasoning is needed and that bias works through faulty grounds.",
+    "anchor": "Chapter I. Of Fallacies In General. § 1. It is"
+   },
+   {
+    "i": 53,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Classifies fallacies by source: simple inspection, observation, generalization, ratiocination, and confusion.",
+    "anchor": "Chapter II. Classification Of Fallacies. § 1. In attempting to"
+   },
+   {
+    "i": 54,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Fallacies of simple inspection: unproven propositions accepted as self-evident, from superstition to Newton and Descartes.",
+    "anchor": "Chapter III. Fallacies Of Simple Inspection; Or _A Priori_ Fallacies. § 1. The tribe of"
+   },
+   {
+    "i": 55,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Fallacies of observation: overlooking instances or circumstances, and mistaking inference for perception.",
+    "anchor": "Chapter IV. Fallacies Of Observation. § 1. From the Fallacies"
+   },
+   {
+    "i": 56,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Fallacies of generalization: crude induction, false causes, false analogies, and bad classification.",
+    "anchor": "Chapter V. Fallacies Of Generalization. § 1. The class of"
+   },
+   {
+    "i": 57,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Fallacies of ratiocination: conversion errors and changing premises, with the mercantile theory and tithe arguments.",
+    "anchor": "Chapter VI. Fallacies Of Ratiocination. § 1. We have now,"
+   },
+   {
+    "i": 58,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Fallacies of confusion: ambiguous terms, begging the question, and irrelevant conclusions.",
+    "anchor": "Chapter VII. Fallacies Of Confusion. § 1. Under this fifth"
+   },
+   {
+    "i": 59,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. Some good exemplifications of this fallacy are given by"
+   },
+   {
+    "i": 60,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Opens Book VI on the logic of the moral sciences, with a Condorcet epigraph on predicting human progress.",
+    "anchor": "Book VI. ON THE LOGIC OF THE MORAL SCIENCES. “Si"
+   },
+   {
+    "i": 61,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Method is learned from success in simpler sciences, while moral and social inquiry remains unsettled.",
+    "anchor": "Chapter I. Introductory Remarks. § 1. Principles of Evidence and"
+   },
+   {
+    "i": 62,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Liberty and necessity: causation governs volitions, and necessity means predictability rather than compulsion.",
+    "anchor": "Chapter II. Of Liberty And Necessity. § 1. The question,"
+   },
+   {
+    "i": 63,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Whether a science of human nature is possible, compared with imperfect sciences like meteorology and tides.",
+    "anchor": "Chapter III. That There Is, Or May Be, A Science Of Human Nature. § 1."
+   },
+   {
+    "i": 64,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The laws of mind: association and mental chemistry.",
+    "anchor": "Chapter IV. Of The Laws Of Mind. § 1. What"
+   },
+   {
+    "i": 65,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Ethology, the science of the formation of character.",
+    "anchor": "Chapter V. Of Ethology, Or The Science Of The Formation Of Character. § 1. The"
+   },
+   {
+    "i": 66,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Aims of social science and the two erroneous methods to avoid.",
+    "anchor": "Chapter VI. General Considerations On The Social Science. § 1."
+   },
+   {
+    "i": 67,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The chemical method: why experiment and comparison cannot establish social laws.",
+    "anchor": "Chapter VII. Of The Chemical, Or Experimental, Method In The Social Science. § 1. The"
+   },
+   {
+    "i": 68,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The geometrical method, which deduces social laws from a single human motive, and its errors.",
+    "anchor": "Chapter VIII. Of The Geometrical, Or Abstract, Method. § 1."
+   },
+   {
+    "i": 69,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The concrete deductive method: linking social laws to many causes and verifying against experience.",
+    "anchor": "Chapter IX. Of The Physical, Or Concrete Deductive, Method. § 1. After what has been"
+   },
+   {
+    "i": 70,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The inverse deductive or historical method: deriving social laws from history and progress.",
+    "anchor": "Chapter X. Of The Inverse Deductive, Or Historical, Method. § 1. There are two kinds"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Further points on historical laws, free will, statistical regularity, and the influence of great individuals.",
+    "anchor": "Chapter XI. Additional Elucidations Of The Science Of History. § 1. The doctrine which the"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Logic of practical art: rules of conduct rest on scientific theorems; happiness is named as the ultimate standard.",
+    "anchor": "Chapter XII. Of The Logic Of Practice, Or Art; Including Morality And Policy. § 1."
+   }
+  ]
+ }
+}
