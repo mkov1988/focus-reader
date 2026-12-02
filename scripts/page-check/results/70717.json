@@ -1,0 +1,153 @@
+{
+ "id": "70717",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook mentioned the edition, one recap named the wrong foe, and the last part's title and recap gave away the ending.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition's text",
+   "old": "Spenser's verse romance of knights and virtues, presented in a carefully collated text.",
+   "new": "Spenser's great verse romance, in which knights of Faerie, each standing for a virtue, ride out on perilous quests."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the opponent here is Sansjoy; Sansfoy was already slain",
+   "index": 1,
+   "part_field": "recap",
+   "old": "The Redcrosse knight prepares to fight the faithless Sansfoy while Duessa watches and the queen presides.",
+   "new": "The Redcrosse knight prepares to fight Sansjoy, brother of the slain Sansfoy, while Duessa watches and the queen presides.",
+   "anchor": "The noble hart, that harbours vertuous thought, i And is"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the lovers' reunion",
+   "index": 10,
+   "part_field": "label",
+   "old": "Scudamour and Amoret",
+   "new": "Return to Scudamour",
+   "anchor": "At last she came vnto the place, where late She"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part comes out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Scudamour, left in despair, is brought near Amoret while Britomart watches and wishes for a like happiness of her own.",
+   "new": "Britomart comes back to where she left Scudamour lying in despair outside the enchanter's house, and he rises at her voice.",
+   "anchor": "At last she came vnto the place, where late She"
+  }
+ ],
+ "page": {
+  "hook": "Spenser's verse romance of knights and virtues, presented in a carefully collated text.",
+  "era": "Fairyland, Elizabethan England",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "Ornate Spenserian stanzas carry long allegorical episodes, speeches and prophecies at an unhurried pace, with combats and enchantments arriving in short bursts.",
+  "pace": 2,
+  "cast": [
+   "Redcrosse Knight, a knight in shining armour bearing a red cross, who rides out on his first quest",
+   "Una, a lady in black who travels with a white lamb and seeks the knight's help",
+   "Archimago, an aged hermit and enchanter who deceives travellers",
+   "Prince Arthur, a noble British knight of great valour",
+   "Guyon, a Faerie knight sworn to temperance, guided by the Palmer",
+   "Britomart, a British maiden knight in armour who travels with her old nurse Glauce"
+  ],
+  "themes": [
+   "virtue",
+   "quest",
+   "temptation",
+   "love",
+   "allegory"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Knight Rides Out",
+    "recap": "A knight in shining armour rides with a lady in black and a dwarf until a storm drives them into a shadowy wood.",
+    "note": "",
+    "anchor": "A Gentle Knight was pricking on the plaine, i Y"
+   },
+   {
+    "i": 1,
+    "label": "Duel Before the Queen",
+    "recap": "The Redcrosse knight prepares to fight the faithless Sansfoy while Duessa watches and the queen presides.",
+    "note": "",
+    "anchor": "The noble hart, that harbours vertuous thought, i And is"
+   },
+   {
+    "i": 2,
+    "label": "A Prince's Origins",
+    "recap": "Prince Arthur is asked his name and begins to tell how he was raised in secret.",
+    "note": "",
+    "anchor": "O Goodly golden chaine, wherewith yfere i The vertues linked"
+   },
+   {
+    "i": 3,
+    "label": "The House of Holiness",
+    "recap": "Una brings the wounded knight to a house where he may recover his strength and learn faith from its sisters and attendants.",
+    "note": "",
+    "anchor": "What man is he, that boasts of fleshly might, i"
+   },
+   {
+    "i": 4,
+    "label": "The Dragon's Challenge",
+    "recap": "Redcrosse meets the monstrous Dragon that besieges Una's homeland, and a long, punishing fight begins.",
+    "note": "",
+    "anchor": "_The knight with that old Dragon fights two dayes incessantly:"
+   },
+   {
+    "i": 5,
+    "label": "Proem to Temperance",
+    "recap": "The poet addresses Queen Elizabeth, defends an allegorical tale of Faery, and introduces the virtue of temperance.",
+    "note": "",
+    "anchor": "Right well I wote most mighty Soueraine, i That all"
+   },
+   {
+    "i": 6,
+    "label": "A Glade of Gold",
+    "recap": "Guyon, lost without his guide, finds Mammon counting heaps of gold in a glade and challenges him.",
+    "note": "",
+    "anchor": "As Pilot well expert in perilous waue, i That to"
+   },
+   {
+    "i": 7,
+    "label": "Siege of the Castle",
+    "recap": "Twelve troops of vices besiege Alma's castle, and Prince Arthur steps out to meet their captain.",
+    "note": "",
+    "anchor": "For all so soone, as _Guyon_ thence was gon v"
+   },
+   {
+    "i": 8,
+    "label": "A Glimpse in the Glass",
+    "recap": "Britomart looks into her father's magic mirror, sees a knight, and begins to feel a love she cannot yet name.",
+    "note": "",
+    "anchor": "One day it fortuned, faire _Britomart_ xxii Into her fathers"
+   },
+   {
+    "i": 9,
+    "label": "Challenge on the Shore",
+    "recap": "A knight bars Britomart's way on a sea-shore, and she takes up her spear to answer his threat.",
+    "note": "",
+    "anchor": "Eftsoones her goodly shield addressing faire, xiv That mortall speare"
+   },
+   {
+    "i": 10,
+    "label": "Scudamour and Amoret",
+    "recap": "Scudamour, left in despair, is brought near Amoret while Britomart watches and wishes for a like happiness of her own.",
+    "note": "",
+    "anchor": "At last she came vnto the place, where late She"
+   }
+  ]
+ }
+}

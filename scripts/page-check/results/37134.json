@@ -1,0 +1,125 @@
+{
+ "id": "37134",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Chapter III was split at a stray outline heading, so part 2 had a broken title, and the notes for parts 1 and 2 did not match their text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The title is a stray outline heading cut from mid-chapter.",
+   "index": 2,
+   "part_field": "label",
+   "old": "C. Subject.",
+   "new": "III. Elementary Principles Of Composition (continued)",
+   "anchor": "C. Subject. D. Treatment of subject. E. For what chiefly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This part holds most of chapter III, not just one sample outline.",
+   "index": 2,
+   "part_field": "note",
+   "old": "A sample outline for a report on a poem, showing how a subject heading is developed in one paragraph.",
+   "new": "Finishes the outline example, then covers topic sentences, active voice, positive form, concrete language, concision, loose sentences, parallelism, and emphasis.",
+   "anchor": "C. Subject. D. Treatment of subject. E. For what chiefly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "This short part covers only the opening of rule 8, not the whole chapter.",
+   "index": 1,
+   "part_field": "note",
+   "old": "Covers paragraphing, topic sentences, active voice, positive form, concrete language, concision, loose sentences, parallelism, and emphasis.",
+   "new": "Opens the chapter on composition with the rule of one paragraph per topic and a sample outline for a report on a poem.",
+   "anchor": "III. ELEMENTARY PRINCIPLES OF COMPOSITION 8. Make the paragraph the"
+  }
+ ],
+ "page": {
+  "hook": "A brief, plain-spoken guide to clearer English that argues a few rules of usage and composition catch most errors.",
+  "era": "1918 American university classroom",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A dense, instructional sequence of short rules, examples, and corrected versions, with little narrative momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "style",
+   "clarity",
+   "usage",
+   "concision",
+   "punctuation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "II. Elementary Rules Of Usage",
+    "recap": "",
+    "note": "Seven basic rules on possessives, commas, semicolons, and participial phrases, each with examples and brief explanations.",
+    "anchor": "II. ELEMENTARY RULES OF USAGE 1. Form the possessive singular"
+   },
+   {
+    "i": 1,
+    "label": "III. Elementary Principles Of Composition",
+    "recap": "",
+    "note": "Covers paragraphing, topic sentences, active voice, positive form, concrete language, concision, loose sentences, parallelism, and emphasis.",
+    "anchor": "III. ELEMENTARY PRINCIPLES OF COMPOSITION 8. Make the paragraph the"
+   },
+   {
+    "i": 2,
+    "label": "C. Subject.",
+    "recap": "",
+    "note": "A sample outline for a report on a poem, showing how a subject heading is developed in one paragraph.",
+    "anchor": "C. Subject. D. Treatment of subject. E. For what chiefly"
+   },
+   {
+    "i": 3,
+    "label": "IV. A Few Matters Of Form",
+    "recap": "",
+    "note": "Conventions for headings, numerals, parentheses, quotations, references, syllabication, and titles of works.",
+    "anchor": "IV. A FEW MATTERS OF FORM =Headings.= Leave a blank"
+   },
+   {
+    "i": 4,
+    "label": "V. Words And Expressions Commonly Misused",
+    "recap": "",
+    "note": "An alphabetical guide to commonly misused words and expressions, with suggested corrections and explanations.",
+    "anchor": "V. WORDS AND EXPRESSIONS COMMONLY MISUSED (Some of the forms"
+   },
+   {
+    "i": 5,
+    "label": "VI. Spelling",
+    "recap": "",
+    "note": "Remarks on spelling variation, a list of frequently misspelled words, and rules for doubling and hyphens.",
+    "anchor": "VI. SPELLING The spelling of English words is not fixed"
+   },
+   {
+    "i": 6,
+    "label": "I. Punctuate:",
+    "recap": "",
+    "note": "Practice exercise: punctuate two passages, one on the French Revolution and one on Byron's continental tour.",
+    "anchor": "I. Punctuate: 1. In 1788 the King's advisers warned him"
+   },
+   {
+    "i": 7,
+    "label": "III. Explain And Correct The Errors In Punctuation:",
+    "recap": "",
+    "note": "Exercises asking the reader to explain differences in meaning and correct punctuation errors in several sentences.",
+    "anchor": "III. Explain and correct the errors in punctuation: 4. This"
+   },
+   {
+    "i": 8,
+    "label": "IV. Point Out And Correct The Faults In The Following Sentences:",
+    "recap": "",
+    "note": "Exercises to identify and correct faults in sixteen sentences, covering grammar, idiom, and construction.",
+    "anchor": "IV. Point out and correct the faults in the following"
+   }
+  ]
+ }
+}

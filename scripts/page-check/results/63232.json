@@ -1,0 +1,279 @@
+{
+ "id": "63232",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Black Death part notes were shifted one chapter off, two notes were empty, two part titles did not match their text, and the era was too narrow.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book runs from 1348 to 1551, not just the fourteenth century",
+   "old": "Medieval Europe, fourteenth century",
+   "new": "Medieval and Renaissance Europe"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not reflections on pestilence",
+   "index": 0,
+   "part_field": "note",
+   "old": "General reflections on divine power in great pestilences and how they change the moral life of nations.",
+   "new": "Contents of the sections on the dancing mania and the sweating sickness.",
+   "anchor": "CHAPTER I. DANCING MANIA IN GERMANY AND THE NETHERLANDS. Sect."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is mostly the translator's preface to The Black Death",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter VI",
+   "new": "Translator's Preface",
+   "anchor": "CHAPTER VI. SWEATING SICKNESSES. Sect. 1.—The Cardiac Disease of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter, not the contents end and preface",
+   "index": 1,
+   "part_field": "note",
+   "old": "Symptoms and course of the Black Death in Constantinople, Italy, England, Scandinavia and Russia.",
+   "new": "End of the contents, then the translator's introduction to the account of the Black Death.",
+   "anchor": "CHAPTER VI. SWEATING SICKNESSES. Sect. 1.—The Cardiac Disease of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the chapter on causes",
+   "index": 2,
+   "part_field": "note",
+   "old": "Earthquakes, floods and other portents in China and Europe, and the trade routes that carried the plague.",
+   "new": "General reflections on divine power in great pestilences and how they change the moral life of nations.",
+   "anchor": "CHAPTER I. GENERAL OBSERVATIONS. That Omnipotence which has called the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the mortality chapter",
+   "index": 3,
+   "part_field": "note",
+   "old": "Death tolls for cities, regions and countries, and the population losses that followed.",
+   "new": "Symptoms and course of the Black Death in Constantinople, Italy, England, Scandinavia and Russia.",
+   "anchor": "CHAPTER II. THE DISEASE. The most memorable example of what"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the moral effects chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "Despair, the Flagellant processions, and the persecution of Jews blamed for poisoning the wells.",
+   "new": "Earthquakes, floods and other portents in China and Europe, and the trade routes that carried the plague.",
+   "anchor": "CHAPTER III. CAUSES.—SPREAD. An inquiry into the causes of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note belongs to the physicians chapter",
+   "index": 5,
+   "part_field": "note",
+   "old": "The Paris faculty's regimen, theories of contagion and astral causes, and early quarantine rules.",
+   "new": "Death tolls for cities, regions and countries, and the population losses that followed.",
+   "anchor": "CHAPTER IV. MORTALITY. We have no certain measure by which"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Despair, the Flagellant processions, and the persecution of Jews blamed for poisoning the wells.",
+   "anchor": "CHAPTER V. MORAL EFFECTS. The mental shock sustained by all"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "The Paris faculty's regimen, theories of contagion and astral causes, and early quarantine rules.",
+   "anchor": "CHAPTER VI. PHYSICIANS. If we now turn to the medical"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter VI mid-section, not a conclusion",
+   "index": 19,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Chapter VI (continued)",
+   "anchor": "conclusion. But to return to the miliary fever. Some forms"
+  }
+ ],
+ "page": {
+  "hook": "A physician's study of three medieval epidemics, the Black Death among them, in English translation.",
+  "era": "Medieval Europe, fourteenth century",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "eerie"
+  ],
+  "pacing": "Dense, expository and heavily cited, with long ornate sentences; it reads as a learned survey, slow but punctuated by vivid accounts of suffering.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "plague",
+   "medicine",
+   "superstition",
+   "contagion",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "General reflections on divine power in great pestilences and how they change the moral life of nations.",
+    "anchor": "CHAPTER I. DANCING MANIA IN GERMANY AND THE NETHERLANDS. Sect."
+   },
+   {
+    "i": 1,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Symptoms and course of the Black Death in Constantinople, Italy, England, Scandinavia and Russia.",
+    "anchor": "CHAPTER VI. SWEATING SICKNESSES. Sect. 1.—The Cardiac Disease of the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Earthquakes, floods and other portents in China and Europe, and the trade routes that carried the plague.",
+    "anchor": "CHAPTER I. GENERAL OBSERVATIONS. That Omnipotence which has called the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Death tolls for cities, regions and countries, and the population losses that followed.",
+    "anchor": "CHAPTER II. THE DISEASE. The most memorable example of what"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Despair, the Flagellant processions, and the persecution of Jews blamed for poisoning the wells.",
+    "anchor": "CHAPTER III. CAUSES.—SPREAD. An inquiry into the causes of the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Paris faculty's regimen, theories of contagion and astral causes, and early quarantine rules.",
+    "anchor": "CHAPTER IV. MORTALITY. We have no certain measure by which"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V. MORAL EFFECTS. The mental shock sustained by all"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. PHYSICIANS. If we now turn to the medical"
+   },
+   {
+    "i": 8,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "St. John's and St. Vitus's dances in Germany and the Netherlands from 1374: causes, treatment, decline.",
+    "anchor": "CHAPTER I. THE DANCING MANIA IN GERMANY AND THE NETHERLANDS."
+   },
+   {
+    "i": 9,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Tarantism in Italy: its supposed spider-bite origin, music-driven dancing, popular cures, and decline.",
+    "anchor": "CHAPTER II. DANCING MANIA IN ITALY. SECT. 1.—TARANTISM. It was"
+   },
+   {
+    "i": 10,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Tigretier, a similar dancing malady in Abyssinia, with eyewitness testimony and European comparisons.",
+    "anchor": "CHAPTER III. DANCING MANIA IN ABYSSINIA. SECT. 1.—TIGRETIER. Both the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Morbid sympathy shown through factory, hospital, religious and Convulsionnaire outbreaks in several countries.",
+    "anchor": "CHAPTER IV. SYMPATHY. Imitation—compassion—sympathy, these are imperfect designations for a"
+   },
+   {
+    "i": 12,
+    "label": "Preface",
+    "recap": "",
+    "note": "Argues that great epidemics shape human thought and history, and urges physicians to study past pestilences.",
+    "anchor": "PREFACE. The present work is a continuation of my treatises"
+   },
+   {
+    "i": 13,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The 1485 Sweating Sickness spreading with Henry's army: symptoms, causes, and the storm that ended it.",
+    "anchor": "CHAPTER I. THE FIRST VISITATION OF THE DISEASE—1485. “Sound drums"
+   },
+   {
+    "i": 14,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The 1506 return of the sweating sickness, mercenary armies, and other epidemics in Europe.",
+    "anchor": "CHAPTER II. THE SECOND VISITATION OF THE DISEASE.—1506. “The times"
+   },
+   {
+    "i": 15,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The 1517 English outbreak, its causes and contagion, and the influenza and throat epidemics of the century.",
+    "anchor": "CHAPTER III. THE THIRD VISITATION OF THE DISEASE.—1517 “This learned"
+   },
+   {
+    "i": 16,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The French disaster before Naples, famine in France, and the 1529 sweating sickness in Germany and Scandinavia.",
+    "anchor": "CHAPTER IV. THE FOURTH VISITATION OF THE DISEASE.—1528, 1529. “Und"
+   },
+   {
+    "i": 17,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The 1551 Shrewsbury outbreak, its spread across England, and other sixteenth-century epidemics.",
+    "anchor": "CHAPTER V. FIFTH VISITATION OF THE DISEASE.—1551. “Ubique lugubris erat"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Ancient cardiac disease compared with the English sweat, and why the two differed in cause and character.",
+    "anchor": "CHAPTER VI. SWEATING SICKNESSES. Ἔστι γὰρ τὸ πάθος λύσις τῶν δεσμῶν τῆς εἰς ζωὴν δυνάμιος. ARETÆUS. SECT. 1.—THE CARDIAC DISEASE"
+   },
+   {
+    "i": 19,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Picardy miliary fever and the Röttingen outbreak, closing with a call for a historical pathology.",
+    "anchor": "conclusion. But to return to the miliary fever. Some forms"
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "16643",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook mentioned the edition and listed essays not shown, and the last part was described as the Circles essay when it begins with notes on it.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition; also names essays not shown in the parts",
+   "old": "A school-edition introduction to Emerson's life, then essays on the scholar, self-reliance, friendship, nature and circles.",
+   "new": "A short life of Emerson, then his essays on the scholar, compensation, self-reliance, heroism, manners, gifts, Shakespeare, prudence and circles."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is editorial notes, not the Circles essay",
+   "index": 9,
+   "part_field": "label",
+   "old": "Circles and Notes",
+   "new": "Notes on Circles",
+   "anchor": "[Footnote 690: This essay first appeared in the first series"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is editorial notes, not the essay itself",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Every truth opens onto a wider one, and editorial notes close the book, placing Circles in Emerson's thought and its echo of St. Augustine.",
+   "new": "Editorial notes on Circles place the essay in Emerson's thought and trace its echo of St. Augustine.",
+   "anchor": "[Footnote 690: This essay first appeared in the first series"
+  }
+ ],
+ "page": {
+  "hook": "A school-edition introduction to Emerson's life, then essays on the scholar, self-reliance, friendship, nature and circles.",
+  "era": "Nineteenth-century New England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Plain, steady biography and criticism give way to talky, ornate essays built on aphorism and quotation rather than action, so the book rewards slow, unhurried reading.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "individualism",
+   "nature",
+   "friendship",
+   "character",
+   "truth"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Emerson's Early Life",
+    "recap": "A short biography follows Emerson from his Boston childhood and Harvard years through his ministry, his European travels, and his turn to lecturing.",
+    "note": "",
+    "anchor": "Ralph Waldo Emerson was born in Boston, May 25, 1803."
+   },
+   {
+    "i": 1,
+    "label": "The American Scholar",
+    "recap": "Emerson's Phi Beta Kappa address asks what the American scholar should be, and how nature, books and action shape the thinking mind.",
+    "note": "",
+    "anchor": "I greet you on the recommencement of our literary year."
+   },
+   {
+    "i": 2,
+    "label": "Compensation",
+    "recap": "Emerson argues that every gain carries a cost and every loss a return, taking up the subject after hearing a sermon that seemed to miss it.",
+    "note": "",
+    "anchor": "Ever since I was a boy, I have wished to"
+   },
+   {
+    "i": 3,
+    "label": "Self-Reliance",
+    "recap": "Emerson urges readers to trust their own thoughts over borrowed authority, warning that conformity and imitation starve the self.",
+    "note": "",
+    "anchor": "I read the other day some verses written by an"
+   },
+   {
+    "i": 4,
+    "label": "Heroism",
+    "recap": "Emerson praises the heroic characters of older English drama, then argues that heroism must be cultivated in ordinary life.",
+    "note": "",
+    "anchor": "1. In the elder English dramatists,[311] and mainly in the"
+   },
+   {
+    "i": 5,
+    "label": "Manners",
+    "recap": "Emerson contrasts remote peoples with civilized society, then considers the gentleman and the manners that mark good company, resting on deference, measure and benevolence.",
+    "note": "",
+    "anchor": "1. Half the world, it is said, knows not how"
+   },
+   {
+    "i": 6,
+    "label": "Gifts",
+    "recap": "The essay weighs flowers, fruit and necessities as presents, holding that the best gifts express the giver's character and that receiving gracefully is hard.",
+    "note": "",
+    "anchor": "1. It is said that the world is in a"
+   },
+   {
+    "i": 7,
+    "label": "Shakespeare; or, the Poet",
+    "recap": "Great minds gain their power by absorbing the age around them, and Shakespeare is the clearest example, his wisdom outrunning any biography.",
+    "note": "",
+    "anchor": "1. Great men are more distinguished by range and extent,"
+   },
+   {
+    "i": 8,
+    "label": "Prudence",
+    "recap": "Emerson admits a poor record at practical management, then examines what prudence is and how worldly sense serves higher virtue.",
+    "note": "",
+    "anchor": "What right have I to write on Prudence, whereof I"
+   },
+   {
+    "i": 9,
+    "label": "Circles and Notes",
+    "recap": "Every truth opens onto a wider one, and editorial notes close the book, placing Circles in Emerson's thought and its echo of St. Augustine.",
+    "note": "",
+    "anchor": "[Footnote 690: This essay first appeared in the first series"
+   }
+  ]
+ }
+}

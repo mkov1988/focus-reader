@@ -1,0 +1,167 @@
+{
+ "id": "65011",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part notes didn't match their text, and one part was mislabeled \"Chapter II\"; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The Hook recapture is in Chapter V; this chapter opens with the Korean Marine defense",
+   "index": 7,
+   "part_field": "note",
+   "old": "The 27-28 October Hook recapture, the late-October flank fight, the quiet winter, and changes in air and ground defense.",
+   "new": "A successful Korean Marine defense, six months on the line, the diplomatic front, the third winter, Marine air, and changes in ground defense.",
+   "anchor": "CHAPTER VI Positional Warfare _A Successful Korean Defense--Six Months on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Mislabeled; this text sits between Chapters VIII and IX",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Chapter VIII (continued)",
+   "anchor": "Chapter II. Enemy pressure against the West Coast Islands, both"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text here covers the island defenses, not prisoner talks",
+   "index": 10,
+   "part_field": "note",
+   "old": "POW debriefings, Rhee's objections to the truce, and the June 1953 repatriation agreement.",
+   "new": "Defense of Cho-do and the West Coast Islands against Communist shore guns and bombing.",
+   "anchor": "Chapter II. Enemy pressure against the West Coast Islands, both"
+  }
+ ],
+ "page": {
+  "hook": "The final volume of the Marine Corps' history of the Korean War follows the 1st Marine Division into West Korea in 1952.",
+  "era": "1952 West Korea, Marine front lines",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal military history with heavy footnoting and unit detail; combat passages are more concrete, while the political, analytical and appendix sections read as reference.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "war",
+   "stalemate",
+   "outposts",
+   "captivity",
+   "armistice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "",
+    "anchor": "Foreword Mention the Korean War and almost immediately it evokes"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "Preface This is the concluding volume of a five-part series"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The 1st Marine Division's March 1952 move west, its new sector and terrain, enemy forces, air support, and first Chinese attacks.",
+    "anchor": "CHAPTER I Operations in West Korea Begin _From Cairo to_"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "UN activities, offshore island defense, Marine close air support, spring fighting on JAMESTOWN, summer raids, and replacement policy.",
+    "anchor": "CHAPTER II Defending the Line _UN Command Activities--Defense of West"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The August 1952 fight for Siberia and Bunker Hill, with a diversion, a night assault, and repeated Chinese counterattacks.",
+    "anchor": "CHAPTER III The Battle of Bunker Hill _The Participants and"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Outpost fighting spreads to the division's right and the Korean Marine flank, with outpost losses and renewed Chinese pressure.",
+    "anchor": "CHAPTER IV Outpost Fighting Expanded _From the Center Sector to"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Preparations for the late-October Chinese attack on the Hook salient, with ammunition shortages and early losses.",
+    "anchor": "CHAPTER V The Hook _Before the Battle--Preparations for Attack and"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The 27-28 October Hook recapture, the late-October flank fight, the quiet winter, and changes in air and ground defense.",
+    "anchor": "CHAPTER VI Positional Warfare _A Successful Korean Defense--Six Months on"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The 26 March 1953 Chinese assault on the Nevada Cities outposts and the five-day struggle to retake Vegas.",
+    "anchor": "CHAPTER VII Vegas _The Nevada Cities--Supporting Arms--Defense Organization at the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Resumed peace talks in April 1953, the Little Switch prisoner exchange, and preparations at Munsan-ni.",
+    "anchor": "CHAPTER VIII Marking Time (April-June 1953) _The Peace Talks Resume--Operation_"
+   },
+   {
+    "i": 10,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "POW debriefings, Rhee's objections to the truce, and the June 1953 repatriation agreement.",
+    "anchor": "Chapter II. Enemy pressure against the West Coast Islands, both"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The Berlin outpost battles, Marine air operations, and the final ground fighting before the armistice.",
+    "anchor": "CHAPTER IX Heavy Fighting Before the Armistice _Relief of the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Operation Big Switch, conditions of Marine captivity, and the camps where Marines were held.",
+    "anchor": "CHAPTER X Return of the Prisoners of War _Operation_ BIG"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The armistice aftermath: withdrawal from the DMZ, salvage of the old line, DMZ policing, and postwar Marine unit moves.",
+    "anchor": "CHAPTER XI While Guns Cool _The Postwar Transition--Control of the"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Marine ground, air, and helicopter roles, reserve mobilization, problems of static warfare, lessons learned, and appendices.",
+    "anchor": "CHAPTER XII Korean Reflection _Marine Corps Role and Contributions to"
+   }
+  ]
+ }
+}

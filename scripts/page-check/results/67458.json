@@ -1,0 +1,118 @@
+{
+ "id": "67458",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a cut-off note for part 1 and filled the empty notes for parts 2 and 3; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline of Chapter III: the first wars of Rufus, 1090 to 1092, in Normandy, Scotland and Cumberland.",
+   "anchor": "CHAPTER III. THE FIRST WARS OF WILLIAM RUFUS. 1090-1092. Character"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline of Chapter IV: Anselm's primacy and the acquisition of Normandy, 1093 to 1097.",
+   "anchor": "CHAPTER IV. THE PRIMACY OF ANSELM AND THE ACQUISITION OF"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "note",
+   "kind": "broken",
+   "why": "note is cut off mid-phrase",
+   "new": "Contents outline of Chapter II: Rufus's accession and coronation in 1087, the 1088 revolt of Odo and the Norman barons, and the trial of the Bishop of Durham."
+  }
+ ],
+ "page": {
+  "hook": "A detailed history of William Rufus's reign and the accession of Henry the First, with local topography.",
+  "era": "Norman England, 1087 to 1100",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Learned and discursive, with long legal and ecclesiastical debates and scholarly digressions, broken by brisk episodes of siege, murder and campaign.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "feudalism",
+   "church",
+   "rebellion",
+   "Normandy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Author's preface: aims of the volumes, thanks to helpers, the topography, and the chronological summary added for this reign.",
+    "anchor": "PREFACE. I have now been able to carry out the"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Rufus's accession and coronation in 1087, and the 1088 revolt of Odo and the Norman barons, ending with the trial of the Bishop of",
+    "anchor": "CHAPTER II. THE EARLY DAYS OF WILLIAM RUFUS. 1087-1090. Character"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III. THE FIRST WARS OF WILLIAM RUFUS. 1090-1092. Character"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. THE PRIMACY OF ANSELM AND THE ACQUISITION OF"
+   },
+   {
+    "i": 4,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Introductory survey of the reign's constitutional, feudal and personal significance and its place in English history.",
+    "anchor": "INTRODUCTION. [Sidenote: Character of the reign of William Rufus.] [Sidenote:"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Accession and the 1088 rebellion, continuing with the trial of Bishop William of Durham and his appeal to Rome.",
+    "anchor": "CHAPTER II. THE EARLY DAYS OF WILLIAM RUFUS.[4] 1087-1090. [Sidenote:"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The first wars of Rufus: 1089 portents, Normandy's decline under Robert, and Rufus's early campaigns against his brother.",
+    "anchor": "CHAPTER III. THE FIRST WARS OF WILLIAM RUFUS. 1090-1092.[479] [Sidenote:"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Anselm's primacy and Rufus's Norman affairs, 1093 to 1097, ending with Anselm's exile and Normandy's mortgage for the crusade.",
+    "anchor": "CHAPTER IV. THE PRIMACY OF ANSELM AND THE ACQUISITION OF NORMANDY.[903] 1093-1097. [Sidenote: Character of"
+   }
+  ]
+ }
+}

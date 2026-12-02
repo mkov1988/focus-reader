@@ -1,0 +1,63 @@
+{
+ "id": "32190",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook wrongly said the book opens with commendatory verses, and one part title had a garbled capital letter.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book opens with the editor's introduction, not commendatory verses",
+   "old": "Pope's collected poetry opens with commendatory verses from friends who welcome his return to print.",
+   "new": "Pope's early poetry, from the Pastorals onward, with a scholarly editor's introduction, Pope's own prefaces, and detailed notes."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitalization",
+   "index": 1,
+   "part_field": "label",
+   "old": "Preface — To Pope'S Works",
+   "new": "Preface to Pope's Works",
+   "anchor": "PREFACE TO POPE'S WORKS. VOL. II. 4TO, 1735. THE AUTHOR"
+  }
+ ],
+ "page": {
+  "hook": "Pope's collected poetry opens with commendatory verses from friends who welcome his return to print.",
+  "era": "early 18th-century England",
+  "voice": "verse",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Learned and dense, with long editorial notes and quoted evidence alternating with polished verse, so it reads slowly, though the poems themselves move more briskly.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "poetry",
+   "scholarship",
+   "fame",
+   "love",
+   "pastoral"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The editor reviews earlier commentators on Pope, then argues at length over how Pope's letters came into print.",
+    "anchor": "INTRODUCTION. In his will, dated December 12, 1743, not quite"
+   },
+   {
+    "i": 1,
+    "label": "Preface — To Pope'S Works",
+    "recap": "",
+    "note": "Pope's 1717 author's preface, his note on which writings are his own, and commendatory verses by other writers.",
+    "anchor": "PREFACE TO POPE'S WORKS. VOL. II. 4TO, 1735. THE AUTHOR"
+   }
+  ]
+ }
+}

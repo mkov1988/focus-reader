@@ -1,0 +1,199 @@
+{
+ "id": "55264",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 3 was mislabelled and its note did not match the text; the era named the wrong place.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is a later stretch of Chapter III, not Chapter II",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Chapter III (continued)",
+   "anchor": "chapter II. A number of phenomena connected with the linear"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this short part covers only regeneration data",
+   "index": 3,
+   "part_field": "note",
+   "old": "Continues growth: temperature effects, seasonal rhythms, osmotic and chemical controls, hormones and regeneration.",
+   "new": "Continues the rate of growth with data on how much of a tadpole's tail regrows.",
+   "anchor": "chapter II. A number of phenomena connected with the linear"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Thompson wrote it in Scotland, not Cambridge",
+   "old": "Cambridge, England, 1917",
+   "new": "Britain, 1917"
+  }
+ ],
+ "page": {
+  "hook": "D'Arcy Thompson argues that the shapes of living things can be understood through the mathematics of physical forces.",
+  "era": "Cambridge, England, 1917",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate and expository, moving unhurriedly through long arguments, tables, diagrams and citations with few turns, rewarding patient readers.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "form",
+   "mathematics",
+   "growth",
+   "physics",
+   "scale"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that physical and mathematical principles can explain organic form, rather than purpose alone.",
+    "anchor": "CHAPTER I INTRODUCTORY Of the chemistry of his day and"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Shows how scale changes strength, flight, locomotion and cell size, and sets the lower limits of life.",
+    "anchor": "CHAPTER II ON MAGNITUDE To terms of magnitude, and of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Opens the study of growth rates in humans and other organisms, including variability, organ growth and temperature.",
+    "anchor": "CHAPTER III THE RATE OF GROWTH When we study magnitude"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Continues growth: temperature effects, seasonal rhythms, osmotic and chemical controls, hormones and regeneration.",
+    "anchor": "chapter II. A number of phenomena connected with the linear"
+   },
+   {
+    "i": 4,
+    "label": "Conclusion — And Summary",
+    "recap": "",
+    "note": "Proposes a physical cause for the abrupt change in growth velocity and lists eight general results.",
+    "anchor": "CONCLUSION AND SUMMARY. But the phenomena of regeneration, like all"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Treats the cell as a field of forces and reads cell division as a polarised field.",
+    "anchor": "CHAPTER IV ON THE INTERNAL FORM AND STRUCTURE OF THE"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Explains cell form through surface tension, using soap films, drops, splashes and spider-web threads.",
+    "anchor": "CHAPTER V THE FORMS OF CELLS Protoplasm, as we have"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Adsorption and Macallum's potassium studies, showing localised surface tension in conjugating and sprouting cells.",
+    "anchor": "CHAPTER VI A NOTE ON ADSORPTION A very important corollary"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Cell aggregates as soap-froth, hexagonal patterns, and early embryonic cell arrangements following physical principles.",
+    "anchor": "CHAPTER VII THE FORMS OF TISSUES OR CELL-AGGREGATES We now"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Minimal-area partitions in cell division, Sachs's and Berthold's rules, and the calculated division of flat cells.",
+    "anchor": "CHAPTER VIII THE FORMS OF TISSUES OR CELL-AGGREGATES (_continued_) The"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Mineral skeletons: crystals in colloids, Liesegang rings, sponge spicules and radiolarian shells.",
+    "anchor": "CHAPTER IX ON CONCRETIONS, SPICULES, AND SPICULAR SKELETONS The deposition"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Geodesic lines on curved surfaces in plant thickenings, muscle fibres, the heart and spiral locomotion.",
+    "anchor": "CHAPTER X A PARENTHETIC NOTE ON GEODETICS We have made"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Introduces the logarithmic spiral, its definition, gnomons, and growth by continual similarity.",
+    "anchor": "CHAPTER XI THE LOGARITHMIC SPIRAL The very numerous examples of"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Foraminifera shells as successive surface-tension drops, with a critique of evolutionary readings.",
+    "anchor": "CHAPTER XII THE SPIRAL SHELLS OF THE FORAMINIFERA We have"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Horn spirals from uneven growth, torsion, deer antlers, and spiral teeth and tusks.",
+    "anchor": "CHAPTER XIII THE SHAPES OF HORNS, AND OF TEETH OR"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Phyllotaxis: spiral leaf patterns, Fibonacci-series parastichies, and Tait's explanation of them.",
+    "anchor": "CHAPTER XIV ON LEAF-ARRANGEMENT, OR PHYLLOTAXIS The beautiful configurations produced"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Egg shapes explained by oviduct pressure, sea-urchin shells as drops, and blood-vessel branching angles.",
+    "anchor": "CHAPTER XV ON THE SHAPES OF EGGS, AND OF CERTAIN"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Skeletal form as mechanical efficiency: bone stress lines and bridge-like cantilevers in quadrupeds.",
+    "anchor": "CHAPTER XVI ON FORM AND MECHANICAL EFFICIENCY There is a"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Coordinate transformations relating the outlines of related organisms, from leaves and skulls to crabs and fishes.",
+    "anchor": "CHAPTER XVII ON THE THEORY OF TRANSFORMATIONS, OR THE COMPARISON"
+   },
+   {
+    "i": 19,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "Closing reflection on the value of mathematics for morphology and the unity of form and physical law.",
+    "anchor": "EPILOGUE. In the beginning of this book I said that"
+   }
+  ]
+ }
+}

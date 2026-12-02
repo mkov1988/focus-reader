@@ -1,0 +1,187 @@
+{
+ "id": "51789",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was too narrow, two chapter notes described the wrong chapter, and three chapter notes were missing.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "volume covers the whole war to 1783, not just the colonial run-up",
+   "old": "Colonial America, 1763 to 1775",
+   "new": "American Revolution, 1763 to 1783"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers the Delaware campaigns and Philadelphia's occupation, not just the 1776 retreat",
+   "index": 3,
+   "part_field": "note",
+   "old": "Washington's retreat from Fort Lee across New Jersey to the Delaware, ending with the capture of General Lee.",
+   "new": "Stone on the war around the Delaware and Philadelphia under British occupation and under Arnold.",
+   "anchor": "CHAPTER V. THE STRUGGLE FOR THE DELAWARE.—PHILADELPHIA UNDER HOWE AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Cullum on the 1776 New York campaign and the struggle for the Hudson through Saratoga.",
+   "anchor": "CHAPTER IV. THE STRUGGLE FOR THE HUDSON. BY GEORGE W."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the naval chapter, but this is Stone's Delaware chapter",
+   "index": 9,
+   "part_field": "note",
+   "old": "Hale's naval history of the war: New England privateers, early Continental cruisers, Paul Jones, Wickes, Conyngham, and the Bonhomme Richard.",
+   "new": "Stone on the Trenton and Philadelphia campaigns, the British occupation of Philadelphia, and Arnold's command there.",
+   "anchor": "CHAPTER V. THE STRUGGLE FOR THE DELAWARE.—PHILADELPHIA UNDER HOWE AND UNDER ARNOLD. BY FREDERICK D."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Channing on the British campaigns in the Southern colonies, from Savannah to Yorktown.",
+   "anchor": "CHAPTER VI. THE WAR IN THE SOUTHERN DEPARTMENT. BY EDWARD"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Hale's naval history of the war: privateers, Continental cruisers, and Paul Jones.",
+   "anchor": "CHAPTER VII. THE NAVAL HISTORY OF THE AMERICAN REVOLUTION. BY"
+  }
+ ],
+ "page": {
+  "hook": "Essays and documents on the gathering storm of revolution, illustrated with handbills and letters.",
+  "era": "Colonial America, 1763 to 1775",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Dense, footnote-heavy scholarly prose that alternates brisk military narrative with long runs of sources and notes, growing slower and more bibliographic toward the end.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "revolution",
+   "independence",
+   "war",
+   "liberty",
+   "frontier"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Chamberlain's essay on the causes of the Revolution: navigation laws, writs of assistance, Stamp Act, and events up to the tea crisis.",
+    "anchor": "CHAPTER I. THE REVOLUTION IMPENDING. _Mellen Chamberlain_ 1 ILLUSTRATIONS: George"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Gage's occupation of Boston, provincial resistance, and rising tension leading to the April 1775 fighting at Lexington.",
+    "anchor": "CHAPTER II. THE CONFLICT PRECIPITATED. _The Editor_ 113 ILLUSTRATIONS: Autograph"
+   },
+   {
+    "i": 2,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The 1776 New York campaign and the fight for the Hudson, ending with Burgoyne's surrender at Saratoga.",
+    "anchor": "CHAPTER IV. THE STRUGGLE FOR THE HUDSON. _George W. Cullum_"
+   },
+   {
+    "i": 3,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Washington's retreat from Fort Lee across New Jersey to the Delaware, ending with the capture of General Lee.",
+    "anchor": "CHAPTER V. THE STRUGGLE FOR THE DELAWARE.—PHILADELPHIA UNDER HOWE AND"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "British campaigns in the Southern colonies, from Savannah and Charleston through Camden, King's Mountain, the Cowpens, and Guilford.",
+    "anchor": "CHAPTER VI. THE WAR IN THE SOUTHERN DEPARTMENT. _Edward Channing_"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The causes of the Revolution, as covered in the volume's opening essay.",
+    "anchor": "CHAPTER I. THE REVOLUTION IMPENDING. BY MELLEN CHAMBERLAIN, _Librarian Boston"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The conflict precipitated: Gage's Boston and the outbreak at Lexington.",
+    "anchor": "CHAPTER II. THE CONFLICT PRECIPITATED. BY JUSTIN WINSOR, _The Editor_."
+   },
+   {
+    "i": 7,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Ellis traces the growth of colonial sentiment for independence, from the first Congress through the Declaration.",
+    "anchor": "CHAPTER III. THE SENTIMENT OF INDEPENDENCE, ITS GROWTH AND CONSUMMATION. BY GEORGE E. ELLIS, D."
+   },
+   {
+    "i": 8,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. THE STRUGGLE FOR THE HUDSON. BY GEORGE W."
+   },
+   {
+    "i": 9,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Hale's naval history of the war: New England privateers, early Continental cruisers, Paul Jones, Wickes, Conyngham, and the Bonhomme Richard.",
+    "anchor": "CHAPTER V. THE STRUGGLE FOR THE DELAWARE.—PHILADELPHIA UNDER HOWE AND UNDER ARNOLD. BY FREDERICK D."
+   },
+   {
+    "i": 10,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. THE WAR IN THE SOUTHERN DEPARTMENT. BY EDWARD"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII. THE NAVAL HISTORY OF THE AMERICAN REVOLUTION. BY"
+   },
+   {
+    "i": 12,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Davis on Indian relations and border violence from Pontiac's war through the Revolution, including Wyoming and Cherry Valley.",
+    "anchor": "CHAPTER VIII. THE INDIANS AND THE BORDER WARFARE OF THE REVOLUTION. BY ANDREW McFARLAND DAVIS,"
+   },
+   {
+    "i": 13,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Poole on the western territories after the 1763 Treaty of Paris, Pontiac's war, and Clark's Illinois conquest.",
+    "anchor": "CHAPTER IX. THE WEST, FROM THE TREATY OF PEACE WITH FRANCE, 1763, TO THE TREATY OF PEACE WITH ENGLAND, 1783. BY WILLIAM FREDERICK POOLE, LL.D."
+   }
+  ]
+ }
+}

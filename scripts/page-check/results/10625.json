@@ -1,0 +1,169 @@
+{
+ "id": "10625",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Empty pacing filled; several part titles and notes did not match where their parts begin; last part mentioned the transcriber and edition.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "field is empty",
+   "old": "",
+   "new": "Dense reference reading: terse entries packed with abbreviations, variant spellings and etymologies, made for dipping into rather than reading straight through."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins in B, not A",
+   "index": 1,
+   "part_field": "label",
+   "old": "Early Entries: A to C",
+   "new": "Entries B to C",
+   "anchor": "Bede, _sb._ prayer, S, H, PP; beode, S; beyde, S3;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text starts mid-B, not at the dictionary's start",
+   "index": 1,
+   "part_field": "recap",
+   "old": "The dictionary proper begins, giving spellings, Old English sources and cross-references for headwords from A through B and into C.",
+   "new": "Headwords from B into C, giving spellings, Old English sources and cross-references.",
+   "anchor": "Bede, _sb._ prayer, S, H, PP; beode, S; beyde, S3;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins at D, not C",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Alphabetical entries from C onward through D, E, F and G, each with a short gloss, source abbreviations and etymology from Old English, French, Norse or Latin.",
+   "new": "Alphabetical entries through D, E, F and G, each with a short gloss, source abbreviations and etymology from Old English, French, Norse or Latin.",
+   "anchor": "Dæi, _sb._ day, S; dæȝe, _pl._, S; see Day. Dære,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins at S; R comes earlier",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Entries for R and the extensive S section, with meanings, spelling variants and etymologies from Old English, Old Norse and French.",
+   "new": "The extensive S section, with meanings, spelling variants and etymologies from Old English, Old Norse and French.",
+   "anchor": "Sabat, _sb._ sabbath, W; sabot, W; sabote, S2; sabothis, _pl._,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the transcriber",
+   "index": 9,
+   "part_field": "label",
+   "old": "Additions and Transcriber's Notes",
+   "new": "Additions",
+   "anchor": "This section is included for completeness. All changes have been"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the edition's editorial notes",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A supplementary list of added entries and corrected etymologies, followed by editorial notes on the text's conventions and alphabetization.",
+   "new": "A supplementary list of added entries and corrected etymologies, from A onward.",
+   "anchor": "This section is included for completeness. All changes have been"
+  }
+ ],
+ "page": {
+  "hook": "A dictionary of Middle English words, arranged alphabetically, with examples drawn from the period's texts.",
+  "era": "Written in 1888 Oxford, England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "language",
+   "etymology",
+   "words",
+   "history",
+   "vocabulary"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface and Aims",
+    "recap": "Walter W. Skeat's preface explains the dictionary's purpose of helping students find meanings and etymologies of essential Middle English words, and how to read its symbols.",
+    "note": "",
+    "anchor": "The present work is intended to meet, in some measure,"
+   },
+   {
+    "i": 1,
+    "label": "Early Entries: A to C",
+    "recap": "The dictionary proper begins, giving spellings, Old English sources and cross-references for headwords from A through B and into C.",
+    "note": "",
+    "anchor": "Bede, _sb._ prayer, S, H, PP; beode, S; beyde, S3;"
+   },
+   {
+    "i": 2,
+    "label": "Entries D to G",
+    "recap": "Alphabetical entries from C onward through D, E, F and G, each with a short gloss, source abbreviations and etymology from Old English, French, Norse or Latin.",
+    "note": "",
+    "anchor": "Dæi, _sb._ day, S; dæȝe, _pl._, S; see Day. Dære,"
+   },
+   {
+    "i": 3,
+    "label": "The Letter H",
+    "recap": "Entries beginning with H, such as hail, hand and heart, with senses, sources and cross-references to other headwords.",
+    "note": "",
+    "anchor": "Haberdasher, _sb._ a seller of small wares, C, SkD (p."
+   },
+   {
+    "i": 4,
+    "label": "Entries I to M",
+    "recap": "Headwords from I through L and M, including the senses of in and the words for lust, pleasure and desire, with attested spellings and etymologies.",
+    "note": "",
+    "anchor": "In, _sb._ dwelling, lodging, abode, S, S3, C2, C3; hin,"
+   },
+   {
+    "i": 5,
+    "label": "Entries N to Q",
+    "recap": "Negatives such as no, nought and nothing are glossed with their Old English roots, followed by O, P and the start of Q.",
+    "note": "",
+    "anchor": "No, _adv._ and _conj._ not, nor, no, S, S2, SkD,"
+   },
+   {
+    "i": 6,
+    "label": "The Long S Section",
+    "recap": "Entries for R and the extensive S section, with meanings, spelling variants and etymologies from Old English, Old Norse and French.",
+    "note": "",
+    "anchor": "Sabat, _sb._ sabbath, W; sabot, W; sabote, S2; sabothis, _pl._,"
+   },
+   {
+    "i": 7,
+    "label": "Entries T to Ty",
+    "recap": "Headwords beginning with Ta, Te, Ti and Ty, with variant forms, cross-references and derivations from Old Norse and French.",
+    "note": "",
+    "anchor": "Ta, _v._ to take, S2, S3; see Take. Taa, _Comb._:"
+   },
+   {
+    "i": 8,
+    "label": "Entries V to Wy",
+    "recap": "The U, V and W sections, noting that U and V share forms, with headwords drawn from Old and Middle English and Old Norse sources.",
+    "note": "",
+    "anchor": "For some words of Teutonic origin beginning with V, see"
+   },
+   {
+    "i": 9,
+    "label": "Additions and Transcriber's Notes",
+    "recap": "A supplementary list of added entries and corrected etymologies, followed by editorial notes on the text's conventions and alphabetization.",
+    "note": "",
+    "anchor": "This section is included for completeness. All changes have been"
+   }
+  ]
+ }
+}

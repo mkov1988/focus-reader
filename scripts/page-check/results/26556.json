@@ -1,0 +1,136 @@
+{
+ "id": "26556",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: part 9's title and note described the asteroids, but the part covers the claimed planet Vulcan.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with the announced new planet inside Mercury's orbit, not the asteroids",
+   "index": 9,
+   "part_field": "label",
+   "old": "Discovery of the Asteroids",
+   "new": "The Planet Vulcan",
+   "anchor": "More than seventeen years ago the astronomical world was startled"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part covers the claimed planet Vulcan, not the asteroids and Uranus",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Proctor surveys the asteroid discoveries and Uranus, leading to the search for the planet Vulcan nearer the sun.",
+   "new": "Proctor recounts the startling announcement of a planet circling inside Mercury's orbit and weighs the evidence for and against Vulcan.",
+   "anchor": "More than seventeen years ago the astronomical world was startled"
+  }
+ ],
+ "page": {
+  "hook": "Richard Proctor gathers old astrological beliefs and startling astronomical fancies, showing how false ideas once shaped the sky.",
+  "era": "Victorian England, essays on astronomical lore",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Discursive and essayistic, the book moves at an unhurried, learned pace through long quotations, digressions and asides.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "superstition",
+   "astronomy",
+   "delusion",
+   "error",
+   "skepticism"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Astrology's Lingering Appeal",
+    "recap": "Proctor explains why astrology, though rejected by thinkers, still matters for understanding old literature and for the persistence of superstition.",
+    "note": "",
+    "anchor": "Astrology possesses a real interest even in these days. It"
+   },
+   {
+    "i": 1,
+    "label": "A New Pyramid Faith",
+    "recap": "Proctor examines a small sect's claim that the Great Pyramid was built to reveal divine truths, testing its measurements and coincidences.",
+    "note": "",
+    "anchor": "During the last few years a new sect has appeared"
+   },
+   {
+    "i": 2,
+    "label": "Evidence Worthy of Science",
+    "recap": "Proctor asks what proof would justify accepting a revelation, then tests Swedenborg's claimed visions of other worlds' inhabitants against science.",
+    "note": "",
+    "anchor": "If it were permitted to men to select a sign"
+   },
+   {
+    "i": 3,
+    "label": "Worlds Across Time",
+    "recap": "Proctor argues that champions of inhabited worlds overlook how planets pass through stages of development, so not every world holds life now.",
+    "note": "",
+    "anchor": "This, which is to be noticed in nearly all our"
+   },
+   {
+    "i": 4,
+    "label": "Suns Blazing Out",
+    "recap": "Proctor recounts stars that suddenly flared, from Hipparchus to 1866, and asks whether the sun could suffer a similar disaster.",
+    "note": "",
+    "anchor": "In November 1876 news arrived of a catastrophe the effects"
+   },
+   {
+    "i": 5,
+    "label": "Comets as Omens",
+    "recap": "Proctor surveys how comets were read as warnings of disaster and royal deaths, and how astronomy gradually dispelled those fears.",
+    "note": "",
+    "anchor": "Although comets are no longer regarded with superstitious awe as"
+   },
+   {
+    "i": 6,
+    "label": "The Moon Hoax",
+    "recap": "Proctor describes the fabricated 1835 newspaper series about lunar creatures seen by Herschel, and explains how the deception worked.",
+    "note": "",
+    "anchor": "In one of the earliest numbers of 'Macmillan's Magazine, the"
+   },
+   {
+    "i": 7,
+    "label": "Flat-Earth Lectures Travel",
+    "recap": "Proctor tells of flat-earth lecturers touring English towns, their failed demonstrations, and the newspaper debate they provoked.",
+    "note": "",
+    "anchor": "His statement was believed, however, and perhaps is still believed"
+   },
+   {
+    "i": 8,
+    "label": "The Phantom Moon of Venus",
+    "recap": "Proctor traces reports of a companion to Venus from Cassini onward and dismisses them as optical illusions.",
+    "note": "",
+    "anchor": "On January 25, 1672, the celebrated astronomer, J.D. Cassini saw"
+   },
+   {
+    "i": 9,
+    "label": "Discovery of the Asteroids",
+    "recap": "Proctor surveys the asteroid discoveries and Uranus, leading to the search for the planet Vulcan nearer the sun.",
+    "note": "",
+    "anchor": "More than seventeen years ago the astronomical world was startled"
+   },
+   {
+    "i": 10,
+    "label": "Origins of the Constellations",
+    "recap": "A new essay asks how the old star figures arose and how the first observers may have named them.",
+    "note": "",
+    "anchor": "Although the strange figures which astronomers still allow to straggle"
+   },
+   {
+    "i": 11,
+    "label": "Orion, Nimrod and the Ark",
+    "recap": "Proctor reads Orion and the southern figures as remnants of an ancient sky-picture tied to the flood story.",
+    "note": "",
+    "anchor": "I have not left myself much space to speak of"
+   }
+  ]
+ }
+}

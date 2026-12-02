@@ -1,0 +1,133 @@
+{
+ "id": "23642",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era wrongly limited the book to Elizabeth's last years; one part title was a garbled sentence fragment.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book covers Stuart England 1603-1660, not just Elizabeth's close",
+   "old": "A historian traces how England's Protestant destiny and its ambitions overseas took shape at the close of Elizabeth's reign.",
+   "new": "A historian's sweeping account of England under the early Stuarts, as Puritanism and Parliament rose to challenge the power of the Crown."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "period runs from the 1590s into the 1640s and beyond",
+   "old": "1590s-1600s England",
+   "new": "Late Tudor and early Stuart England"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of a sentence",
+   "index": 5,
+   "part_field": "label",
+   "old": "Conclusion — Their New Attitude Woke Little Terror In The Lutheran",
+   "new": "The Catholic Revival in Germany",
+   "anchor": "conclusion. Their new attitude woke little terror in the Lutheran"
+  }
+ ],
+ "page": {
+  "hook": "A historian traces how England's Protestant destiny and its ambitions overseas took shape at the close of Elizabeth's reign.",
+  "era": "1590s-1600s England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Green's prose is dense and expository, moving through decades of politics, religion and literature in long paragraphs with quotations and only occasional dramatic scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "monarchy",
+   "Puritanism",
+   "Parliament",
+   "religion",
+   "liberty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Covers English literature and drama, Shakspere's career, and Bacon's philosophy, 1593-1603.",
+    "anchor": "BOOK VI CHAPTER VII PAGE THE ENGLAND OF SHAKSPERE. 1593-1603"
+   },
+   {
+    "i": 1,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Opens the period 1603-1660 and lists the authorities for it.",
+    "anchor": "BOOK VII PURITAN ENGLAND 1603-1660 AUTHORITIES FOR BOOK VII 1603-1660"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "National wealth, the Bible's influence, and the Calvinist temper that grew under Elizabeth.",
+    "anchor": "CHAPTER I ENGLAND AND PURITANISM 1603-1660 [Sidenote: England at the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "James's turbulent Scottish youth and his long struggle with the Presbyterian Kirk.",
+    "anchor": "CHAPTER II THE KING OF SCOTS Such was the temper"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "James's rule, impositions, Catholic and Puritan quarrels, and growing distrust of the Crown.",
+    "anchor": "CHAPTER III THE BREAK WITH THE PARLIAMENT 1603-1611 [Sidenote: James"
+   },
+   {
+    "i": 5,
+    "label": "Conclusion — Their New Attitude Woke Little Terror In The Lutheran",
+    "recap": "",
+    "note": "The Catholic revival in Germany and the limited alarm it caused among Lutheran states.",
+    "anchor": "conclusion. Their new attitude woke little terror in the Lutheran"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The favourites Carr and Villiers, the divorce scandal, and Crown finances and foreign policy under James.",
+    "anchor": "CHAPTER IV THE FAVOURITES 1611-1625 [Sidenote: England and the Crown.]"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Parliaments of 1625-1629, Buckingham's failures, the Petition of Right, and the dissolution of 1629.",
+    "anchor": "CHAPTER V CHARLES I. AND THE PARLIAMENT 1625-1629 [Sidenote: Charles"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Charles's eleven years of personal rule, Wentworth and Laud, Puritan emigration, and persecution by the Church.",
+    "anchor": "CHAPTER VI THE PERSONAL GOVERNMENT 1629-1635 [Sidenote: The policy of"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Ship-money, Hampden's resistance, the Scottish Covenant, the Bishops' Wars, and the summoning of the Long Parliament.",
+    "anchor": "CHAPTER VII THE RISING OF THE SCOTS 1635-1640 [Sidenote: England"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Long Parliament's reforms, Strafford's attainder, the Irish rising, and the breach with the king in 1642.",
+    "anchor": "CHAPTER VIII THE LONG PARLIAMENT 1640-1644 [Sidenote: John Pym.] If"
+   }
+  ]
+ }
+}

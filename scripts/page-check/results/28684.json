@@ -1,0 +1,179 @@
+{
+ "id": "28684",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook misstated the volume's range; several part titles and notes described material from before where the part begins; one note spoiled a story's turn.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume runs from Bunner to Calverley, not ending at Burroughs",
+   "old": "A connoisseur's anthology of selections from many writers across the ages, arranged author by author, from Bunyan and Burns to Burroughs.",
+   "new": "A connoisseur's anthology of selections from many writers across the ages, arranged author by author, from Bunner and Bunyan to Byron and Calverley."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Burton's pilgrimage, not Burroughs",
+   "index": 4,
+   "part_field": "label",
+   "old": "Burroughs and Burton",
+   "new": "Richard Burton's Pilgrimage",
+   "anchor": "At 3 P.M. we left El Zaribah, traveling towards the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Burton, not Burroughs",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Burroughs writes on close observation of nature, and Burton describes a disguised pilgrimage toward Mecca, including a robber ambush.",
+   "new": "Burton describes his disguised pilgrimage among the crowds travelling toward Mecca.",
+   "anchor": "At 3 P.M. we left El Zaribah, traveling towards the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the story's turn",
+   "index": 6,
+   "part_field": "recap",
+   "old": "George W. Cable's comic story of a Creole gambler and a West-Floridian parson, and the church money lost at cards.",
+   "new": "George W. Cable's comic story of a Creole dandy and a West-Floridian parson loose in old New Orleans.",
+   "anchor": "To Jules St. Ange--elegant little heathen--there yet remained at manhood"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Caesar's own text, not an essay",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Westcott's essay on Caesar's character and writing, then Caesar's own account of his campaign against Ariovistus and German customs.",
+   "new": "Caesar's own account of his campaign against Ariovistus and of German customs.",
+   "anchor": "When he had proceeded three days' journey, word was brought"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the novel excerpt, not a career sketch",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A sketch of Hall Caine's career and an excerpt in which Pete Quilliam rushes to his wife's bedside after a birth.",
+   "new": "An excerpt from The Manxman in which Pete Quilliam hurries home to his wife after a birth.",
+   "anchor": "Pete went up to Sulby like an avalanche, shouting his"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Calverley, not Calderon",
+   "index": 9,
+   "part_field": "label",
+   "old": "Calderon, Calhoun, Callimachus",
+   "new": "Charles Stuart Calverley",
+   "anchor": "1. Mention any occasion on which it is specified that"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Calverley's Pickwick exam",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Calderon's plays, Calhoun's political writings and Callimachus's hymns, ending with Calverley's parodies and light verse.",
+   "new": "Calverley's parodies and light verse, including his mock examination paper on Pickwick.",
+   "anchor": "1. Mention any occasion on which it is specified that"
+  }
+ ],
+ "page": {
+  "hook": "A connoisseur's anthology of selections from many writers across the ages, arranged author by author, from Bunyan and Burns to Burroughs.",
+  "era": "Written in 1890s America, spanning centuries",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "The anthology moves author by author, alternating light verse and lively tale excerpts with denser biographical and critical essays, so it reads steadily but shifts in tone from piece to piece.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "literature",
+   "poetry",
+   "biography",
+   "history",
+   "satire"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Henry Cuyler Bunner",
+    "recap": "A critic praises Bunner's warm, humane verse and tales of city and country life, and his editorial work on Puck.",
+    "note": "",
+    "anchor": "The position which Henry Cuyler Bunner has come to occupy"
+   },
+   {
+    "i": 1,
+    "label": "John Bunyan and Pilgrim's Progress",
+    "recap": "A biography of Bunyan's tinker origins, religious struggles and imprisonment, with scenes from Christian's journey in the Pilgrim's Progress.",
+    "note": "",
+    "anchor": "John Bunyan, son of Thomas Bunnionn Junior and Margaret Bentley,"
+   },
+   {
+    "i": 2,
+    "label": "Fanny Burney",
+    "recap": "A sketch follows Burney from neglected childhood to the success of Evelina, her court service and marriage, with passages from her novels.",
+    "note": "",
+    "anchor": "There is a suggestion of the 'Ugly Duckling' story in"
+   },
+   {
+    "i": 3,
+    "label": "Robert Burns",
+    "recap": "A long biography and critique of Burns, tracing his poor family, schooling and youthful loves, with poems such as The Cotter's Saturday Night and Tam o' Shanter.",
+    "note": "",
+    "anchor": "William Burness struggled along for twelve years at Mount Oliphant,"
+   },
+   {
+    "i": 4,
+    "label": "Burroughs and Burton",
+    "recap": "Burroughs writes on close observation of nature, and Burton describes a disguised pilgrimage toward Mecca, including a robber ambush.",
+    "note": "",
+    "anchor": "At 3 P.M. we left El Zaribah, traveling towards the"
+   },
+   {
+    "i": 5,
+    "label": "Lord Byron",
+    "recap": "A biographical essay weighs Byron's poetic power and personal failings, with Goethe's praise, followed by his poems on Greece, Rome, Venice and Waterloo.",
+    "note": "",
+    "anchor": "Goethe, in one of his conversations with Henry Crabb Robinson"
+   },
+   {
+    "i": 6,
+    "label": "Cable's Posson Jone'",
+    "recap": "George W. Cable's comic story of a Creole gambler and a West-Floridian parson, and the church money lost at cards.",
+    "note": "",
+    "anchor": "To Jules St. Ange--elegant little heathen--there yet remained at manhood"
+   },
+   {
+    "i": 7,
+    "label": "Caesar's Gallic Wars",
+    "recap": "Westcott's essay on Caesar's character and writing, then Caesar's own account of his campaign against Ariovistus and German customs.",
+    "note": "",
+    "anchor": "When he had proceeded three days' journey, word was brought"
+   },
+   {
+    "i": 8,
+    "label": "Hall Caine's The Manxman",
+    "recap": "A sketch of Hall Caine's career and an excerpt in which Pete Quilliam rushes to his wife's bedside after a birth.",
+    "note": "",
+    "anchor": "Pete went up to Sulby like an avalanche, shouting his"
+   },
+   {
+    "i": 9,
+    "label": "Calderon, Calhoun, Callimachus",
+    "recap": "Calderon's plays, Calhoun's political writings and Callimachus's hymns, ending with Calverley's parodies and light verse.",
+    "note": "",
+    "anchor": "1. Mention any occasion on which it is specified that"
+   }
+  ]
+ }
+}

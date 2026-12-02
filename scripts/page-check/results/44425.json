@@ -1,0 +1,134 @@
+{
+ "id": "44425",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Removed the ending quarrel from the pacing and final recap, and the owl's secret identity from the cast.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "gives away how the book ends",
+   "old": "Brisk, eventful legends are slowed by the river kings' chatter, long rhymed ballads and ornate, wordy prose, ending in a sudden quarrel.",
+   "new": "Brisk, eventful legends are slowed by the river kings' chatter, long rhymed ballads and ornate, wordy prose."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "reveals the owl's secret identity",
+   "index": 4,
+   "old": "The owl-fairy, a black owl who is secretly a powerful magician protecting the mannikins",
+   "new": "The owl-fairy, a black owl who watches over the mannikins of the old castle"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The Rhine King prepares to leave, and a quarrel over ale breaks out between the two rivers as their evening ends.",
+   "new": "The Rhine King prepares to leave for his appointment as the two rivers' evening of legend-telling draws to a close.",
+   "anchor": "As soon as the Monarch of the Rhine had finished"
+  }
+ ],
+ "page": {
+  "hook": "Dozing by the Thames near Eton, a middle-aged man wakes to voices from a little island, where two ancient kingly figures sit at a table.",
+  "era": "Eton and the Thames, 1870s",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "eerie"
+  ],
+  "pacing": "Brisk, eventful legends are slowed by the river kings' chatter, long rhymed ballads and ornate, wordy prose, ending in a sudden quarrel.",
+  "pace": 3,
+  "cast": [
+   "Father Thames, an ancient river king who tells English legends over ale",
+   "Father Rhine, the visiting Monarch of the Rhine, who answers with wine-soaked tales",
+   "Smith, a strong young man raised by toads",
+   "Hans, a valiant little tailor who urges his people to strike back at the giant",
+   "The owl-fairy, a black owl who is secretly a powerful magician protecting the mannikins",
+   "Martha Scweinvolt, a sour, vengeful lady's maid"
+  ],
+  "themes": [
+   "legend",
+   "rivers",
+   "revenge",
+   "magic",
+   "rivalry"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Summer Day at Eton",
+    "recap": "A dozing narrator by the Thames near Eton is woken by voices from a small island nearby.",
+    "note": "",
+    "anchor": "I HAD been down to spend a summer’s day at"
+   },
+   {
+    "i": 1,
+    "label": "The Forest Tyrant",
+    "recap": "Father Thames begins a legend of Windsor Forest, where a monstrous boar rules and the suffering peasants long for deliverance.",
+    "note": "",
+    "anchor": "I need scarcely tell you that England was not always"
+   },
+   {
+    "i": 2,
+    "label": "Martha's Vengeance",
+    "recap": "Father Rhine tells of a harsh baroness and her bitter maid, who vows to take revenge on her mistress.",
+    "note": "",
+    "anchor": "The Baroness Von Bandelboots was a woman of an awful"
+   },
+   {
+    "i": 3,
+    "label": "The Family Feud",
+    "recap": "Thames tells of an old hatred between two Norman houses, and of a daughter who hides from her warlike father.",
+    "note": "",
+    "anchor": "The Baron Simon de Guerre-à-mort (whose name, considerably transformed by"
+   },
+   {
+    "i": 4,
+    "label": "The Giant Bramble-Buffer",
+    "recap": "Rhine begins a tale of a cruel giant who has driven the people underground, while a tailor proposes striking back.",
+    "note": "",
+    "anchor": "“What the deuce is a Daddyroarer?” hastily interposed Father Thames."
+   },
+   {
+    "i": 5,
+    "label": "Volunteers Join the Plan",
+    "recap": "Six chosen volunteers follow the little tailor Hans toward the sleeping giant on a daring and dangerous plan.",
+    "note": "",
+    "anchor": "“At these words of the valiant tailor a low murmur"
+   },
+   {
+    "i": 6,
+    "label": "An Old Castle and Its Owl",
+    "recap": "Thames opens a legend of a ruined castle where a black owl protects merry mannikins from the constant threat of witches.",
+    "note": "",
+    "anchor": "I don’t pretend, Brother Rhine, to have as many haunted"
+   },
+   {
+    "i": 7,
+    "label": "The Witches' Army Assembles",
+    "recap": "The witches gather a combined assault on the castle, and the mannikins must decide whether they can hold out.",
+    "note": "",
+    "anchor": "All now seemed ready, and at the appointed time the"
+   },
+   {
+    "i": 8,
+    "label": "Procession From the Wood",
+    "recap": "With the invaders routed, a strange, stately procession of birds and mannikins emerges from the forest toward three frightened witches.",
+    "note": "",
+    "anchor": "At last the silence was broken, and that in a"
+   },
+   {
+    "i": 9,
+    "label": "Parting of the River Kings",
+    "recap": "The Rhine King prepares to leave, and a quarrel over ale breaks out between the two rivers as their evening ends.",
+    "note": "",
+    "anchor": "As soon as the Monarch of the Rhine had finished"
+   }
+  ]
+ }
+}

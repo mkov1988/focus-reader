@@ -1,0 +1,990 @@
+{
+ "id": "52106",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era wrongly placed the book in Morocco. Many chapter notes were empty, the conclusion's note described the previous chapter, and the final part had a garbled title and a mismatched note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book surveys morals worldwide, not set in Morocco",
+   "old": "Early 1900s Morocco, comparative ethics",
+   "new": "Early 1900s comparative ethics"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on the emotional origin of moral judgments.",
+   "anchor": "CHAPTER I THE EMOTIONAL ORIGIN OF MORAL JUDGMENTS The moral"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on the nature of the moral emotions.",
+   "anchor": "CHAPTER II THE NATURE OF THE MORAL EMOTIONS The moral"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline continuing the nature of the moral emotions: retaliation and forgiveness.",
+   "anchor": "CHAPTER III THE NATURE OF THE MORAL EMOTIONS (_continued_) Whilst,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on the origin of the moral emotions.",
+   "anchor": "CHAPTER V THE ORIGIN OF THE MORAL EMOTIONS We may"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on customs and laws as expressions of moral ideas.",
+   "anchor": "CHAPTER VII CUSTOMS AND LAWS AS EXPRESSIONS OF MORAL IDEAS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on conduct, acts and intention as subjects of moral judgment.",
+   "anchor": "CHAPTER VIII THE GENERAL NATURE OF THE SUBJECTS OF ENLIGHTENED"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on the will, accidents and intent in moral judgment.",
+   "anchor": "CHAPTER IX THE WILL AS THE SUBJECT OF MORAL JUDGMENT"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on agents under intellectual disability, including animals.",
+   "anchor": "CHAPTER X AGENTS UNDER INTELLECTUAL DISABILITY An agent not responsible"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on motives.",
+   "anchor": "CHAPTER XI MOTIVES Motives considered only in proportion as the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on why moral judgments fall on conduct and character, and on free will.",
+   "anchor": "CHAPTER XIII WHY MORAL JUDGMENTS ARE PASSED ON CONDUCT AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on early Christian views of homicide and war.",
+   "anchor": "CHAPTER XV HOMICIDE IN GENERAL (_continued_) Homicide of any kind"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on the killing of parents, the sick and children.",
+   "anchor": "CHAPTER XVII THE KILLING OF PARENTS, SICK PERSONS, CHILDREN-FETICIDE Parricide"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on the killing of women and slaves, and class distinctions.",
+   "anchor": "CHAPTER XVIII THE KILLING OF WOMEN, AND OF SLAVES--THE CRIMINALITY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on human sacrifice.",
+   "anchor": "CHAPTER XIX HUMAN SACRIFICE The prevalence of human sacrifice, pp."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 14,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline on blood-revenge, compensation and the death penalty.",
+   "anchor": "CHAPTER XX BLOOD-REVENGE AND COMPENSATION--THE PUNISHMENT OF DEATH The prevalence"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on bodily injuries.",
+   "anchor": "CHAPTER XXII BODILY INJURIES In the case of bodily injuries"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 16,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on charity and generosity.",
+   "anchor": "CHAPTER XXIII CHARITY AND GENEROSITY The mother's duty to rear"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 17,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on hospitality.",
+   "anchor": "CHAPTER XXIV HOSPITALITY Instances of great kindness displayed by savages"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on the subjection of children.",
+   "anchor": "CHAPTER XXV THE SUBJECTION OF CHILDREN The right of personal"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on the subjection of wives.",
+   "anchor": "CHAPTER XXVI THE SUBJECTION OF WIVES Among the lower races"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents outline for the chapter on slavery.",
+   "anchor": "CHAPTER XXVII SLAVERY Definition of slavery, p. 670 _sq._--The distribution"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 46,
+   "part_field": "note",
+   "old": "",
+   "new": "The subjection of wives: husbands' authority among different peoples and the rights wives keep.",
+   "anchor": "CHAPTER XXVI THE SUBJECTION OF WIVES AMONG the lower races, as a rule, a woman"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 47,
+   "part_field": "note",
+   "old": "",
+   "new": "Slavery: its definition, causes, the master's power and how slaves are treated.",
+   "anchor": "CHAPTER XXVII SLAVERY SLAVERY is essentially an industrial institution, which"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 68,
+   "part_field": "note",
+   "old": "",
+   "new": "Truth and good faith: lying and promise-keeping among peoples from savage tribes to Christian Europe.",
+   "anchor": "CHAPTER XXX THE REGARD FOR TRUTH AND GOOD FAITH THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 69,
+   "part_field": "note",
+   "old": "",
+   "new": "Why lying and bad faith are condemned, and the force of oaths.",
+   "anchor": "CHAPTER XXXI THE REGARD FOR TRUTH AND GOOD FAITH (_concluded_) THE condemnation of untruthfulness and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 70,
+   "part_field": "note",
+   "old": "",
+   "new": "Honour, insults, pride and humility, and the forms of politeness.",
+   "anchor": "CHAPTER XXXII THE RESPECT FOR OTHER MEN'S HONOUR AND SELF-REGARDING PRIDE--POLITENESS THERE are many acts,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 71,
+   "part_field": "note",
+   "old": "",
+   "new": "Regard for others' happiness in general, gratitude, patriotism and cosmopolitanism.",
+   "anchor": "CHAPTER XXXIII REGARD FOR OTHER PERSONS' HAPPINESS IN GENERAL--GRATITUDE--PATRIOTISM AND COSMOPOLITANISM IN previous chapters we"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the previous chapter, not the conclusion",
+   "index": 91,
+   "part_field": "note",
+   "old": "Argues gods became benevolent, that benevolence does not make them moral judges, and that religion can weaken moral sanctions.",
+   "new": "Sums up the theory of the moral emotions and draws general conclusions about how moral ideas have evolved.",
+   "anchor": "CHAPTER LIII CONCLUSION WE have completed our task. Only a"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 92,
+   "part_field": "label",
+   "old": "Conclusion — He Observes That The Individual Family Plays A",
+   "new": "Additional Notes",
+   "anchor": "conclusion. He observes that the individual family plays a foremost"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is added notes on marriage, not a restatement of the theory",
+   "index": 92,
+   "part_field": "note",
+   "old": "Restates the theory of moral emotions, then replies to Frazer, Hose and McDougall on incest and exogamy.",
+   "new": "Additional notes replying to Frazer, Hose and McDougall on incest, exogamy and the family.",
+   "anchor": "conclusion. He observes that the individual family plays a foremost"
+  }
+ ],
+ "page": {
+  "hook": "A scholar who spent four years in Morocco sets out to explain where moral judgments come from.",
+  "era": "Early 1900s Morocco, comparative ethics",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, learned and citation-heavy, it advances by argument and long ethnographic catalogues rather than event, so it reads slowly and demands patience.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "morality",
+   "custom",
+   "punishment",
+   "religion",
+   "emotion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I THE EMOTIONAL ORIGIN OF MORAL JUDGMENTS The moral"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II THE NATURE OF THE MORAL EMOTIONS The moral"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III THE NATURE OF THE MORAL EMOTIONS (_continued_) Whilst,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V THE ORIGIN OF THE MORAL EMOTIONS We may"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII CUSTOMS AND LAWS AS EXPRESSIONS OF MORAL IDEAS"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII THE GENERAL NATURE OF THE SUBJECTS OF ENLIGHTENED"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX THE WILL AS THE SUBJECT OF MORAL JUDGMENT"
+   },
+   {
+    "i": 7,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X AGENTS UNDER INTELLECTUAL DISABILITY An agent not responsible"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI MOTIVES Motives considered only in proportion as the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIII WHY MORAL JUDGMENTS ARE PASSED ON CONDUCT AND"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XV HOMICIDE IN GENERAL (_continued_) Homicide of any kind"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVII THE KILLING OF PARENTS, SICK PERSONS, CHILDREN-FETICIDE Parricide"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII THE KILLING OF WOMEN, AND OF SLAVES--THE CRIMINALITY"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX HUMAN SACRIFICE The prevalence of human sacrifice, pp."
+   },
+   {
+    "i": 14,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX BLOOD-REVENGE AND COMPENSATION--THE PUNISHMENT OF DEATH The prevalence"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII BODILY INJURIES In the case of bodily injuries"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII CHARITY AND GENEROSITY The mother's duty to rear"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIV HOSPITALITY Instances of great kindness displayed by savages"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXV THE SUBJECTION OF CHILDREN The right of personal"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI THE SUBJECTION OF WIVES Among the lower races"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII SLAVERY Definition of slavery, p. 670 _sq._--The distribution"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I THE EMOTIONAL ORIGIN OF MORAL JUDGMENTS THAT the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II THE NATURE OF THE MORAL EMOTIONS IN the"
+   },
+   {
+    "i": 23,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III THE NATURE OF THE MORAL EMOTIONS (_continued_) IT"
+   },
+   {
+    "i": 24,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Continues the nature of moral emotions, separating moral disapproval and approval from anger, revenge and gratitude.",
+    "anchor": "CHAPTER IV THE NATURE OF THE MORAL EMOTIONS (_concluded_) WE"
+   },
+   {
+    "i": 25,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Origin of the moral emotions, traced through sympathy, custom, public indignation and the question of savage conscience.",
+    "anchor": "CHAPTER V THE ORIGIN OF THE MORAL EMOTIONS WE have"
+   },
+   {
+    "i": 26,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Analyses key moral concepts: bad, ought, right, justice, good, virtue, merit and the indifferent.",
+    "anchor": "CHAPTER VI ANALYSIS OF THE PRINCIPAL MORAL CONCEPTS WE have"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Customs and laws as expressions of moral ideas: custom's authority, legal punishment, revenge and severity of penal codes.",
+    "anchor": "CHAPTER VII CUSTOMS AND LAWS AS EXPRESSIONS OF MORAL IDEAS MORAL ideas are expressed in"
+   },
+   {
+    "i": 28,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Defines conduct, intention and the will as the true objects of moral judgment.",
+    "anchor": "CHAPTER VIII THE GENERAL NATURE OF THE SUBJECTS OF ENLIGHTENED MORAL JUDGMENTS THE subjects of"
+   },
+   {
+    "i": 29,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Shows how accidents and outcomes sway moral and legal judgment, and how early custom ignores intent.",
+    "anchor": "CHAPTER IX THE WILL AS THE SUBJECT OF MORAL JUDGMENT AND THE INFLUENCE OF EXTERNAL EVENTS HOWEVER obvious it may"
+   },
+   {
+    "i": 30,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Why animals, children, the insane and drunkards are judged less, or not at all, for their acts.",
+    "anchor": "CHAPTER X AGENTS UNDER INTELLECTUAL DISABILITY WE hold an agent"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Opens the study of motives: duty, compulsion, necessity, self-defence and adultery.",
+    "anchor": "CHAPTER XI MOTIVES NO enlightened and conscientious moral judge can"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Negative versus positive duties; how omissions and carelessness are judged.",
+    "anchor": "CHAPTER XII FORBEARANCES AND CARELESSNESS--CHARACTER THE observation has often been"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Why moral judgment attaches to conduct and character; resentment, gratitude, free will, determinism and fatalism.",
+    "anchor": "CHAPTER XIII WHY MORAL JUDGMENTS ARE PASSED ON CONDUCT AND CHARACTER--MORAL VALUATION AND FREE-WILL WE"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "How peoples treat homicide: within the group versus outside it, war, hospitality and strangers.",
+    "anchor": "CHAPTER XIV PRELIMINARY REMARKS--HOMICIDE IN GENERAL WE have discussed the"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Christian attitudes to war and killing, the Church's shift toward sanctioning war, crusades, chivalry and modern pacifism.",
+    "anchor": "CHAPTER XV HOMICIDE IN GENERAL (continued) CHRISTIANITY introduced into Europe"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Origins of the prohibition on killing: sympathy, harm to survivors, pollution, purification and the sanctity of life.",
+    "anchor": "CHAPTER XVI HOMICIDE IN GENERAL (_concluded_) IN the last two"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Exceptions to the prohibition on killing: parricide, killing the old and sick, and infanticide.",
+    "anchor": "CHAPTER XVII THE KILLING OF PARENTS, SICK PERSONS, CHILDREN--FETICIDE WE"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Killing of wives and slaves, and how blood-price and guilt vary with sex, rank and caste.",
+    "anchor": "CHAPTER XVIII THE KILLING OF WOMEN AND OF SLAVES--THE CRIMINALITY OF HOMICIDE INFLUENCED BY DISTINCTIONS OF CLASS. AMONG many of"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Survey of human sacrifice and its motives, including appeasing gods, averting danger, securing crops and substitution.",
+    "anchor": "CHAPTER XIX HUMAN SACRIFICE IT still remains for us to"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Blood-revenge as a duty, its survival, the shift to compensation, and arguments against capital punishment.",
+    "anchor": "CHAPTER XX BLOOD-REVENGE AND COMPENSATION--THE PUNISHMENT OF DEATH ACCORDING to"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Opens the study of the duel, beginning with its use to end hostilities.",
+    "anchor": "CHAPTER XXI THE DUEL WHEN the system of revenge was"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Bodily injuries: fines by body part and rank, retaliation, corporal punishment, mutilation and torture.",
+    "anchor": "CHAPTER XXII BODILY INJURIES CLOSELY related to the right to"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Charity and generosity: family support, parental and filial duties, mutual aid and almsgiving in the religions.",
+    "anchor": "CHAPTER XXIII CHARITY AND GENEROSITY IN previous chapters we have"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Hospitality: the stranger's privileges, the guest's protection, curses and blessings, and the decline of hospitality.",
+    "anchor": "CHAPTER XXIV HOSPITALITY WE have seen that in early society"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Subjection of children: paternal authority among lower races and the father's power.",
+    "anchor": "CHAPTER XXV THE SUBJECTION OF CHILDREN FROM the modes of"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI THE SUBJECTION OF WIVES AMONG the lower races, as a rule, a woman"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII SLAVERY SLAVERY is essentially an industrial institution, which"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Theft across peoples, how it is punished and graded, and property held by children, women, slaves and in war.",
+    "anchor": "CHAPTER XXVIII THE RIGHT OF PROPERTY The meaning of the"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Acquisition of property by occupation, possession, labour, transfer and inheritance, and why theft is condemned.",
+    "anchor": "CHAPTER XXIX THE RIGHT OF PROPERTY (_concluded_) Acquisition of property"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Truth and good faith among uncivilised peoples and in the great civilisations, from China and India to Christian Europe.",
+    "anchor": "CHAPTER XXX THE REGARD FOR TRUTH AND GOOD FAITH Definition"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Why deception is condemned, the supernatural force of oaths, and how habit, education and contact shape truthfulness.",
+    "anchor": "CHAPTER XXXI THE REGARD FOR TRUTH AND GOOD FAITH (_concluded_)"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Pride and honour, insults and their gravity, humility, and the forms and demands of politeness.",
+    "anchor": "CHAPTER XXXII THE RESPECT FOR OTHER MEN'S HONOUR AND SELF-REGARDING"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Regard for others' happiness, gratitude among savages, and the rise of patriotism and cosmopolitanism.",
+    "anchor": "CHAPTER XXXIII REGARD FOR OTHER PERSONS' HAPPINESS IN GENERAL--GRATITUDE--PATRIOTISM AND"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Suicide among savages and civilised peoples, Church and state attitudes, and modern philosophical views.",
+    "anchor": "CHAPTER XXXV SUICIDE Suicide and civilisation, p. 229.--Suicide said to"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Industry and rest: attitudes to idleness and work, and tabooed rest days.",
+    "anchor": "CHAPTER XXXVI SELF-REGARDING DUTIES AND VIRTUES--INDUSTRY--REST General statements referring to"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Restrictions in diet: gluttony, fasting for magic and mourning, penitential, religious and astronomical fasts.",
+    "anchor": "CHAPTER XXXVII RESTRICTIONS IN DIET The gluttony of savages and"
+   },
+   {
+    "i": 57,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Dietary prohibitions by class and age, totemic and disgust-based avoidance, vegetarianism and attitudes to drunkenness.",
+    "anchor": "CHAPTER XXXVIII RESTRICTIONS IN DIET (_concluded_) Certain kinds of food"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Cleanliness and uncleanliness, religious and superstitious motives, and asceticism across religions.",
+    "anchor": "CHAPTER XXXIX CLEANLINESS AND UNCLEANLINESS--ASCETICISM IN GENERAL Man naturally feeling"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Free love and adultery: premarital freedom, moral views on unchastity, seduction and married women.",
+    "anchor": "CHAPTER XLII FREE LOVE--ADULTERY Uncivilised peoples among whom both sexes"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Homosexual practices among animals and peoples, their causes, and moral attitudes from antiquity to modern Europe.",
+    "anchor": "CHAPTER XLIII HOMOSEXUAL LOVE Homosexual practices among the lower animals,"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Regard for animals, kindness among savages, and how religions and European opinion have judged cruelty.",
+    "anchor": "CHAPTER XLIV REGARD FOR THE LOWER ANIMALS Animals treated with"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Beliefs about the dead, duties owed to them, funeral and mourning customs, and their origins and change.",
+    "anchor": "CHAPTER XLV REGARD FOR THE DEAD The belief in a"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Natural and supernatural phenomena, religion versus magic, animism and the rise of anthropomorphic gods.",
+    "anchor": "CHAPTER XLVII THE BELIEF IN SUPERNATURAL BEINGS Distinction between \"natural\""
+   },
+   {
+    "i": 64,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Savage gods often indifferent or harmful, and beliefs in supreme beings who judge morality.",
+    "anchor": "CHAPTER L GODS AS GUARDIANS OF MORALITY The supernatural beings"
+   },
+   {
+    "i": 65,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Why gods came to guard morality, how their oversight spread, and the moral influence of religion and Christianity.",
+    "anchor": "CHAPTER LII GODS AS GUARDIANS OF MORALITY (_concluded_) Explanation of"
+   },
+   {
+    "i": 66,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Theft across peoples, how it is punished and graded, and property held by children, women, slaves and in war.",
+    "anchor": "CHAPTER XXVIII THE RIGHT OF PROPERTY THE right of property"
+   },
+   {
+    "i": 67,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Acquisition of property by occupation, possession, labour, transfer and inheritance, and why theft is condemned.",
+    "anchor": "CHAPTER XXIX THE RIGHT OF PROPERTY (_concluded_) ACCORDING to an"
+   },
+   {
+    "i": 68,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXX THE REGARD FOR TRUTH AND GOOD FAITH THE"
+   },
+   {
+    "i": 69,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXI THE REGARD FOR TRUTH AND GOOD FAITH (_concluded_) THE condemnation of untruthfulness and"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXII THE RESPECT FOR OTHER MEN'S HONOUR AND SELF-REGARDING PRIDE--POLITENESS THERE are many acts,"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIII REGARD FOR OTHER PERSONS' HAPPINESS IN GENERAL--GRATITUDE--PATRIOTISM AND COSMOPOLITANISM IN previous chapters we"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Origins of altruistic sentiment: parental, conjugal and filial affection, the gregarious instinct, kinship and blood-covenant.",
+    "anchor": "CHAPTER XXXIV THE ORIGIN AND DEVELOPMENT OF THE ALTRUISTIC SENTIMENT THERE is one form of"
+   },
+   {
+    "i": 73,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Suicide among savages and civilised peoples, its causes, burial customs, legal attitudes and Christian condemnation.",
+    "anchor": "CHAPTER XXXV SUICIDE IN previous chapters we have discussed the"
+   },
+   {
+    "i": 74,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Self-regarding duties and virtues, the moral weight of industry, and the origins of Sunday rest.",
+    "anchor": "CHAPTER XXXVI SELF-REGARDING DUTIES AND VIRTUES--INDUSTRY--REST ACCORDING to current ideas"
+   },
+   {
+    "i": 75,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Restrictions in diet: gluttony, fasting, and fasts observed after a death or on certain occasions.",
+    "anchor": "CHAPTER XXXVII RESTRICTIONS IN DIET TRAVELLERS have often noticed with"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Lasting food restrictions, animal taboos, vegetarianism and moral views on intoxicating drink.",
+    "anchor": "CHAPTER XXXVIII RESTRICTIONS IN DIET (_concluded_) BESIDES the occasional abstinence"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Cleanliness and uncleanliness, the religious role of washing, and the origins of religious asceticism.",
+    "anchor": "CHAPTER XXXIX CLEANLINESS AND UNCLEANLINESS--ASCETICISM IN GENERAL IT seems that"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Incest prohibitions and their origin, exogamy, endogamy, marriage by purchase, dower and forms of marriage.",
+    "anchor": "CHAPTER XL MARRIAGE MAN'S sexual nature gives rise to various"
+   },
+   {
+    "i": 79,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Attitudes to the unmarried, reasons for celibacy, priestly chastity and Christian ideals of virginity.",
+    "anchor": "CHAPTER XLI CELIBACY AMONG savage and barbarous races of men"
+   },
+   {
+    "i": 80,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Pre-marital sexual freedom, penalties for seducers and adulterers, and the double standard.",
+    "anchor": "CHAPTER XLII FREE LOVE--ADULTERY HARDLY less variable than the moral"
+   },
+   {
+    "i": 81,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Same-sex love in animals and among peoples of America, Asia, the Malay Archipelago, Australia and Africa.",
+    "anchor": "CHAPTER XLIII HOMOSEXUAL LOVE OUR review of the moral ideas"
+   },
+   {
+    "i": 82,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Moral regard for animals: totems, superstitions, religious rules on animal life, and the history of cruelty laws.",
+    "anchor": "CHAPTER XLIV REGARD FOR THE LOWER ANIMALS MEN'S conduct towards"
+   },
+   {
+    "i": 83,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "Beliefs in the surviving soul, care and offerings for the dead, and fear of ghosts shaping duties to them.",
+    "anchor": "CHAPTER XLV REGARD FOR THE DEAD MORALITY takes notice not"
+   },
+   {
+    "i": 84,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "Opens the study of cannibalism, its prevalence, and its motives of hunger, revenge and absorbing an enemy's qualities.",
+    "anchor": "CHAPTER XLVI CANNIBALISM BEFORE we take leave of the dead"
+   },
+   {
+    "i": 85,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Belief in supernatural beings: natural versus supernatural, religion versus magic, animism and the humanising of gods.",
+    "anchor": "CHAPTER XLVII THE BELIEF IN SUPERNATURAL BEINGS WE now come"
+   },
+   {
+    "i": 86,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Duties to gods: their rights to life and bodily integrity, sacrifice and its motives, divine kings and sanctuary.",
+    "anchor": "CHAPTER XLVIII DUTIES TO GODS MEN not only believe in"
+   },
+   {
+    "i": 87,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "Gods' dignity and jealousy: insults, blasphemy, name taboos, monotheistic intolerance, polytheistic tolerance and witchcraft.",
+    "anchor": "CHAPTER XLIX DUTIES TO GODS (_concluded_) SUPERNATURAL beings are widely"
+   },
+   {
+    "i": 88,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Gods as guardians of morality: many savage deities care only for ritual, and some are malicious or selfish.",
+    "anchor": "CHAPTER L GODS AS GUARDIANS OF MORALITY AS men are"
+   },
+   {
+    "i": 89,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "How the gods of Mexico, Peru, Egypt, Chaldea, Persia and India relate to worldly morality.",
+    "anchor": "CHAPTER LI GODS AS GUARDIANS OF MORALITY (_continued_) FROM the"
+   },
+   {
+    "i": 90,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Buddhism, Chinese religion, Greek and Roman gods, Hebrew and Christian doctrine and Islam on moral retribution.",
+    "anchor": "CHAPTER LII GODS AS GUARDIANS OF MORALITY (_concluded_) WE have"
+   },
+   {
+    "i": 91,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "Argues gods became benevolent, that benevolence does not make them moral judges, and that religion can weaken moral sanctions.",
+    "anchor": "CHAPTER LIII CONCLUSION WE have completed our task. Only a"
+   },
+   {
+    "i": 92,
+    "label": "Conclusion — He Observes That The Individual Family Plays A",
+    "recap": "",
+    "note": "Restates the theory of moral emotions, then replies to Frazer, Hose and McDougall on incest and exogamy.",
+    "anchor": "conclusion. He observes that the individual family plays a foremost"
+   }
+  ]
+ }
+}

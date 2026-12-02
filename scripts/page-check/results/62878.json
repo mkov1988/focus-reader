@@ -1,0 +1,136 @@
+{
+ "id": "62878",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Last part's title was a cut-off fragment and its note did not match the text about Stephen's oath; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut off mid-line",
+   "index": 11,
+   "part_field": "label",
+   "old": "Conclusion — The Thorn In The Side Of Stephen And Of His Friends Was,",
+   "new": "Appendix: Stephen's Oath",
+   "anchor": "conclusion. The thorn in the side of Stephen and of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is about Stephen's broken oath, not the later Mandeville line",
+   "index": 11,
+   "part_field": "note",
+   "old": "The Mandeville line afterwards: the sons' royal favour, the earldom's fate, and Ernulf's disinheritance.",
+   "new": "How Stephen's party tried to excuse breaking their oath to the Empress, especially before a church court.",
+   "anchor": "conclusion. The thorn in the side of Stephen and of"
+  }
+ ],
+ "page": {
+  "hook": "A close study of one ambitious earl's career during the anarchy of King Stephen's reign and the charters that record it.",
+  "era": "Twelfth-century England, the reign of Stephen",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Dense, argumentative scholarly prose, full of footnotes, Latin quotation and dating disputes, that moves through events in order but slows often for long digressions.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "anarchy",
+   "charters",
+   "loyalty",
+   "ambition",
+   "kingship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author's aims, methods, sources and acknowledgments for a study of Geoffrey and the Anarchy.",
+    "anchor": "PREFACE \"The reign of Stephen,\" in the words of our"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Stephen's uncertain accession, his election by the Londoners, his coronation, and the Reading and Oxford charters.",
+    "anchor": "CHAPTER I. THE ACCESSION OF STEPHEN. Before approaching that struggle"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Stephen's first charter making Geoffrey earl of Essex, its dating, and where it falls in the series.",
+    "anchor": "CHAPTER II. THE FIRST CHARTER OF THE KING. Geoffrey de"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Empress's reception and election at Winchester in 1141, and the author's dispute with earlier historians over her title.",
+    "anchor": "CHAPTER III. TRIUMPH OF THE EMPRESS. At the time of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Empress's first charter to Geoffrey, granted at Westminster, its privileges, and her flight from London.",
+    "anchor": "CHAPTER IV. THE FIRST CHARTER OF THE EMPRESS. Though the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Empress's fall from London and the lost charter by which the Queen won Geoffrey back.",
+    "anchor": "CHAPTER V. THE LOST CHARTER OF THE QUEEN. It was"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The siege of Winchester, the rout of the Empress, and her flight to Devizes.",
+    "anchor": "CHAPTER VI. THE ROUT OF WINCHESTER. The Empress, it will"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Stephen's release, the Christmas 1141 charter to Geoffrey, and the terms he gained.",
+    "anchor": "CHAPTER VII. THE SECOND CHARTER OF THE KING. The liberation"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Empress's second charter to Geoffrey and her grant to Aubrey de Vere.",
+    "anchor": "CHAPTER VIII. THE SECOND CHARTER OF THE EMPRESS. We left,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Geoffrey's seizure at St Albans, his fenland revolt, and his death at Burwell.",
+    "anchor": "CHAPTER IX. FALL AND DEATH OF GEOFFREY. The movements of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The earldom of Essex: Geoffrey's burial and the fate of his son Ernulf.",
+    "anchor": "CHAPTER X. THE EARLDOM OF ESSEX. The death of Geoffrey"
+   },
+   {
+    "i": 11,
+    "label": "Conclusion — The Thorn In The Side Of Stephen And Of His Friends Was,",
+    "recap": "",
+    "note": "The Mandeville line afterwards: the sons' royal favour, the earldom's fate, and Ernulf's disinheritance.",
+    "anchor": "conclusion. The thorn in the side of Stephen and of"
+   }
+  ]
+ }
+}

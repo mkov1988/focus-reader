@@ -1,0 +1,274 @@
+{
+ "id": "21686",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era left out Edinburgh, edition mentioned twice, and the Edinburgh chapter notes were shifted or empty; notes realigned and gaps filled.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the canoe trip; the volume also covers Edinburgh",
+   "old": "Robert Louis Stevenson paddles a canoe down Belgian and French canals, with cheerful digressions and comic detours.",
+   "new": "Stevenson's early travel writing: a cheerful canoe trip down Belgian and French waterways, plus affectionate, opinionated portraits of his native Edinburgh."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "leaves out the Edinburgh chapters",
+   "old": "1870s Belgium and France, canal voyage",
+   "new": "1870s Belgium, France and Edinburgh"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "index": 0,
+   "part_field": "note",
+   "old": "Title pages, publication details and contents for the first volume of the Swanston Edition.",
+   "new": "Front matter: title pages and list of contents.",
+   "anchor": "VOLUME I _Of this SWANSTON EDITION in Twenty-five Volumes of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — To The Swanston Edition",
+   "new": "Introduction",
+   "anchor": "INTRODUCTION TO THE SWANSTON EDITION So much has been written"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "A walking tour in the Loing valley, where the Arethusa is taken for a suspicious vagrant.",
+   "anchor": "EPILOGUE The country where they journeyed, that green, breezy valley"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the Greyfriars chapter, not the introductory one",
+   "index": 4,
+   "part_field": "note",
+   "old": "Greyfriars churchyard: its mortuary monuments, cats, the Covenanter martyrs, and a quoted account of their reburial.",
+   "new": "Edinburgh introduced: its site on three hills above the Firth, its harsh weather, and its character as a capital.",
+   "anchor": "CHAPTER I INTRODUCTORY The ancient and famous metropolis of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the New Town chapter, not the Old Town",
+   "index": 5,
+   "part_field": "note",
+   "old": "The New Town's views and glimpses of distant countryside, then the hamlet of Dean and boyhood memories of hamlets.",
+   "new": "The Old Town's towering tenements, or lands, and the crowded life within them.",
+   "anchor": "CHAPTER II OLD TOWN: THE LANDS The Old Town, it"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the villa chapter, not Parliament Close",
+   "index": 6,
+   "part_field": "note",
+   "old": "The ugly villas of Newington and Morningside, their poor design, and a plea to builders to learn better.",
+   "new": "The Parliament Close around St Giles's: the altered church, Parliament House and the lawyers.",
+   "anchor": "CHAPTER III THE PARLIAMENT CLOSE Time has wrought its changes"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Calton Hill, not the legends",
+   "index": 7,
+   "part_field": "note",
+   "old": "The Calton Hill monuments, the view over city and Firth, the sea's history, and the city's night lights.",
+   "new": "Edinburgh legends and their settings, from Deacon Brodie to Major Weir.",
+   "anchor": "CHAPTER IV LEGENDS The character of a place is often"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes winter, not Greyfriars",
+   "index": 8,
+   "part_field": "note",
+   "old": "Edinburgh's bitter winter, sunsets and snow, New Year festivities and drinking, and skating at Duddingston Loch.",
+   "new": "Greyfriars churchyard: its mortuary monuments, cats, the Covenanter martyrs, and a quoted account of their reburial.",
+   "anchor": "CHAPTER V GREYFRIARS It was Queen Mary who threw open"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the Pentlands walk, not the New Town",
+   "index": 9,
+   "part_field": "note",
+   "old": "A walk south to the Pentlands: the Fairmilehead toll, the gauger's flute tale, the devil at Hunters' Tryst, and Swanston.",
+   "new": "The New Town's views and glimpses of distant countryside, then the hamlet of Dean and boyhood memories of hamlets.",
+   "anchor": "CHAPTER VI NEW TOWN: TOWN AND COUNTRY It is as"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "The ugly villas of Newington and Morningside, their poor design, and a plea to builders to learn better.",
+   "anchor": "CHAPTER VII THE VILLA QUARTERS Mr. Ruskin's denunciation of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "The Calton Hill monuments, the view over city and Firth, the sea's history, and the city's night lights.",
+   "anchor": "CHAPTER VIII THE CALTON HILL The east of New Edinburgh"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Edinburgh's bitter winter, sunsets and snow, New Year festivities and drinking, and skating at Duddingston Loch.",
+   "anchor": "CHAPTER IX WINTER AND NEW YEAR The Scots dialect is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "A walk south to the Pentlands: the Fairmilehead toll, the gauger's flute tale, the devil at Hunters' Tryst, and Swanston.",
+   "anchor": "CHAPTER X TO THE PENTLAND HILLS On three sides of"
+  }
+ ],
+ "page": {
+  "hook": "Robert Louis Stevenson paddles a canoe down Belgian and French canals, with cheerful digressions and comic detours.",
+  "era": "1870s Belgium and France, canal voyage",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "whimsical"
+  ],
+  "pacing": "Reflective, digressive and leisurely, mixing comic travel episodes on canal and mountain path with descriptive, anecdotal portraits of Edinburgh rather than eventful plotting.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "travel",
+   "Edinburgh",
+   "humour",
+   "solitude",
+   "landscape"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Title pages, publication details and contents for the first volume of the Swanston Edition.",
+    "anchor": "VOLUME I _Of this SWANSTON EDITION in Twenty-five Volumes of"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — To The Swanston Edition",
+    "recap": "",
+    "note": "Andrew Lang recalls Stevenson's ancestry, childhood, schooling, early style and later literary career, with personal anecdotes.",
+    "anchor": "INTRODUCTION TO THE SWANSTON EDITION So much has been written"
+   },
+   {
+    "i": 2,
+    "label": "Preface — To The First Edition",
+    "recap": "",
+    "note": "Stevenson's brief, wry preface to An Inland Voyage, addressed to readers before the canoe journey begins.",
+    "anchor": "PREFACE TO THE FIRST EDITION To equip so small a"
+   },
+   {
+    "i": 3,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "",
+    "anchor": "EPILOGUE The country where they journeyed, that green, breezy valley"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Greyfriars churchyard: its mortuary monuments, cats, the Covenanter martyrs, and a quoted account of their reburial.",
+    "anchor": "CHAPTER I INTRODUCTORY The ancient and famous metropolis of the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The New Town's views and glimpses of distant countryside, then the hamlet of Dean and boyhood memories of hamlets.",
+    "anchor": "CHAPTER II OLD TOWN: THE LANDS The Old Town, it"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The ugly villas of Newington and Morningside, their poor design, and a plea to builders to learn better.",
+    "anchor": "CHAPTER III THE PARLIAMENT CLOSE Time has wrought its changes"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Calton Hill monuments, the view over city and Firth, the sea's history, and the city's night lights.",
+    "anchor": "CHAPTER IV LEGENDS The character of a place is often"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Edinburgh's bitter winter, sunsets and snow, New Year festivities and drinking, and skating at Duddingston Loch.",
+    "anchor": "CHAPTER V GREYFRIARS It was Queen Mary who threw open"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "A walk south to the Pentlands: the Fairmilehead toll, the gauger's flute tale, the devil at Hunters' Tryst, and Swanston.",
+    "anchor": "CHAPTER VI NEW TOWN: TOWN AND COUNTRY It is as"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII THE VILLA QUARTERS Mr. Ruskin's denunciation of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII THE CALTON HILL The east of New Edinburgh"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX WINTER AND NEW YEAR The Scots dialect is"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X TO THE PENTLAND HILLS On three sides of"
+   }
+  ]
+ }
+}

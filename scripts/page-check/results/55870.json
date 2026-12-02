@@ -1,0 +1,670 @@
+{
+ "id": "55870",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a missing note, three notes that described the wrong chapters, and a cut-off part title; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing for this non-story part",
+   "index": 40,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents of the Ancient America book, followed by the list of illustrations.",
+   "anchor": "BOOK II.—ANCIENT AMERICA. I. INTRODUCTORY 583 II. CENTRAL AMERICA—Historical notice—Central"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers monastic, municipal and castle building, not only the Lonja",
+   "index": 72,
+   "part_field": "note",
+   "old": "Spain's municipal buildings, notably the Valencia Lonja, a late Gothic exchange hall.",
+   "new": "Spanish civil building: monastic houses and chapter-houses, municipal halls such as Valencia's Lonja, and castles.",
+   "anchor": "CHAPTER III. CIVIL ARCHITECTURE. CONTENTS. Monastic Buildings—Municipal Buildings—Castles. MONASTIC BUILDINGS."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on Portugal, not Spanish castles",
+   "index": 73,
+   "part_field": "note",
+   "old": "Spanish castles, including Segovia's Kasr and the castle of Cocos in Castile.",
+   "new": "Portugal's little-studied Gothic: the churches of Batalha, Alcobaça and Belem.",
+   "anchor": "CHAPTER IV. PORTUGAL. CONTENTS. Church of Batalha—Alcobaça—Belem. SO little attention"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter opens Saracenic architecture, not Spanish castles",
+   "index": 74,
+   "part_field": "note",
+   "old": "The castle of Cocos in Castile and Spain's military architecture generally.",
+   "new": "Introduces Saracenic architecture in Christian lands and explains the shortened scope of this part.",
+   "anchor": "CHAPTER I. SARACENIC ARCHITECTURE IN CHRISTIAN COUNTRIES; OR, BYZANTINE SARACENIC."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut off mid-phrase",
+   "index": 82,
+   "part_field": "label",
+   "old": "Conclusion — Messrs. Stephens And Catherwood Arrived At Regarding Their",
+   "new": "The Age of the Yucatan Ruins",
+   "anchor": "conclusion Messrs. Stephens and Catherwood arrived at regarding their age."
+  }
+ ],
+ "page": {
+  "hook": "A learned survey of architecture across the world, from earliest times to the present day, with the author's own views.",
+  "era": "Ancient to modern world, architectural history",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A dense, formal and opinionated survey that moves steadily region by region and period by period, with heavy measurements and dates and almost no narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "architecture",
+   "history",
+   "religion",
+   "civilisation",
+   "style"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To Second Edition",
+    "recap": "",
+    "note": "Second-edition preface on new discoveries, the study of New World architecture, and the question of Druidical remains.",
+    "anchor": "PREFACE TO SECOND EDITION. During the period that has elapsed"
+   },
+   {
+    "i": 1,
+    "label": "Book II — Italy",
+    "recap": "",
+    "note": "Contents of Book II on Italy, from early Christian basilicas to pointed Italian Gothic.",
+    "anchor": "BOOK II.—ITALY. I. INTRODUCTORY—Division and Classification of the Mediæval Styles"
+   },
+   {
+    "i": 2,
+    "label": "Section I",
+    "recap": "",
+    "note": "Introduction defining architecture, arguing for its historical study, and weighing its technic, aesthetic and phonetic arts.",
+    "anchor": "SECTION I. Like every other object of human inquiry, Architecture"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "Opens the ethnography section, classifying early peoples and introducing the Turanian races and their religion.",
+    "anchor": "PART II. I.—ETHNOGRAPHY AS APPLIED TO ARCHITECTURAL ART. Ethnology, though"
+   },
+   {
+    "i": 4,
+    "label": "Part I — Ancient Architecture",
+    "recap": "",
+    "note": "Sets out the four-part plan of the history: ancient, Christian, pagan and modern architecture.",
+    "anchor": "PART I.—ANCIENT ARCHITECTURE. INTRODUCTORY. So long as the geographer confines"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Sources and chronology of Egyptian history, and what the monuments show of an early building people.",
+    "anchor": "CHAPTER I. INTRODUCTORY. In any consecutive narrative of the architectural"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Gizeh pyramids, their measurements and interiors, mastaba tombs, and temples beside the pyramids.",
+    "anchor": "CHAPTER II. THE PYRAMIDS AND CONTEMPORARY MONUMENTS. Leaving these speculations"
+   },
+   {
+    "i": 7,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Twelfth Dynasty obelisks, the Labyrinth, Hawara and Illahun pyramids, Kahun town, and Beni-Hasan tombs.",
+    "anchor": "CHAPTER III. FIRST THEBAN KINGDOM. XITH AND XIITH DYNASTY OF"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The great Theban temples, Nubian rock-cut temples, Valley of the Kings, obelisks, and domestic building.",
+    "anchor": "CHAPTER IV. PHARAONIC KINGDOM. PRINCIPAL KINGS OF THE GREAT THEBAN"
+   },
+   {
+    "i": 9,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Egyptian art under Greeks and Romans: Edfu, Denderah, Kalabsheh, Philae, and the Serapeum.",
+    "anchor": "CHAPTER V GREEK AND ROMAN PERIOD. CONTENTS. Decline of art—Temples"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The kingdom of Meroë, its pyramids, the temples at Gebel Barkal, and the obelisks of Axum.",
+    "anchor": "CHAPTER VI. ETHIOPIA. CONTENTS. Kingdom of Meroë—Pyramids. It was long"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Assyrian and Chaldean chronology, three epochs of Mesopotamian architecture, and the question of their races.",
+    "anchor": "CHAPTER I. ASSYRIAN ARCHITECTURE. INTRODUCTORY. It is by no means"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Chaldean temple types at Wurka, Mugheyr, Birs Nimroud and Khorsabad, and Wuswus wall decoration.",
+    "anchor": "CHAPTER II. CHALDEAN TEMPLES. CHRONOLOGY. DATES. Nimrod B.C. 2234 ?"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Assyrian palace chronology, alabaster wall slabs, and the start of the Nineveh and Nimroud palaces.",
+    "anchor": "CHAPTER III. ASSYRIAN PALACES. CHRONOLOGY. DATES. Shalmaneser I. founded Nimroud"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Persia: chronology, Pasargadæ, Persepolis, Susa, fire temples, and Achæmenian rock tombs.",
+    "anchor": "CHAPTER IV. PERSIA. CHRONOLOGY. DATES. Cyrus founds Pasargadæ B.C. 560"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The invention of the true arch in several ancient lands, and why some builders avoided it.",
+    "anchor": "CHAPTER V. INVENTION OF THE ARCH. Before leaving this early"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Judea: Solomon's palace and the Jerusalem Temple, with comparable temples at Palmyra and elsewhere.",
+    "anchor": "CHAPTER VI. JUDEA. CHRONOLOGICAL MEMORANDA CONNECTED WITH ARCHITECTURE. DATES. Moses"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Asia Minor: tumuli at Tantalais and Sardis, Doganlu rock monuments, Lycian tombs, the Amrith monument.",
+    "anchor": "CHAPTER VII. ASIA MINOR. CONTENTS. Historical notice—Tombs at Smyrna—Doganlu—Lycian tombs."
+   },
+   {
+    "i": 18,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Pelasgic Greek art: Mycenaean treasuries, the Tiryns palace, early arches, and the Pelasgic and Dorian mix.",
+    "anchor": "CHAPTER I. GREECE. CONTENTS. Historical notice—Pelasgic art—Tomb of Atreus—Other remains—Hellenic"
+   },
+   {
+    "i": 19,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Hellenic Greece: the three orders, the Parthenon and other temples, theatres, the Mausoleum, Cyrene tombs.",
+    "anchor": "CHAPTER II. HELLENIC GREECE. HISTORY OF THE ORDERS. The culminating"
+   },
+   {
+    "i": 20,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Etruria: temples and Vitruvian plans, rock-cut and tumulus tombs, Porsenna's tomb, and arches.",
+    "anchor": "CHAPTER I. ETRURIA. CONTENTS. Historical notice—Temples—Rock-cut Tombs—Tombs at Castel d’Asso—Tumuli."
+   },
+   {
+    "i": 21,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Introduces Rome as the last stage of ancient styles, later transformed by Christian art.",
+    "anchor": "CHAPTER II. ROME. INTRODUCTION. We now approach the last revolution"
+   },
+   {
+    "i": 22,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Roman origins from Greek and Etruscan styles, the circular arch, vaulted buildings, and the Pantheon.",
+    "anchor": "CHAPTER III. ROMAN ARCHITECTURE. CONTENTS. Origin of style—The arch—Orders: Doric,"
+   },
+   {
+    "i": 23,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Roman basilicas, theatres, the Colosseum, provincial amphitheatres, and the great imperial baths.",
+    "anchor": "CHAPTER IV. BASILICAS, THEATRES, AND BATHS. CONTENTS. Basilicas of Trajan"
+   },
+   {
+    "i": 24,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Triumphal arches, victory columns, tombs, Minerva Medica, houses, bridges and aqueducts.",
+    "anchor": "CHAPTER V. TRIUMPHAL ARCHES, TOMBS, AND OTHER BUILDINGS. CONTENTS. Arches"
+   },
+   {
+    "i": 25,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Parthian and Sassanian architecture: Al Hadhr, Diarbekr, Firouzabad, Tâk Kesra and Mashita.",
+    "anchor": "CHAPTER VI. PARTHIAN AND SASSANIAN ARCHITECTURE. CONTENTS. Historical notice—Palaces of"
+   },
+   {
+    "i": 26,
+    "label": "Part II",
+    "recap": "",
+    "note": "Introduces Christian architecture and classes its styles as Byzantine, Romanesque or Gothic.",
+    "anchor": "PART II. CHRISTIAN ARCHITECTURE. INTRODUCTORY. If a line were drawn"
+   },
+   {
+    "i": 27,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Byzantine architecture: its chronology, naming, and how the history is divided.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CHRONOLOGY. DATES. Constantine founds Constantinople A.D. 324"
+   },
+   {
+    "i": 28,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Early Byzantine basilicas at Bethlehem, Thessalonica, Syria and Asia Minor.",
+    "anchor": "CHAPTER II. BASILICAS. CONTENTS. Churches at Bethlehem, Jerusalem, and Thessalonica—Rectangular"
+   },
+   {
+    "i": 29,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Circular and domed Byzantine churches in Syria and Thessalonica, with notes on houses and tombs.",
+    "anchor": "CHAPTER III. CIRCULAR OR DOMICAL BUILDINGS. CONTENTS. Circular Churches with"
+   },
+   {
+    "i": 30,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Neo-Byzantine churches: Sta. Irene, Ancyra, Trabala, Athens, Thessalonica, and Greece.",
+    "anchor": "CHAPTER IV. NEO-BYZANTINE STYLE. CONTENTS. Sta. Irene, Constantinople—Churches at Ancyra,"
+   },
+   {
+    "i": 31,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Armenian churches and their plans, including Dighour, Ani and Etchmiasdin, and ornament shared with Ireland and India.",
+    "anchor": "CHAPTER V. ARMENIA. CONTENTS. Churches at Dighour, Usunlar, Pitzounda, Bedochwinta,"
+   },
+   {
+    "i": 32,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Rock-cut churches and dwellings in the Crimea, near Inkerman and Sebastopol, and Vardzie.",
+    "anchor": "CHAPTER VI. ROCK-CUT CHURCHES. CONTENTS. Churches at Tchekerman, Inkerman, and"
+   },
+   {
+    "i": 33,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Medieval Russian architecture: Kief, Novogorod, Moscow's churches, the Kremlin, bell towers and gates.",
+    "anchor": "CHAPTER VII. MEDIÆVAL ARCHITECTURE OF RUSSIA. CONTENTS. Churches at Kief—Novogorod—Moscow—Towers."
+   },
+   {
+    "i": 34,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Introduces Italian medieval architecture and its Roman, Byzantine, Lombard and Gothic elements.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CONTENTS. Division and Classification of the Romanesque"
+   },
+   {
+    "i": 35,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Early Christian basilicas at Rome, Ravenna, Venice, Istria and Torcello, with church furnishings.",
+    "anchor": "CHAPTER II. EARLY CHRISTIAN AND BYZANTINE-LOMBARDIC STYLES. CONTENTS. Basilicas at"
+   },
+   {
+    "i": 36,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Circular churches derived from Roman tombs, baptisteries, and early domes.",
+    "anchor": "CHAPTER III. CIRCULAR CHURCHES. CONTENTS. Circular Churches—Tomb of Sta. Costanza—Churches"
+   },
+   {
+    "i": 37,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Lombard round-arched churches at Piacenza, Novara, Pavia, Milan and Verona, with façades and campanili.",
+    "anchor": "CHAPTER IV. LOMBARD AND ROUND-ARCHED GOTHIC. CONTENTS. Chapel at Friuli—Churches"
+   },
+   {
+    "i": 38,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Byzantine-Romanesque styles of southern Italy: Naples, Bari, Zara, circular buildings and towers.",
+    "anchor": "CHAPTER V. BYZANTINE-ROMANESQUE. CONTENTS. Cathedrals of Naples—San Miniato, Florence—Cathedrals of"
+   },
+   {
+    "i": 39,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Pointed Italian Gothic churches and cathedrals, including the Certosa at Pavia.",
+    "anchor": "CHAPTER VI. POINTED ITALIAN GOTHIC. CONTENTS. Fresco paintings—Churches at Vercelli,"
+   },
+   {
+    "i": 40,
+    "label": "Book II — Ancient America",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK II.—ANCIENT AMERICA. I. INTRODUCTORY 583 II. CENTRAL AMERICA—Historical notice—Central"
+   },
+   {
+    "i": 41,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Circular churches, towers, porches, civic buildings and Venetian palaces, ending with the Cà d'Oro.",
+    "anchor": "CHAPTER VII. CONTENTS. Circular churches—Towers at Prato and Florence—Porches—Civic buildings—"
+   },
+   {
+    "i": 42,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Sicily: its peoples and conquests, Palermo and Monreale, and the pointed arch there.",
+    "anchor": "CHAPTER VIII. SICILY. CONTENTS. Population of Sicily—The Saracens—Buildings at Palermo—Cathedral"
+   },
+   {
+    "i": 43,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Crusader Gothic in Palestine, centred on the Holy Sepulchre and churches at Abû Gosh, Lydda, Hebron.",
+    "anchor": "CHAPTER IX. GOTHIC ARCHITECTURE IN PALESTINE. CONTENTS. Church of the"
+   },
+   {
+    "i": 44,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "France: its architectural provinces and the early history of the pointed arch.",
+    "anchor": "CHAPTER I. CONTENTS. Division of subject—Pointed arches—Provence—Churches at Avignon, Arles,"
+   },
+   {
+    "i": 45,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Aquitaine's domed churches at Périgueux, Souillac, Angoulême and Toulouse, with chevets and cloisters.",
+    "anchor": "CHAPTER II. AQUITANIA. CONTENTS. Churches at Périgueux, Souillac, Angoulême, Alby,"
+   },
+   {
+    "i": 46,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Anjou's churches at Angers and Poitiers, Fontevrault, detached spires, and surviving castles.",
+    "anchor": "CHAPTER III. ANJOU. CONTENTS. Cathedral at Angers—Church at Fontevrault—Poitiers—Angiovine spires."
+   },
+   {
+    "i": 47,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Auvergne's churches at Issoire and Clermont, central towers, chevets, and the fortified church at Royat.",
+    "anchor": "CHAPTER IV. AUVERGNE. CONTENTS. Church at Issoire—Clermont—Fortified Church at Royat."
+   },
+   {
+    "i": 48,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Burgundy's monastic churches: Ainay, Le Puy, Tournus, Cluny, Autun, Vézelay.",
+    "anchor": "CHAPTER V. BURGUNDY. CONTENTS. Church of St. Martin d’Ainay—Cathedral at"
+   },
+   {
+    "i": 49,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Plain basilica-type churches of central France, such as Beauvais and Montier-en-Der, as a link to Gothic.",
+    "anchor": "CHAPTER VI. FRANKISH PROVINCE. CONTENTS. Exceptional buildings—Basse Œuvre, Beauvais—Montier-en-Der. INTRODUCTORY."
+   },
+   {
+    "i": 50,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Norman round-arched churches at Jumièges, Caen and Bayeux, and the struggle toward intersecting vaults.",
+    "anchor": "CHAPTER VII. NORMANDY. CONTENTS. Triapsal churches—Churches at Caen—Intersecting Vaulting—Bayeux. WITH"
+   },
+   {
+    "i": 51,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Frankish province: invention of the pointed arch, rise of painted glass, and the freemasons.",
+    "anchor": "CHAPTER VIII. FRANKISH ARCHITECTURE. CONTENTS. Historical notice—The pointed arch—Freemasonry—Mediæval architects."
+   },
+   {
+    "i": 52,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Great thirteenth-century cathedrals of Paris, Chartres, Rheims and Amiens, with Beauvais and later examples.",
+    "anchor": "CHAPTER IX. FRENCH GOTHIC CATHEDRALS. CONTENTS. Paris—Chartres—Rheims—Amiens—Other Cathedrals—Later Style—St. Ouen’s,"
+   },
+   {
+    "i": 53,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Recap of Gothic structure and decoration: piers, windows, bays, vaults, buttresses, pinnacles.",
+    "anchor": "CHAPTER X. CONTENTS. Gothic details—Pillars—Windows—Circular windows—Bays—Vaults—Buttresses— Pinnacles—Spires—Decoration—Construction—Furniture of churches— Domestic"
+   },
+   {
+    "i": 54,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Belgian churches: Soignies, Nivelles, Tournay, Antwerp, and St. Jacques at Liège.",
+    "anchor": "CHAPTER I. CONTENTS. Historical Notice—Old Churches—Cathedral of Tournay—Antwerp—St. Jacques at"
+   },
+   {
+    "i": 55,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Belgian civil architecture: belfries, cloth-halls, town-halls at Brussels, Louvain, Ghent, Oudenarde, and houses.",
+    "anchor": "CHAPTER II. CONTENTS. Civil Architecture—Belfries—Hall at Ypres—Louvain—Brussels—Domestic Architecture. WHATEVER opinion"
+   },
+   {
+    "i": 56,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Dutch churches and civic buildings, criticised for poor design and brick use.",
+    "anchor": "CHAPTER III. HOLLAND. CONTENTS. Churches—Civil and Domestic Buildings. THE moment"
+   },
+   {
+    "i": 57,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "German architecture introduced: chronology of emperors, the Hohenstaufen period, native round-arched style.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CONTENTS. Chronology and Historical Notice. CHRONOLOGY. A.D."
+   },
+   {
+    "i": 58,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Early German basilicas: the St. Gall plan, Gernrode, Trèves, Hildesheim, Rhineland cathedrals, Swiss churches.",
+    "anchor": "CHAPTER II. BASILICAS. CONTENTS. Plan of St. Gall—Church at Mittelzell"
+   },
+   {
+    "i": 59,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "German circular churches: Aix-la-Chapelle, Nymwegen, Mettlach, Essen, Magdeburg, Fulda and others.",
+    "anchor": "CHAPTER III. CIRCULAR CHURCHES. CONTENTS. Aix-la-Chapelle—Nymwegen—Fulda—Bonn—Cobern. IF we are fortunate"
+   },
+   {
+    "i": 60,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "German domestic architecture: Lorsch porch, Gelnhausen and Wartburg palaces, cloisters, window forms.",
+    "anchor": "CHAPTER IV. DOMESTIC ARCHITECTURE. CONTENTS. Lorsch—Palaces on the Wartburg and"
+   },
+   {
+    "i": 61,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The pointed style in Germany: Cologne cathedral, Freiburg, Strasburg, Vienna, Nuremberg, Mühlhausen.",
+    "anchor": "CHAPTER V. POINTED STYLE IN GERMANY. CONTENTS. History of style—St."
+   },
+   {
+    "i": 62,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Declining circular churches, church furniture such as sacrament houses, and German civil architecture.",
+    "anchor": "CHAPTER VI. CONTENTS. Circular Churches—Church Furniture—Civil Architecture. CIRCULAR CHURCHES. IN"
+   },
+   {
+    "i": 63,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Northern German brick architecture: Lübeck, Danzig, Ermeland, Marienburg castle, Baltic town-halls and gates.",
+    "anchor": "CHAPTER VII. NORTHERN GERMANY. (BALTIC PROVINCES.) BRICK ARCHITECTURE. CONTENTS. Churches"
+   },
+   {
+    "i": 64,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Scandinavia: Swedish, Norwegian, Danish and Gothland churches, round churches, Norwegian wooden churches.",
+    "anchor": "CHAPTER I. SCANDINAVIA. CONTENTS. Sweden—Norway—Denmark—Gothland—Round Churches—Wooden Churches. NO one who"
+   },
+   {
+    "i": 65,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Opens the English section with a survey of English Gothic and its chronology.",
+    "anchor": "BOOK VII. CHAPTER I. INTRODUCTORY. ENGLAND. IT is perhaps not"
+   },
+   {
+    "i": 66,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Saxon architecture: scarce pre-Norman churches, towers and doorways, and debates over their origins.",
+    "anchor": "CHAPTER II. SAXON ARCHITECTURE. SO few and indistinct are the"
+   },
+   {
+    "i": 67,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "English medieval architecture: cathedral plans, vaulting, pier arches, and distinctive proportions.",
+    "anchor": "CHAPTER III. ENGLISH MEDIÆVAL ARCHITECTURE. AN entirely new state of"
+   },
+   {
+    "i": 68,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Scottish architecture: borrowed styles, Border abbeys, Elgin, Glasgow, Melrose, Roslyn.",
+    "anchor": "CHAPTER IV. ARCHITECTURE OF SCOTLAND. CONTENTS. Affinities of Style—Early Specimens—Cathedral"
+   },
+   {
+    "i": 69,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Irish architecture: early oratories, stone-roofed churches, and the debated origin of the round towers.",
+    "anchor": "CHAPTER V. IRELAND. CONTENTS. Oratories—Round Towers—Domical Dwellings—Domestic Architecture—Runic Cross Decoration."
+   },
+   {
+    "i": 70,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Spanish architecture: its borrowed character, Moorish influence, and its historical periods.",
+    "anchor": "CHAPTER I. INTRODUCTORY. SPAIN. INTRODUCTION. CHRONOLOGY. DATES. Gothic Conquest—Athulf A.D."
+   },
+   {
+    "i": 71,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Spanish Romanesque and early Gothic churches: Naranco, San Isidoro, Compostella, Zamora, Salamanca.",
+    "anchor": "CHAPTER II. CONTENTS. Romanesque: Churches at Naranco, Roda, and Leon—Early"
+   },
+   {
+    "i": 72,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Spain's municipal buildings, notably the Valencia Lonja, a late Gothic exchange hall.",
+    "anchor": "CHAPTER III. CIVIL ARCHITECTURE. CONTENTS. Monastic Buildings—Municipal Buildings—Castles. MONASTIC BUILDINGS."
+   },
+   {
+    "i": 73,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Spanish castles, including Segovia's Kasr and the castle of Cocos in Castile.",
+    "anchor": "CHAPTER IV. PORTUGAL. CONTENTS. Church of Batalha—Alcobaça—Belem. SO little attention"
+   },
+   {
+    "i": 74,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The castle of Cocos in Castile and Spain's military architecture generally.",
+    "anchor": "CHAPTER I. SARACENIC ARCHITECTURE IN CHRISTIAN COUNTRIES; OR, BYZANTINE SARACENIC."
+   },
+   {
+    "i": 75,
+    "label": "Introduction",
+    "recap": "",
+    "note": "The rise of Islam and why its architecture took local forms in each conquered land.",
+    "anchor": "INTRODUCTION. THE first century of the Hejira forms a chapter"
+   },
+   {
+    "i": 76,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Syria and Egypt: Jerusalem's Aksah and Dome of the Rock, Damascus, early Cairo mosques.",
+    "anchor": "CHAPTER II. SYRIA AND EGYPT. CONTENTS. Mosques at Jerusalem—El-Aksah—Mosque at"
+   },
+   {
+    "i": 77,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Barbary and Spain: the Kerouan and Cordoba mosques, the Alhambra, and the Giralda.",
+    "anchor": "CHAPTER III. SPAIN. CONTENTS. Introductory remarks—Mosque at Cordoba—Palace at Zahra—Churches"
+   },
+   {
+    "i": 78,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Turkey: Constantinople's mosques, especially the Suleimanie and Ahmedjie, modelled on Sta. Sophia.",
+    "anchor": "CHAPTER IV. TURKEY. CONTENTS. Mosques of Mahomet II.—Suleimanie and Ahmedjie"
+   },
+   {
+    "i": 79,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Persia and Turkestan: Baghdad and Zobeide tombs, Tabreez, Sultanieh, Ispahan and palaces.",
+    "anchor": "CHAPTER V. PERSIA. CONTENTS. Historical notice—Tombs at Bagdad—Imaret at Erzeroum—Mosque"
+   },
+   {
+    "i": 80,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Ancient America: chronology of Mexican peoples and possible links with the Old World.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CHRONOLOGY. DATES. Toltecs arrived in Anahuac A.D."
+   },
+   {
+    "i": 81,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Central America: Mexican teocallis, the Mitla palace, and Uxmal, Palenque and Zayi in Yucatan.",
+    "anchor": "CHAPTER II. CENTRAL AMERICA. CONTENTS. Historical Notice—Central American style—Temples—Palaces—Buildings at"
+   },
+   {
+    "i": 82,
+    "label": "Conclusion — Messrs. Stephens And Catherwood Arrived At Regarding Their",
+    "recap": "",
+    "note": "Adopts Stephens and Catherwood's estimate that Yucatan's ruins date from about the 13th century.",
+    "anchor": "conclusion Messrs. Stephens and Catherwood arrived at regarding their age."
+   },
+   {
+    "i": 83,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Peru: Tia Huanacu, the Sillustani tombs, Inca masonry, and the walls of Cuzco.",
+    "anchor": "CHAPTER III. PERU. CONTENTS. Historical Notice—Titicaca—Tombs—Walls of Cuzco, &c. --------------"
+   }
+  ]
+ }
+}

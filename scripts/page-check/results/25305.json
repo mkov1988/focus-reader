@@ -1,0 +1,143 @@
+{
+ "id": "25305",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a wrong hook detail, the narrator of the swimming-youth tale, and a final recap that gave away the reunion.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "she is left poor, not with a fortune",
+   "old": "An orphaned country girl, left with a small fortune, sets out for London to seek her way in the world.",
+   "new": "An orphaned country girl, left with very little money, sets out for London to seek her way in the world."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Harriet tells this story, not Fanny",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Looking back on her earlier adventures, Fanny, unable to escape a summer-house, watches a naked young man swimming and cannot look away.",
+   "new": "Harriet, one of Mrs. Cole's girls, tells how, trapped in a summer-house, she watched a naked young man swimming and could not look away.",
+   "anchor": "“My first emotions at the sight of this youth, naked"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "she travels home, not to find Charles; hints the reunion",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Fanny, now wealthy, sets out to find Charles, and a storm forces her to shelter at a wayside inn.",
+   "new": "Fanny, now wealthy, sets out on a journey toward her native county, and a storm forces her to shelter at a wayside inn.",
+   "anchor": "I had taken nobody with me but a discreet decent"
+  }
+ ],
+ "page": {
+  "hook": "An orphaned country girl, left with a small fortune, sets out for London to seek her way in the world.",
+  "era": "Eighteenth-century England, journey to London",
+  "voice": "letters",
+  "moods": [
+   "romantic",
+   "funny"
+  ],
+  "pacing": "A string of eventful, sensual episodes told in long, ornate, digressive sentences, with sudden turns of fortune that keep the story moving at a brisk, lively clip.",
+  "pace": 4,
+  "cast": [
+   "Fanny Hill, an orphaned Lancashire country girl who goes to London to find work",
+   "Esther Davis, a young woman from Fanny's village who travels to London with her",
+   "Mrs. Brown, a London procuress who keeps a house of girls",
+   "Phoebe Ayres, a girl in Mrs. Brown's house who knows its ways",
+   "Charles, a handsome young gentleman",
+   "Mrs. Cole, an experienced and worldly procuress who runs a house of pleasure"
+  ],
+  "themes": [
+   "desire",
+   "fortune",
+   "innocence",
+   "survival",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Origins and Departure",
+    "recap": "A poor Lancashire orphan, left alone after her parents die, sets out for London in search of work and a better life.",
+    "note": "",
+    "anchor": "This, and enough, premised, I go souse into my personal"
+   },
+   {
+    "i": 1,
+    "label": "Alone in London",
+    "recap": "With little money and no friends in the city, the girl is approached at an employment office by a stranger offering a servant's place.",
+    "note": "",
+    "anchor": "Upon this she acquainted me she was actually come to"
+   },
+   {
+    "i": 2,
+    "label": "The Repulsive Cousin",
+    "recap": "The housekeeper presents the girl to an ugly, aging gentleman who has paid for her, and she must face his advances.",
+    "note": "",
+    "anchor": "Imagine to yourself, a man rather past threescore, short and"
+   },
+   {
+    "i": 3,
+    "label": "A Desperate Bargain",
+    "recap": "Deep in debt and desperate, the girl is pressed by her landlady to accept a wealthy gentleman's help on terms she can hardly refuse.",
+    "note": "",
+    "anchor": "The sight, however, moved him, as he afterwards told me,"
+   },
+   {
+    "i": 4,
+    "label": "A Score to Settle",
+    "recap": "Angered by her keeper's infidelity with a servant girl, the narrator resolves to repay him through a young servant of his household.",
+    "note": "",
+    "anchor": "Nor was this worthy act of justice long delayed: I"
+   },
+   {
+    "i": 5,
+    "label": "An Uncertain Future",
+    "recap": "Facing an uncertain future, the narrator receives an offer from an experienced procuress who proposes to manage her next steps.",
+    "note": "",
+    "anchor": "But as the time approached for me to come to"
+   },
+   {
+    "i": 6,
+    "label": "A Youth at the Canal",
+    "recap": "Looking back on her earlier adventures, Fanny, unable to escape a summer-house, watches a naked young man swimming and cannot look away.",
+    "note": "",
+    "anchor": "“My first emotions at the sight of this youth, naked"
+   },
+   {
+    "i": 7,
+    "label": "The Night of Revels",
+    "recap": "Fanny is brought into a richly furnished drawing room where a company of gentlemen and girls has gathered for an evening of open pleasure.",
+    "note": "",
+    "anchor": "On the landing-place of the first pair of stairs, we"
+   },
+   {
+    "i": 8,
+    "label": "A Stranger at the Stall",
+    "recap": "A pale young gentleman follows Fanny through a fruit market and begins to court her, believing her innocent.",
+    "note": "",
+    "anchor": "Whilst I was chaffering for the fruit I wanted, I"
+   },
+   {
+    "i": 9,
+    "label": "A Peculiar Commission",
+    "recap": "Mrs. Cole proposes a new and painful engagement for Fanny, serving a young man who craves whipping, and Fanny considers it.",
+    "note": "",
+    "anchor": "Mrs. Cole still continued her friendship, and offered me her"
+   },
+   {
+    "i": 10,
+    "label": "Setting Out to Search",
+    "recap": "Fanny, now wealthy, sets out to find Charles, and a storm forces her to shelter at a wayside inn.",
+    "note": "",
+    "anchor": "I had taken nobody with me but a discreet decent"
+   }
+  ]
+ }
+}

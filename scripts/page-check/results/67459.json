@@ -1,0 +1,119 @@
+{
+ "id": "67459",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era stopped at 1098 though the book runs to about 1102, and the index recap mentioned transcriber's notes; the rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book runs past 1098, through Rufus's death and Henry's reign to about 1102",
+   "old": "England, Normandy and Scotland, 1093-1098",
+   "new": "England and Normandy, 1093-1102"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions transcriber's notes, which are about the file",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Alphabetical index of persons, places and topics from L to Y, with a long entry on William Rufus and transcriber's notes.",
+   "new": "Alphabetical index of persons, places and topics from L to Y, with a long entry on William Rufus.",
+   "anchor": "Lateran, Council of (1099), i. 607, 621; destruction of the"
+  }
+ ],
+ "page": {
+  "hook": "The second volume of Freeman's history follows William Rufus through wars with Scotland, Wales and rebellious earls.",
+  "era": "England, Normandy and Scotland, 1093-1098",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A measured, learned historian's narrative with long digressions, followed by dense source-critical notes and an index, so it reads slowly and talkily.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "conquest",
+   "rebellion",
+   "war",
+   "chronicles"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Northern Wars Begin",
+    "recap": "Covers 1093 as the year Anglo-Scottish hostility became open war, including Malcolm's embassy, invasion of Northumberland and death at Alnwick.",
+    "note": "",
+    "anchor": "The year of Anselm’s appointment to the archbishopric, that part"
+   },
+   {
+    "i": 1,
+    "label": "Mowbray's Conspiracy",
+    "recap": "Describes Robert of Mowbray's plot against Rufus, his capture, and the assembly that tried his allies.",
+    "note": "",
+    "anchor": "It is not the least strange among the strange events"
+   },
+   {
+    "i": 2,
+    "label": "Welsh Revolt and Campaigns",
+    "recap": "Follows the Welsh conquests, the revolt across the border lands, and the failed English campaigns of 1095 to 1097.",
+    "note": "",
+    "anchor": "The next year saw the bloody Gemót at Salisbury; it"
+   },
+   {
+    "i": 3,
+    "label": "Bellême and the Border",
+    "recap": "Covers Eadgar's Scottish expedition, Magnus's raid on Anglesey, and Robert of Bellême's rise to the Shropshire earldom.",
+    "note": "",
+    "anchor": "Of the two earls who had crossed over to Anglesey"
+   },
+   {
+    "i": 4,
+    "label": "Last Years of Rufus",
+    "recap": "Covers Westminster Hall, Flambard's rule, the war in Maine, and the king's death in the New Forest.",
+    "note": "",
+    "anchor": "But it was not directly as the dwelling-place either of"
+   },
+   {
+    "i": 5,
+    "label": "Henry and Robert of Bellême",
+    "recap": "Tells of Henry's accession, the charges against Robert of Bellême, the sieges of Arundel and Bridgenorth, and Robert's submission.",
+    "note": "",
+    "anchor": "King Henry had thus overthrown several of his open or"
+   },
+   {
+    "i": 6,
+    "label": "Notes on Sources I",
+    "recap": "Scholarly notes weighing the chroniclers on Henry's exile, Domesday and the north, Anselm's letters, and the northern castles.",
+    "note": "",
+    "anchor": "This is Orderic’s account, in which I see no difficulty"
+   },
+   {
+    "i": 7,
+    "label": "Notes on Sources II",
+    "recap": "Notes comparing accounts of Helias, the voyage to Touques, the Le Mans towers, Rufus's death and the treaty of 1101.",
+    "note": "",
+    "anchor": "There is a good deal of difference in the details"
+   },
+   {
+    "i": 8,
+    "label": "Notes on Sources III",
+    "recap": "Notes checking Orderic, Wace and others on the Maine campaign, Le Mans, Mayet, and the castles of Robert of Bellême.",
+    "note": "",
+    "anchor": "[555] I infer as much from the somewhat vague words"
+   },
+   {
+    "i": 9,
+    "label": "Index",
+    "recap": "Alphabetical index of persons, places and topics from L to Y, with a long entry on William Rufus and transcriber's notes.",
+    "note": "",
+    "anchor": "Lateran, Council of (1099), i. 607, 621; destruction of the"
+   }
+  ]
+ }
+}

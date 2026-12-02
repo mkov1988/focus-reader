@@ -1,0 +1,154 @@
+{
+ "id": "53275",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part titles were sign-off names or garbled; part 0 and 2 notes misdescribed their text, part 4 note had the wrong era; pacing was empty.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "A slow, browsable miscellany of short entries, mixing plain antiquarian notes, quoted verse, letters and anecdotes, best dipped into day by day rather than read straight through."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "a sign-off name, not what the part begins with",
+   "index": 0,
+   "part_field": "label",
+   "old": "C. Lamb.",
+   "new": "January 16",
+   "anchor": "C. LAMB. ~January 16.~ _St Marcellus_, Pope. _St. Macarius the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part starts at January 16, after January's name, sign and poem",
+   "index": 0,
+   "part_field": "note",
+   "old": "January's name, zodiac sign, and a Cotton poem on the new year; also St. Marcellus and winter rainbows.",
+   "new": "Mid-January saints' days, beginning with St. Marcellus, plus an account of winter rainbows in Ireland.",
+   "anchor": "C. LAMB. ~January 16.~ _St Marcellus_, Pope. _St. Macarius the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled letter string",
+   "index": 1,
+   "part_field": "label",
+   "old": "CCCC. Jjjjj. Cc. J. Ccc. J. C. Jj. Cc. Jjj. C. Jj. Cc. J.",
+   "new": "The Jews",
+   "anchor": "CCCC. JJJJJ. CC. J. CCC. J. C. JJ. CC. JJJ."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "a sign-off name, not what the part begins with",
+   "index": 2,
+   "part_field": "label",
+   "old": "C. Lamb",
+   "new": "Quatorzains to the Author of \"Quatrains\"",
+   "anchor": "C. LAMB QUATORZAINS TO THE AUTHOR OF “QUATRAINS.” In feeling,"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the verses are addressed to Lamb, not written by him",
+   "index": 2,
+   "part_field": "note",
+   "old": "Charles Lamb's sonnet-style verses (quatorzains) addressed to the author of Quatrains.",
+   "new": "Sonnet-style verses (quatorzains) addressed to Charles Lamb, answering his quatrains.",
+   "anchor": "C. LAMB QUATORZAINS TO THE AUTHOR OF “QUATRAINS.” In feeling,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "a sign-off name, not what the part begins with",
+   "index": 3,
+   "part_field": "label",
+   "old": "I. Fry.",
+   "new": "Weather",
+   "anchor": "I. FRY. P. S. I am told the sight of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "a sign-off name, not what the part begins with",
+   "index": 4,
+   "part_field": "label",
+   "old": "C. Puckeridge, _beadle_.",
+   "new": "A Guy on the Fifth of November",
+   "anchor": "C. PUCKERIDGE, _Beadle_. Taylor, Printer, Basinghall Street. * * *"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the account is recent to the author, not from the 1700s",
+   "index": 4,
+   "part_field": "note",
+   "old": "A 1700s-era account of a man tied up as a 'Guy' on Guy Fawkes Day, and the legal outcome.",
+   "new": "A recent account of a man seized and tied up as a 'Guy' on Guy Fawkes Day, and the legal outcome.",
+   "anchor": "C. PUCKERIDGE, _Beadle_. Taylor, Printer, Basinghall Street. * * *"
+  }
+ ],
+ "page": {
+  "hook": "A day-by-day calendar of English customs, festivals and curious facts, arranged month by month.",
+  "era": "Early 1800s England, daily customs calendar",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "cozy"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "calendar",
+   "customs",
+   "folklore",
+   "weather",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "C. Lamb.",
+    "recap": "",
+    "note": "January's name, zodiac sign, and a Cotton poem on the new year; also St. Marcellus and winter rainbows.",
+    "anchor": "C. LAMB. ~January 16.~ _St Marcellus_, Pope. _St. Macarius the"
+   },
+   {
+    "i": 1,
+    "label": "CCCC. Jjjjj. Cc. J. Ccc. J. C. Jj. Cc. Jjj. C. Jj. Cc. J.",
+    "recap": "",
+    "note": "Historical passages on Jews, Selden's remarks, and the 1753 Jewish Naturalization Act debate.",
+    "anchor": "CCCC. JJJJJ. CC. J. CCC. J. C. JJ. CC. JJJ."
+   },
+   {
+    "i": 2,
+    "label": "C. Lamb",
+    "recap": "",
+    "note": "Charles Lamb's sonnet-style verses (quatorzains) addressed to the author of Quatrains.",
+    "anchor": "C. LAMB QUATORZAINS TO THE AUTHOR OF “QUATRAINS.” In feeling,"
+   },
+   {
+    "i": 3,
+    "label": "I. Fry.",
+    "recap": "",
+    "note": "Weather lore, including Duncomb's rhymed haymaking weather answers and a joke about postmen.",
+    "anchor": "I. FRY. P. S. I am told the sight of"
+   },
+   {
+    "i": 4,
+    "label": "C. Puckeridge, _beadle_.",
+    "recap": "",
+    "note": "A 1700s-era account of a man tied up as a 'Guy' on Guy Fawkes Day, and the legal outcome.",
+    "anchor": "C. PUCKERIDGE, _Beadle_. Taylor, Printer, Basinghall Street. * * *"
+   }
+  ]
+ }
+}

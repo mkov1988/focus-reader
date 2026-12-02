@@ -1,0 +1,143 @@
+{
+ "id": "28282",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice was wrong for a mixed collection, and two part recaps did not match where their text begins.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "mixed collection of prose tales, letters and inscriptions, not only verse",
+   "old": "verse",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the Litany itself, not earlier hymns",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Hymns and dirges to the Nile, Amen, Pharaoh and the dead lead into the Litany of Ra, with homages to the sun-god in the underworld.",
+   "new": "The Litany of Ra, a book of worship of the sun-god in the underworld, with homages to his many forms.",
+   "anchor": "_Title._ The beginning of the book of the worship of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text opens on the battle, not a translator's introduction; mentions footnotes",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The translator introduces the court poem of Rameses II at Katesh, with extracts from the King's prayer and battle speeches, followed by footnotes.",
+   "new": "The court poem of Rameses II's battle against the Hittites at Katesh, with the King's prayer and battle speeches.",
+   "anchor": "“[The Prince of] Heth advanced with men and horses well"
+  }
+ ],
+ "page": {
+  "hook": "Hymns to the sun god open a collection of Egyptian religious and literary texts, from the Book of the Dead onward.",
+  "era": "Ancient Egypt, Nile valley",
+  "voice": "verse",
+  "moods": [
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "Mostly formal, repetitive ritual verse, letters and inscriptions that read slowly and densely, with brisker moments in the tales and the battle extract.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "death",
+   "gods",
+   "kingship",
+   "magic",
+   "diplomacy"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction to Egyptian Archaeology",
+    "recap": "The editor's special introduction praises recent Egyptian discoveries and compares modern knowledge of the Nile valley with older classical scholarship.",
+    "note": "",
+    "anchor": "The wonders of Egyptian archæology are the latest and most"
+   },
+   {
+    "i": 1,
+    "label": "Hymns and Declarations of the Dead",
+    "recap": "Opening Book of the Dead texts: Ani's hymn to Ra at dawn, Nu's plea for mastery over enemies, and the denials made in the Hall of Maati.",
+    "note": "",
+    "anchor": "A HYMN OF PRAISE TO RA WHEN HE RISETH UPON"
+   },
+   {
+    "i": 2,
+    "label": "Spells of the Sun-god's Boat",
+    "recap": "Book of the Dead spells for Nu and Ani to join Ra's boat, be made perfect, and be protected from the serpent Apep and from flame.",
+    "note": "",
+    "anchor": "“I am that god Rā who shineth in the night."
+   },
+   {
+    "i": 3,
+    "label": "Egyptian Tales",
+    "recap": "Petrie's translations of tales including the taking of Joppa, Setna and the magic book, the Shipwrecked Sailor and Sanehat's exile.",
+    "note": "",
+    "anchor": "There was once in the time of King Men-kheper-ra a"
+   },
+   {
+    "i": 4,
+    "label": "Tell el-Amarna Letters from Syria",
+    "recap": "Letters from Akizzi, Aziru and Ribadda of Gebal asking Pharaoh for troops against Hittite and Amorite advances.",
+    "note": "",
+    "anchor": "No. 36 B. M.—“To King _Annumuria_(127) (Amenophis III) Son of"
+   },
+   {
+    "i": 5,
+    "label": "Royal Letters and Alliances",
+    "recap": "Correspondence between Egypt, Mitani, Babylonia, Assyria and Alasiya about marriage alliances, gifts and gold.",
+    "note": "",
+    "anchor": "No. 9 B. M.—“To _Neb-mat-ra_ (Amenophis III) King of _Egypt_"
+   },
+   {
+    "i": 6,
+    "label": "The Great Tablet",
+    "recap": "A long inscription in which the god Ptah-Totunen addresses Rameses II, granting him rule and the submission of foreign lands.",
+    "note": "",
+    "anchor": "In the great temple of Abu-Simbel, between two pillars of"
+   },
+   {
+    "i": 7,
+    "label": "Travels of an Egyptian",
+    "recap": "A satirical letter and reply mocking a chariot officer's boasts and listing the hardships of travel through Syria and Palestine.",
+    "note": "",
+    "anchor": "18.3 Thy letter which is full of _lacunæ_ is loaded"
+   },
+   {
+    "i": 8,
+    "label": "Litany of Ra",
+    "recap": "Hymns and dirges to the Nile, Amen, Pharaoh and the dead lead into the Litany of Ra, with homages to the sun-god in the underworld.",
+    "note": "",
+    "anchor": "_Title._ The beginning of the book of the worship of"
+   },
+   {
+    "i": 9,
+    "label": "Hymns to Ra and Osiris",
+    "recap": "Closing hymns ask Ra to receive the royal Osiris and hail Osiris as the living image of the sun-god.",
+    "note": "",
+    "anchor": "17 O, Rā, place the royal Osiris in thy train;"
+   },
+   {
+    "i": 10,
+    "label": "The Book of Respirations",
+    "recap": "A funerary text in which Isis's breath-formulas are recited to restore the soul and body of the deceased.",
+    "note": "",
+    "anchor": "1 Commencement of the Book of Respirations made by Isis"
+   },
+   {
+    "i": 11,
+    "label": "Epic of Penta-our",
+    "recap": "The translator introduces the court poem of Rameses II at Katesh, with extracts from the King's prayer and battle speeches, followed by footnotes.",
+    "note": "",
+    "anchor": "“[The Prince of] Heth advanced with men and horses well"
+   }
+  ]
+ }
+}

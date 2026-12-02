@@ -1,0 +1,254 @@
+{
+ "id": "736",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described the previous volume. Two notes were missing and two described the wrong chapter. Several part titles were cut off or garbled.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "Alexius belongs to the previous volume; this one runs from the later Crusades to 1453 and Rome",
+   "old": "Gibbon examines the Byzantine emperor Alexius and the Crusaders who passed through his realm.",
+   "new": "Gibbon carries his history from the later Crusades through the fall of Constantinople to the ruins of medieval Rome."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The second and third Crusades, Saladin's conquest of Jerusalem, and the later Crusades until the Mamelukes expel the Franks.",
+   "anchor": "Chapter LIX: The Crusades.—Part I. Preservation Of The Greek Empire.—Numbers,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The Greek-Latin schism, the origin of the Fourth Crusade, and the Latin sieges and conquest of Constantinople.",
+   "anchor": "Chapter LX: The Fourth Crusade.—Part I. Schism Of The Greeks"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter LXI — Partition Of The Empire By The French And",
+   "new": "Chapter LXI — Partition Of The Empire By The French And Venetians.—Part I",
+   "anchor": "Chapter LXI: Partition Of The Empire By The French And Venetians.—Part I. Partition Of The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 4,
+   "part_field": "label",
+   "old": "Chapter LXIII — Civil Wars And The Ruin Of The Greek Empire.—Part",
+   "new": "Chapter LXIII — Civil Wars And The Ruin Of The Greek Empire.—Part I",
+   "anchor": "Chapter LXIII: Civil Wars And The Ruin Of The Greek Empire.—Part I. Civil Wars, And"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Catalan Company belongs to the previous chapter; this one covers Cantacuzene",
+   "index": 4,
+   "part_field": "note",
+   "old": "Civil wars under the Andronici and John Palaeologus, the Genoese at Galata, and the Catalan Company's rampage begin the decline.",
+   "new": "Civil wars under the Andronici and John Palaeologus, John Cantacuzene's regency and reign, and the Genoese colony at Galata.",
+   "anchor": "Chapter LXIII: Civil Wars And The Ruin Of The Greek Empire.—Part I. Civil Wars, And"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter LXV — Elevation Of Timour Or Tamerlane, And His",
+   "new": "Chapter LXV — Elevation Of Timour Or Tamerlane, And His Death.—Part I",
+   "anchor": "Chapter LXV: Elevation Of Timour Or Tamerlane, And His Death.—Part I. Elevation Of Timour Or"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Angora and Timour belong to the previous chapter",
+   "index": 7,
+   "part_field": "note",
+   "old": "Ottoman defeat at Angora and Timour's conquests; Byzantine appeals for papal help, and the rise of the Council of Basil.",
+   "new": "Byzantine emperors appeal to the popes and visit the West, leading to the Council of Basil and union talks at Ferrara and Florence.",
+   "anchor": "Chapter LXVI: Union Of The Greek And Latin Churches.—Part I. Applications Of The Eastern Emperors"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title built from a footnote number and opening words",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter 74 — The Success Of The First Trial Encouraged Eugenius To",
+   "new": "Chapter LXVI — Union Of The Greek And Latin Churches (continued)",
+   "anchor": "chapter. 74 The success of the first trial encouraged Eugenius"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of",
+   "new": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of Eastern Empire.—Part I",
+   "anchor": "Chapter LXVIII: Reign Of Mahomet The Second, Extinction Of Eastern Empire.—Part I. Reign And Character"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter LXX — Final Settlement Of The Ecclesiastical State.—Part",
+   "new": "Chapter LXX — Final Settlement Of The Ecclesiastical State.—Part I",
+   "anchor": "Chapter LXX: Final Settlement Of The Ecclesiastical State.—Part I. Character"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth",
+   "new": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth Century.—Part I",
+   "anchor": "Chapter LXXI: Prospect Of The Ruins Of Rome In The Fifteenth Century.—Part I. Prospect Of"
+  }
+ ],
+ "page": {
+  "hook": "Gibbon examines the Byzantine emperor Alexius and the Crusaders who passed through his realm.",
+  "era": "Medieval Byzantium and the Crusades",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "Dense, ornate and digressive, with long footnotes, this volume moves at a deliberate pace, quickening only in vivid set pieces such as the sieges of Constantinople and Rienzi's rise.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "decline",
+   "conquest",
+   "faith",
+   "ruin",
+   "empire"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter LIX — The Crusades.—Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter LIX: The Crusades.—Part I. Preservation Of The Greek Empire.—Numbers,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter LX — The Fourth Crusade.—Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter LX: The Fourth Crusade.—Part I. Schism Of The Greeks"
+   },
+   {
+    "i": 2,
+    "label": "Chapter LXI — Partition Of The Empire By The French And",
+    "recap": "",
+    "note": "The Latin conquerors divide the lands and elect Baldwin, then face Bulgarian revolt, Baldwin's capture, and Greek recovery.",
+    "anchor": "Chapter LXI: Partition Of The Empire By The French And Venetians.—Part I. Partition Of The"
+   },
+   {
+    "i": 3,
+    "label": "Chapter LXII — Greek Emperors Of Nice And Constantinople.—Part I",
+    "recap": "",
+    "note": "Greek rulers of Nice and Constantinople rebuild their state, while Michael Palaeologus seizes power and tangles with the Church and Sicily.",
+    "anchor": "Chapter LXII: Greek Emperors Of Nice And Constantinople.—Part I. The"
+   },
+   {
+    "i": 4,
+    "label": "Chapter LXIII — Civil Wars And The Ruin Of The Greek Empire.—Part",
+    "recap": "",
+    "note": "Civil wars under the Andronici and John Palaeologus, the Genoese at Galata, and the Catalan Company's rampage begin the decline.",
+    "anchor": "Chapter LXIII: Civil Wars And The Ruin Of The Greek Empire.—Part I. Civil Wars, And"
+   },
+   {
+    "i": 5,
+    "label": "Chapter LXIV — Moguls, Ottoman Turks.—Part I",
+    "recap": "",
+    "note": "Mongol conquests under Zingis and his heirs, then the Ottoman rise from Othman to Bajazet and Nicopolis.",
+    "anchor": "Chapter LXIV: Moguls, Ottoman Turks.—Part I. Conquests Of Zingis Khan"
+   },
+   {
+    "i": 6,
+    "label": "Chapter LXV — Elevation Of Timour Or Tamerlane, And His",
+    "recap": "",
+    "note": "Timour's rise from a lame chief to conqueror, his campaigns in Persia, India and Syria, and his war with Bajazet.",
+    "anchor": "Chapter LXV: Elevation Of Timour Or Tamerlane, And His Death.—Part I. Elevation Of Timour Or"
+   },
+   {
+    "i": 7,
+    "label": "Chapter LXVI — Union Of The Greek And Latin Churches.—Part I",
+    "recap": "",
+    "note": "Ottoman defeat at Angora and Timour's conquests; Byzantine appeals for papal help, and the rise of the Council of Basil.",
+    "anchor": "Chapter LXVI: Union Of The Greek And Latin Churches.—Part I. Applications Of The Eastern Emperors"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 74 — The Success Of The First Trial Encouraged Eugenius To",
+    "recap": "",
+    "note": "Eugenius's success at Florence and the Oriental churches' submission; Basil dissolves as the union is celebrated.",
+    "anchor": "chapter. 74 The success of the first trial encouraged Eugenius"
+   },
+   {
+    "i": 9,
+    "label": "Chapter LXVI — Union Of The Greek And Latin Churches.—Part Iv",
+    "recap": "",
+    "note": "Greek learning returns to Italy through Barlaam, Petrarch, Boccaccio, Chrysoloras, and the flight of Byzantine scholars.",
+    "anchor": "Chapter LXVI: Union Of The Greek And Latin Churches.—Part IV. The most learned Italians of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter LXVII — Schism Of The Greeks And Latins.—Part I",
+    "recap": "",
+    "note": "Greeks repudiate the union after returning home; Russian and Eastern churches resist; Amurath's reign begins.",
+    "anchor": "Chapter LXVII: Schism Of The Greeks And Latins.—Part I. Schism"
+   },
+   {
+    "i": 11,
+    "label": "Chapter LXVIII — Reign Of Mahomet The Second, Extinction Of",
+    "recap": "",
+    "note": "Mahomet II's reign, his siege and capture of Constantinople, the death of Constantine, and the end of the Eastern empire.",
+    "anchor": "Chapter LXVIII: Reign Of Mahomet The Second, Extinction Of Eastern Empire.—Part I. Reign And Character"
+   },
+   {
+    "i": 12,
+    "label": "Chapter LXIX — State Of Rome From The Twelfth Century.—Part I",
+    "recap": "",
+    "note": "Rome from the twelfth century: papal rule, city factions, Arnold of Brescia's revolt, and the attempt to restore the republic.",
+    "anchor": "Chapter LXIX: State Of Rome From The Twelfth Century.—Part I. State Of Rome From The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter LXX — Final Settlement Of The Ecclesiastical State.—Part",
+    "recap": "",
+    "note": "Petrarch's coronation, Rienzi's rise and fall, the popes' return from Avignon, and the Great Schism.",
+    "anchor": "Chapter LXX: Final Settlement Of The Ecclesiastical State.—Part I. Character"
+   },
+   {
+    "i": 14,
+    "label": "Chapter LXXI — Prospect Of The Ruins Of Rome In The Fifteenth",
+    "recap": "",
+    "note": "Poggio's lament over Rome's ruins, the causes of their decay, and the modern city's uneven revival.",
+    "anchor": "Chapter LXXI: Prospect Of The Ruins Of Rome In The Fifteenth Century.—Part I. Prospect Of"
+   }
+  ]
+ }
+}

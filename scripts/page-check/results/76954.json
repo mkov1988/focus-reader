@@ -1,0 +1,142 @@
+{
+ "id": "76954",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was too narrow, and the notes for the four main chapter parts described appendix notes instead of the chapters.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "volume covers 1042-1066 and William's Normandy from 1028",
+   "old": "England, 1042-1051",
+   "new": "England and Normandy, 1028-1066"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes appendix notes, not the chapter text that begins here",
+   "index": 5,
+   "part_field": "note",
+   "old": "Notes on Emma's disgrace, Godwine's banishment, Stigand's promotion, Lanfranc at Bec, Val-ès-dunes and the Alençon mutilations.",
+   "new": "Eadward's election and coronation, Godwine's power, the rise of Norman favourites, and the crisis that ends in Godwine's banishment.",
+   "anchor": "CHAPTER VII. FROM THE ELECTION OF EADWARD TO THE BANISHMENT OF GODWINE.[1] 1042–1051. We have"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes appendix notes, not William's early years",
+   "index": 6,
+   "part_field": "note",
+   "old": "Notes on Ælfgar, Gruffydd and the Welsh border, Hermann's see, and Church appointments and pilgrimages.",
+   "new": "William's birth, character and accession, his troubled minority, and the revolt crushed at Val-ès-dunes.",
+   "anchor": "CHAPTER VIII. THE EARLY YEARS OF WILLIAM THE CONQUEROR.[497] A.D."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes notes and the later Northumbrian revolt, not this chapter",
+   "index": 7,
+   "part_field": "note",
+   "old": "Notes on Harold and Tostig, Bishop Gisa's complaint, and the Northumbrian revolt, drawn from comparing the chronicles.",
+   "new": "Godwine's return and death, Harold's rise to his earldom, the Welsh troubles, and the return and death of Eadward the Ætheling.",
+   "anchor": "CHAPTER IX. THE REIGN OF EADWARD FROM THE RETURN OF GODWINE TO THE DEATH OF EADWARD THE ÆTHELING.[921] 1052–1057. [Sidenote:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes closing notes, not the chapter's narrative",
+   "index": 8,
+   "part_field": "note",
+   "old": "Closing notes on the Northumbrian revolt, the expulsion of Tostig, and the consecration of Westminster Abbey in 1065.",
+   "new": "Harold's church dealings, the Welsh and Northumbrian troubles, the building of Westminster, and Eadward's last days and death.",
+   "anchor": "CHAPTER X. THE REIGN OF EADWARD FROM THE DEATH OF THE ÆTHELING TO THE DEATH OF THE KING.[1258] 1057–1066. §"
+  }
+ ],
+ "page": {
+  "hook": "A careful history of King Edward the Confessor's reign and the first stirrings of the Norman struggle over England.",
+  "era": "England, 1042-1051",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Dense, learned and digressive, mixing brisk political crises and campaigns with long reflective analysis, and ending in heavily scholarly footnotes quoting chronicles at length.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "succession",
+   "conquest",
+   "faith",
+   "rivalry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Freeman sets out the plan of the whole history and explains that this volume runs from Eadward's reign into William's early years.",
+    "anchor": "PREFACE. My first volume was preliminary. I am now able"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Eadward's election and coronation, the rise of foreign favourites, and the banishment of Godwine's rivals, ending with Godwine's outlawry.",
+    "anchor": "CHAPTER VII. FROM THE ELECTION OF EADWARD TO THE BANISHMENT"
+   },
+   {
+    "i": 2,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "William's birth, parentage and character, his early years as duke, and the revolt that leads to Val-ès-dunes.",
+    "anchor": "CHAPTER VIII. THE EARLY YEARS OF WILLIAM THE CONQUEROR. 1028–1051."
+   },
+   {
+    "i": 3,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Godwine's return from exile and death, Harold's rise to his earldom, and the question of the English succession.",
+    "anchor": "CHAPTER IX. THE REIGN OF EADWARD FROM THE RETURN OF"
+   },
+   {
+    "i": 4,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Harold's church dealings, the Welsh and Northumbrian troubles, the building of Westminster, and Eadward's last days and death.",
+    "anchor": "CHAPTER X. THE REIGN OF EADWARD, FROM THE DEATH OF"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Notes on Emma's disgrace, Godwine's banishment, Stigand's promotion, Lanfranc at Bec, Val-ès-dunes and the Alençon mutilations.",
+    "anchor": "CHAPTER VII. FROM THE ELECTION OF EADWARD TO THE BANISHMENT OF GODWINE.[1] 1042–1051. We have"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Notes on Ælfgar, Gruffydd and the Welsh border, Hermann's see, and Church appointments and pilgrimages.",
+    "anchor": "CHAPTER VIII. THE EARLY YEARS OF WILLIAM THE CONQUEROR.[497] A.D."
+   },
+   {
+    "i": 7,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Notes on Harold and Tostig, Bishop Gisa's complaint, and the Northumbrian revolt, drawn from comparing the chronicles.",
+    "anchor": "CHAPTER IX. THE REIGN OF EADWARD FROM THE RETURN OF GODWINE TO THE DEATH OF EADWARD THE ÆTHELING.[921] 1052–1057. [Sidenote:"
+   },
+   {
+    "i": 8,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Closing notes on the Northumbrian revolt, the expulsion of Tostig, and the consecration of Westminster Abbey in 1065.",
+    "anchor": "CHAPTER X. THE REIGN OF EADWARD FROM THE DEATH OF THE ÆTHELING TO THE DEATH OF THE KING.[1258] 1057–1066. §"
+   }
+  ]
+ }
+}

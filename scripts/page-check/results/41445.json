@@ -1,0 +1,129 @@
+{
+ "id": "41445",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps did not match where their parts begin; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after the verdict, not with the trial",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A servant is tried for the murder of Victor's little brother William, while Victor sits in the court holding back what he knows.",
+   "new": "Justine is condemned for William's murder while Victor, certain who the real killer is, keeps silent and sinks into guilt and despair.",
+   "anchor": "The ballots had been thrown; they were all black, and Justine was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens after Victor's death, not while he is failing",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Walton, still ice-bound, keeps watch over his failing guest as the long tale draws toward its close.",
+   "new": "Walton enters the cabin to find a terrible form bending over his dead friend, and the two come face to face at last.",
+   "anchor": "Great God! what a scene has just taken place! I am yet dizzy"
+  }
+ ],
+ "page": {
+  "hook": "A young explorer writes to his sister from St. Petersburg, full of hope for a daring voyage toward the frozen north.",
+  "era": "1790s St. Petersburg and the Arctic",
+  "voice": "letters",
+  "moods": [
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "Long reflective letters and ornate passages of feeling alternate with brisk episodes of discovery, accusation and pursuit, so the book reads talky and unhurried but gripping at its sharpest moments.",
+  "pace": 3,
+  "cast": [
+   "Victor Frankenstein, a young Genevese student of natural philosophy, found half-frozen on the ice",
+   "Robert Walton, an explorer writing letters to his sister from an ice-bound ship",
+   "The creature, a being brought to life by Victor, who learns to speak for himself",
+   "Elizabeth Lavenza, Victor's cousin, raised in the Frankenstein household",
+   "Henry Clerval, Victor's close friend, who loves languages and nature",
+   "Alphonse Frankenstein, Victor's father, a respected Geneva magistrate"
+  ],
+  "themes": [
+   "ambition",
+   "creation",
+   "isolation",
+   "responsibility",
+   "revenge"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Letter Home",
+    "recap": "Captain Walton writes to his sister Margaret, full of hope for a daring and dangerous voyage toward the far north.",
+    "note": "",
+    "anchor": "You will rejoice to hear that no disaster has accompanied the"
+   },
+   {
+    "i": 1,
+    "label": "Ice and a Stranger",
+    "recap": "Walton's ship is hemmed in by ice, and a strange sledge is seen crossing the distance before a half-frozen stranger is taken aboard.",
+    "note": "",
+    "anchor": "About two o’clock the mist cleared away, and we beheld, stretched out"
+   },
+   {
+    "i": 2,
+    "label": "Victor's Early Years",
+    "recap": "Victor recounts his Genevese childhood, his bond with his cousin Elizabeth, and the books that turn him toward natural philosophy.",
+    "note": "",
+    "anchor": "I am by birth a Genevese; and my family is one of the"
+   },
+   {
+    "i": 3,
+    "label": "The Night of Work",
+    "recap": "At Ingolstadt Victor pours himself into a secret experiment in making life and at last sees his labor stir.",
+    "note": "",
+    "anchor": "It was on a dreary night of November, that I beheld the"
+   },
+   {
+    "i": 4,
+    "label": "The Court at Geneva",
+    "recap": "A servant is tried for the murder of Victor's little brother William, while Victor sits in the court holding back what he knows.",
+    "note": "",
+    "anchor": "The ballots had been thrown; they were all black, and Justine was"
+   },
+   {
+    "i": 5,
+    "label": "A Request Made",
+    "recap": "The creature continues his tale and presses Victor to make him a companion, and Victor is torn about what to answer.",
+    "note": "",
+    "anchor": "This was then the reward of my benevolence! I had saved a human being"
+   },
+   {
+    "i": 6,
+    "label": "Alone at the Bench",
+    "recap": "Alone in his laboratory, Victor weighs the danger of making a second creature against the promise he has given.",
+    "note": "",
+    "anchor": "I sat one evening in my laboratory; the sun had set, and the moon"
+   },
+   {
+    "i": 7,
+    "label": "A Strange Shore",
+    "recap": "Victor finds himself charged with a crime in an unfamiliar town, and the local magistrate's suspicion turns toward him.",
+    "note": "",
+    "anchor": "I entered the room where the corpse lay, and was led up to"
+   },
+   {
+    "i": 8,
+    "label": "A Vow on the Road",
+    "recap": "Freed from confinement, Victor swears to hunt the creature and sets out alone across Europe.",
+    "note": "",
+    "anchor": "My present situation was one in which all voluntary thought was"
+   },
+   {
+    "i": 9,
+    "label": "Ice Again",
+    "recap": "Walton, still ice-bound, keeps watch over his failing guest as the long tale draws toward its close.",
+    "note": "",
+    "anchor": "Great God! what a scene has just taken place! I am yet dizzy"
+   }
+  ]
+ }
+}

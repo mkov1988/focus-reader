@@ -1,0 +1,340 @@
+{
+ "id": "27442",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three contents-page fragments were labeled as chapters, Chapter XXVII's note was incomplete, and the hook described only the opening chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "contents page labeled as a chapter, with a page number",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter XII — 140",
+   "new": "Contents",
+   "anchor": "CHAPTER XII 140 Reaction after the death of Charles the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note missing; this is the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents listing for the chapters on Hapsburg rule, centralization and Antwerp.",
+   "anchor": "CHAPTER XII 140 Reaction after the death of Charles the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "contents page, not Chapter XXII",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter XXII",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER XXII THE BRABANÇONNE REVOLUTION 254 Joseph II and Philip"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note missing; this is the contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents listing for the chapters on the Brabançonne Revolution and French rule.",
+   "anchor": "CHAPTER XXII THE BRABANÇONNE REVOLUTION 254 Joseph II and Philip"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "contents page, not Chapter XXVII",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter XXVII",
+   "new": "Contents (continued)",
+   "anchor": "CHAPTER XXVII ECONOMIC RENAISSANCE 315 The Belgian Constitution--Influence of neutrality"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note missing; this is the contents list",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Contents listing for the chapters on Belgium's economic and intellectual renaissance and the conclusion.",
+   "anchor": "CHAPTER XXVII ECONOMIC RENAISSANCE 315 The Belgian Constitution--Influence of neutrality"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers far more than the Constitution",
+   "index": 30,
+   "part_field": "note",
+   "old": "The Constitution of 1831 and its balance between centralization and local particularism.",
+   "new": "The Constitution, Liberal–Catholic struggles, labour and franchise, economic prosperity, and Leopold II's Congo.",
+   "anchor": "CHAPTER XXVII ECONOMIC RENAISSANCE One month after the first outbreak"
+  },
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first chapter, not the book",
+   "old": "A survey of Belgian history asks how the landscape shaped the early peoples who settled it.",
+   "new": "A history of Belgium from Roman times to the Great War, arguing that the Belgian nation is far older than its 1830 independence."
+  }
+ ],
+ "page": {
+  "hook": "A survey of Belgian history asks how the landscape shaped the early peoples who settled it.",
+  "era": "Roman times to 1920s Belgium",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Expository and measured, this history moves briskly across centuries in long analytic passages with few dramatic scenes, and is dense but plain in style.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nationhood",
+   "neutrality",
+   "rebellion",
+   "language",
+   "independence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter XII — 140",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XII 140 Reaction after the death of Charles the"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII THE BRABANÇONNE REVOLUTION 254 Joseph II and Philip"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII ECONOMIC RENAISSANCE 315 The Belgian Constitution--Influence of neutrality"
+   },
+   {
+    "i": 3,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Why Belgian nationhood was doubted, the author's case for its deep roots, and the country's geographical and linguistic divisions.",
+    "anchor": "INTRODUCTION The history of the Belgian nation is little known"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Roman conquest, Frankish invasions, and the Coal Wood forest that divided Flemish and Walloon peoples along a lasting language line.",
+    "anchor": "CHAPTER I THE COAL WOOD It is usually assumed that,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Christianization through St. Amand, restored bishoprics, Romanization and Germanization, and Charlemagne's Aix-la-Chapelle as a centre of learning.",
+    "anchor": "CHAPTER II FROM SAINT AMAND TO CHARLEMAGNE Pursuing their conquests"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Verdun partition divides Lotharingia and Flanders between France and Germany, followed by devastating Norman raids.",
+    "anchor": "CHAPTER III LOTHARINGIA AND FLANDERS The central position occupied by"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Lotharingian nobles resist German emperors; Gérard de Brogne's monastic reform, Clunisian influence, and Godfrey of Bouillon's crusade.",
+    "anchor": "CHAPTER IV RÉGNER LONG NECK Let us now deal briefly"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Flemish counts grow powerful between France and England; Baldwin the Bearded's policy and Bruges' rise as capital.",
+    "anchor": "CHAPTER V BALDWIN THE BEARDED While, during the tenth and"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Rise of the communes, the cloth trade, Cambrai's revolt, town privileges, and belfries as civic symbols.",
+    "anchor": "CHAPTER VI THE BELFRIES On several occasions in the course"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Golden Spurs at Courtrai, Flemish resistance to France, Van Artevelde, and Flanders' troubled decline.",
+    "anchor": "CHAPTER VII THE GOLDEN SPURS The political history of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Religious life, Romanesque and Gothic churches, bilingual medieval culture, and early French and Flemish literature.",
+    "anchor": "CHAPTER VIII THE CATHEDRAL OF TOURNAI Literature is perhaps nowadays"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The Burgundian dukes unify the Low Countries through marriage and policy, from Philip the Good to Charles the Bold.",
+    "anchor": "CHAPTER IX THE GREAT DUKES OF THE WEST There are"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Gothic town halls as a compromise with centralization, the cloth trade's decline, and Antwerp's rise over Bruges.",
+    "anchor": "CHAPTER X THE TOWN HALLS The most characteristic monument of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Burgundian civilization: literature, music, mystics, and the Van Eycks' Adoration of the Lamb.",
+    "anchor": "CHAPTER XI THE ADORATION OF THE LAMB The hôtels de"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Mary of Burgundy's Great Privilege, marriage to Maximilian, Philip the Handsome, Margaret's governorship, and Charles's accession.",
+    "anchor": "CHAPTER XII HAPSBURG AND BURGUNDY The disaster of Nancy naturally"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Mary of Hungary's rule, Ghent's last revolt, the Treaty of Venloo, and the Augsburg Transaction.",
+    "anchor": "CHAPTER XIII THE LAST STAGE OF CENTRALIZATION From the death"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Antwerp's commercial rise over Bruges, rural industry, and the early spread of Lutheran and Anabaptist ideas.",
+    "anchor": "CHAPTER XIV ANTWERP The economic and social development, accompanying the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Philip II's unpopularity, the placards, the Beggars' revolt, Iconoclasm, and Inquisition enforcement leading toward open conflict.",
+    "anchor": "CHAPTER XV THE BEGGARS Through a most unhappy coincidence, the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The North-South split: Alba's Council of Blood, the Spanish Fury, the Pacification of Ghent, Don Juan, and Orange.",
+    "anchor": "CHAPTER XVI SEPARATION The year 1567 marks the beginning of"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Albert and Isabella's rule, Spanish restrictions, the Protestant exodus, the siege of Ostend, and failed Belgian plots.",
+    "anchor": "CHAPTER XVII DREAM OF INDEPENDENCE The fall of Antwerp had"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Economic recovery during the truce, the Dutch blockade of Antwerp, new industries, canals, and the Church's social role.",
+    "anchor": "CHAPTER XVIII THE TWELVE YEARS' TRUCE The truce of 1609-21"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Rubens and Flemish art under the Counter-Reformation, with Jesuit influence on painting, schooling, and intellectual life.",
+    "anchor": "CHAPTER XIX RUBENS If it be true that the spirit"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Territorial losses, Dutch and French rivalry, and the treaties of Münster, the Pyrenees, Nymegen, and Utrecht.",
+    "anchor": "CHAPTER XX POLITICAL DECADENCE UNDER SPAIN Though the seven Northern"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "The Ostend Company's failure, eighteenth-century revival, Austrian rule, Charles de Lorraine, and the Anneessens uprising.",
+    "anchor": "CHAPTER XXI THE OSTEND COMPANY The Austrian régime is characterized"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Joseph II's reforms provoke the Brabançonne revolt, and Leopold II's reconquest restores Austrian rule.",
+    "anchor": "CHAPTER XXII THE BRABANÇONNE REVOLUTION Philip II's policy ruined the"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "French occupation, Jemappes, Republican exactions, the peasant revolt, and Napoleonic administration and economic change.",
+    "anchor": "CHAPTER XXIII LIBERTY, EQUALITY, FRATERNITY One of the reasons of"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The Vienna settlement joins Belgium to Holland; William I's policies breed grievances and the 1830 uprising begins in Brussels.",
+    "anchor": "CHAPTER XXIV BLACK, YELLOW AND RED The Vienna settlement, creating"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "London Conference talks, the XXIV Articles, Belgian neutrality, and the painful partition of Limburg and Luxemburg.",
+    "anchor": "CHAPTER XXV THE SCRAP OF PAPER Having failed to repress"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Guaranteed neutrality, military weakness, the 1870 crisis, and the slow build-up of defences before 1914.",
+    "anchor": "CHAPTER XXVI NEUTRAL INDEPENDENCE From 1839 till 1914, Belgium lived"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The Constitution of 1831 and its balance between centralization and local particularism.",
+    "anchor": "CHAPTER XXVII ECONOMIC RENAISSANCE One month after the first outbreak"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Belgian arts and letters revive after 1830: architecture, sculpture, painting, and a literature in French and Flemish.",
+    "anchor": "CHAPTER XXVIII INTELLECTUAL RENAISSANCE The remarkable revival of Belgian Arts"
+   },
+   {
+    "i": 32,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Concluding survey of wartime resistance, German occupation and Flemish divisions, and Belgium's gains at Versailles.",
+    "anchor": "CONCLUSION The part played by Belgium during the war is"
+   }
+  ]
+ }
+}

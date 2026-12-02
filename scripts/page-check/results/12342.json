@@ -1,0 +1,90 @@
+{
+ "id": "12342",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part titles were cut-off text fragments and pacing was empty; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of an entry",
+   "index": 0,
+   "part_field": "label",
+   "old": "XV. See The Parting Scene In Carlyle'S \"French Revolution.\"",
+   "new": "Antigonus to Antilles",
+   "anchor": "XV. See THE PARTING SCENE IN CARLYLE'S \"FRENCH REVOLUTION.\" ANTIG`ONUS,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of an entry",
+   "index": 1,
+   "part_field": "label",
+   "old": "C. Ii., Pope From 1119 To 1124; C. Iii., Pope From 1455 To",
+   "new": "Calixtus to Callcott",
+   "anchor": "C. II., pope from 1119 to 1124; C. III., Pope"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of an entry",
+   "index": 2,
+   "part_field": "label",
+   "old": "L. Ii., St., Pope From 682 To 683; L. Iii., Pope From 795 To",
+   "new": "The Popes Named Leo",
+   "anchor": "L. II., ST., pope from 682 to 683; L. III.,"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Short, plain, factual entries in alphabetical order, made for dipping into rather than reading straight through."
+  }
+ ],
+ "page": {
+  "hook": "A concise one-volume encyclopedia of general knowledge, offering quick factual entries on history, geography, science and religion.",
+  "era": "Written in 1907 Edwardian England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "reference",
+   "history",
+   "biography",
+   "geography",
+   "religion"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "XV. See The Parting Scene In Carlyle'S \"French Revolution.\"",
+    "recap": "",
+    "note": "Dictionary entries from Antigonus through Antilles, covering rulers, places, and island groups.",
+    "anchor": "XV. See THE PARTING SCENE IN CARLYLE'S \"FRENCH REVOLUTION.\" ANTIG`ONUS,"
+   },
+   {
+    "i": 1,
+    "label": "C. Ii., Pope From 1119 To 1124; C. Iii., Pope From 1455 To",
+    "recap": "",
+    "note": "Entries from Calixtus through Callcott: a theologian, a Peruvian port, and a composer.",
+    "anchor": "C. II., pope from 1119 to 1124; C. III., Pope"
+   },
+   {
+    "i": 2,
+    "label": "L. Ii., St., Pope From 682 To 683; L. Iii., Pope From 795 To",
+    "recap": "",
+    "note": "Popes named Leo, with short notes on the most notable, such as Leo I and Leo III.",
+    "anchor": "L. II., ST., pope from 682 to 683; L. III.,"
+   }
+  ]
+ }
+}

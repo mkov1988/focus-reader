@@ -1,0 +1,299 @@
+{
+ "id": "29090",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles were garbled from the editor's notes, four notes described the wrong text (Christabel and The Three Graves were labeled as Mariner notes), and two notes were empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 9,
+   "part_field": "label",
+   "old": "Part III — Iii L. B. 1798, 1800: The Rime Of The Ancient Mariner, Part",
+   "new": "Notes: The Ancient Mariner, Part III",
+   "anchor": "PART III] III L. B. 1798, 1800: The Rime of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 10,
+   "part_field": "label",
+   "old": "Part VII — Vii. L. B. 1798, 1800: The Rime Of The Ancient Mariner, Part",
+   "new": "Notes: The Ancient Mariner, Part VII",
+   "anchor": "PART VII] VII. L. B. 1798, 1800: The Rime of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the poem Christabel, not textual notes",
+   "index": 11,
+   "part_field": "note",
+   "old": "Textual notes on Part I: early title, spelling and wording variants of the opening stanzas.",
+   "new": "Christabel, Part I: at midnight Christabel goes out into the wood and meets the lady Geraldine.",
+   "anchor": "PART I 'Tis the middle of night by the castle"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is Christabel Part II, not notes on the Mariner",
+   "index": 12,
+   "part_field": "note",
+   "old": "Textual notes on Part II: variant lines, earlier stanzas, and revisions for the becalmed ship.",
+   "new": "Christabel, Part II: morning comes at Sir Leoline's castle, and he welcomes Geraldine.",
+   "anchor": "PART II Each matin bell, the Baron saith, Knells us"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 13,
+   "part_field": "label",
+   "old": "Part I — Book The First Ms. W., S. T. C. (C), S. H.: _part The First_",
+   "new": "Notes: Christabel, Part I",
+   "anchor": "PART I] Book the First MS. W., S. T. C."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 14,
+   "part_field": "label",
+   "old": "Part II — Book The Second Ms. W.: Christabel Book The Second S. T. C",
+   "new": "Notes: Christabel, Part II",
+   "anchor": "Part II] Book the Second MS. W.: Christabel Book the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is The Three Graves, not notes on the Mariner",
+   "index": 15,
+   "part_field": "note",
+   "old": "Textual notes on Part IV: variant lines and revisions for the Mariner's lonely sea and the curse.",
+   "new": "The Three Graves, Part IV: the old sexton goes on with his tale of a mother's curse.",
+   "anchor": "PART IV To see a man tread over graves I"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 16,
+   "part_field": "label",
+   "old": "Part III — Iii Ms. Erased",
+   "new": "Notes: The Three Graves, Part III",
+   "anchor": "Part III] III MS. erased. [220 foll.] In _The Friend_"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes here are on The Three Graves, not the Mariner's ghost ship",
+   "index": 16,
+   "part_field": "note",
+   "old": "Textual notes on Part III: erased and alternative stanzas of the ghostly ship and its crew.",
+   "new": "Textual notes on The Three Graves, Part III: manuscript and printed variants.",
+   "anchor": "Part III] III MS. erased. [220 foll.] In _The Friend_"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title copied from the editor's apparatus",
+   "index": 17,
+   "part_field": "label",
+   "old": "Part IV — The Three Graves, A Sexton'S Tale, Part The Ivth Ms",
+   "new": "Notes: The Three Graves, Part IV",
+   "anchor": "Part IV] The Three Graves, a Sexton's Tale, Part the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty; this part needs a note",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "Charles Lamb's verse prologue to Coleridge's play Remorse, written for its 1813 staging.",
+   "anchor": "PROLOGUE BY C. LAMB[816:1] _Spoken by_ Mr. _CARR_ There are,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty; this part needs a note",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "Coleridge's own comic epilogue to Remorse, spoken by the actress playing Teresa.",
+   "anchor": "EPILOGUE _Written by the Author, and spoken by_ Miss _SMITH"
+  }
+ ],
+ "page": {
+  "hook": "Coleridge's complete poems, edited with variant readings and drafts that the poet himself revised again and again.",
+  "era": "Romantic-era England, 1790s to 1834",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Steady, scholarly apparatus alternates with ornate, reflective verse and a few dramas, so it reads best in short sittings, poem by poem.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Imagination",
+   "Guilt",
+   "Nature",
+   "Liberty",
+   "Dejection"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Editor's preface, then the poems of Volume I, from schoolboy verse to late lyrics and sonnets.",
+    "anchor": "VOLUME I PAGE PREFACE iii 1787 Easter Holidays. [MS. _Letter_,"
+   },
+   {
+    "i": 1,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Contents of Volume II: dramas, epigrams, jeux d'esprit, fragments, metrical experiments, appendices, and bibliography.",
+    "anchor": "VOLUME II DRAMATIC WORKS 1794 THE FALL OF ROBESPIERRE. An"
+   },
+   {
+    "i": 2,
+    "label": "Part I",
+    "recap": "",
+    "note": "The Mariner halts a wedding guest and recounts the southward voyage, the albatross, and its shooting.",
+    "anchor": "PART I [Sidenote: An ancient Mariner meeteth three Gallants bidden"
+   },
+   {
+    "i": 3,
+    "label": "Part II",
+    "recap": "",
+    "note": "The becalmed ship, the crew's blame for the albatross, and the mariner's thirst and isolation.",
+    "anchor": "PART II The Sun now rose upon the right: Out"
+   },
+   {
+    "i": 4,
+    "label": "Part III",
+    "recap": "",
+    "note": "A ghostly ship approaches; its skeletal crew, Death and Life-in-Death, claim the sailors' lives at moonrise.",
+    "anchor": "PART III [Sidenote: The ancient Mariner beholdeth a sign in"
+   },
+   {
+    "i": 5,
+    "label": "Part IV",
+    "recap": "",
+    "note": "The guest fears the mariner, who insists he lives and describes his penance under the dead men's eyes.",
+    "anchor": "PART IV [Sidenote: The Wedding-Guest feareth that a Spirit is"
+   },
+   {
+    "i": 6,
+    "label": "Part V",
+    "recap": "",
+    "note": "The Mariner wakes in rain, hears spirit-music, and the ship glides on without wind.",
+    "anchor": "PART V Oh sleep! it is a gentle thing, Beloved"
+   },
+   {
+    "i": 7,
+    "label": "Part VI",
+    "recap": "",
+    "note": "Two spirits speak of the Mariner's penance, and the dead rise and stare until angels appear.",
+    "anchor": "PART VI FIRST VOICE 'But tell me, tell me! speak"
+   },
+   {
+    "i": 8,
+    "label": "Part VII",
+    "recap": "",
+    "note": "The Hermit and Pilot reach the ship, it sinks, and the Mariner tells his tale on shore.",
+    "anchor": "PART VII [Sidenote: The Hermit of the Wood,] This Hermit"
+   },
+   {
+    "i": 9,
+    "label": "Part III — Iii L. B. 1798, 1800: The Rime Of The Ancient Mariner, Part",
+    "recap": "",
+    "note": "Textual notes on the Mariner's Part III: variant stanzas of the skeletal ship.",
+    "anchor": "PART III] III L. B. 1798, 1800: The Rime of"
+   },
+   {
+    "i": 10,
+    "label": "Part VII — Vii. L. B. 1798, 1800: The Rime Of The Ancient Mariner, Part",
+    "recap": "",
+    "note": "Textual notes on the Mariner's Part VII: variant readings and earlier wording of the Hermit and Pilot scene.",
+    "anchor": "PART VII] VII. L. B. 1798, 1800: The Rime of"
+   },
+   {
+    "i": 11,
+    "label": "Part I",
+    "recap": "",
+    "note": "Textual notes on Part I: early title, spelling and wording variants of the opening stanzas.",
+    "anchor": "PART I 'Tis the middle of night by the castle"
+   },
+   {
+    "i": 12,
+    "label": "Part II",
+    "recap": "",
+    "note": "Textual notes on Part II: variant lines, earlier stanzas, and revisions for the becalmed ship.",
+    "anchor": "PART II Each matin bell, the Baron saith, Knells us"
+   },
+   {
+    "i": 13,
+    "label": "Part I — Book The First Ms. W., S. T. C. (C), S. H.: _part The First_",
+    "recap": "",
+    "note": "Textual notes on Christabel Part I: manuscript and edition variants of the wood and chamber scenes.",
+    "anchor": "PART I] Book the First MS. W., S. T. C."
+   },
+   {
+    "i": 14,
+    "label": "Part II — Book The Second Ms. W.: Christabel Book The Second S. T. C",
+    "recap": "",
+    "note": "Textual notes on Christabel Part II: variant readings for Bracy's dream and the Baron's anger.",
+    "anchor": "Part II] Book the Second MS. W.: Christabel Book the"
+   },
+   {
+    "i": 15,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Textual notes on Part IV: variant lines and revisions for the Mariner's lonely sea and the curse.",
+    "anchor": "PART IV To see a man tread over graves I"
+   },
+   {
+    "i": 16,
+    "label": "Part III — Iii Ms. Erased",
+    "recap": "",
+    "note": "Textual notes on Part III: erased and alternative stanzas of the ghostly ship and its crew.",
+    "anchor": "Part III] III MS. erased. [220 foll.] In _The Friend_"
+   },
+   {
+    "i": 17,
+    "label": "Part IV — The Three Graves, A Sexton'S Tale, Part The Ivth Ms",
+    "recap": "",
+    "note": "Textual notes on The Three Graves: preface, manuscript history, and variants for Parts III and IV.",
+    "anchor": "Part IV] The Three Graves, a Sexton's Tale, Part the"
+   },
+   {
+    "i": 18,
+    "label": "Canto II",
+    "recap": "",
+    "note": "Canto II of The Wanderings of Cain: Cain and Enos reach the desolate rocks and meet a stranger.",
+    "anchor": "CANTO II 'A little further, O my father, yet a"
+   },
+   {
+    "i": 19,
+    "label": "Prologue",
+    "recap": "",
+    "note": "",
+    "anchor": "PROLOGUE BY C. LAMB[816:1] _Spoken by_ Mr. _CARR_ There are,"
+   },
+   {
+    "i": 20,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "",
+    "anchor": "EPILOGUE _Written by the Author, and spoken by_ Miss _SMITH"
+   }
+  ]
+ }
+}

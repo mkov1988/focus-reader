@@ -1,0 +1,125 @@
+{
+ "id": "44798",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook, era and moods described only the first poem, not the Victorian parody collection, and one part title gave away a death.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first poem, not the whole collection",
+   "old": "A Moorish maiden at a well meets a bold Christian knight, and a broken pitcher sparks a playful, teasing romance.",
+   "new": "A Victorian collection of comic ballads and verse parodies mocking chivalric romance, popular poets, politics and fashionable society with gleeful mock-heroic wit."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book is Victorian parody, not medieval",
+   "old": "Medieval Spain, Moorish frontier",
+   "new": "Victorian Britain, 1840s"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "a comic parody collection, not a romance",
+   "old": [
+    "whimsical",
+    "romantic"
+   ],
+   "new": [
+    "funny",
+    "whimsical"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals a death in the part",
+   "index": 3,
+   "part_field": "label",
+   "old": "The Death of Jabez Dollar",
+   "new": "Jabez Dollar",
+   "anchor": "The Congress met, the day was wet, Van Buren took"
+  }
+ ],
+ "page": {
+  "hook": "A Moorish maiden at a well meets a bold Christian knight, and a broken pitcher sparks a playful, teasing romance.",
+  "era": "Medieval Spain, Moorish frontier",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "romantic"
+  ],
+  "pacing": "Each piece is short and brisk, with quick comic scenes and sharp punchlines, though the mock-heroic verse can be ornate; it reads easily in single sittings.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "satire",
+   "parody",
+   "chivalry",
+   "humor",
+   "courtship"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Broken Pitcher",
+    "recap": "A comic ballad in which a Moorish maiden at a well meets a passing Christian knight who offers help in return for kisses.",
+    "note": "",
+    "anchor": "It {003}was a Moorish maiden was sitting by a well,"
+   },
+   {
+    "i": 1,
+    "label": "Don Fernando Gomersalez",
+    "recap": "A mock-heroic ballad of a knight long held in a Moorish dungeon, brought to a circus ring and offered freedom for winning three contests.",
+    "note": "",
+    "anchor": "Don {006}Fernando Gomersalez! basely have they borne thee down; Paces"
+   },
+   {
+    "i": 2,
+    "label": "The Courtship of Our Cid",
+    "recap": "A comic poem of a rider at a circus chasing a lady round the ring with acrobatic feats, racing toward the stables.",
+    "note": "",
+    "anchor": "What {020}a pang of sweet emotion Thrilled the Master of"
+   },
+   {
+    "i": 3,
+    "label": "The Death of Jabez Dollar",
+    "recap": "A satire on Congress in which a quarrel grows from insults into a bowie-knife fight, told in mock-heroic style.",
+    "note": "",
+    "anchor": "The Congress met, the day was wet, Van Buren took"
+   },
+   {
+    "i": 4,
+    "label": "The Knyght and the Taylzeour's Daughter",
+    "recap": "An old-style comic ballad of a knight who cannot pay his tailor and works at the shop-board, while the tailor's daughter names a condition for marriage.",
+    "note": "",
+    "anchor": "Did {091}you ever hear the story-- Old the legend is,"
+   },
+   {
+    "i": 5,
+    "label": "The Queen in France",
+    "recap": "A Scottish-flavoured ballad of Queen Victoria and Prince Albert sailing to France with their courtiers, through a rough sea and a French welcome.",
+    "note": "",
+    "anchor": "It {116}fell upon the August month, When landsmen bide at"
+   },
+   {
+    "i": 6,
+    "label": "The Rhyme of Sir Launcelot Bogle",
+    "recap": "A parody in which a lying Glasgow churchyard visitor tells the old tale of a knight defending his tower against a siege.",
+    "note": "",
+    "anchor": "There's {179}a pleasant place of rest, near a City of"
+   },
+   {
+    "i": 7,
+    "label": "Sonnet to Britain",
+    "recap": "A patriotic sonnet praising British military victories and urging the soldier to stand firm and strike the French.",
+    "note": "",
+    "anchor": "O Britain! O my country! Words like these Have made"
+   }
+  ]
+ }
+}

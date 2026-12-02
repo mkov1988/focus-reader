@@ -1,0 +1,339 @@
+{
+ "id": "31885",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 20 was a mid-chapter split with a garbled title and no note; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-chapter, not a chapter title",
+   "index": 20,
+   "part_field": "label",
+   "old": "Introduction — Some Of These Are Ascertained, By Historical Or",
+   "new": "Chapter XX (continued)",
+   "anchor": "Introduction. Some of these are ascertained, by historical or by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing; part continues the crucifixion chapter",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "Continues the crucifixion chapter, arguing that images of Christ on the cross appear only late in Christian art.",
+   "anchor": "Introduction. Some of these are ascertained, by historical or by"
+  }
+ ],
+ "page": {
+  "hook": "A comparison of Old and New Testament stories with the myths and miracles of other ancient religions.",
+  "era": "1880s America, comparative religion",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative and heavily quoted, the book stacks one parallel after another in a steady, talky rhythm with little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "myth",
+   "religion",
+   "comparison",
+   "origins",
+   "skepticism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Traces the Eden creation and fall, with the two Genesis accounts, compared with Persian, Greek, Chinese and other legends.",
+    "anchor": "CHAPTER I. THE CREATION AND FALL OF MAN. The Old"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Compares the Genesis flood with Chaldean, Hindoo, Greek and American flood legends, arguing they stem from natural disasters.",
+    "anchor": "CHAPTER II. THE DELUGE.[19:1] After \"man's shameful fall,\" the earth"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Examines the Tower of Babel and confusion of tongues, comparing Babylonian, Hindoo and Mexican tower legends.",
+    "anchor": "CHAPTER III. THE TOWER OF BABEL. We are informed that,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Discusses Abraham's near-sacrifice of Isaac alongside child-sacrifice stories in Hindoo, Phenician and Greek myth.",
+    "anchor": "CHAPTER IV. THE TRIAL OF ABRAHAM'S FAITH. The story of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Reads Jacob's ladder as reflecting metempsychosis, comparing Indian, Egyptian and Mithraic imagery.",
+    "anchor": "CHAPTER V. JACOB'S VISION OF THE LADDER. In the 28th"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Recounts the Exodus and parting of the Red Sea, with Bacchus, Alexander, Crishna and Egyptian parallels.",
+    "anchor": "CHAPTER VI. THE EXODUS FROM EGYPT, AND PASSAGE THROUGH THE"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues that receiving law from a mountain deity, as with the Ten Commandments, is common among ancient nations.",
+    "anchor": "CHAPTER VII. RECEIVING THE TEN COMMANDMENTS. The receiving of the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Reads Samson's exploits as a solar myth paralleling Hercules, Izdubar and other sun-gods.",
+    "anchor": "CHAPTER VIII. SAMSON AND HIS EXPLOITS. This Israelite hero is"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Compares Jonah's three days in the whale with Hindoo, Greek and Persian sea-monster tales read as solar myths.",
+    "anchor": "CHAPTER IX. JONAH SWALLOWED BY A BIG FISH. In the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Surveys circumcision among Egyptians, Africans, Americans and Pacific peoples, arguing the Hebrews did not originate it.",
+    "anchor": "CHAPTER X. CIRCUMCISION. In the words of the Rev. Dr."
+   },
+   {
+    "i": 10,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Covers Pharaoh's dreams, Moses in the Nile and Joshua's sun, with pagan parallels and Pentateuch authorship.",
+    "anchor": "CHAPTER XI. CONCLUSION OF PART FIRST. There are many other"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Argues virgin-born saviours of India, China, Egypt, Greece and the Americas parallel the birth of Jesus.",
+    "anchor": "CHAPTER XII. THE MIRACULOUS BIRTH OF CHRIST JESUS. According to"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Argues the star heralding Jesus's birth is a common astrological motif in earlier birth legends.",
+    "anchor": "CHAPTER XIII. THE STAR OF BETHLEHEM. Being born in a"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Compares the angelic song at Jesus's birth with celestial rejoicing at the births of other divine figures.",
+    "anchor": "CHAPTER XIV. THE SONG OF THE HEAVENLY HOST. The story"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Compares the shepherds and gifts at Jesus's birth with visits and offerings in Krishna and Buddha legends.",
+    "anchor": "CHAPTER XV. THE DIVINE CHILD RECOGNIZED AND PRESENTED WITH GIFTS. The next in order of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Contrasts the house, stable and cave accounts of the birthplace and lists parallel cave births.",
+    "anchor": "CHAPTER XVI. THE BIRTH-PLACE OF CHRIST JESUS. The writer of"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Shows the Gospel genealogies conflict, and that earlier saviours were also claimed to be of royal descent.",
+    "anchor": "CHAPTER XVII. THE GENEALOGY OF CHRIST JESUS. The biographers of"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Presents Herod's slaughter of the infants as the dangerous-child myth, matching Krishna's escape.",
+    "anchor": "CHAPTER XVIII. THE SLAUGHTER OF THE INNOCENTS. Interwoven with the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Compares Jesus's forty-day fast and temptation with Buddha's temptation and other forty-day fasts.",
+    "anchor": "CHAPTER XIX. THE TEMPTATION, AND FAST OF FORTY DAYS. We"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Argues atonement, crucifixion and dying-god myths predate Christianity in India, Egypt, Persia, Greece and Mexico.",
+    "anchor": "CHAPTER XX. THE CRUCIFIXION OF CHRIST JESUS. The punishment of"
+   },
+   {
+    "i": 20,
+    "label": "Introduction — Some Of These Are Ascertained, By Historical Or",
+    "recap": "",
+    "note": "",
+    "anchor": "Introduction. Some of these are ascertained, by historical or by"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Compares the Gospel darkness at the crucifixion with portents at the deaths of Crishna, Romulus and Caesar.",
+    "anchor": "CHAPTER XXI. THE DARKNESS AT THE CRUCIFIXION. The _Luke_ narrator"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Examines the descent into hell and finds parallels in the descents of other saviour gods.",
+    "anchor": "CHAPTER XXII. \"HE DESCENDED INTO HELL.\" The doctrine of Christ"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Compares resurrection and ascension accounts with those of other saviour gods, and critiques the Gospel appearance stories.",
+    "anchor": "CHAPTER XXIII. THE RESURRECTION AND ASCENSION OF CHRIST JESUS. The"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Traces the early expectation of the second coming and the millennium, and millennial beliefs in other religions.",
+    "anchor": "CHAPTER XXIV. THE SECOND COMING OF CHRIST JESUS, AND THE MILLENNIUM. The second coming of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Shows other religions had sons of the Supreme Being judging the dead, and early Christian art lacks Christ as judge.",
+    "anchor": "CHAPTER XXV. CHRIST JESUS AS JUDGE OF THE DEAD. According"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Shows Christ as creator and as Alpha and Omega parallels claims made for Crishna, Ormuzd and Bacchus.",
+    "anchor": "CHAPTER XXVI. CHRIST JESUS AS CREATOR, AND ALPHA AND OMEGA. Christian dogma also teaches that"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Surveys miracle stories of Crishna, Buddha and Æsculapius, arguing wonder-working was expected of founders.",
+    "anchor": "CHAPTER XXVII. THE MIRACLES OF CHRIST JESUS AND THE PRIMITIVE CHRISTIANS. The legendary history of"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Sets the life of Crishna beside that of Jesus in numbered parallels, arguing Crishna's history is older.",
+    "anchor": "CHAPTER XXVIII. CHRIST CRISHNA AND CHRIST JESUS COMPARED. Believing and"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Sets Buddha's legend against the Gospels in numbered parallels, claiming Buddhism predates and supplied Christian myth.",
+    "anchor": "CHAPTER XXIX. CHRIST BUDDHA AND CHRIST JESUS COMPARED. \"The more"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Traces the Lord's Supper to pagan mysteries of Mithra, Eleusis, Osiris and Mexican rites.",
+    "anchor": "CHAPTER XXX. THE EUCHARIST OR LORD'S SUPPER. We are informed"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Argues baptism for remission of sin was a universal pagan rite, with examples from India, Persia, Egypt and the Americas.",
+    "anchor": "CHAPTER XXXI. BAPTISM. Baptism, or purification from sin by water,"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Shows virgin-mother worship across Egypt, India, Rome, China and Israel, including black images of Isis and Devaki.",
+    "anchor": "CHAPTER XXXII. THE WORSHIP OF THE VIRGIN MOTHER. The worship"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Opens the discussion of Christian symbols by showing the cross was sacred among ancient peoples worldwide.",
+    "anchor": "CHAPTER XXXIII. CHRISTIAN SYMBOLS. A thorough investigation of this subject"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Argues the Christmas date and year are uncertain, tying December 25 to pagan solstice celebrations.",
+    "anchor": "CHAPTER XXXIV. THE BIRTH-DAY OF CHRIST JESUS. Christmas--December the 25th--is"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Traces the Trinity to Indian, Egyptian, Chinese, Persian and Norse triads, then the Arian dispute and Council of Nicea.",
+    "anchor": "CHAPTER XXXV. THE TRINITY. \"Say not there are three Gods,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Compares the Apostles' Creed, war in heaven, Sunday, saints and amulets with pagan parallels.",
+    "anchor": "CHAPTER XXXVI. PAGANISM IN CHRISTIANITY. Our assertion that that which"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Argues the Essenes expected an Angel-Messiah and joined Jesus' movement, explaining why he was accepted.",
+    "anchor": "CHAPTER XXXVII. WHY CHRISTIANITY PROSPERED. We now come to the"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Compares the age of pagan sacred books with Christian texts, and questions the dating and authorship of the Gospels.",
+    "anchor": "CHAPTER XXXVIII. THE ANTIQUITY OF PAGAN RELIGIONS. We shall now"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Argues Christ and other saviour figures are sun myths, matching birth, death and resurrection to solar symbolism.",
+    "anchor": "CHAPTER XXXIX. EXPLANATION. After what we have seen concerning the"
+   },
+   {
+    "i": 40,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Asks how much can be known of the historical Jesus, and closes with appendices on myths, fairy tales and Mormons.",
+    "anchor": "CONCLUSION. We now come to the last, but certainly not"
+   }
+  ]
+ }
+}

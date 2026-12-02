@@ -1,0 +1,118 @@
+{
+ "id": "27424",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook said only boys; Jim's title and recap and Matilda's recap were cut off, and Matilda's recap misread the aunt and hinted at the later fire.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "the verses are about girls too, such as Matilda",
+   "old": "Belloc's comic verses warn children, in mock-solemn rhyme, about the misfortunes that befall naughty boys.",
+   "new": "Belloc's comic verses warn children, in mock-solemn rhyme, about the misfortunes that befall naughty boys and girls."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off",
+   "index": 1,
+   "part_field": "label",
+   "old": "Jim, Who Ran Away From His",
+   "new": "Jim",
+   "anchor": "Now this was Jim's especial Foible, He ran away when he was able,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "recap is cut off",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A comic verse about Jim, a well-treated boy who runs away from his nurse at the Zoo and meets a lion, with a warning to other children to keep hold",
+   "new": "A comic verse about Jim, a well-treated boy who runs away from his nurse at the Zoo and meets a lion.",
+   "anchor": "Now this was Jim's especial Foible, He ran away when he was able,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off, misstates the aunt and hints at the later fire",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A verse about a girl who tells dreadful lies. Her aunt, who keeps a strict regard for truth, does not believe her, and a fire breaks out while she is",
+   "new": "A verse about Matilda, a girl who tells dreadful lies, and her truthful aunt, beginning with a call to London's Fire-Brigade.",
+   "anchor": "Her Aunt, who, from her Earliest Youth, Had kept a Strict Regard for Truth"
+  }
+ ],
+ "page": {
+  "hook": "Belloc's comic verses warn children, in mock-solemn rhyme, about the misfortunes that befall naughty boys.",
+  "era": "Edwardian England, nursery verse",
+  "voice": "verse",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Brisk rhymed couplets in short, playful verses, each ending with a dark joke at a naughty child's expense, so it reads quickly in one sitting.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "mischief",
+   "discipline",
+   "satire",
+   "childhood",
+   "mortality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Are These Verses True",
+    "recap": "A short introduction in which the author answers a reader who asks whether the verses are true, and says they are not.",
+    "note": "",
+    "anchor": "And is it True? It is not True. And if it were"
+   },
+   {
+    "i": 1,
+    "label": "Jim, Who Ran Away From His",
+    "recap": "A comic verse about Jim, a well-treated boy who runs away from his nurse at the Zoo and meets a lion, with a warning to other children to keep hold",
+    "note": "",
+    "anchor": "Now this was Jim's especial Foible, He ran away when he was able,"
+   },
+   {
+    "i": 2,
+    "label": "Henry King",
+    "recap": "A verse about a boy who chews bits of string, swallows some, and cannot be helped by the doctors called to his bed.",
+    "note": "",
+    "anchor": "At last he swallowed some which tied Itself in ugly Knots inside."
+   },
+   {
+    "i": 3,
+    "label": "Matilda",
+    "recap": "A verse about a girl who tells dreadful lies. Her aunt, who keeps a strict regard for truth, does not believe her, and a fire breaks out while she is",
+    "note": "",
+    "anchor": "Her Aunt, who, from her Earliest Youth, Had kept a Strict Regard for Truth"
+   },
+   {
+    "i": 4,
+    "label": "Godolphin Horne",
+    "recap": "A verse about a proud boy of six who is considered for a post as a page at court.",
+    "note": "",
+    "anchor": "Godolphin Horne was Nobly Born; He held the Human Race in Scorn,"
+   },
+   {
+    "i": 5,
+    "label": "Algernon",
+    "recap": "A verse about the Doctor's son, who points a loaded gun toward his sister while his father is within hearing.",
+    "note": "",
+    "anchor": "playing with a Loaded Gun. He pointed it towards his sister,"
+   },
+   {
+    "i": 6,
+    "label": "Charles Augustus Fortescue",
+    "recap": "A verse in which the narrator praises a boy as the nicest child he ever knew and describes his habits.",
+    "note": "",
+    "anchor": "The nicest child I ever knew Was Charles Augustus Fortescue."
+   }
+  ]
+ }
+}

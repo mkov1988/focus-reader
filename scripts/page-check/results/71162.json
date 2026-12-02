@@ -1,0 +1,136 @@
+{
+ "id": "71162",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 11's title and recap did not match where its text begins; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the Christian faith, not prelates",
+   "index": 11,
+   "part_field": "label",
+   "old": "Prelates and Avarice",
+   "new": "The Christian Faith",
+   "anchor": "[Sidenote: [THE CHRISTIAN FAITH.]] [Sidenote: De fide Cristiana, in qua"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap skips the opening on the Christian faith",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The Confessor condemns the greed and neglect of prelates, and the section closes with a promise to treat the branches of avarice.",
+   "new": "Genius sets out the Christian faith, then condemns the greed and neglect of prelates before returning to the branches of avarice.",
+   "anchor": "[Sidenote: [THE CHRISTIAN FAITH.]] [Sidenote: De fide Cristiana, in qua"
+  }
+ ],
+ "page": {
+  "hook": "Gower's collected English verse opens with an address to his gentle English readers and a lover's confession.",
+  "era": "Medieval England, a confession in verse",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Slow and scholarly, with editorial notes and criticism up front and then a long, moralizing verse confession of tales, digressions and doctrinal catalogues.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "love",
+   "sin",
+   "confession",
+   "kingship",
+   "morality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Prefatory Note on Method",
+    "recap": "The editor explains that the edition rests on the Fairfax manuscript and why some of the analysis summaries are briefer than others.",
+    "note": "",
+    "anchor": "The circumstances under which this edition was undertaken have already"
+   },
+   {
+    "i": 1,
+    "label": "Gower's Early Reputation",
+    "recap": "The Introduction surveys how writers of the fifteenth and sixteenth centuries praised Gower, often pairing him with Chaucer as a founder of English poetry.",
+    "note": "",
+    "anchor": "The _Confessio Amantis_ has been the subject both of exaggerated"
+   },
+   {
+    "i": 2,
+    "label": "Date and Political Circumstances",
+    "recap": "Dating evidence and the royal and political background are used to fix when the poem was first finished and later revised for Richard and Henry of Lancaster.",
+    "note": "",
+    "anchor": "ii. DATE AND CIRCUMSTANCES.--The _Confessio Amantis_ in its earliest form"
+   },
+   {
+    "i": 3,
+    "label": "Rhyme Vowels and Distinctions",
+    "recap": "The editor lists rhyme words to show which vowel sounds Gower keeps apart in rhyme.",
+    "note": "",
+    "anchor": "There is, however, also a well-marked distinction between new-lengthened _ę̄_"
+   },
+   {
+    "i": 4,
+    "label": "Manuscripts and Recensions",
+    "recap": "The editor sorts the surviving manuscripts into groups and recensions and notes their owners and the early printed editions.",
+    "note": "",
+    "anchor": "viii. TEXT AND MANUSCRIPTS. About forty manuscript copies of the"
+   },
+   {
+    "i": 5,
+    "label": "Opening of the Poem",
+    "recap": "The Latin verses and the Prologue state the poet's plan to write an English book, dedicated to his lord.",
+    "note": "",
+    "anchor": "i. _Torpor, ebes sensus, scola parua labor minimusque_ _Causant quo"
+   },
+   {
+    "i": 6,
+    "label": "Commons and Worldly Disorder",
+    "recap": "The Prologue laments unrest among the common people and the world's troubles, blaming human sin and division, and recounts Nebuchadnezzar's dream of the statue.",
+    "note": "",
+    "anchor": "Now forto speke of the comune, It is to drede"
+   },
+   {
+    "i": 7,
+    "label": "Genius Guards the Senses",
+    "recap": "In Book One, the lover's confessor Genius warns him to govern his eyes and ears, and the tale of Acteon illustrates the point.",
+    "note": "",
+    "anchor": "Betwen the lif and deth I herde This Prestes tale"
+   },
+   {
+    "i": 8,
+    "label": "Constance Tale",
+    "recap": "A pious Roman emperor's daughter is sent to marry a foreign sultan, and a jealous rival plots against the wedding.",
+    "note": "",
+    "anchor": "[Sidenote: [TALE OF CONSTANCE.]] A worthi kniht in Cristes lawe"
+   },
+   {
+    "i": 9,
+    "label": "Sloth Introduced",
+    "recap": "Book Four names Sloth and its first branch, Lachesse, and asks the lover how delay has hurt his courtship.",
+    "note": "",
+    "anchor": "[Sidenote: [SLOTH.]] [Sidenote: =P. ii. 1=] i. _Dicunt accidiam fore"
+   },
+   {
+    "i": 10,
+    "label": "Jephthah's Vow and Daughter",
+    "recap": "Jephthah vows to sacrifice the first thing he meets after victory, and his daughter asks for time before the vow is carried out.",
+    "note": "",
+    "anchor": "[Sidenote: [TALE OF JEPHTHAH’S DAUGHTER.]] Among the Jewes, as men"
+   },
+   {
+    "i": 11,
+    "label": "Prelates and Avarice",
+    "recap": "The Confessor condemns the greed and neglect of prelates, and the section closes with a promise to treat the branches of avarice.",
+    "note": "",
+    "anchor": "[Sidenote: [THE CHRISTIAN FAITH.]] [Sidenote: De fide Cristiana, in qua"
+   }
+  ]
+ }
+}

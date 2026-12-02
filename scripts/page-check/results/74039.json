@@ -1,0 +1,1258 @@
+{
+ "id": "74039",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part notes were shifted out of line with their chapters and many were empty; the two contents pages and one mid-chapter fragment had wrong titles; pacing was empty.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Slow, methodical reading: plain explanatory prose broken up by long lists of article titles with volume and page references."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the farmers chapter, not the introduction",
+   "index": 0,
+   "part_field": "note",
+   "old": "Explains how farmers now compete in world markets and why scientific knowledge matters to them.",
+   "new": "Explains how to use the Britannica for systematic study or occasional reading rather than single look-ups.",
+   "anchor": "INTRODUCTION In your ordinary use of the Encyclopaedia Britannica, you"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the table of contents, not chapter 1",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter 1 — For Farmers 3",
+   "new": "Contents",
+   "anchor": "Chapter 1. For Farmers 3 „ 2. For Stock-Raisers 10"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes stock-raising, not the contents",
+   "index": 1,
+   "part_field": "note",
+   "old": "Traces stock-raising's shift from careless range methods to careful breeding, feeding and marketing.",
+   "new": "Lists the guide's chapters, from farming and the trades through the professions.",
+   "anchor": "Chapter 1. For Farmers 3 „ 2. For Stock-Raisers 10"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this continues the table of contents",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter 31 — Music 175",
+   "new": "Contents (continued)",
+   "anchor": "Chapter 31. Music 175 „ 32. The Fine Arts, Introductory"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes dairy farming, not the contents",
+   "index": 2,
+   "part_field": "note",
+   "old": "Covers dairy farm equipment and management, the milk trade, butter and cheese making, and creameries.",
+   "new": "Lists the later chapters on the arts, literature, history, the sciences and general reading.",
+   "anchor": "Chapter 31. Music 175 „ 32. The Fine Arts, Introductory"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for farmers",
+   "index": 3,
+   "part_field": "note",
+   "old": "Argues that broad reading and technical education help manufacturers and merchants think clearly and compete.",
+   "new": "Explains how farmers now compete in world markets and why scientific knowledge matters to them.",
+   "anchor": "CHAPTER I FOR FARMERS SEE ALSO CHAPTER II, FOR STOCK-RAISERS,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Traces stock-raising's shift from careless range methods to careful breeding, feeding and marketing.",
+   "anchor": "CHAPTER II FOR STOCK-RAISERS Stock-raising in the United States was,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for dairy farmers",
+   "index": 5,
+   "part_field": "note",
+   "old": "Explains why the Britannica covers individual machines so extensively and why mechanical engineering matters to machinery dealers.",
+   "new": "Covers dairy farm equipment and management, the milk trade, butter and cheese making, and creameries.",
+   "anchor": "CHAPTER III FOR DAIRY FARMERS SEE ALSO CHAPTER I, FOR"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is the general one for merchants and manufacturers",
+   "index": 6,
+   "part_field": "note",
+   "old": "Shows how heat underlies metal, clay and glass industries, and points to the articles on heat.",
+   "new": "Argues that broad reading and technical education help manufacturers and merchants think clearly and compete.",
+   "anchor": "CHAPTER IV FOR MERCHANTS AND MANUFACTURERS: GENERAL AND INTRODUCTORY [Sidenote:"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "A reading course on textile fibres, processes and trade for makers and sellers of textiles.",
+   "anchor": "CHAPTER V FOR MERCHANTS AND MANUFACTURERS OF TEXTILES [Sidenote: Practical"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on machinery",
+   "index": 8,
+   "part_field": "note",
+   "old": "Argues that educating the public about leather goods, honestly explained, helps sales more than praise.",
+   "new": "Explains why the Britannica covers individual machines so extensively and why mechanical engineering matters to machinery dealers.",
+   "anchor": "CHAPTER VI FOR MERCHANTS AND MANUFACTURERS OF MACHINERY [Sidenote: A"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "Shows how heat underlies metal, clay and glass industries, and points to the articles on heat.",
+   "anchor": "CHAPTER VII FOR MERCHANTS AND MANUFACTURERS OF METALS, HARDWARE, GLASS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on furniture history, styles and making, linking art and industry.",
+   "anchor": "CHAPTER VIII FOR MERCHANTS AND MANUFACTURERS OF FURNITURE [Sidenote: Art"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Argues that educating the public about leather goods, honestly explained, helps sales more than praise.",
+   "anchor": "CHAPTER IX FOR MERCHANTS AND MANUFACTURERS OF LEATHER AND LEATHER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for jewellers and watchmakers",
+   "index": 12,
+   "part_field": "note",
+   "old": "Points food dealers to dietetics and nutrition articles on food composition, digestibility and economy.",
+   "new": "A course for jewellers and watchmakers on gems, precious metals, clocks and watches.",
+   "anchor": "CHAPTER X FOR JEWELLERS, CLOCK AND WATCH MAKERS AND MERCHANTS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on electrical machinery",
+   "index": 13,
+   "part_field": "note",
+   "old": "Shows how to find insurance articles quickly through the index volume and the main INSURANCE article.",
+   "new": "A course on generating, transmitting and using electricity, for those in the electrical trade.",
+   "anchor": "CHAPTER XI FOR MERCHANTS AND MANUFACTURERS OF ELECTRICAL MACHINERY AND"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on chemicals and drugs",
+   "index": 14,
+   "part_field": "note",
+   "old": "Explores architecture as both fine art and practical craft, starting with the main ARCHITECTURE article.",
+   "new": "A course on the chemical and drug industry and its role in nearly every other manufacture.",
+   "anchor": "CHAPTER XII FOR MERCHANTS AND MANUFACTURERS OF CHEMICALS AND DRUGS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on food products",
+   "index": 15,
+   "part_field": "note",
+   "old": "Discusses how modern growth, laws and insurance shape the builder's work and reputation.",
+   "new": "Points food dealers to dietetics and nutrition articles on food composition, digestibility and economy.",
+   "anchor": "CHAPTER XIII FOR MERCHANTS AND MANUFACTURERS OF FOOD PRODUCTS The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for insurance men",
+   "index": 16,
+   "part_field": "note",
+   "old": "Describes the many arts a decorator must know, from architecture and painting to textiles and pottery.",
+   "new": "Shows how to find insurance articles quickly through the index volume and the main INSURANCE article.",
+   "anchor": "CHAPTER XIV FOR INSURANCE MEN For the insurance man, whether"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for architects",
+   "index": 17,
+   "part_field": "note",
+   "old": "Lists six classes of Britannica articles that hold railroad information, from continents to countries.",
+   "new": "Explores architecture as both fine art and practical craft, starting with the main ARCHITECTURE article.",
+   "anchor": "CHAPTER XV FOR ARCHITECTS Although architecture is more and more"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for builders",
+   "index": 18,
+   "part_field": "note",
+   "old": "Considers how tariffs, canals, new fuels and air travel may change future marine commerce.",
+   "new": "Discusses how modern growth, laws and insurance shape the builder's work and reputation.",
+   "anchor": "CHAPTER XVI FOR BUILDERS AND CONTRACTORS [Sidenote: The Builder’s Problems]"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for decorators",
+   "index": 19,
+   "part_field": "note",
+   "old": "Traces how engineering grew from military roots and how iron and steel underpin modern industry.",
+   "new": "Describes the many arts a decorator must know, from architecture and painting to textiles and pottery.",
+   "anchor": "CHAPTER XVII FOR DECORATORS AND DESIGNERS [Sidenote: All the Arts"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for railroad men",
+   "index": 20,
+   "part_field": "note",
+   "old": "Traces book history from manuscripts and hand-printing through the power press to modern publishing.",
+   "new": "Lists six classes of Britannica articles that hold railroad information, from continents to countries.",
+   "anchor": "CHAPTER XVIII FOR RAILROAD MEN There are no less than"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on marine transportation",
+   "index": 21,
+   "part_field": "note",
+   "old": "Considers how writers should shape style for modern readers who skim rather than read aloud.",
+   "new": "Considers how tariffs, canals, new fuels and air travel may change future marine commerce.",
+   "anchor": "CHAPTER XIX FOR MARINE TRANSPORTATION MEN [Sidenote: Problems of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for engineers",
+   "index": 22,
+   "part_field": "note",
+   "old": "Explains why teachers must always know far more than the textbook, and how to handle pupils' questions.",
+   "new": "Traces how engineering grew from military roots and how iron and steel underpin modern industry.",
+   "anchor": "CHAPTER XX FOR ENGINEERS [Sidenote: What “Engineering” Includes] The history"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for printers and book lovers",
+   "index": 23,
+   "part_field": "note",
+   "old": "Argues ministers need broad learning across history, science, economics and social questions, beyond theology.",
+   "new": "Traces book history from manuscripts and hand-printing through the power press to modern publishing.",
+   "anchor": "CHAPTER XXI FOR PRINTERS, BINDERS AND PAPER-MAKERS AND ALL WHO"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for journalists and authors",
+   "index": 24,
+   "part_field": "note",
+   "old": "Defines what the Britannica offers physicians and where handbooks remain essential working tools.",
+   "new": "Considers how writers should shape style for modern readers who skim rather than read aloud.",
+   "anchor": "CHAPTER XXII FOR JOURNALISTS AND AUTHORS [Sidenote: The Development of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for teachers",
+   "index": 25,
+   "part_field": "note",
+   "old": "Presents the Britannica as a digest of facts that helps lawyers understand clients' businesses.",
+   "new": "Explains why teachers must always know far more than the textbook, and how to handle pupils' questions.",
+   "anchor": "CHAPTER XXIII FOR TEACHERS [Sidenote: The Teacher’s “Factor of Safety”]"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is for ministers",
+   "index": 26,
+   "part_field": "note",
+   "old": "Argues that financial history lies more in commerce and industry than in politics and wars.",
+   "new": "Argues ministers need broad learning across history, science, economics and social questions, beyond theology.",
+   "anchor": "CHAPTER XXIV FOR MINISTERS [Sidenote: The Great Preachers] The minister"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 27,
+   "part_field": "note",
+   "old": "",
+   "new": "Defines what the Britannica offers physicians and where handbooks remain essential working tools.",
+   "anchor": "CHAPTER XXV FOR PHYSICIANS, SURGEONS AND DENTISTS The Britannica adds"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 28,
+   "part_field": "note",
+   "old": "",
+   "new": "Presents the Britannica as a digest of facts that helps lawyers understand clients' businesses.",
+   "anchor": "CHAPTER XXVI FOR LAWYERS In the days when Marshall and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 29,
+   "part_field": "note",
+   "old": "",
+   "new": "Argues that financial history lies more in commerce and industry than in politics and wars.",
+   "anchor": "CHAPTER XXVII FOR BANKERS AND FINANCIERS [Sidenote: Social History] Of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 30,
+   "part_field": "note",
+   "old": "",
+   "new": "Points civil service candidates to reading suited to examinations and public work.",
+   "anchor": "CHAPTER XXVIII FOR CIVIL SERVICE MEN AND WOMEN AND STUDENTS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "Presents the Britannica's military articles as authoritative and new, for army officers.",
+   "anchor": "CHAPTER XXIX FOR ARMY OFFICERS [Sidenote: A New Departure] It"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 32,
+   "part_field": "note",
+   "old": "",
+   "new": "Groups the articles a naval officer needs under four heads.",
+   "anchor": "CHAPTER XXX FOR NAVAL OFFICERS The scope of a naval"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 33,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on music theory, history and instruments, led by Donald Tovey's articles.",
+   "anchor": "CHAPTER XXXI MUSIC The general articles on music in the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 34,
+   "part_field": "note",
+   "old": "",
+   "new": "Introduces reading on the theory, practice and history of the fine arts.",
+   "anchor": "CHAPTER XXXII THE FINE ARTS: GENERAL AND INTRODUCTORY The art-student"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 35,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on painting and drawing, starting from the technique section of the PAINTING article.",
+   "anchor": "CHAPTER XXXIII PAINTING, DRAWING, ETC. The article PAINTING (Vol. 20,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 36,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on sculpture's technique and history, built on the main SCULPTURE article.",
+   "anchor": "CHAPTER XXXIV SCULPTURE [Sidenote: The Main Article] The Britannica article"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 37,
+   "part_field": "note",
+   "old": "",
+   "new": "Traces how language and writing developed from primitive beginnings.",
+   "anchor": "CHAPTER XXXV LANGUAGE AND WRITING [Sidenote: Evolution] One of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 38,
+   "part_field": "note",
+   "old": "",
+   "new": "Introduces the Britannica's literature articles, themselves models of good writing.",
+   "anchor": "CHAPTER XXXVI LITERATURE, INTRODUCTORY AND GENERAL [Sidenote: Contributors] The student"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 39,
+   "part_field": "note",
+   "old": "",
+   "new": "Selects key groups of articles on American writers and literature.",
+   "anchor": "CHAPTER XXXVII AMERICAN LITERATURE The list in the preceding chapter"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 40,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on English literature built on the main ENGLISH LITERATURE article.",
+   "anchor": "CHAPTER XXXVIII ENGLISH LITERATURE On English literature, with its vastly"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 41,
+   "part_field": "note",
+   "old": "",
+   "new": "A six-part course on German literature following the main article's sections.",
+   "anchor": "CHAPTER XXXIX GERMAN LITERATURE The article in the Britannica on"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 42,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on Greek literature, from Homer to the philosophers and critics.",
+   "anchor": "CHAPTER XL GREEK LITERATURE In the article LITERATURE in the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 43,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on Bible scholarship, interpretation and the history of the text.",
+   "anchor": "CHAPTER XLI BIBLE STUDY It is impossible for the student"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 44,
+   "part_field": "note",
+   "old": "",
+   "new": "Introduces the study of history and the fresh research in the Britannica's history articles.",
+   "anchor": "CHAPTER XLII HISTORY, INTRODUCTORY AND GENERAL When you turn to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 45,
+   "part_field": "note",
+   "old": "",
+   "new": "Follows the American history articles as one continuous story.",
+   "anchor": "CHAPTER XLIII AMERICAN HISTORY The plan adopted in most of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 46,
+   "part_field": "note",
+   "old": "",
+   "new": "Covers Canada's history, beginning with its geological youth.",
+   "anchor": "CHAPTER XLIV CANADIAN HISTORY [Sidenote: “Young” Rivers and Lakes] All"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 47,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on English, Scottish and Irish history, starting with the British Empire.",
+   "anchor": "CHAPTER XLV ENGLISH, SCOTCH AND IRISH HISTORY [Sidenote: The British"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 48,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on French history built on the history section of the FRANCE article.",
+   "anchor": "CHAPTER XLVI FRENCH HISTORY The article FRANCE in the Encyclopaedia"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 49,
+   "part_field": "note",
+   "old": "",
+   "new": "Covers the history of India, China and Japan, after a general view of Asia.",
+   "anchor": "CHAPTER XLVII THE FAR EAST [Sidenote: Asiatic Characteristics] An account,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 50,
+   "part_field": "note",
+   "old": "",
+   "new": "Points to articles on economics and social science not covered in other chapters.",
+   "anchor": "CHAPTER XLVIII ECONOMICS AND SOCIAL SCIENCE Many topics in the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of a course outline",
+   "index": 51,
+   "part_field": "label",
+   "old": "Part VI — After The Reformation. “The Religious Life Was To Be",
+   "new": "Economics Course, Part VI: After the Reformation",
+   "anchor": "Part VI.—After the Reformation. “The religious life was to be"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 51,
+   "part_field": "note",
+   "old": "",
+   "new": "Continues the economics course with poor relief and social thought after the Reformation.",
+   "anchor": "Part VI.—After the Reformation. “The religious life was to be"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 52,
+   "part_field": "note",
+   "old": "",
+   "new": "Explains how the Britannica makes knowledge of health and disease plain to lay readers.",
+   "anchor": "CHAPTER XLIX HEALTH AND DISEASE You may have happened to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 53,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on geography and exploration, which fills nearly a quarter of the Britannica.",
+   "anchor": "CHAPTER L GEOGRAPHY AND EXPLORATION [Sidenote: A Library of Geography]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 54,
+   "part_field": "note",
+   "old": "",
+   "new": "Covers the study of mankind before written history.",
+   "anchor": "CHAPTER LI ANTHROPOLOGY AND ETHNOLOGY These two sciences are devoted"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 55,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on mathematics and its links to physics, chemistry and engineering.",
+   "anchor": "CHAPTER LII MATHEMATICS There is no single book in the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 56,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on astronomy, planned under Simon Newcomb.",
+   "anchor": "CHAPTER LIII ASTRONOMY No greater homage has ever been paid"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 57,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on physics, from Greek ideas of atoms to modern theory.",
+   "anchor": "CHAPTER LIV PHYSICS [Sidenote: Early Ideas of the World] More"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 58,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on chemistry, from the four elements to modern science.",
+   "anchor": "CHAPTER LV CHEMISTRY We have traveled far since Chemistry had"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 59,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on geology and the history of the earth's rocks.",
+   "anchor": "CHAPTER LVI GEOLOGY [Sidenote: The Province Geology or Sermons in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 60,
+   "part_field": "note",
+   "old": "",
+   "new": "Introduces biology, from old beliefs about spontaneous generation onward.",
+   "anchor": "CHAPTER LVII BIOLOGY GENERAL AND INTRODUCTORY The Britannica tells us"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 61,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on botany, from how plants make food to how they are classified.",
+   "anchor": "CHAPTER LVIII BOTANY There are many gardeners and lovers of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 62,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on zoology, beginning with systems of classification.",
+   "anchor": "CHAPTER LIX ZOOLOGY At the very outset of his zoological"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 63,
+   "part_field": "note",
+   "old": "",
+   "new": "A course on the history of philosophy and on psychology.",
+   "anchor": "CHAPTER LX PHILOSOPHY AND PSYCHOLOGY [Sidenote: Definitions] Philosophers, says Plato,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 64,
+   "part_field": "note",
+   "old": "",
+   "new": "Reading for parents on the health, care and training of children.",
+   "anchor": "CHAPTER LXI FOR PARENTS [Sidenote: The Science of Rearing Children]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 65,
+   "part_field": "note",
+   "old": "",
+   "new": "Reading for school-children, stressing the value of correct first impressions.",
+   "anchor": "CHAPTER LXII FOR SCHOOL-CHILDREN [Sidenote: Importance of Correct First Impressions]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 66,
+   "part_field": "note",
+   "old": "",
+   "new": "Questions children ask, and questions to ask them, answered from the Britannica.",
+   "anchor": "CHAPTER LXIII SOME QUESTIONS CHILDREN SOMETIMES ASK, AND SOME QUESTIONS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 67,
+   "part_field": "note",
+   "old": "",
+   "new": "Shows how the Britannica covers the public questions of the day.",
+   "anchor": "CHAPTER LXIV QUESTIONS OF THE DAY [Sidenote: An Intimate Book]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 68,
+   "part_field": "note",
+   "old": "",
+   "new": "Suggests articles of special interest to women.",
+   "anchor": "CHAPTER LXV FOR WOMEN It would be absurd, in the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 69,
+   "part_field": "note",
+   "old": "",
+   "new": "Suggests reading on sport, travel and planning one's leisure.",
+   "anchor": "CHAPTER LXVI RECREATION AND VACATION “Laying out your work” is"
+  }
+ ],
+ "page": {
+  "hook": "A guide to reading the Britannica as a course of study, arranging its articles into sixty-six systematic courses.",
+  "era": "England and America, early 1900s",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "reference",
+   "education",
+   "professions",
+   "industry"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Explains how farmers now compete in world markets and why scientific knowledge matters to them.",
+    "anchor": "INTRODUCTION In your ordinary use of the Encyclopaedia Britannica, you"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 1 — For Farmers 3",
+    "recap": "",
+    "note": "Traces stock-raising's shift from careless range methods to careful breeding, feeding and marketing.",
+    "anchor": "Chapter 1. For Farmers 3 „ 2. For Stock-Raisers 10"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 31 — Music 175",
+    "recap": "",
+    "note": "Covers dairy farm equipment and management, the milk trade, butter and cheese making, and creameries.",
+    "anchor": "Chapter 31. Music 175 „ 32. The Fine Arts, Introductory"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that broad reading and technical education help manufacturers and merchants think clearly and compete.",
+    "anchor": "CHAPTER I FOR FARMERS SEE ALSO CHAPTER II, FOR STOCK-RAISERS,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II FOR STOCK-RAISERS Stock-raising in the United States was,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Explains why the Britannica covers individual machines so extensively and why mechanical engineering matters to machinery dealers.",
+    "anchor": "CHAPTER III FOR DAIRY FARMERS SEE ALSO CHAPTER I, FOR"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Shows how heat underlies metal, clay and glass industries, and points to the articles on heat.",
+    "anchor": "CHAPTER IV FOR MERCHANTS AND MANUFACTURERS: GENERAL AND INTRODUCTORY [Sidenote:"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V FOR MERCHANTS AND MANUFACTURERS OF TEXTILES [Sidenote: Practical"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues that educating the public about leather goods, honestly explained, helps sales more than praise.",
+    "anchor": "CHAPTER VI FOR MERCHANTS AND MANUFACTURERS OF MACHINERY [Sidenote: A"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII FOR MERCHANTS AND MANUFACTURERS OF METALS, HARDWARE, GLASS"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII FOR MERCHANTS AND MANUFACTURERS OF FURNITURE [Sidenote: Art"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX FOR MERCHANTS AND MANUFACTURERS OF LEATHER AND LEATHER"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Points food dealers to dietetics and nutrition articles on food composition, digestibility and economy.",
+    "anchor": "CHAPTER X FOR JEWELLERS, CLOCK AND WATCH MAKERS AND MERCHANTS"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Shows how to find insurance articles quickly through the index volume and the main INSURANCE article.",
+    "anchor": "CHAPTER XI FOR MERCHANTS AND MANUFACTURERS OF ELECTRICAL MACHINERY AND"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Explores architecture as both fine art and practical craft, starting with the main ARCHITECTURE article.",
+    "anchor": "CHAPTER XII FOR MERCHANTS AND MANUFACTURERS OF CHEMICALS AND DRUGS"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Discusses how modern growth, laws and insurance shape the builder's work and reputation.",
+    "anchor": "CHAPTER XIII FOR MERCHANTS AND MANUFACTURERS OF FOOD PRODUCTS The"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Describes the many arts a decorator must know, from architecture and painting to textiles and pottery.",
+    "anchor": "CHAPTER XIV FOR INSURANCE MEN For the insurance man, whether"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Lists six classes of Britannica articles that hold railroad information, from continents to countries.",
+    "anchor": "CHAPTER XV FOR ARCHITECTS Although architecture is more and more"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Considers how tariffs, canals, new fuels and air travel may change future marine commerce.",
+    "anchor": "CHAPTER XVI FOR BUILDERS AND CONTRACTORS [Sidenote: The Builder’s Problems]"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Traces how engineering grew from military roots and how iron and steel underpin modern industry.",
+    "anchor": "CHAPTER XVII FOR DECORATORS AND DESIGNERS [Sidenote: All the Arts"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Traces book history from manuscripts and hand-printing through the power press to modern publishing.",
+    "anchor": "CHAPTER XVIII FOR RAILROAD MEN There are no less than"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Considers how writers should shape style for modern readers who skim rather than read aloud.",
+    "anchor": "CHAPTER XIX FOR MARINE TRANSPORTATION MEN [Sidenote: Problems of the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Explains why teachers must always know far more than the textbook, and how to handle pupils' questions.",
+    "anchor": "CHAPTER XX FOR ENGINEERS [Sidenote: What “Engineering” Includes] The history"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Argues ministers need broad learning across history, science, economics and social questions, beyond theology.",
+    "anchor": "CHAPTER XXI FOR PRINTERS, BINDERS AND PAPER-MAKERS AND ALL WHO"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Defines what the Britannica offers physicians and where handbooks remain essential working tools.",
+    "anchor": "CHAPTER XXII FOR JOURNALISTS AND AUTHORS [Sidenote: The Development of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Presents the Britannica as a digest of facts that helps lawyers understand clients' businesses.",
+    "anchor": "CHAPTER XXIII FOR TEACHERS [Sidenote: The Teacher’s “Factor of Safety”]"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Argues that financial history lies more in commerce and industry than in politics and wars.",
+    "anchor": "CHAPTER XXIV FOR MINISTERS [Sidenote: The Great Preachers] The minister"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXV FOR PHYSICIANS, SURGEONS AND DENTISTS The Britannica adds"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI FOR LAWYERS In the days when Marshall and"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVII FOR BANKERS AND FINANCIERS [Sidenote: Social History] Of"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVIII FOR CIVIL SERVICE MEN AND WOMEN AND STUDENTS"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIX FOR ARMY OFFICERS [Sidenote: A New Departure] It"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXX FOR NAVAL OFFICERS The scope of a naval"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXI MUSIC The general articles on music in the"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXII THE FINE ARTS: GENERAL AND INTRODUCTORY The art-student"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIII PAINTING, DRAWING, ETC. The article PAINTING (Vol. 20,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIV SCULPTURE [Sidenote: The Main Article] The Britannica article"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXV LANGUAGE AND WRITING [Sidenote: Evolution] One of the"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVI LITERATURE, INTRODUCTORY AND GENERAL [Sidenote: Contributors] The student"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVII AMERICAN LITERATURE The list in the preceding chapter"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXVIII ENGLISH LITERATURE On English literature, with its vastly"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXXIX GERMAN LITERATURE The article in the Britannica on"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XL GREEK LITERATURE In the article LITERATURE in the"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLI BIBLE STUDY It is impossible for the student"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLII HISTORY, INTRODUCTORY AND GENERAL When you turn to"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIII AMERICAN HISTORY The plan adopted in most of"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIV CANADIAN HISTORY [Sidenote: “Young” Rivers and Lakes] All"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLV ENGLISH, SCOTCH AND IRISH HISTORY [Sidenote: The British"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVI FRENCH HISTORY The article FRANCE in the Encyclopaedia"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVII THE FAR EAST [Sidenote: Asiatic Characteristics] An account,"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLVIII ECONOMICS AND SOCIAL SCIENCE Many topics in the"
+   },
+   {
+    "i": 51,
+    "label": "Part VI — After The Reformation. “The Religious Life Was To Be",
+    "recap": "",
+    "note": "",
+    "anchor": "Part VI.—After the Reformation. “The religious life was to be"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XLIX HEALTH AND DISEASE You may have happened to"
+   },
+   {
+    "i": 53,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER L GEOGRAPHY AND EXPLORATION [Sidenote: A Library of Geography]"
+   },
+   {
+    "i": 54,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LI ANTHROPOLOGY AND ETHNOLOGY These two sciences are devoted"
+   },
+   {
+    "i": 55,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LII MATHEMATICS There is no single book in the"
+   },
+   {
+    "i": 56,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIII ASTRONOMY No greater homage has ever been paid"
+   },
+   {
+    "i": 57,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIV PHYSICS [Sidenote: Early Ideas of the World] More"
+   },
+   {
+    "i": 58,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LV CHEMISTRY We have traveled far since Chemistry had"
+   },
+   {
+    "i": 59,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVI GEOLOGY [Sidenote: The Province Geology or Sermons in"
+   },
+   {
+    "i": 60,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVII BIOLOGY GENERAL AND INTRODUCTORY The Britannica tells us"
+   },
+   {
+    "i": 61,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LVIII BOTANY There are many gardeners and lovers of"
+   },
+   {
+    "i": 62,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LIX ZOOLOGY At the very outset of his zoological"
+   },
+   {
+    "i": 63,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LX PHILOSOPHY AND PSYCHOLOGY [Sidenote: Definitions] Philosophers, says Plato,"
+   },
+   {
+    "i": 64,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXI FOR PARENTS [Sidenote: The Science of Rearing Children]"
+   },
+   {
+    "i": 65,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXII FOR SCHOOL-CHILDREN [Sidenote: Importance of Correct First Impressions]"
+   },
+   {
+    "i": 66,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXIII SOME QUESTIONS CHILDREN SOMETIMES ASK, AND SOME QUESTIONS"
+   },
+   {
+    "i": 67,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXIV QUESTIONS OF THE DAY [Sidenote: An Intimate Book]"
+   },
+   {
+    "i": 68,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXV FOR WOMEN It would be absurd, in the"
+   },
+   {
+    "i": 69,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER LXVI RECREATION AND VACATION “Laying out your work” is"
+   }
+  ]
+ }
+}

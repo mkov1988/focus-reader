@@ -1,0 +1,187 @@
+{
+ "id": "66887",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era started too late; one cut-off title; a footnote section mislabelled as Chapter V; three parts missing notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book traces unions back over two centuries, into the 1700s",
+   "old": "Britain, 1800s to 1920",
+   "new": "Britain, 1700s to 1920"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence",
+   "index": 1,
+   "part_field": "label",
+   "old": "Preface — As Every One Knows, The Preface Is Never Written Until The",
+   "new": "Preface",
+   "anchor": "preface. As every one knows, the preface is never written"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is footnotes to Chapter III, not Chapter V",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chap V",
+   "new": "Notes to Chapter III",
+   "anchor": "chap. v. [254] _Leeds Mercury_, April 26, 1834. Joseph Hume"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "Source references for the general unions and prosecutions of the early 1830s.",
+   "anchor": "chap. v. [254] _Leeds Mercury_, April 26, 1834. Joseph Hume"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Surveys the size, spread and organisation of British trade unions as they stood in 1890 to 1894.",
+   "anchor": "CHAPTER VIII THE TRADE UNION WORLD [1890-1894] When we were"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Traces the growth in union membership and organisation from 1890 to 1920.",
+   "anchor": "CHAPTER IX THIRTY YEARS’ GROWTH [1890-1920] In 1892, after more"
+  }
+ ],
+ "page": {
+  "hook": "A history of British trade unions, from their early struggles to their political transformation by 1920.",
+  "era": "Britain, 1800s to 1920",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, formal and expository, with long scholarly paragraphs, statistics and citations moving steadily through periods and institutions, livening only in the strike narratives.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "labour",
+   "law",
+   "solidarity",
+   "democracy",
+   "politics"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction — To The Edition Of 1920",
+    "recap": "",
+    "note": "Reviews union growth since 1890, their legal recognition, and the authors' restrained revisions to their original interpretation.",
+    "anchor": "INTRODUCTION TO THE EDITION OF 1920 The thirty years that"
+   },
+   {
+    "i": 1,
+    "label": "Preface — As Every One Knows, The Preface Is Never Written Until The",
+    "recap": "",
+    "note": "Describes the 1894 research method, the archives and employers consulted, and the collaborators who helped gather material.",
+    "anchor": "preface. As every one knows, the preface is never written"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues unions did not descend from craft gilds, but arose as wage-earners lost prospects of becoming masters.",
+    "anchor": "CHAPTER I THE ORIGINS OF TRADE UNIONISM A Trade Union,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Covers the 1799-1825 Combination Laws, their harsh enforcement, and Place and Hume's campaign to repeal them.",
+    "anchor": "CHAPTER II THE STRUGGLE FOR EXISTENCE [1799-1825] The traditional history"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Rise and fall of the Owenite-inspired general unions, 1829 to 1842, including the Dorchester case and the Chartist turn.",
+    "anchor": "CHAPTER III THE REVOLUTIONARY PERIOD [1829-1842] So far we have"
+   },
+   {
+    "i": 5,
+    "label": "Chap V",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. v. [254] _Leeds Mercury_, April 26, 1834. Joseph Hume"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The 1843 to 1860 revival: legal defence, the National Association of United Trades, and the engineers' New Model.",
+    "anchor": "CHAPTER IV THE NEW SPIRIT AND THE NEW MODEL [1843-1860]"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The Junta of London union secretaries, their middle-class allies, the Trades Councils, and the 1867 Royal Commission.",
+    "anchor": "CHAPTER V THE JUNTA AND THEIR ALLIES Many influences had"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Miners' and cotton operatives' legislative campaigns, rising federations, and the 1871 Nine Hours strike.",
+    "anchor": "CHAPTER VI SECTIONAL DEVELOPMENTS [1863-1885] From 1851 to 1863 all"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Congress grows cautious and narrow; Socialist-influenced New Unionism rises after 1889, led by the dock strike.",
+    "anchor": "CHAPTER VII THE OLD UNIONISM AND THE NEW [1875-1890] Since"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII THE TRADE UNION WORLD [1890-1894] When we were"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX THIRTY YEARS’ GROWTH [1890-1920] In 1892, after more"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Traces how law and state treated unions from 1890 to 1920, through court rulings, statutes, and wartime recognition.",
+    "anchor": "CHAPTER X THE PLACE OF TRADE UNIONISM IN THE STATE"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Traces how unionists built an independent Labour Party from 1893 to 1906, then its wartime role and postwar expansion.",
+    "anchor": "CHAPTER XI POLITICAL ORGANISATION [1900-1920] Fifty years ago, when Professor"
+   }
+  ]
+ }
+}

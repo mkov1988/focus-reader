@@ -1,0 +1,392 @@
+{
+ "id": "19488",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three chapter notes were shifted onto the wrong chapters, three notes were empty, two titles were cut from mid-sentence text, and the pacing line described the file.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "describes the file's last segment, not the book",
+   "old": "An unhurried, learned biography that alternates brisk campaign and trial episodes with long digressions on sources, politics and legend; the final segment is a dry alphabetical index.",
+   "new": "An unhurried, learned biography that alternates brisk campaign and trial episodes with long digressions on sources, politics and legend."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Auxerre and Troyes; chapter covers Jargeau, Meung, Beaugency",
+   "index": 16,
+   "part_field": "note",
+   "old": "Auxerre yields by truce; Troyes opens its gates after Friar Richard's preaching and the Maid's letter.",
+   "new": "The taking of Jargeau, the bridge of Meung, and the fighting at Beaugency in June 1429.",
+   "anchor": "CHAPTER XV THE TAKING OF JARGEAU--THE BRIDGE OF MEUNG--BEAUGENCY On"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the coronation; chapter covers Patay",
+   "index": 17,
+   "part_field": "note",
+   "old": "Chalons and Reims submit, and Charles is crowned at Reims with the Maid present.",
+   "new": "The battle of Patay, opinions of Italian and German churchmen on the Maid, and the army gathering at Gien.",
+   "anchor": "CHAPTER XVI THE BATTLE OF PATAY--OPINIONS OF ITALIAN AND GERMAN"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Soissons; chapter covers Auxerre and Troyes",
+   "index": 18,
+   "part_field": "note",
+   "old": "Stories of miracles and prophecies spread about the Maid as the King moves on through Soissons.",
+   "new": "Auxerre yields by convention; Troyes surrenders after Friar Richard's preaching and the Maid's letter.",
+   "anchor": "CHAPTER XVII THE CONVENTION OF AUXERRE--FRIAR RICHARD--THE SURRENDER OF TROYES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 19,
+   "part_field": "note",
+   "old": "",
+   "new": "Chalons and Reims submit, and Charles is crowned at Reims with the Maid present.",
+   "anchor": "CHAPTER XVIII THE SURRENDER OF CHALONS AND OF REIMS--THE CORONATION"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "How stories of miracles and prophecies grew up around the Maid after Orleans.",
+   "anchor": "CHAPTER XIX RISE OF THE LEGEND It is always difficult"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "The royal army moves from Soissons toward Compiegne, amid poems and prophecies about the Maid.",
+   "anchor": "CHAPTER I THE ROYAL ARMY FROM SOISSONS TO COMPIEGNE--POEM AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut from a quoted sermon line; this is still Chapter XIII",
+   "index": 34,
+   "part_field": "label",
+   "old": "Chapter XV — 'The Branch Cannot Bear Fruit Of Itself, Except It Abide",
+   "new": "Chapter XIII (continued)",
+   "anchor": "chapter xv: 'The branch cannot bear fruit of itself, except"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut from mid-sentence text",
+   "index": 38,
+   "part_field": "label",
+   "old": "Conclusion — And Even More Difficult Do I Find It Now, When My",
+   "new": "Appendices",
+   "anchor": "conclusion. And even more difficult do I find it now,"
+  }
+ ],
+ "page": {
+  "hook": "Anatole France retells Joan of Arc's life as a rational human story, drawing on trial records and chronicles.",
+  "era": "France, fifteenth century",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "An unhurried, learned biography that alternates brisk campaign and trial episodes with long digressions on sources, politics and legend; the final segment is a dry alphabetical index.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "war",
+   "trial",
+   "legend",
+   "kingship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author answers critics of the book's accuracy and its rational treatment of Joan, and thanks scholars.",
+    "anchor": "PREFACE TO THE ENGLISH EDITION Scholars have been good enough"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "A survey of the sources for Joan's life (trials, chronicles, rehabilitation records), with a judgement of how reliable each is.",
+    "anchor": "INTRODUCTION My first duty should be to make known the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The Meuse valley and Domremy, Joan's family and upbringing, village customs and legends, and the war around them.",
+    "anchor": "CHAPTER I CHILDHOOD From Neufchateau to Vaucouleurs the clear waters"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Joan's first voices from Saints Michael, Catherine and Margaret, and the prophecy that shapes her mission.",
+    "anchor": "CHAPTER II JEANNE'S VOICES Now, when she was about thirteen,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Joan's first visit to Vaucouleurs, her meeting with Captain Baudricourt, and her return home.",
+    "anchor": "CHAPTER III FIRST VISIT TO VAUCOULEURS--FLIGHT TO NEUFCHATEAU--JOURNEY TO TOUL--SECOND"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Joan's journey to Nancy and the Duke of Lorraine, then on to Fierbois and the shrine of Saint Catherine.",
+    "anchor": "CHAPTER IV THE JOURNEY TO NANCY--THE ITINERARY OF VAUCOULEURS--TO SAINTE-CATHERINE-DE-FIERBOIS"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The English siege of Orleans from October 1428 to March 1429: its defences, captains and forces.",
+    "anchor": "CHAPTER V THE SIEGE OF ORLEANS FROM THE 12TH OF"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Joan at Chinon: her arrival, the King's audience, the court's suspicions, and the prophecies circulating about her.",
+    "anchor": "CHAPTER VI THE MAID AT CHINON--PROPHECIES From the village of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Maid at Poitiers: the poor Parlement and the churchmen assembled to examine her.",
+    "anchor": "CHAPTER VII THE MAID AT POITIERS For fourteen years the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Poitiers examination continues, with lore of virginity and sibyls shaping the doctors' view of Joan.",
+    "anchor": "CHAPTER VIII THE MAID AT POITIERS (_continued_) A belief, common"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Joan lodges at Tours and receives armour, a standard, and Saint Catherine's sword from Fierbois.",
+    "anchor": "CHAPTER IX THE MAID AT TOURS At Tours the Maid"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The siege of Orleans in spring 1429: English bastions, the town's despair, and the relief convoy being prepared.",
+    "anchor": "CHAPTER X THE SIEGE OF ORLEANS FROM THE 7TH OF"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Joan at Blois, her summons to the English, and her departure with the convoy toward Orleans.",
+    "anchor": "CHAPTER XI THE MAID AT BLOIS--THE LETTER TO THE ENGLISH--THE"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Joan's arrival at Orleans, the river convoy, her entry into the town, and early turmoil.",
+    "anchor": "CHAPTER XII THE MAID AT ORLEANS On the evening of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The Saint-Loup bastion, the assault on Les Tourelles, Joan's wound, and the English withdrawal.",
+    "anchor": "CHAPTER XIII THE TAKING OF LES TOURELLES AND THE DELIVERANCE"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Joan at Tours and Selles, the King's reception of her, and the treatises of Gelu and Gerson.",
+    "anchor": "CHAPTER XIV THE MAID AT TOURS AND AT SELLES-EN-BERRY--THE TREATISES"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Auxerre yields by truce; Troyes opens its gates after Friar Richard's preaching and the Maid's letter.",
+    "anchor": "CHAPTER XV THE TAKING OF JARGEAU--THE BRIDGE OF MEUNG--BEAUGENCY On"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Chalons and Reims submit, and Charles is crowned at Reims with the Maid present.",
+    "anchor": "CHAPTER XVI THE BATTLE OF PATAY--OPINIONS OF ITALIAN AND GERMAN"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Stories of miracles and prophecies spread about the Maid as the King moves on through Soissons.",
+    "anchor": "CHAPTER XVII THE CONVENTION OF AUXERRE--FRIAR RICHARD--THE SURRENDER OF TROYES"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XVIII THE SURRENDER OF CHALONS AND OF REIMS--THE CORONATION"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XIX RISE OF THE LEGEND It is always difficult"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I THE ROYAL ARMY FROM SOISSONS TO COMPIEGNE--POEM AND"
+   },
+   {
+    "i": 22,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Towns return to the King; the Count of Armagnac asks Joan about the rival popes; she leaves Compiegne.",
+    "anchor": "CHAPTER II THE MAID'S FIRST VISIT TO COMPIEGNE--THE THREE POPES--SAINT"
+   },
+   {
+    "i": 23,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The fortifications and divided mood of Paris, then the failed assault on the Saint-Honore gate.",
+    "anchor": "CHAPTER III THE ATTACK ON PARIS In the days when"
+   },
+   {
+    "i": 24,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Saint-Pierre-le-Moustier falls, Friar Richard's followers quarrel, and the siege of La Charite fails.",
+    "anchor": "CHAPTER IV THE TAKING OF SAINT-PIERRE-LE-MOUSTIER--FRIAR RICHARD'S SPIRITUAL DAUGHTERS--THE SIEGE"
+   },
+   {
+    "i": 25,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Orleans honours Joan and she buys a house there; her letters to Reims and the Hussites are discussed.",
+    "anchor": "CHAPTER V LETTER TO THE CITIZENS OF REIMS--LETTER TO THE"
+   },
+   {
+    "i": 26,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Her prophesied capture, the Lagny skirmish, Franquet's surrender, and the child revived at Lagny.",
+    "anchor": "CHAPTER VI THE MAID IN THE TRENCHES OF MELUN--LE SEIGNEUR"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Joan is refused entry to Senlis, and the Burgundian army prepares to besiege Compiegne with heavy artillery.",
+    "anchor": "CHAPTER VII SOISSONS AND COMPIEGNE--CAPTURE OF THE MAID Leaving Lagny,"
+   },
+   {
+    "i": 28,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Joan's capture is reported; Paris University demands her; she is held at Beaulieu; a shepherd youth is put forward.",
+    "anchor": "CHAPTER VIII THE MAID AT BEAULIEU--THE SHEPHERD OF GEVAUDAN The"
+   },
+   {
+    "i": 29,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Cauchon's bid to buy Joan, her leap from Beaurevoir, Catherine de la Rochelle's pronouncements, and Pierronne's burning.",
+    "anchor": "CHAPTER IX THE MAID AT BEAUREVOIR--CATHERINE DE LA ROCHELLE AT"
+   },
+   {
+    "i": 30,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Tournai envoys at Beaurevoir, Joan moved to Arras, Compiegne relieved, her sale to the English, and arrival at Rouen.",
+    "anchor": "CHAPTER X BEAUREVOIR--ARRAS--ROUEN--THE TRIAL FOR LAPSE In the month of"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The dispute over records, Robing Room examinations, Loiseleur's disguises, and Joan's answers on her Voices and the crown.",
+    "anchor": "CHAPTER XI THE TRIAL FOR LAPSE (_continued_) When a record"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The examinations continue, Joan appeals to the Pope, and the trial in ordinary opens at Rouen.",
+    "anchor": "CHAPTER XII THE TRIAL FOR LAPSE (_continued_) On Monday, the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Joan is read the twelve articles, pressed at Saint-Ouen, abjures, and receives a sentence of perpetual prison.",
+    "anchor": "CHAPTER XIII THE ABJURATION--THE FIRST SENTENCE On Saturday, the 19th"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XV — 'The Branch Cannot Bear Fruit Of Itself, Except It Abide",
+    "recap": "",
+    "note": "Guillaume Erard's sermon at Saint-Ouen attacks Joan and the King, and she replies defiantly.",
+    "anchor": "chapter xv: 'The branch cannot bear fruit of itself, except"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Joan resumes men's dress, is declared a relapsed heretic, and is handed over for burning.",
+    "anchor": "CHAPTER XIV THE TRIAL FOR RELAPSE--SECOND SENTENCE--DEATH OF THE MAID"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The executioner's remarks, the shepherd Guillaume's end, and the woman claiming to be Joan who marries at Metz.",
+    "anchor": "CHAPTER XV AFTER THE DEATH OF THE MAID--THE END OF"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The 1455 rehabilitation, the Council of Basel's politics, and later false Maids of Sarmaize and Le Mans.",
+    "anchor": "CHAPTER XVI AFTER THE DEATH OF THE MAID (_continued_)--THE ROUEN"
+   },
+   {
+    "i": 38,
+    "label": "Conclusion — And Even More Difficult Do I Find It Now, When My",
+    "recap": "",
+    "note": "Doctor Dumas's medical reading of Joan's voices, then appendices on the Salon farrier, Martin de Gallardon, and iconography.",
+    "anchor": "conclusion. And even more difficult do I find it now,"
+   }
+  ]
+ }
+}

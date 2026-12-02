@@ -1,0 +1,159 @@
+{
+ "id": "56812",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two early parts were the table of contents but were labelled as sections, and one part title was a garbled sentence fragment.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Section XXIII",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section XXIII",
+   "new": "Contents",
+   "anchor": "SECTION XXIII THE WINTER CAMPAIGN OF 1810-11 CHAPTER PAGE I."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a campaign, but the text is the contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "Opens the winter campaign of 1810-11, setting out the Portuguese frontier deadlock and its wider context.",
+   "new": "Table of contents listing the volume's sections and chapters.",
+   "anchor": "SECTION XXIII THE WINTER CAMPAIGN OF 1810-11 CHAPTER PAGE I."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the end of the contents list, not Section XXIX",
+   "index": 2,
+   "part_field": "label",
+   "old": "Section XXIX",
+   "new": "Contents (continued)",
+   "anchor": "SECTION XXIX WELLINGTON’S AUTUMN CAMPAIGN OF 1811 I. Wellington’s Blockade"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a campaign, but the text is the contents list and appendices",
+   "index": 2,
+   "part_field": "note",
+   "old": "Wellington's autumn 1811 campaign: the Ciudad Rodrigo blockade, El Bodon, Aldea da Ponte and Arroyo dos Molinos.",
+   "new": "End of the table of contents: the last section's chapters and the list of appendices.",
+   "anchor": "SECTION XXIX WELLINGTON’S AUTUMN CAMPAIGN OF 1811 I. Wellington’s Blockade"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title made from a sentence fragment",
+   "index": 8,
+   "part_field": "label",
+   "old": "Conclusion — The Fire Of The Newly Arrived Iron Ship-Guns Was Still",
+   "new": "The Second Siege of Badajoz (continued)",
+   "anchor": "conclusion. The fire of the newly arrived iron ship-guns was"
+  }
+ ],
+ "page": {
+  "hook": "Wellington and Masséna's campaigns in 1810 and 1811, from Portugal's frontier to Albuera.",
+  "era": "Spain and Portugal, 1810 to 1811",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "A dense, plain military history that moves slowly through logistics, correspondence and troop returns, with vivid battle and siege passages at Barrosa, Fuentes de Oñoro, Albuera and Tarragona.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "war",
+   "siege",
+   "retreat",
+   "command",
+   "endurance"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Author's preface: scope of the volume, the 1811 campaigns, and acknowledgements of archives, sources and helpers.",
+    "anchor": "PREFACE In this volume are contained the annals of all"
+   },
+   {
+    "i": 1,
+    "label": "Section XXIII",
+    "recap": "",
+    "note": "Opens the winter campaign of 1810-11, setting out the Portuguese frontier deadlock and its wider context.",
+    "anchor": "SECTION XXIII THE WINTER CAMPAIGN OF 1810-11 CHAPTER PAGE I."
+   },
+   {
+    "i": 2,
+    "label": "Section XXIX",
+    "recap": "",
+    "note": "Wellington's autumn 1811 campaign: the Ciudad Rodrigo blockade, El Bodon, Aldea da Ponte and Arroyo dos Molinos.",
+    "anchor": "SECTION XXIX WELLINGTON’S AUTUMN CAMPAIGN OF 1811 I. Wellington’s Blockade"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Masséna at Santarem, the Lower Tagus deadlock and the French army's starvation, December 1810 to January 1811.",
+    "anchor": "CHAPTER I MASSÉNA AT SANTAREM. THE DEADLOCK ON THE LOWER"
+   },
+   {
+    "i": 4,
+    "label": "Section XXIV",
+    "recap": "",
+    "note": "Masséna's retreat from Portugal, Santarem to Celorico, then the fighting at the Guarda and Sabugal, March to April 1811.",
+    "anchor": "SECTION XXIV MASSÉNA’S RETREAT FROM PORTUGAL CHAPTER I SANTAREM TO"
+   },
+   {
+    "i": 5,
+    "label": "Section XXV",
+    "recap": "",
+    "note": "Joseph's quarrels in Madrid, Bessières's Army of the North, and Suchet's capture of Tortosa.",
+    "anchor": "SECTION XXV EVENTS IN NORTHERN, EASTERN, AND CENTRAL SPAIN CHAPTER"
+   },
+   {
+    "i": 6,
+    "label": "Section XXVI",
+    "recap": "",
+    "note": "Beresford's Estremadura campaign: Campo Mayor, the Guadiana crossing and the first siege of Badajoz.",
+    "anchor": "SECTION XXVI FUENTES DE OÑORO AND ALBUERA CHAPTER I BERESFORD’S"
+   },
+   {
+    "i": 7,
+    "label": "Section XXVII",
+    "recap": "",
+    "note": "Wellington's first Estremaduran campaign and the second siege of Badajoz, opening with the strategic situation after Fuentes.",
+    "anchor": "SECTION XXVII WELLINGTON’S FIRST ESTREMADURAN CAMPAIGN CHAPTER I THE SECOND"
+   },
+   {
+    "i": 8,
+    "label": "Conclusion — The Fire Of The Newly Arrived Iron Ship-Guns Was Still",
+    "recap": "",
+    "note": "The second Badajoz siege fails, Wellington abandons it, and the French armies converge without a general battle.",
+    "anchor": "conclusion. The fire of the newly arrived iron ship-guns was"
+   },
+   {
+    "i": 9,
+    "label": "Section XXVIII",
+    "recap": "",
+    "note": "Spanish capture of Figueras by surprise, then Suchet's march on Tarragona and the failed Spanish relief effort.",
+    "anchor": "SECTION XXVIII OPERATIONS IN EASTERN SPAIN DURING THE SPRING, SUMMER,"
+   },
+   {
+    "i": 10,
+    "label": "Section XXIX",
+    "recap": "",
+    "note": "Wellington's autumn 1811 campaign: Ciudad Rodrigo blockade, Marmont's advance, El Bodon, Aldea da Ponte and Hill's raid on Girard.",
+    "anchor": "SECTION XXIX WELLINGTON’S AUTUMN CAMPAIGN OF 1811 CHAPTER I WELLINGTON’S"
+   }
+  ]
+ }
+}

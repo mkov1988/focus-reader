@@ -1,0 +1,111 @@
+{
+ "id": "50797",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The first part was mislabeled as Irregular Derivatives when it is the contents and preface, and part 3's title was cut off mid-sentence.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list and preface, not irregular derivatives",
+   "index": 0,
+   "part_field": "label",
+   "old": "III. Irregular Derivatives 314",
+   "new": "Preface",
+   "anchor": "III. Irregular derivatives 314 PART III LIST OF FORMATIONS 317"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list and preface, not irregular derivatives",
+   "index": 0,
+   "part_field": "note",
+   "old": "Irregular word-formations of Tagalog, closing the section on derivatives.",
+   "new": "Contents and preface explaining the linguistic purpose of the work and its Tagalog-speaking informant.",
+   "anchor": "III. Irregular derivatives 314 PART III LIST OF FORMATIONS 317"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence cut off mid-phrase",
+   "index": 3,
+   "part_field": "label",
+   "old": "C. Enclitic. They Follow Immediately On The First Word Of The",
+   "new": "C. Enclitic Words",
+   "anchor": "C. Enclitic. They follow immediately on the first word of"
+  }
+ ],
+ "page": {
+  "hook": "Tagalog texts in phonetic transcription with translation, followed by a grammatical analysis of the language.",
+  "era": "Philippines, early twentieth century",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Light, quick folk tales open the book, then it settles into a dense, example-packed reference grammar and a terse word index with little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "language",
+   "folklore",
+   "grammar",
+   "Tagalog",
+   "transcription"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "III. Irregular Derivatives 314",
+    "recap": "",
+    "note": "Irregular word-formations of Tagalog, closing the section on derivatives.",
+    "anchor": "III. Irregular derivatives 314 PART III LIST OF FORMATIONS 317"
+   },
+   {
+    "i": 1,
+    "label": "I. Texts In Phonetic Transcription",
+    "recap": "",
+    "note": "Tagalog folk tales, anecdotes and sayings in phonetic transcription, each with an English translation and notes.",
+    "anchor": "I. TEXTS IN PHONETIC TRANSCRIPTION 1. ANG ULÒL NA UNGGÒ`"
+   },
+   {
+    "i": 2,
+    "label": "II. Grammatical Analysis.",
+    "recap": "",
+    "note": "Phonetics, syntax, accent and word-formation of Tagalog, drawn from one speaker's usage and set out in labeled examples.",
+    "anchor": "II. GRAMMATICAL ANALYSIS. Note.--The following grammatical analysis of Mr. Santiago's"
+   },
+   {
+    "i": 3,
+    "label": "C. Enclitic. They Follow Immediately On The First Word Of The",
+    "recap": "",
+    "note": "Placement of enclitic words, which follow the first main word of the expression they belong to.",
+    "anchor": "C. Enclitic. They follow immediately on the first word of"
+   },
+   {
+    "i": 4,
+    "label": "I. Primary Groups (Zero, Pag-, Pang-).",
+    "recap": "",
+    "note": "Primary word groups: root-words and formations with pag- and pang-, in static, transient and abstract forms.",
+    "anchor": "I. Primary groups (zero, pag-, pang-). A. Simple static forms."
+   },
+   {
+    "i": 5,
+    "label": "II. Secondary Groups.",
+    "recap": "",
+    "note": "Secondary groups built on si-, paki-, ka- and pa-, including explicit plurals and reflexive or associative forms.",
+    "anchor": "II. Secondary groups. 1. Prefix si-. 384. The prefix si-"
+   },
+   {
+    "i": 6,
+    "label": "III. Irregular Derivatives.",
+    "recap": "",
+    "note": "Irregular derivatives: particles sa and -ging, odd affixes and pronoun forms, followed by a list of formations and an index.",
+    "anchor": "III. Irregular Derivatives. (1) Transients and abstracts of the particles"
+   }
+  ]
+ }
+}

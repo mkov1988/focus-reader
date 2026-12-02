@@ -1,0 +1,135 @@
+{
+ "id": "11618",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The notes for chapters V–VII were each shifted one chapter ahead, and chapter VIII had an empty recap where it needed a note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note runs on to Johnson, the novel, Cowper and Burns, which come after 1744",
+   "index": 5,
+   "part_field": "note",
+   "old": "Covers the Restoration, Dryden and Bunyan, then Pope, Addison, Swift, Johnson, the early novel, Cowper and Burns.",
+   "new": "Covers the Restoration, Dryden and Bunyan, then Pope, Addison and Swift, up to Pope's death in 1744.",
+   "anchor": "CHAPTER V. FROM THE RESTORATION TO THE DEATH OF POPE. 1660-1744. The Stuart Restoration was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter; this one covers 1744 to 1789",
+   "index": 6,
+   "part_field": "note",
+   "old": "Covers Wordsworth, Coleridge, Southey, De Quincey, Landor, Lamb, Scott, Byron, Shelley and Keats, to 1832.",
+   "new": "Covers the half-century after Pope: Johnson, the early novel, the romantic revival, Cowper and Burns, to 1789.",
+   "anchor": "CHAPTER VI. FROM THE DEATH OF POPE TO THE FRENCH REVOLUTION. 1744-1789. Pope's example continued"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the next chapter; this one covers 1789 to 1832",
+   "index": 7,
+   "part_field": "note",
+   "old": "Covers Dickens, Thackeray, George Eliot, Macaulay, Carlyle, Tennyson and Browning, from 1832 to 1893, followed by selected passages from thirty authors.",
+   "new": "Covers Wordsworth, Coleridge, Lamb, Scott, Byron, Shelley and Keats, from 1789 to Scott's death in 1832.",
+   "anchor": "CHAPTER VII. FROM THE FRENCH REVOLUTION TO THE DEATH OF SCOTT. 1789-1832. The burst of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "no note; empty story recap instead",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Covers Dickens, Thackeray, George Eliot, Macaulay, Carlyle, Tennyson and Browning, from 1832 to 1893, followed by selected passages from thirty authors.",
+   "anchor": "CHAPTER VIII. FROM THE DEATH OF SCOTT TO THE PRESENT TIME. 1832-1893. The literature of"
+  }
+ ],
+ "page": {
+  "hook": "A chronological walk through English literature, starting with how the Norman Conquest changed the language and running through the nineteenth century.",
+  "era": "England, 1066 to 1893",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Expository and name-heavy, with brisk critical summaries and short quotations, then an anthology of selected passages that alternates between slow lyrics and livelier narrative extracts.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "literature",
+   "language",
+   "poetry",
+   "criticism",
+   "history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains what the book leaves out, such as Anglo-Saxon and early Scottish writing, and how it divides the literary periods.",
+    "anchor": "PREFACE. In so brief a history of so rich a"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Covers the Norman Conquest's effect on English, the chronicle, romances, Arthurian legend, religious verse, Wiclif and Chaucer.",
+    "anchor": "CHAPTER I. FROM THE CONQUEST TO CHAUCER. 1066-1400. The Norman"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Covers the fifteenth century, Chaucer's imitators, Caxton and early prose, ballads, Renaissance learning, Tottel's Miscellany and Spenser.",
+    "anchor": "CHAPTER II. FROM CHAUCER TO SPENSER. 1400-1599. The 15th century"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Surveys the Elizabethan age: the queen, Lyly, Sidney, Raleigh, Bacon, the stage, Marlowe and Shakspere's life and works.",
+    "anchor": "CHAPTER III. THE AGE OF SHAKSPERE. 1564-1616. The great age"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Covers Stuart drama, Puritan and cavalier poets, prose writers, and Milton's life, poems and prose.",
+    "anchor": "CHAPTER IV. THE AGE OF MILTON. 1608-1674. The Elizabethan age"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers the Restoration, Dryden and Bunyan, then Pope, Addison, Swift, Johnson, the early novel, Cowper and Burns.",
+    "anchor": "CHAPTER V. FROM THE RESTORATION TO THE DEATH OF POPE. 1660-1744. The Stuart Restoration was"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers Wordsworth, Coleridge, Southey, De Quincey, Landor, Lamb, Scott, Byron, Shelley and Keats, to 1832.",
+    "anchor": "CHAPTER VI. FROM THE DEATH OF POPE TO THE FRENCH REVOLUTION. 1744-1789. Pope's example continued"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers Dickens, Thackeray, George Eliot, Macaulay, Carlyle, Tennyson and Browning, from 1832 to 1893, followed by selected passages from thirty authors.",
+    "anchor": "CHAPTER VII. FROM THE FRENCH REVOLUTION TO THE DEATH OF SCOTT. 1789-1832. The burst of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII. FROM THE DEATH OF SCOTT TO THE PRESENT TIME. 1832-1893. The literature of"
+   }
+  ]
+ }
+}

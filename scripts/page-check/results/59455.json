@@ -1,0 +1,146 @@
+{
+ "id": "59455",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three part recaps described text from before where their parts begin; fixed to match.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Virgil, not earlier satire or Lucretius",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Surveys early satire, history, oratory, Lucretius and Catullus, then turns to Virgil's birth, education and first poems.",
+   "new": "Turns to Virgil: the age that favoured his talent, his birth, education and first poems.",
+   "anchor": "The period at which Virgil flourished was singularly favourable both"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Phædrus, not Livy",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Assesses Livy's method, then the grammarians, Vitruvius, Phædrus and the decline of letters after Augustus.",
+   "new": "Covers Phædrus and the Roman fable, its Greek models and his originality, then the decline of letters after Augustus.",
+   "anchor": "Fable had been long known and popular amongst the Romans"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "short part begins with Quintilian, not Tacitus and others",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Covers Tacitus, Suetonius, the two Plinys and Quintilian's treatise on training the orator.",
+   "new": "Covers Quintilian, the leading teacher of rhetoric, his life and his treatise on training the orator.",
+   "anchor": "In this peculiarly rhetorical age, the most distinguished teacher of"
+  }
+ ],
+ "page": {
+  "hook": "A history of Roman literature, from its earliest traces through the Republic to the age of the emperors.",
+  "era": "Ancient Rome, Latin literature history",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A dense, measured scholarly survey that moves steadily from one author to the next, with quoted verses and anecdotes breaking up long analytical passages.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "literature",
+   "language",
+   "Rome",
+   "Greece",
+   "decline"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Scope of the History",
+    "recap": "Sets out the limits of the subject: under four centuries of classical Latin writing, divided into three periods.",
+    "note": "",
+    "anchor": "The history of Roman Classical Literature, although it comprehends the"
+   },
+   {
+    "i": 1,
+    "label": "Latin Beside Greek",
+    "recap": "Compares Latin with Greek, their shared Indo-European roots, and the mixed Italian origins of the Latin language.",
+    "note": "",
+    "anchor": "The various races which, from very remote antiquity, inhabited the"
+   },
+   {
+    "i": 2,
+    "label": "Livius Andronicus Arrives",
+    "recap": "Covers the Greek-born former slave who brought Greek drama to Rome, and the early poets and comedians who followed him.",
+    "note": "",
+    "anchor": "The events already related had by this time prepared the"
+   },
+   {
+    "i": 3,
+    "label": "Religion Versus Theatrical Amusement",
+    "recap": "Explains why Roman tragedy never won a popular audience, contrasting sacred Athenian drama with secular Roman entertainment.",
+    "note": "",
+    "anchor": "Nor must it be forgotten, in comparing the influence which"
+   },
+   {
+    "i": 4,
+    "label": "Virgil's Early Years",
+    "recap": "Surveys early satire, history, oratory, Lucretius and Catullus, then turns to Virgil's birth, education and first poems.",
+    "note": "",
+    "anchor": "The period at which Virgil flourished was singularly favourable both"
+   },
+   {
+    "i": 5,
+    "label": "Horace as Self-Revealing Poet",
+    "recap": "Traces Horace's life, patronage and works, and the minor Augustan poets and Ovid who surround him.",
+    "note": "",
+    "anchor": "Lyric poetry is the most subjective of all poetry, and"
+   },
+   {
+    "i": 6,
+    "label": "Cicero's Public Life",
+    "recap": "Follows Cicero's career, oratory, philosophy and letters, then turns to Varro, Caesar, Sallust and Livy.",
+    "note": "",
+    "anchor": "On the banks of the noiseless and gently-flowing[781] Liris (Garigliano,)"
+   },
+   {
+    "i": 7,
+    "label": "Phædrus and Roman Fable",
+    "recap": "Assesses Livy's method, then the grammarians, Vitruvius, Phædrus and the decline of letters after Augustus.",
+    "note": "",
+    "anchor": "Fable had been long known and popular amongst the Romans"
+   },
+   {
+    "i": 8,
+    "label": "Lucan and the Pharsalia",
+    "recap": "Judges the silver-age poets, including Persius, Juvenal, Lucan, Statius and Martial, for style, morals and imitation.",
+    "note": "",
+    "anchor": "At the head of the epic poets who flourished during"
+   },
+   {
+    "i": 9,
+    "label": "Quintilian's Teaching and Treatise",
+    "recap": "Covers Tacitus, Suetonius, the two Plinys and Quintilian's treatise on training the orator.",
+    "note": "",
+    "anchor": "In this peculiarly rhetorical age, the most distinguished teacher of"
+   },
+   {
+    "i": 10,
+    "label": "Celsus and His Medicine",
+    "recap": "Describes the technical writers Celsus, Scribonius Largus, Mela, Columella and Frontinus and their works.",
+    "note": "",
+    "anchor": "Celsus was the author of many works on various subjects,"
+   },
+   {
+    "i": 11,
+    "label": "Decline of Latin Taste",
+    "recap": "Reflects on the decline of Roman literary taste and language under Greek and foreign influence, ending with a chronological table.",
+    "note": "",
+    "anchor": "With this third epoch a history of Roman classical literature"
+   }
+  ]
+ }
+}

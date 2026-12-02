@@ -1,0 +1,2723 @@
+{
+ "id": "60230",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and themes covered only the geography; notes for parts 0–26 were shifted out of line with their text; many chapter titles were cut off, garbled, or carried stray note numbers.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the geography, but most of the volume is about man, beasts, fishes and birds",
+   "old": "Pliny's ancient survey of the known world, listing nations, seas, rivers and distant peoples from the Euxine to the Fortunate Islands.",
+   "new": "Pliny's ancient encyclopedia continues: the lands and peoples of Asia and Africa, then the marvels of human life, beasts, fishes and birds."
+  },
+  {
+   "field": "themes",
+   "kind": "wrong",
+   "why": "covers only geography, though most of the volume is natural history",
+   "old": [
+    "Geography",
+    "Peoples",
+    "Distances",
+    "Rivers",
+    "Seas"
+   ],
+   "new": [
+    "Geography",
+    "Human nature",
+    "Land animals",
+    "Fishes",
+    "Birds"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is Book VI's contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "Euxine (Black) Sea: its shape, straits, and how the sea has encroached on the land.",
+   "new": "Contents of Book VI: the countries, nations, seas, rivers and peoples of Asia and beyond.",
+   "anchor": "BOOK VI. AN ACCOUNT OF COUNTRIES, NATIONS, SEAS, TOWNS, HAVENS,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is Book VII's contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "Paphlagonia's towns, rivers, and coastal distances along the Euxine shore.",
+   "new": "Contents of Book VII: man, his birth, his body, his remarkable deeds and the invention of the arts.",
+   "anchor": "BOOK VII. MAN, HIS BIRTH, HIS ORGANIZATION, AND THE INVENTION"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is Book VIII's contents list",
+   "index": 2,
+   "part_field": "note",
+   "old": "Cappadocia's interior towns, rivers, and districts, with their ancient names.",
+   "new": "Contents of Book VIII: the land animals, beginning with the elephant.",
+   "anchor": "BOOK VIII. THE NATURE OF THE TERRESTRIAL ANIMALS. 1. Elephants;"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is Book IX's contents list",
+   "index": 3,
+   "part_field": "note",
+   "old": "Themiscyra region: rivers, towns, and tribes of the Pontic coast, with distances.",
+   "new": "Contents of Book IX: the fishes and other creatures of the sea.",
+   "anchor": "BOOK IX. THE NATURAL HISTORY OF FISHES. 1. Why the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is Book X's contents list",
+   "index": 4,
+   "part_field": "note",
+   "old": "Colica region and the Achaei, with other peoples along the same coast.",
+   "new": "Contents of Book X: the birds, beginning with the ostrich and the phoenix.",
+   "anchor": "BOOK X. THE NATURAL HISTORY OF BIRDS. 1. The ostrich"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Euxine and the Maryandini",
+   "index": 5,
+   "part_field": "note",
+   "old": "The Cimmerian Bosporus, the strait joining the Euxine to Lake Mæotis.",
+   "new": "The Euxine (Black) Sea: its shape, its old name, and the peoples of the Maryandini coast.",
+   "anchor": "CHAP. 1. (1.)—THE EUXINE AND THE MARYANDINI. The Euxine[1] Sea,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Paphlagonia",
+   "index": 6,
+   "part_field": "note",
+   "old": "Lake Mæotis (Sea of Azov), the Tanais river, and the tribes around them.",
+   "new": "Paphlagonia's towns, rivers, and coastal distances along the Euxine shore.",
+   "anchor": "CHAP. 2. (2.)—PAPHLAGONIA. Beyond this river begins the nation of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text lists Cappadocia's towns, not Roman campaigns",
+   "index": 7,
+   "part_field": "note",
+   "old": "Interior Asia Minor: Cappadocia's extent, peoples, and information from Roman campaigns.",
+   "new": "Cappadocia's interior towns, rivers, and districts.",
+   "anchor": "CHAP. 3. (3.)—CAPPADOCIA. Cappadocia[44] has in the interior Archelais,[45] a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Themiscyra, not Armenia",
+   "index": 8,
+   "part_field": "note",
+   "old": "Greater and Lesser Armenia: borders, rivers, and boundaries with neighbouring regions.",
+   "new": "The Themiscyra region: rivers, towns, and tribes of the Pontic coast.",
+   "anchor": "CHAP. 4.—THE REGION OF THEMISCYRA, AND THE NATIONS THEREIN. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Lake Maeotis and the Tanais",
+   "index": 9,
+   "part_field": "note",
+   "old": "The Cyrus and Araxes rivers, their sources, and the towns of Armenia.",
+   "new": "Lake Mæotis (Sea of Azov), the river Tanais, and the tribes around them.",
+   "anchor": "CHAP. 7.—LAKE MÆOTIS AND THE ADJOINING NATIONS. After passing Cimmerium,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chap 7 — Lake MæOtis And The Adjoining Nations",
+   "new": "Chap 7 — Lake Mæotis And The Adjoining Nations",
+   "anchor": "CHAP. 7.—LAKE MÆOTIS AND THE ADJOINING NATIONS. After passing Cimmerium,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text turns inland to Cappadocia's position",
+   "index": 10,
+   "part_field": "note",
+   "old": "Albania and Iberia with their rivers, cities, and the wild tribes of the mountains.",
+   "new": "Turning inland: the position and extent of Cappadocia, with Pliny's note on his sources.",
+   "anchor": "CHAP. 8. (8.)—THE SITUATION OF CAPPADOCIA. We have now gone"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Armenia",
+   "index": 11,
+   "part_field": "note",
+   "old": "The Caucasian passes, the so-called Caspian Gates, and distances between seas.",
+   "new": "Greater and Lesser Armenia: borders, mountains, and the sources of the Euphrates and Tigris.",
+   "anchor": "CHAP. 9. (9.)—THE LESSER AND THE GREATER ARMENIA. Greater Armenia,[160]"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Cyrus and Araxes",
+   "index": 12,
+   "part_field": "note",
+   "old": "Islands of the Euxine Sea and the places and peoples associated with them.",
+   "new": "The rivers Cyrus and Araxes: their sources and courses.",
+   "anchor": "CHAP. 10.—THE RIVERS CYRUS AND ARAXES. The river Cyrus[168] takes"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Albania and Iberia",
+   "index": 13,
+   "part_field": "note",
+   "old": "Peoples and lands beside the Scythian Ocean, north of Asia, including the Arimphaei.",
+   "new": "Albania and Iberia, with their rivers, cities, and neighbouring peoples.",
+   "anchor": "CHAP. 11. (10.)—ALBANIA, IBERIA, AND THE ADJOINING NATIONS. The whole"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Caucasian passes",
+   "index": 14,
+   "part_field": "note",
+   "old": "The Caspian and Hyrcanian Sea: its measurements, shores, and the peoples around it.",
+   "new": "The Gates of Caucasus, often wrongly called the Caspian Passes, and the tribes nearby.",
+   "anchor": "CHAP. 12. (11.)—THE PASSES OF THE CAUCASUS. After passing the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Scythian Ocean",
+   "index": 15,
+   "part_field": "note",
+   "old": "Adiabene and neighbouring Assyrian and Armenian districts, with their cities and distances.",
+   "new": "Peoples and lands beside the Scythian Ocean, north of Asia.",
+   "anchor": "CHAP. 14. (13.)—NATIONS IN THE VICINITY OF THE SCYTHIAN OCEAN."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Caspian Sea",
+   "index": 16,
+   "part_field": "note",
+   "old": "Media, the city of Ecbatana, and the narrow Caspian Gates pass.",
+   "new": "The Caspian and Hyrcanian Sea: its measurements, shores, and the peoples around it.",
+   "anchor": "CHAP. 15.—THE CASPIAN AND HYRCANIAN SEA. Bursting through, this sea"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Adiabene",
+   "index": 17,
+   "part_field": "note",
+   "old": "Peoples and districts around the Hyrcanian Sea, including Margiane and Alexandria.",
+   "new": "Adiabene and the neighbouring districts of Armenia and Assyria.",
+   "anchor": "CHAP. 16.—ADIABENE. The kingdom of the Persians, by which we"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Media",
+   "index": 18,
+   "part_field": "note",
+   "old": "Scythian peoples and lands on the Eastern Ocean, beyond the Caspian.",
+   "new": "Media, the city of Ecbatana, and the Caspian Gates pass.",
+   "anchor": "CHAP. 17. (14.)—MEDIA AND THE CASPIAN GATES. Ecbatana,[240] the capital"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Hyrcanian Sea peoples",
+   "index": 19,
+   "part_field": "note",
+   "old": "The Seres, famed for silk, and the coasts and peoples of eastern Asia.",
+   "new": "Peoples and districts around the Hyrcanian Sea, east of the Caspii.",
+   "anchor": "CHAP. 18. (16.)—NATIONS SITUATE AROUND THE HYRCANIAN SEA. Lying to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Seres",
+   "index": 20,
+   "part_field": "note",
+   "old": "The nations of India, the coastline measurements, and the Indian Ocean.",
+   "new": "The far eastern coasts beyond the Scythian Ocean, and the Seres, famed for silk.",
+   "anchor": "CHAP. 20.—THE SERES. After we have passed the Caspian Sea"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the nations of India",
+   "index": 21,
+   "part_field": "note",
+   "old": "The Ganges river, its tributaries, and the nations and kings along its banks.",
+   "new": "The nations of India and the measurements of its coastline.",
+   "anchor": "CHAP. 21.—THE NATIONS OF INDIA. But we come now to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Ganges",
+   "index": 22,
+   "part_field": "note",
+   "old": "The Indus river, its tributaries and islands, and distances along the Indian coast.",
+   "new": "The Ganges, its tributaries, and the nations and kings along its banks.",
+   "anchor": "CHAP. 22. (18.)—THE GANGES. Some writers have stated that this"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Indus",
+   "index": 23,
+   "part_field": "note",
+   "old": "Taprobane (Ceylon): its legendary status, size, elephants, and inhabitants.",
+   "new": "The Indus, its tributaries and islands, and the peoples along it.",
+   "anchor": "CHAP. 23. (20.)—THE INDUS. The Indus, called Sindis by the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about Taprobane",
+   "index": 24,
+   "part_field": "note",
+   "old": "The Satrapies, Ariana, and peoples of Bactria, Arachosia, and the Indus region.",
+   "new": "Taprobane (Ceylon): its legendary status, size, elephants, and inhabitants.",
+   "anchor": "CHAP. 24. (22.)—TAPROBANE. Taprobane,[386] under the name of the “land"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about the Ariani and the Satrapies",
+   "index": 25,
+   "part_field": "note",
+   "old": "Voyages to India by Onesicritus, Nearchus, and later navigators, with coastal stations.",
+   "new": "The four Satrapies and the peoples of Ariana, Arachosia, and the mountain districts.",
+   "anchor": "CHAP. 25.—THE ARIANI AND THE ADJOINING NATIONS. We will now"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is about voyages to India",
+   "index": 26,
+   "part_field": "note",
+   "old": "Carmania, the Persian and Arabian Gulfs, and their measurements and peoples.",
+   "new": "Voyages to India by Onesicritus, Nearchus, and later navigators, with coastal stations.",
+   "anchor": "CHAP. 26.—VOYAGES TO INDIA. But before we enter into any"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 34,
+   "part_field": "label",
+   "old": "Chap 36 — (31.)—Islands Of The æThiopian Sea",
+   "new": "Chap 36 — (31.)—Islands Of The Æthiopian Sea",
+   "anchor": "CHAP. 36. (31.)—ISLANDS OF THE ÆTHIOPIAN SEA. We learn from"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 36,
+   "part_field": "label",
+   "old": "Chap 39 — Division Of The Earth Into Parallels And Shadows Of Equal",
+   "new": "Chap 39 — Division Of The Earth Into Parallels And Shadows Of Equal Length",
+   "anchor": "CHAP. 39.—DIVISION OF THE EARTH INTO PARALLELS AND SHADOWS OF"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 40,
+   "part_field": "label",
+   "old": "Chap 4 — (5.)—The Generation Of Man; Unusual Duration Of Pregnancy;",
+   "new": "Chap 4 — (5.)—The Generation Of Man; Unusual Duration Of Pregnancy",
+   "anchor": "CHAP. 4. (5.)—THE GENERATION OF MAN; UNUSUAL DURATION OF PREGNANCY;"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 44,
+   "part_field": "label",
+   "old": "Chap 11 — (13.)—What Men Are Suited For Generation. Instances Of Very",
+   "new": "Chap 11 — (13.)—What Men Are Suited For Generation; Very Numerous Offspring",
+   "anchor": "CHAP. 11. (13.)—WHAT MEN ARE SUITED FOR GENERATION. INSTANCES OF"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 46,
+   "part_field": "label",
+   "old": "Chap 13 — (15.)—Remarkable Circumstances Connected With The Menstrual",
+   "new": "Chap 13 — (15.)—Remarkable Circumstances Connected With The Menstrual Discharge",
+   "anchor": "CHAP. 13. (15.)—REMARKABLE CIRCUMSTANCES CONNECTED WITH THE MENSTRUAL DISCHARGE. Among"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 58,
+   "part_field": "label",
+   "old": "Chap 28 — (27.)—Union In The Same Person Of Three Of The Highest",
+   "new": "Chap 28 — (27.)—Union In The Same Person Of Three Of The Highest Qualities",
+   "anchor": "CHAP. 28. (27.)—UNION IN THE SAME PERSON OF THREE OF"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 63,
+   "part_field": "label",
+   "old": "Chap 37 — (37.)—Names Of Men Who Have Excelled In The Arts, Astrology,",
+   "new": "Chap 37 — (37.)—Names Of Men Who Have Excelled In The Arts",
+   "anchor": "CHAP. 37. (37.)—NAMES OF MEN WHO HAVE EXCELLED IN THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 68,
+   "part_field": "label",
+   "old": "Chap 45 — Ten Very Fortunate Circumstances Which Have Happened To The",
+   "new": "Chap 45 — Ten Very Fortunate Circumstances Which Have Happened To The Same Person",
+   "anchor": "CHAP. 45.—TEN VERY FORTUNATE CIRCUMSTANCES WHICH HAVE HAPPENED TO THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 100,
+   "part_field": "label",
+   "old": "Chap 26 — Camels:[1699] The Different Kinds",
+   "new": "Chap 26 — Camels: The Different Kinds",
+   "anchor": "CHAP. 26.—CAMELS:[1699] THE DIFFERENT KINDS. Camels are found feeding in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 107,
+   "part_field": "label",
+   "old": "Chap 41 — (27.)—The Medicinal Remedies Which Have Been Borrowed From",
+   "new": "Chap 41 — (27.)—The Medicinal Remedies Which Have Been Borrowed From Animals",
+   "anchor": "CHAP. 41. (27.)—THE MEDICINAL REMEDIES WHICH HAVE BEEN BORROWED FROM"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 109,
+   "part_field": "label",
+   "old": "Chap 44 — (30.)—The HyæNa",
+   "new": "Chap 44 — (30.)—The Hyæna",
+   "anchor": "CHAP. 44. (30.)—THE HYÆNA. It is the vulgar notion, that"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 116,
+   "part_field": "label",
+   "old": "Chap 57 — (38.)—The Leontophonus, And The Lynx.[1858",
+   "new": "Chap 57 — (38.)—The Leontophonus, And The Lynx",
+   "anchor": "CHAP. 57. (38.)—THE LEONTOPHONUS, AND THE LYNX.[1858] There are also"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 119,
+   "part_field": "label",
+   "old": "Chap 62 — The Generation Of The Dog.[1888",
+   "new": "Chap 62 — The Generation Of The Dog",
+   "anchor": "CHAP. 62.—THE GENERATION OF THE DOG.[1888] This animal brings forth"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 120,
+   "part_field": "label",
+   "old": "Chap 63 — Remedies Against Canine Madness.[1890",
+   "new": "Chap 63 — Remedies Against Canine Madness",
+   "anchor": "CHAP. 63.—REMEDIES AGAINST CANINE MADNESS.[1890] Canine madness is fatal to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 122,
+   "part_field": "label",
+   "old": "Chap 65 — The Disposition Of The Horse; Remarkable Facts Concerning",
+   "new": "Chap 65 — The Disposition Of The Horse; Remarkable Facts Concerning Chariot Horses",
+   "anchor": "CHAP. 65.—THE DISPOSITION OF THE HORSE; REMARKABLE FACTS CONCERNING CHARIOT"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 123,
+   "part_field": "label",
+   "old": "Chap 66 — The Generation Of The Horse.[1916",
+   "new": "Chap 66 — The Generation Of The Horse",
+   "anchor": "CHAP. 66.—THE GENERATION OF THE HORSE.[1916] The female of this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 126,
+   "part_field": "label",
+   "old": "Chap 69 — (44.)—The Nature Of Mules,[1940] And Of Other Beasts Of",
+   "new": "Chap 69 — (44.)—The Nature Of Mules, And Of Other Beasts Of Burden",
+   "anchor": "CHAP. 69. (44.)—THE NATURE OF MULES,[1940] AND OF OTHER BEASTS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 128,
+   "part_field": "label",
+   "old": "Chap 71 — (46.)—The Egyptian Apis.[1965",
+   "new": "Chap 71 — (46.)—The Egyptian Apis",
+   "anchor": "CHAP. 71. (46.)—THE EGYPTIAN APIS.[1965] In Egypt an ox is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 129,
+   "part_field": "label",
+   "old": "Chap 72 — (47.)—Sheep, And Their Propagation.[1971",
+   "new": "Chap 72 — (47.)—Sheep, And Their Propagation",
+   "anchor": "CHAP. 72. (47.)—SHEEP, AND THEIR PROPAGATION.[1971] Many thanks, too, do"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 130,
+   "part_field": "label",
+   "old": "Chap 73 — (43.)—The Different Kinds Of Wool, And Their Colours.[1984",
+   "new": "Chap 73 — (43.)—The Different Kinds Of Wool, And Their Colours",
+   "anchor": "CHAP. 73. (43.)—THE DIFFERENT KINDS OF WOOL, AND THEIR COLOURS.[1984]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 134,
+   "part_field": "label",
+   "old": "Chap 77 — (51.)—The Hog.[2060",
+   "new": "Chap 77 — (51.)—The Hog",
+   "anchor": "CHAP. 77. (51.)—THE HOG.[2060] The period for coupling the hog"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 141,
+   "part_field": "label",
+   "old": "Chap 84 — (59.)—Animals Which Injure Strangers Only, As Also Animals",
+   "new": "Chap 84 — (59.)—Animals Which Injure Strangers Only, Or Natives Only",
+   "anchor": "CHAP. 84. (59.)—ANIMALS WHICH INJURE STRANGERS ONLY, AS ALSO ANIMALS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 144,
+   "part_field": "label",
+   "old": "Chap 4 — (5.)—The Forms Of The Tritons And Nereids. The Forms Of Sea",
+   "new": "Chap 4 — (5.)—The Forms Of The Tritons And Nereids, And Of Sea Elephants",
+   "anchor": "CHAP. 4. (5.)—THE FORMS OF THE TRITONS AND NEREIDS. THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 145,
+   "part_field": "label",
+   "old": "Chap 5 — (6.)—The BalæNa And The Orca",
+   "new": "Chap 5 — (6.)—The Balæna And The Orca",
+   "anchor": "CHAP. 5. (6.)—THE BALÆNA AND THE ORCA. The balæna[2228] penetrates"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off, stray note number",
+   "index": 151,
+   "part_field": "label",
+   "old": "Chap 12 — (10.)—Turtles.[2290] The Various Kinds Of Turtles, And How",
+   "new": "Chap 12 — (10.)—Turtles: The Various Kinds, And How They Are Caught",
+   "anchor": "CHAP. 12. (10.)—TURTLES.[2290] THE VARIOUS KINDS OF TURTLES, AND HOW"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 152,
+   "part_field": "label",
+   "old": "Chap 15 — (13.)—Those Which Are Covered With Hair, Or Have None, And",
+   "new": "Chap 15 — (13.)—Sea Animals With Hair Or Without; Sea-Calves",
+   "anchor": "CHAP. 15. (13.)—THOSE WHICH ARE COVERED WITH HAIR, OR HAVE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 164,
+   "part_field": "label",
+   "old": "Chap 39 — (23.)—The MuræNa",
+   "new": "Chap 39 — (23.)—The Muræna",
+   "anchor": "CHAP. 39. (23.)—THE MURÆNA. The muræna brings forth every month,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 184,
+   "part_field": "label",
+   "old": "Chap 65 — The Amethyst, The Tyrian, The Hysginian, And The Crimson",
+   "new": "Chap 65 — The Amethyst, The Tyrian, The Hysginian, And The Crimson Tints",
+   "anchor": "CHAP. 65.—THE AMETHYST, THE TYRIAN, THE HYSGINIAN, AND THE CRIMSON"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 185,
+   "part_field": "label",
+   "old": "Chap 67 — The Sensitiveness Of Water Animals; The Torpedo, The",
+   "new": "Chap 67 — The Sensitiveness Of Water Animals; The Torpedo, The Pastinaca, And Others",
+   "anchor": "CHAP. 67.—THE SENSITIVENESS OF WATER ANIMALS; THE TORPEDO, THE PASTINACA,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 187,
+   "part_field": "label",
+   "old": "Chap 69 — Sponges; The Various Kinds Of Them, And Where They Are",
+   "new": "Chap 69 — Sponges; The Various Kinds Of Them, And Where They Are Produced",
+   "anchor": "CHAP. 69.—SPONGES; THE VARIOUS KINDS OF THEM, AND WHERE THEY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray note number",
+   "index": 188,
+   "part_field": "label",
+   "old": "Chap 70 — (46.)—Dog-Fish.[2747",
+   "new": "Chap 70 — (46.)—Dog-Fish",
+   "anchor": "CHAP. 70. (46.)—DOG-FISH.[2747] Vast numbers of dog-fish infest the seas"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 197,
+   "part_field": "label",
+   "old": "Chap 88 — (62.)—The Antipathies And Sympathies That Exist Between",
+   "new": "Chap 88 — (62.)—The Antipathies And Sympathies Between Aquatic Animals",
+   "anchor": "CHAP. 88. (62.)—THE ANTIPATHIES AND SYMPATHIES THAT EXIST BETWEEN AQUATIC"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 199,
+   "part_field": "label",
+   "old": "Chap 2 — (2.)—The PhœNix",
+   "new": "Chap 2 — (2.)—The Phœnix",
+   "anchor": "CHAP. 2. (2.)—THE PHŒNIX. Æthiopia and India, more especially, produce[2886]"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 205,
+   "part_field": "label",
+   "old": "Chap 14 — (12.)—Crows. Birds Of Ill Omen. At What Seasons They Are Not",
+   "new": "Chap 14 — (12.)—Crows. Birds Of Ill Omen, And When They Are Not Inauspicious",
+   "anchor": "CHAP. 14. (12.)—CROWS. BIRDS OF ILL OMEN. AT WHAT SEASONS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 223,
+   "part_field": "label",
+   "old": "Chap 47 — (32.)—The Halcyones: The Halcyon Days That Are Favourable To",
+   "new": "Chap 47 — (32.)—The Halcyones: The Halcyon Days That Are Favourable To Navigation",
+   "anchor": "CHAP. 47. (32.)—THE HALCYONES: THE HALCYON DAYS THAT ARE FAVOURABLE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 224,
+   "part_field": "label",
+   "old": "Chap 49 — (33.)—The Instinctive Cleverness Displayed By Birds In The",
+   "new": "Chap 49 — (33.)—The Cleverness Of Birds In Building Their Nests",
+   "anchor": "CHAP. 49. (33.)—THE INSTINCTIVE CLEVERNESS DISPLAYED BY BIRDS IN THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 229,
+   "part_field": "label",
+   "old": "Chap 56 — (40.)—Respecting The Food Of Birds—The Caprimulgus, The",
+   "new": "Chap 56 — (40.)—The Food Of Birds; The Caprimulgus, The Platea",
+   "anchor": "CHAP. 56. (40.)—RESPECTING THE FOOD OF BIRDS—THE CAPRIMULGUS, THE PLATEA."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 230,
+   "part_field": "label",
+   "old": "Chap 57 — (41.)—The Instincts Of Birds—The Carduelis, The Taurus, The",
+   "new": "Chap 57 — (41.)—The Instincts Of Birds; The Carduelis, The Taurus, The Anthus",
+   "anchor": "CHAP. 57. (41.)—THE INSTINCTS OF BIRDS—THE CARDUELIS, THE TAURUS, THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 232,
+   "part_field": "label",
+   "old": "Chap 60 — (48.)—A Sedition That Arose Among The Roman People, In",
+   "new": "Chap 60 — (48.)—A Sedition Among The Roman People, Caused By A Raven Speaking",
+   "anchor": "CHAP. 60. (48.)—A SEDITION THAT AROSE AMONG THE ROMAN PEOPLE,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off, garbled capitals",
+   "index": 235,
+   "part_field": "label",
+   "old": "Chap 68 — The PhœNicopterus, The Attagen, The Phalacrocorax, The",
+   "new": "Chap 68 — The Phœnicopterus, The Attagen, The Phalacrocorax, The Pyrrhocorax, And The Lagopus",
+   "anchor": "CHAP. 68.—THE PHŒNICOPTERUS, THE ATTAGEN, THE PHALACROCORAX, THE PYRRHOCORAX, AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 237,
+   "part_field": "label",
+   "old": "Chap 72 — Who First Invented Aviaries. The Dish Of æSopus",
+   "new": "Chap 72 — Who First Invented Aviaries. The Dish Of Æsopus",
+   "anchor": "CHAP. 72.—WHO FIRST INVENTED AVIARIES. THE DISH OF ÆSOPUS. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 243,
+   "part_field": "label",
+   "old": "Chap 82 — (62.)—Terrestrial Animals That Are Oviparous.—Various Kinds",
+   "new": "Chap 82 — (62.)—Terrestrial Animals That Are Oviparous; Various Kinds Of Serpents",
+   "anchor": "CHAP. 82. (62.)—TERRESTRIAL ANIMALS THAT ARE OVIPAROUS.—VARIOUS KINDS OF SERPENTS."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 247,
+   "part_field": "label",
+   "old": "Chap 87 — (68.)—Animals Which Are Born Of Beings That Have Not",
+   "new": "Chap 87 — (68.)—Animals Born Of Beings That Were Not Born Themselves",
+   "anchor": "CHAP. 87. (68.)—ANIMALS WHICH ARE BORN OF BEINGS THAT HAVE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 253,
+   "part_field": "label",
+   "old": "Chap 95 — (74.)—Antipathies Of Animals. Proofs That They Are Sensible",
+   "new": "Chap 95 — (74.)—Antipathies Of Animals; Proofs That They Feel Friendship",
+   "anchor": "CHAP. 95. (74.)—ANTIPATHIES OF ANIMALS. PROOFS THAT THEY ARE SENSIBLE"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 70,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 48 — (47.)—The Man Whom The Gods Ordered To Be Worshipped During His Lifetime"
+  },
+  {
+   "field": "part",
+   "index": 75,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 53 — (52.)—Persons Who Have Come To Life Again After Being Laid Out For Burial"
+  },
+  {
+   "field": "part",
+   "index": 92,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 16 — The Animals Of The North; The Elk, The Achlis, And The Bonasus"
+  },
+  {
+   "field": "part",
+   "index": 112,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 52 — Other Animals Which Change Colour; The Tarandus, The Lycaon, And The Thos"
+  },
+  {
+   "field": "part",
+   "index": 118,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 61 — (40.)—The Qualities Of The Dog; Examples Of Its Attachment To Its Master"
+  },
+  {
+   "field": "part",
+   "index": 135,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 78 — The Wild Boar; Who Was The First To Establish Parks For Wild Animals"
+  },
+  {
+   "field": "part",
+   "index": 154,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 18 — Tunnies, Cordyla, And Pelamides, And The Parts Of Them That Are Salted"
+  },
+  {
+   "field": "part",
+   "index": 157,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 24 — Fishes Which Have A Stone In The Head, And Those Which Hide In Winter"
+  },
+  {
+   "field": "part",
+   "index": 171,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 51 — The Various Kinds Of Crabs; The Pinnotheres, The Sea Urchin, Cockles, And Scallops"
+  },
+  {
+   "field": "part",
+   "index": 182,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 63 — (39.)—When Purple Was First Used At Rome; The Laticlave And The Prætexta"
+  },
+  {
+   "field": "part",
+   "index": 186,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 68 — (45.)—Bodies Of A Third Nature, Part Animal And Part Vegetable; The Sea-Nettle"
+  },
+  {
+   "field": "part",
+   "index": 189,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 71 — Fishes Enclosed In A Stony Shell; Animals Which Live In The Mud"
+  },
+  {
+   "field": "part",
+   "index": 202,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 5 — (4.)—When The Eagle Was First Used As The Standard Of The Roman Legions"
+  },
+  {
+   "field": "part",
+   "index": 208,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 17 — (13.)—Birds Whose Race Is Extinct, Or Of Which All Knowledge Is Lost"
+  },
+  {
+   "field": "part",
+   "index": 218,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 33 — Foreign Birds Which Visit Us; The Quail, The Glottis, The Cychramus, And The Otus"
+  },
+  {
+   "field": "part",
+   "index": 220,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 35 — Birds Which Leave Us, And Where They Go; The Thrush, The Blackbird, And The Starling"
+  },
+  {
+   "field": "part",
+   "index": 242,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 80 — What Eggs Are Called Hypenemia, And What Cynosura. How Eggs Are Best Kept"
+  },
+  {
+   "field": "part",
+   "index": 251,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 93 — Animals Which Live On Earth; Animals Which Will Not Die Of Hunger Or Thirst"
+  }
+ ],
+ "page": {
+  "hook": "Pliny's ancient survey of the known world, listing nations, seas, rivers and distant peoples from the Euxine to the Fortunate Islands.",
+  "era": "Ancient Roman world, first century",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "Geography",
+   "Peoples",
+   "Distances",
+   "Rivers",
+   "Seas"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Euxine (Black) Sea: its shape, straits, and how the sea has encroached on the land.",
+    "anchor": "BOOK VI. AN ACCOUNT OF COUNTRIES, NATIONS, SEAS, TOWNS, HAVENS,"
+   },
+   {
+    "i": 1,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Paphlagonia's towns, rivers, and coastal distances along the Euxine shore.",
+    "anchor": "BOOK VII. MAN, HIS BIRTH, HIS ORGANIZATION, AND THE INVENTION"
+   },
+   {
+    "i": 2,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Cappadocia's interior towns, rivers, and districts, with their ancient names.",
+    "anchor": "BOOK VIII. THE NATURE OF THE TERRESTRIAL ANIMALS. 1. Elephants;"
+   },
+   {
+    "i": 3,
+    "label": "Book IX",
+    "recap": "",
+    "note": "Themiscyra region: rivers, towns, and tribes of the Pontic coast, with distances.",
+    "anchor": "BOOK IX. THE NATURAL HISTORY OF FISHES. 1. Why the"
+   },
+   {
+    "i": 4,
+    "label": "Book X",
+    "recap": "",
+    "note": "Colica region and the Achaei, with other peoples along the same coast.",
+    "anchor": "BOOK X. THE NATURAL HISTORY OF BIRDS. 1. The ostrich"
+   },
+   {
+    "i": 5,
+    "label": "Chap 1 — (1.)—The Euxine And The Maryandini",
+    "recap": "",
+    "note": "The Cimmerian Bosporus, the strait joining the Euxine to Lake Mæotis.",
+    "anchor": "CHAP. 1. (1.)—THE EUXINE AND THE MARYANDINI. The Euxine[1] Sea,"
+   },
+   {
+    "i": 6,
+    "label": "Chap 2 — (2.)—Paphlagonia",
+    "recap": "",
+    "note": "Lake Mæotis (Sea of Azov), the Tanais river, and the tribes around them.",
+    "anchor": "CHAP. 2. (2.)—PAPHLAGONIA. Beyond this river begins the nation of"
+   },
+   {
+    "i": 7,
+    "label": "Chap 3 — (3.)—Cappadocia",
+    "recap": "",
+    "note": "Interior Asia Minor: Cappadocia's extent, peoples, and information from Roman campaigns.",
+    "anchor": "CHAP. 3. (3.)—CAPPADOCIA. Cappadocia[44] has in the interior Archelais,[45] a"
+   },
+   {
+    "i": 8,
+    "label": "Chap 4 — The Region Of Themiscyra, And The Nations Therein",
+    "recap": "",
+    "note": "Greater and Lesser Armenia: borders, rivers, and boundaries with neighbouring regions.",
+    "anchor": "CHAP. 4.—THE REGION OF THEMISCYRA, AND THE NATIONS THEREIN. The"
+   },
+   {
+    "i": 9,
+    "label": "Chap 7 — Lake MæOtis And The Adjoining Nations",
+    "recap": "",
+    "note": "The Cyrus and Araxes rivers, their sources, and the towns of Armenia.",
+    "anchor": "CHAP. 7.—LAKE MÆOTIS AND THE ADJOINING NATIONS. After passing Cimmerium,"
+   },
+   {
+    "i": 10,
+    "label": "Chap 8 — (8.)—The Situation Of Cappadocia",
+    "recap": "",
+    "note": "Albania and Iberia with their rivers, cities, and the wild tribes of the mountains.",
+    "anchor": "CHAP. 8. (8.)—THE SITUATION OF CAPPADOCIA. We have now gone"
+   },
+   {
+    "i": 11,
+    "label": "Chap 9 — (9.)—The Lesser And The Greater Armenia",
+    "recap": "",
+    "note": "The Caucasian passes, the so-called Caspian Gates, and distances between seas.",
+    "anchor": "CHAP. 9. (9.)—THE LESSER AND THE GREATER ARMENIA. Greater Armenia,[160]"
+   },
+   {
+    "i": 12,
+    "label": "Chap 10 — The Rivers Cyrus And Araxes",
+    "recap": "",
+    "note": "Islands of the Euxine Sea and the places and peoples associated with them.",
+    "anchor": "CHAP. 10.—THE RIVERS CYRUS AND ARAXES. The river Cyrus[168] takes"
+   },
+   {
+    "i": 13,
+    "label": "Chap 11 — (10.)—Albania, Iberia, And The Adjoining Nations",
+    "recap": "",
+    "note": "Peoples and lands beside the Scythian Ocean, north of Asia, including the Arimphaei.",
+    "anchor": "CHAP. 11. (10.)—ALBANIA, IBERIA, AND THE ADJOINING NATIONS. The whole"
+   },
+   {
+    "i": 14,
+    "label": "Chap 12 — (11.)—The Passes Of The Caucasus",
+    "recap": "",
+    "note": "The Caspian and Hyrcanian Sea: its measurements, shores, and the peoples around it.",
+    "anchor": "CHAP. 12. (11.)—THE PASSES OF THE CAUCASUS. After passing the"
+   },
+   {
+    "i": 15,
+    "label": "Chap 14 — (13.)—Nations In The Vicinity Of The Scythian Ocean",
+    "recap": "",
+    "note": "Adiabene and neighbouring Assyrian and Armenian districts, with their cities and distances.",
+    "anchor": "CHAP. 14. (13.)—NATIONS IN THE VICINITY OF THE SCYTHIAN OCEAN."
+   },
+   {
+    "i": 16,
+    "label": "Chap 15 — The Caspian And Hyrcanian Sea",
+    "recap": "",
+    "note": "Media, the city of Ecbatana, and the narrow Caspian Gates pass.",
+    "anchor": "CHAP. 15.—THE CASPIAN AND HYRCANIAN SEA. Bursting through, this sea"
+   },
+   {
+    "i": 17,
+    "label": "Chap 16 — Adiabene",
+    "recap": "",
+    "note": "Peoples and districts around the Hyrcanian Sea, including Margiane and Alexandria.",
+    "anchor": "CHAP. 16.—ADIABENE. The kingdom of the Persians, by which we"
+   },
+   {
+    "i": 18,
+    "label": "Chap 17 — (14.)—Media And The Caspian Gates",
+    "recap": "",
+    "note": "Scythian peoples and lands on the Eastern Ocean, beyond the Caspian.",
+    "anchor": "CHAP. 17. (14.)—MEDIA AND THE CASPIAN GATES. Ecbatana,[240] the capital"
+   },
+   {
+    "i": 19,
+    "label": "Chap 18 — (16.)—Nations Situate Around The Hyrcanian Sea",
+    "recap": "",
+    "note": "The Seres, famed for silk, and the coasts and peoples of eastern Asia.",
+    "anchor": "CHAP. 18. (16.)—NATIONS SITUATE AROUND THE HYRCANIAN SEA. Lying to"
+   },
+   {
+    "i": 20,
+    "label": "Chap 20 — The Seres",
+    "recap": "",
+    "note": "The nations of India, the coastline measurements, and the Indian Ocean.",
+    "anchor": "CHAP. 20.—THE SERES. After we have passed the Caspian Sea"
+   },
+   {
+    "i": 21,
+    "label": "Chap 21 — The Nations Of India",
+    "recap": "",
+    "note": "The Ganges river, its tributaries, and the nations and kings along its banks.",
+    "anchor": "CHAP. 21.—THE NATIONS OF INDIA. But we come now to"
+   },
+   {
+    "i": 22,
+    "label": "Chap 22 — (18.)—The Ganges",
+    "recap": "",
+    "note": "The Indus river, its tributaries and islands, and distances along the Indian coast.",
+    "anchor": "CHAP. 22. (18.)—THE GANGES. Some writers have stated that this"
+   },
+   {
+    "i": 23,
+    "label": "Chap 23 — (20.)—The Indus",
+    "recap": "",
+    "note": "Taprobane (Ceylon): its legendary status, size, elephants, and inhabitants.",
+    "anchor": "CHAP. 23. (20.)—THE INDUS. The Indus, called Sindis by the"
+   },
+   {
+    "i": 24,
+    "label": "Chap 24 — (22.)—Taprobane",
+    "recap": "",
+    "note": "The Satrapies, Ariana, and peoples of Bactria, Arachosia, and the Indus region.",
+    "anchor": "CHAP. 24. (22.)—TAPROBANE. Taprobane,[386] under the name of the “land"
+   },
+   {
+    "i": 25,
+    "label": "Chap 25 — The Ariani And The Adjoining Nations",
+    "recap": "",
+    "note": "Voyages to India by Onesicritus, Nearchus, and later navigators, with coastal stations.",
+    "anchor": "CHAP. 25.—THE ARIANI AND THE ADJOINING NATIONS. We will now"
+   },
+   {
+    "i": 26,
+    "label": "Chap 26 — Voyages To India",
+    "recap": "",
+    "note": "Carmania, the Persian and Arabian Gulfs, and their measurements and peoples.",
+    "anchor": "CHAP. 26.—VOYAGES TO INDIA. But before we enter into any"
+   },
+   {
+    "i": 27,
+    "label": "Chap 28 — The Persian And The Arabian Gulfs",
+    "recap": "",
+    "note": "The Persian and Arabian Gulfs, their extent, the Red Sea, and Arabian coastlines.",
+    "anchor": "CHAP. 28.—THE PERSIAN AND THE ARABIAN GULFS. The sea then"
+   },
+   {
+    "i": 28,
+    "label": "Chap 29 — The Parthian Empire",
+    "recap": "",
+    "note": "The Parthian Empire: its provinces, borders, cities, and the Medi.",
+    "anchor": "CHAP. 29.—THE PARTHIAN EMPIRE. The kingdoms[496] of Parthia are eighteen"
+   },
+   {
+    "i": 29,
+    "label": "Chap 30 — Mesopotamia",
+    "recap": "",
+    "note": "Mesopotamia: its cities, its peoples, and the rivers that cross the region.",
+    "anchor": "CHAP. 30.—MESOPOTAMIA. The whole of Mesopotamia formerly belonged to the"
+   },
+   {
+    "i": 30,
+    "label": "Chap 31 — The Tigris",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—THE TIGRIS. There is, besides the above, another town"
+   },
+   {
+    "i": 31,
+    "label": "Chap 32 — (28.)—Arabia",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32. (28.)—ARABIA. Arabia, inferior to no country throughout the"
+   },
+   {
+    "i": 32,
+    "label": "Chap 33 — The Gulfs Of The Red Sea",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33.—THE GULFS OF THE RED SEA. We will now"
+   },
+   {
+    "i": 33,
+    "label": "Chap 34 — Troglodytice",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—TROGLODYTICE. Troglodytice comes next, by the ancients called Midoë,"
+   },
+   {
+    "i": 34,
+    "label": "Chap 36 — (31.)—Islands Of The æThiopian Sea",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36. (31.)—ISLANDS OF THE ÆTHIOPIAN SEA. We learn from"
+   },
+   {
+    "i": 35,
+    "label": "Chap 37 — (32.)—The Fortunate Islands",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37. (32.)—THE FORTUNATE ISLANDS. There are some authors who"
+   },
+   {
+    "i": 36,
+    "label": "Chap 39 — Division Of The Earth Into Parallels And Shadows Of Equal",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39.—DIVISION OF THE EARTH INTO PARALLELS AND SHADOWS OF"
+   },
+   {
+    "i": 37,
+    "label": "Chap 1 — Man",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1.—MAN. Such then is the present state of the"
+   },
+   {
+    "i": 38,
+    "label": "Chap 2 — The Wonderful Forms Of Different Nations",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2.—THE WONDERFUL FORMS OF DIFFERENT NATIONS. We have already"
+   },
+   {
+    "i": 39,
+    "label": "Chap 3 — Marvellous Births",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3.—MARVELLOUS BIRTHS. (3.) That three children are sometimes produced"
+   },
+   {
+    "i": 40,
+    "label": "Chap 4 — (5.)—The Generation Of Man; Unusual Duration Of Pregnancy;",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (5.)—THE GENERATION OF MAN; UNUSUAL DURATION OF PREGNANCY;"
+   },
+   {
+    "i": 41,
+    "label": "Chap 6 — (8.)—Monstrous Births",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6. (8.)—MONSTROUS BIRTHS. It is contrary to nature for"
+   },
+   {
+    "i": 42,
+    "label": "Chap 9 — (11.)—The Conception And Generation Of Man",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9. (11.)—THE CONCEPTION AND GENERATION OF MAN. Few animals,"
+   },
+   {
+    "i": 43,
+    "label": "Chap 10 — Striking Instances Of Resemblance",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10.—STRIKING INSTANCES OF RESEMBLANCE. It is universally known that"
+   },
+   {
+    "i": 44,
+    "label": "Chap 11 — (13.)—What Men Are Suited For Generation. Instances Of Very",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11. (13.)—WHAT MEN ARE SUITED FOR GENERATION. INSTANCES OF"
+   },
+   {
+    "i": 45,
+    "label": "Chap 12 — (14.)—At What Age Generation Ceases",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (14.)—AT WHAT AGE GENERATION CEASES. Women cease to"
+   },
+   {
+    "i": 46,
+    "label": "Chap 13 — (15.)—Remarkable Circumstances Connected With The Menstrual",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 13. (15.)—REMARKABLE CIRCUMSTANCES CONNECTED WITH THE MENSTRUAL DISCHARGE. Among"
+   },
+   {
+    "i": 47,
+    "label": "Chap 14 — The Theory Of Generation",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14.—THE THEORY OF GENERATION. Conception is generally said to"
+   },
+   {
+    "i": 48,
+    "label": "Chap 16 — Examples Of Unusual Size",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—EXAMPLES OF UNUSUAL SIZE. It is a well-known fact,"
+   },
+   {
+    "i": 49,
+    "label": "Chap 17 — Children Remarkable For Their Precocity",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17.—CHILDREN REMARKABLE FOR THEIR PRECOCITY. We find it stated"
+   },
+   {
+    "i": 50,
+    "label": "Chap 18 — Some Remarkable Properties Of The Body",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—SOME REMARKABLE PROPERTIES OF THE BODY. Males are heavier"
+   },
+   {
+    "i": 51,
+    "label": "Chap 19 — (20.)—Instances Of Extraordinary Strength",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19. (20.)—INSTANCES OF EXTRAORDINARY STRENGTH. Varro, speaking of persons"
+   },
+   {
+    "i": 52,
+    "label": "Chap 20 — Instances Of Remarkable Agility",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20.—INSTANCES OF REMARKABLE AGILITY. It was considered a very"
+   },
+   {
+    "i": 53,
+    "label": "Chap 21 — (21.)—Instances Of Acuteness Of Sight",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21. (21.)—INSTANCES OF ACUTENESS OF SIGHT. Instances of acuteness"
+   },
+   {
+    "i": 54,
+    "label": "Chap 24 — (24.)—Memory",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24. (24.)—MEMORY. It would be far from easy to"
+   },
+   {
+    "i": 55,
+    "label": "Chap 25 — (25.)—Vigor Of Mind",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25. (25.)—VIGOR OF MIND. The most remarkable instance, I"
+   },
+   {
+    "i": 56,
+    "label": "Chap 26 — Clemency And Greatness Of Mind",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26.—CLEMENCY AND GREATNESS OF MIND. With much more justice"
+   },
+   {
+    "i": 57,
+    "label": "Chap 27 — (26.)—Heroic Exploits",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (26.)—HEROIC EXPLOITS. But now, as it belongs fully"
+   },
+   {
+    "i": 58,
+    "label": "Chap 28 — (27.)—Union In The Same Person Of Three Of The Highest",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28. (27.)—UNION IN THE SAME PERSON OF THREE OF"
+   },
+   {
+    "i": 59,
+    "label": "Chap 29 — (28.)—Instances Of Extreme Courage",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29. (28.)—INSTANCES OF EXTREME COURAGE. A minute enquiry by"
+   },
+   {
+    "i": 60,
+    "label": "Chap 30 — (29.)—Men Of Remarkable Genius",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (29.)—MEN OF REMARKABLE GENIUS. Among so many different"
+   },
+   {
+    "i": 61,
+    "label": "Chap 31 — (30.)—Men Who Have Been Remarkable For Wisdom",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31. (30.)—MEN WHO HAVE BEEN REMARKABLE FOR WISDOM. Dionysius"
+   },
+   {
+    "i": 62,
+    "label": "Chap 36 — (36.)—Instances Of The Highest Degree Of Affection",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36. (36.)—INSTANCES OF THE HIGHEST DEGREE OF AFFECTION. Infinite"
+   },
+   {
+    "i": 63,
+    "label": "Chap 37 — (37.)—Names Of Men Who Have Excelled In The Arts, Astrology,",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37. (37.)—NAMES OF MEN WHO HAVE EXCELLED IN THE"
+   },
+   {
+    "i": 64,
+    "label": "Chap 38 — Geometry And Architecture",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38.—GEOMETRY AND ARCHITECTURE. M. Marcellus, too, at the taking"
+   },
+   {
+    "i": 65,
+    "label": "Chap 40 — (39.)—Slaves For Which A High Price Has Been Given",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40. (39.)—SLAVES FOR WHICH A HIGH PRICE HAS BEEN"
+   },
+   {
+    "i": 66,
+    "label": "Chap 41 — (40.)—Supreme Happiness",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (40.)—SUPREME HAPPINESS. Of all nations of the earth,"
+   },
+   {
+    "i": 67,
+    "label": "Chap 44 — Remarkable Examples Of Honours",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 44.—REMARKABLE EXAMPLES OF HONOURS. Fortune has determined that P."
+   },
+   {
+    "i": 68,
+    "label": "Chap 45 — Ten Very Fortunate Circumstances Which Have Happened To The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 45.—TEN VERY FORTUNATE CIRCUMSTANCES WHICH HAVE HAPPENED TO THE"
+   },
+   {
+    "i": 69,
+    "label": "Chap 46 — The Misfortunes Of Augustus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 46.—THE MISFORTUNES OF AUGUSTUS. In the life of the"
+   },
+   {
+    "i": 70,
+    "label": "Chap 48 — (47.)—The Man Whom The Gods Ordered To Be Worshipped During",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 48. (47.)—THE MAN WHOM THE GODS ORDERED TO BE"
+   },
+   {
+    "i": 71,
+    "label": "Chap 49 — (48.)—The Greatest Length Of Life",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49. (48.)—THE GREATEST LENGTH OF LIFE. Not only the"
+   },
+   {
+    "i": 72,
+    "label": "Chap 50 — (49.)—The Variety Of Destinies At The Birth Of Man",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50. (49.)—THE VARIETY OF DESTINIES AT THE BIRTH OF"
+   },
+   {
+    "i": 73,
+    "label": "Chap 51 — (50.)—Various Instances Of Diseases",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51. (50.)—VARIOUS INSTANCES OF DISEASES. P. Cornelius Rufus,[1297] who"
+   },
+   {
+    "i": 74,
+    "label": "Chap 52 — (51.)—Death",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52. (51.)—DEATH. And now to speak of the premonitory"
+   },
+   {
+    "i": 75,
+    "label": "Chap 53 — (52.)—Persons Who Have Come To Life Again After Being Laid",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 53. (52.)—PERSONS WHO HAVE COME TO LIFE AGAIN AFTER"
+   },
+   {
+    "i": 76,
+    "label": "Chap 54 — (53.)—Instances Of Sudden Death",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54. (53.)—INSTANCES OF SUDDEN DEATH. Among the things that"
+   },
+   {
+    "i": 77,
+    "label": "Chap 56 — (55.)—The Manes, Or Departed Spirits Of The Soul",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56. (55.)—THE MANES, OR DEPARTED SPIRITS OF THE SOUL."
+   },
+   {
+    "i": 78,
+    "label": "Chap 57 — (56.)—The Inventors Of Various Things",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57. (56.)—THE INVENTORS OF VARIOUS THINGS. Before we quit"
+   },
+   {
+    "i": 79,
+    "label": "Chap 60 — When The First Time-Pieces Were Made",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60.—WHEN THE FIRST TIME-PIECES WERE MADE. (60.) The third"
+   },
+   {
+    "i": 80,
+    "label": "Chap 1 — (1.)—Elephants; Their Capacity",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—ELEPHANTS; THEIR CAPACITY. Let us now pass on"
+   },
+   {
+    "i": 81,
+    "label": "Chap 2 — (2.)—When Elephants Were First Put Into Harness",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (2.)—WHEN ELEPHANTS WERE FIRST PUT INTO HARNESS. The"
+   },
+   {
+    "i": 82,
+    "label": "Chap 3 — (3.)—The Docility Of The Elephant",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3. (3.)—THE DOCILITY OF THE ELEPHANT. It is a"
+   },
+   {
+    "i": 83,
+    "label": "Chap 4 — Wonderful Things Which Have Been Done By The Elephant",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4.—WONDERFUL THINGS WHICH HAVE BEEN DONE BY THE ELEPHANT."
+   },
+   {
+    "i": 84,
+    "label": "Chap 5 — (4.)—The Instinct Of Wild Animals In Perceiving Danger",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (4.)—THE INSTINCT OF WILD ANIMALS IN PERCEIVING DANGER."
+   },
+   {
+    "i": 85,
+    "label": "Chap 6 — (6.)—When Elephants Were First Seen In Italy",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6. (6.)—WHEN ELEPHANTS WERE FIRST SEEN IN ITALY. Elephants"
+   },
+   {
+    "i": 86,
+    "label": "Chap 7 — (7.)—The Combats Of Elephants",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7. (7.)—THE COMBATS OF ELEPHANTS. There is a famous"
+   },
+   {
+    "i": 87,
+    "label": "Chap 8 — (8.)—The Way In Which Elephants Are Caught",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8. (8.)—THE WAY IN WHICH ELEPHANTS ARE CAUGHT. In"
+   },
+   {
+    "i": 88,
+    "label": "Chap 9 — (9.)—The Method By Which They Are Tamed",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9. (9.)—THE METHOD BY WHICH THEY ARE TAMED. Elephants"
+   },
+   {
+    "i": 89,
+    "label": "Chap 10 — (10.)—The Birth Of The Elephant, And Other Particulars",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10. (10.)—THE BIRTH OF THE ELEPHANT, AND OTHER PARTICULARS"
+   },
+   {
+    "i": 90,
+    "label": "Chap 12 — (12.)—The Sagacity Of These Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (12.)—THE SAGACITY OF THESE ANIMALS. The sagacity which"
+   },
+   {
+    "i": 91,
+    "label": "Chap 14 — (14.)—Serpents Of Remarkable Size",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (14.)—SERPENTS OF REMARKABLE SIZE. Megasthenes informs us, that"
+   },
+   {
+    "i": 92,
+    "label": "Chap 16 — The Animals Of The North; The Elk, The Achlis, And The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—THE ANIMALS OF THE NORTH; THE ELK, THE ACHLIS,"
+   },
+   {
+    "i": 93,
+    "label": "Chap 17 — Lions; How They Are Produced",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17.—LIONS; HOW THEY ARE PRODUCED. It is a remarkable"
+   },
+   {
+    "i": 94,
+    "label": "Chap 18 — The Different Species Of Lions",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—THE DIFFERENT SPECIES OF LIONS. There are two species"
+   },
+   {
+    "i": 95,
+    "label": "Chap 19 — The Peculiar Character Of The Lion",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—THE PECULIAR CHARACTER OF THE LION. The lion is"
+   },
+   {
+    "i": 96,
+    "label": "Chap 21 — Wonderful Feats Performed By Lions",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—WONDERFUL FEATS PERFORMED BY LIONS. It was formerly a"
+   },
+   {
+    "i": 97,
+    "label": "Chap 22 — A Man Recognized And Saved By A Dragon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22.—A MAN RECOGNIZED AND SAVED BY A DRAGON. Facts"
+   },
+   {
+    "i": 98,
+    "label": "Chap 23 — Panthers",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 23.—PANTHERS. The panther and the tiger are nearly the"
+   },
+   {
+    "i": 99,
+    "label": "Chap 25 — Tigers: When First Seen At Rome; Their Nature",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25.—TIGERS: WHEN FIRST SEEN AT ROME; THEIR NATURE. The"
+   },
+   {
+    "i": 100,
+    "label": "Chap 26 — Camels:[1699] The Different Kinds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26.—CAMELS:[1699] THE DIFFERENT KINDS. Camels are found feeding in"
+   },
+   {
+    "i": 101,
+    "label": "Chap 30 — (21.)—The Lynx, The Sphinx, The Crocotta, And The Monkey",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (21.)—THE LYNX, THE SPHINX, THE CROCOTTA, AND THE"
+   },
+   {
+    "i": 102,
+    "label": "Chap 33 — The Serpents Called Basilisks",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33.—THE SERPENTS CALLED BASILISKS. There is the same power"
+   },
+   {
+    "i": 103,
+    "label": "Chap 34 — (22.)—Wolves; The Origin Of The Story Of Versipellis",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34. (22.)—WOLVES; THE ORIGIN OF THE STORY OF VERSIPELLIS."
+   },
+   {
+    "i": 104,
+    "label": "Chap 35 — (23.)—Different Kinds Of Serpents",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 35. (23.)—DIFFERENT KINDS OF SERPENTS. With reference to serpents,"
+   },
+   {
+    "i": 105,
+    "label": "Chap 37 — (25.)—The Crocodile",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37. (25.)—THE CROCODILE. The Nile produces the crocodile also,[1756]"
+   },
+   {
+    "i": 106,
+    "label": "Chap 38 — The Scincus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38.—THE SCINCUS. Like the crocodile, but smaller even than"
+   },
+   {
+    "i": 107,
+    "label": "Chap 41 — (27.)—The Medicinal Remedies Which Have Been Borrowed From",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (27.)—THE MEDICINAL REMEDIES WHICH HAVE BEEN BORROWED FROM"
+   },
+   {
+    "i": 108,
+    "label": "Chap 42 — (28.)—Prognostics Of Danger Derived From Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 42. (28.)—PROGNOSTICS OF DANGER DERIVED FROM ANIMALS. There are"
+   },
+   {
+    "i": 109,
+    "label": "Chap 44 — (30.)—The HyæNa",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 44. (30.)—THE HYÆNA. It is the vulgar notion, that"
+   },
+   {
+    "i": 110,
+    "label": "Chap 50 — (32.)—Stags",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50. (32.)—STAGS. Stags, although the most mild of all"
+   },
+   {
+    "i": 111,
+    "label": "Chap 51 — The Chameleon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—THE CHAMELEON. Africa is almost the only country that"
+   },
+   {
+    "i": 112,
+    "label": "Chap 52 — Other Animals Which Change Colour; The Tarandus, The Lycaon,",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52.—OTHER ANIMALS WHICH CHANGE COLOUR; THE TARANDUS, THE LYCAON,"
+   },
+   {
+    "i": 113,
+    "label": "Chap 54 — (36.)—Bears And Their Cubs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54. (36.)—BEARS AND THEIR CUBS. Bears couple in the"
+   },
+   {
+    "i": 114,
+    "label": "Chap 55 — (37.)—The Mice Of Pontus And Of The Alps",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 55. (37.)—THE MICE OF PONTUS AND OF THE ALPS."
+   },
+   {
+    "i": 115,
+    "label": "Chap 56 — Hedgehogs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56.—HEDGEHOGS. Hedgehogs also lay up food for the winter;"
+   },
+   {
+    "i": 116,
+    "label": "Chap 57 — (38.)—The Leontophonus, And The Lynx.[1858",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57. (38.)—THE LEONTOPHONUS, AND THE LYNX.[1858] There are also"
+   },
+   {
+    "i": 117,
+    "label": "Chap 59 — (39.)—Vipers And Snails",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 59. (39.)—VIPERS AND SNAILS. It is said, that the"
+   },
+   {
+    "i": 118,
+    "label": "Chap 61 — (40.)—The Qualities Of The Dog; Examples Of Its Attachment",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 61. (40.)—THE QUALITIES OF THE DOG; EXAMPLES OF ITS"
+   },
+   {
+    "i": 119,
+    "label": "Chap 62 — The Generation Of The Dog.[1888",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 62.—THE GENERATION OF THE DOG.[1888] This animal brings forth"
+   },
+   {
+    "i": 120,
+    "label": "Chap 63 — Remedies Against Canine Madness.[1890",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 63.—REMEDIES AGAINST CANINE MADNESS.[1890] Canine madness is fatal to"
+   },
+   {
+    "i": 121,
+    "label": "Chap 64 — (42.)—The Nature Of The Horse",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 64. (42.)—THE NATURE OF THE HORSE. King Alexander had"
+   },
+   {
+    "i": 122,
+    "label": "Chap 65 — The Disposition Of The Horse; Remarkable Facts Concerning",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 65.—THE DISPOSITION OF THE HORSE; REMARKABLE FACTS CONCERNING CHARIOT"
+   },
+   {
+    "i": 123,
+    "label": "Chap 66 — The Generation Of The Horse.[1916",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 66.—THE GENERATION OF THE HORSE.[1916] The female of this"
+   },
+   {
+    "i": 124,
+    "label": "Chap 67 — Mares Impregnated By The Wind",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 67.—MARES IMPREGNATED BY THE WIND. It is well known"
+   },
+   {
+    "i": 125,
+    "label": "Chap 68 — (45.)—The Ass, Its Generation",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 68. (45.)—THE ASS, ITS GENERATION. M. Varro informs us"
+   },
+   {
+    "i": 126,
+    "label": "Chap 69 — (44.)—The Nature Of Mules,[1940] And Of Other Beasts Of",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 69. (44.)—THE NATURE OF MULES,[1940] AND OF OTHER BEASTS"
+   },
+   {
+    "i": 127,
+    "label": "Chap 70 — (45.)—Oxen; Their Generation",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 70. (45.)—OXEN; THEIR GENERATION. We find it stated, that"
+   },
+   {
+    "i": 128,
+    "label": "Chap 71 — (46.)—The Egyptian Apis.[1965",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 71. (46.)—THE EGYPTIAN APIS.[1965] In Egypt an ox is"
+   },
+   {
+    "i": 129,
+    "label": "Chap 72 — (47.)—Sheep, And Their Propagation.[1971",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 72. (47.)—SHEEP, AND THEIR PROPAGATION.[1971] Many thanks, too, do"
+   },
+   {
+    "i": 130,
+    "label": "Chap 73 — (43.)—The Different Kinds Of Wool, And Their Colours.[1984",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 73. (43.)—THE DIFFERENT KINDS OF WOOL, AND THEIR COLOURS.[1984]"
+   },
+   {
+    "i": 131,
+    "label": "Chap 74 — Different Kinds Of Cloths",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 74.—DIFFERENT KINDS OF CLOTHS. Varro informs us, he himself"
+   },
+   {
+    "i": 132,
+    "label": "Chap 75 — The Different Shapes Of Sheep; The Musmon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 75.—THE DIFFERENT SHAPES OF SHEEP; THE MUSMON. In the"
+   },
+   {
+    "i": 133,
+    "label": "Chap 76 — (50.)—Goats And Their Propagation",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 76. (50.)—GOATS AND THEIR PROPAGATION. The goat occasionally brings"
+   },
+   {
+    "i": 134,
+    "label": "Chap 77 — (51.)—The Hog.[2060",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 77. (51.)—THE HOG.[2060] The period for coupling the hog"
+   },
+   {
+    "i": 135,
+    "label": "Chap 78 — The Wild Boar; Who Was The First To Establish Parks For Wild",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 78.—THE WILD BOAR; WHO WAS THE FIRST TO ESTABLISH"
+   },
+   {
+    "i": 136,
+    "label": "Chap 79 — (53.)—Animals In A Half-Wild State",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 79. (53.)—ANIMALS IN A HALF-WILD STATE. In no species"
+   },
+   {
+    "i": 137,
+    "label": "Chap 80 — (54.)—Apes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 80. (54.)—APES. The different kinds of apes, which approach"
+   },
+   {
+    "i": 138,
+    "label": "Chap 81 — (55.)—The Different Species Of Hares",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 81. (55.)—THE DIFFERENT SPECIES OF HARES. There are also"
+   },
+   {
+    "i": 139,
+    "label": "Chap 82 — (56.)—Animals Which Are Tamed In Part Only",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 82. (56.)—ANIMALS WHICH ARE TAMED IN PART ONLY. Hares"
+   },
+   {
+    "i": 140,
+    "label": "Chap 83 — (58.)—Places In Which Certain Animals Are Not To Be Found",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 83. (58.)—PLACES IN WHICH CERTAIN ANIMALS ARE NOT TO"
+   },
+   {
+    "i": 141,
+    "label": "Chap 84 — (59.)—Animals Which Injure Strangers Only, As Also Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 84. (59.)—ANIMALS WHICH INJURE STRANGERS ONLY, AS ALSO ANIMALS"
+   },
+   {
+    "i": 142,
+    "label": "Chap 1 — (1.)—Why The Largest Animals Are Found In The Sea",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—WHY THE LARGEST ANIMALS ARE FOUND IN THE"
+   },
+   {
+    "i": 143,
+    "label": "Chap 2 — (3.)—The Sea Monsters Of The Indian Ocean",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (3.)—THE SEA MONSTERS OF THE INDIAN OCEAN. But"
+   },
+   {
+    "i": 144,
+    "label": "Chap 4 — (5.)—The Forms Of The Tritons And Nereids. The Forms Of Sea",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (5.)—THE FORMS OF THE TRITONS AND NEREIDS. THE"
+   },
+   {
+    "i": 145,
+    "label": "Chap 5 — (6.)—The BalæNa And The Orca",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (6.)—THE BALÆNA AND THE ORCA. The balæna[2228] penetrates"
+   },
+   {
+    "i": 146,
+    "label": "Chap 6 — Whether Fishes Respire, And Whether They Sleep",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6.—WHETHER FISHES RESPIRE, AND WHETHER THEY SLEEP. Balænæ have"
+   },
+   {
+    "i": 147,
+    "label": "Chap 7 — (8.)—Dolphins",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7. (8.)—DOLPHINS. The swiftest[2251] not only of the sea"
+   },
+   {
+    "i": 148,
+    "label": "Chap 8 — Human Beings Who Have Been Beloved By Dolphins",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8.—HUMAN BEINGS WHO HAVE BEEN BELOVED BY DOLPHINS. The"
+   },
+   {
+    "i": 149,
+    "label": "Chap 9 — Places Where Dolphins Help Men To Fish",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9.—PLACES WHERE DOLPHINS HELP MEN TO FISH. There is"
+   },
+   {
+    "i": 150,
+    "label": "Chap 10 — Other Wonderful Things Relating To Dolphins",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10.—OTHER WONDERFUL THINGS RELATING TO DOLPHINS. The account which"
+   },
+   {
+    "i": 151,
+    "label": "Chap 12 — (10.)—Turtles.[2290] The Various Kinds Of Turtles, And How",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (10.)—TURTLES.[2290] THE VARIOUS KINDS OF TURTLES, AND HOW"
+   },
+   {
+    "i": 152,
+    "label": "Chap 15 — (13.)—Those Which Are Covered With Hair, Or Have None, And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15. (13.)—THOSE WHICH ARE COVERED WITH HAIR, OR HAVE"
+   },
+   {
+    "i": 153,
+    "label": "Chap 17 — (15.)—Which Of The Fishes Are Of The Largest Size",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17. (15.)—WHICH OF THE FISHES ARE OF THE LARGEST"
+   },
+   {
+    "i": 154,
+    "label": "Chap 18 — Tunnies, Cordyla, And Pelamides, And The Various Parts Of",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—TUNNIES, CORDYLA, AND PELAMIDES, AND THE VARIOUS PARTS OF"
+   },
+   {
+    "i": 155,
+    "label": "Chap 19 — The Aurias And The Scomber",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—THE AURIAS AND THE SCOMBER. All kinds of fish"
+   },
+   {
+    "i": 156,
+    "label": "Chap 23 — What Kinds Of Fishes Have No Males",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 23.—WHAT KINDS OF FISHES HAVE NO MALES. The females"
+   },
+   {
+    "i": 157,
+    "label": "Chap 24 — Fishes Which Have A Stone In The Head; Those Which Keep",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24.—FISHES WHICH HAVE A STONE IN THE HEAD; THOSE"
+   },
+   {
+    "i": 158,
+    "label": "Chap 28 — The Lupus, Asellus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28.—THE LUPUS, ASELLUS. At a later period, they set"
+   },
+   {
+    "i": 159,
+    "label": "Chap 30 — The Various Kinds Of Mullets, And The Sargus That Attends",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30.—THE VARIOUS KINDS OF MULLETS, AND THE SARGUS THAT"
+   },
+   {
+    "i": 160,
+    "label": "Chap 31 — Enormous Prices Of Some Fish",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—ENORMOUS PRICES OF SOME FISH. Asinius Celer,[2422] a man"
+   },
+   {
+    "i": 161,
+    "label": "Chap 34 — (19.)—Fishes Which Have A Voice.—Fishes Without Gills",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34. (19.)—FISHES WHICH HAVE A VOICE.—FISHES WITHOUT GILLS. Arcadia"
+   },
+   {
+    "i": 162,
+    "label": "Chap 37 — The Fins Of Fish, And Their Mode Of Swimming",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37.—THE FINS OF FISH, AND THEIR MODE OF SWIMMING."
+   },
+   {
+    "i": 163,
+    "label": "Chap 38 — (21.)—Eels",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38. (21.)—EELS. Eels live eight[2462] years; they are able"
+   },
+   {
+    "i": 164,
+    "label": "Chap 39 — (23.)—The MuræNa",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39. (23.)—THE MURÆNA. The muræna brings forth every month,"
+   },
+   {
+    "i": 165,
+    "label": "Chap 41 — (25.)—The Echeneis, And Its Uses In Enchantments",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (25.)—THE ECHENEIS, AND ITS USES IN ENCHANTMENTS. There"
+   },
+   {
+    "i": 166,
+    "label": "Chap 46 — The Polypus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 46.—THE POLYPUS. There are numerous kinds of polypi. The"
+   },
+   {
+    "i": 167,
+    "label": "Chap 47 — The Nautilus, Or Sailing Polypus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 47.—THE NAUTILUS, OR SAILING POLYPUS. Among the most remarkable"
+   },
+   {
+    "i": 168,
+    "label": "Chap 48 — (30.)—The Various Kinds Of Polypi; Their Shrewdness",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 48. (30.)—THE VARIOUS KINDS OF POLYPI; THEIR SHREWDNESS. Belonging"
+   },
+   {
+    "i": 169,
+    "label": "Chap 49 — The Sailing Nauplius",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49.—THE SAILING NAUPLIUS. Mucianus also relates that he had"
+   },
+   {
+    "i": 170,
+    "label": "Chap 50 — Sea-Animals, Which Are Enclosed With A Crust; The Cray-Fish",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50.—SEA-ANIMALS, WHICH ARE ENCLOSED WITH A CRUST; THE CRAY-FISH."
+   },
+   {
+    "i": 171,
+    "label": "Chap 51 — The Various Kinds Of Crabs; The Pinnotheres, The Sea Urchin,",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—THE VARIOUS KINDS OF CRABS; THE PINNOTHERES, THE SEA"
+   },
+   {
+    "i": 172,
+    "label": "Chap 52 — Various Kinds Of Shell-Fish",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52.—VARIOUS KINDS OF SHELL-FISH. Let us now pass on"
+   },
+   {
+    "i": 173,
+    "label": "Chap 54 — Pearls; How They Are Produced, And Where",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54.—PEARLS; HOW THEY ARE PRODUCED, AND WHERE. The first"
+   },
+   {
+    "i": 174,
+    "label": "Chap 55 — How Pearls Are Found",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 55.—HOW PEARLS ARE FOUND. The fish, as soon as"
+   },
+   {
+    "i": 175,
+    "label": "Chap 56 — The Various Kinds Of Pearls",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56.—THE VARIOUS KINDS OF PEARLS. There is no doubt"
+   },
+   {
+    "i": 176,
+    "label": "Chap 57 — Remarkable Facts Connected With Pearls—Their Nature",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57.—REMARKABLE FACTS CONNECTED WITH PEARLS—THEIR NATURE. It is quite"
+   },
+   {
+    "i": 177,
+    "label": "Chap 58 — Instances Of The Use Of Pearls",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 58.—INSTANCES OF THE USE OF PEARLS. I once saw"
+   },
+   {
+    "i": 178,
+    "label": "Chap 59 — How Pearls First Came Into Use At Rome",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 59.—HOW PEARLS FIRST CAME INTO USE AT ROME. Antony"
+   },
+   {
+    "i": 179,
+    "label": "Chap 60 — The Nature Of The Murex And The Purple",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60.—THE NATURE OF THE MUREX AND THE PURPLE. And"
+   },
+   {
+    "i": 180,
+    "label": "Chap 61 — The Different Kinds Of Purples",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 61.—THE DIFFERENT KINDS OF PURPLES. Were I at this"
+   },
+   {
+    "i": 181,
+    "label": "Chap 62 — (38.)—How Wools Are Dyed With The Juices Of The Purple",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 62. (38.)—HOW WOOLS ARE DYED WITH THE JUICES OF"
+   },
+   {
+    "i": 182,
+    "label": "Chap 63 — (39.)—When Purple Was First Used At Rome: When The Laticlave",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 63. (39.)—WHEN PURPLE WAS FIRST USED AT ROME: WHEN"
+   },
+   {
+    "i": 183,
+    "label": "Chap 64 — Fabrics Called Conchyliated",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 64.—FABRICS CALLED CONCHYLIATED. Fabrics that are called conchyliated are"
+   },
+   {
+    "i": 184,
+    "label": "Chap 65 — The Amethyst, The Tyrian, The Hysginian, And The Crimson",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 65.—THE AMETHYST, THE TYRIAN, THE HYSGINIAN, AND THE CRIMSON"
+   },
+   {
+    "i": 185,
+    "label": "Chap 67 — The Sensitiveness Of Water Animals; The Torpedo, The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 67.—THE SENSITIVENESS OF WATER ANIMALS; THE TORPEDO, THE PASTINACA,"
+   },
+   {
+    "i": 186,
+    "label": "Chap 68 — (45.)—Bodies Which Have A Third Nature, That Of The Animal",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 68. (45.)—BODIES WHICH HAVE A THIRD NATURE, THAT OF"
+   },
+   {
+    "i": 187,
+    "label": "Chap 69 — Sponges; The Various Kinds Of Them, And Where They Are",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 69.—SPONGES; THE VARIOUS KINDS OF THEM, AND WHERE THEY"
+   },
+   {
+    "i": 188,
+    "label": "Chap 70 — (46.)—Dog-Fish.[2747",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 70. (46.)—DOG-FISH.[2747] Vast numbers of dog-fish infest the seas"
+   },
+   {
+    "i": 189,
+    "label": "Chap 71 — Fishes Which Are Enclosed In A Stony Shell—Sea Animals Which",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 71.—FISHES WHICH ARE ENCLOSED IN A STONY SHELL—SEA ANIMALS"
+   },
+   {
+    "i": 190,
+    "label": "Chap 72 — (48.)—Venomous Sea-Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 72. (48.)—VENOMOUS SEA-ANIMALS. Nor yet are dire and venomous"
+   },
+   {
+    "i": 191,
+    "label": "Chap 74 — (50.)—The Generation Of Fishes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 74. (50.)—THE GENERATION OF FISHES. The curiosity and wonder"
+   },
+   {
+    "i": 192,
+    "label": "Chap 79 — (54.)—The First Person That Formed Artificial Oyster-Beds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 79. (54.)—THE FIRST PERSON THAT FORMED ARTIFICIAL OYSTER-BEDS. The"
+   },
+   {
+    "i": 193,
+    "label": "Chap 81 — (55.)—Who Invented Preserves For Murenæ",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 81. (55.)—WHO INVENTED PRESERVES FOR MURENÆ. C. Hirrus[2822] was"
+   },
+   {
+    "i": 194,
+    "label": "Chap 82 — (56.)—Who Invented Preserves For Sea-Snails",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 82. (56.)—WHO INVENTED PRESERVES FOR SEA-SNAILS. Fulvius Lupinus[2827] first"
+   },
+   {
+    "i": 195,
+    "label": "Chap 83 — (57.)—Land Fishes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 83. (57.)—LAND FISHES. Besides these, there are still some"
+   },
+   {
+    "i": 196,
+    "label": "Chap 85 — (59.)—How The Fish Called The Anthias Is Taken",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 85. (59.)—HOW THE FISH CALLED THE ANTHIAS IS TAKEN."
+   },
+   {
+    "i": 197,
+    "label": "Chap 88 — (62.)—The Antipathies And Sympathies That Exist Between",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 88. (62.)—THE ANTIPATHIES AND SYMPATHIES THAT EXIST BETWEEN AQUATIC"
+   },
+   {
+    "i": 198,
+    "label": "Chap 1 — (1.)—The Ostrich",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—THE OSTRICH. The history of the birds[2878] follows"
+   },
+   {
+    "i": 199,
+    "label": "Chap 2 — (2.)—The PhœNix",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (2.)—THE PHŒNIX. Æthiopia and India, more especially, produce[2886]"
+   },
+   {
+    "i": 200,
+    "label": "Chap 3 — (3.)—The Different Kinds Of Eagles",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3. (3.)—THE DIFFERENT KINDS OF EAGLES. Of all the"
+   },
+   {
+    "i": 201,
+    "label": "Chap 4 — The Natural Characteristics Of The Eagle",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4.—THE NATURAL CHARACTERISTICS OF THE EAGLE. The first three"
+   },
+   {
+    "i": 202,
+    "label": "Chap 5 — (4.)—When The Eagle Was First Used As The Standard Of The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (4.)—WHEN THE EAGLE WAS FIRST USED AS THE"
+   },
+   {
+    "i": 203,
+    "label": "Chap 9 — (8.)—Hawks. The Buteo",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9. (8.)—HAWKS. THE BUTEO. We find no less than"
+   },
+   {
+    "i": 204,
+    "label": "Chap 12 — (10.)—The Kite",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (10.)—THE KITE. The kite, which belongs to the"
+   },
+   {
+    "i": 205,
+    "label": "Chap 14 — (12.)—Crows. Birds Of Ill Omen. At What Seasons They Are Not",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (12.)—CROWS. BIRDS OF ILL OMEN. AT WHAT SEASONS"
+   },
+   {
+    "i": 206,
+    "label": "Chap 15 — The Raven",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—THE RAVEN. All the other birds of the same"
+   },
+   {
+    "i": 207,
+    "label": "Chap 16 — The Horned Owl",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—THE HORNED OWL. The birds of the night also"
+   },
+   {
+    "i": 208,
+    "label": "Chap 17 — (13.)—Birds, The Race Of Which Is Extinct, Or Of Which All",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17. (13.)—BIRDS, THE RACE OF WHICH IS EXTINCT, OR"
+   },
+   {
+    "i": 209,
+    "label": "Chap 20 — (18.)—The Wood-Pecker Of Mars",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20. (18.)—THE WOOD-PECKER OF MARS. There are some small"
+   },
+   {
+    "i": 210,
+    "label": "Chap 22 — (20.)—The Peacock",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22. (20.)—THE PEACOCK. We shall now speak of the"
+   },
+   {
+    "i": 211,
+    "label": "Chap 24 — (21.)—The Dunghill Cock",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24. (21.)—THE DUNGHILL COCK. Next after the peacock, the"
+   },
+   {
+    "i": 212,
+    "label": "Chap 26 — (22.)—The Goose",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26. (22.)—THE GOOSE. The goose also keeps a vigilant"
+   },
+   {
+    "i": 213,
+    "label": "Chap 27 — Who First Taught Us To Use The Liver Of The Goose For Food",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27.—WHO FIRST TAUGHT US TO USE THE LIVER OF"
+   },
+   {
+    "i": 214,
+    "label": "Chap 29 — The Chenalopex, The Cheneros, The Tetrao, And The Otis",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29.—THE CHENALOPEX, THE CHENEROS, THE TETRAO, AND THE OTIS."
+   },
+   {
+    "i": 215,
+    "label": "Chap 30 — (23.)—Cranes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (23.)—CRANES. By the departure of the cranes, which,"
+   },
+   {
+    "i": 216,
+    "label": "Chap 31 — Storks",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—STORKS. Up to the present time it has not"
+   },
+   {
+    "i": 217,
+    "label": "Chap 32 — Swans",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32.—SWANS. Geese, and swans also, travel in a similar"
+   },
+   {
+    "i": 218,
+    "label": "Chap 33 — Foreign Birds Which Visit Us; The Quail, The Glottis, The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33.—FOREIGN BIRDS WHICH VISIT US; THE QUAIL, THE GLOTTIS,"
+   },
+   {
+    "i": 219,
+    "label": "Chap 34 — (24.)—Swallows",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34. (24.)—SWALLOWS. The swallow, the only bird that is"
+   },
+   {
+    "i": 220,
+    "label": "Chap 35 — Birds Which Take Their Departure From Us, And Whither They",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 35.—BIRDS WHICH TAKE THEIR DEPARTURE FROM US, AND WHITHER"
+   },
+   {
+    "i": 221,
+    "label": "Chap 41 — (29.)—Places In Which Certain Birds Are Never Found",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (29.)—PLACES IN WHICH CERTAIN BIRDS ARE NEVER FOUND."
+   },
+   {
+    "i": 222,
+    "label": "Chap 43 — The Nightingale",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43.—THE NIGHTINGALE. The song of the nightingale is to"
+   },
+   {
+    "i": 223,
+    "label": "Chap 47 — (32.)—The Halcyones: The Halcyon Days That Are Favourable To",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 47. (32.)—THE HALCYONES: THE HALCYON DAYS THAT ARE FAVOURABLE"
+   },
+   {
+    "i": 224,
+    "label": "Chap 49 — (33.)—The Instinctive Cleverness Displayed By Birds In The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49. (33.)—THE INSTINCTIVE CLEVERNESS DISPLAYED BY BIRDS IN THE"
+   },
+   {
+    "i": 225,
+    "label": "Chap 50 — The Acanthyllis And Other Birds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50.—THE ACANTHYLLIS AND OTHER BIRDS. Belonging to the genus"
+   },
+   {
+    "i": 226,
+    "label": "Chap 51 — The Merops—Partridges",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—THE MEROPS—PARTRIDGES. No less, too, is the shrewdness displayed"
+   },
+   {
+    "i": 227,
+    "label": "Chap 52 — (34.)—Pigeons",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52. (34.)—PIGEONS. Next to the partridge, it is in"
+   },
+   {
+    "i": 228,
+    "label": "Chap 54 — (38.)—Different Modes Of Flight And Progression In Birds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54. (38.)—DIFFERENT MODES OF FLIGHT AND PROGRESSION IN BIRDS."
+   },
+   {
+    "i": 229,
+    "label": "Chap 56 — (40.)—Respecting The Food Of Birds—The Caprimulgus, The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56. (40.)—RESPECTING THE FOOD OF BIRDS—THE CAPRIMULGUS, THE PLATEA."
+   },
+   {
+    "i": 230,
+    "label": "Chap 57 — (41.)—The Instincts Of Birds—The Carduelis, The Taurus, The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57. (41.)—THE INSTINCTS OF BIRDS—THE CARDUELIS, THE TAURUS, THE"
+   },
+   {
+    "i": 231,
+    "label": "Chap 59 — The Pie Which Feeds On Acorns",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 59.—THE PIE WHICH FEEDS ON ACORNS. The magpie is"
+   },
+   {
+    "i": 232,
+    "label": "Chap 60 — (48.)—A Sedition That Arose Among The Roman People, In",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60. (48.)—A SEDITION THAT AROSE AMONG THE ROMAN PEOPLE,"
+   },
+   {
+    "i": 233,
+    "label": "Chap 61 — (44.)—The Birds Of Diomedes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 61. (44.)—THE BIRDS OF DIOMEDES. Nor yet must I"
+   },
+   {
+    "i": 234,
+    "label": "Chap 66 — The Pelican",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 66.—THE PELICAN. The pelican is similar in appearance to"
+   },
+   {
+    "i": 235,
+    "label": "Chap 68 — The PhœNicopterus, The Attagen, The Phalacrocorax, The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 68.—THE PHŒNICOPTERUS, THE ATTAGEN, THE PHALACROCORAX, THE PYRRHOCORAX, AND"
+   },
+   {
+    "i": 236,
+    "label": "Chap 70 — Fabulous Birds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 70.—FABULOUS BIRDS. I look upon the birds as fabulous"
+   },
+   {
+    "i": 237,
+    "label": "Chap 72 — Who First Invented Aviaries. The Dish Of æSopus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 72.—WHO FIRST INVENTED AVIARIES. THE DISH OF ÆSOPUS. The"
+   },
+   {
+    "i": 238,
+    "label": "Chap 74 — The Various Kinds Of Eggs, And Their Nature",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 74.—THE VARIOUS KINDS OF EGGS, AND THEIR NATURE. Some"
+   },
+   {
+    "i": 239,
+    "label": "Chap 75 — (54.)—Defects In Brood-Hens, And Their Remedies",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 75. (54.)—DEFECTS IN BROOD-HENS, AND THEIR REMEDIES. Those eggs"
+   },
+   {
+    "i": 240,
+    "label": "Chap 76 — (55.)—An Augury Derived From Eggs By An Empress",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 76. (55.)—AN AUGURY DERIVED FROM EGGS BY AN EMPRESS."
+   },
+   {
+    "i": 241,
+    "label": "Chap 78 — (57.)—The Diseases Of Fowls, And Their Remedies",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 78. (57.)—THE DISEASES OF FOWLS, AND THEIR REMEDIES. The"
+   },
+   {
+    "i": 242,
+    "label": "Chap 80 — What Eggs Are Called Hypenemia, And What Cynosura. How Eggs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 80.—WHAT EGGS ARE CALLED HYPENEMIA, AND WHAT CYNOSURA. HOW"
+   },
+   {
+    "i": 243,
+    "label": "Chap 82 — (62.)—Terrestrial Animals That Are Oviparous.—Various Kinds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 82. (62.)—TERRESTRIAL ANIMALS THAT ARE OVIPAROUS.—VARIOUS KINDS OF SERPENTS."
+   },
+   {
+    "i": 244,
+    "label": "Chap 83 — (63.)—Generation Of All Kinds Of Terrestrial Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 83. (63.)—GENERATION OF ALL KINDS OF TERRESTRIAL ANIMALS. The"
+   },
+   {
+    "i": 245,
+    "label": "Chap 84 — (64.)—The Position Of Animals In The Uterus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 84. (64.)—THE POSITION OF ANIMALS IN THE UTERUS. All"
+   },
+   {
+    "i": 246,
+    "label": "Chap 85 — Animals Whose Origin Is Still Unknown",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 85.—ANIMALS WHOSE ORIGIN IS STILL UNKNOWN. But it is"
+   },
+   {
+    "i": 247,
+    "label": "Chap 87 — (68.)—Animals Which Are Born Of Beings That Have Not",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 87. (68.)—ANIMALS WHICH ARE BORN OF BEINGS THAT HAVE"
+   },
+   {
+    "i": 248,
+    "label": "Chap 90 — Which Fishes Have The Finest Sense Of Smell",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 90.—WHICH FISHES HAVE THE FINEST SENSE OF SMELL. It"
+   },
+   {
+    "i": 249,
+    "label": "Chap 91 — Diversities In The Feeding Of Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 91.—DIVERSITIES IN THE FEEDING OF ANIMALS. I am strongly"
+   },
+   {
+    "i": 250,
+    "label": "Chap 92 — (72.)—Animals Which Live On Poisons",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 92. (72.)—ANIMALS WHICH LIVE ON POISONS. Roe-bucks and quails[3129]"
+   },
+   {
+    "i": 251,
+    "label": "Chap 93 — Animals Which Live On Earth—Animals Which Will Not Die Of",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 93.—ANIMALS WHICH LIVE ON EARTH—ANIMALS WHICH WILL NOT DIE"
+   },
+   {
+    "i": 252,
+    "label": "Chap 94 — Diversities In The Drinking Of Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 94.—DIVERSITIES IN THE DRINKING OF ANIMALS. In drinking, those"
+   },
+   {
+    "i": 253,
+    "label": "Chap 95 — (74.)—Antipathies Of Animals. Proofs That They Are Sensible",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 95. (74.)—ANTIPATHIES OF ANIMALS. PROOFS THAT THEY ARE SENSIBLE"
+   },
+   {
+    "i": 254,
+    "label": "Chap 96 — Instances Of Affection Shown By Serpents",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 96.—INSTANCES OF AFFECTION SHOWN BY SERPENTS. On the other"
+   },
+   {
+    "i": 255,
+    "label": "Chap 97 — (75.)—The Sleep Of Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 97. (75.)—THE SLEEP OF ANIMALS. The question as to"
+   },
+   {
+    "i": 256,
+    "label": "Chap 98 — What Animals Are Subject To Dreams",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 98.—WHAT ANIMALS ARE SUBJECT TO DREAMS. Man, just after"
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "id": "67792",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era stopped too early, two contents parts were mislabeled or had no note, and one title was a sentence fragment.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book runs through the thirteenth century, not just the early Middle Ages",
+   "old": "Roman Empire to early Middle Ages",
+   "new": "Roman Empire to thirteenth century"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Title page and the start of the table of contents.",
+   "anchor": "VOLUME I COLUMBIA UNIVERSITY PRESS NEW YORK AND LONDON Copyright"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not Book V",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book V — The Thirteenth Century",
+   "new": "Contents, continued",
+   "anchor": "BOOK V. THE THIRTEENTH CENTURY FOREWORD 305 51. MICHAEL SCOT"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Continues the table of contents, listing the thirteenth-century chapters.",
+   "anchor": "BOOK V. THE THIRTEENTH CENTURY FOREWORD 305 51. MICHAEL SCOT"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 30,
+   "part_field": "label",
+   "old": "Preface — One Of These Was In Five Books With A Great Many Short",
+   "new": "Latin Versions of Dioscorides",
+   "anchor": "preface. One of these was in five books with a"
+  }
+ ],
+ "page": {
+  "hook": "Thorndike surveys magic and experimental science through the first thirteen centuries of the Christian era.",
+  "era": "Roman Empire to early Middle Ages",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned and citation-heavy, it moves slowly and steadily through author after author, with long quotations and little narrative drive.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "magic",
+   "astrology",
+   "science",
+   "medicine",
+   "superstition"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "",
+    "anchor": "VOLUME I COLUMBIA UNIVERSITY PRESS NEW YORK AND LONDON Copyright"
+   },
+   {
+    "i": 1,
+    "label": "Book V — The Thirteenth Century",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK V. THE THIRTEENTH CENTURY FOREWORD 305 51. MICHAEL SCOT"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sets out the book's aim and a broad definition of magic, then surveys magic and early science in China, Egypt, Babylonia and Greece.",
+    "anchor": "INTRODUCTION Aim of this book—Period covered—How to study the history"
+   },
+   {
+    "i": 3,
+    "label": "Book I — The Roman Empire",
+    "recap": "",
+    "note": "Introduces Pliny, Galen and Ptolemy as the leading scientists of the Roman Empire.",
+    "anchor": "BOOK I. THE ROMAN EMPIRE FOREWORD [Sidenote: A trio of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Pliny's Natural History: its experimental tendency, its account of magic, and its many superstitions.",
+    "anchor": "CHAPTER II PLINY’S NATURAL HISTORY I. _Its Place in the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Seneca's Natural Questions and his belief in natural divination and astrology, then Ptolemy's astrology and its medieval influence.",
+    "anchor": "CHAPTER III SENECA AND PTOLEMY: NATURAL DIVINATION AND ASTROLOGY Seneca’s"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Galen's life, his complaints about the medical trade, his experiments and dissections, and his tolerance of charms.",
+    "anchor": "CHAPTER IV GALEN I. _The Man and His Times_ Recent"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Vitruvius on architecture and occult belief, Hero's mechanical marvels, and the early Greek alchemists.",
+    "anchor": "CHAPTER V ANCIENT APPLIED SCIENCE AND MAGIC: VITRUVIUS, HERO, AND"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Plutarch's essays on superstition, oracles, demons, astrology, and the hidden powers and marvels of nature.",
+    "anchor": "CHAPTER VI PLUTARCH’S ESSAYS Themes of ensuing chapters—Life of Plutarch—Superstition"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Apuleius's life and works, and magic in his Metamorphoses and in his defense against a charge of magic.",
+    "anchor": "CHAPTER VII APULEIUS OF MADAURA I. _Life and Works_ Magic"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Philostratus's Life of Apollonius of Tyana: its sources, marvels, and handling of magic, divination and demons.",
+    "anchor": "CHAPTER VIII PHILOSTRATUS’S LIFE OF APOLLONIUS OF TYANA Compared with"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Cicero, Favorinus, Sextus Empiricus and Lucian as sceptical critics of divination, astrology and magical superstition.",
+    "anchor": "CHAPTER IX LITERARY AND PHILOSOPHICAL ATTACKS UPON SUPERSTITION: CICERO, FAVORINUS,"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Spurious Hermetic, Orphic and Zoroastrian writings, with their magic, astrology, gem lore and the Chaldean Oracles.",
+    "anchor": "CHAPTER X THE SPURIOUS MYSTIC WRITINGS OF HERMES, ORPHEUS, AND"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Plotinus, Porphyry, Iamblichus and Julian on magic, theurgy, demons, astrology and divination.",
+    "anchor": "CHAPTER XI NEO-PLATONISM AND ITS RELATIONS TO ASTROLOGY AND THEURGY"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Aelian, Solinus and Horapollo on animal marvels, occult medicine and astrological hieroglyphic symbolism.",
+    "anchor": "CHAPTER XII AELIAN, SOLINUS AND HORAPOLLO Aelian _On the Nature"
+   },
+   {
+    "i": 15,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Opens Book II: how early Christian thought related to pagan magic, science and classical sources.",
+    "anchor": "FOREWORD We now turn back chronologically to the point from"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The Book of Enoch: fallen angels teaching magic, stars as sinners, celestial physics and strange creatures.",
+    "anchor": "CHAPTER XIII THE BOOK OF ENOCH Enoch’s reputation as an"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Philo Judaeus on good and bad magic, astrology, number mysticism, demons and dream interpretation.",
+    "anchor": "CHAPTER XIV PHILO JUDAEUS Bibliographical note—Philo the mediator between Hellenistic"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Gnostic sects: planetary demonology, names and formulae, diagrams and magical practices.",
+    "anchor": "CHAPTER XV THE GNOSTICS Difficulty in defining Gnosticism—Magic and astrology"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Apocryphal gospels, Acts and legends crediting the Christ child, Jesus and the apostles with magic and miracles.",
+    "anchor": "CHAPTER XVI THE CHRISTIAN APOCRYPHA Magic in the Bible—Apocryphal Gospels"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The Pseudo-Clementine Recognitions and their accounts of Simon Magus, his magic, astrology, demons and fall.",
+    "anchor": "CHAPTER XVII THE RECOGNITIONS OF CLEMENT AND SIMON MAGUS The"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Cyprian's Confession of his magical education and conversion, with Christians accused of magic and saints' contests with magicians.",
+    "anchor": "CHAPTER XVIII THE CONFESSION OF CYPRIAN AND SOME SIMILAR STORIES"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Origen's reply to Celsus on magic, demons, incantations, names, astrology and the Magi.",
+    "anchor": "CHAPTER XIX ORIGEN AND CELSUS Celsus’ charges of magic against"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Tertullian, Lactantius, Hippolytus's exposure of magicians' tricks, and Chrysostom's homilies on the Magi.",
+    "anchor": "CHAPTER XX OTHER CHRISTIAN DISCUSSION OF MAGIC BEFORE AUGUSTINE Plan"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Lactantius on the antipodes, Basil's Hexaemeron, Epiphanius's gem lore, and the origins of the Physiologus.",
+    "anchor": "CHAPTER XXI CHRISTIANITY AND NATURAL SCIENCE: BASIL, EPIPHANIUS, AND THE"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Augustine on magic, demons and miracles, and his critique of astrology and horoscope-casting.",
+    "anchor": "CHAPTER XXII AUGUSTINE ON MAGIC AND ASTROLOGY Date and influence"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Late antique blending of astrology, Neo-Platonism and Christianity in Firmicus, Libanius, Synesius, Macrobius and Martianus Capella.",
+    "anchor": "CHAPTER XXIII THE FUSION OF PAGAN AND CHRISTIAN THOUGHT IN"
+   },
+   {
+    "i": 27,
+    "label": "Chapter 24 — The Story Of Nectanebus",
+    "recap": "",
+    "note": "The Alexander legend's Nectanebus: his magic, astrology and deceptions, and the birth and death of Alexander.",
+    "anchor": "Chapter 24. The Story of Nectanebus. ” 25. Post-Classical Medicine."
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Post-classical medicine in Aëtius, Alexander of Tralles and Marcellus, weighing empiricism against charms and amulets.",
+    "anchor": "CHAPTER XXV POST-CLASSICAL MEDICINE Three representatives of post-classical medicine—Bibliographical note—Medical"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Pseudo-literature on natural science: Pseudo-Pliny, the Apuleian Herbarium, Aethicus, Geoponica, Dioscorides and Macer.",
+    "anchor": "CHAPTER XXVI PSEUDO-LITERATURE IN NATURAL SCIENCE OF THE EARLY MIDDLE"
+   },
+   {
+    "i": 30,
+    "label": "Preface — One Of These Was In Five Books With A Great Many Short",
+    "recap": "",
+    "note": "Peter of Abano on two medieval Latin versions of Dioscorides, one in short chapters and one alphabetical.",
+    "anchor": "preface. One of these was in five books with a"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Boethius, Isidore, Bede, Aldhelm, Gregory's Dialogues and Old Irish incantations: thin learning of the early Middle Ages.",
+    "anchor": "CHAPTER XXVII OTHER EARLY MEDIEVAL LEARNING: BOETHIUS, ISIDORE, BEDE, GREGORY"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Ninth-century Arabic occult science: Alkindi, Albumasar, Costa ben Luca, Thebit and Rasis.",
+    "anchor": "CHAPTER XXVIII ARABIC OCCULT SCIENCE OF THE NINTH CENTURY Plan"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Latin astrology and divination from the ninth to eleventh centuries, including moon-books, Egyptian days and Firmicus.",
+    "anchor": "CHAPTER XXIX LATIN ASTROLOGY AND DIVINATION: ESPECIALLY IN THE NINTH,"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Gerbert and the arrival of Arabic astrology, with the astrolabe treatises and questions of authorship.",
+    "anchor": "CHAPTER XXX GERBERT AND THE INTRODUCTION OF ARABIC ASTROLOGY Arabic"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Anglo-Saxon, Salernitan and other early Latin medicine, full of incantations, charms and superstitious remedies.",
+    "anchor": "CHAPTER XXXI ANGLO-SAXON, SALERNITAN, AND OTHER LATIN MEDICINE IN MANUSCRIPTS"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Constantinus Africanus, his translations of Arabic medicine, his authorship claims, and his relative freedom from superstition.",
+    "anchor": "CHAPTER XXXII CONSTANTINUS AFRICANUS: C. 1015-1087. Reputation and influence—His studies"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Early treatises on colors and the arts, Arabic and Latin alchemy, goat-blood recipes, and the Spanish gold passage.",
+    "anchor": "CHAPTER XXXIII TREATISES ON THE ARTS BEFORE THE INTRODUCTION OF"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Marbod of Rennes, his Latin poem on the occult virtues of gems, and his attack on astrological fate.",
+    "anchor": "CHAPTER XXXIV MARBOD, BISHOP OF RENNES, 1035—1123 Career of Marbod—Relation"
+   }
+  ]
+ }
+}

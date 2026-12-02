@@ -1,0 +1,237 @@
+{
+ "id": "54488",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1's title and note described a later section, not the Stanzas and commentaries that begin there. Four part titles were cut off.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "title names a later section, is cut off, and the part actually covers the Stanzas and commentaries",
+   "index": 1,
+   "part_field": "label",
+   "old": "Section IV — Duration Of The Geological Periods, Race Cycles, And The",
+   "new": "Part I — The Stanzas and Their Commentaries",
+   "anchor": "Section IV. Duration of the Geological Periods, Race Cycles, and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Section IV, which begins much later; this part runs to the Conclusion",
+   "index": 1,
+   "part_field": "note",
+   "old": "Argues over geological periods, race cycles, and the antiquity of man, setting Brahmanical chronology against Western estimates.",
+   "new": "The twelve Stanzas on the origin of man, with commentary on each, from the first sentient life through the early races.",
+   "anchor": "Section IV. Duration of the Geological Periods, Race Cycles, and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 19,
+   "part_field": "label",
+   "old": "Section VI — Giants, Civilizations, And Submerged Continents Traced In",
+   "new": "Section VI — Giants, Civilizations, And Submerged Continents Traced In History",
+   "anchor": "Section VI. Giants, Civilizations, and Submerged Continents Traced in History. When statements such as are"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 20,
+   "part_field": "label",
+   "old": "Section VII — Scientific And Geological Proofs Of The Existence Of Several",
+   "new": "Section VII — Scientific And Geological Proofs Of The Existence Of Several Submerged Continents",
+   "anchor": "Section VII. Scientific and Geological Proofs of the Existence of Several Submerged Continents. It may"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 10,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section VIII — The Symbolism Of The Mystery‐Names Iao And Jehovah, With Their Relation To The Cross And Circle"
+  },
+  {
+   "field": "part",
+   "index": 17,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Section IV — Duration Of The Geological Periods, Race Cycles, And The Antiquity Of Man"
+  }
+ ],
+ "page": {
+  "hook": "Blavatsky's second volume of esoteric cosmology traces human origins through archaic stanzas and long commentary.",
+  "era": "Written 1888–1893, London (Theosophical)",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Dense, digressive and ornate, this argumentative treatise moves slowly through quoted stanzas, commentary, citations, and polemic, with little to carry a reader along except the argument itself.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "origins",
+   "evolution",
+   "symbolism",
+   "cycles",
+   "esotericism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I — Anthropogenesis",
+    "recap": "",
+    "note": "Preface on the Secret Doctrine's evolutionary claims, then the Stanzas of Dzyan and their early commentaries on creation.",
+    "anchor": "Part I. Anthropogenesis. Text. Stanza I. Stanza II. Stanza III."
+   },
+   {
+    "i": 1,
+    "label": "Section IV — Duration Of The Geological Periods, Race Cycles, And The",
+    "recap": "",
+    "note": "Argues over geological periods, race cycles, and the antiquity of man, setting Brahmanical chronology against Western estimates.",
+    "anchor": "Section IV. Duration of the Geological Periods, Race Cycles, and"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Closes Part I by reflecting on cyclic races, Atlantean civilization, and the reliability of Occult records against modern science.",
+    "anchor": "Conclusion. Space forbids us to say anything more, and this"
+   },
+   {
+    "i": 3,
+    "label": "Section I — Esoteric Tenets Corroborated In Every Scripture",
+    "recap": "",
+    "note": "Argues that esoteric doctrines underlie every scripture, contrasts Vedic and Western scholarship, and claims Adepts preserved ancient wisdom.",
+    "anchor": "Section I. Esoteric Tenets Corroborated in Every Scripture. In view"
+   },
+   {
+    "i": 4,
+    "label": "Section II — Adam=Adami",
+    "recap": "",
+    "note": "Examines the name Adam-Adami, the Nabathean Agriculture text, and Kabalistic accounts of four successive Adams and their races.",
+    "anchor": "Section II. Adam=Adami. Names such as Adam‐Adami, used by Dr."
+   },
+   {
+    "i": 5,
+    "label": "Section III — The “Holy Of Holies.” Its Degradation",
+    "recap": "",
+    "note": "Explains the Holy of Holies as a universal symbol, then traces its degradation into literal phallic realism among the Jews.",
+    "anchor": "Section III. The “Holy of Holies.” Its Degradation. The Sanctum"
+   },
+   {
+    "i": 6,
+    "label": "Section IV — On The Myth Of The “Fallen Angels” In Its Various Aspects",
+    "recap": "",
+    "note": "Traces the myth of fallen angels and Satan to pagan deities and Chaldean sources, criticizing Christian theology's distortions.",
+    "anchor": "Section IV. On the Myth of the “Fallen Angels” in its Various Aspects. A. The Evil Spirit: Who, And What? Our present quarrel is exclusively"
+   },
+   {
+    "i": 7,
+    "label": "Section V — Is PlerôMa Satan’S Lair?",
+    "recap": "",
+    "note": "Opens with Enoch's antiquity and Éliphas Lévi's Satan, then argues Jehovah and Satan are later personations of older gods.",
+    "anchor": "Section V. Is Plerôma Satan’s Lair? The subject is not"
+   },
+   {
+    "i": 8,
+    "label": "Section VI — Prometheus, The Titan",
+    "recap": "",
+    "note": "Prometheus and the origins of fire and humanity, compared across Greek, Vedic, and Norse traditions, with an esoteric reading.",
+    "anchor": "Section VI. Prometheus, the Titan. His Origin In Ancient India. In our modern day there"
+   },
+   {
+    "i": 9,
+    "label": "Section VII — EnoïChion‐Henoch",
+    "recap": "",
+    "note": "The Book of Enoch as a secret text, Enoch as a title for Seers, and the dispute over its canonical status.",
+    "anchor": "Section VII. Enoïchion‐Henoch. The history of the evolution of the"
+   },
+   {
+    "i": 10,
+    "label": "Section VIII — The Symbolism Of The Mystery‐Names Iao And Jehovah, With",
+    "recap": "",
+    "note": "The divine names Iao and Jehovah, their numerical and astronomical meanings, and the cross and circle as ancient symbols.",
+    "anchor": "Section VIII. The Symbolism of the Mystery‐Names Iao and Jehovah, with their Relation to the Cross and Circle. When the"
+   },
+   {
+    "i": 11,
+    "label": "Section IX — The Upanishads In Gnostic Literature",
+    "recap": "",
+    "note": "Gnostic vowels and Revelation's thunders compared with Vedic sacred sound, fire, and the Pistis Sophia.",
+    "anchor": "Section IX. The Upanishads in Gnostic Literature. We are reminded"
+   },
+   {
+    "i": 12,
+    "label": "Section X — The Cross And The Pythagorean Decad",
+    "recap": "",
+    "note": "Gnostic and Pythagorean number symbolism, including the Decad, the cross, and the Svastika, and their sexual misreadings.",
+    "anchor": "Section X. The Cross and the Pythagorean Decad. The early"
+   },
+   {
+    "i": 13,
+    "label": "Section XI — The Mysteries Of The Hebdomad",
+    "recap": "",
+    "note": "The sacred number seven as the factor of nature, drawn from Pythagorean, Kabalistic, and scientific examples.",
+    "anchor": "Section XI. The Mysteries of the Hebdomad. We must not"
+   },
+   {
+    "i": 14,
+    "label": "Section I — Archaic, Or Modern Anthropology?",
+    "recap": "",
+    "note": "Scientists admit they cannot explain human origin; the author rejects Darwinian ape-ancestry as speculation treated as fact.",
+    "anchor": "Section I. Archaic, or Modern Anthropology? Whenever the question of"
+   },
+   {
+    "i": 15,
+    "label": "Section II — The Ancestors Mankind Is Offered By Science",
+    "recap": "",
+    "note": "Compares occult and scientific accounts of human descent, criticising Haeckel, natural selection, and the origin of language.",
+    "anchor": "Section II. The Ancestors Mankind is Offered by Science. The"
+   },
+   {
+    "i": 16,
+    "label": "Section III — The Fossil Relics Of Man And The Anthropoid Ape",
+    "recap": "",
+    "note": "Weighs fossil evidence, Miocene finds, and comparative anatomy against the ape theory, and reinterprets rudimentary organs.",
+    "anchor": "Section III. The Fossil Relics of Man and the Anthropoid Ape. A. Geological Facts Bearing On The Question Of Their Relationship. The data derived from"
+   },
+   {
+    "i": 17,
+    "label": "Section IV — Duration Of The Geological Periods, Race Cycles, And The",
+    "recap": "",
+    "note": "Surveys conflicting geological age estimates and Babylonian chronology, then turns to planetary cycles and inhabited worlds.",
+    "anchor": "Section IV. Duration of the Geological Periods, Race Cycles, and the Antiquity of Man. Millions"
+   },
+   {
+    "i": 18,
+    "label": "Section V — Organic Evolution And Creative Centres",
+    "recap": "",
+    "note": "Covers organic evolution, creative centres of force guiding species, and the distribution of European Palaeolithic races.",
+    "anchor": "Section V. Organic Evolution and Creative Centres. It is argued"
+   },
+   {
+    "i": 19,
+    "label": "Section VI — Giants, Civilizations, And Submerged Continents Traced In",
+    "recap": "",
+    "note": "Examines giants, ancient civilizations, and Atlantis through historical records, legends, and classical and mythological sources.",
+    "anchor": "Section VI. Giants, Civilizations, and Submerged Continents Traced in History. When statements such as are"
+   },
+   {
+    "i": 20,
+    "label": "Section VII — Scientific And Geological Proofs Of The Existence Of Several",
+    "recap": "",
+    "note": "Presents botanical, zoological, and geological evidence for submerged continents such as Atlantis and Lemuria.",
+    "anchor": "Section VII. Scientific and Geological Proofs of the Existence of Several Submerged Continents. It may"
+   }
+  ]
+ }
+}

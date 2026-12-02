@@ -1,0 +1,63 @@
+{
+ "id": "59007",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's title had a cut-off sentence fragment attached; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title includes a cut-off sentence fragment",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — I May Perhaps Raise The Question Whether It Was Really, As",
+   "new": "Conclusion",
+   "anchor": "conclusion I may perhaps raise the question whether it was"
+  }
+ ],
+ "page": {
+  "hook": "Fowler follows the Roman calendar month by month, explaining the religious festivals of the Republic.",
+  "era": "Republican Rome, through the calendar year",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Slow, dense scholarship: long argued paragraphs, quoted sources and footnoted asides carry the reader festival by festival through the calendar, with hedged conjectures along the way.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "ritual",
+   "calendar",
+   "religion",
+   "purification",
+   "agriculture"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Fowler explains how his calendar-based study of Roman festivals began and why he treats the festivals month by month.",
+    "anchor": "PREFACE A word of explanation seems needed about the form"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Covers how the Roman year was reckoned, month divisions, day marks, surviving calendars, and how the Republican calendar is reconstructed.",
+    "anchor": "INTRODUCTION I. The Roman Method of Reckoning the Year.[1] There"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — I May Perhaps Raise The Question Whether It Was Really, As",
+    "recap": "",
+    "note": "Sorts the calendar into three strata of religious development, traces the old religion's decline, and weighs the ethical value of Roman pietas.",
+    "anchor": "conclusion I may perhaps raise the question whether it was"
+   }
+  ]
+ }
+}

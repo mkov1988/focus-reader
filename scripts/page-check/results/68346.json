@@ -1,0 +1,160 @@
+{
+ "id": "68346",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The contents list was labelled as Chapter IV. The era did not match the book's dates. Chapter IV's note covered only a side topic.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter IV",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter IV",
+   "new": "Contents",
+   "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is the contents list and had no note",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The list of chapters and their appended notes.",
+   "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "chapters run from 843 to 1161",
+   "old": "England and Anjou, 1100-1154",
+   "new": "Anjou and England, 843–1161"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers only a side topic of a chapter on Anjou and Normandy",
+   "index": 5,
+   "part_field": "note",
+   "old": "Le Mans and Maine, their turbulent bishops, and Count Geoffrey's bid for patronage of the see of Le Mans.",
+   "new": "Anjou's rivalry with Normandy from 1044 to 1128, much of it over Maine, leading to Geoffrey's marriage to Matilda.",
+   "anchor": "CHAPTER IV. ANJOU AND NORMANDY. 1044–1128. The history of Anjou"
+  }
+ ],
+ "page": {
+  "hook": "A scholarly history of England under the Angevin kings, following Henry I and the rival houses of Anjou and Normandy.",
+  "era": "England and Anjou, 1100-1154",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Dense, scholarly and discursive, it moves through campaigns and successions in long paragraphs, pausing for digressions on law, church, economy and character, and quickens somewhat in the civil war chapters.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "succession",
+   "civil war",
+   "church",
+   "feudalism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author's dedication to John Richard Green and thanks to those who helped with advice, maps and plans.",
+    "anchor": "PREFACE This attempt to sketch the history of England under"
+   },
+   {
+    "i": 1,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Henry I's reign, 1100–1135: accession, the struggle for Normandy, the church settlement, government, towns, rural life and religious orders.",
+    "anchor": "CHAPTER I. THE ENGLAND OF HENRY I. 1100–1135. “When the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The beginnings of Anjou, 843–987: its geography, Viking raids on the Loire and the defence of Angers.",
+    "anchor": "CHAPTER II. THE BEGINNINGS OF ANJOU. 843–987. The cradle-land of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Fulk the Black's rivalry with Blois, his castle-building, the battles of Conquereux and Pontlevoy, and Anjou's capture of Tours.",
+    "anchor": "CHAPTER III. ANJOU AND BLOIS. 987–1044. One of the wildest"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Le Mans and Maine, their turbulent bishops, and Count Geoffrey's bid for patronage of the see of Le Mans.",
+    "anchor": "CHAPTER IV. ANJOU AND NORMANDY. 1044–1128. The history of Anjou"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Geoffrey Plantagenet's character and marriage, Henry I's death, Stephen's seizure of the crown and the civil war to 1139.",
+    "anchor": "CHAPTER V. GEOFFREY PLANTAGENET AND STEPHEN OF BLOIS. 1128–1139. All"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The civil war, 1139–1147: Matilda's landing, her rise and fall, and Stephen's capture at Lincoln.",
+    "anchor": "CHAPTER VI. ENGLAND AND THE BARONS. 1139–1147. On the last"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The English Church under Henry of Winchester, the rival primates, and the rise of new orders and Cistercian influence.",
+    "anchor": "CHAPTER VII. THE ENGLISH CHURCH. 1136–1149. The departure of the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Henry Fitz-Empress's campaigns from 1149, his marriage to Eleanor, the Wallingford treaty and Stephen's death.",
+    "anchor": "CHAPTER VIII. HENRY DUKE OF THE NORMANS. 1149–1154. No loving"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Henry's first years as king: securing England, reviving administration and raising his chancellor Thomas Becket.",
+    "anchor": "CHAPTER IX. HENRY AND ENGLAND. 1154–1157. The Christmas-tide of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Henry's continental dominions and strained relations with Louis of France: the Toulouse war, the Vexin and treaties.",
+    "anchor": "CHAPTER X. HENRY AND FRANCE. 1156–1161. Formidable as was the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Archbishop Theobald's last years, his disciples such as John of Salisbury, and the papal schism Henry settles.",
+    "anchor": "CHAPTER XI. THE LAST YEARS OF ARCHBISHOP THEOBALD. 1156–1161. All"
+   }
+  ]
+ }
+}

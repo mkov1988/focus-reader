@@ -1,0 +1,213 @@
+{
+ "id": "68348",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1 is the table of contents but was titled Chapter IV and had no note; the rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter IV",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter IV",
+   "new": "Contents",
+   "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for a non-story part",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The list of chapters and notes, with their dates and page numbers.",
+   "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+  }
+ ],
+ "page": {
+  "hook": "Chapters trace England's history from Henry I's reign through the tangled rule of the Angevin kings.",
+  "era": "Twelfth-century England, Angevin kings",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "A dense, learned political history that moves by reign, institution and campaign rather than by scene, with long footnoted digressions and occasional brisker stretches of war and death.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "succession",
+   "church",
+   "conflict",
+   "feudalism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Kate Norgate's preface, thanking John Richard Green, her advisers and the map sources.",
+    "anchor": "PREFACE This attempt to sketch the history of England under"
+   },
+   {
+    "i": 1,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV ANJOU AND NORMANDY, 1044–1128 200 Note A.--The Houses"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Henry I's reign: his succession, the Norman war, government and Exchequer, towns, rural life, and the Church.",
+    "anchor": "CHAPTER I. THE ENGLAND OF HENRY I. 1100–1135. “When the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The origins of Anjou from the ninth century, its Loire position, and its defence against Bretons and Norsemen.",
+    "anchor": "CHAPTER II. THE BEGINNINGS OF ANJOU. 843–987. The cradle-land of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Angevin counts from Tortulf to Geoffrey Martel, and their long rivalry with the house of Blois.",
+    "anchor": "CHAPTER III. ANJOU AND BLOIS. 987–1044. One of the wildest"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Maine and Geoffrey Martel, the clash with Normandy, Angevin decline, and Matilda's marriage to Geoffrey Plantagenet.",
+    "anchor": "CHAPTER IV. ANJOU AND NORMANDY. 1044–1128. The history of Anjou"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Geoffrey Plantagenet's character, Stephen's seizure of the throne in 1135, and his early troubles.",
+    "anchor": "CHAPTER V. GEOFFREY PLANTAGENET AND STEPHEN OF BLOIS. 1128–1139. All"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Matilda's landing, the civil war, the battle of Lincoln, Stephen's capture and release, and the rivals' ruin.",
+    "anchor": "CHAPTER VI. ENGLAND AND THE BARONS. 1139–1147. On the last"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The English Church's leaders, the rivalry of Henry and Theobald, the Cistercians, and the crusade of 1147.",
+    "anchor": "CHAPTER VII. THE ENGLISH CHURCH. 1136–1149. The departure of the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Henry Fitz-Empress's upbringing, his English campaigns, Eleanor's marriage, the Treaty of Wallingford, and Stephen's death.",
+    "anchor": "CHAPTER VIII. HENRY DUKE OF THE NORMANS. 1149–1154. No loving"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Henry II's early reign: his coronation, character, ministers, and reforms restoring royal authority after the anarchy.",
+    "anchor": "CHAPTER IX. HENRY AND ENGLAND. 1154–1157. The Christmas-tide of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Henry's French fiefs, the Breton and Toulouse campaigns, and the rising quarrel with Louis VII.",
+    "anchor": "CHAPTER X. HENRY AND FRANCE. 1156–1161. Formidable as was the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Archbishop Theobald's last years, the clerks around him, Adrian IV, and the papal schism.",
+    "anchor": "CHAPTER XI. THE LAST YEARS OF ARCHBISHOP THEOBALD. 1156–1161. All"
+   },
+   {
+    "i": 13,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Becket's election as archbishop, his austere new life, and his quarrel with Henry over the Constitutions of Clarendon.",
+    "anchor": "CHAPTER I. ARCHBISHOP THOMAS. 1162–1164. Somewhat more than a year"
+   },
+   {
+    "i": 14,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Becket's exile, papal rivalries, Henry's alliances, the Fréteval reconciliation, and the archbishop's murder.",
+    "anchor": "CHAPTER II. HENRY AND ROME. 1164–1172. With the archbishop’s flight"
+   },
+   {
+    "i": 15,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Norse settlements in Ireland, their trade and church ties with England, and the Irish kings' struggles for overlordship.",
+    "anchor": "CHAPTER III. THE CONQUEST OF IRELAND. 795–1172. [Illustration: Map III."
+   },
+   {
+    "i": 16,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The baronial revolt of 1173–74, joined by Henry's sons and the King of Scots, and its defeat.",
+    "anchor": "CHAPTER IV. HENRY AND THE BARONS. 1166–1175. For the last"
+   },
+   {
+    "i": 17,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Henry's peak of power, 1175–1183: judicial circuits, the Assize of Northampton, the Irish settlement, and Welsh affairs.",
+    "anchor": "CHAPTER V. THE ANGEVIN EMPIRE. 1175–1183. In the seven years"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Henry II's last years, 1183–1189, beginning with the young king's death and ending with Henry's own.",
+    "anchor": "CHAPTER VI. THE LAST YEARS OF HENRY II. 1183–1189. The"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Richard's accession and rule in England, 1189–1194, including the Chancellor Longchamp's fall.",
+    "anchor": "CHAPTER VII. RICHARD AND ENGLAND. 1189–1194. All doubts as to"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Hubert Walter's justiciarship, the London uprising under Fitz-Osbert, and Richard's struggle with Philip Augustus.",
+    "anchor": "CHAPTER VIII. THE LATER YEARS OF RICHARD. 1194–1199. The political"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Richard's death, John's accession, Arthur's fate, and the fall of Normandy to Philip Augustus.",
+    "anchor": "CHAPTER IX. THE FALL OF THE ANGEVINS. 1199–1206. “In the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The English Church after Becket, monastic decline, the new chroniclers, romance writers, universities, and towns.",
+    "anchor": "CHAPTER X. THE NEW ENGLAND. 1170–1206. In the eyes of"
+   }
+  ]
+ }
+}

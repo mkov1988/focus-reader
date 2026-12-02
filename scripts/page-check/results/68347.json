@@ -1,0 +1,152 @@
+{
+ "id": "68347",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described only the opening anecdote, 'thrilling' mood did not fit, one note covered only a chapter's opening, and two notes were missing.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening anecdote, not the book",
+   "old": "A king's jest at a farewell hints at a bold choice for the archbishopric of Canterbury.",
+   "new": "A detailed history of England from Becket's archbishopric to the loss of Normandy, tracing Henry II, Richard and John's realms and institutions."
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "'thrilling' does not fit a dense scholarly history",
+   "old": [
+    "thrilling",
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "grim"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers only the chapter's opening, not the conquest",
+   "index": 2,
+   "part_field": "note",
+   "old": "Opening survey of Norse coastal settlements in Ireland, and the fragmented Irish monarchy and Church.",
+   "new": "Ireland from the Norse settlements to its English conquest: its kings and Church, the Norman adventurers, and Henry's intervention.",
+   "anchor": "CHAPTER III. THE CONQUEST OF IRELAND. 795–1172. [Illustration: Map III."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Henry and his barons, 1166-1175: his administrative reforms and the great revolt against him.",
+   "anchor": "CHAPTER IV. HENRY AND THE BARONS. 1166–1175. For the last"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Henry at the height of his power, 1175-1183: government at home and his dominions in Britain and France.",
+   "anchor": "CHAPTER V. THE ANGEVIN EMPIRE. 1175–1183. In the seven years"
+  }
+ ],
+ "page": {
+  "hook": "A king's jest at a farewell hints at a bold choice for the archbishopric of Canterbury.",
+  "era": "England, 1160s to 1200s",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "A dense, scholarly political history, heavy with citations and digressions, that moves steadily through reigns and campaigns, livening only in occasional anecdotes and set-piece episodes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "kingship",
+   "church",
+   "conquest",
+   "law",
+   "nationhood"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Thomas Becket's elevation to Canterbury and his early clash with Henry over clerical justice and the Constitutions of Clarendon.",
+    "anchor": "CHAPTER I. ARCHBISHOP THOMAS. 1162–1164. Somewhat more than a year"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "After Thomas's flight, Henry's quarrel with the Pope, the Emperor and Louis of France, and his Breton and Aquitanian wars.",
+    "anchor": "CHAPTER II. HENRY AND ROME. 1164–1172. With the archbishop’s flight"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Opening survey of Norse coastal settlements in Ireland, and the fragmented Irish monarchy and Church.",
+    "anchor": "CHAPTER III. THE CONQUEST OF IRELAND. 795–1172. [Illustration: Map III."
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. HENRY AND THE BARONS. 1166–1175. For the last"
+   },
+   {
+    "i": 4,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V. THE ANGEVIN EMPIRE. 1175–1183. In the seven years"
+   },
+   {
+    "i": 5,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Henry II's last years, 1183-1189: the young king's death, his sons' feuds, crusade calls, and war with Philip.",
+    "anchor": "CHAPTER VI. THE LAST YEARS OF HENRY II. 1183–1189. The"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Richard and England, 1189-1194: the succession, rewards to followers, and the reorganisation of royal government.",
+    "anchor": "CHAPTER VII. RICHARD AND ENGLAND. 1189–1194. All doubts as to"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Richard's later years, 1194-1199: Hubert Walter's administration, the ransom, Philip's war, and Château-Gaillard.",
+    "anchor": "CHAPTER VIII. THE LATER YEARS OF RICHARD. 1194–1199. The political"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The fall of the Angevin dominions after Richard's death, from John's accession to Philip's conquest of Normandy and Poitou.",
+    "anchor": "CHAPTER IX. THE FALL OF THE ANGEVINS. 1199–1206. “In the"
+   },
+   {
+    "i": 9,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "England's society and institutions in the later twelfth century: the Becket aftermath, monastic decline, universities, towns, trade and the Jews.",
+    "anchor": "CHAPTER X. THE NEW ENGLAND. 1170–1206. In the eyes of"
+   }
+  ]
+ }
+}

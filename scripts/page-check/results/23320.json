@@ -1,0 +1,261 @@
+{
+ "id": "23320",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two contents parts lacked notes, and the cost and land-grant chapter notes were mixed up; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "non-story part has no note",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Lists the chapters of Part I, on the position of the deaf in society.",
+   "anchor": "PART I POSITION OF THE DEAF IN SOCIETY CHAPTER I."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "non-story part has no note",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Lists the chapters of Part II, on provision for educating the deaf.",
+   "anchor": "PART II PROVISION FOR THE EDUCATION OF THE DEAF VIII."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "cost tables belong to this chapter, not the next",
+   "index": 23,
+   "part_field": "note",
+   "old": "Begins totaling the cost to the state, starting with the value of school grounds and buildings.",
+   "new": "Totals the cost to the state: school property, annual support, and per-pupil figures.",
+   "anchor": "CHAPTER XX COST TO THE STATE FOR EDUCATION VALUE OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is about land grants, not cost tables",
+   "index": 24,
+   "part_field": "note",
+   "old": "Gives cost tables for annual support and per-pupil figures, then public land grants from Congress and states.",
+   "new": "Covers grants of public land to schools by Congress, the states, and cities.",
+   "anchor": "CHAPTER XXI PUBLIC DONATIONS OF LAND TO SCHOOLS GRANTS BY"
+  }
+ ],
+ "page": {
+  "hook": "A careful social survey asks how American society has regarded the deaf, and what schooling they have been given.",
+  "era": "1910s America, schools for the deaf",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "A plain, expository survey that moves steadily through definitions, statistics, laws, and institutional history, with little narrative drive and long tables near the end.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "deafness",
+   "education",
+   "society",
+   "charity",
+   "citizenship"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Foreword",
+    "recap": "",
+    "note": "",
+    "anchor": "FOREWORD The aim of the present study is to ascertain"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "PART I POSITION OF THE DEAF IN SOCIETY CHAPTER I."
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "PART II PROVISION FOR THE EDUCATION OF THE DEAF VIII."
+   },
+   {
+    "i": 3,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Frames the study as a social-economic inquiry into the state's attitudes, duties, and status toward the deaf.",
+    "anchor": "INTRODUCTION Society as a whole knows little of the deaf,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines 'deaf' and gives census figures on numbers, age of onset, speech ability, and communication.",
+    "anchor": "CHAPTER I THE DEAF IN THE UNITED STATES MEANING OF"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Asks whether deafness is increasing, weighs acquired and congenital causes, and considers prevention.",
+    "anchor": "CHAPTER II THE DEAF AS A PERMANENT ELEMENT OF THE"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Surveys laws and court decisions on the deaf, from discriminatory statutes to protective and aid measures.",
+    "anchor": "CHAPTER III TREATMENT OF THE DEAF BY THE STATE GENERAL"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Assesses the deaf's economic standing: employment, alms-seeking, and homes provided for them.",
+    "anchor": "CHAPTER IV ECONOMIC CONDITION OF THE DEAF EXTENT TO WHICH"
+   },
+   {
+    "i": 8,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Discusses the deaf's social separation from hearing society and the value of their own organizations and papers.",
+    "anchor": "CHAPTER V SOCIAL ORGANIZATION OF THE DEAF SOCIAL CLEAVAGE FROM"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Critiques popular views of the deaf as strange, defective, unhappy, or dependent.",
+    "anchor": "CHAPTER VI POPULAR CONCEPTIONS CONCERNING THE DEAF VIEWED AS A"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Surveys private bodies serving the deaf, including the Volta Bureau, parents' groups, churches, and educators.",
+    "anchor": "CHAPTER VII PRIVATE ORGANIZATIONS INTERESTED IN THE DEAF GENERAL SOCIETIES"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Traces deaf education from ancient views through early European teachers and schools.",
+    "anchor": "CHAPTER VIII THE EDUCATION OF THE DEAF PRIOR TO ITS"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Recounts early American attempts at instruction and the founding of the Hartford school.",
+    "anchor": "CHAPTER IX HISTORY OF EDUCATION OF THE DEAF IN THE"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers state institutions, semi-public and dual schools, governing boards, and provision for deaf-blind and feeble-minded pupils.",
+    "anchor": "CHAPTER X ORGANIZATION OF THE INSTITUTIONS AND GENERAL PROVISIONS ARRANGEMENTS"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Covers day schools: their beginnings, extent, arguments for and against, and evening schools for adults.",
+    "anchor": "CHAPTER XI THE DAY SCHOOL FOR THE DEAF INCEPTION AND"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Covers denominational and private schools: their numbers, management, fees, and pupils.",
+    "anchor": "CHAPTER XII DENOMINATIONAL AND PRIVATE SCHOOLS DENOMINATIONAL SCHOOLS In addition"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Describes Gallaudet College, the national college for the deaf, and how Congress came to establish it.",
+    "anchor": "CHAPTER XIII THE NATIONAL COLLEGE After our review of the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Gives a state-by-state account of when and how each state provided schools and how they are managed.",
+    "anchor": "CHAPTER XIV PROVISION FOR EDUCATION BY STATES Having now considered"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Examines which state constitutions provide for deaf schools and how their wording varies.",
+    "anchor": "CHAPTER XV CONSTITUTIONAL PROVISIONS FOR SCHOOLS EXTENT OF CONSTITUTIONAL PROVISIONS"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Debates whether deaf schools are charitable or educational institutions, with arguments on each side.",
+    "anchor": "CHAPTER XVI QUESTION OF THE CHARITY CONNECTION OF SCHOOLS INSTITUTIONS"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Covers admission rules, fees, transport and clothing support, and age limits for attendance.",
+    "anchor": "CHAPTER XVII PROVISIONS CONCERNING ADMISSION OF PUPILS INTO SCHOOLS RULES"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Examines how many deaf children attend school, why many do not, and the case for compulsory attendance.",
+    "anchor": "CHAPTER XVIII ATTENDANCE IN SCHOOLS THE PROPORTION OF THE DEAF"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Covers methods of instruction: sign language, the rise of the oral method, courses, and industrial training.",
+    "anchor": "CHAPTER XIX METHODS OF INSTRUCTION IN SCHOOLS THE USE OF"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Begins totaling the cost to the state, starting with the value of school grounds and buildings.",
+    "anchor": "CHAPTER XX COST TO THE STATE FOR EDUCATION VALUE OF"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Gives cost tables for annual support and per-pupil figures, then public land grants from Congress and states.",
+    "anchor": "CHAPTER XXI PUBLIC DONATIONS OF LAND TO SCHOOLS GRANTS BY"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Tallies private gifts to schools, concentrated in a few eastern and early institutions and now rare.",
+    "anchor": "CHAPTER XXII PRIVATE BENEFACTIONS TO SCHOOLS DONATIONS OF MONEY TO"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Concludes on prevention, education, economic and legal standing, and fraudulent begging; appendices follow.",
+    "anchor": "CHAPTER XXIII CONCLUSIONS WITH RESPECT TO THE WORK FOR THE"
+   }
+  ]
+ }
+}

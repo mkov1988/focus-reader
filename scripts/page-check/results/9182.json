@@ -1,0 +1,141 @@
+{
+ "id": "9182",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era named the wrong setting, Graham's cast line revealed he is the doctor, and one recap misnamed M. Emanuel.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "most of the book is set abroad in Villette, not an English town",
+   "old": "English town, mid-nineteenth century",
+   "new": "Mid-nineteenth century, England and Labassecour"
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "first met as a schoolboy; calling him a doctor gives away Dr. John's identity",
+   "index": 3,
+   "old": "Graham Bretton, a handsome young English doctor, son of Lucy's godmother",
+   "new": "Graham Bretton, the lively teenage son of Lucy's godmother"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the departing teacher is M. Emanuel, not an English master",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Madame Beck announces that the English master is leaving Europe; the pupils weep while Lucy struggles to keep order.",
+   "new": "Madame Beck announces that M. Emanuel is leaving Europe; the pupils weep while Lucy struggles to keep order.",
+   "anchor": "The second paragraph of her address followed, after about two"
+  }
+ ],
+ "page": {
+  "hook": "A quiet young woman is taken into a comfortable household in Bretton, where a new child is about to arrive.",
+  "era": "English town, mid-nineteenth century",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Ornate, digressive and reflective, the book reads slowly, with long talky scenes and inner reflection broken by sharp episodes of intrigue, confrontation and unease.",
+  "pace": 2,
+  "cast": [
+   "Lucy Snowe, a quiet, self-reliant young Englishwoman left without family or fortune",
+   "Paul Emanuel, a fiery, domineering professor of literature at Madame Beck's school",
+   "Madame Beck, the shrewd, watchful directress of a girls' school in Villette",
+   "Graham Bretton, a handsome young English doctor, son of Lucy's godmother",
+   "Paulina Home, a small, intense girl left in Mrs. Bretton's care",
+   "Ginevra Fanshawe, a pretty, vain, flirtatious pupil at Madame Beck's school"
+  ],
+  "themes": [
+   "solitude",
+   "love",
+   "repression",
+   "faith",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Godmother's House",
+    "recap": "Lucy recalls childhood visits to her godmother's peaceful house in Bretton, where a small, grieving child is about to arrive.",
+    "note": "",
+    "anchor": "My godmother lived in a handsome house in the clean"
+   },
+   {
+    "i": 1,
+    "label": "Alone in London",
+    "recap": "Penniless and alone in London, Lucy resolves on a bold new course and takes ship for a foreign country.",
+    "note": "",
+    "anchor": "The next day was the first of March, and when"
+   },
+   {
+    "i": 2,
+    "label": "The Garden Casket",
+    "recap": "At Madame Beck's school, Lucy finds a mysterious casket and note in the garden at dusk and is drawn into a secret.",
+    "note": "",
+    "anchor": "Behind the house at the Rue Fossette there was a"
+   },
+   {
+    "i": 3,
+    "label": "Paul's Demand",
+    "recap": "M. Paul storms in on Lucy in a quiet classroom and insists she take a male role in the school fête's vaudeville.",
+    "note": "",
+    "anchor": "I was stooping to pick up this last, when—firm, fast,"
+   },
+   {
+    "i": 4,
+    "label": "The Pink Dress",
+    "recap": "Mrs. Bretton insists Lucy wear a pink dress to a royal concert, where rivals and acquaintances will be present.",
+    "note": "",
+    "anchor": "One morning, Mrs. Bretton, coming promptly into my room, desired"
+   },
+   {
+    "i": 5,
+    "label": "Reading in Secret",
+    "recap": "Lucy slips away to the garret to read a letter in private, but something unsettling happens there.",
+    "note": "",
+    "anchor": "When all was still in the house; when dinner was"
+   },
+   {
+    "i": 6,
+    "label": "Outing to the Hôtel",
+    "recap": "Lucy and Ginevra attend a public ceremony where M. Paul speaks, followed by a tense dinner at the Hôtel Crécy.",
+    "note": "",
+    "anchor": "The morrow turned out a more lively and busy day"
+   },
+   {
+    "i": 7,
+    "label": "Bench Standoff",
+    "recap": "Paul forces Lucy to the far end of a classroom bench and provokes her with his temper while she silently resists.",
+    "note": "",
+    "anchor": "It was easy to say, “Ne bougez pas;” but how"
+   },
+   {
+    "i": 8,
+    "label": "Defending Paul's Honour",
+    "recap": "Lucy is summoned to answer two sneering professors on Paul's behalf, and their uneasy friendship comes under strain.",
+    "note": "",
+    "anchor": "“Oubliez les Professeurs.” So said Madame Beck. Madame Beck was"
+   },
+   {
+    "i": 9,
+    "label": "Lessons Suspended",
+    "recap": "Madame Beck announces that the English master is leaving Europe; the pupils weep while Lucy struggles to keep order.",
+    "note": "",
+    "anchor": "The second paragraph of her address followed, after about two"
+   },
+   {
+    "i": 10,
+    "label": "Last Hours Before Sailing",
+    "recap": "With the ship due in two days, Paul comes to Lucy for a final meeting that may not bring the reassurance she needs.",
+    "note": "",
+    "anchor": "Must I, ere I close, render some account of that"
+   }
+  ]
+ }
+}

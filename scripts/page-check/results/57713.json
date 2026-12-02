@@ -1,0 +1,153 @@
+{
+ "id": "57713",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was a decade off; part 2 and the final part were described from text that comes before where they begin.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "this edition dates from 1916, not the 1920s",
+   "old": "1920s England, medical parasitology",
+   "new": "1910s England, medical parasitology"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens mid-trypanosomes, not with amoebae",
+   "index": 2,
+   "part_field": "label",
+   "old": "Protozoa: Amoebae and Flagellates",
+   "new": "Protozoa: Trypanosomes and Flagellates",
+   "anchor": "The trypanosome was discovered by Chagas[87] in the intestine of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Chagas's trypanosome, not intestinal amoebae",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Surveys parasitic protozoa from intestinal amoebae to flagellates, trypanosomes, Leishmania and the spirochaetes of relapsing fever and syphilis.",
+   "new": "Continues the parasitic flagellates, from Chagas's trypanosome to Leishmania and the spirochaetes of relapsing fever and syphilis.",
+   "anchor": "The trypanosome was discovered by Chagas[87] in the intestine of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the index, not the references",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Lists references by parasite group, followed by an alphabetical subject index and a list of spelling corrections.",
+   "new": "An alphabetical subject index to the parasites, hosts, diseases and topics covered, with a list of spelling corrections.",
+   "anchor": "Abdomen, malignant growth, in, with ascites, _Leydenia gemmipara_ associated with,"
+  }
+ ],
+ "page": {
+  "hook": "A scientific survey of the parasites that live on and inside the human body, from amoebas to worms.",
+  "era": "1920s England, medical parasitology",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Dense, technical and encyclopedic, this reference text moves species by species with measurements, citations and synonyms, and has little narrative drive.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "parasitism",
+   "disease",
+   "classification",
+   "zoology",
+   "medicine"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "The editors explain that this edition revises Braun's earlier German work, with new matter and rewritten sections, and thank their helpers.",
+    "note": "",
+    "anchor": "The English edition of Braun’s “Die Tierischen Parasiten des Menschen,”"
+   },
+   {
+    "i": 1,
+    "label": "On Parasites in General",
+    "recap": "Defines parasites and the forms of parasitism, then traces historical ideas about how parasites originate and develop through their life cycles.",
+    "note": "",
+    "anchor": "By the term PARASITES is understood living organisms which, for"
+   },
+   {
+    "i": 2,
+    "label": "Protozoa: Amoebae and Flagellates",
+    "recap": "Surveys parasitic protozoa from intestinal amoebae to flagellates, trypanosomes, Leishmania and the spirochaetes of relapsing fever and syphilis.",
+    "note": "",
+    "anchor": "The trypanosome was discovered by Chagas[87] in the intestine of"
+   },
+   {
+    "i": 3,
+    "label": "Sporozoa and Malaria",
+    "recap": "Covers coccidia and the blood parasites, with the detailed life cycle of the human malaria parasites, their cultivation, and the Babesia group.",
+    "note": "",
+    "anchor": "The Hæmosporidia are a group of blood parasites, comprising forms"
+   },
+   {
+    "i": 4,
+    "label": "Flukes (Trematodes)",
+    "recap": "Describes the structure, life cycles, distribution and human cases of flukes, including the liver fluke, Clonorchis and Schistosoma.",
+    "note": "",
+    "anchor": "Length 20 to 30 mm., breadth 8 to 13 mm.,"
+   },
+   {
+    "i": 5,
+    "label": "Tapeworms (Cestodes)",
+    "recap": "Sets out tapeworm anatomy and development, then the species found in man, including the hydatid cyst and its diagnosis.",
+    "note": "",
+    "anchor": "Most of the species to be mentioned live in man"
+   },
+   {
+    "i": 6,
+    "label": "Roundworms (Nematodes)",
+    "recap": "Describes nematode anatomy and classification, then human infections such as Strongyloides, filariae, Trichinella and hookworms.",
+    "note": "",
+    "anchor": "Nematodes are as a rule elongated round worms of a"
+   },
+   {
+    "i": 7,
+    "label": "Mites, Ticks and Insects",
+    "recap": "Surveys parasitic arthropods, including mites, ticks, lice, bugs and fleas, and begins the mosquitoes.",
+    "note": "",
+    "anchor": "Males measure 0·117 mm. in length and 0·079 mm. in"
+   },
+   {
+    "i": 8,
+    "label": "Mosquitoes and Biting Flies",
+    "recap": "Gives keys to mosquito genera and describes disease-carrying mosquitoes, sand-flies, tsetse and other biting flies.",
+    "note": "",
+    "anchor": "SECTION A.--Proboscis formed for piercing; metanotum nude. Scutellum simple. I."
+   },
+   {
+    "i": 9,
+    "label": "Effects and Treatment of Parasites",
+    "recap": "Discusses toxic and clinical effects of worms, their symptoms, diagnosis and remedies, and treatment of scabies.",
+    "note": "",
+    "anchor": "It is known to every experienced practitioner that the different"
+   },
+   {
+    "i": 10,
+    "label": "Appendices on Technique",
+    "recap": "Gives recent protozoology findings, culture media formulae, laboratory techniques, and treatments for nematode infections.",
+    "note": "",
+    "anchor": "Comprising Notes on Recent Researches, Formulæ of some Culture Media,"
+   },
+   {
+    "i": 11,
+    "label": "Bibliography and Index",
+    "recap": "Lists references by parasite group, followed by an alphabetical subject index and a list of spelling corrections.",
+    "note": "",
+    "anchor": "Abdomen, malignant growth, in, with ascites, _Leydenia gemmipara_ associated with,"
+   }
+  ]
+ }
+}

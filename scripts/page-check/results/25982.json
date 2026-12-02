@@ -1,0 +1,133 @@
+{
+ "id": "25982",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era was too narrow for tales spanning 1722 to 1816, and one part title gave away the raft mutiny.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the tales run from 1722 (Ashton) to 1816 (Medusa), not just the 1790s",
+   "old": "1790s East Indies and Atlantic",
+   "new": "Eighteenth and early nineteenth centuries"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the title gives away the mutiny before the reader reaches it",
+   "index": 4,
+   "part_field": "label",
+   "old": "Mutiny on the Raft",
+   "new": "Left on the Raft",
+   "anchor": "After the boats had disappeared, the consternation became extreme. All"
+  }
+ ],
+ "page": {
+  "hook": "A Boston mate sails to the East Indies in a collection of tales of shipwreck, mutiny and providential escape.",
+  "era": "1790s East Indies and Atlantic",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "A brisk run of separate wrecks, captivities and mutinies in plain, direct prose, mixing first-hand detail with shorter factual reports, closing with a biography and miscellany.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "shipwreck",
+   "survival",
+   "mutiny",
+   "captivity",
+   "providence"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Sailing Toward the Indies",
+    "recap": "Captain Woodward's account begins as he sails from Boston for the East Indies and takes a post as chief mate on a ship bound for Manila.",
+    "note": "",
+    "anchor": "In the year 1791, Woodward sailed from Boston in the"
+   },
+   {
+    "i": 1,
+    "label": "Chasing the Spanish Fleet",
+    "recap": "Lieutenant Archer's letter tells how HMS Phoenix hunts a sail near Cape Antonio and then nearly drives onto rocks in the dark.",
+    "note": "",
+    "anchor": "Being now tired of our situation, and glad the cruise"
+   },
+   {
+    "i": 2,
+    "label": "The Medusa Sets Sail",
+    "recap": "The account of the French frigate Medusa begins with the expedition leaving Rochefort for Senegal and the frigate sailing out with the other ships.",
+    "note": "",
+    "anchor": "On the 17th of June, at four in the morning,"
+   },
+   {
+    "i": 3,
+    "label": "Reaching the Desert Shore",
+    "recap": "Survivors of the Medusa's boats try to land through breakers on a desert coast, and then face thirst and hardship on the march.",
+    "note": "",
+    "anchor": "We examined them attentively, and soon recognized them to be"
+   },
+   {
+    "i": 4,
+    "label": "Mutiny on the Raft",
+    "recap": "The Medusa's raft carries men through thirst, hunger and despair, and a faction threatens to cut the ropes.",
+    "note": "",
+    "anchor": "After the boats had disappeared, the consternation became extreme. All"
+   },
+   {
+    "i": 5,
+    "label": "Russian Crew on Spitzbergen",
+    "recap": "A Russian whaling vessel is caught in ice near an island, and four men go ashore looking for a shelter.",
+    "note": "",
+    "anchor": "In the year 1743, a merchant of Mesen, in Russia,"
+   },
+   {
+    "i": 6,
+    "label": "Night Wreck in the Archipelago",
+    "recap": "A British sloop carrying dispatches runs through the Greek islands in darkness and strikes a hidden rock.",
+    "note": "",
+    "anchor": "A misunderstanding having originated between the Court of Great Britain,"
+   },
+   {
+    "i": 7,
+    "label": "Slave Ship Letter",
+    "recap": "A letter from Philadelphia describes a slave ship battered by a storm, with choked pumps and a desperate crew.",
+    "note": "",
+    "anchor": "The following extract of a letter from Philadelphia, dated November"
+   },
+   {
+    "i": 8,
+    "label": "Ashton Taken by Pirates",
+    "recap": "Philip Ashton's schooner is seized in harbor and he is pressed into Ned Low's pirate crew, refusing to sign their articles.",
+    "note": "",
+    "anchor": "On Friday the 15th of June 1722, after being out"
+   },
+   {
+    "i": 9,
+    "label": "Convoy Scattered in Gale",
+    "recap": "Admiral Graves leads a battered West Indies convoy home until a fierce storm scatters the ships and strikes the flagship Ramillies.",
+    "note": "",
+    "anchor": "Admiral (afterwards Lord) Graves having requested leave to return to"
+   },
+   {
+    "i": 10,
+    "label": "Ship Lost in Ice",
+    "recap": "A merchant ship bound for Newfoundland strikes ice, and nine men row away in a small boat after the captain refuses to leave.",
+    "note": "",
+    "anchor": "We sailed from Plymouth under convoy of H. B. Majesty's"
+   },
+   {
+    "i": 11,
+    "label": "Joshua Barney's Early Career",
+    "recap": "A boy apprenticed to the sea rises to command at sixteen, with early years of captures, imprisonments and escapes.",
+    "note": "",
+    "anchor": "No old Triton who has passed his calms under the"
+   }
+  ]
+ }
+}

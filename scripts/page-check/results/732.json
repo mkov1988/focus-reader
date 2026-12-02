@@ -1,0 +1,156 @@
+{
+ "id": "732",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook covered only the first chapter, two part titles were cut off, and two chapter notes put the division of the empire in the wrong chapter.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "covers only the first chapter; the volume runs through Constantine, Julian, Valens and the Goths",
+   "old": "Gibbon examines how Rome treated its Christians from Nero's time to Constantine, weighing the causes of persecution.",
+   "new": "Gibbon's history traces Rome from Constantine's conversion and new capital through Julian's pagan revival to the Gothic disaster, weighing faith, power and decline."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter XVI — Conduct Towards The Christians, From Nero To",
+   "new": "Chapter XVI — Conduct Towards The Christians, From Nero To Constantine.—Part II",
+   "anchor": "Chapter XVI: Conduct Towards The Christians, From Nero To Constantine.—Part II. History, which undertakes to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the division and the defeat of Magnentius belong to the previous chapter",
+   "index": 3,
+   "part_field": "note",
+   "old": "Constantine's sons divide the empire after a family massacre; Constantius defeats Magnentius, executes Gallus, and makes Julian Caesar in Gaul.",
+   "new": "Constantius rules alone: the rise and fall of Gallus, Julian's elevation as Caesar, Sarmatian and Persian wars, and Julian's victories in Gaul.",
+   "anchor": "Chapter XIX: Constantius Sole Emperor.—Part I. Constantius Sole Emperor.—Elevation And Death Of Gallus.— Danger And Elevation Of Julian.—Sarmatian And Persian Wars.—Victories Of Julian In Gaul. The divided provinces of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter XXV — Reigns Of Jovian And Valentinian, Division Of The",
+   "new": "Chapter XXV — Reigns Of Jovian And Valentinian, Division Of The Empire.—Part I",
+   "anchor": "Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The Empire.—Part I. The Government And Death Of Jovian.—Election Of Valentinian, Who Associates His Brother Valens, And Makes The Final Division Of The Eastern And Western Empires.— Revolt Of Procopius.—Civil And Ecclesiastical Administration.—Germany. —Britain.—Africa.—The East.— The Danube.—Death Of Valentinian.—His Two Sons, Gratian And Valentinian II., Succeed To The Western Empire. The"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 2,
+   "part_field": "note",
+   "kind": "mismatch",
+   "why": "leaves out the division among the sons and the civil war, which this chapter covers",
+   "new": "Weighs Constantine's character, the fate of Crispus and Fausta, the Gothic war, his death, the division among his sons, and the civil war won by Constantius."
+  }
+ ],
+ "page": {
+  "hook": "Gibbon examines how Rome treated its Christians from Nero's time to Constantine, weighing the causes of persecution.",
+  "era": "Imperial Rome, Christian persecution and Constantine",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "philosophical"
+  ],
+  "pacing": "Learned, ornate and digressive, moving by broad surveys and long argued passages with heavy footnotes, though the military and political episodes pick up speed.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "religion",
+   "empire",
+   "power",
+   "persecution",
+   "decline"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter XVI — Conduct Towards The Christians, From Nero To",
+    "recap": "",
+    "note": "Surveys Christian persecution from Nero to Diocletian, weighing evidence, motives, martyrdom, and the final edict of toleration.",
+    "anchor": "Chapter XVI: Conduct Towards The Christians, From Nero To Constantine.—Part II. History, which undertakes to"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XVII — Foundation Of Constantinople.—Part I",
+    "recap": "",
+    "note": "Constantine founds his new capital on Byzantium; covers its geography, buildings, population, and the new administrative and military order.",
+    "anchor": "Chapter XVII: Foundation Of Constantinople.—Part I. Foundation Of Constantinople.—Political System Constantine, And His Successors.—Military Discipline.—The Palace.—The Finances. The unfortunate Licinius"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XVIII — Character Of Constantine And His Sons.—Part I",
+    "recap": "",
+    "note": "Weighs Constantine's character across his reign and recounts the family rivalries ending in the deaths of Crispus and Fausta.",
+    "anchor": "Chapter XVIII: Character Of Constantine And His Sons.—Part I. Character Of Constantine.—Gothic War.—Death Of Constantine.—Division Of The Empire Among His Three Sons.— Persian War.—Tragic Deaths Of Constantine The Younger And Constans.—Usurpation Of Magnentius.—Civil War.—Victory Of Constantius. The character of the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XIX — Constantius Sole Emperor.—Part I",
+    "recap": "",
+    "note": "Constantine's sons divide the empire after a family massacre; Constantius defeats Magnentius, executes Gallus, and makes Julian Caesar in Gaul.",
+    "anchor": "Chapter XIX: Constantius Sole Emperor.—Part I. Constantius Sole Emperor.—Elevation And Death Of Gallus.— Danger And Elevation Of Julian.—Sarmatian And Persian Wars.—Victories Of Julian In Gaul. The divided provinces of the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XX — Conversion Of Constantine.—Part I",
+    "recap": "",
+    "note": "Weighs the uncertain date and motives of Constantine's conversion, the vision of the cross, and the church's privileges.",
+    "anchor": "Chapter XX: Conversion Of Constantine.—Part I. The Motives, Progress, And Effects Of The Conversion Of Constantine.—Legal Establishment And Constitution Of The Christian Or Catholic Church. The public establishment of Christianity"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XXI — Persecution Of Heresy, State Of The Church.—Part I",
+    "recap": "",
+    "note": "Covers Constantine's persecution of heretics, the Donatist schism, the Arian dispute, Athanasius's struggles, and the slow decline of paganism.",
+    "anchor": "Chapter XXI: Persecution Of Heresy, State Of The Church.—Part I. Persecution Of Heresy.—The Schism Of The Donatists.—The Arian Controversy.—Athanasius.—Distracted State Of The Church And Empire Under Constantine And His Sons.— Toleration Of Paganism. The grateful"
+   },
+   {
+    "i": 6,
+    "label": "Chapter XXII — Julian Declared Emperor.—Part I",
+    "recap": "",
+    "note": "Julian is proclaimed Augustus by the Gallic legions; Constantius dies and Julian begins reforming court and administration.",
+    "anchor": "Chapter XXII: Julian Declared Emperor.—Part I. Julian Is Declared Emperor By The Legions Of Gaul.—His March And Success.—The Death Of Constantius.—Civil Administration Of Julian. While"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XXIII — Reign Of Julian.—Part I",
+    "recap": "",
+    "note": "Julian's pagan beliefs and his attempt to restore the old worship, including the failed rebuilding of the Jerusalem temple.",
+    "anchor": "Chapter XXIII: Reign Of Julian.—Part I. The Religion Of Julian.—Universal Toleration.—He Attempts To Restore And Reform The Pagan Worship—To Rebuild The Temple Of Jerusalem—His Artful Persecution Of The Christians.—Mutual Zeal And Injustice. The character of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XXIV — The Retreat And Death Of Julian.—Part I",
+    "recap": "",
+    "note": "Julian's stay at Antioch, his Persian campaign across Assyria, the burning of his fleet, the retreat, and his death.",
+    "anchor": "Chapter XXIV: The Retreat And Death Of Julian.—Part I. Residence Of Julian At Antioch.—His Successful Expedition Against The Persians.—Passage Of The Tigris—The Retreat And Death Of Julian.—Election Of Jovian.—He Saves The Roman Army By A Disgraceful Treaty. The philosophical fable"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XXV — Reigns Of Jovian And Valentinian, Division Of The",
+    "recap": "",
+    "note": "Jovian's humiliating peace and death, Valentinian's election, the division of the empire, and the revolt of Procopius.",
+    "anchor": "Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The Empire.—Part I. The Government And Death Of Jovian.—Election Of Valentinian, Who Associates His Brother Valens, And Makes The Final Division Of The Eastern And Western Empires.— Revolt Of Procopius.—Civil And Ecclesiastical Administration.—Germany. —Britain.—Africa.—The East.— The Danube.—Death Of Valentinian.—His Two Sons, Gratian And Valentinian II., Succeed To The Western Empire. The"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XXVI — Progress Of The Huns.—Part I",
+    "recap": "",
+    "note": "Describes the pastoral Scythian peoples, the Huns' westward push, the Goths' crossing of the Danube, and the defeat at Hadrianople.",
+    "anchor": "Chapter XXVI: Progress of The Huns.—Part I. Manners Of The Pastoral Nations.—Progress Of The Huns, From China To Europe.—Flight Of The Goths.—They Pass The Danube.—Gothic War.—Defeat And Death Of Valens.—Gratian Invests Theodosius With The Eastern Empire.—His Character And Success.—Peace And Settlement Of The Goths. In"
+   }
+  ]
+ }
+}

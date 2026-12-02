@@ -1,0 +1,217 @@
+{
+ "id": "733",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era covered only the start of the volume; the first part was the contents list; four titles were cut off; two notes had small factual errors.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "covers only the first chapters; the volume runs to the end of the Western Empire",
+   "old": "Gibbon recounts the civil wars of Emperor Theodosius and the long decline of Roman paganism.",
+   "new": "Gibbon traces the Western Empire's collapse, from Theodosius and Alaric's Goths to Attila, the Vandals, Odoacer and Clovis's Franks."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "volume runs from the late fourth to around 500",
+   "old": "Fourth-century Rome, civil wars and paganism",
+   "new": "Late fourth to early sixth century"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is the volume's contents list, not Chapter XXX",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter XXX — Revolt Of The Goths.—Part I",
+   "new": "Contents",
+   "anchor": "Chapter XXX: Revolt Of The Goths.—Part I. Revolt Of The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text there is the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "Gothic revolt, the plunder of Greece, and the invasions of Italy by Alaric and Radagaisus, ending with Stilicho's repulse.",
+   "new": "A list of the volume's chapters and the subjects each covers.",
+   "anchor": "Chapter XXX: Revolt Of The Goths.—Part I. Revolt Of The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter XXIX — Division Of Roman Empire Between Sons Of",
+   "new": "Chapter XXIX — Division Of Roman Empire Between Sons Of Theodosius",
+   "anchor": "Chapter XXIX: Division Of Roman Empire Between Sons Of Theodosius.—Part I. Final Division Of The Roman Empire Between The Sons Of Theodosius.—Reign Of Arcadius And Honorius—Administration Of Rufinus And Stilicho.—Revolt And Defeat Of Gildo In Africa. The genius of Rome"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Constantine's fall is in the next chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "Alaric's Gothic revolt and sack of Greece, Stilicho's campaigns, and the fall of Radagaisus and Constantine.",
+   "new": "Alaric's revolt and plunder of Greece, the invasions of Italy by Alaric and Radagaisus, Constantine's usurpation, and Stilicho's fall.",
+   "anchor": "Chapter XXX: Revolt Of The Goths.—Part I. Revolt Of The Goths.—They Plunder Greece.—Two Great Invasions Of Italy By Alaric And Radagaisus.—They Are Repulsed By Stilicho.—The Germans Overrun Gaul.—Usurpation Of Constantine In The West.—Disgrace And Death Of Stilicho. If the subjects"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter XXXI — Invasion Of Italy, Occupation Of Territories By",
+   "new": "Chapter XXXI — Invasion Of Italy, Occupation Of Territories By Barbarians",
+   "anchor": "Chapter XXXI: Invasion Of Italy, Occupation Of Territories By Barbarians.—Part I. Invasion Of Italy By Alaric.—Manners Of The Roman Senate And People.—Rome Is Thrice Besieged, And At Length Pillaged, By The Goths.—Death Of Alaric.—The Goths Evacuate Italy.—Fall Of Constantine.—Gaul And Spain Are Occupied By The Barbarians. —Independence Of Britain. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 6,
+   "part_field": "label",
+   "old": "Chapter XXXII — Emperors Arcadius, Eutropius, Theodosius Ii.—Part",
+   "new": "Chapter XXXII — Emperors Arcadius, Eutropius, Theodosius II",
+   "anchor": "Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.—Part I. Arcadius Emperor Of The East.—Administration And Disgrace Of Eutropius.—Revolt Of Gainas.—Persecution Of St. John Chrysostom.—Theodosius II. Emperor Of The East.—His Sister Pulcheria.—His Wife Eudocia.—The Persian War, And Division Of Armenia. The division"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Attila withdrew from Gaul, then invaded Italy the next year",
+   "index": 9,
+   "part_field": "note",
+   "old": "Attila's invasion of Gaul, the siege of Orleans, the battle of Chalons, and his retreat into Italy.",
+   "new": "Attila's invasion of Gaul, the siege of Orleans, the battle of Chalons, his invasion of Italy, and the deaths of Attila, Aetius and Valentinian.",
+   "anchor": "Chapter XXXV: Invasion By Attila.—Part I. Invasion Of Gaul By Attila.—He Is Repulsed By Ætius And The Visigoths.—Attila Invades And Evacuates Italy.—The Deaths Of Attila, Ætius, And Valentinian The Third. It was the opinion of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter XXXVII — Conversion Of The Barbarians To",
+   "new": "Chapter XXXVII — Conversion Of The Barbarians To Christianity",
+   "anchor": "Chapter XXXVII: Conversion Of The Barbarians To Christianity.—Part I. Origin Progress, And Effects Of The Monastic Life.— Conversion Of The Barbarians To Christianity And Arianism.— Persecution Of The Vandals In Africa.—Extinction Of Arianism Among The Barbarians. The indissoluble connection of"
+  }
+ ],
+ "page": {
+  "hook": "Gibbon recounts the civil wars of Emperor Theodosius and the long decline of Roman paganism.",
+  "era": "Fourth-century Rome, civil wars and paganism",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "philosophical"
+  ],
+  "pacing": "Dense, ornate and heavily footnoted, this history moves steadily through political and religious events, with brisk siege and battle passages amid long, learned digressions.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "decline",
+   "religion",
+   "empire",
+   "barbarians",
+   "power"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter XXX — Revolt Of The Goths.—Part I",
+    "recap": "",
+    "note": "Gothic revolt, the plunder of Greece, and the invasions of Italy by Alaric and Radagaisus, ending with Stilicho's repulse.",
+    "anchor": "Chapter XXX: Revolt Of The Goths.—Part I. Revolt Of The"
+   },
+   {
+    "i": 1,
+    "label": "Chapter XXVII — Civil Wars, Reign Of Theodosius.—Part Ii",
+    "recap": "",
+    "note": "Arian rule and Gregory Nazianzen at Constantinople, the Nicene restoration, and Theodosius's edicts against heretics.",
+    "anchor": "Chapter XXVII: Civil Wars, Reign Of Theodosius.—Part II. Constantinople was"
+   },
+   {
+    "i": 2,
+    "label": "Chapter XXVIII — Destruction Of Paganism.—Part I",
+    "recap": "",
+    "note": "The struggle over the altar of Victory, the senate's vote against Jupiter, and Symmachus's appeal to restore paganism.",
+    "anchor": "Chapter XXVIII: Destruction Of Paganism.—Part I. Final Destruction Of Paganism.—Introduction Of The Worship Of Saints, And Relics, Among The Christians. The ruin of Paganism, in"
+   },
+   {
+    "i": 3,
+    "label": "Chapter XXIX — Division Of Roman Empire Between Sons Of",
+    "recap": "",
+    "note": "The empire divided between Arcadius and Honorius, the fall of Rufinus, and Stilicho's rise in the West.",
+    "anchor": "Chapter XXIX: Division Of Roman Empire Between Sons Of Theodosius.—Part I. Final Division Of The Roman Empire Between The Sons Of Theodosius.—Reign Of Arcadius And Honorius—Administration Of Rufinus And Stilicho.—Revolt And Defeat Of Gildo In Africa. The genius of Rome"
+   },
+   {
+    "i": 4,
+    "label": "Chapter XXX — Revolt Of The Goths.—Part I",
+    "recap": "",
+    "note": "Alaric's Gothic revolt and sack of Greece, Stilicho's campaigns, and the fall of Radagaisus and Constantine.",
+    "anchor": "Chapter XXX: Revolt Of The Goths.—Part I. Revolt Of The Goths.—They Plunder Greece.—Two Great Invasions Of Italy By Alaric And Radagaisus.—They Are Repulsed By Stilicho.—The Germans Overrun Gaul.—Usurpation Of Constantine In The West.—Disgrace And Death Of Stilicho. If the subjects"
+   },
+   {
+    "i": 5,
+    "label": "Chapter XXXI — Invasion Of Italy, Occupation Of Territories By",
+    "recap": "",
+    "note": "Alaric's invasions of Italy, his march on Rome, the siege and sack of the city, and the usurpers that followed.",
+    "anchor": "Chapter XXXI: Invasion Of Italy, Occupation Of Territories By Barbarians.—Part I. Invasion Of Italy By Alaric.—Manners Of The Roman Senate And People.—Rome Is Thrice Besieged, And At Length Pillaged, By The Goths.—Death Of Alaric.—The Goths Evacuate Italy.—Fall Of Constantine.—Gaul And Spain Are Occupied By The Barbarians. —Independence Of Britain. The"
+   },
+   {
+    "i": 6,
+    "label": "Chapter XXXII — Emperors Arcadius, Eutropius, Theodosius Ii.—Part",
+    "recap": "",
+    "note": "The eastern empire under Arcadius and the rise and corrupt rule of the eunuch Eutropius.",
+    "anchor": "Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II.—Part I. Arcadius Emperor Of The East.—Administration And Disgrace Of Eutropius.—Revolt Of Gainas.—Persecution Of St. John Chrysostom.—Theodosius II. Emperor Of The East.—His Sister Pulcheria.—His Wife Eudocia.—The Persian War, And Division Of Armenia. The division"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XXXIII — Conquest Of Africa By The Vandals.—Part I",
+    "recap": "",
+    "note": "The Western succession after Honorius, Placidia's regency, the rivalry of Aetius and Boniface, and the Vandal crossing into Africa.",
+    "anchor": "Chapter XXXIII: Conquest Of Africa By The Vandals.—Part I. Death Of Honorius.—Valentinian III.—Emperor Of The East. —Administration Of His Mother Placidia—Ætius And Boniface.—Conquest Of Africa By The Vandals. During a"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XXXIV — Attila.—Part I",
+    "recap": "",
+    "note": "Attila's character, court and religion, the treaties he forced on the East, and Maximin's embassy to his camp.",
+    "anchor": "Chapter XXXIV: Attila.—Part I. The Character, Conquests, And Court Of Attila, King Of The Huns.—Death Of Theodosius The Younger.—Elevation Of Marcian To The Empire Of The East. The Western world"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XXXV — Invasion By Attila.—Part I",
+    "recap": "",
+    "note": "Attila's invasion of Gaul, the siege of Orleans, the battle of Chalons, and his retreat into Italy.",
+    "anchor": "Chapter XXXV: Invasion By Attila.—Part I. Invasion Of Gaul By Attila.—He Is Repulsed By Ætius And The Visigoths.—Attila Invades And Evacuates Italy.—The Deaths Of Attila, Ætius, And Valentinian The Third. It was the opinion of"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XXXVI — Total Extinction Of The Western Empire.—Part I",
+    "recap": "",
+    "note": "The Western decline through Maximus, Avitus and Majorian, Genseric's raids, and the failed Eastern expedition against Carthage.",
+    "anchor": "Chapter XXXVI: Total Extinction Of The Western Empire.—Part I. Sack Of Rome By Genseric, King Of The Vandals.—His Naval Depredations.—Succession Of The Last Emperors Of The West, Maximus, Avitus, Majorian, Severus, Anthemius, Olybrius, Glycerius, Nepos, Augustulus.—Total Extinction Of The Western Empire.—Reign Of Odoacer, The First Barbarian King Of Italy. The"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XXXVII — Conversion Of The Barbarians To",
+    "recap": "",
+    "note": "The origins of monasticism, the Gothic conversion under Ulphilas, and the Arian persecution in Vandal Africa.",
+    "anchor": "Chapter XXXVII: Conversion Of The Barbarians To Christianity.—Part I. Origin Progress, And Effects Of The Monastic Life.— Conversion Of The Barbarians To Christianity And Arianism.— Persecution Of The Vandals In Africa.—Extinction Of Arianism Among The Barbarians. The indissoluble connection of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XXXVIII — Reign Of Clovis.—Part I",
+    "recap": "",
+    "note": "Clovis's rise: Syagrius, the Alemanni, Burgundy and the Visigoths, then Frankish law and society, and Rome's decline.",
+    "anchor": "Chapter XXXVIII: Reign Of Clovis.—Part I. Reign And Conversion Of Clovis.—His Victories Over The Alemanni, Burgundians, And Visigoths.—Establishment Of The French Monarchy In Gaul.—Laws Of The Barbarians.—State Of The Romans.—The Visigoths Of Spain.—Conquest Of Britain By The Saxons. The Gauls,"
+   }
+  ]
+ }
+}

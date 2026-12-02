@@ -1,0 +1,95 @@
+{
+ "id": "3825",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era described only the first scene's rainy night rather than the book's period; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "describes only the opening scene, not the book's period",
+   "old": "London, a rainy summer night",
+   "new": "Edwardian London, early 1900s"
+  }
+ ],
+ "page": {
+  "hook": "A rain-soaked London night finds a crowd sheltering under a church portico, and one stranger scribbling in a notebook.",
+  "era": "London, a rainy summer night",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "philosophical"
+  ],
+  "pacing": "Brisk scenes of sharp, witty dialogue keep the play moving, though the long preface and the explanatory afterword slow the reading at either end.",
+  "pace": 4,
+  "cast": [
+   "Eliza Doolittle, a Covent Garden flower girl with a cockney accent who wants to speak like a lady",
+   "Henry Higgins, a phonetics professor who boasts he can place anyone's origins by their speech",
+   "Colonel Pickering, an elderly officer and student of Indian dialects who comes to meet Higgins",
+   "Freddy Eynsford Hill, a young man in evening dress sent to find a cab in the rain",
+   "Alfred Doolittle, Eliza's dustman father, who turns up wanting money",
+   "Mrs Higgins, Henry's mother, a cultivated woman who presides over her Chelsea drawing-room"
+  ],
+  "themes": [
+   "class",
+   "language",
+   "transformation",
+   "independence",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Rain in Covent Garden",
+    "recap": "A sudden downpour drives strangers under a church portico, where a flower girl pleads for sales and a man nearby is noting down everyone's speech.",
+    "note": "",
+    "anchor": "Covent Garden at 11.15 p.m. Torrents of heavy summer rain."
+   },
+   {
+    "i": 1,
+    "label": "Morning in Wimpole Street",
+    "recap": "Higgins shows his phonetics laboratory to a visiting colonel, and an unexpected young caller arrives, asking to pay for lessons.",
+    "note": "",
+    "anchor": "Next day at 11 a.m. Higgins’s laboratory in Wimpole Street."
+   },
+   {
+    "i": 2,
+    "label": "Terms of the Lessons",
+    "recap": "Eliza haggles over the fee, and Higgins, goaded by a challenge from Pickering, stakes a bet that he can pass her off as a duchess.",
+    "note": "",
+    "anchor": "HIGGINS. Come back to business. How much do you propose"
+   },
+   {
+    "i": 3,
+    "label": "At-Home Day in Chelsea",
+    "recap": "Higgins turns up at his mother's gathering with his pupil in tow, a risky outing for a household with other guests.",
+    "note": "",
+    "anchor": "It is Mrs. Higgins’s at-home day. Nobody has yet arrived."
+   },
+   {
+    "i": 4,
+    "label": "Midnight in the Laboratory",
+    "recap": "After a long and demanding evening, Eliza presses Higgins about her future, and the conversation turns bitter.",
+    "note": "",
+    "anchor": "The Wimpole Street laboratory. Midnight. Nobody in the room. The"
+   },
+   {
+    "i": 5,
+    "label": "An Unexpected Caller",
+    "recap": "Eliza has left the house, and the anxious men turn to Mrs Higgins for help, until a furious visitor arrives.",
+    "note": "",
+    "anchor": "Mrs. Higgins’s drawing-room. She is at her writing-table as before."
+   },
+   {
+    "i": 6,
+    "label": "The Afterword",
+    "recap": "The author steps in to explain what becomes of Eliza and why her story does not follow the romantic ending readers might expect.",
+    "note": "",
+    "anchor": "The rest of the story need not be shown in"
+   }
+  ]
+ }
+}

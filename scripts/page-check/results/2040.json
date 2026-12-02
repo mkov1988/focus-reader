@@ -1,0 +1,162 @@
+{
+ "id": "2040",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed one factual slip about his family, two recaps that gave away outcomes (Ann, the Malay), and a final part title that implied success.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "only his father died; his mother was alive",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Orphaned early and passed between schools and guardians, the writer becomes famous among his masters for his Greek.",
+   "new": "Left fatherless at seven and passed between schools and guardians, the writer becomes famous among his masters for his Greek.",
+   "anchor": "My father died when I was about seven years old, and left me"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals he never finds Ann",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Back in London he hunts everywhere for the friend who saved him, and finds that a single street can separate people forever.",
+   "new": "Back in London he hunts everywhere for the friend who saved him, asking anyone who might know where she has gone.",
+   "anchor": "Meantime, what had become of poor Ann? For her I have reserved my"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the Malay's visit ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A traveller in a turban appears at his mountain cottage, and the visit ends with a gift he immediately regrets giving.",
+   "new": "A traveller in a turban appears at his mountain cottage, and the writer must play host to a man with whom he shares no language.",
+   "anchor": "One day a Malay knocked at my door. What business a Malay could"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title implies he succeeds in breaking free",
+   "index": 11,
+   "part_field": "label",
+   "old": "Breaking the chain",
+   "new": "A choice of two evils",
+   "anchor": "I saw that I must die if I continued the opium. I determined,"
+  }
+ ],
+ "page": {
+  "hook": "A runaway schoolboy starves through a London winter, then finds a shilling bottle that sells paradise and charges everything back.",
+  "era": "Early 1800s England and Wales",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Slow, ornate and constantly digressive, with long classical asides and arguments interrupting the story, then flaring into some of the most vivid prose in English.",
+  "pace": 1,
+  "cast": [
+   "The narrator, a precociously learned schoolboy turned philosopher, proud, ill and unable to stop talking",
+   "Ann of Oxford Street, a poor girl not yet sixteen who shares her last coins with him",
+   "A neglected child who has been living alone in an empty London house and is afraid of ghosts",
+   "The head-master and the guardian whose quarrel drives the boy to run away",
+   "An unnamed druggist near the Pantheon, remembered ever after as something more than mortal"
+  ],
+  "themes": [
+   "memory",
+   "addiction",
+   "dreams",
+   "poverty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A boy and his Greek",
+    "recap": "Orphaned early and passed between schools and guardians, the writer becomes famous among his masters for his Greek.",
+    "note": "",
+    "anchor": "My father died when I was about seven years old, and left me"
+   },
+   {
+    "i": 1,
+    "label": "The last evening",
+    "recap": "On his final night at school he bows to the old head-master, certain he will never see the man again.",
+    "note": "",
+    "anchor": "On the evening before I left —— for ever, I grieved when the ancient"
+   },
+   {
+    "i": 2,
+    "label": "The runaway trunk",
+    "recap": "A heavy trunk full of books has to be carried past the head-master's bedroom door, with almost catastrophic results.",
+    "note": "",
+    "anchor": "I had a trunk of immense weight, for, besides my clothes, it contained"
+   },
+   {
+    "i": 3,
+    "label": "Hunger in London",
+    "recap": "He reaches London and endures sixteen weeks of real starvation, sleeping mostly in the open air.",
+    "note": "",
+    "anchor": "Soon after this I contrived, by means which I must omit for want"
+   },
+   {
+    "i": 4,
+    "label": "Kindness on the steps",
+    "recap": "Faint on a doorstep in Soho Square, he is saved by a young street companion who spends her own scant money on him.",
+    "note": "",
+    "anchor": "One night, when we were pacing slowly along Oxford Street, and after a"
+   },
+   {
+    "i": 5,
+    "label": "Night on the mail-coach",
+    "recap": "On the outside of a night mail he keeps falling against a stranger, whose manner changes completely once he explains himself.",
+    "note": "",
+    "anchor": "It was past eight o'clock when I reached the Gloucester Coffee-house, and the"
+   },
+   {
+    "i": 6,
+    "label": "Searching the great city",
+    "recap": "Back in London he hunts everywhere for the friend who saved him, and finds that a single street can separate people forever.",
+    "note": "",
+    "anchor": "Meantime, what had become of poor Ann? For her I have reserved my"
+   },
+   {
+    "i": 7,
+    "label": "A rainy Sunday",
+    "recap": "Racked by twenty days of face pain, he is told to try opium and walks into a druggist's shop off Oxford Street.",
+    "note": "",
+    "anchor": "It is so long since I first took opium that if it had"
+   },
+   {
+    "i": 8,
+    "label": "Opera nights",
+    "recap": "For years he allows himself a measured debauch of laudanum every few weeks, usually spent in the opera gallery for five shillings.",
+    "note": "",
+    "anchor": "No, as I have said, I seldom drank laudanum, at that time, more"
+   },
+   {
+    "i": 9,
+    "label": "A stranger at the door",
+    "recap": "A traveller in a turban appears at his mountain cottage, and the visit ends with a gift he immediately regrets giving.",
+    "note": "",
+    "anchor": "One day a Malay knocked at my door. What business a Malay could"
+   },
+   {
+    "i": 10,
+    "label": "Dreams turn to water",
+    "recap": "The vast dream-architecture gives way to lakes, then to oceans, and finally to something far harder to bear.",
+    "note": "",
+    "anchor": "To my architecture succeeded dreams of lakes and silvery expanses of water"
+   },
+   {
+    "i": 11,
+    "label": "Breaking the chain",
+    "recap": "Facing a choice between two evils, he cuts his daily dose down step by step and describes what that cost him.",
+    "note": "",
+    "anchor": "I saw that I must die if I continued the opium. I determined,"
+   }
+  ]
+ }
+}

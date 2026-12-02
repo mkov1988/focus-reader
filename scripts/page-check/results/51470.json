@@ -1,0 +1,230 @@
+{
+ "id": "51470",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook was too narrow, notes for parts 3-7 were shifted onto the wrong chapters, and parts 8-12 had no notes.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume covers English and French colonies alike, not just Canada and Louisiana",
+   "old": "Canada and Louisiana in the French colonial era, with maps and illustrations.",
+   "new": "A scholarly collaborative history of English and French rivalry in North America from 1689 to 1763, colony by colony, with critical essays on sources."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents entry for Chapter VII on Acadia, not Maryland and Virginia",
+   "index": 3,
+   "part_field": "note",
+   "old": "Maryland's early royal governors and planter society, then Virginia's governors from Culpepper through Dinwiddie.",
+   "new": "Contents listing for Chapter VII, the seaboard wars in Acadia and Cape Breton, with its illustrations and authorities.",
+   "anchor": "CHAPTER VII. THE WARS ON THE SEABOARD: ACADIA AND CAPE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents entry for Chapter VIII on the great valleys, not the Carolinas",
+   "index": 4,
+   "part_field": "note",
+   "old": "The Carolinas under proprietors and then the crown: settlement, disputes, the Tuscarora war, and the royal takeover.",
+   "new": "Contents listing for Chapter VIII, the struggle for the great valleys of North America, with its illustrations.",
+   "anchor": "CHAPTER VIII. THE STRUGGLE FOR THE GREAT VALLEYS OF NORTH"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here begins Canada and Louisiana, not Georgia",
+   "index": 5,
+   "part_field": "note",
+   "old": "Georgia's founding under the Trustees: Oglethorpe's charter, first settlers, Indian treaty, Savannah, and the Spanish attack on St. Augustine.",
+   "new": "Canada and Louisiana under French rule: governors, fur trade, Iroquois relations, and Mississippi settlement.",
+   "anchor": "CHAPTER I. CANADA AND LOUISIANA. BY ANDREW McFARLAND DAVIS, _American"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here begins New England, not Acadia",
+   "index": 6,
+   "part_field": "note",
+   "old": "Acadia's repeated changes of master, Louisbourg's fortifications, and the 1745 New England capture of Louisbourg.",
+   "new": "New England from Andros's overthrow: the new charter, Phips's expedition, Bellomont, and provincial politics.",
+   "anchor": "CHAPTER II. NEW ENGLAND, 1689-1763. BY JUSTIN WINSOR, _The Editor_."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here begins the Middle Colonies, not the Ohio valley",
+   "index": 7,
+   "part_field": "note",
+   "old": "Opens the rivalry for the Ohio and St. Lawrence valleys, through Washington's first clash with the French at Jumonville's defeat.",
+   "new": "Middle colonies: Leisler's rebellion in New York, religious restrictions, assembly struggles, and the Zenger trial.",
+   "anchor": "CHAPTER III. THE MIDDLE COLONIES. BY BERTHOLD FERNOW, _Keeper of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Maryland as a royal province and its planter society, then Virginia's governors.",
+   "anchor": "CHAPTER IV. MARYLAND AND VIRGINIA. BY JUSTIN WINSOR, _The Editor_."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "The Carolinas under proprietors and then the crown: settlement, disputes, and Indian wars.",
+   "anchor": "CHAPTER V. THE CAROLINAS. BY PROFESSOR WILLIAM J. RIVERS. NORTH"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Georgia's founding under the Trustees, 1733-1752: Oglethorpe, Savannah, and conflict with Spanish Florida.",
+   "anchor": "CHAPTER VI. THE ENGLISH COLONIZATION OF GEORGIA. 1733-1752. BY CHARLES"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Acadia and Cape Breton: repeated changes of master, Louisbourg, and the seaboard wars.",
+   "anchor": "CHAPTER VII. THE WARS ON THE SEABOARD: THE STRUGGLE IN"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "French and English rivalry for the St. Lawrence, Ohio and Mississippi valleys after the peace of Ryswick.",
+   "anchor": "CHAPTER VIII. THE STRUGGLE FOR THE GREAT VALLEYS OF NORTH AMERICA. BY JUSTIN WINSOR, _The"
+  }
+ ],
+ "page": {
+  "hook": "Canada and Louisiana in the French colonial era, with maps and illustrations.",
+  "era": "Colonial North America, 1689 to 1763",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Dense, expository history of dates, officials and campaigns, with a livelier stretch around Wolfe at Quebec, then long index and bibliographic notes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "colonization",
+   "war",
+   "empire",
+   "religion",
+   "frontier"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Canada and Louisiana, 1700-1763: fur trade, governors, Iroquois relations, Mississippi settlement, and the French collapse.",
+    "anchor": "CHAPTER I. PAGE CANADA AND LOUISIANA. _Andrew McFarland Davis_ 1"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "New England, 1689-1763: Andros's overthrow, the new charter, Phips's expedition, Bellomont, and Boston's political life.",
+    "anchor": "CHAPTER II. NEW ENGLAND, 1689-1763. _The Editor_ 87 ILLUSTRATIONS: Map"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Middle colonies: New York's Leisler revolt, religious restrictions, assembly struggles, and the Zenger libel trial.",
+    "anchor": "CHAPTER III. MIDDLE COLONIES. _Berthold Fernow_ 189 ILLUSTRATIONS: Autograph of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Maryland's early royal governors and planter society, then Virginia's governors from Culpepper through Dinwiddie.",
+    "anchor": "CHAPTER VII. THE WARS ON THE SEABOARD: ACADIA AND CAPE"
+   },
+   {
+    "i": 4,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Carolinas under proprietors and then the crown: settlement, disputes, the Tuscarora war, and the royal takeover.",
+    "anchor": "CHAPTER VIII. THE STRUGGLE FOR THE GREAT VALLEYS OF NORTH"
+   },
+   {
+    "i": 5,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Georgia's founding under the Trustees: Oglethorpe's charter, first settlers, Indian treaty, Savannah, and the Spanish attack on St. Augustine.",
+    "anchor": "CHAPTER I. CANADA AND LOUISIANA. BY ANDREW McFARLAND DAVIS, _American"
+   },
+   {
+    "i": 6,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Acadia's repeated changes of master, Louisbourg's fortifications, and the 1745 New England capture of Louisbourg.",
+    "anchor": "CHAPTER II. NEW ENGLAND, 1689-1763. BY JUSTIN WINSOR, _The Editor_."
+   },
+   {
+    "i": 7,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Opens the rivalry for the Ohio and St. Lawrence valleys, through Washington's first clash with the French at Jumonville's defeat.",
+    "anchor": "CHAPTER III. THE MIDDLE COLONIES. BY BERTHOLD FERNOW, _Keeper of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV. MARYLAND AND VIRGINIA. BY JUSTIN WINSOR, _The Editor_."
+   },
+   {
+    "i": 9,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V. THE CAROLINAS. BY PROFESSOR WILLIAM J. RIVERS. NORTH"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI. THE ENGLISH COLONIZATION OF GEORGIA. 1733-1752. BY CHARLES"
+   },
+   {
+    "i": 11,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII. THE WARS ON THE SEABOARD: THE STRUGGLE IN"
+   },
+   {
+    "i": 12,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII. THE STRUGGLE FOR THE GREAT VALLEYS OF NORTH AMERICA. BY JUSTIN WINSOR, _The"
+   }
+  ]
+ }
+}

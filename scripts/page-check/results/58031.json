@@ -1,0 +1,239 @@
+{
+ "id": "58031",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed garbled part titles, one mismatched appendix note, and one wrong chapter note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "contents-page number left in title",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter IV — The Assassin 118",
+   "new": "Chapter IV — The Assassin",
+   "anchor": "CHAPTER IV. THE ASSASSIN 118 Ownership and Possession of Assassination"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "contents-page number left in title",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter VIII — The Protection Of The President 425",
+   "new": "Chapter VIII — The Protection Of The President",
+   "anchor": "CHAPTER VIII. THE PROTECTION OF THE PRESIDENT 425 The Nature"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment with a footnote mark",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter VIII — She Did Not Then Know Oswald’S Address In Dallas.[C6-367",
+   "new": "Ruth Paine and the FBI",
+   "anchor": "chapter VIII. She did not then know Oswald’s address in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 11,
+   "part_field": "label",
+   "old": "Chapter II — With The Assistance Of Agent In Charge Sorrels Of The",
+   "new": "Advance Preparations for the Dallas Trip",
+   "anchor": "chapter II. With the assistance of Agent in Charge Sorrels"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text covers passport law, not Oswald's last days",
+   "index": 12,
+   "part_field": "note",
+   "old": "Oswald's Mexico City trip, return to Dallas, job at the Depository, and final days before the assassination.",
+   "new": "The passport and travel rules that applied to Oswald's trips abroad and his return.",
+   "anchor": "section 6. Section 215 of the Immigration and Nationality Act"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Chapter III does not cover the Tippit killing",
+   "index": 15,
+   "part_field": "note",
+   "old": "Source notes on witness accounts of the shots, the Tippit killing, and the rifle evidence.",
+   "new": "Source notes on witness accounts of the shots, the limousine, and the rifle and bullet evidence.",
+   "anchor": "CHAPTER III [C3-1] 3 H 142-143 (Howard L. Brennan); CE"
+  }
+ ],
+ "page": {
+  "hook": "An official commission sets out to investigate how President Kennedy was assassinated in Dallas in 1963.",
+  "era": "1963 Dallas, Texas assassination inquiry",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Dense, formal and procedural, the report moves through testimony, evidence and rebuttals at a slow, even pace, then gives way to appendices and citation notes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "assassination",
+   "evidence",
+   "conspiracy",
+   "security",
+   "justice"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter IV — The Assassin 118",
+    "recap": "",
+    "note": "Evidence tying Oswald to the rifle, the sixth-floor window, the Tippit killing, his arrest, and the earlier attack on Walker.",
+    "anchor": "CHAPTER IV. THE ASSASSIN 118 Ownership and Possession of Assassination"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VIII — The Protection Of The President 425",
+    "recap": "",
+    "note": "Assesses Secret Service performance before the assassination and recommends reforms to presidential protection.",
+    "anchor": "CHAPTER VIII. THE PROTECTION OF THE PRESIDENT 425 The Nature"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Summary of events, findings on the shots and Oswald, Ruby's killing of Oswald, and recommendations.",
+    "anchor": "CHAPTER I Summary and Conclusions The assassination of John Fitzgerald"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Dallas trip, the motorcade, the shooting, treatment at Parkland Hospital, and the autopsy.",
+    "anchor": "CHAPTER II The Assassination This chapter describes President Kennedy’s trip"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Witness accounts, limousine damage, expert rifle and bullet examinations, and the wound evidence.",
+    "anchor": "CHAPTER III The Shots From the Texas School Book Depository In this chapter the Commission"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Evidence that Oswald owned the rifle and brought it to the Depository, plus the Tippit killing and his arrest.",
+    "anchor": "CHAPTER IV The Assassin The preceding chapter has established that"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Oswald's detention, interrogations, the press crush at police headquarters, and his shooting by Jack Ruby.",
+    "anchor": "CHAPTER V Detention and Death of Oswald Lee Harvey Oswald"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Asks whether anyone conspired with Oswald: the motorcade route, rifle entry, Depository window, and escape.",
+    "anchor": "CHAPTER VI Investigation of Possible Conspiracy This chapter sets forth"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII — She Did Not Then Know Oswald’S Address In Dallas.[C6-367",
+    "recap": "",
+    "note": "Oswald's Dallas life before the assassination and the FBI's interviews with Ruth Paine.",
+    "anchor": "chapter VIII. She did not then know Oswald’s address in"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Oswald's background, character, and possible motives, from childhood through defection, Cuba, and the Walker attack.",
+    "anchor": "CHAPTER VII Lee Harvey Oswald: Background and Possible Motives The"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Presidential protection: past assassinations, Secret Service intelligence, FBI handling of Oswald, and motorcade security shortcomings.",
+    "anchor": "CHAPTER VIII The Protection of the President In the 100"
+   },
+   {
+    "i": 11,
+    "label": "Chapter II — With The Assistance Of Agent In Charge Sorrels Of The",
+    "recap": "",
+    "note": "Dallas advance work and Secret Service arrangements for the President's trip.",
+    "anchor": "chapter II. With the assistance of Agent in Charge Sorrels"
+   },
+   {
+    "i": 12,
+    "label": "Section 6",
+    "recap": "",
+    "note": "Oswald's Mexico City trip, return to Dallas, job at the Depository, and final days before the assassination.",
+    "anchor": "section 6. Section 215 of the Immigration and Nationality Act"
+   },
+   {
+    "i": 13,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Finds no improper favoritism in State Department and immigration dealings, but urges stronger handling of returned defectors.",
+    "anchor": "CONCLUSION Investigation of Oswald’s complete dealings with the Department of"
+   },
+   {
+    "i": 14,
+    "label": "Foreword",
+    "recap": "",
+    "note": "Points to the executive order, press release, joint resolution, witness list and procedures in the appendices.",
+    "anchor": "FOREWORD [F-1] Executive Order No. 11130 is set forth as"
+   },
+   {
+    "i": 15,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Source notes on witness accounts of the shots, the Tippit killing, and the rifle evidence.",
+    "anchor": "CHAPTER III [C3-1] 3 H 142-143 (Howard L. Brennan); CE"
+   },
+   {
+    "i": 16,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Source notes on Oswald's rifle, forged papers, and his movements before the assassination.",
+    "anchor": "CHAPTER IV [C4-1] See ch. III. [C4-2] 11 H 207"
+   },
+   {
+    "i": 17,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Source notes on Oswald's custody, Dallas police handling, and Ruby's shooting of Oswald.",
+    "anchor": "CHAPTER V [C5-1] 4 H 152 (Jesse E. Curry); CE"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Source notes on Oswald's Soviet years, his return to the United States, and his Mexico trip.",
+    "anchor": "CHAPTER VI [C6-1] CE 2768, 2772, 2444, 3042, pp. 59,"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Source notes on Oswald's character, his Dallas and New Orleans activities, and his associates.",
+    "anchor": "CHAPTER VII [C7-1] 5 H 394 (Marina Oswald); 2 H"
+   },
+   {
+    "i": 20,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Source notes on presidential protection, Secret Service practice, and FBI handling of Oswald's file.",
+    "anchor": "CHAPTER VIII [C8-1] See app. VII for a fuller discussion"
+   }
+  ]
+ }
+}

@@ -1,0 +1,979 @@
+{
+ "id": "1946",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The first part was a contents list labelled as Book VII and had no note, and four chapter titles were cut off.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is a contents list, not the start of Book VII",
+   "index": 0,
+   "part_field": "label",
+   "old": "Book VII — The Attack",
+   "new": "Contents",
+   "anchor": "BOOK VII. THE ATTACK CHAPTER I. The Attack in Relation"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "A list of the chapter titles in Book VII, on the attack.",
+   "anchor": "BOOK VII. THE ATTACK CHAPTER I. The Attack in Relation"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 94,
+   "part_field": "label",
+   "old": "Chapter XXIX — Defence Of A Theatre Of War (_continued_) Successive",
+   "new": "Chapter XXIX — Defence Of A Theatre Of War (_continued_) Successive Resistance",
+   "anchor": "CHAPTER XXIX. Defence of a Theatre of War (_continued_) Successive Resistance. We have proved, in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 122,
+   "part_field": "label",
+   "old": "Chapter V — Ends In War More Precisely Defined (_continued_) Limited",
+   "new": "Chapter V — Ends In War More Precisely Defined (_continued_) Limited Object",
+   "anchor": "CHAPTER V. Ends in War More Precisely Defined (_continued_) Limited Object In the preceding chapter"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 95,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXX — Defence Of A Theatre Of War (_continued_) When No Decision Is Sought For"
+  },
+  {
+   "field": "part",
+   "index": 111,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XVI — Attack On A Theatre Of War Without The View To A Great Decision"
+  }
+ ],
+ "page": {
+  "hook": "Clausewitz sets out to define the nature of war itself, beginning with what war is and how its ends and means relate.",
+  "era": "Napoleonic-era Europe, military theory",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and abstract, with long argued chapters and many campaign examples, so it reads slowly and rewards patient attention.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "war",
+   "strategy",
+   "politics",
+   "friction",
+   "defence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book VII — The Attack",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK VII. THE ATTACK CHAPTER I. The Attack in Relation"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor's introduction: why Clausewitz matters to German politics, the arms race and national defence.",
+    "anchor": "INTRODUCTION The Germans interpret their new national colours—black, red, and"
+   },
+   {
+    "i": 2,
+    "label": "Preface — To The First Edition",
+    "recap": "",
+    "note": "Widow's preface: how the unfinished manuscript was left and why it was published after his death.",
+    "anchor": "PREFACE TO THE FIRST EDITION It will naturally excite surprise"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I — What Is War?",
+    "recap": "",
+    "note": "War defined as violence pushed to extremes, with disarming the enemy as its aim.",
+    "anchor": "CHAPTER I. What is War? 1. INTRODUCTION. We propose to"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II — Ends And Means In War",
+    "recap": "",
+    "note": "War's aims range from total defeat to limited gains, and fighting is the only means.",
+    "anchor": "CHAPTER II. Ends and Means in War Having in the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III — The Genius For War",
+    "recap": "",
+    "note": "Courage, resolution and an intellect able to judge under uncertainty.",
+    "anchor": "CHAPTER III. The Genius for War Every special calling in"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV — Of Danger In War",
+    "recap": "",
+    "note": "How fear, courage and responsibility weigh on commanders and soldiers in action.",
+    "anchor": "CHAPTER IV. Of Danger in War Usually before we have"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V — Of Bodily Exertion In War",
+    "recap": "",
+    "note": "Physical strain and suffering, and how a strong leader drives troops beyond their limits.",
+    "anchor": "CHAPTER V. Of Bodily Exertion in War If no one"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI — Information In War",
+    "recap": "",
+    "note": "Most reports in war are false or doubtful, so commanders must judge by probability.",
+    "anchor": "CHAPTER VI. Information in War By the word “information” we"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII — Friction In War",
+    "recap": "",
+    "note": "Small obstacles add up, so plans on paper fall short in real war.",
+    "anchor": "CHAPTER VII. Friction in War As long as we have"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII — Concluding Remarks, Book I",
+    "recap": "",
+    "note": "Practice and experienced officers reduce friction through habituation to war.",
+    "anchor": "CHAPTER VIII. Concluding Remarks, Book I Those things which as"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I — Branches Of The Art Of War",
+    "recap": "",
+    "note": "Tactics and strategy are separate, and theory must cover both.",
+    "anchor": "CHAPTER I. Branches of the Art of War War in"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II — On The Theory Of War",
+    "recap": "",
+    "note": "Earlier theories failed by treating war as fixed rules; theory should explain and observe instead.",
+    "anchor": "CHAPTER II. On the Theory of War 1. THE FIRST"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III — Art Or Science Of War",
+    "recap": "",
+    "note": "Whether war is an art or a science, and why it belongs to social life instead.",
+    "anchor": "CHAPTER III. Art or Science of War 1.—USAGE STILL UNSETTLED"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV — Methodicism",
+    "recap": "",
+    "note": "How fixed methods guide action, and where they become harmful in high command.",
+    "anchor": "CHAPTER IV. Methodicism In order to explain ourselves clearly as"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V — Criticism",
+    "recap": "",
+    "note": "How to judge past actions: tracing causes, testing means, keeping criticism plain and sound.",
+    "anchor": "CHAPTER V. Criticism The influence of theoretical principles upon real"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI — On Examples",
+    "recap": "",
+    "note": "How historical examples serve as proof, the faults of superficial ones, and which periods help.",
+    "anchor": "CHAPTER VI. On Examples Examples from history make everything clear,"
+   },
+   {
+    "i": 17,
+    "label": "Chapter I — Strategy",
+    "recap": "",
+    "note": "Strategy is the use of battle for the war's object and goes with the army into the field.",
+    "anchor": "CHAPTER I. Strategy In the second chapter of the second"
+   },
+   {
+    "i": 18,
+    "label": "Chapter II — Elements Of Strategy",
+    "recap": "",
+    "note": "Five kinds of elements conditioning strategy: moral, physical, mathematical, geographical and statistical.",
+    "anchor": "CHAPTER II. Elements of Strategy The causes which condition the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter III — Moral Forces",
+    "recap": "",
+    "note": "Moral forces shape war as much as physical ones and cannot be left out of theory.",
+    "anchor": "CHAPTER III. Moral Forces We must return again to this"
+   },
+   {
+    "i": 20,
+    "label": "Chapter IV — The Chief Moral Powers",
+    "recap": "",
+    "note": "The three chief moral powers: the commander's talent, the army's military virtue, and national feeling.",
+    "anchor": "CHAPTER IV. The Chief Moral Powers These are _The Talents"
+   },
+   {
+    "i": 21,
+    "label": "Chapter V — Military Virtue Of An Army",
+    "recap": "",
+    "note": "What military virtue is, how an army gains it, and whether it can replace other strengths.",
+    "anchor": "CHAPTER V. Military Virtue of an Army This is distinguished"
+   },
+   {
+    "i": 22,
+    "label": "Chapter VI — Boldness",
+    "recap": "",
+    "note": "Why boldness is a creative force in war, and why it grows rarer as rank rises.",
+    "anchor": "CHAPTER VI. Boldness The place and part which boldness takes"
+   },
+   {
+    "i": 23,
+    "label": "Chapter VII — Perseverance",
+    "recap": "",
+    "note": "Perseverance against the many false impressions of war, as a counterweight to yielding.",
+    "anchor": "CHAPTER VII. Perseverance The reader expects to hear of angles"
+   },
+   {
+    "i": 24,
+    "label": "Chapter VIII — Superiority Of Numbers",
+    "recap": "",
+    "note": "Numbers as the most general principle of victory, and the case for entering the field as strong as possible.",
+    "anchor": "CHAPTER VIII. Superiority of Numbers This is in tactics, as"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IX — The Surprise",
+    "recap": "",
+    "note": "Surprise rarely succeeds greatly, with historical cases of its success and failure.",
+    "anchor": "CHAPTER IX. The Surprise From the subject of the foregoing"
+   },
+   {
+    "i": 26,
+    "label": "Chapter X — Stratagem",
+    "recap": "",
+    "note": "Stratagem as concealed intention, why it seldom shows in history, and when it is a last resource.",
+    "anchor": "CHAPTER X. Stratagem Stratagem implies a concealed intention, and therefore"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XI — Assembly Of Forces In Space",
+    "recap": "",
+    "note": "Keep forces concentrated; any separation of troops needs a clear necessity.",
+    "anchor": "CHAPTER XI. Assembly of Forces in Space The best Strategy"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XII — Assembly Of Forces In Time",
+    "recap": "",
+    "note": "Strategy applies its forces simultaneously, unlike tactics, which can use them in succession.",
+    "anchor": "CHAPTER XII. Assembly of Forces in Time We have here"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XIII — Strategic Reserve",
+    "recap": "",
+    "note": "Why a strategic reserve meant for use after the decision is opposed to common sense.",
+    "anchor": "CHAPTER XIII. Strategic Reserve A reserve has two objects which"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XIV — Economy Of Forces",
+    "recap": "",
+    "note": "Keep every part of the army active, since idle troops are wasted forces.",
+    "anchor": "CHAPTER XIV. Economy of Forces The road of reason, as"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XV — Geometrical Element",
+    "recap": "",
+    "note": "Geometry matters more in tactics than strategy; in strategy, the number and size of victories count more.",
+    "anchor": "CHAPTER XV. Geometrical Element The length to which the geometrical"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XVI — On The Suspension Of The Act In War",
+    "recap": "",
+    "note": "Why war often pauses: timidity, uncertainty, the greater strength of defence, and the parties' aims.",
+    "anchor": "CHAPTER XVI. On the Suspension of the Act in War If one considers War as"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XVII — On The Character Of Modern War",
+    "recap": "",
+    "note": "How the character of war has changed since Napoleon, with the whole nation drawn in.",
+    "anchor": "CHAPTER XVII. On the Character of Modern War The attention"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XVIII — Tension And Rest",
+    "recap": "",
+    "note": "War moves in phases of rest and tension, and a measure taken in tension weighs more.",
+    "anchor": "CHAPTER XVIII. Tension and Rest _The Dynamic Law of War_"
+   },
+   {
+    "i": 35,
+    "label": "Chapter I — Introductory",
+    "recap": "",
+    "note": "Introduces the combat as the real activity of war, to be studied in general first.",
+    "anchor": "CHAPTER I. Introductory Having in the foregoing book examined the"
+   },
+   {
+    "i": 36,
+    "label": "Chapter II — Character Of A Modern Battle",
+    "recap": "",
+    "note": "How a great modern battle is usually fought: masses held back, a line worn down, then relieved, until night.",
+    "anchor": "CHAPTER II. Character of a Modern Battle According to the"
+   },
+   {
+    "i": 37,
+    "label": "Chapter III — The Combat In General",
+    "recap": "",
+    "note": "The combat as a fight whose object is the enemy's armed force, each battle serving a larger aim.",
+    "anchor": "CHAPTER III. The Combat in General The Combat is the"
+   },
+   {
+    "i": 38,
+    "label": "Chapter IV — The Combat In General (_continuation_)",
+    "recap": "",
+    "note": "Destroying the enemy's army as the sufficient object of any combat, and what counts as gain.",
+    "anchor": "CHAPTER IV. The Combat in General (_continuation_) In the last"
+   },
+   {
+    "i": 39,
+    "label": "Chapter V — On The Signification Of The Combat",
+    "recap": "",
+    "note": "Sorts the purposes of a combat into four classes and calls frequent defensive battles a bad sign.",
+    "anchor": "CHAPTER V. On the Signification of the Combat Having in"
+   },
+   {
+    "i": 40,
+    "label": "Chapter VI — Duration Of Combat",
+    "recap": "",
+    "note": "Why a combat's duration matters, and how long divisions and armies can hold out.",
+    "anchor": "CHAPTER VI. Duration of Combat If we consider the combat"
+   },
+   {
+    "i": 41,
+    "label": "Chapter VII — Decision Of The Combat",
+    "recap": "",
+    "note": "How to tell when a combat is decided and what makes restoring the fight possible.",
+    "anchor": "CHAPTER VII. Decision of the Combat No battle is decided"
+   },
+   {
+    "i": 42,
+    "label": "Chapter VIII — Mutual Understanding As To A Battle",
+    "recap": "",
+    "note": "A battle is not a duel by mutual consent; a defender can avoid one by retreating.",
+    "anchor": "CHAPTER VIII. Mutual Understanding as to a Battle No battle"
+   },
+   {
+    "i": 43,
+    "label": "Chapter IX — The Battle(*)",
+    "recap": "",
+    "note": "Defines a battle as the decisive clash of main forces and lists signs that it is being lost.",
+    "anchor": "CHAPTER IX. The Battle(*) (*) Clausewitz still uses the word"
+   },
+   {
+    "i": 44,
+    "label": "Chapter X — Effects Of Victory",
+    "recap": "",
+    "note": "Why a great victory affects the beaten army far more than casualty figures suggest.",
+    "anchor": "CHAPTER X. Effects of Victory According to the point from"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XI — The Use Of The Battle",
+    "recap": "",
+    "note": "Destroying the enemy's force is the aim of war, and large battles are the main means.",
+    "anchor": "CHAPTER XI. The Use of the Battle Whatever form the"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XII — Strategic Means Of Utilising Victory",
+    "recap": "",
+    "note": "Why pursuit completes a victory, and how far and hard a victor should pursue.",
+    "anchor": "CHAPTER XII. Strategic Means of Utilising Victory The more difficult"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XIII — Retreat After A Lost Battle",
+    "recap": "",
+    "note": "How a beaten army should retreat, keeping units together and fighting rear-guard actions.",
+    "anchor": "CHAPTER XIII. Retreat After a Lost Battle In a lost"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XIV — Night Fighting",
+    "recap": "",
+    "note": "Why night attacks are rare and what small units gain by them.",
+    "anchor": "CHAPTER XIV. Night Fighting The manner of conducting a combat"
+   },
+   {
+    "i": 49,
+    "label": "Chapter II — Theatre Of War, Army, Campaign",
+    "recap": "",
+    "note": "Defines theatre of war, army and campaign, and how each differs from the others.",
+    "anchor": "CHAPTER II. Theatre of War, Army, Campaign The nature of"
+   },
+   {
+    "i": 50,
+    "label": "Chapter III — Relation Of Power",
+    "recap": "",
+    "note": "Numbers decide battles more and more, so weaker forces must aim low and fight hard.",
+    "anchor": "CHAPTER III. Relation of Power In the eighth chapter of"
+   },
+   {
+    "i": 51,
+    "label": "Chapter IV — Relation Of The Three Arms",
+    "recap": "",
+    "note": "Compares infantry, cavalry and artillery, and how their proportions change the character of war.",
+    "anchor": "CHAPTER IV. Relation of the Three Arms We shall only"
+   },
+   {
+    "i": 52,
+    "label": "Chapter V — Order Of Battle Of An Army",
+    "recap": "",
+    "note": "How an army is divided into parts and its standard battle formation set up.",
+    "anchor": "CHAPTER V. Order of Battle of an Army The order"
+   },
+   {
+    "i": 53,
+    "label": "Chapter VI — General Disposition Of An Army",
+    "recap": "",
+    "note": "How an army is spread out between battles, with wings, reserves and flank corps.",
+    "anchor": "CHAPTER VI. General Disposition of an Army Between the moment"
+   },
+   {
+    "i": 54,
+    "label": "Chapter VII — Advanced Guard And Out-Posts",
+    "recap": "",
+    "note": "The advanced guard and outposts as the army's eyes, and when each should be strong.",
+    "anchor": "CHAPTER VII. Advanced Guard and Out-Posts These two bodies belong"
+   },
+   {
+    "i": 55,
+    "label": "Chapter VIII — Mode Of Action Of Advanced Corps",
+    "recap": "",
+    "note": "How a small advanced corps observes and delays a larger enemy without being destroyed.",
+    "anchor": "CHAPTER VIII. Mode of Action of Advanced Corps We have"
+   },
+   {
+    "i": 56,
+    "label": "Chapter IX — Camps",
+    "recap": "",
+    "note": "How armies camped in the past and why tents were dropped after the French Revolution.",
+    "anchor": "CHAPTER IX. Camps We are now considering the three situations"
+   },
+   {
+    "i": 57,
+    "label": "Chapter X — Marches",
+    "recap": "",
+    "note": "How to march large masses on several roads so each column can fight on its own.",
+    "anchor": "CHAPTER X. Marches Marches are a mere passage from one"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XI — Marches (_continued_)",
+    "recap": "",
+    "note": "How long marches take, what armies achieved, and how smaller baggage trains changed speed.",
+    "anchor": "CHAPTER XI. Marches (_Continued_) Respecting the length of a march"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XII — Marches (_continued_)",
+    "recap": "",
+    "note": "The wear that marches, food shortages and heat do to an army, with 1812 and 1813 loss figures.",
+    "anchor": "CHAPTER XII. Marches (_continued_) We have now to consider the"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XIII — Cantonments",
+    "recap": "",
+    "note": "When troops should be housed in cantonments, how close to the enemy, and how far they can assemble.",
+    "anchor": "CHAPTER XIII. Cantonments In the modern system of war cantonments"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XIV — Subsistence",
+    "recap": "",
+    "note": "How armies were fed over time, from magazines to requisitions and living off the land.",
+    "anchor": "CHAPTER XIV. Subsistence This subject has acquired much greater importance"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XV — Base Of Operations",
+    "recap": "",
+    "note": "What a base of operations is, how it supports an army, and why it is hard to define.",
+    "anchor": "CHAPTER XV. Base of Operations If an army sets out"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XVI — Lines Of Communication",
+    "recap": "",
+    "note": "Lines of communication and retreat, how they differ in enemy country, and how to protect them.",
+    "anchor": "CHAPTER XVI. Lines of Communication The roads which lead from"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XVII — On Country And Ground",
+    "recap": "",
+    "note": "How hills, woods and cultivated land affect war, and how terrain shapes the mix of troops.",
+    "anchor": "CHAPTER XVII. On Country and Ground Quite irrespective of their"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XVIII — Command Of Ground",
+    "recap": "",
+    "note": "Why commanding heights matter, and why the value of high ground rests on winning battles.",
+    "anchor": "CHAPTER XVIII. Command of Ground The word “command” has a"
+   },
+   {
+    "i": 66,
+    "label": "Chapter I — Offence And Defence",
+    "recap": "",
+    "note": "Defence defined as waiting for a blow, and why it is a stronger form of war than attack.",
+    "anchor": "CHAPTER I. Offence and Defence 1.—Conception of Defence. What is"
+   },
+   {
+    "i": 67,
+    "label": "Chapter II — The Relations Of The Offensive And Defensive To Each Other",
+    "recap": "",
+    "note": "Surprise, ground, and attack from several sides, and how each favours offence or defence.",
+    "anchor": "CHAPTER II. The Relations of the Offensive and Defensive to Each Other in Tactics First"
+   },
+   {
+    "i": 68,
+    "label": "Chapter III — The Relations Of The Offensive And Defensive To Each Other",
+    "recap": "",
+    "note": "The same three principles and others in strategy, and how they favour the defender.",
+    "anchor": "CHAPTER III. The Relations of the Offensive and Defensive to Each Other in Strategy Let"
+   },
+   {
+    "i": 69,
+    "label": "Chapter IV — Convergence Of Attack And Divergence Of Defence",
+    "recap": "",
+    "note": "Converging attack and divergent defence, compared in tactics and strategy.",
+    "anchor": "CHAPTER IV. Convergence of Attack and Divergence of Defence These"
+   },
+   {
+    "i": 70,
+    "label": "Chapter V — Character Of The Strategic Defensive",
+    "recap": "",
+    "note": "Why a defensive war must end in a counterstroke, and what a well-run defence needs.",
+    "anchor": "CHAPTER V. Character of the Strategic Defensive We have already"
+   },
+   {
+    "i": 71,
+    "label": "Chapter VI — Extent Of The Means Of Defence",
+    "recap": "",
+    "note": "Means of defence: militia, fortresses, the people, national arming and allies.",
+    "anchor": "CHAPTER VI. Extent of the Means of Defence We have"
+   },
+   {
+    "i": 72,
+    "label": "Chapter VII — Mutual Action And Reaction Of Attack And Defence",
+    "recap": "",
+    "note": "Why defence should be studied first, since it is where the idea of war begins.",
+    "anchor": "CHAPTER VII. Mutual Action and Reaction of Attack and Defence We shall now consider attack"
+   },
+   {
+    "i": 73,
+    "label": "Chapter VIII — Methods Of Resistance",
+    "recap": "",
+    "note": "Four stages of resistance, from attacking at the border to retreating into the interior.",
+    "anchor": "CHAPTER VIII. Methods of Resistance The conception of the defence"
+   },
+   {
+    "i": 74,
+    "label": "Chapter IX — Defensive Battle",
+    "recap": "",
+    "note": "How a defensive battle is fought, and why it can win as decisively as an attack.",
+    "anchor": "CHAPTER IX. Defensive Battle We have said, in the preceding"
+   },
+   {
+    "i": 75,
+    "label": "Chapter X — Fortresses",
+    "recap": "",
+    "note": "What fortresses are for, from storing supplies and shielding towns to blocking enemy advances.",
+    "anchor": "CHAPTER X. Fortresses Formerly, and up to the time of"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XI — Fortresses (_continued_)",
+    "recap": "",
+    "note": "Why fortresses help the defence: rivers, mountain roads, arming the nation, and placement.",
+    "anchor": "CHAPTER XI. Fortresses (_Continued_) We have discussed the object of"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XII — Defensive Position",
+    "recap": "",
+    "note": "What makes a defensive position strong: ground, flanks, lines of retreat, and whether it can be passed.",
+    "anchor": "CHAPTER XII. Defensive Position Every position in which we accept"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XIII — Strong Positions And Entrenched Camps",
+    "recap": "",
+    "note": "Lines, strong positions and entrenched camps near fortresses, and whether each can hold.",
+    "anchor": "CHAPTER XIII. Strong Positions and Entrenched Camps We have said"
+   },
+   {
+    "i": 79,
+    "label": "Chapter XIV — Flank Positions",
+    "recap": "",
+    "note": "Flank positions on the enemy's strategic flank, and their danger if the enemy is not stopped.",
+    "anchor": "CHAPTER XIV. Flank Positions We have only allotted to this"
+   },
+   {
+    "i": 80,
+    "label": "Chapter XV — Defence Of Mountains",
+    "recap": "",
+    "note": "Why mountains suit a small post but weaken a whole army seeking a decisive battle.",
+    "anchor": "CHAPTER XV. Defence of Mountains The influence of mountains on"
+   },
+   {
+    "i": 81,
+    "label": "Chapter XVI — Defence Of Mountains (_continued_)",
+    "recap": "",
+    "note": "Mountains as a battlefield, as barriers for minor combats, and as a problem for supply.",
+    "anchor": "CHAPTER XVI. Defence of Mountains (_Continued_) We now proceed to"
+   },
+   {
+    "i": 82,
+    "label": "Chapter XVII — Defence Of Mountains (_continued_)",
+    "recap": "",
+    "note": "Posts spread through mountain valleys, why ridges make poor positions, and how to divide troops.",
+    "anchor": "CHAPTER XVII. Defence of Mountains (_continued_) In the fifteenth chapter"
+   },
+   {
+    "i": 83,
+    "label": "Chapter XVIII — Defence Of Streams And Rivers",
+    "recap": "",
+    "note": "Defence of rivers: how many corps a river needs, set by the time to build a bridge.",
+    "anchor": "CHAPTER XVIII. Defence of Streams and Rivers Streams and large"
+   },
+   {
+    "i": 84,
+    "label": "Chapter XIX — Defence Of Streams And Rivers (_continued_)",
+    "recap": "",
+    "note": "Rivers in the wider defence: bridges, islands, fortresses at crossings, and rivers parallel or across the front.",
+    "anchor": "CHAPTER XIX. Defence of Streams and Rivers (_continued_) We have"
+   },
+   {
+    "i": 85,
+    "label": "Chapter XX — A. Defence Of Swamps",
+    "recap": "",
+    "note": "Swamps and inundations: causeways and dykes make defence local, with Dutch cases of 1672 and 1787.",
+    "anchor": "CHAPTER XX. A. Defence of Swamps Very large wide swamps,"
+   },
+   {
+    "i": 86,
+    "label": "Chapter XXI — Defence Of Forests",
+    "recap": "",
+    "note": "Forests as places for ambush and shelter for armed people; direct defence of them is hazardous.",
+    "anchor": "CHAPTER XXI. Defence of Forests Above all things we must"
+   },
+   {
+    "i": 87,
+    "label": "Chapter XX — The Cordon",
+    "recap": "",
+    "note": "The cordon: a line of posts covering a region, why it fails against strong attacks.",
+    "anchor": "CHAPTER XX. The Cordon The term cordon is used to"
+   },
+   {
+    "i": 88,
+    "label": "Chapter XXIII — Key To The Country",
+    "recap": "",
+    "note": "A critique of the idea of decisive key points such as mountain summits and watersheds.",
+    "anchor": "CHAPTER XXIII. Key to the Country There is no theoretical"
+   },
+   {
+    "i": 89,
+    "label": "Chapter XXIV — Operating Against A Flank",
+    "recap": "",
+    "note": "Attacks on communications and retreat lines, the conditions needed, and the risk of dividing forces.",
+    "anchor": "CHAPTER XXIV. Operating Against a Flank We need hardly observe"
+   },
+   {
+    "i": 90,
+    "label": "Chapter XXV — Retreat Into The Interior Of The Country",
+    "recap": "",
+    "note": "Why retreat wears down an advancing army, and how such a retreat should be directed.",
+    "anchor": "CHAPTER XXV. Retreat into the Interior of the Country We"
+   },
+   {
+    "i": 91,
+    "label": "Chapter XXVI — Arming The Nation",
+    "recap": "",
+    "note": "The people's war as a modern development, its value in combat, and its limits.",
+    "anchor": "CHAPTER XXVI. Arming the Nation A people’s war in civilised"
+   },
+   {
+    "i": 92,
+    "label": "Chapter XXVII — Defence Of A Theatre Of War",
+    "recap": "",
+    "note": "The aim of defence is to strike the enemy's centre of gravity, where his main force gathers.",
+    "anchor": "CHAPTER XXVII. Defence of a Theatre of War Having treated"
+   },
+   {
+    "i": 93,
+    "label": "Chapter XXVIII — Defence Of A Theatre Of War—(_continued_)",
+    "recap": "",
+    "note": "Defence needs a decision and a waiting state; without decision, holding ground becomes the object.",
+    "anchor": "CHAPTER XXVIII. Defence of a Theatre of War—(_continued_) Defence, however,"
+   },
+   {
+    "i": 94,
+    "label": "Chapter XXIX — Defence Of A Theatre Of War (_continued_) Successive",
+    "recap": "",
+    "note": "Successive resistance: fortresses and ground kept in reserve so the defender can fight again.",
+    "anchor": "CHAPTER XXIX. Defence of a Theatre of War (_continued_) Successive Resistance. We have proved, in"
+   },
+   {
+    "i": 95,
+    "label": "Chapter XXX — Defence Of A Theatre Of War (_continued_) When No Decision",
+    "recap": "",
+    "note": "When no decision is sought, the defender covers ground and the attacker takes small gains.",
+    "anchor": "CHAPTER XXX. Defence of a Theatre of War (_continued_) When no Decision is Sought for. Whether and how far a"
+   },
+   {
+    "i": 96,
+    "label": "Chapter I — The Attack In Relation To The Defence",
+    "recap": "",
+    "note": "Attack as the mirror of defence, filling what the defence chapters left open.",
+    "anchor": "CHAPTER I. The Attack in Relation to the Defence If"
+   },
+   {
+    "i": 97,
+    "label": "Chapter II — Nature Of The Strategical Attack",
+    "recap": "",
+    "note": "The strategic attack must carry a defensive weight and accept its costs.",
+    "anchor": "CHAPTER II. Nature of the Strategical Attack We have seen"
+   },
+   {
+    "i": 98,
+    "label": "Chapter III — Of The Objects Of Strategical Attack",
+    "recap": "",
+    "note": "Objects of attack run from a whole country down to one fortress; attack often drifts into defence.",
+    "anchor": "CHAPTER III. Of the Objects of Strategical Attack The overthrow"
+   },
+   {
+    "i": 99,
+    "label": "Chapter IV — Decreasing Force Of The Attack",
+    "recap": "",
+    "note": "Seven causes that weaken an advancing army over time.",
+    "anchor": "CHAPTER IV. Decreasing Force of the Attack This is one"
+   },
+   {
+    "i": 100,
+    "label": "Chapter V — Culminating Point Of The Attack",
+    "recap": "",
+    "note": "Where further advance stops gaining and the reaction begins.",
+    "anchor": "CHAPTER V. Culminating Point of the Attack The success of"
+   },
+   {
+    "i": 101,
+    "label": "Chapter VI — Destruction Of The Enemy’S Armies",
+    "recap": "",
+    "note": "Battle is the main means of destroying enemy armies, though sparing one's own forces may matter more.",
+    "anchor": "CHAPTER VI. Destruction of the Enemy’s Armies The destruction of"
+   },
+   {
+    "i": 102,
+    "label": "Chapter VII — The Offensive Battle",
+    "recap": "",
+    "note": "The attacker must hasten the decision and prefer a flank attack.",
+    "anchor": "CHAPTER VII. The Offensive Battle What we have said about"
+   },
+   {
+    "i": 103,
+    "label": "Chapter VIII — Passage Of Rivers",
+    "recap": "",
+    "note": "A defended river is hard to force, and crossing it risks much for the attacker.",
+    "anchor": "CHAPTER VIII. Passage of Rivers 1. A large river which"
+   },
+   {
+    "i": 104,
+    "label": "Chapter IX — Attack On Defensive Positions",
+    "recap": "",
+    "note": "A good position is costly to assault, so flank threats come first.",
+    "anchor": "CHAPTER IX. Attack on Defensive Positions In the book on"
+   },
+   {
+    "i": 105,
+    "label": "Chapter X — Attack On An Entrenched Camp",
+    "recap": "",
+    "note": "A well-manned entrenched camp is nearly impregnable, so such attacks are rare.",
+    "anchor": "CHAPTER X. Attack on an Entrenched Camp It was for"
+   },
+   {
+    "i": 106,
+    "label": "Chapter XI — Attack On A Mountain",
+    "recap": "",
+    "note": "The attacker must cut off the defender's line of retreat, not merely demonstrate.",
+    "anchor": "CHAPTER XI. Attack on a Mountain From the fifth and"
+   },
+   {
+    "i": 107,
+    "label": "Chapter XII — Attack On Cordon Lines",
+    "recap": "",
+    "note": "Thin cordon lines break easily but gain little unless a decision follows.",
+    "anchor": "CHAPTER XII. Attack on Cordon Lines If a supreme decision"
+   },
+   {
+    "i": 108,
+    "label": "Chapter XIII — ManœUvring",
+    "recap": "",
+    "note": "No fixed rules govern manoeuvring; skill and firmness in small details decide.",
+    "anchor": "CHAPTER XIII. Manœuvring 1. We have already touched upon this"
+   },
+   {
+    "i": 109,
+    "label": "Chapter XIV — Attack On Morasses, Inundations, Woods",
+    "recap": "",
+    "note": "Such obstacles are strong, and armies usually go round them.",
+    "anchor": "CHAPTER XIV. Attack on Morasses, Inundations, Woods Morasses, that is,"
+   },
+   {
+    "i": 110,
+    "label": "Chapter XV — Attack On A Theatre Of War With The View To A Decision",
+    "recap": "",
+    "note": "Concentrate and strike the enemy's army on its road when aiming at a decision.",
+    "anchor": "CHAPTER XV. Attack on a Theatre of War with the View to a Decision Most"
+   },
+   {
+    "i": 111,
+    "label": "Chapter XVI — Attack On A Theatre Of War Without The View To A Great",
+    "recap": "",
+    "note": "Attack without a great decision seeks small gains: land, magazines, fortresses or combats.",
+    "anchor": "CHAPTER XVI. Attack on a Theatre of War without the View to a Great Decision 1. Although there is neither"
+   },
+   {
+    "i": 112,
+    "label": "Chapter XVII — Attack On Fortresses",
+    "recap": "",
+    "note": "How to choose which fortresses to take, and how to cover a siege.",
+    "anchor": "CHAPTER XVII. Attack on Fortresses The attack on fortresses cannot"
+   },
+   {
+    "i": 113,
+    "label": "Chapter XVIII — Attack On Convoys",
+    "recap": "",
+    "note": "Convoys are safe mainly because of the wider strategic position, not their escort.",
+    "anchor": "CHAPTER XVIII. Attack on Convoys The attack and defence of"
+   },
+   {
+    "i": 114,
+    "label": "Chapter XIX — Attack On The Enemy’S Army In Its Cantonments",
+    "recap": "",
+    "note": "Surprise an army in cantonments before it assembles; four gains are described.",
+    "anchor": "CHAPTER XIX. Attack on the Enemy’s Army in its Cantonments We have not treated of"
+   },
+   {
+    "i": 115,
+    "label": "Chapter XX — Diversion",
+    "recap": "",
+    "note": "A diversion is worth making only if it draws off more enemy troops than it uses.",
+    "anchor": "CHAPTER XX. Diversion According to the ordinary use of language,"
+   },
+   {
+    "i": 116,
+    "label": "Chapter XXI — Invasion",
+    "recap": "",
+    "note": "The term means little; a deep attack is just a vigorous attack carried further.",
+    "anchor": "CHAPTER XXI. Invasion Almost all that we have to say"
+   },
+   {
+    "i": 117,
+    "label": "Chapter XXII — On The Culminating Point Of Victory(*)",
+    "recap": "",
+    "note": "Why a conqueror's advantage stops growing and can turn back.",
+    "anchor": "CHAPTER XXII. On the Culminating Point of Victory(*) (*) See"
+   },
+   {
+    "i": 118,
+    "label": "Chapter I — Introduction",
+    "recap": "",
+    "note": "Theory should clarify war and guide judgment without giving fixed formulas.",
+    "anchor": "CHAPTER I. Introduction In the chapter on the essence and"
+   },
+   {
+    "i": 119,
+    "label": "Chapter II — Absolute And Real War",
+    "recap": "",
+    "note": "Real wars fall short of the absolute form of war, which theory must still keep in view.",
+    "anchor": "CHAPTER II. Absolute and Real War The Plan of the"
+   },
+   {
+    "i": 120,
+    "label": "Chapter III — A. Interdependence Of The Parts In War",
+    "recap": "",
+    "note": "Whether each result of a war depends on the whole, and how the war's character changes.",
+    "anchor": "CHAPTER III. A. Interdependence of the Parts in War According"
+   },
+   {
+    "i": 121,
+    "label": "Chapter IV — Ends In War More Precisely Defined",
+    "recap": "",
+    "note": "The aim is the enemy's overthrow, and where its centre of gravity lies.",
+    "anchor": "CHAPTER IV. Ends in War More Precisely Defined Overthrow of the Enemy The aim of"
+   },
+   {
+    "i": 122,
+    "label": "Chapter V — Ends In War More Precisely Defined (_continued_) Limited",
+    "recap": "",
+    "note": "When the enemy cannot be overthrown, the aim is a small conquest or defence until better times.",
+    "anchor": "CHAPTER V. Ends in War More Precisely Defined (_continued_) Limited Object In the preceding chapter"
+   },
+   {
+    "i": 123,
+    "label": "Chapter VI — A. Influence Of The Political Object On The Military Object",
+    "recap": "",
+    "note": "Allies and political aims shape how a war is fought, so policy rightly guides the plan.",
+    "anchor": "CHAPTER VI. A. Influence of the Political Object on the Military Object We never find"
+   },
+   {
+    "i": 124,
+    "label": "Chapter VII — Limited Object—Offensive War",
+    "recap": "",
+    "note": "Conquering part of the enemy's country weakens the attacker's own army, depending on position.",
+    "anchor": "CHAPTER VII. Limited Object—Offensive War Even if the complete overthrow"
+   },
+   {
+    "i": 125,
+    "label": "Chapter VIII — Limited Object—Defence",
+    "recap": "",
+    "note": "A defender either waits for better times or strikes a counterblow, matched to his strength.",
+    "anchor": "CHAPTER VIII. Limited Object—Defence The ultimate aim of defensive war"
+   },
+   {
+    "i": 126,
+    "label": "Chapter IX — Plan Of War When The Destruction Of The Enemy Is The Object",
+    "recap": "",
+    "note": "Concentrate force on the enemy's centre of gravity and move swiftly, without detours or delays.",
+    "anchor": "CHAPTER IX. Plan of War when the Destruction of the Enemy is the Object Having"
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "26098",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook described only the first sketch, part 0 had the wrong age for the baby, and parts 10 and 11 called prose sketches plays.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first sketch, not the whole collection",
+   "old": "A comic narrator writes to a baby's mother, and their exchange of letters turns a nursery into a battleground of wit.",
+   "new": "A collection of light comic sketches about nurseries, lost hats, gold shares, parlour games and mock plays, full of gentle Edwardian wit."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "text says the baby is three months old",
+   "index": 0,
+   "part_field": "recap",
+   "old": "An uncle and a baby's mother trade letters about a present for the baby, who is four months old.",
+   "new": "An uncle and a baby's mother trade letters about a present for the baby, who is three months old.",
+   "anchor": "When Margery was three months old I wrote a letter to her mother:"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the text is a prose sketch, not a play",
+   "index": 10,
+   "part_field": "recap",
+   "old": "A short play about a junior partner in a large law firm who looks back on his start as an office-boy.",
+   "new": "A sketch about a new junior partner in a large London law firm who looks back on his start as an office-boy.",
+   "anchor": "The office was at its busiest, for it was Friday afternoon."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the text is a prose sketch, not a play, and opens with him planning a new policy",
+   "index": 11,
+   "part_field": "recap",
+   "old": "A short play about a newspaper owner whose papers are praising a lady's play.",
+   "new": "A sketch about Hector Strong, a newspaper lord, as he thinks out a new policy for The Daily Vane.",
+   "anchor": "The great Hector Strong, lord of journalism and swayer of empires,"
+  }
+ ],
+ "page": {
+  "hook": "A comic narrator writes to a baby's mother, and their exchange of letters turns a nursery into a battleground of wit.",
+  "era": "1910s England, humorous sketches",
+  "voice": "first-person",
+  "moods": [
+   "funny",
+   "whimsical"
+  ],
+  "pacing": "Short comic sketches with brisk dialogue and quick turns, plain in language and light in tone.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "humour",
+   "family",
+   "childhood",
+   "manners",
+   "everyday"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Her Sock",
+    "recap": "An uncle and a baby's mother trade letters about a present for the baby, who is four months old.",
+    "note": "",
+    "anchor": "When Margery was three months old I wrote a letter to her mother:"
+   },
+   {
+    "i": 1,
+    "label": "How We Play the Pianola",
+    "recap": "A small girl writes to her uncle about learning to walk, and he replies with news of his pianola.",
+    "note": "",
+    "anchor": "I've some wonderful news for you! Guess what it is;"
+   },
+   {
+    "i": 2,
+    "label": "The Knight of the Chimney-Piece",
+    "recap": "An uncle invents a made-up tale about two bronze knights on a chimney-piece, each holding a javelin.",
+    "note": "",
+    "anchor": "We don't know his real name, but we have decided to call him"
+   },
+   {
+    "i": 3,
+    "label": "Afternoon Sleep",
+    "recap": "The uncle wants a nap, but his niece keeps pulling him into games and questions.",
+    "note": "",
+    "anchor": "I am like Napoleon in that I can go to sleep at any moment;"
+   },
+   {
+    "i": 4,
+    "label": "A Crown of Sorrows",
+    "recap": "The narrator loses his hat at a theatre and cannot get the staff to take the loss seriously.",
+    "note": "",
+    "anchor": "There is something on my mind, of which I must relieve myself."
+   },
+   {
+    "i": 5,
+    "label": "The Financier",
+    "recap": "The narrator buys a block of shares in a West African gold mine and watches their price move.",
+    "note": "",
+    "anchor": "This is how I became a West African mining magnate with a stake"
+   },
+   {
+    "i": 6,
+    "label": "Choosing a Fancy Dress",
+    "recap": "The narrator asks a friend for ideas on a costume for a dance and gets no firm answer.",
+    "note": "",
+    "anchor": "I don't know at all--something with a cold. I leave it to you, partner,"
+   },
+   {
+    "i": 7,
+    "label": "Furnishing a Kitchen",
+    "recap": "A word game at a party goes badly for the narrator, who tries to justify his answers.",
+    "note": "",
+    "anchor": "I sat in the drawing-room after dinner with my knees together and my"
+   },
+   {
+    "i": 8,
+    "label": "A Billiard Lesson",
+    "recap": "The narrator teaches Celia billiards and the scoring keeps getting tangled.",
+    "note": "",
+    "anchor": "I was showing Celia a few fancy strokes on the billiard table. The other"
+   },
+   {
+    "i": 9,
+    "label": "A Letter Discovered",
+    "recap": "A short play in which a lady's secret letter from a banished suitor is seized by a rival.",
+    "note": "",
+    "anchor": "The scene is an apartment in the mansion of Sir Thomas Farthingale."
+   },
+   {
+    "i": 10,
+    "label": "A Solicitor's Rise",
+    "recap": "A short play about a junior partner in a large law firm who looks back on his start as an office-boy.",
+    "note": "",
+    "anchor": "The office was at its busiest, for it was Friday afternoon."
+   },
+   {
+    "i": 11,
+    "label": "A Newspaper Tycoon",
+    "recap": "A short play about a newspaper owner whose papers are praising a lady's play.",
+    "note": "",
+    "anchor": "The great Hector Strong, lord of journalism and swayer of empires,"
+   }
+  ]
+ }
+}

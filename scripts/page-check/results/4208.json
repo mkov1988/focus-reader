@@ -1,0 +1,339 @@
+{
+ "id": "4208",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Letter XII had an empty recap instead of a note, and Letter VII's note claimed a dizzy fit that is first told in Letter VIII.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing, an empty recap sits in its place",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Late December 1710 into the New Year: Swift's dinners and political business while the First-Fruits wait on the Queen's letter.",
+   "anchor": "LETTER XII. LONDON, _Dec._ 23, 1710. I HAVE sent my"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the giddy fit is reported in Letter VIII, not VII",
+   "index": 7,
+   "part_field": "note",
+   "old": "A dizzy fit, news of the First-Fruits grant, Lady Berkeley's invitations, and teasing replies to Stella and Dingley.",
+   "new": "News of the First-Fruits grant, Lady Berkeley's invitations, and teasing replies to Stella and Dingley.",
+   "anchor": "LETTER VII. LONDON, _Oct._ 19, 1710. FAITH, I am undone!"
+  }
+ ],
+ "page": {
+  "hook": "Jonathan Swift's intimate letters to Esther Johnson, written from London with private language.",
+  "era": "London and Dublin, early 1700s",
+  "voice": "letters",
+  "moods": [
+   "romantic",
+   "funny"
+  ],
+  "pacing": "Chatty, unhurried daily entries of dinners, gossip and politics, with sharper moments around Harley's stabbing, the Hamilton duel and the deanery struggle.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "friendship",
+   "politics",
+   "ambition",
+   "illness",
+   "loyalty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The editor explains how the manuscripts were lost, tampered with by early editors, and finally printed, and why Swift's handwriting is hard to read.",
+    "anchor": "PREFACE THE history of the publication of the _Journal to"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Swift's friendship with Esther Johnson from her childhood at Moor Park to her move to Ireland, including the disputed marriage question.",
+    "anchor": "INTRODUCTION WHEN Swift began to write the letters known as"
+   },
+   {
+    "i": 2,
+    "label": "Letter II",
+    "recap": "",
+    "note": "Swift reaches London, finds the Whigs eager and the Lord Treasurer cold, and promises Stella a daily journal.",
+    "anchor": "LETTER II. LONDON, _Sept._ 9, 1710. I GOT here last"
+   },
+   {
+    "i": 3,
+    "label": "Letter III",
+    "recap": "",
+    "note": "Dinners, politics, Manley's danger, Mrs. Long's misfortunes, and news of the dissolution of Parliament.",
+    "anchor": "LETTER III. LONDON, _Sept._ 9, 1710. AFTER seeing the Duke"
+   },
+   {
+    "i": 4,
+    "label": "Letter IV",
+    "recap": "",
+    "note": "Social round, efforts to see Stella's mother while avoiding Lady Giffard, and teasing of the ladies.",
+    "anchor": "LETTER IV. LONDON, _Sept._ 21, 1710. HERE must I begin"
+   },
+   {
+    "i": 5,
+    "label": "Letter V",
+    "recap": "",
+    "note": "First meetings with Harley and the Tory leaders, and Swift's memorial on the First-Fruits.",
+    "anchor": "LETTER V. LONDON, _Sept._ 30, 1710. HAN’T I brought myself"
+   },
+   {
+    "i": 6,
+    "label": "Letter VI",
+    "recap": "",
+    "note": "Harley's progress on the First-Fruits, Swift's shower poem, the Steele and Addison quarrel, and his low opinion of the Irish bishops.",
+    "anchor": "LETTER VI. LONDON, _Oct._ 10, 1710. SO, as I told"
+   },
+   {
+    "i": 7,
+    "label": "Letter VII",
+    "recap": "",
+    "note": "A dizzy fit, news of the First-Fruits grant, Lady Berkeley's invitations, and teasing replies to Stella and Dingley.",
+    "anchor": "LETTER VII. LONDON, _Oct._ 19, 1710. FAITH, I am undone!"
+   },
+   {
+    "i": 8,
+    "label": "Letter VIII",
+    "recap": "",
+    "note": "Dinner with St John, Mrs. Long's bleak letter, a Bank Stock investment, and annoyance at the Irish bishops.",
+    "anchor": "LETTER VIII. LONDON, _Oct._ 31, 1710. SO, now I have"
+   },
+   {
+    "i": 9,
+    "label": "Letter IX",
+    "recap": "",
+    "note": "Parliament meets, Swift has a cold, Raymond visits, and teasing replies about Stella's health.",
+    "anchor": "LETTER IX. LONDON, _Nov._ 11, 1710. I DINED to-day, by"
+   },
+   {
+    "i": 10,
+    "label": "Letter X",
+    "recap": "",
+    "note": "Raymond prepares to leave, sightseeing with Lady Kerry, a bet over a sermon, and affectionate verses to Stella.",
+    "anchor": "LETTER X. LONDON, _Nov._ 25, 1710. I WILL tell you"
+   },
+   {
+    "i": 11,
+    "label": "Letter XI",
+    "recap": "",
+    "note": "Christmas in London, a fire scare, Sir Andrew Fountaine's illness, New Year verses, and the slow First-Fruits business.",
+    "anchor": "LETTER XI. LONDON, _Dec._ 9, 1710. SO, young women, I"
+   },
+   {
+    "i": 12,
+    "label": "Letter XII",
+    "recap": "",
+    "note": "",
+    "anchor": "LETTER XII. LONDON, _Dec._ 23, 1710. I HAVE sent my"
+   },
+   {
+    "i": 13,
+    "label": "Letter XIII",
+    "recap": "",
+    "note": "January 1711: dreams, Ministry gossip, Bernage's commission, Tatler rivalry, and Swift's giddy spells.",
+    "anchor": "LETTER XIII. LONDON, _Jan._ 4, 1710–11. I WAS going into"
+   },
+   {
+    "i": 14,
+    "label": "Letter XIV",
+    "recap": "",
+    "note": "Bernage's French letter, Harrison's Tatler, Patrick's linnet, and Addison's coolness.",
+    "anchor": "LETTER XIV. LONDON, _Jan._ 16, 1710–11. O FAITH, young women,"
+   },
+   {
+    "i": 15,
+    "label": "Letter XV",
+    "recap": "",
+    "note": "Frost in London, a quarrel with Harley, Bernage's commission, Stella's lost box, and household money.",
+    "anchor": "LETTER XV. LONDON, _Jan._ 31, 1710–11. I AM to send"
+   },
+   {
+    "i": 16,
+    "label": "Letter XVI",
+    "recap": "",
+    "note": "Lobbying for Bernage's captaincy, reconciliation with Harley, Congreve's visit, and Swift's head complaints.",
+    "anchor": "LETTER XVI. LONDON, _Feb._ 10, 1710–11. I HAVE just despatched"
+   },
+   {
+    "i": 17,
+    "label": "Letter XVII",
+    "recap": "",
+    "note": "Harley is stabbed by Guiscard; Swift reports the attack and his anxiety.",
+    "anchor": "LETTER XVII. LONDON, _Feb._ 24, 1710–11. NOW, young women, I"
+   },
+   {
+    "i": 18,
+    "label": "Letter XVIII",
+    "recap": "",
+    "note": "Harley recovering, Swift's broken shin, Guiscard's death, Bernage's promotion, and Dublin book business.",
+    "anchor": "LETTER XVIII. LONDON, _March_ 10, 1710–11. PRETTY little MD must"
+   },
+   {
+    "i": 19,
+    "label": "Letter XIX",
+    "recap": "",
+    "note": "Harley still weak, Guiscard's body displayed, Patrick's drunkenness, and Swift's pleasure at Stella's letter.",
+    "anchor": "LETTER XIX. LONDON, _March_ 24, 1710–11. IT was a little"
+   },
+   {
+    "i": 20,
+    "label": "Letter XX",
+    "recap": "",
+    "note": "Bernage's commission, the Irish yarn bill, the planned move to Chelsea, and Wexford news.",
+    "anchor": "LETTER XX. LONDON, _April_ 5, 1711. I PUT my nineteenth"
+   },
+   {
+    "i": 21,
+    "label": "Letter XXI",
+    "recap": "",
+    "note": "Harley likely to be made Treasurer, spoiling wine, the Chelsea removal, and the Archbishop's letter.",
+    "anchor": "LETTER XXI. LONDON, _April_ 14, 1711. REMEMBER, sirrahs, that there"
+   },
+   {
+    "i": 22,
+    "label": "Letter XXII",
+    "recap": "",
+    "note": "Chelsea life, the Westminster election, a fatal duel, Harley's rising honours, and Patrick's troubles.",
+    "anchor": "LETTER XXII. CHELSEA, _April_ 28, 1711. AT night. I say"
+   },
+   {
+    "i": 23,
+    "label": "Letter XXIII",
+    "recap": "",
+    "note": "Harley's Earl of Oxford patent, Trapp's pamphlet, Swift's walks, and the Parvisol bill.",
+    "anchor": "LETTER XXIII. CHELSEA, _May_ 12, 1711. I SENT you my"
+   },
+   {
+    "i": 24,
+    "label": "Letter XXIV",
+    "recap": "",
+    "note": "Harley's peerage and staff, Patrick's dismissal, Lady Ashburnham, and Swift's swimming.",
+    "anchor": "LETTER XXIV. CHELSEA, _May_ 24, 1711. MORNING. Once in my"
+   },
+   {
+    "i": 25,
+    "label": "Letter XXV",
+    "recap": "",
+    "note": "Wycombe holiday with Lord Shelburne, the new Club, Peterborow's return, and Lady Kerry.",
+    "anchor": "LETTER XXV. CHELSEA, _June_ 9, 10, 11, 12, 13, 14,"
+   },
+   {
+    "i": 26,
+    "label": "Letter XXVI",
+    "recap": "",
+    "note": "Dilly's visit, Philips's request, Stella and Dingley's Wexford trip, and reflections on Chelsea.",
+    "anchor": "LETTER XXVI. CHELSEA, _June_ 30, 1711. SEE what large paper"
+   },
+   {
+    "i": 27,
+    "label": "Letter XXVII",
+    "recap": "",
+    "note": "Late July 1711 at Windsor: dinners with the Lord Treasurer, Patrick's failures, and Patty Rolt's poverty.",
+    "anchor": "LETTER XXVII. LONDON, _July_ 19, 1711. I HAVE just sent"
+   },
+   {
+    "i": 28,
+    "label": "Letter XXVIII",
+    "recap": "",
+    "note": "August at Windsor: Green Cloth dinners, a Queen's race, and Mrs. Vanhomrigh's landlord trouble.",
+    "anchor": "LETTER XXVIII. WINDSOR, _Aug._ 11, 1711. I SENT away my"
+   },
+   {
+    "i": 29,
+    "label": "Letter XXIX",
+    "recap": "",
+    "note": "Late August in London: an empty town, the Archbishop's news, and the new Privy Seal appointment.",
+    "anchor": "LETTER XXIX. LONDON, _Aug._ 25, 1711. I HAVE got a"
+   },
+   {
+    "i": 30,
+    "label": "Letter XXX",
+    "recap": "",
+    "note": "September at Windsor: Patrick's drinking, Prior's trip to France, the capture of Bouchain, and Stella's spelling.",
+    "anchor": "LETTER XXX. WINDSOR, _Sept._ 8, 1711. I MADE the coachman"
+   },
+   {
+    "i": 31,
+    "label": "Letter XXXI",
+    "recap": "",
+    "note": "Mid-September: a flattering satirical letter, Bernage's captaincy, French peace ministers, and Tory gossip.",
+    "anchor": "LETTER XXXI. LONDON, _Sept._ 25, 1711. I DINED in the"
+   },
+   {
+    "i": 32,
+    "label": "Letter XXXII",
+    "recap": "",
+    "note": "October in London: a lodging move, Jack Hill's failed expedition, the Lord Treasurer's illness, and Stella's spelling.",
+    "anchor": "LETTER XXXII. LONDON, _Oct._ 9, 1711. I WAS forced to"
+   },
+   {
+    "i": 33,
+    "label": "Letter XXXIII",
+    "recap": "",
+    "note": "Late October: pamphlet work, Stella's apron and gifts, and a sketch of Secretary St. John.",
+    "anchor": "LETTER XXXIII. LONDON, _Oct._ 23, 1711. I DINED with Lord"
+   },
+   {
+    "i": 34,
+    "label": "Letter XXXIV",
+    "recap": "",
+    "note": "November: the Pope-burning procession and its seizure, the Lord Treasurer's health, and the Secretary's dinners.",
+    "anchor": "LETTER XXXIV. LONDON, _Nov._ 3, 1711. MY thirty-third lies now"
+   },
+   {
+    "i": 35,
+    "label": "Letter XXXV",
+    "recap": "",
+    "note": "Mid-November: the Pope-burning aftermath, Lady Oglethorpe and Lady Worsley, and Lord Pembroke's return.",
+    "anchor": "LETTER XXXV. LONDON, _Nov._ 17, 1711. I PUT my last"
+   },
+   {
+    "i": 36,
+    "label": "Letter XXXVI",
+    "recap": "",
+    "note": "December: the Lords vote against the peace, the Queen's wavering, and Swift's efforts to save the Ministry.",
+    "anchor": "LETTER XXXVI. LONDON, _Dec._ 1, 1711. MY last was put"
+   },
+   {
+    "i": 37,
+    "label": "Letter XXXVII",
+    "recap": "",
+    "note": "Mid-December: hopes and fears at Court, Prince Eugene's delayed arrival, and holding the Ministry together.",
+    "anchor": "LETTER XXXVII. LONDON, _Dec._ 15, 1711. I PUT in my"
+   },
+   {
+    "i": 38,
+    "label": "Letter XXXVIII",
+    "recap": "",
+    "note": "Late December: the Duke of Somerset dismissed, twelve new peers created, and Swift's jubilant account.",
+    "anchor": "LETTER XXXVIII. LONDON, _Dec._ 29, 1711. I PUT my letter"
+   },
+   {
+    "i": 39,
+    "label": "Letter XXXIX",
+    "recap": "",
+    "note": "Swift's money with Stratford, Ford's ruin, Parliament business, and Society dinners.",
+    "anchor": "LETTER XXXIX. LONDON, _Jan._ 12, 1711–12. WHEN I sealed up"
+   },
+   {
+    "i": 40,
+    "label": "Letter XL",
+    "recap": "",
+    "note": "Court visits, Society meetings, letters to Stella, and political scheming.",
+    "anchor": "LETTER XL. LONDON, _Jan._ 26, 1711–12. I HAVE no gilt"
+   }
+  ]
+ }
+}

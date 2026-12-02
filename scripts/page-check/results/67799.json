@@ -1,0 +1,136 @@
+{
+ "id": "67799",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1 named the wrong speaker; part 5's recap began earlier than its text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Castiglione speaks here, writing to Alfonso Ariosto, not Canossa",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Canossa describes Urbino, its dukes Federico and Guidobaldo, and the gentle pleasures and company of the court.",
+   "new": "Castiglione, writing to Alfonso Ariosto, describes Urbino, its dukes Federico and Guidobaldo, and the gentle pleasures and company of the court.",
+   "anchor": "1.—Within myself I have long doubted, dearest messer Alfonso, which"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part starts in the middle of Gaspar's argument, not at the opening of Book Three",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Book Three opens in praise of Urbino, then Gaspar argues that women are less perfect than men and the Magnifico prepares a reply.",
+   "new": "Gaspar argues, citing learned authorities, that women are less perfect than men, and the Magnifico prepares a reply.",
+   "anchor": "“Now, I am far from willing to affirm that women"
+  }
+ ],
+ "page": {
+  "hook": "Courtiers at Urbino pass the evenings in conversation, playing a game that asks them to describe the perfect courtier.",
+  "era": "Urbino, Italy, early sixteenth century",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Talky and ornate, with long formal speeches, anecdotes and exempla broken by lively exchanges, followed by dense reference notes that read slowly and plainly.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "courtiership",
+   "grace",
+   "women",
+   "love",
+   "virtue"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Dedicatory Letter",
+    "recap": "Castiglione explains why he wrote the book from memories of Urbino, why he revised it after an unauthorized copy appeared, and mourns his dead friends.",
+    "note": "",
+    "anchor": "1.—When my lord Guidobaldo di Montefeltro,[2] Duke of Urbino, passed"
+   },
+   {
+    "i": 1,
+    "label": "Court of Urbino",
+    "recap": "Canossa describes Urbino, its dukes Federico and Guidobaldo, and the gentle pleasures and company of the court.",
+    "note": "",
+    "anchor": "1.—Within myself I have long doubted, dearest messer Alfonso, which"
+   },
+   {
+    "i": 2,
+    "label": "Choosing an Evening Game",
+    "recap": "Emilia Pia opens the evening's games, and the company settles on describing the perfect courtier, a task given to Canossa.",
+    "note": "",
+    "anchor": "So, the day after the pope’s departure,[55] the company being"
+   },
+   {
+    "i": 3,
+    "label": "Choosing How to Dress",
+    "recap": "Federico discusses how the courtier should serve his prince and dress, favouring sober clothing amid the foreign fashions of Italian courts.",
+    "note": "",
+    "anchor": "“As you have mentioned those who are so fond of"
+   },
+   {
+    "i": 4,
+    "label": "Kinds of Pleasantry",
+    "recap": "Bernardo sets out three kinds of pleasantry, with long catalogues of witty anecdotes, retorts and practical jokes.",
+    "note": "",
+    "anchor": "48.—“Proceeding now to declare the kinds of pleasantries that are"
+   },
+   {
+    "i": 5,
+    "label": "Gaspar Calls Women Imperfect",
+    "recap": "Book Three opens in praise of Urbino, then Gaspar argues that women are less perfect than men and the Magnifico prepares a reply.",
+    "note": "",
+    "anchor": "“Now, I am far from willing to affirm that women"
+   },
+   {
+    "i": 6,
+    "label": "Defence of Women",
+    "recap": "Cesare answers Gaspar with examples of women who kept faith and chose death over dishonour, and the Magnifico advises the Court Lady.",
+    "note": "",
+    "anchor": "43.—“I say, then, that I once knew a beautiful and"
+   },
+   {
+    "i": 7,
+    "label": "Book Four Begins",
+    "recap": "The narrator mourns three courtiers who have died, then turns to the Courtier's aim and the duty to teach a prince virtue.",
+    "note": "",
+    "anchor": "1.—Thinking to write out the discussions that were held on"
+   },
+   {
+    "i": 8,
+    "label": "Bembo's Ladder of Love",
+    "recap": "Bembo describes how a mature lover turns from bodily beauty toward divine beauty, guided by reason rather than desire.",
+    "note": "",
+    "anchor": "62.—“Therefore when the gracious aspect of some fair woman meets"
+   },
+   {
+    "i": 9,
+    "label": "Notes on the First Book",
+    "recap": "Editorial endnotes explain Italian terms such as sprezzatura, identify historical figures, and date the dialogues.",
+    "note": "",
+    "anchor": "Note 21 page 7. “Courtiership” is a sadly awkward rendering"
+   },
+   {
+    "i": 10,
+    "label": "Notes on Book Four",
+    "recap": "Explanatory notes identify the people and events mentioned by the speakers in the fourth book.",
+    "note": "",
+    "anchor": "Note 429 page 243. Gaspar Pallavicino died in 1511, at"
+   },
+   {
+    "i": 11,
+    "label": "Index of Names and Topics",
+    "recap": "An alphabetical index of subjects and persons with page references, followed by a list of corrections to printer's errors.",
+    "note": "",
+    "anchor": "Ability to perform his highest functions, necessary to the courtier,"
+   }
+  ]
+ }
+}

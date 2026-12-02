@@ -1,0 +1,396 @@
+{
+ "id": "59468",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several chapter notes described the wrong chapter or were shifted by one, and Chapter XXIII's note was empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Pictish language debate is Chapter II; this chapter is the Scots and Dalriada",
+   "index": 4,
+   "part_field": "note",
+   "old": "Debates the Picts' language and origin, then the Scots' settlement of Argyle, Columba, and Kenneth's union of 843.",
+   "new": "The Scots' settlement of Dalriada, Columba and Iona, Pictish wars, and Kenneth's union of Picts and Scots in 843.",
+   "anchor": "CHAPTER III. A.D. 446-843. Early History--Scottish Settlement--Origin of Scots--Dalriada--Conversion of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter starts in 1516 under James V, not James IV",
+   "index": 8,
+   "part_field": "note",
+   "old": "James IV's winning of the chiefs, then the Sutherland, Caithness, Mackay, Chattan and Gun feuds.",
+   "new": "Sutherland and Caithness feuds, the Keiths and Clan Gun, Clan Chattan dissensions, and the Field of Shirts.",
+   "anchor": "CHAPTER VII. A.D. 1516-1588. KINGS OF SCOTLAND:-- James V., 1513-1542."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers Cannon, Dunkeld, Cromdale and Fort William, not Glencoe",
+   "index": 21,
+   "part_field": "note",
+   "old": "Breadalbane's negotiations, the Glencoe massacre and inquiry, and Lovat's violent career.",
+   "new": "Cannon's campaign, the Cameronians at Dunkeld, Buchan's defeat at Cromdale, Fort William built, and hostilities ended.",
+   "anchor": "CHAPTER XXI. A.D. 1689-1691. BRITISH SOVEREIGN:--William III., 1688-1703. Mackay’s movements--Advances"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers Glencoe and Lovat; Darien comes next",
+   "index": 22,
+   "part_field": "note",
+   "old": "The Darien failure, the deaths of James II and William III, and Anne's accession.",
+   "new": "Negotiations with the chiefs, the Glencoe massacre and inquiry, the Highlands under William, and Simon Fraser, Lord Lovat.",
+   "anchor": "CHAPTER XXII. A.D. 1691-1702. BRITISH SOVEREIGN:--William III., 1688-1703. Negotiations with"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "The Darien scheme, Anne's accession, the Union with England, the failed French expedition, and Jacobite plotting.",
+   "anchor": "CHAPTER XXIII. A.D. 1695-1714. BRITISH SOVEREIGNS:--William III., 1688-1703.--Anne, 1703-1714. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Culloden is fought in the next chapter",
+   "index": 35,
+   "part_field": "note",
+   "old": "Cumberland's pursuit, the battle of Culloden, and the royal troops' reprisals.",
+   "new": "Cumberland's advance north, the Stirling siege raised, the rout of Moy, Inverness and Fort Augustus taken, and Athole raids.",
+   "anchor": "CHAPTER XXXV. A.D. 1746. BRITISH SOVEREIGN:--George II., 1727-1760. Duke of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter covers the battle of Culloden itself and its aftermath",
+   "index": 36,
+   "part_field": "note",
+   "old": "Charles's flight from the field, sheltered by chiefs and islanders, and his attempt to reach France.",
+   "new": "The failed night march, the battle of Culloden, the troops' barbarities, and Charles's flight to the west coast.",
+   "anchor": "CHAPTER XXXVI. A.D. 1746. BRITISH SOVEREIGN:--George II., 1727-1760. Duke of"
+  }
+ ],
+ "page": {
+  "hook": "Volume one of a rewritten history of the Highlands, opening with the Picts and Scots and the early races of kings.",
+  "era": "Scottish Highlands, earliest times onward",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "A dense, expository chronicle with long quoted documents and lists of names and dates, brightened by vivid stretches such as Culloden and Charles's flight.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "clans",
+   "rebellion",
+   "loyalty",
+   "Jacobitism",
+   "Highlands"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Prospectus, publisher's claims, scope of the three parts, and the editor's account of how the book was built.",
+    "anchor": "PREFACE. No apology is deemed necessary for bringing this History"
+   },
+   {
+    "i": 1,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Editor's preface on sources and illustrations, plus contents and lists of plates.",
+    "anchor": "VOLUME I. Subject. Painted by Engraved by Page PRINCE CHARLES"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines the Highland region and landscape, then traces Roman campaigns, Agricola's battle and the Antonine Wall.",
+    "anchor": "CHAPTER I. B.C. 55--A.D. 446. Highlands defined--Ancient Scotland--Roman Transactions--Agricola --Caledonians--Contest"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Weighs Roman writers and church chroniclers on the disputed origins of the early Picts and Caledonians.",
+    "anchor": "CHAPTER II. Early Inhabitants--Roman Writers--Aristotle--Tacitus--Dion Cassius--Caledonians and Mæatæ--Eumenius--Picts--Dicaledones and Vecturiones--Claudian--Inferences--Ecclesiastical"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Debates the Picts' language and origin, then the Scots' settlement of Argyle, Columba, and Kenneth's union of 843.",
+    "anchor": "CHAPTER III. A.D. 446-843. Early History--Scottish Settlement--Origin of Scots--Dalriada--Conversion of"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Norse wars and the royal succession down to Malcolm Ceanmore.",
+    "anchor": "CHAPTER IV. A.D. 843-1107. The Norse Invasions--Kenneth--Constantine--Aodh--Grig and Eocha--Donald IV.--Constantine"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Highland revolts, clan feuds, the Wolf of Badenoch, and the battle of Harlaw.",
+    "anchor": "CHAPTER V. A.D. 1107-1411. KINGS OF SCOTLAND DURING THE PERIOD:--"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "James I's policy toward the Highland chiefs, the Lord of the Isles' submission, and later clan raids.",
+    "anchor": "CHAPTER VI. A.D. 1424-1512. KINGS OF SCOTLAND:-- James I., 1406-1436."
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "James IV's winning of the chiefs, then the Sutherland, Caithness, Mackay, Chattan and Gun feuds.",
+    "anchor": "CHAPTER VII. A.D. 1516-1588. KINGS OF SCOTLAND:-- James V., 1513-1542."
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Renewed Sutherland-Caithness fighting, Huntly's disputes with Clan Chattan, and the battle of Glenlivet.",
+    "anchor": "CHAPTER VIII. A.D. 1588-1601. KING OF SCOTLAND:--James VI., 1567-1603. Continued"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The Lewis and Macgregor affairs, Mackenzie-Glengarry feud, Mackay murders, and the Dornoch affray.",
+    "anchor": "CHAPTER IX. A.D. 1602-1613. KING OF SCOTLAND:-- James VI., 1567-1603."
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Caithness's intrigues against Sutherland, Clan Donald's Islay rebellion, and the Sanset corn-burning.",
+    "anchor": "CHAPTER X. A.D. 1613-1623. KING OF GREAT BRITAIN:--James I., 1603-1625."
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Clan Chattan rising, Grant feuds, the Frendraught fire, and Huntly's trial and death.",
+    "anchor": "CHAPTER XI. A.D. 1624-1636. BRITISH SOVEREIGNS:-- James VI., 1603-1625. Charles"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Charles I's church policy, the Covenant, northern skirmishes, and Montrose's early campaign.",
+    "anchor": "CHAPTER XII. A.D. 1636--(SEPTEMBER) 1644. BRITISH SOVEREIGN:--Charles I., 1625-1649. Charles"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Montrose after Tippermuir, the Aberdeen battles, and Argyle's slow pursuit through the north.",
+    "anchor": "CHAPTER XIII. A.D. 1644 (SEPTEMBER)-1645 (FEBRUARY). BRITISH SOVEREIGN:--Charles I., 1625-1649."
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Montrose from Inverlochy through Kilsyth and Bothwell to the defeat at Philiphaugh.",
+    "anchor": "CHAPTER XIV. A.D. FEBRUARY--SEPTEMBER, 1645. BRITISH SOVEREIGN:--Charles I., 1625-1649. Montrose"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Huntly's refusal to cooperate, executions of captured royalists, and the king's order to disband.",
+    "anchor": "CHAPTER XV. A.D. 1645-1649. BRITISH SOVEREIGN:--Charles I., 1625-1649. Huntly refuses"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Charles II's negotiations, Montrose's landing, defeat at Carbisdale, capture and execution.",
+    "anchor": "CHAPTER XVI. A.D. 1649-1650. Commonwealth, 1649-1660; including Protectorate of Oliver"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Cromwell's invasion, Dunbar and Worcester, Monk's conquest, and Glencairn's Highland rising.",
+    "anchor": "CHAPTER XVII. A.D. 1650-1660. Commonwealth, 1649-1660. Arrival of Charles II.--Cromwell"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Argyle's trial and execution, James II's policies, and the Prince of Orange's invasion.",
+    "anchor": "CHAPTER XIX. A.D. 1660-1689. BRITISH SOVEREIGNS:-- Charles II., 1660-1685. James"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Dundee's early career, the convention's proceedings, and Mackay's pursuit of Dundee north.",
+    "anchor": "CHAPTER XX. March to July, 1689. BRITISH SOVEREIGN:--William III., 1688-1703."
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Breadalbane's negotiations, the Glencoe massacre and inquiry, and Lovat's violent career.",
+    "anchor": "CHAPTER XXI. A.D. 1689-1691. BRITISH SOVEREIGN:--William III., 1688-1703. Mackay’s movements--Advances"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "The Darien failure, the deaths of James II and William III, and Anne's accession.",
+    "anchor": "CHAPTER XXII. A.D. 1691-1702. BRITISH SOVEREIGN:--William III., 1688-1703. Negotiations with"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXIII. A.D. 1695-1714. BRITISH SOVEREIGNS:--William III., 1688-1703.--Anne, 1703-1714. The"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "George I's accession, Mar's dismissal, the Braemar gathering, and the raising of the standard.",
+    "anchor": "CHAPTER XXIV. A.D. 1714-1715. BRITISH SOVEREIGN:--George I., 1714-1727. Proceedings of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The failed Edinburgh Castle surprise, Mackintosh at Leith, and the English rising's surrender at Preston.",
+    "anchor": "CHAPTER XXV. A.D. 1715. BRITISH SOVEREIGN:--George I., 1714-1727. Measures of"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Inverness retaken, the indecisive battle of Sheriffmuir, and the rising's collapse.",
+    "anchor": "CHAPTER XXVI. A.D. 1715-1716. BRITISH SOVEREIGN:--George I., 1714-1727. Re-capture of"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Trials and attainders after 1715, Highland disarming, Wade's roads and forts, and Jacobite plots.",
+    "anchor": "CHAPTER XXVII. A.D. 1716-1737. BRITISH SOVEREIGNS:--George I., 1714-1727.--George II., 1727-1760."
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "French invasion plans and their failure at sea, and Charles's decision to sail without troops.",
+    "anchor": "CHAPTER XXVIII. A.D. 1739-1745. BRITISH SOVEREIGN:--George II., 1727-1760. Foreign intrigues--Edinburgh"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Charles lands in the Hebrides, meets the chiefs, and raises his standard at Glenfinnan.",
+    "anchor": "CHAPTER XXIX. A.D. 1745. BRITISH SOVEREIGN:--George II., 1727-1760. Preparations--Departure of"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Cope's march north, the Glenfinnan standard, the manifesto, and Cope's retreat to Inverness.",
+    "anchor": "CHAPTER XXX. A.D. 1745. BRITISH SOVEREIGN:--George II., 1727-1760. Conduct of"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Charles crosses the Forth, takes Edinburgh, and defeats Cope at Prestonpans.",
+    "anchor": "CHAPTER XXXI. A.D. 1745. BRITISH SOVEREIGN:--George II., 1727-1760. Charles leaves"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Charles at Holyrood, funds and supplies raised, and the Edinburgh castle blockade.",
+    "anchor": "CHAPTER XXXII. A.D. 1715. BRITISH SOVEREIGN:--George II., 1727-1760. Charles returns"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "The march into England, Carlisle, Derby, and the retreat on Lord George Murray's advice.",
+    "anchor": "CHAPTER XXXIII. A.D. 1745. BRITISH SOVEREIGN:--George II., 1727-1760. Plan of"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "The return north, the taking of Stirling, and the victory at Falkirk over Hawley.",
+    "anchor": "CHAPTER XXXIV. A.D. 1745-46. BRITISH SOVEREIGN:--George II., 1727-1760. The Highland"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "Cumberland's pursuit, the battle of Culloden, and the royal troops' reprisals.",
+    "anchor": "CHAPTER XXXV. A.D. 1746. BRITISH SOVEREIGN:--George II., 1727-1760. Duke of"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Charles's flight from the field, sheltered by chiefs and islanders, and his attempt to reach France.",
+    "anchor": "CHAPTER XXXVI. A.D. 1746. BRITISH SOVEREIGN:--George II., 1727-1760. Duke of"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Charles in the Long Island, then Skye and the Highlands, with Flora Macdonald's help.",
+    "anchor": "CHAPTER XXXVII. A.D. 1746. BRITISH SOVEREIGN:--George II., 1727-1760. Charles leaves"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "Trials and executions after Culloden, including Kilmarnock, Balmerino and Lovat, and the 1747 indemnity act.",
+    "anchor": "CHAPTER XXXVIII. A.D. 1746-1747. BRITISH SOVEREIGN:--George II., 1727-1760. Commission of"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Charles's return to France, quarrels with Louis and his father, and his forced removal.",
+    "anchor": "CHAPTER XXXIX. A.D. 1747-1748. BRITISH SOVEREIGN:--George II., 1727-1760. Arrival of"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Charles's later wanderings, the 1750 London visit, his marriage and death, and the Stuart line.",
+    "anchor": "CHAPTER XL. A.D. 1748 TO PRESENT TIME. BRITISH SOVEREIGNS:-- George"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Post-Culloden disarming and dress laws, abolished jurisdictions, Episcopalian penalties, Jacobite songs, and Scott.",
+    "anchor": "CHAPTER XLI. Proceedings which followed Culloden, their cause and consequences--Influence"
+   }
+  ]
+ }
+}

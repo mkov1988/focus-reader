@@ -1,0 +1,169 @@
+{
+ "id": "9701",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several notes and glossary part titles and recaps did not match where their text begins. These are fixed.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "These notes start at line 937, not at the opening of the notes",
+   "index": 4,
+   "part_field": "label",
+   "old": "Opening Editorial Notes",
+   "new": "Notes from Line 937 Onward",
+   "anchor": "l. 937. B. (_Beit._ xii. 90) makes gehwylcne object of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text starts with B entries, not the start of the glossary",
+   "index": 5,
+   "part_field": "label",
+   "old": "Glossary Begins",
+   "new": "Glossary: Blǣd-āgend Onward",
+   "anchor": "blǣd-āgend, pt., _having renown, renowned_: nom. pl. blǣd-āgende, 1014. blǣd-fæst,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Entries here are under B, not A",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The glossary starts defining Old English words alphabetically, beginning with entries under A, with line references to the poem.",
+   "new": "The glossary continues with Old English words under B, giving meanings, grammatical forms and line references to the poem.",
+   "anchor": "blǣd-āgend, pt., _having renown, renowned_: nom. pl. blǣd-āgende, 1014. blǣd-fæst,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text begins with ge-frǣge and freca, not fremman",
+   "index": 6,
+   "part_field": "label",
+   "old": "Glossary: Fremman Onward",
+   "new": "Glossary: Ge-frǣge Onward",
+   "anchor": "ge-frǣge, st. n., _information through hearsay_: instr. sg. mine gefrǣge"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The opening entries are ge-frǣge and freca, not fremman",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Entries on fremman and its prefixed forms, with grammatical forms, translations and the lines where each word occurs.",
+   "new": "Entries such as ge-frǣge and freca, with grammatical forms, translations and the lines where each word occurs.",
+   "anchor": "ge-frǣge, st. n., _information through hearsay_: instr. sg. mine gefrǣge"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text begins with ge-segen and segl, not sēcan",
+   "index": 8,
+   "part_field": "label",
+   "old": "Glossary: Sēcan Onward",
+   "new": "Glossary: Ge-segen Onward",
+   "anchor": "ge-segen, st. f., _legend, tale_: in comp. eald-ge-segen. segl, st."
+  }
+ ],
+ "page": {
+  "hook": "An Old English heroic poem presented in its original language, with scholarly notes, a glossary and a companion fragment about Finnsburh.",
+  "era": "Early medieval northern Europe",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "A short run of the Old English poem is followed by long, dense stretches of terse notes and glossary entries, useful for study rather than continuous reading.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "heroism",
+   "monsters",
+   "fate",
+   "kingship",
+   "loyalty"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Ship Funeral of Scyld",
+    "recap": "The poem opens with the Danish king Scyld sent out to sea on a ship, and traces the early line of Danish kings.",
+    "note": "",
+    "anchor": "Hwæt! wē Gār-Dena in geār-dagum þēod-cyninga þrym gefrūnon, hū þā"
+   },
+   {
+    "i": 1,
+    "label": "Grendel's Mother Strikes",
+    "recap": "Grendel's mother comes to Heorot to avenge her son, seizing one of Hrothgar's retainers and leaving the Danes grieving and afraid.",
+    "note": "",
+    "anchor": "Sigon þā tō slǣpe. Sum sāre angeald ǣfen-ræste, swā him"
+   },
+   {
+    "i": 2,
+    "label": "Beowulf Beneath the Mere",
+    "recap": "Beowulf dives into the lake to face Grendel's mother in her underwater hall, where the fight turns dangerous for him.",
+    "note": "",
+    "anchor": "Bēowulf maðelode, bearn Ecgþēowes: 1475 \"geþenc nū, se mǣra maga"
+   },
+   {
+    "i": 3,
+    "label": "Wiglaf Joins the Fight",
+    "recap": "In the poem's last part, the aged Beowulf fights a dragon, and the young Wiglaf remembers his lord's gifts and comes to his aid.",
+    "note": "",
+    "anchor": "Wīglāf wæs hāten Wēoxstānes sunu, lēoflīc lind-wiga, lēod Scylfinga, 2605"
+   },
+   {
+    "i": 4,
+    "label": "Opening Editorial Notes",
+    "recap": "Scholarly notes on the poem's middle section discuss word meanings, textual emendations, metre, grammar and comparisons with Norse analogues.",
+    "note": "",
+    "anchor": "l. 937. B. (_Beit._ xii. 90) makes gehwylcne object of"
+   },
+   {
+    "i": 5,
+    "label": "Glossary Begins",
+    "recap": "The glossary starts defining Old English words alphabetically, beginning with entries under A, with line references to the poem.",
+    "note": "",
+    "anchor": "blǣd-āgend, pt., _having renown, renowned_: nom. pl. blǣd-āgende, 1014. blǣd-fæst,"
+   },
+   {
+    "i": 6,
+    "label": "Glossary: Fremman Onward",
+    "recap": "Entries on fremman and its prefixed forms, with grammatical forms, translations and the lines where each word occurs.",
+    "note": "",
+    "anchor": "ge-frǣge, st. n., _information through hearsay_: instr. sg. mine gefrǣge"
+   },
+   {
+    "i": 7,
+    "label": "Glossary: Maga and Mægen",
+    "recap": "Entries for words meaning son, kinsman, might and gift, listing grammatical forms and the lines where they appear.",
+    "note": "",
+    "anchor": "maga, w. m., _son, male descendant, young man_: nom. sg."
+   },
+   {
+    "i": 8,
+    "label": "Glossary: Sēcan Onward",
+    "recap": "The alphabetical glossary continues with words for legend, sail and banner, each tied to line references in the poem.",
+    "note": "",
+    "anchor": "ge-segen, st. f., _legend, tale_: in comp. eald-ge-segen. segl, st."
+   },
+   {
+    "i": 9,
+    "label": "Glossary: Words Beginning with W",
+    "recap": "Entries for w-words note spelling variants, compound forms and occasional scholarly readings of uncertain lines.",
+    "note": "",
+    "anchor": "ge-wītnian, w. v., _to chastise, punish_: wommum gewītnad (_punished with"
+   },
+   {
+    "i": 10,
+    "label": "Finnsburh Glossary",
+    "recap": "A separate glossary to the Finnsburh fragment lists rare words, their meanings and uncertain readings, followed by textual corrections.",
+    "note": "",
+    "anchor": "ābrecan, st. v., _to shatter_: part. his byrne ābrocen wǣre"
+   }
+  ]
+ }
+}

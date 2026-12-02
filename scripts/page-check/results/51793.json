@@ -1,0 +1,188 @@
+{
+ "id": "51793",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era stopped at the Middle Ages though the volume reaches the Renaissance and Reformation; the contents part had no note; the endnotes part was mislabeled 'Part II' and its note did not match the text there.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume runs past the Middle Ages, through Renaissance and Reformation",
+   "old": "A broad history of freethinkers and doubters, from ancient cultures and early minds through the medieval world.",
+   "new": "A broad history of freethinkers and doubters, from primitive and ancient cultures through the Middle Ages, Renaissance and Reformation."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "volume reaches the sixteenth and seventeenth centuries",
+   "old": "Ancient to medieval world",
+   "new": "Prehistory to the seventeenth century"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty; this part is the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Table of contents listing the volume's preface and chapters.",
+   "anchor": "VOLUME I PAGE Preface xi Chap. I--Introductory § 1. Origin"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is endnotes, not a Part II",
+   "index": 15,
+   "part_field": "label",
+   "old": "Part II",
+   "new": "Notes",
+   "anchor": "Part ii. [1851] Hook, Lives of the Archbishops (Life of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes here start at 1851, on later medieval and Renaissance material",
+   "index": 15,
+   "part_field": "note",
+   "old": "Scholarly endnotes citing primary and secondary sources for the Greek, Roman, Islamic, medieval, and Renaissance chapters.",
+   "new": "Endnotes citing sources, chiefly for the later medieval, Renaissance and Reformation chapters.",
+   "anchor": "Part ii. [1851] Hook, Lives of the Archbishops (Life of"
+  }
+ ],
+ "page": {
+  "hook": "A broad history of freethinkers and doubters, from ancient cultures and early minds through the medieval world.",
+  "era": "Ancient to medieval world",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, heavily annotated and argumentative, this survey moves steadily through many thinkers and eras, with vivid episodes of persecution breaking up the scholarship.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "doubt",
+   "religion",
+   "persecution",
+   "reason",
+   "heresy"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "",
+    "anchor": "VOLUME I PAGE Preface xi Chap. I--Introductory § 1. Origin"
+   },
+   {
+    "i": 1,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains the expanded third edition, its revisions, debts to earlier scholars, and admits the nineteenth-century chapters remain thin.",
+    "anchor": "PREFACE This, the third edition, represents a considerable expansion of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines freethought, traces the origin of the word freethinker, reviews earlier histories, and examines the psychology of doubt.",
+    "anchor": "CHAPTER I INTRODUCTORY § 1. ORIGIN AND MEANING OF THE"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues custom and fear of sorcery hindered doubt, yet doubters existed among savages, chiefs, and kings.",
+    "anchor": "CHAPTER II PRIMITIVE FREETHINKING To consider the normal aspects of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Shows how rival cults and conquest bred comparison and doubt, surveying India, Mesopotamia, Persia, Egypt, China, and the Americas.",
+    "anchor": "CHAPTER III PROGRESS UNDER ANCIENT RELIGIONS § 1. EARLY ASSOCIATION"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues early Hebrew religion was local polytheism and that the prophets, Job, and Ecclesiastes are late, foreign-influenced texts.",
+    "anchor": "CHAPTER IV RELATIVE FREETHOUGHT IN ISRAEL The modern critical analysis"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Follows Greek freethought from Homer and the Ionians through Anaxagoras, Euripides, Socrates, Plato, and Aristotle.",
+    "anchor": "CHAPTER V FREETHOUGHT IN GREECE The highest of all the"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Opens on Roman religion, criticizing modern scholars who explain it by vague claims about national character.",
+    "anchor": "CHAPTER VI FREETHOUGHT IN ANCIENT ROME § 1 The Romans,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers Roman rationalism, Christian origins, Gospel contradictions, Gnostic sects, and the Church's suppression of Arius, Pelagius, and other dissenters.",
+    "anchor": "CHAPTER VII ANCIENT CHRISTIANITY AND ITS OPPONENTS § 1 The"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Surveys freethought under Islam, from Mohammed and the Mu'tazilites to Moorish philosophers and Omar Khayyam.",
+    "anchor": "CHAPTER VIII FREETHOUGHT UNDER ISLAM [1002] § 1 The freethinking"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Traces heresy in Byzantium and the medieval West, from Iconoclasts and John the Scot to popular anti-clerical movements.",
+    "anchor": "CHAPTER IX CHRISTENDOM IN THE MIDDLE AGES It would be"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers the Languedoc crusade, the Inquisition, Frederick II, and Renaissance thinkers such as Valla, Machiavelli, Rabelais, and Dolet.",
+    "anchor": "CHAPTER X FREETHOUGHT IN THE RENAISSANCE § 1. THE ITALIAN"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Begins the Reformation, arguing political and economic causes, especially princes seizing Church lands, outweighed intellectual ones.",
+    "anchor": "CHAPTER XI THE REFORMATION, POLITICALLY CONSIDERED § 1. THE GERMAN"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Examines the Reformation's relation to freethought: German humanists, Anabaptists, Luther, and Calvin's prosecutions of Gruet and Servetus.",
+    "anchor": "CHAPTER XII THE REFORMATION AND FREETHOUGHT § 1. GERMANY AND"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Begins modern freethought with Italian sources of deism, then Huarte, Montaigne, Charron, and Garasse.",
+    "anchor": "CHAPTER XIII THE RISE OF MODERN FREETHOUGHT § 1. THE"
+   },
+   {
+    "i": 15,
+    "label": "Part II",
+    "recap": "",
+    "note": "Scholarly endnotes citing primary and secondary sources for the Greek, Roman, Islamic, medieval, and Renaissance chapters.",
+    "anchor": "Part ii. [1851] Hook, Lives of the Archbishops (Life of"
+   }
+  ]
+ }
+}

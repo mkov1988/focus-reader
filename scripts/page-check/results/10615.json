@@ -1,0 +1,328 @@
+{
+ "id": "10615",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described only the dedication; part 31 had a garbled title and no note.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the dedication, not what the book is",
+   "old": "Locke dedicates his essay to Lord Pembroke, arguing that new truths deserve a fair hearing, however unfamiliar they seem.",
+   "new": "Locke's founding work of empiricism, arguing that the mind holds no innate ideas and that all knowledge is built from experience."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment cut from mid-chapter",
+   "index": 31,
+   "part_field": "label",
+   "old": "Chap XXI — Section 43,) Are Nothing But Pleasure Or Pain, Or That Which",
+   "new": "Chapter XXVIII, continued",
+   "anchor": "chap. xxi. Section 43,) are nothing but pleasure or pain,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "missing note for this part",
+   "index": 31,
+   "part_field": "note",
+   "old": "",
+   "new": "Moral good and evil as agreement with a law, judged by divine law, civil law, and the law of opinion or reputation.",
+   "anchor": "chap. xxi. Section 43,) are nothing but pleasure or pain,"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 31,
+   "part_field": "recap",
+   "kind": "broken",
+   "why": "empty recap where this non-story needs a note",
+   "new": ""
+  }
+ ],
+ "page": {
+  "hook": "Locke dedicates his essay to Lord Pembroke, arguing that new truths deserve a fair hearing, however unfamiliar they seem.",
+  "era": "Seventeenth-century London, 1690",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and abstract, with long argued sections and few concrete events, though short examples such as snow, a blind man and odd habits of thought break it up.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "knowledge",
+   "ideas",
+   "experience",
+   "mind",
+   "language"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Locke states his purpose: to examine the origin, certainty and extent of human knowledge and belief.",
+    "anchor": "INTRODUCTION. 1. An Inquiry into the Understanding pleasant and useful."
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Locke argues that speculative maxims are not innate, since children and many adults do not know or accept them.",
+    "anchor": "CHAPTER II. NO INNATE SPECULATIVE PRINCIPLES. 1. The way shown"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Locke argues that no moral rule is universally agreed upon, so moral principles are not innate either.",
+    "anchor": "CHAPTER III. NO INNATE PRACTICAL PRINCIPLES 1. No moral Principles"
+   },
+   {
+    "i": 3,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Locke argues that if the ideas in a principle are not innate, the principle cannot be innate either.",
+    "anchor": "CHAPTER IV. OTHER CONSIDERATIONS CONCERNING INNATE PRINCIPLES, BOTH SPECULATIVE AND PRACTICAL. 1. Principles not innate,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Locke states that all ideas come from sensation or reflection, the mind starting as blank paper.",
+    "anchor": "CHAPTER I. OF IDEAS IN GENERAL, AND THEIR ORIGINAL. 1."
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Locke explains that simple ideas cannot be invented or destroyed by the mind and are received only through experience.",
+    "anchor": "CHAPTER II. OF SIMPLE IDEAS. 1. Uncompounded Appearances. The better"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Locke sorts simple ideas by the way they enter the mind, through one sense, several, or reflection.",
+    "anchor": "CHAPTER III. OF SIMPLE IDEAS OF SENSE. 1. Division of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Locke defines solidity as the resistance a body offers when another body tries to enter its space.",
+    "anchor": "CHAPTER IV. IDEA OF SOLIDITY. 1. We receive this Idea"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Locke names perception and willing as the two main operations of the mind that we observe in ourselves.",
+    "anchor": "CHAPTER VI. OF SIMPLE IDEAS OF REFLECTION. Simple Ideas are"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Locke explains that pleasure and pain, existence, power and unity join nearly all our other ideas.",
+    "anchor": "CHAPTER VII. OF SIMPLE IDEAS OF BOTH SENSATION AND REFLECTION. 1. Ideas of Pleasure and"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Locke argues that positive ideas can arise from privations, as a shadow gives a clear idea of darkness.",
+    "anchor": "CHAPTER VIII. SOME FURTHER CONSIDERATIONS CONCERNING OUR SIMPLE IDEAS OF SENSATION. 1. Positive Ideas from"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Defines perception as the mind's first faculty, passive in most cases, and found in animals too.",
+    "anchor": "CHAPTER IX. OF PERCEPTION. 1. Perception the first simple Idea"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Covers how the mind keeps ideas, through contemplation and memory, and why some ideas fade.",
+    "anchor": "CHAPTER X. OF RETENTION. 1. Contemplation The next faculty of"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Covers discerning and distinguishing ideas, the difference between wit and judgment, and naming and abstraction.",
+    "anchor": "CHAPTER XI. OF DISCERNING, AND OTHER OPERATIONS OF THE MIND. 1. No Knowledge without Discernment."
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Explains how the mind joins simple ideas into complex ones: modes, substances and relations.",
+    "anchor": "CHAPTER XII. OF COMPLEX IDEAS. 1. Made by the Mind"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Discusses space, figure and place, and argues that space is distinct from solid body.",
+    "anchor": "CHAPTER XIII. COMPLEX IDEAS OF SIMPLE MODES:—AND FIRST, OF THE SIMPLE MODES OF IDEA OF SPACE. 1. Simple modes of"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Explains where the idea of duration comes from, and how time is measured by repeated periods.",
+    "anchor": "CHAPTER XIV. IDEA OF DURATION AND ITS SIMPLE MODES. 1."
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Compares duration with expansion, and how both reach beyond all bodies and motion.",
+    "anchor": "CHAPTER XV. IDEAS OF DURATION AND EXPANSION, CONSIDERED TOGETHER. 1."
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Explains that number is the simplest idea, built by adding units, and how names keep large numbers distinct.",
+    "anchor": "CHAPTER XVI. IDEA OF NUMBER. 1. Number the simplest and"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Explains how endless repetition gives the idea of infinity, and that we have no complete picture of it.",
+    "anchor": "CHAPTER XVII. OF INFINITY. 1. Infinity, in its original Intention,"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Lists further simple modes, such as motion, sounds and colours, and notes that some have no names.",
+    "anchor": "CHAPTER XVIII. OTHER SIMPLE MODES. 1. Other simple Modes of"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Describes modes of thinking such as sensation, remembrance, attention and dreaming, and whether thinking is the soul's action.",
+    "anchor": "CHAPTER XIX. OF THE MODES OF THINKING. 1. Sensation, Remembrance,"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Defines love, hatred, desire, joy, sorrow, hope, fear, despair, anger and envy as states of pleasure and pain.",
+    "anchor": "CHAPTER XX. OF MODES OF PLEASURE AND PAIN. 1. Pleasure"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Begins the idea of power and where it comes from, then turns to liberty and necessity.",
+    "anchor": "CHAPTER XXI. OF POWER. 1. This Idea how got. The"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Mixed modes, which are complex ideas joined under one name, such as obligation or a lie.",
+    "anchor": "CHAPTER XXII. OF MIXED MODES. 1. Mixed Modes, what. Having"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "How the mind forms ideas of substances like gold or a man, and the limits of that knowledge.",
+    "anchor": "CHAPTER XXIII. OF OUR COMPLEX IDEAS OF SUBSTANCES. The mind"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Collective ideas, which hold many substances, such as an army or the world, in one idea.",
+    "anchor": "CHAPTER XXIV. OF COLLECTIVE IDEAS OF SUBSTANCES. 1. A collective"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Relation, the comparing of one thing with another, such as husband, whiter, or father.",
+    "anchor": "CHAPTER XXV. OF RELATION. 1. Relation, what. BESIDES the ideas,"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Cause and effect, and how relations of time, age, size and strength come from comparison.",
+    "anchor": "CHAPTER XXVI. OF CAUSE AND EFFECT, AND OTHER RELATIONS. 1."
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Identity and diversity: what makes a thing, animal, or person the same over time.",
+    "anchor": "CHAPTER XXVII. OF IDENTITY AND DIVERSITY. 1. Wherein Identity consists."
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Further relations: natural ties, instituted rights, and moral rules of God, civil law and reputation.",
+    "anchor": "CHAPTER XXVIII. OF OTHER RELATIONS. 1. Ideas of Proportional relations."
+   },
+   {
+    "i": 31,
+    "label": "Chap XXI — Section 43,) Are Nothing But Pleasure Or Pain, Or That Which",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xxi. Section 43,) are nothing but pleasure or pain,"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Clear and obscure ideas, and confused ideas that come from names applied to too few or jumbled parts.",
+    "anchor": "CHAPTER XXIX. OF CLEAR AND OBSCURE, DISTINCT AND CONFUSED IDEAS. 1. Ideas, some clear and"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Real and fantastical ideas: simple ideas are real, and ideas of substances are real only if their parts exist together.",
+    "anchor": "CHAPTER XXX. OF REAL AND FANTASTICAL IDEAS. 1. Ideas considered"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Adequate and inadequate ideas: simple and modal ideas are adequate, while ideas of substances are not.",
+    "anchor": "CHAPTER XXXI. OF ADEQUATE AND INADEQUATE IDEAS. 1. Adequate Ideas"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "True and false ideas: ideas become true or false only when judged against another idea or against real things.",
+    "anchor": "CHAPTER XXXII. OF TRUE AND FALSE IDEAS. 1. Truth and"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "How habitual links between unrelated ideas cause irrational opinions and actions, and the end of Volume I.",
+    "anchor": "CHAPTER XXXIII. OF THE ASSOCIATION OF IDEAS. 1. Something unreasonable"
+   }
+  ]
+ }
+}

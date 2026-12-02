@@ -1,0 +1,123 @@
+{
+ "id": "29433",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era misdated to the 1840s; notes for the Introduction and Chapter VIII were missing.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Nature was published in 1836, not the 1840s",
+   "old": "1840s New England, essay on nature",
+   "new": "1830s New England, essay on nature"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Why each age should seek its own direct relation to nature, and the questions the essay will take up.",
+   "anchor": "INTRODUCTION. OUR age is retrospective. It builds the sepulchres of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "Reason over empirical science, and the hope that man can restore his unity with nature.",
+   "anchor": "CHAPTER VIII. PROSPECTS. IN inquiries respecting the laws of the"
+  }
+ ],
+ "page": {
+  "hook": "Ralph Waldo Emerson asks why we should not have an original relation to the universe, and sets out to examine nature.",
+  "era": "1840s New England, essay on nature",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "philosophical",
+   "pastoral"
+  ],
+  "pacing": "The essay moves at a reflective, unhurried pace, building its arguments through dense, ornate prose, quotations and recurring images rather than events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "spirit",
+   "beauty",
+   "self",
+   "idealism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "",
+    "anchor": "INTRODUCTION. OUR age is retrospective. It builds the sepulchres of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Solitude in nature, its restorative power, and the joy it gives the self.",
+    "anchor": "CHAPTER I. TO go into solitude, a man needs to"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Nature's material benefits to humanity, from basic necessities to the products of human invention.",
+    "anchor": "CHAPTER II. COMMODITY. WHOEVER considers the final cause of the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Beauty as a delight in itself, its moral and intellectual dimensions, and its origin in art.",
+    "anchor": "CHAPTER III. BEAUTY. A NOBLER want of man is served"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Words and symbols drawn from nature, and nature as the emblem of spiritual truths.",
+    "anchor": "CHAPTER IV. LANGUAGE. LANGUAGE is a third use which Nature"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Nature as a school for the understanding, will, and moral sense, teaching through daily experience.",
+    "anchor": "CHAPTER V. DISCIPLINE. IN view of the significance of nature,"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Whether nature exists substantially or only as a phenomenon of mind, and the ideal view of things.",
+    "anchor": "CHAPTER VI. IDEALISM. THUS is the unspeakable but intelligible and"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Spirit as the source of nature, man's relation to the Creator, and the future of humanity.",
+    "anchor": "CHAPTER VII. SPIRIT. IT is essential to a true theory"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII. PROSPECTS. IN inquiries respecting the laws of the"
+   }
+  ]
+ }
+}

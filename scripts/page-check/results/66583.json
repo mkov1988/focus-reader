@@ -1,0 +1,136 @@
+{
+ "id": "66583",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 9's recap named the wrong starting chapter, and part 11's recap mentioned the transcriber's notes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins at Chapter IX, not VIII",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Chapters VIII to X survey amulets from ancient to primitive cultures, then facts and fancies about pearls, sapphires, rubies and crystal.",
+   "new": "Chapters IX and X survey amulets of primitive peoples and modern times, then facts and fancies about pearls, sapphires, rubies and crystal.",
+   "anchor": "IX Amulets of Primitive Peoples and of Modern Times The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions transcriber's notes",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Endnotes cite sources such as Rosenfeld on singing stones and Letronne on the statue of Memnon, followed by transcriber's notes.",
+   "new": "Endnotes cite sources such as Rosenfeld on singing stones and Letronne on the statue of Memnon.",
+   "anchor": "Rosenfeld, “Singing and Speaking Stones”; Scientific American Suppl. No. 1720,"
+  }
+ ],
+ "page": {
+  "hook": "A collector's survey of precious stones, weaving their folklore, superstitions, charms and astrology into one curious story.",
+  "era": "Written in 1915 America",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Dense, expository and scholarly, it moves through catalogued folklore, anecdotes and quoted authorities at an unhurried pace, with no narrative momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "superstition",
+   "gemstones",
+   "folklore",
+   "religion",
+   "healing"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Author's Preface",
+    "recap": "The author argues that gems, superstition and astrological lore are so intertwined in history that they cannot be treated separately.",
+    "note": "",
+    "anchor": "Jewels, gems, stones, superstitions and astrological lore are all so"
+   },
+   {
+    "i": 1,
+    "label": "Magic Stones and Electric Gems",
+    "recap": "Chapter I covers stones believed magical for their shapes and markings, rain-making stones, and the electric and magnetic effects of tourmaline, amber and loadstone.",
+    "note": "",
+    "anchor": "While the precious and semi-precious stones were often worn as"
+   },
+   {
+    "i": 2,
+    "label": "On Meteorites, or Celestial Stones",
+    "recap": "Chapter II treats meteorites, the celestial stones ancient peoples revered and often confused with flint tools.",
+    "note": "",
+    "anchor": "It is somewhat difficult to obtain trustworthy accounts regarding the"
+   },
+   {
+    "i": 3,
+    "label": "Stones of Healing",
+    "recap": "Chapter III surveys stones once prescribed as medicines, including agate, and the doubts raised about their curative powers.",
+    "note": "",
+    "anchor": "In his commentary on Theophrastus, Sir John Hill touches upon"
+   },
+   {
+    "i": 4,
+    "label": "Fabulous Stones and Fossils",
+    "recap": "Chapter IV covers animal concretions and fossils, such as toad-stones and eagle-stones, used as antidotes, charms and cures.",
+    "note": "",
+    "anchor": "Not only precious or semi-precious stones were used as charms"
+   },
+   {
+    "i": 5,
+    "label": "Bezoars and Snake-Stones",
+    "recap": "Chapter V describes bezoars and snake-stones, prized as poison antidotes, and the tests that exposed failures and fraud.",
+    "note": "",
+    "anchor": "The bezoar stone, according to the usual belief, was taken"
+   },
+   {
+    "i": 6,
+    "label": "Angels and Guardian Spirits",
+    "recap": "Chapter VI traces belief in angels, guardian spirits and saints, with their associated cures, feast days and weather sayings.",
+    "note": "",
+    "anchor": "The veneration of angels and the attribution to them of"
+   },
+   {
+    "i": 7,
+    "label": "Stones of Scripture",
+    "recap": "Chapter VII examines biblical stone names, the Hebrew breastplate gems, and gems matched to holy days.",
+    "note": "",
+    "anchor": "The precious stone mentioned in the earliest biblical reference, Gen."
+   },
+   {
+    "i": 8,
+    "label": "Relics, Reliquaries and Rosaries",
+    "recap": "Christian reliquaries, the Talisman of Charlemagne, the rosary, and jewelled sacred objects in Tibet, Mexico, Spain and Siam.",
+    "note": "",
+    "anchor": "About the year 1630 there could be seen in Paris"
+   },
+   {
+    "i": 9,
+    "label": "Amulets of Primitive Peoples",
+    "recap": "Chapters VIII to X survey amulets from ancient to primitive cultures, then facts and fancies about pearls, sapphires, rubies and crystal.",
+    "note": "",
+    "anchor": "IX Amulets of Primitive Peoples and of Modern Times The"
+   },
+   {
+    "i": 10,
+    "label": "Index, Letters A and B",
+    "recap": "The alphabetical index of names, objects and places begins, with page numbers.",
+    "note": "",
+    "anchor": "_Askal_, stone said to break the diamond, 69 Assos, Asia"
+   },
+   {
+    "i": 11,
+    "label": "Numbered Endnotes Begin",
+    "recap": "Endnotes cite sources such as Rosenfeld on singing stones and Letronne on the statue of Memnon, followed by transcriber's notes.",
+    "note": "",
+    "anchor": "Rosenfeld, “Singing and Speaking Stones”; Scientific American Suppl. No. 1720,"
+   }
+  ]
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "id": "57374",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook mentioned the edition. Parts 1-3 mislabelled contents pages. Several notes were empty or garbled. Notes for chapters 13-15 described the wrong reigns.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "old": "A British political agent's history of the Rajput states of western India, edited and annotated a century later.",
+   "new": "A British political agent's sweeping history of the Rajput states of western India, from ancient genealogies to the heroic annals of Mewar."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray page number in title",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — By The Editor Ix",
+   "new": "Preface by the Editor",
+   "anchor": "PREFACE BY THE EDITOR ix INTRODUCTION BY THE EDITOR xxv"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the edition; text begins with contents",
+   "index": 0,
+   "part_field": "note",
+   "old": "Editor explains the revised edition: corrected transliteration, separated notes, sources, and why Tod's original text was kept.",
+   "new": "Contents list, then the editor's preface on spellings, notes and the sources behind Tod's work.",
+   "anchor": "PREFACE BY THE EDITOR ix INTRODUCTION BY THE EDITOR xxv"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents list, not a chapter",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter 2",
+   "new": "Contents, Continued",
+   "anchor": "CHAPTER 2 Birth of Goha—He acquires Idar—Derivation of the term"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is chapter summaries from the contents",
+   "index": 1,
+   "part_field": "note",
+   "old": "Puranic solar and lunar genealogies, their dating, and the Vishvamitra and Vasishtha struggle between priests and warriors.",
+   "new": "Contents continued: chapter summaries for the early annals of Mewar.",
+   "anchor": "CHAPTER 2 Birth of Goha—He acquires Idar—Derivation of the term"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents list, not a chapter",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter 13",
+   "new": "Contents, Continued",
+   "anchor": "CHAPTER 13 Rana Karan fortifies and embellishes Udaipur—The Ranas of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is chapter summaries from the contents",
+   "index": 2,
+   "part_field": "note",
+   "old": "Mewar under Rana Karan, Jagat Singh and Raj Singh, through clashes with the Mughal emperors Jahangir and Aurangzeb.",
+   "new": "Contents continued: chapter summaries for the later annals of Mewar.",
+   "anchor": "CHAPTER 13 Rana Karan fortifies and embellishes Udaipur—The Ranas of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents list, not a chapter",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter 18",
+   "new": "Contents, Concluded",
+   "anchor": "CHAPTER 18 Overthrow of the predatory system—Alliances with the Rajput"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is chapter summaries from the contents",
+   "index": 3,
+   "part_field": "note",
+   "old": "The British treaty with Mewar, the envoy's arrival, land tenures, village rule, and the Rana's reforms.",
+   "new": "Contents concluded: summaries of the final Mewar chapter and the appendix.",
+   "anchor": "CHAPTER 18 Overthrow of the predatory system—Alliances with the Rajput"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "The founding of the great ancient cities of the solar and lunar races, beginning with Ayodhya.",
+   "anchor": "CHAPTER 4 =Ayodhya.=—Ayodhya[2.4.1] was the first city founded by the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Solar and lunar genealogies traced onward from Rama and Krishna toward historical times.",
+   "anchor": "CHAPTER 5 Having investigated the line from Ikshwaku to Rama,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Comparisons between the Rajputs and Scythian and Central Asian peoples in religion, customs and manners.",
+   "anchor": "CHAPTER 6 =Rajputs and Mongols.=—Having thus brought down the genealogical"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "A catalogue of the thirty-six royal races of Rajasthan, with the authorities for the list.",
+   "anchor": "CHAPTER 7 Having discussed the ancient genealogies of the martial"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled fragment of a footnote",
+   "index": 13,
+   "part_field": "label",
+   "old": "Part I — 232 F.)",
+   "new": "Notes to Chapter 7",
+   "anchor": "Part i. 232 f.).] Footnote 2.7.85: The name of this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "Footnotes to the catalogue of royal races.",
+   "anchor": "Part i. 232 f.).] Footnote 2.7.85: The name of this"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled fragment of a footnote",
+   "index": 18,
+   "part_field": "label",
+   "old": "Chap XXXIII",
+   "new": "Notes to Chapter 3",
+   "anchor": "chap. xxxiii.) Footnote 3.3.4: That symbolic species of investiture denominated"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "empty",
+   "index": 18,
+   "part_field": "note",
+   "old": "",
+   "new": "Footnotes to the chapter on feudal incidents.",
+   "anchor": "chap. xxxiii.) Footnote 3.3.4: That symbolic species of investiture denominated"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins with Karan Singh II",
+   "index": 33,
+   "part_field": "note",
+   "old": "The Saktawat clan's rise under Bhanji, Jahangir's renewed campaign, and the Rajput victory at Khamnor.",
+   "new": "Karan Singh II's reign, Prince Khurram's refuge at Udaipur, Jagat Singh's peace, and Raj Singh's defiance of Aurangzeb.",
+   "anchor": "CHAPTER 13 =Rāna Karan Singh II., A.D. 1620-28.=—Karan, or Karna"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins with Jai Singh",
+   "index": 34,
+   "part_field": "note",
+   "old": "Karan Singh's reign, Bhim's revolt, and Amar Singh's submission and abdication.",
+   "new": "Jai Singh's reign and the Jaisamand lake, his quarrel with his son Amar, and Amar Singh II's league with Amber and Marwar.",
+   "anchor": "CHAPTER 14 =Rāna Jai Singh, A.D. 1680-98.=—Rana Jai Singh took"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter begins with Sangram Singh II",
+   "index": 35,
+   "part_field": "note",
+   "old": "Raj Singh's defiance of Aurangzeb over the jizya, and the decline of Mughal power.",
+   "new": "Sangram Singh II's reign as Mughal power fades, then Jagat Singh II and the first Mahratta demands on Mewar.",
+   "anchor": "CHAPTER 15 =Rāna Sangrām Singh II., A.D. 1710-34.=—Sangram Singh (the"
+  }
+ ],
+ "page": {
+  "hook": "A British political agent's history of the Rajput states of western India, edited and annotated a century later.",
+  "era": "Rajputana, India, early nineteenth century",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "A dense, scholarly history that moves slowly through genealogies, footnotes and documents, livened by vivid episodes of siege, intrigue and feud in the Mewar annals.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "history",
+   "feudalism",
+   "war",
+   "lineage",
+   "empire"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — By The Editor Ix",
+    "recap": "",
+    "note": "Editor explains the revised edition: corrected transliteration, separated notes, sources, and why Tod's original text was kept.",
+    "anchor": "PREFACE BY THE EDITOR ix INTRODUCTION BY THE EDITOR xxv"
+   },
+   {
+    "i": 1,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Puranic solar and lunar genealogies, their dating, and the Vishvamitra and Vasishtha struggle between priests and warriors.",
+    "anchor": "CHAPTER 2 Birth of Goha—He acquires Idar—Derivation of the term"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Mewar under Rana Karan, Jagat Singh and Raj Singh, through clashes with the Mughal emperors Jahangir and Aurangzeb.",
+    "anchor": "CHAPTER 13 Rana Karan fortifies and embellishes Udaipur—The Ranas of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "The British treaty with Mewar, the envoy's arrival, land tenures, village rule, and the Rana's reforms.",
+    "anchor": "CHAPTER 18 Overthrow of the predatory system—Alliances with the Rajput"
+   },
+   {
+    "i": 4,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor's account of Tod's life, methods, the value and errors of his theories, and the book's lasting place.",
+    "anchor": "Introduction. _The Annals of Rajasthan_, the two volumes of which"
+   },
+   {
+    "i": 5,
+    "label": "Book I",
+    "recap": "",
+    "note": "Geography of Rajputana: boundaries, Tod's surveys, the Aravalli hills, the Chambal plateau, rivers and the Thar desert.",
+    "anchor": "BOOK I GEOGRAPHY OF RAJASTHAN OR RAJPUTANA =Boundaries of Rajputana.=—Rajasthan"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Puranas and the deluge legend, the location of Mount Meru, and Tod's theories of Scythic origins for the Rajputs.",
+    "anchor": "CHAPTER 1 =The Purānas.=—Being desirous of epitomizing the chronicles of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Puranic royal genealogies and chronology, the Brahman-warrior struggle, and the Pandava and Delhi dynasties.",
+    "anchor": "CHAPTER 2 =Puranic Genealogies.=—The chronicles of the Bhagavat and Agni,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Solar and lunar genealogies compared with earlier lists, then used to date Rama, Krishna and Harischandra.",
+    "anchor": "CHAPTER 3 =Princes of the Solar Line.=—Vyasa gives but fifty-seven"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 4 =Ayodhya.=—Ayodhya[2.4.1] was the first city founded by the"
+   },
+   {
+    "i": 10,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 5 Having investigated the line from Ikshwaku to Rama,"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 6 =Rajputs and Mongols.=—Having thus brought down the genealogical"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER 7 Having discussed the ancient genealogies of the martial"
+   },
+   {
+    "i": 13,
+    "label": "Part I — 232 F.)",
+    "recap": "",
+    "note": "",
+    "anchor": "Part i. 232 f.).] Footnote 2.7.85: The name of this"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Closing reflections on the tribes, British alliances, and the danger of interfering in Rajput states.",
+    "anchor": "CHAPTER 8 Having thus taken a review of the tribes"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Rajput feudal polity, comparing Mewar's system with European feudalism and its sources.",
+    "anchor": "CHAPTER 1 =Feudalism in Rājasthān.=—It is more than doubtful whether"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Legislation, panchayats, military service, clan rivalries, and Mughal alliances.",
+    "anchor": "CHAPTER 2 =Legislative Authority.=—During the period still called ‘the good"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Feudal incidents such as relief, aids, wardship and marriage, and the length and classes of land grants.",
+    "anchor": "CHAPTER 3 =Feudal Incidents.=—I shall now proceed to compare the"
+   },
+   {
+    "i": 18,
+    "label": "Chap XXXIII",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xxxiii.) Footnote 3.3.4: That symbolic species of investiture denominated"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Rakhwali protection, basai and gola bondage, blood feuds, composition, and the role of hereditary premiers.",
+    "anchor": "CHAPTER 4 =Rakhwāli.=—I now proceed to another point of striking"
+   },
+   {
+    "i": 20,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Adoption customs, the Deogarh succession dispute, reflections on policy, and Rajput loyalty and patriotism.",
+    "anchor": "CHAPTER 5 =Adoption.=—The hereditary principle, which perpetuates in these States"
+   },
+   {
+    "i": 21,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Sources of Mewar's annals, its claimed solar descent, the Guhilot name changes, and legends of Kanaksen and Valabhipura.",
+    "anchor": "CHAPTER 1 We now proceed to the history of the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "The refugee queen, the legend of Goha, Bappa's rise to Chitor, and the dispute over dating his reign.",
+    "anchor": "CHAPTER 2 =The Refugee Queen.=—Of the prince’s family, the queen"
+   },
+   {
+    "i": 23,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Claims of Persian descent through Nushirwan and Yazdegird, with the Persian sources found doubtful.",
+    "anchor": "CHAPTER 3 =Connexion of the Rānas with Persia.=—Historic truth has,"
+   },
+   {
+    "i": 24,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Samarsi's reign, Arab and Ghaznavid invasions, Khuman's defence of Chitor, and the Tuar and Chauhan connections.",
+    "anchor": "CHAPTER 4 =Samarsi, Samar Singh.=—Having established Bappa on the throne"
+   },
+   {
+    "i": 25,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Samar Singh's death, Karan Singh's succession, the split into Rawal and Rana branches, and Rahup's reign.",
+    "anchor": "CHAPTER 5 Although the whole of this chain of ancestry,"
+   },
+   {
+    "i": 26,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Alau-d-din's sieges of Chitor, the tale of Padmini, the johar, and Hamir's recovery of the fortress.",
+    "anchor": "CHAPTER 6 =Lakhamsi: Lachhman Singh.=—Lakhamsi[4.6.1] succeeded his father in S."
+   },
+   {
+    "i": 27,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Chonda gives up his birthright, Rathor kin rise at Mandor, and Rana Mokal is murdered at Madri.",
+    "anchor": "CHAPTER 7 If devotion to the fair sex be admitted"
+   },
+   {
+    "i": 28,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Kumbha's reign, fortresses, temples and poetry, Mira Bai, and his murder by his son Uda.",
+    "anchor": "CHAPTER 8 =Rāna Kūmbha, A.D. 1433-68.=—Kumbha succeeded his father in"
+   },
+   {
+    "i": 29,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "Sanga's rise, his battles against the Lodis and Malwa, and his defeat by Babur at Khanua.",
+    "anchor": "CHAPTER 9 =Rāna Sanga or Sangrām Singh; A.D. 1508-27=.—Sangram, better"
+   },
+   {
+    "i": 30,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Banbir's usurpation, Udai Singh's hidden escape, Akbar's capture of Chitor, and the founding of Udaipur.",
+    "anchor": "CHAPTER 10 =Rāna Banbīr Singh, A.D. 1535-37.=—A few hours of"
+   },
+   {
+    "i": 31,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Partap's long resistance to Akbar, Haldighat, Chetak's death, the Nauroza episode, and Partap's final days.",
+    "anchor": "CHAPTER 11 =Rāna Partāp Singh, A.D. 1572-97.=—Partap[4.11.1] succeeded to the"
+   },
+   {
+    "i": 32,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Amar Singh's accession, Jahangir's campaign, Sagra's installation as Rana, and the origins of the Saktawats.",
+    "anchor": "CHAPTER 12 =Rāna Amar Singh I., A.D. 1597-1620.=—Of the seventeen"
+   },
+   {
+    "i": 33,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "The Saktawat clan's rise under Bhanji, Jahangir's renewed campaign, and the Rajput victory at Khamnor.",
+    "anchor": "CHAPTER 13 =Rāna Karan Singh II., A.D. 1620-28.=—Karan, or Karna"
+   },
+   {
+    "i": 34,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "Karan Singh's reign, Bhim's revolt, and Amar Singh's submission and abdication.",
+    "anchor": "CHAPTER 14 =Rāna Jai Singh, A.D. 1680-98.=—Rana Jai Singh took"
+   },
+   {
+    "i": 35,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "Raj Singh's defiance of Aurangzeb over the jizya, and the decline of Mughal power.",
+    "anchor": "CHAPTER 15 =Rāna Sangrām Singh II., A.D. 1710-34.=—Sangram Singh (the"
+   },
+   {
+    "i": 36,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "Mahratta incursions, Sindhia's siege of Udaipur, and the death of Hamir Singh.",
+    "anchor": "CHAPTER 16 =Rāna Partāp Singh II., A.D. 1751-54.=—Partap II. succeeded"
+   },
+   {
+    "i": 37,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "Rana Bhim Singh's reign, Mahratta ravages, the murder of Somji, and the tragedy of Krishna Kunwari.",
+    "anchor": "CHAPTER 17 =Rāna Bhīm Singh, A.D. 1778-1828.=—Rana Bhim Singh (the"
+   },
+   {
+    "i": 38,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "The 1818 British treaty with Mewar, Tod's arrival as Agent, reform of nobles and peasants, and revival of trade.",
+    "anchor": "CHAPTER 18 =Degraded Condition of the Rājputs.=—The history of the"
+   }
+  ]
+ }
+}

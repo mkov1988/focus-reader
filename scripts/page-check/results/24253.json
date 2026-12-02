@@ -1,0 +1,229 @@
+{
+ "id": "24253",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three chapter notes were missing (Preface, I, VI); the Chapter VIII note described slavery instead of cannibalism, and the Chapter VII note wrongly included cannibalism.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Why the author set aside his sociology textbook to write out his own account of the mores.",
+   "anchor": "PREFACE In 1899 I began to write out a text-book"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Defines folkways and mores, how they arise unconsciously from need, luck, and habit, and in-groups versus out-groups.",
+   "anchor": "CHAPTER I FUNDAMENTAL NOTIONS OF THE FOLKWAYS AND OF THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Slavery across history and cultures, from its origins and family slavery to Rome, manumission, and later forms.",
+   "anchor": "CHAPTER VI SLAVERY Origin and motives.--Slavery taught steady labor.--Servitude of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "cannibalism is the next chapter",
+   "index": 7,
+   "part_field": "note",
+   "old": "Burdens of children and the aged; abortion, infanticide, and killing the old as population controls, plus cannibalism.",
+   "new": "Burdens of children and the aged; abortion, infanticide, and killing the old as population controls.",
+   "anchor": "CHAPTER VII ABORTION, INFANTICIDE, KILLING THE OLD The able-bodied and"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "chapter is on cannibalism, not slavery",
+   "index": 8,
+   "part_field": "note",
+   "old": "Slavery across history and cultures, from war captives and debt bondage to its corrupting effect on the mores.",
+   "new": "Cannibalism as a primordial custom, from food supply and famine to judicial, ritual, and sorcery uses.",
+   "anchor": "CHAPTER VIII CANNIBALISM Cannibalism.--Origin in food supply.--Cannibalism not abominable.--In-group cannibalism.--Population"
+  }
+ ],
+ "page": {
+  "hook": "A sociologist argues that customs and everyday habits, not reason, shape what societies believe is right.",
+  "era": "Early 1900s America, sociology of customs",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "A dense, discursive treatise of long argued paragraphs and heavy ethnographic citation, unhurried and with little narrative movement, though its arguments are plain and direct.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "custom",
+   "morality",
+   "society",
+   "belief",
+   "conformity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE In 1899 I began to write out a text-book"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I FUNDAMENTAL NOTIONS OF THE FOLKWAYS AND OF THE"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Mores persist and change slowly with conditions, resist reform by decree, and may decline or become maladapted.",
+    "anchor": "CHAPTER II CHARACTERISTICS OF THE MORES Introduction.--The mores have the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "How folkways arise in food-getting, tools, language, and money, as habits handed down through groups.",
+    "anchor": "CHAPTER III THE STRUGGLE FOR EXISTENCE TOOLS, ARTS, LANGUAGE, MONEY"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Shifting views of labor, the mobility of capital, and the standard of living, shaped by the mores.",
+    "anchor": "CHAPTER IV LABOR, WEALTH Introduction.--Notions of labor.--Classical and mediaeval notions.--Labor"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "How suggestion, fashion, ideals, and persecution select which individuals and mores survive and which are cast out.",
+    "anchor": "CHAPTER V SOCIETAL SELECTION Social selection by the mores.--Instrumentalities of"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI SLAVERY Origin and motives.--Slavery taught steady labor.--Servitude of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Burdens of children and the aged; abortion, infanticide, and killing the old as population controls, plus cannibalism.",
+    "anchor": "CHAPTER VII ABORTION, INFANTICIDE, KILLING THE OLD The able-bodied and"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Slavery across history and cultures, from war captives and debt bondage to its corrupting effect on the mores.",
+    "anchor": "CHAPTER VIII CANNIBALISM Cannibalism.--Origin in food supply.--Cannibalism not abominable.--In-group cannibalism.--Population"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Sex mores in general: marriage forms, polygamy, polyandry, divorce, child marriage, widowhood, and pair marriage.",
+    "anchor": "CHAPTER IX SEX MORES Meaning of sex mores.--The sex difference.--Sex"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Marriage as an institution, from Chaldean and Hebrew custom through Roman, German, and medieval church practice.",
+    "anchor": "CHAPTER X THE MARRIAGE INSTITUTION Mores lead to institutions.--Aleatory interest"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Social codes of decency, modesty, propriety, and obscenity, which vary by group and era.",
+    "anchor": "CHAPTER XI THE SOCIAL CODES Specification of the subject.--Meaning of"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Incest as a kin-based taboo whose limits differ across peoples, and whether inbreeding is harmful.",
+    "anchor": "CHAPTER XII INCEST Definition.--Incest notion was produced from the folkways.--The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Kinship, blood revenge, and the origin of criminal law.",
+    "anchor": "CHAPTER XIII KINSHIP, BLOOD REVENGE, PRIMITIVE JUSTICE, PEACE UNIONS Kinship.--Forms"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Uncleanness and the evil eye as consequences of demonism and beliefs about chance misfortune.",
+    "anchor": "CHAPTER XIV UNCLEANNESS AND THE EVIL EYE Demonism and the"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "How the mores can sanction cruelty, indecency, and vice, using prisons, night courtship, and public brothels.",
+    "anchor": "CHAPTER XV THE MORES CAN MAKE ANYTHING RIGHT AND PREVENT"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Sacred prostitution and child sacrifice as religious responses to fertility and food supply that later became corrupt.",
+    "anchor": "CHAPTER XVI SACRAL HARLOTRY. CHILD SACRIFICE Men's clubhouses.--Consecrated women.--Relation of"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Popular sports, drama, and spectacle, and how public taste and the mores limit entertainment.",
+    "anchor": "CHAPTER XVII POPULAR SPORTS, EXHIBITIONS, AND DRAMA Limits of the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Asceticism as renunciation rooted in pessimism and luck-seeking, traced through Asian, Greek, Hebrew, and Christian practice.",
+    "anchor": "CHAPTER XVIII ASCETICISM The exaggeration of opposite policies.--Failure of the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Education and history: schools stamp students into uniform orthodoxy, and historians cannot escape their own mores.",
+    "anchor": "CHAPTER XIX EDUCATION, HISTORY The superstition of education.--The loss from"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Truthfulness versus success, through epics and the Italian Renaissance, ending in moral anarchy.",
+    "anchor": "CHAPTER XX LIFE POLICY. VIRTUE VS. SUCCESS Life policy.--Oaths; truthfulness"
+   }
+  ]
+ }
+}

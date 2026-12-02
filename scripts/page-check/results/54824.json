@@ -1,0 +1,319 @@
+{
+ "id": "54824",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era gave a later edition's date instead of the 1888 first publication, and three part titles were cut off mid-phrase.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "First published 1888; 1893 is a later revised edition",
+   "old": "Written in 1880s London, published 1893",
+   "new": "Late Victorian, first published 1888"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Title is the opening sentence cut off mid-phrase",
+   "index": 3,
+   "part_field": "label",
+   "old": "Volume II — During The Three Rounds To Come, Humanity, Like The Globe On",
+   "new": "Volume II — Humanity And The Rounds To Come",
+   "anchor": "Volume II. During the three Rounds to come, Humanity, like"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 24,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "Title cut off mid-phrase",
+   "new": "Section VI — An Attack On The Scientific Theory Of Force By A Man Of Science"
+  },
+  {
+   "field": "part",
+   "index": 30,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "Title cut off mid-phrase",
+   "new": "Section XII — Scientific And Esoteric Evidence For, And Objections To, The Modern Nebular Theory"
+  }
+ ],
+ "page": {
+  "hook": "Blavatsky's first volume sets out a cosmic evolution drawn from a Book of Dzyan, with commentary on each stanza.",
+  "era": "Written in 1880s London, published 1893",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "eerie"
+  ],
+  "pacing": "Dense, learned and combative, it advances by long quotation, comparison and argument rather than event, so it reads slowly and rewards patient, selective reading.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "cosmology",
+   "symbolism",
+   "esotericism",
+   "science",
+   "evolution"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "",
+    "anchor": "Volume I. Cosmogenesis The Theosophical Publishing House London 1893 CONTENTS"
+   },
+   {
+    "i": 1,
+    "label": "Preface — To The Third And Revised Edition",
+    "recap": "",
+    "note": "Annie Besant and G. R. S. Mead describe the corrections, verified quotations and transliteration changes made for this edition.",
+    "anchor": "PREFACE TO THE THIRD AND REVISED EDITION. In preparing this"
+   },
+   {
+    "i": 2,
+    "label": "Part I — Cosmic Evolution",
+    "recap": "",
+    "note": "Opens Part I: stanzas from the Book of Dzyan with commentary on the stages of cosmic evolution.",
+    "anchor": "PART I. COSMIC EVOLUTION. Seven Stanzas From The “Book Of Dzyan,” With Commentaries. Nor Aught"
+   },
+   {
+    "i": 3,
+    "label": "Volume II — During The Three Rounds To Come, Humanity, Like The Globe On",
+    "recap": "",
+    "note": "Explains how humanity, like the globe, passes through the coming Rounds, tending back toward its primeval divine form.",
+    "anchor": "Volume II. During the three Rounds to come, Humanity, like"
+   },
+   {
+    "i": 4,
+    "label": "Section I — Symbolism And Ideographs",
+    "recap": "",
+    "note": "Symbols carry layered meanings; solar-myth theories are rejected in favour of a universal mystery language.",
+    "anchor": "Section I. Symbolism and Ideographs. Is not a symbol ever,"
+   },
+   {
+    "i": 5,
+    "label": "Section II — The Mystery Language And Its Keys",
+    "recap": "",
+    "note": "Hebrew and Egyptian metrology are offered as keys to a lost science; Pyramid measurements and Biblical parallels are disputed.",
+    "anchor": "Section II. The Mystery Language and Its Keys. Recent discoveries"
+   },
+   {
+    "i": 6,
+    "label": "Section III — Primordial Substance And Divine Thought",
+    "recap": "",
+    "note": "Ether, Akasha and Chaos are treated as cosmic substance, with Divine Thought shaping creation.",
+    "anchor": "Section III. Primordial Substance and Divine Thought. As it would"
+   },
+   {
+    "i": 7,
+    "label": "Section IV — Chaos: Theos: Kosmos",
+    "recap": "",
+    "note": "Chaldean, Egyptian and Hindu cosmogonies are compared, framing Space, Chaos and Deity as one triune principle.",
+    "anchor": "Section IV. Chaos: Theos: Kosmos. These three are the containment"
+   },
+   {
+    "i": 8,
+    "label": "Section V — On The Hidden Deity, Its Symbols And Glyphs",
+    "recap": "",
+    "note": "Kabalistic Ain Suph, Sephiroth and Gnostic emanations are compared with Hindu and Hebrew hierarchies of creators.",
+    "anchor": "Section V. On the Hidden Deity, Its Symbols and Glyphs. The Logos, or Creative Deity,"
+   },
+   {
+    "i": 9,
+    "label": "Section VI — The Mundane Egg",
+    "recap": "",
+    "note": "The Mundane Egg traced as a cosmogonic symbol in Egyptian, Hindu, Orphic, Norse and Christian traditions.",
+    "anchor": "Section VI. The Mundane Egg. Whence this universal symbol? The"
+   },
+   {
+    "i": 10,
+    "label": "Section VII — The Days And Nights Of Brahmâ",
+    "recap": "",
+    "note": "Brahma's days and nights, the Pralayas that end them, and Kali Yuga prophecies.",
+    "anchor": "Section VII. The Days and Nights of Brahmâ. This is"
+   },
+   {
+    "i": 11,
+    "label": "Section VIII — The Lotus, As A Universal Symbol",
+    "recap": "",
+    "note": "The Lotus as a universal creative symbol, with Christian and Buddhist parallels.",
+    "anchor": "Section VIII. The Lotus, as a Universal Symbol. There are"
+   },
+   {
+    "i": 12,
+    "label": "Section IX — The Moon; Deus Lunus, PhœBe",
+    "recap": "",
+    "note": "The Moon as deity across cultures, her triple aspects, and parallels drawn to the Christian Mary and the Trinity.",
+    "anchor": "Section IX. The Moon; Deus Lunus, Phœbe. This archaic symbol"
+   },
+   {
+    "i": 13,
+    "label": "Section X — Tree, Serpent, And Crocodile Worship",
+    "recap": "",
+    "note": "Serpent and tree symbolism, Ophite and Gnostic readings, the Tree of Life and the seven-headed serpent.",
+    "anchor": "Section X. Tree, Serpent, and Crocodile Worship. Object of horror"
+   },
+   {
+    "i": 14,
+    "label": "Section XI — Demon Est Deus Inversus",
+    "recap": "",
+    "note": "Satan as inverted God; evil as the necessary counterpart of good; Vishnu's deception of the Daityas.",
+    "anchor": "Section XI. Demon est Deus Inversus. This symbolical sentence, in"
+   },
+   {
+    "i": 15,
+    "label": "Section XII — The Theogony Of The Creative Gods",
+    "recap": "",
+    "note": "The creative gods, the unknown First Principle, and Logos and Vach emanation schemes from Vedanta and Kabbalah.",
+    "anchor": "Section XII. The Theogony of the Creative Gods. To thoroughly"
+   },
+   {
+    "i": 16,
+    "label": "Section XIII — The Seven Creations",
+    "recap": "",
+    "note": "The Seven Creations of the Puranas, read exoterically and esoterically, with Gnostic and Kabbalistic parallels.",
+    "anchor": "Section XIII. The Seven Creations. There was neither day nor"
+   },
+   {
+    "i": 17,
+    "label": "Section XIV — The Four Elements",
+    "recap": "",
+    "note": "The Four Elements as cosmic powers, sacred elemental language, and pagan and Christian prayers to the elements compared.",
+    "anchor": "Section XIV. The Four Elements. Metaphysically and esoterically, there is"
+   },
+   {
+    "i": 18,
+    "label": "Section XV — On Kwan‐Shi‐Yin And Kwan‐Yin",
+    "recap": "",
+    "note": "Kwan-Shi-Yin as the Logos of all nations, and the coming Maitreya Buddha.",
+    "anchor": "Section XV. On Kwan‐Shi‐Yin and Kwan‐Yin. Like Avalokiteshvara, Kwan‐Shi‐Yin has"
+   },
+   {
+    "i": 19,
+    "label": "Section I — Reasons For These Addenda",
+    "recap": "",
+    "note": "Why the author adds commentary contrasting Occult teachings with modern science, and why scientists may object.",
+    "anchor": "Section I. Reasons for These Addenda. Many of the doctrines"
+   },
+   {
+    "i": 20,
+    "label": "Section II — Modern Physicists Are Playing At Blind Man’S Buff",
+    "recap": "",
+    "note": "Argues that physicists disagree among themselves about light, ether, atoms and matter, using quoted scientists.",
+    "anchor": "Section II. Modern Physicists are Playing at Blind Man’s Buff. And now Occultism puts to"
+   },
+   {
+    "i": 21,
+    "label": "Section III — Is Gravitation A Law?",
+    "recap": "",
+    "note": "Questions whether gravitation is a real law, citing Newton, Cuvier and others who doubted attraction across empty space.",
+    "anchor": "Section III. Is Gravitation a Law? The corpuscular theory has"
+   },
+   {
+    "i": 22,
+    "label": "Section IV — The Theories Of Rotation In Science",
+    "recap": "",
+    "note": "Surveys contradictory scientific hypotheses on the origin of rotation in the solar system, planets, comets and stars.",
+    "anchor": "Section IV. The Theories of Rotation in Science. Considering that"
+   },
+   {
+    "i": 23,
+    "label": "Section V — The Masks Of Science. Physics Or Metaphysics?",
+    "recap": "",
+    "note": "Challenges materialism's treatment of force, matter and atoms as resting on metaphysical assumptions.",
+    "anchor": "Section V. The Masks of Science. Physics Or Metaphysics? If"
+   },
+   {
+    "i": 24,
+    "label": "Section VI — An Attack On The Scientific Theory Of Force By A Man Of",
+    "recap": "",
+    "note": "Presents Richardson's theory of sun-force and caloric as a material fluid, with the author's comments.",
+    "anchor": "Section VI. An Attack on the Scientific Theory of Force by a Man of Science. The wise words of several"
+   },
+   {
+    "i": 25,
+    "label": "Section VII — Life, Force, Or Gravity",
+    "recap": "",
+    "note": "Life-force, the sun as a vital source, nervous ether, and Paracelsus's similar ideas compared with Occult doctrine.",
+    "anchor": "Section VII. Life, Force, or Gravity. The imponderable fluids have"
+   },
+   {
+    "i": 26,
+    "label": "Section VIII — The Solar Theory",
+    "recap": "",
+    "note": "The Occult view of the sun as a living heart, and Crookes's meta-elements and the instability of elements.",
+    "anchor": "Section VIII. The Solar Theory. A SHORT ANALYSIS OF THE"
+   },
+   {
+    "i": 27,
+    "label": "Section IX — The Coming Force. Its Possibilities And Impossibilities",
+    "recap": "",
+    "note": "Sound and force, then Keely's etheric motor, with a warning about releasing such powers to the public.",
+    "anchor": "Section IX. The Coming Force. Its Possibilities And Impossibilities. Shall"
+   },
+   {
+    "i": 28,
+    "label": "Section X — On The Elements And Atoms",
+    "recap": "",
+    "note": "Defines Occult elements as rudiments and the Monad as an incipient divine spark, versus modern physical atoms.",
+    "anchor": "Section X. On the Elements and Atoms. When the Occultist"
+   },
+   {
+    "i": 29,
+    "label": "Section XI — Ancient Thought In Modern Dress",
+    "recap": "",
+    "note": "Argues that ancient atomic and cosmogonic ideas anticipate modern science, citing Crookes, Kant and Leibnitz.",
+    "anchor": "Section XI. Ancient Thought in Modern Dress. Modern _Science is"
+   },
+   {
+    "i": 30,
+    "label": "Section XII — Scientific And Esoteric Evidence For, And Objections To, The",
+    "recap": "",
+    "note": "Critiques the Nebular Theory using astronomical anomalies and contrasts it with the Esoteric cosmogony.",
+    "anchor": "Section XII. Scientific and Esoteric Evidence for, and Objections to, the Modern Nebular Theory. Of"
+   },
+   {
+    "i": 31,
+    "label": "Section XIII — Forces—Modes Of Motion Or Intelligences?",
+    "recap": "",
+    "note": "Questions whether forces are mere modes of motion, proposing intelligences behind them and invisible inhabited worlds.",
+    "anchor": "Section XIII. Forces—Modes of Motion or Intelligences? This is, then,"
+   },
+   {
+    "i": 32,
+    "label": "Section XIV — Gods, Monads And Atoms",
+    "recap": "",
+    "note": "Monads, atoms and gods in Leibnitz and the Kabalah, linking the Pythagorean Triangle to Occult emanation.",
+    "anchor": "Section XIV. Gods, Monads and Atoms. Some years ago we"
+   },
+   {
+    "i": 33,
+    "label": "Section XV — Cyclic Evolution And Karma",
+    "recap": "",
+    "note": "Karma as impersonal retribution and cyclic evolution, tied to racial cycles and individual choices.",
+    "anchor": "Section XV. Cyclic Evolution and Karma. It is the spiritual"
+   },
+   {
+    "i": 34,
+    "label": "Section XVI — The Zodiac And Its Antiquity",
+    "recap": "",
+    "note": "Argues the Zodiac is ancient, citing Bible passages, Bailly's calculations and classical claims against Greek-origin theories.",
+    "anchor": "Section XVI. The Zodiac and its Antiquity. “All men are"
+   },
+   {
+    "i": 35,
+    "label": "Section XVII — Summary Of The Position",
+    "recap": "",
+    "note": "Closing summary: science's ether, matter and energy remain unknown; Egyptian monotheism and historians' unreliability follow.",
+    "anchor": "Section XVII. Summary of the Position. The reader has had"
+   }
+  ]
+ }
+}

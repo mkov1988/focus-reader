@@ -1,0 +1,139 @@
+{
+ "id": "2130",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook had Book 1 and Book 2 in the wrong order; the last recap gave away the narrator's closing verdict.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "order reversed: he critiques Europe first, then describes the island",
+   "old": "A sunburnt traveller home from the New World describes an island where nobody owns anything, then picks apart the Europe he left behind.",
+   "new": "A sunburnt traveller home from the New World picks apart the Europe he left behind, then describes an island where nobody owns anything."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part comes out",
+   "index": 11,
+   "part_field": "recap",
+   "old": "The traveller finishes, and his host, privately unconvinced on several points but unwilling to argue with a tired man, takes him in to supper.",
+   "new": "The traveller finishes his long account, and the narrator is left to weigh what he has heard about the Utopians.",
+   "anchor": "When Raphael had thus made an end of speaking, though many things"
+  }
+ ],
+ "page": {
+  "hook": "A sunburnt traveller home from the New World describes an island where nobody owns anything, then picks apart the Europe he left behind.",
+  "era": "Early 1500s Europe",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative",
+   "funny"
+  ],
+  "pacing": "The first half is lively conversation with real argument and comedy; the second half is a steady, catalogue-like description of a whole society, section by section, and it asks patience.",
+  "pace": 2,
+  "cast": [
+   "The narrator, an English envoy stuck in Flanders on a negotiation that keeps stalling",
+   "Peter Giles, his cheerful and generous Antwerp friend, who makes the introduction",
+   "Raphael Hythloday, a Portuguese philosopher-traveller who gave away his estate to see the world",
+   "Cardinal Morton, a shrewd, kindly churchman who enjoys testing the people who come to him",
+   "An English lawyer at the Cardinal's table who is very sure the law is working"
+  ],
+  "themes": [
+   "property",
+   "justice",
+   "commonwealth",
+   "pride"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A stranger in Antwerp",
+    "recap": "On an embassy to Flanders the narrator is introduced to a sunburnt, long-bearded traveller who has sailed to unknown countries and come back full of talk.",
+    "note": "",
+    "anchor": "One day, as I was returning home from mass at St. Mary’s"
+   },
+   {
+    "i": 1,
+    "label": "Dinner with the Cardinal",
+    "recap": "The traveller recalls a dinner in England where a lawyer boasted about how briskly thieves were hanged, and he could not let the boast pass.",
+    "note": "",
+    "anchor": "I was then much obliged to that reverend prelate, John Morton,"
+   },
+   {
+    "i": 2,
+    "label": "Sheep eat the villages",
+    "recap": "He describes landlords enclosing fields for wool, turning farming families out with nothing to sell and nowhere to go.",
+    "note": "",
+    "anchor": "They stop the course of agriculture, destroying houses and towns, reserving only"
+   },
+   {
+    "i": 3,
+    "label": "The fool and the friar",
+    "recap": "A household jester makes a joke about begging monks, and a thin-skinned friar takes the bait in front of the whole table.",
+    "note": "",
+    "anchor": "There was a Jester standing by, that counterfeited the fool so naturally"
+   },
+   {
+    "i": 4,
+    "label": "How councils really work",
+    "recap": "Asked why he will not serve a king, he imagines the schemes a royal council actually debates for squeezing money out of subjects.",
+    "note": "",
+    "anchor": "if I should sort with another kind of ministers, whose chief contrivances"
+   },
+   {
+    "i": 5,
+    "label": "The argument about property",
+    "recap": "He states his central conviction plainly: while private property and money exist, no country can be governed either justly or happily.",
+    "note": "",
+    "anchor": "It was no ill simile by which Plato set forth the unreasonableness"
+   },
+   {
+    "i": 6,
+    "label": "The island itself",
+    "recap": "After dinner he begins the long promised description, starting with the crescent-shaped island, its treacherous bay, and the man who cut it from the mainland.",
+    "note": "",
+    "anchor": "The island of Utopia is in the middle two hundred miles broad"
+   },
+   {
+    "i": 7,
+    "label": "The city of Amaurot",
+    "recap": "He walks through a typical Utopian town, its streets, gardens and unlocked houses, having lived five years there himself.",
+    "note": "",
+    "anchor": "He that knows one of their towns knows them all—they are so like"
+   },
+   {
+    "i": 8,
+    "label": "Slaves, sickness and marriage",
+    "recap": "He explains who becomes a bondsman among the Utopians, how the incurably ill are counselled, and the blunt customs surrounding courtship and marriage.",
+    "note": "",
+    "anchor": "They do not make slaves of prisoners of war, except those that are"
+   },
+   {
+    "i": 9,
+    "label": "How they fight",
+    "recap": "The Utopians claim to loathe war, yet drill constantly and prefer to win by bribes, assassins and hired foreign troops rather than their own blood.",
+    "note": "",
+    "anchor": "They detest war as a very brutal thing, and which, to the reproach"
+   },
+   {
+    "i": 10,
+    "label": "What they believe",
+    "recap": "Many faiths coexist on the island under a law of tolerance, and he describes their priests, their temples and their calm view of death.",
+    "note": "",
+    "anchor": "There are several sorts of religions, not only in different parts of the"
+   },
+   {
+    "i": 11,
+    "label": "After the telling",
+    "recap": "The traveller finishes, and his host, privately unconvinced on several points but unwilling to argue with a tired man, takes him in to supper.",
+    "note": "",
+    "anchor": "When Raphael had thus made an end of speaking, though many things"
+   }
+  ]
+ }
+}

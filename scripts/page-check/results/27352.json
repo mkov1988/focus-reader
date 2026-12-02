@@ -1,0 +1,133 @@
+{
+ "id": "27352",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The era described only the first story, and the recap for The Little Room put the house and the room in the wrong place.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "describes only the first story; the collection ranges from America to Berlin, Switzerland and Louisiana",
+   "old": "Pennsylvania farmland, Christmas Eve night",
+   "new": "Turn-of-the-century America and Europe"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the house belongs to the wife's aunts, not the couple, and the room is there",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A newly married couple plan a smoking room in their New England farmhouse, and the wife recalls an odd room from her childhood.",
+   "new": "A bride brings her husband Roger to her aunts' Vermont farmhouse, telling him of a curious little room she remembers there from childhood.",
+   "anchor": "\"Just the very place; only, you know, Roger, you must"
+  }
+ ],
+ "page": {
+  "hook": "A collection of supernatural stories opens on Christmas Eve, as a woman slips out of her silent house toward a great red barn.",
+  "era": "Pennsylvania farmland, Christmas Eve night",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "A run of short ghost and supernatural tales, brisk and eerie at the start, then more reflective and talkative as the later stories unfold.",
+  "pace": 3,
+  "cast": [
+   "Richard Keith, a wealthy, restless man in love with a young woman at the Arnault house",
+   "Félice Arnault, a young woman at La Glorieuse whom Keith loves",
+   "Religion Becket, a hard-working cotton-picker worried about her ailing sister",
+   "Jack Mordaunt, a restless gentleman who flirts with a visiting heiress",
+   "Violet Easton, a rich, horsy Washington woman",
+   "Madame Arnault, Félice's cold, steel-eyed mother"
+  ],
+  "themes": [
+   "haunting",
+   "dreams",
+   "love",
+   "fear",
+   "memory"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Christmas Child",
+    "recap": "On a frozen Christmas Eve, a young farm wife quietly leaves her sleeping household and slips out toward the great red barn.",
+    "note": "",
+    "anchor": "The moonlight was so bright across the clock that it"
+   },
+   {
+    "i": 1,
+    "label": "A Painter's Dreams",
+    "recap": "A narrator recalls a painter whose dreams seem to foreshadow real places, and a strange affair that came to surround him.",
+    "note": "",
+    "anchor": "The thing happened in America; that is one reason for"
+   },
+   {
+    "i": 2,
+    "label": "In Tenebras",
+    "recap": "A parable of a prosperous town that tries to reform its tramps, and of one drunkard among them.",
+    "note": "",
+    "anchor": "_One morning, after I had dressed myself and had left"
+   },
+   {
+    "i": 3,
+    "label": "The Little Room",
+    "recap": "A newly married couple plan a smoking room in their New England farmhouse, and the wife recalls an odd room from her childhood.",
+    "note": "",
+    "anchor": "\"Just the very place; only, you know, Roger, you must"
+   },
+   {
+    "i": 4,
+    "label": "The Bringing of the Rose",
+    "recap": "In Berlin, a guidebook keeper sends a restless young man to a Swiss hillside hotel said to be haunted.",
+    "note": "",
+    "anchor": "For certain subjects one of the most valuable works of"
+   },
+   {
+    "i": 5,
+    "label": "At La Glorieuse",
+    "recap": "On a Louisiana plantation, an old widow watches her granddaughter's suitor, while a mysterious woman is seen near a closed wing of the house.",
+    "note": "",
+    "anchor": "Madame Raymonde-Arnault leaned her head against the back of her"
+   },
+   {
+    "i": 6,
+    "label": "Parting at the Steps",
+    "recap": "Richard Keith leaves the Arnault house after a cool farewell, and the lit window behind him stays in his mind.",
+    "note": "",
+    "anchor": "Madame Arnault accompanied him with ceremonious politeness to the front"
+   },
+   {
+    "i": 7,
+    "label": "Things Remember",
+    "recap": "A narrator explains his lifelong sense that objects keep traces of those who used them, and why he takes it seriously.",
+    "note": "",
+    "anchor": "We are seldom able to trace our individual superstitions to"
+   },
+   {
+    "i": 8,
+    "label": "Saturday at the Gin",
+    "recap": "At a riverside cotton gin, a hard-working girl named Religion counts her earnings while worry about her sister weighs on her.",
+    "note": "",
+    "anchor": "The October sun was shining hot, but it was cool"
+   },
+   {
+    "i": 9,
+    "label": "Idler on the Terrace",
+    "recap": "At a resort hotel, a restless young man idles on the terrace and grows curious about a woman driving past in a smart trap.",
+    "note": "",
+    "anchor": "It was the 17th of March, yet the sun shone"
+   },
+   {
+    "i": 10,
+    "label": "A Month Later",
+    "recap": "Alone in her parlor, Violet Easton weeps over a letter and then writes a guarded reply.",
+    "note": "",
+    "anchor": "A month later Violet Easton sat at the writing-desk in"
+   }
+  ]
+ }
+}

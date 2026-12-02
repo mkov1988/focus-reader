@@ -1,0 +1,81 @@
+{
+ "id": "64176",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described an administrative report rather than the Seneca tales, and two part notes did not match the contents pages where those parts begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list, not the Bureau report",
+   "index": 0,
+   "part_field": "note",
+   "old": "The Bureau's 1910–1911 report on staff, fieldwork and publications, followed by Curtin's 107 Seneca fictions, legends, traditions and myths.",
+   "new": "Contents listing Curtin's Seneca fictions, legends and myths, numbered 1 to 107.",
+   "anchor": "Part 1 Collected by JEREMIAH CURTIN and J. N. B."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list for Hewitt's section",
+   "index": 1,
+   "part_field": "note",
+   "old": "Hewitt's Seneca legends and myths, translated from texts recorded in 1896, including two interlinear-translation versions.",
+   "new": "Contents listing Hewitt's Seneca legends and myths, beginning with the legend of Hayanowe.",
+   "anchor": "Part 2. Seneca Legends and Myths, Collected by J. N."
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book is mainly Seneca tales, not an admin report",
+   "new": "Over a hundred Seneca folktales, legends and myths of tricksters, monsters, magic and kinship, collected from Seneca storytellers by Jeremiah Curtin and J. N. B. Hewitt."
+  }
+ ],
+ "page": {
+  "hook": "An annual report of the Bureau of American Ethnology, covering fieldwork and publications for 1910 to 1911.",
+  "era": "Seneca Nation, early 1900s",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Formal report and essay prose opens the volume, then a long run of brisk, episodic tales with repeated formulas, transformations and trickery.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "trickery",
+   "magic",
+   "kinship",
+   "transformation",
+   "marriage"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part 1",
+    "recap": "",
+    "note": "The Bureau's 1910–1911 report on staff, fieldwork and publications, followed by Curtin's 107 Seneca fictions, legends, traditions and myths.",
+    "anchor": "Part 1 Collected by JEREMIAH CURTIN and J. N. B."
+   },
+   {
+    "i": 1,
+    "label": "Part 2 — Seneca Legends And Myths, Collected By J. N. B. Hewitt",
+    "recap": "",
+    "note": "Hewitt's Seneca legends and myths, translated from texts recorded in 1896, including two interlinear-translation versions.",
+    "anchor": "Part 2. Seneca Legends and Myths, Collected by J. N."
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "A history of the Seneca people and the editors' views on myth, legend, fiction and the study of Indian tales.",
+    "anchor": "INTRODUCTION THE SENECA The following brief description of the Seneca"
+   }
+  ]
+ }
+}

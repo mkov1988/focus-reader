@@ -1,0 +1,123 @@
+{
+ "id": "42324",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook described the author's writing of the book instead of the story, and the era gave the writing date rather than the story's setting.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes how the author came to write the book, not the book itself",
+   "old": "Haunted by a waking dream one stormy summer, a young writer imagines the hideous creation of life from the dead.",
+   "new": "A young Genevan student discovers how to give life to dead matter, and must face the being he has made."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "story is set in the 18th century, not 1816",
+   "old": "Switzerland, wet summer of 1816",
+   "new": "Late 18th-century Europe"
+  }
+ ],
+ "page": {
+  "hook": "Haunted by a waking dream one stormy summer, a young writer imagines the hideous creation of life from the dead.",
+  "era": "Switzerland, wet summer of 1816",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "grim"
+  ],
+  "pacing": "Ornate and unhurried, with letters, reflection and long moral passages, broken by bursts of horror, then speeding into swift tragedy in the final stretch.",
+  "pace": 3,
+  "cast": [
+   "Victor Frankenstein, a young Genevan student of science whom Walton finds half-frozen on the ice",
+   "The creature, Victor's gigantic, hideous artificial being, who speaks with unexpected eloquence",
+   "Robert Walton, a young English explorer writing letters to his sister from Russia",
+   "Elizabeth Lavenza, an orphan adopted into the Frankenstein household and Victor's cousin",
+   "Henry Clerval, Victor's devoted schoolfriend, eager for learning and adventure",
+   "Justine Moritz, a servant girl in the Frankenstein household"
+  ],
+  "themes": [
+   "ambition",
+   "isolation",
+   "responsibility",
+   "revenge",
+   "creation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Letters from the North",
+    "recap": "Robert Walton writes to his sister from St. Petersburg, eager for the dangers and glory of a voyage toward the Pole.",
+    "note": "",
+    "anchor": "You will rejoice to hear that no disaster has accompanied"
+   },
+   {
+    "i": 1,
+    "label": "A Genevan Childhood",
+    "recap": "Victor describes his family's history, his devoted parents, and the orphan Elizabeth who joins the household, as his hunger for science grows.",
+    "note": "",
+    "anchor": "I am by birth a Genevese; and my family is"
+   },
+   {
+    "i": 2,
+    "label": "A Stormy November Night",
+    "recap": "After years of secret labour, Victor completes his experiment on a stormy night and is overcome with horror at what he has made.",
+    "note": "",
+    "anchor": "It was on a dreary night of November, that I"
+   },
+   {
+    "i": 3,
+    "label": "Another Voice Speaks",
+    "recap": "The creature begins his own account, describing his bewildered first days alone in the forest and his struggle to understand the world.",
+    "note": "",
+    "anchor": "\"It is with considerable difficulty that I remember the original"
+   },
+   {
+    "i": 4,
+    "label": "A Night of Fury",
+    "recap": "Cast out by the cottagers he had come to love, the creature rages through the night and vows to turn his hatred on mankind.",
+    "note": "",
+    "anchor": "\"Cursed, cursed creator! Why did I live? Why, in that"
+   },
+   {
+    "i": 5,
+    "label": "Toward Geneva",
+    "recap": "The creature sets out alone toward Geneva, seeking his maker and the justice no one else will give him.",
+    "note": "",
+    "anchor": "\"And now, with the world before me, whither should I"
+   },
+   {
+    "i": 6,
+    "label": "A Mountain Meeting",
+    "recap": "On the mountain the creature finishes his story and makes a demand of Victor that leaves him stunned.",
+    "note": "",
+    "anchor": "\"For some days I haunted the spot where these scenes"
+   },
+   {
+    "i": 7,
+    "label": "Delay and Departure",
+    "recap": "Back in Geneva, Victor stalls on a dreaded task while his father urges him toward marriage, and he secretly prepares to leave for England.",
+    "note": "",
+    "anchor": "Day after day, week after week, passed away on my"
+   },
+   {
+    "i": 8,
+    "label": "Trouble in Ireland",
+    "recap": "Victor lands on an Irish shore and finds himself charged with a crime, while fever leaves him near death.",
+    "note": "",
+    "anchor": "I was soon introduced into the presence of the magistrate,"
+   },
+   {
+    "i": 9,
+    "label": "Evian by the Lake",
+    "recap": "Victor and Elizabeth marry and travel to Evian, while Victor remains haunted by the creature's warning about the wedding night.",
+    "note": "",
+    "anchor": "The wind, which had hitherto carried us along with amazing"
+   }
+  ]
+ }
+}

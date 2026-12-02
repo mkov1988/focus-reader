@@ -1,0 +1,293 @@
+{
+ "id": "40143",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1 was the contents list but was labelled and described as something else; part 26 had a garbled title.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter III",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Contents",
+   "anchor": "CHAPTER III. 1670-1672. THE JESUITS ON THE LAKES. The Old"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes a preface, but the text is the contents list",
+   "index": 1,
+   "part_field": "note",
+   "old": "The later preface: Margry's La Salle papers, their printing for Congress, and the revisions made to this edition.",
+   "new": "The table of contents, listing each chapter with its dates and topics.",
+   "anchor": "CHAPTER III. 1670-1672. THE JESUITS ON THE LAKES. The Old"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence; this continues Chapter XXIII",
+   "index": 26,
+   "part_field": "label",
+   "old": "Conclusion — It May Be Thought That His Doubts Were Feigned, In Order To",
+   "new": "Chapter XXIII (continued)",
+   "anchor": "conclusion. It may be thought that his doubts were feigned,"
+  }
+ ],
+ "page": {
+  "hook": "A historian traces the French search for the Great West, beginning with early Spanish journeys down a muddy river.",
+  "era": "1670s-1680s Mississippi and Great Lakes",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative"
+  ],
+  "pacing": "Plain, eventful narration of voyages, hardship and combat, with dense detail and long quoted sources, slowing into dry lists of maps in the appendices.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "ambition",
+   "empire",
+   "rivalry",
+   "wilderness"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — Of The First Edition",
+    "recap": "",
+    "note": "The 1869 preface: the French archive documents behind the book, and thanks to those who helped gather them.",
+    "anchor": "PREFACE OF THE FIRST EDITION. The discovery of the \"Great"
+   },
+   {
+    "i": 1,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The later preface: Margry's La Salle papers, their printing for Congress, and the revisions made to this edition.",
+    "anchor": "CHAPTER III. 1670-1672. THE JESUITS ON THE LAKES. The Old"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Early contact with the Mississippi, from De Soto and Nicollet to the Jesuits and Radisson.",
+    "anchor": "INTRODUCTION. The Spaniards discovered the Mississippi. De Soto was buried"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "La Salle's birth in Rouen, his Jesuit schooling, his departure for Canada, and his seigniory at La Chine.",
+    "anchor": "CHAPTER I 1643-1669. CAVELIER DE LA SALLE. The Youth of La Salle: his Connection with the Jesuits; he goes to Canada; his Character; his Schemes; his Seigniory at La Chine; his Expedition in Search of a Western Passage to India. Among the burghers of Rouen"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Sulpician expedition of 1669, a Seneca village, the meeting with Joliet, and the disputed claim to the Mississippi.",
+    "anchor": "CHAPTER II. 1669-1671. LA SALLE AND THE SULPITIANS. The French in Western New York.--Louis Joliet.--The Sulpitians on Lake Erie; at Detroit; at Saut Ste. Marie.--The Mystery of La Salle: he discovers the Ohio; he descends the Illinois; did he reach the Mississippi? La Chine was"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Jesuit missions on the Upper Lakes, their copper and fur interests, and the Green Bay mission.",
+    "anchor": "CHAPTER III. 1670-1672. THE JESUITS ON THE LAKES. The Old Missions and the New.--A Change of Spirit.--Lake Superior and the Copper-mines.--Ste. Marie.--La Pointe.--Michilimackinac.--Jesuits on Lake Michigan.--Allouez and Dablon.--The Jesuit Fur-trade. What were the Jesuits doing?"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Talon's plans, Saint-Lusson's 1671 ceremony claiming the West, and Allouez's speech to the Indians.",
+    "anchor": "CHAPTER IV. 1667-1672. FRANCE TAKES POSSESSION OF THE WEST. Talon.--Saint-Lusson.--Perrot.--The Ceremony at Saut Ste. Marie.--The Speech of Allouez.--Count Frontenac. Jean"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Joliet and Marquette's 1673 voyage down the Mississippi, Marquette's illness, and his death.",
+    "anchor": "CHAPTER V. 1672-1675. THE DISCOVERY OF THE MISSISSIPPI. Joliet sent to find the Mississippi.--Jacques Marquette.--Departure.--Green Bay.--The Wisconsin.--The Mississippi.--Indians.--Manitous.--The Arkansas.--The Illinois.--Joliet's Misfortune.--Marquette at Chicago: his Illness; his Death. If Talon had"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Frontenac's fort at Cataraqui, La Salle's patronage, and the quarrel with Fénelon and the Jesuits.",
+    "anchor": "CHAPTER VI. 1673-1678. LA SALLE AND FRONTENAC. Objects of La Salle.--Frontenac favors him.--Projects of Frontenac.--Cataraqui.--Frontenac on Lake Ontario.--Fort Frontenac.--La Salle and Fénelon.--Success of La Salle: his Enemies. We turn from"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "La Salle's memoir, charges against the Jesuits and their fur trade, and plots against him.",
+    "anchor": "CHAPTER VII. 1678. PARTY STRIFE. La Salle and his Reporter.--Jesuit Ascendency.--The Missions and the Fur-trade.--Female Inquisitors.--Plots against La Salle: his Brother the Priest.--Intrigues Of the Jesuits.--La Salle poisoned: he exculpates the Jesuits.--Renewed Intrigues. [Sidenote: LA"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "La Salle's petition in France, the King's patent, the money raised, and Tonty joining him.",
+    "anchor": "CHAPTER VIII. 1677, 1678. THE GRAND ENTERPRISE. La Salle at Fort Frontenac.--La Salle at Court: his Memorial.--Approval of the King.--Money and Means.--Henri de Tonty.--Return to Canada. \"If,\" writes a friend"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Hennepin's background, the voyage to Niagara, the falls, and Seneca jealousy of the French.",
+    "anchor": "CHAPTER IX. 1678-1679. LA SALLE AT NIAGARA. Father Louis Hennepin: his Past Life; his Character.--Embarkation.--Niagara Falls.--Indian Jealousy.--La Motte and the Senecas.--A Disaster.--La Salle and his Followers. Hennepin was all eagerness"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The Niagara portage, building the Griffin above the cataract, hardships, and her launch.",
+    "anchor": "CHAPTER X. 1679. THE LAUNCH OF THE \"GRIFFIN.\" The Niagara Portage.--A Vessel on the Stocks.--Suffering and Discontent.--La Salle's Winter Journey.--The Vessel launched.--Fresh Disasters. [Sidenote: THE"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The Griffin's voyage through Lake Erie, Lake Huron and Lake Michigan, with storms and the Indian villages met on the way.",
+    "anchor": "CHAPTER XI. 1679. LA SALLE ON THE UPPER LAKES. The Voyage of the \"Griffin.\"--Detroit.--A Storm.--St. Ignace of Michilimackinac.--Rivals and Enemies.--Lake Michigan.--Hardships.--A Threatened Fight.--Fort Miami.--Tonty's Misfortunes.--Forebodings. The \"Griffin\" had lain moored"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "La Salle and Tonty deal with deserters and rivals on the lakes; La Salle reaches the Illinois River and its great town.",
+    "anchor": "CHAPTER XII. 1679, 1680. LA SALLE ON THE ILLINOIS. The St. Joseph.--Adventure of La Salle.--The Prairies.--Famine.--The Great Town of the Illinois.--Indians.--Intrigues.--Difficulties.--Policy of la Salle.--Desertion.--Another Attempt to poison La Salle. [Sidenote:"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Fort Crevecoeur is built, the Griffin is lost, a new ship is started, and Hennepin is sent to explore.",
+    "anchor": "CHAPTER XIII. 1680. FORT CRÈVEC[OE]UR. Building of the Fort.--Loss of the \"Griffin.\"--A Bold Resolution.--Another Vessel.--Hennepin sent to the Mississippi.--Departure of La Salle. [Sidenote: BUILDING OF"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "La Salle walks back to Fort Frontenac through winter, learns of the mutiny, and deals with the mutineers.",
+    "anchor": "CHAPTER XIV. 1680. HARDIHOOD OF LA SALLE. The Winter Journey.--The Deserted Town.--Starved Rock.--Lake Michigan.--The Wilderness.--War Parties.--La Salle's Men give out.--Ill Tidings.--Mutiny.--Chastisement of the Mutineers. La"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "La Salle returns to the Illinois town, finds it destroyed by the Iroquois, and searches the ruins for Tonty.",
+    "anchor": "CHAPTER XV. 1680. INDIAN CONQUERORS. The Enterprise renewed.--Attempt to rescue Tonty.--Buffalo.--A Frightful Discovery.--Iroquois Fury.--The Ruined Town.--A Night of Horror.--Traces of the Invaders.--No News of Tonty. [Sidenote: ANOTHER EFFORT.] And now"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Tonty is caught in an Iroquois attack, Father Ribourde is murdered, and the survivors reach Green Bay in great hardship.",
+    "anchor": "CHAPTER XVI. 1680. TONTY AND THE IROQUOIS. The Deserters.--The Iroquois War.--The Great Town of the Illinois.--The Alarm.--Onset of the Iroquois.--Peril of Tonty.--A Treacherous Truce.--Intrepidity of Tonty.--Murder of Ribourde.--War upon the Dead. When La Salle set"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Hennepin's claim to have explored the Mississippi is tested against other records and found largely borrowed and false.",
+    "anchor": "CHAPTER XVII. 1680. THE ADVENTURES OF HENNEPIN. Hennepin an Impostor: his Pretended Discovery; his Actual Discovery; Captured by the Sioux.--The Upper Mississippi. It was on"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Hennepin is taken by the Sioux, lives among them, meets Du Lhut, and eventually returns to Canada.",
+    "anchor": "CHAPTER XVIII. 1680, 1681. HENNEPIN AMONG THE SIOUX. Signs of Danger.--Adoption.--Hennepin and his Indian Relatives.--The Hunting Party.--The Sioux Camp.--Falls of St. Anthony.--A Vagabond Friar: his Adventures on the Mississippi.--Greysolon du Lhut.--Return to Civilization. As Hennepin"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "La Salle holds peace talks with the Miamis and Illinois at a council, then returns to Fort Frontenac to raise funds.",
+    "anchor": "CHAPTER XIX. 1681. LA SALLE BEGINS ANEW. His Constancy; his Plans; his Savage Allies; he becomes Snow-blind.--Negotiations.--Grand Council.--La Salle's Oratory.--Meeting with Tonty.--Preparation.--Departure. In tracing the"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "La Salle's party descends the Mississippi, meets several nations, and on 9 April 1682 claims the valley for France.",
+    "anchor": "CHAPTER XX. 1681-1682. SUCCESS OF LA SALLE. His Followers.--The Chicago Portage.--Descent of the Mississippi.--The Lost Hunter.--The Arkansas.--The Taensas.--The Natchez.--Hostility.--The Mouth of the Mississippi.--Louis XIV. proclaimed Sovereign of the Great West. The season was far advanced."
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Fort St. Louis on the Illinois, Frontenac's recall, La Barre's hostility, and La Salle sailing for France.",
+    "anchor": "CHAPTER XXI. 1682, 1683. ST. LOUIS OF THE ILLINOIS. Louisiana.--Illness of La Salle: his Colony on the Illinois.--Fort St. Louis.--Recall of Frontenac.--Le Febvre de la Barre.--Critical Position of la Salle.--Hostility Of the New Governor.--Triumph of the Adverse Faction.--La Salle sails for France. Louisiana was the"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "La Salle's character as shown in his own letters: his debts, his quarrels with associates, and his reserve.",
+    "anchor": "CHAPTER XXII. 1680-1683. LA SALLE PAINTED BY HIMSELF. Difficulty of knowing him; his Detractors; his Letters; vexations of his Position; his Unfitness for Trade; risks Of Correspondence; his Reported Marriage; alleged Ostentation; motives of Action; charges of Harshness; intrigues against him; unpopular Manners; a Strange Confession; his Strength and his Weakness; contrasts of his Character. We have seen La Salle"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The 1684 Gulf plan, the command quarrel with Beaujeu, and La Salle's parting letter to his mother.",
+    "anchor": "CHAPTER XXIII. 1684. A NEW ENTERPRISE. La Salle at Court: his Proposals.--Occupation of Louisiana.--Invasion of Mexico.--Royal Favor.--Preparation.--A Divided Command.--Beaujeu and La Salle.--Mental Condition of La Salle: his Farewell to his Mother. When La Salle reached"
+   },
+   {
+    "i": 26,
+    "label": "Conclusion — It May Be Thought That His Doubts Were Feigned, In Order To",
+    "recap": "",
+    "note": "Whether La Salle's doubts about his route were feigned, and what his conduct suggests about his state of mind.",
+    "anchor": "conclusion. It may be thought that his doubts were feigned,"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The voyage out: quarrels with Beaujeu, La Salle's fever, and a search that misses the Mississippi's mouth.",
+    "anchor": "CHAPTER XXIV. 1684, 1685. THE VOYAGE. Disputes with Beaujeu.--St. Domingo.--La Salle Attacked with Fever: his Desperate Condition.--The Gulf Of Mexico.--A Vain Search and a Fatal Error. The four ships sailed"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The Aimable is wrecked, the colonists land at Matagorda Bay, and Beaujeu sails for France.",
+    "anchor": "CHAPTER XXV. 1685. LA SALLE IN TEXAS. A Party of Exploration--Wreck of the \"Aimable.\"--Landing of the Colonists.--A Forlorn Position.--Indian Neighbors.--Friendly Advances of Beaujeu: his Departure.--A Fatal Discovery. Impatience to rid"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Fort St. Louis of Texas: sickness, La Salle's inland journey, the lost Belle, and the departure for Canada.",
+    "anchor": "CHAPTER XXVI. 1685-1687. ST. LOUIS OF TEXAS. The Fort.--Misery and Dejection.--Energy of La Salle: his Journey of Exploration.--Adventures and Accidents.--The Buffalo.--Duhaut.--Indian Massacre.--Return Of La Salle.--A New Calamity.--A Desperate Resolution.--Departure for Canada.--Wreck of the \"Belle.\"--Marriage.--Sedition.--Adventures Of la Salle's Party.--The Cenis.--The Camanches.--The Only Hope.--The Last Farewell. Of"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "The last journey: prairie travel, quarrels among the followers, and the murder of Moranget and La Salle.",
+    "anchor": "CHAPTER XXVII. 1687. ASSASSINATION OF LA SALLE. His Followers.--Prairie Travelling--A Hunters' Quarrel--The Murder of Moranget.--The Conspiracy.--Death of La Salle: his Character. [Sidenote: LA SALLE'S FOLLOWERS.]"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "The survivors' escape from Duhaut's gang, their journey to the Illinois, and Cavelier's deceit toward Tonty.",
+    "anchor": "CHAPTER XXVIII. 1687, 1688. THE INNOCENT AND THE GUILTY. Triumph of the Murderers.--Danger of Joutel.--Joutel among the Cenis.--White Savages.--Insolence of Duhaut and his Accomplices.--Murder of Duhaut and Liotot.--Hiens, the Buccaneer.--Joutel and his Party: their Escape; they reach the Arkansas.--Bravery and Devotion of Tonty.--The Fugitives reach the Illinois.--Unworthy Conduct of Cavelier.--He and his Companions return to France. Father Anastase Douay returned"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Tonty plans a rescue of the Texas colonists; Spanish hostility then leads to the fort's destruction.",
+    "anchor": "CHAPTER XXIX. 1688-1689. FATE OF THE TEXAN COLONY. Tonty attempts to rescue the Colonists: his Difficulties and Hardships.--Spanish Hostility.--Expedition of Alonzo de Leon: he reaches Fort St. Louis.--A Scene of Havoc.--Destruction of the French.--The End. [Sidenote: COURAGE OF TONTY.] Henri"
+   }
+  ]
+ }
+}

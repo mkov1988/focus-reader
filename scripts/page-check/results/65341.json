@@ -1,0 +1,156 @@
+{
+ "id": "65341",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three part notes and one part title described material from before where those parts begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the mineral acids; the classification comes earlier",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Classifies the poisons into irritants, narcotics and narcotico-acrids, then treats the mineral acids, phosphorus and other irritants with tests, symptoms and treatment.",
+   "new": "Treats the mineral acids, phosphorus and other irritants, with tests, symptoms, morbid appearances and treatment.",
+   "anchor": "CHAPTER III. OF POISONING WITH THE MINERAL ACIDS. Of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens mid-way through lead; the minor metals come before it",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Reviews minor metals, then lead: its corrosion by water, sources in food and drink, detection, colic and palsy, and prevention.",
+   "new": "Treats lead: its corrosion by water, sources in food and drink, detection, colic and palsy, and prevention.",
+   "anchor": "The action of water on lead, which is of much"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with decayed meat, not vegetable irritants",
+   "index": 7,
+   "part_field": "label",
+   "old": "Vegetable Irritants and Mechanical Harm",
+   "new": "Spoiled Meat and Mechanical Harm",
+   "anchor": "The following incident, which happened a few years ago on"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "baryta, plants, cantharides and fish come before this part",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Covers baryta, acrid plants, cantharides, poisonous fish, bites, decayed meat, hot liquids and common substances harmful in large doses.",
+   "new": "Covers poisoning by decayed and diseased meat, then hot liquids, mechanical irritants and common substances harmful in large doses.",
+   "anchor": "The following incident, which happened a few years ago on"
+  }
+ ],
+ "page": {
+  "hook": "A physician's careful guide to poisons, their symptoms, their detection in the body, and their use as evidence.",
+  "era": "Edinburgh, mid-nineteenth-century medicine",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Dense, expository and citation-heavy, moving through poison after poison with long argued paragraphs and cases, so it reads slowly and works best for consultation.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "poison",
+   "evidence",
+   "chemistry",
+   "medicine",
+   "law"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "How Poisons Act",
+    "recap": "Opens Part First by examining how poisons act on the body, whether through nerves or the blood, and what modifies their action.",
+    "note": "",
+    "anchor": "I shall discuss this subject by considering first the mode"
+   },
+   {
+    "i": 1,
+    "label": "Evidence of General Poisoning",
+    "recap": "Covers the medico-legal question of whether poisoning occurred, the limits of chemical analysis, and imaginary or falsely charged poisoning.",
+    "note": "",
+    "anchor": "This subject is purely medico-legal. It comprehends an account of"
+   },
+   {
+    "i": 2,
+    "label": "Mineral Acids and Phosphorus",
+    "recap": "Classifies the poisons into irritants, narcotics and narcotico-acrids, then treats the mineral acids, phosphorus and other irritants with tests, symptoms and treatment.",
+    "note": "",
+    "anchor": "CHAPTER III. OF POISONING WITH THE MINERAL ACIDS. Of the"
+   },
+   {
+    "i": 3,
+    "label": "Oxalic Acid and the Alkalis",
+    "recap": "Gives tests and effects of oxalic acid, then covers the fixed alkalis, lime, ammonia and related irritant substances.",
+    "note": "",
+    "anchor": "_Sulphate of lime_ in solution causes a white precipitate with"
+   },
+   {
+    "i": 4,
+    "label": "Arsenic",
+    "recap": "Sets out arsenic tests, the Marsh and Reinsch processes, symptoms, unusual routes, preservation of bodies, and treatment.",
+    "note": "",
+    "anchor": "Oxide of arsenic in a state of solution may be"
+   },
+   {
+    "i": 5,
+    "label": "Mercury, Copper and Antimony",
+    "recap": "Treats mercury compounds, then copper and antimony, with chemical tests, symptoms, morbid appearances, antidotes and recorded cases.",
+    "note": "",
+    "anchor": "The next genus of the metallic poisons includes the preparations"
+   },
+   {
+    "i": 6,
+    "label": "Lead and Other Metals",
+    "recap": "Reviews minor metals, then lead: its corrosion by water, sources in food and drink, detection, colic and palsy, and prevention.",
+    "note": "",
+    "anchor": "The action of water on lead, which is of much"
+   },
+   {
+    "i": 7,
+    "label": "Vegetable Irritants and Mechanical Harm",
+    "recap": "Covers baryta, acrid plants, cantharides, poisonous fish, bites, decayed meat, hot liquids and common substances harmful in large doses.",
+    "note": "",
+    "anchor": "The following incident, which happened a few years ago on"
+   },
+   {
+    "i": 8,
+    "label": "Narcotics and Opium",
+    "recap": "Defines narcotic poisons and how they differ from natural brain diseases, then treats opium in history, tests, symptoms and treatment.",
+    "note": "",
+    "anchor": "The term narcotism has been used by different writers with"
+   },
+   {
+    "i": 9,
+    "label": "Hydrocyanic Acid and Gases",
+    "recap": "Covers hydrocyanic acid, its tests, speed and antidotes, plants containing it, and poisonous gases including charcoal fumes.",
+    "note": "",
+    "anchor": "The poisons, whose energy depends on the presence of the"
+   },
+   {
+    "i": 10,
+    "label": "Convulsants, Fungi and Ergot",
+    "recap": "Treats strychnia and other tetanic poisons, camphor, fungi, ergot and spoiled grain, with symptoms and fatal cases.",
+    "note": "",
+    "anchor": "The next group of the narcotico-acrids includes a few vegetable"
+   },
+   {
+    "i": 11,
+    "label": "Alcohol and Compound Poisoning",
+    "recap": "Closes the survey with alcohol, ether and oils, then cases of two poisons taken together, followed by notes on animal susceptibility and references.",
+    "note": "",
+    "anchor": "The last group of the narcotico-acrids comprehends _alcohol_, _ether_, and"
+   }
+  ]
+ }
+}

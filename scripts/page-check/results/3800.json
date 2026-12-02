@@ -1,0 +1,94 @@
+{
+ "id": "3800",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two Part V titles were mislabeled or garbled; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the start of Part V, not a separate preface",
+   "index": 4,
+   "part_field": "label",
+   "old": "Preface",
+   "new": "Part V — Of the Power of the Understanding, or of Human Freedom",
+   "anchor": "PREFACE At length I pass to the remaining portion of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence from mid-Part V, mislabeled Part I",
+   "index": 5,
+   "part_field": "label",
+   "old": "Part I — I Showed In General Terms, That All Things (And",
+   "new": "Part V, continued",
+   "anchor": "Part I. I showed in general terms, that all things"
+  }
+ ],
+ "page": {
+  "hook": "Spinoza opens by defining his key terms in the manner of geometry, building outward from first principles.",
+  "era": "17th-century Netherlands, philosophy",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and abstract, built from numbered definitions, axioms, propositions and proofs, so it moves slowly and steadily.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "God",
+   "reason",
+   "emotion",
+   "freedom",
+   "mind"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Part I — Concerning God",
+    "recap": "",
+    "note": "Defines substance, attribute and God, then argues God exists, is one, and acts only from his own nature.",
+    "anchor": "PART I. CONCERNING GOD. DEFINITIONS. I. By that which is"
+   },
+   {
+    "i": 1,
+    "label": "Part II",
+    "recap": "",
+    "note": "The mind as the idea of the body, how it knows, and what makes ideas true or false.",
+    "anchor": "Part II. ON THE NATURE AND ORIGIN OF THE MIND"
+   },
+   {
+    "i": 2,
+    "label": "Part III",
+    "recap": "",
+    "note": "Treats human emotions as natural events: how passions arise, active and passive states of mind, and what emotions are.",
+    "anchor": "PART III. ON THE ORIGIN AND NATURE OF THE EMOTIONS"
+   },
+   {
+    "i": 3,
+    "label": "Part IV",
+    "recap": "",
+    "note": "On human bondage: how the passions control people and what reason can do about them.",
+    "anchor": "PART IV: Of Human Bondage, or the Strength of the"
+   },
+   {
+    "i": 4,
+    "label": "Preface",
+    "recap": "",
+    "note": "Opens Part V on the power of the understanding and the limits of the will over the emotions.",
+    "anchor": "PREFACE At length I pass to the remaining portion of"
+   },
+   {
+    "i": 5,
+    "label": "Part I — I Showed In General Terms, That All Things (And",
+    "recap": "",
+    "note": "Closing notes of Part V on how the mind's knowledge of God and its eternity bring blessedness.",
+    "anchor": "Part I. I showed in general terms, that all things"
+   }
+  ]
+ }
+}

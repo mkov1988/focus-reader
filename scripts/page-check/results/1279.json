@@ -1,0 +1,156 @@
+{
+ "id": "1279",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a mislabelled hare poem, a garbled Tam O' Shanter note, and Auld Rob Morris wrongly called a suitor.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here ends the wounded-hare poem; no poem of this name",
+   "index": 7,
+   "part_field": "label",
+   "old": "Lament By The Nith",
+   "new": "On Seeing a Wounded Hare",
+   "anchor": "Oft as by winding Nith I, musing, wait"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the hare is wounded, not dead",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The poet walks the Nith banks and grieves for a dead mother animal and her young.",
+   "new": "The poet mourns a hare wounded by a hunter near the Nith, then turns to a short love ode.",
+   "anchor": "Oft as by winding Nith I, musing, wait"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled: the ale is not outside the storm",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Tam drinks with his crony while the night wears on and the ale grows better outside a storm.",
+   "new": "Tam drinks with his crony at the inn as the night wears on and a storm rages outside.",
+   "anchor": "The night drave on wi’ sangs an’ clatter;"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Auld Rob Morris is the girl's father, not a rival suitor",
+   "index": 9,
+   "part_field": "recap",
+   "old": "A poor suitor laments that his beloved is an heiress and a rich laird courts her, leaving him hopeless.",
+   "new": "A poor young man loves the daughter of wealthy Auld Rob Morris but despairs, since she is an heiress and he has nothing.",
+   "anchor": "There’s Auld Rob Morris that wons in yon glen,"
+  }
+ ],
+ "page": {
+  "hook": "Scottish songs and poems that open with a fond early love song to a bonnie lass and move on to lighter verse.",
+  "era": "1770s-1790s Scotland, Ayrshire",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "Short lyric poems and songs follow one another quickly, with plain Scots verse beside dense satire, and one long comic ballad, Tam O' Shanter.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Love",
+   "Satire",
+   "Nature",
+   "Death",
+   "Scotland"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Death and Doctor Hornbook",
+    "recap": "The narrator meets Death on a country road, and Death complains that Doctor Hornbook is taking his trade.",
+    "note": "",
+    "anchor": "Some books are lies frae end to end"
+   },
+   {
+    "i": 1,
+    "label": "The Holy Fair",
+    "recap": "The poet walks to a sacramental fair, where preachers, drink, gossip and courting fill the crowd.",
+    "note": "",
+    "anchor": "Upon a simmer Sunday morn When Nature’s face is fair"
+   },
+   {
+    "i": 2,
+    "label": "To a Mouse",
+    "recap": "A ploughman apologizes to a field mouse whose winter nest his plough has just destroyed.",
+    "note": "",
+    "anchor": "Thou saw the fields laid bare an’ waste"
+   },
+   {
+    "i": 3,
+    "label": "The Cotter's Saturday Night",
+    "recap": "A labouring family greets a visiting suitor at week's end, then gathers for supper and evening prayer.",
+    "note": "",
+    "anchor": "At length his lonely cot appears in view"
+   },
+   {
+    "i": 4,
+    "label": "The Vision",
+    "recap": "Tired and low after his day's labour, the poet is visited at his fireside by a bright stranger.",
+    "note": "",
+    "anchor": "The sun had clos’d the winter day, The curless quat their roarin play,"
+   },
+   {
+    "i": 5,
+    "label": "The Inventory",
+    "recap": "The poet answers a tax surveyor's demand by listing his horses, carts, children and household goods, with mocking detail.",
+    "note": "",
+    "anchor": "Sir, as your mandate did request, I send you here a faithfu’ list,"
+   },
+   {
+    "i": 6,
+    "label": "Fall of the Fyers",
+    "recap": "The poet describes a torrent pouring over rocks through a gap and boiling into a cauldron below.",
+    "note": "",
+    "anchor": "Among the heathy hills and ragged woods The roaring Fyers pours his mossy floods;"
+   },
+   {
+    "i": 7,
+    "label": "Lament By The Nith",
+    "recap": "The poet walks the Nith banks and grieves for a dead mother animal and her young.",
+    "note": "",
+    "anchor": "Oft as by winding Nith I, musing, wait"
+   },
+   {
+    "i": 8,
+    "label": "Tam O' Shanter",
+    "recap": "Tam drinks with his crony while the night wears on and the ale grows better outside a storm.",
+    "note": "",
+    "anchor": "The night drave on wi’ sangs an’ clatter;"
+   },
+   {
+    "i": 9,
+    "label": "Auld Rob Morris",
+    "recap": "A poor suitor laments that his beloved is an heiress and a rich laird courts her, leaving him hopeless.",
+    "note": "",
+    "anchor": "There’s Auld Rob Morris that wons in yon glen,"
+   },
+   {
+    "i": 10,
+    "label": "Craigieburn Wood",
+    "recap": "A lover finds that the beauty of spring brings him no comfort in his sorrow.",
+    "note": "",
+    "anchor": "Sweet fa’s the eve on Craigieburn, And blythe awakes the morrow; But"
+   },
+   {
+    "i": 11,
+    "label": "Heron Election Ballad",
+    "recap": "Voters are asked whom they will send to Parliament from their county.",
+    "note": "",
+    "anchor": "Whom will you send to London town, To Parliament and a’ that?"
+   }
+  ]
+ }
+}

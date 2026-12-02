@@ -1,0 +1,233 @@
+{
+ "id": "25618",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Corrected a contents page mislabelled as Part III, a misdescribed Colenso chapter, and a wrong date range for the siege chronicle.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents and list of illustrations, not a Part III title page",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part III",
+   "new": "Contents and Illustrations",
+   "anchor": "PART III. I. The Aden Hinterland 205 II. The Return"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is the contents and list of illustrations, not a Part III title page",
+   "index": 1,
+   "part_field": "note",
+   "old": "Section title page covering the regiment's Aden service and return.",
+   "new": "The end of the contents list and the list of illustrations.",
+   "anchor": "PART III. I. The Aden Hinterland 205 II. The Return"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "no failed advance; the battalion held Colenso and then withdrew to Estcourt",
+   "index": 4,
+   "part_field": "note",
+   "old": "The brigade's failed advance at Colenso and the withdrawal to Estcourt.",
+   "new": "Holding the Colenso position after the retreat, then the withdrawal to Estcourt.",
+   "anchor": "CHAPTER III. FROM COLENSO TO ESTCOURT. 'If thou hope to"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the chronicle runs to February 28th, not March",
+   "index": 10,
+   "part_field": "note",
+   "old": "Diary of the detachment left behind during the Ladysmith siege, November to March.",
+   "new": "Diary of the detachment left behind during the Ladysmith siege, November to February.",
+   "anchor": "CHAPTER IX. THE SIEGE OF LADYSMITH. 'I am shut up.'--_Ps._"
+  }
+ ],
+ "page": {
+  "hook": "A regiment's plain soldier's narrative of its service, from its Bombay garrison origins to the battles of the South African War.",
+  "era": "Natal and Transvaal, South African War",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "grim"
+  ],
+  "pacing": "A dense, documentary regimental history that moves briskly through battles and marches, then settles into long stretches of routine trekking and garrison life, broken by brief vivid actions.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "duty",
+   "endurance",
+   "regiment",
+   "memory"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Regimental history from 1661 to the 1899 war, with the authors' purpose and acknowledgements.",
+    "anchor": "PREFACE The 2nd Battalion Royal Dublin Fusiliers is one of"
+   },
+   {
+    "i": 1,
+    "label": "Part III",
+    "recap": "",
+    "note": "Section title page covering the regiment's Aden service and return.",
+    "anchor": "PART III. I. The Aden Hinterland 205 II. The Return"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The battalion's stand and assault at Talana Hill, and its heavy losses.",
+    "anchor": "CHAPTER I. TALANA. 'The midnight brought the signal sound of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The night withdrawal from Dundee and the hard march to Ladysmith.",
+    "anchor": "CHAPTER II. THE RETREAT FROM DUNDEE. 'I am ready to"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The brigade's failed advance at Colenso and the withdrawal to Estcourt.",
+    "anchor": "CHAPTER III. FROM COLENSO TO ESTCOURT. 'If thou hope to"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Estcourt's garrison, the armoured train disaster, and the advance to Frere.",
+    "anchor": "CHAPTER IV. ESTCOURT AND FRERE. 'Great men are not always"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The battle of Colenso, its heavy casualties, and the 1st Battalion's losses.",
+    "anchor": "CHAPTER V. THE BATTLE OF COLENSO. 'Never shame to hear"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Venter's Spruit, the operations near Spion Kop, and the retreat across the Tugela.",
+    "anchor": "CHAPTER VI. VENTER'S SPRUIT. 'Now no chastening for the present"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Vaal Krantz feint and withdrawal, then the February advance to Colenso.",
+    "anchor": "CHAPTER VII. VAAL KRANTZ. 'The best laid schemes o' mice"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The assaults on Hart's Hill and Pieter's Hill, and the relief of Ladysmith.",
+    "anchor": "CHAPTER VIII. HART'S AND PIETER'S HILLS--THE RELIEF OF LADYSMITH. 'But"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Diary of the detachment left behind during the Ladysmith siege, November to March.",
+    "anchor": "CHAPTER IX. THE SIEGE OF LADYSMITH. 'I am shut up.'--_Ps._"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Aliwal North, the Fourteen Streams crossing, and the advance into the Transvaal.",
+    "anchor": "CHAPTER X. ALIWAL NORTH AND FOURTEEN STREAMS. 'But thus much"
+   },
+   {
+    "i": 12,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Opens Part II: the trek from Vryburg to Heidelberg across monotonous veld.",
+    "anchor": "CHAPTER I. VRYBURG TO HEIDELBERG. 'None of us put off"
+   },
+   {
+    "i": 13,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Garrisoning Heidelberg, the Zuikerbosch defence, and the early operations against De Wet.",
+    "anchor": "CHAPTER II. HEIDELBERG. 'Wherever a man's post is, whether he"
+   },
+   {
+    "i": 14,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The first hunt for De Wet: long marches that fail to catch the commando.",
+    "anchor": "CHAPTER III. AFTER DE WET. 'It is vain for you"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "A rest week in August, then the storms and the Gatsrand campaign begin.",
+    "anchor": "CHAPTER IV. SEPTEMBER IN THE GATSRAND. 'Why gaddest thou about"
+   },
+   {
+    "i": 16,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Krugersdorp defences, the Frederickstadt battle, the Klip River trek, and Gatsrand and Losberg operations.",
+    "anchor": "CHAPTER V. FREDERICKSTADT--KLIP RIVER--THE LOSBERG. 'Have I not heard great"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Losberg gold hunt, Eastern Transvaal sweep, winter hardships, Modderfontein loss, and Krugersdorp fortified.",
+    "anchor": "CHAPTER VI. BURIED TREASURE--THE EASTERN TRANSVAAL--THE KRUGERSDORP DEFENCES. 'They are"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "A last year of garrison work and convoys, Bakenlaagte, and the orders sending the regiment to Aden.",
+    "anchor": "CHAPTER VII. THE LAST TWELVE MONTHS. 'In the morning thou"
+   },
+   {
+    "i": 19,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Voyage to Aden, the Dthala frontier column, Turkish tension, and the punitive raid on Naklain.",
+    "anchor": "CHAPTER I. THE ADEN HINTERLAND 'For this relief much thanks.'"
+   },
+   {
+    "i": 20,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Return to Queenstown and Dublin, the public reception, medal presentation, and Ballsbridge dinner.",
+    "anchor": "CHAPTER II. THE RETURN HOME AND RECEPTION. 'I must to"
+   },
+   {
+    "i": 21,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Duke of Connaught opens the Dublin memorial arch, with press reports and speeches.",
+    "anchor": "CHAPTER III. THE MEMORIAL ARCH. 'Even so great men great"
+   },
+   {
+    "i": 22,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "Closing reflections on the memorial, the regiment's losses, and the duty to remember.",
+    "anchor": "EPILOGUE. With the opening of the Memorial the curtain drops"
+   }
+  ]
+ }
+}

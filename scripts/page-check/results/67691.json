@@ -1,0 +1,90 @@
+{
+ "id": "67691",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The pacing line was empty, and all three part titles were garbled fragments taken from the text.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Dense, slow reference prose packed with Latin names, chemical analyses and trade figures, best read entry by entry rather than straight through."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title includes a stray page numeral",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — To The Second Edition Ix",
+   "new": "Preface and Contents",
+   "anchor": "PREFACE TO THE SECOND EDITION ix EXPLANATIONS xi THERMOMETRIC TABLE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a stray citation fragment, not the topic",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part 20 — (1877)",
+   "new": "Sumbul Root",
+   "anchor": "part 20 (1877). =History=—The word _sumbul_, which is Arabic and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 2,
+   "part_field": "label",
+   "old": "Conclusion — The Best Oak Galls Yield Of This Acid, From 60 To 70 Per",
+   "new": "Nutgalls, Concluded",
+   "anchor": "conclusion. The best oak galls yield of this acid, from"
+  }
+ ],
+ "page": {
+  "hook": "A detailed history of the plant drugs of Britain and British India, with their origins, chemistry and trade.",
+  "era": "Britain and India, late nineteenth century",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "pharmacognosy",
+   "materia medica",
+   "botany",
+   "drugs",
+   "pharmacy history"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Second Edition Ix",
+    "recap": "",
+    "note": "Preface and contents, listing flowering-plant drugs by family, from Ranunculaceae onward, with page numbers.",
+    "anchor": "PREFACE TO THE SECOND EDITION ix EXPLANATIONS xi THERMOMETRIC TABLE"
+   },
+   {
+    "i": 1,
+    "label": "Part 20 — (1877)",
+    "recap": "",
+    "note": "Sumbul root: history of its introduction to medicine, commercial description, and microscopic structure.",
+    "anchor": "part 20 (1877). =History=—The word _sumbul_, which is Arabic and"
+   },
+   {
+    "i": 2,
+    "label": "Conclusion — The Best Oak Galls Yield Of This Acid, From 60 To 70 Per",
+    "recap": "",
+    "note": "Closing part of the nutgall article: gallic acid content, trade figures from Aleppo and the United Kingdom, and medicinal uses.",
+    "anchor": "conclusion. The best oak galls yield of this acid, from"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2591 @@
+{
+ "id": "59131",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook covered only insects though the volume is mostly trees; pacing was empty; one note described the file; several chapter titles were cut off or garbled.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "volume is mostly about trees, vines and fruit, not just insects",
+   "old": "Pliny's natural history turns to insects, cataloguing bees, honey, silkworms, spiders and ants in ancient detail.",
+   "new": "Pliny's encyclopedia moves from insects and animal anatomy to trees, vines, wines, olives and fruit, gathering ancient lore in rich detail."
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Slow, dense catalogue in short chapters, listing varieties, places, prices and remedies, with frequent anecdotes and asides scolding Roman luxury."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the file's structure, not the book",
+   "index": 96,
+   "part_field": "note",
+   "old": "A second Book XII, opening on the place of trees in nature.",
+   "new": "Book XII covers trees: the plane, citron, Indian trees, spices, frankincense and myrrh.",
+   "anchor": "BOOK XII. THE NATURAL HISTORY OF TREES. CHAP. 1.—THE HONOURABLE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chap 6 — (5.)—The Meaning Of The Terms Commosis, Pissoceros, And",
+   "new": "Chap 6 — The Meaning Of The Terms Commosis, Pissoceros, And Propolis",
+   "anchor": "CHAP. 6. (5.)—THE MEANING OF THE TERMS COMMOSIS, PISSOCEROS, AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chap 15 — (15.)—How Honey Is Tested. EricæUm. Tetralix, Or Sisirum",
+   "new": "Chap 15 — How Honey Is Tested. Ericæum. Tetralix, Or Sisirum",
+   "anchor": "CHAP. 15. (15.)—HOW HONEY IS TESTED. ERICÆUM. TETRALIX, OR SISIRUM."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 27,
+   "part_field": "label",
+   "old": "Chap 24 — (21.)—Wasps And Hornets: Animals Which Appropriate What",
+   "new": "Chap 24 — Wasps And Hornets: Animals Which Appropriate What Belongs To Others",
+   "anchor": "CHAP. 24. (21.)—WASPS AND HORNETS: ANIMALS WHICH APPROPRIATE WHAT BELONGS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 32,
+   "part_field": "label",
+   "old": "Chap 32 — The Grasshopper: That It Has Neither Mouth Nor Outlet For",
+   "new": "Chap 32 — The Grasshopper: That It Has Neither Mouth Nor Outlet For Food",
+   "anchor": "CHAP. 32.—THE GRASSHOPPER: THAT IT HAS NEITHER MOUTH NOR OUTLET"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 38,
+   "part_field": "label",
+   "old": "Chap 41 — (35.)—Moths, Cantharides, Gnats—An Insect That Breeds In The",
+   "new": "Chap 41 — Moths, Cantharides, Gnats—An Insect That Breeds In The Snow",
+   "anchor": "CHAP. 41. (35.)—MOTHS, CANTHARIDES, GNATS—AN INSECT THAT BREEDS IN THE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 41,
+   "part_field": "label",
+   "old": "Chap 45 — The Various Kinds Of Horns. Animals In Which They Are",
+   "new": "Chap 45 — The Various Kinds Of Horns. Animals In Which They Are Moveable",
+   "anchor": "CHAP. 45.—THE VARIOUS KINDS OF HORNS. ANIMALS IN WHICH THEY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 69,
+   "part_field": "label",
+   "old": "Chap 81 — The Kidneys: Animals Which Have Four Kidneys. Animals Which",
+   "new": "Chap 81 — The Kidneys: Animals Which Have Four Kidneys. Animals Which Have None",
+   "anchor": "CHAP. 81.—THE KIDNEYS: ANIMALS WHICH HAVE FOUR KIDNEYS. ANIMALS WHICH"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "cut off",
+   "index": 79,
+   "part_field": "label",
+   "old": "Chap 96 — (41.)—The Milk: The Biestings. Cheese; Of What Milk Cheese",
+   "new": "Chap 96 — The Milk: The Biestings. Cheese; Rennet",
+   "anchor": "CHAP. 96. (41.)—THE MILK: THE BIESTINGS. CHEESE; OF WHAT MILK"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 120,
+   "part_field": "label",
+   "old": "Chap 38 — EnhæMon",
+   "new": "Chap 38 — Enhæmon",
+   "anchor": "CHAP. 38.—ENHÆMON. In Arabia, too, the olive-tree distils a sort"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray footnote marker",
+   "index": 123,
+   "part_field": "label",
+   "old": "Chap 42 — (19.)—Cinnamomum.[552] Xylocinnamum",
+   "new": "Chap 42 — Cinnamomum. Xylocinnamum",
+   "anchor": "CHAP. 42. (19.)—CINNAMOMUM.[552] XYLOCINNAMUM. Fabulous antiquity, and Herodotus[553] more particularly,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray footnote marker",
+   "index": 126,
+   "part_field": "label",
+   "old": "Chap 48 — The Sweet-Scented Calamus;[575] The Sweet-Scented Rush",
+   "new": "Chap 48 — The Sweet-Scented Calamus; The Sweet-Scented Rush",
+   "anchor": "CHAP. 48.—THE SWEET-SCENTED CALAMUS;[575] THE SWEET-SCENTED RUSH. Scented calamus also,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 134,
+   "part_field": "label",
+   "old": "Chap 61 — (28.)—Bryon, œNanthe, And Massaris",
+   "new": "Chap 61 — Bryon, Œnanthe, And Massaris",
+   "anchor": "CHAP. 61. (28.)—BRYON, ŒNANTHE, AND MASSARIS. Bryon[608] also bears an"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "broken footnote marker",
+   "index": 145,
+   "part_field": "label",
+   "old": "Chap 12 — (6.)—The Terebinth.[831",
+   "new": "Chap 12 — The Terebinth",
+   "anchor": "CHAP. 12. (6.)—THE TEREBINTH.[831] Syria, too, produces the terebinth, the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled capitals",
+   "index": 264,
+   "part_field": "label",
+   "old": "Chap 52 — Trees Which Bear Various Products. CratæGum",
+   "new": "Chap 52 — Trees Which Bear Various Products. Cratægum",
+   "anchor": "CHAP. 52.—TREES WHICH BEAR VARIOUS PRODUCTS. CRATÆGUM. Many trees bear"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "broken footnote marker",
+   "index": 320,
+   "part_field": "label",
+   "old": "Chap 26 — (16)—Grafting By Scutcheons.[3029",
+   "new": "Chap 26 — Grafting By Scutcheons",
+   "anchor": "CHAP. 26. (16)—GRAFTING BY SCUTCHEONS.[3029] Grafting by scutcheons would appear"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 36,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 39 — Insects That Are Parasites Of Man. Which Is The Smallest Of Animals?"
+  },
+  {
+   "field": "part",
+   "index": 66,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 78 — The Belly: Animals Which Have No Belly. Which Are The Only Animals That Vomit"
+  },
+  {
+   "field": "part",
+   "index": 159,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "cut off",
+   "new": "Chap 29 — The Trees Of Mount Atlas. The Citrus, And The Tables Made Of Its Wood"
+  }
+ ],
+ "page": {
+  "hook": "Pliny's natural history turns to insects, cataloguing bees, honey, silkworms, spiders and ants in ancient detail.",
+  "era": "Ancient Rome, first-century natural history",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "nature",
+   "insects",
+   "trees",
+   "agriculture",
+   "wine"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book XI",
+    "recap": "",
+    "note": "Book XI covers insects: bees, honey, silk-worms, spiders, scorpions and ants.",
+    "anchor": "BOOK XI. THE VARIOUS KINDS OF INSECTS. CHAP. Page 1."
+   },
+   {
+    "i": 1,
+    "label": "Book XII",
+    "recap": "",
+    "note": "Book XII covers trees: the plane, citron, Indian trees, pepper and ebony.",
+    "anchor": "BOOK XII. THE NATURAL HISTORY OF TREES. 1. The honourable"
+   },
+   {
+    "i": 2,
+    "label": "Book XIII",
+    "recap": "",
+    "note": "Book XIII covers exotic trees such as palms and cedars, and unguents.",
+    "anchor": "BOOK XIII. THE NATURAL HISTORY OF EXOTIC TREES, AND AN"
+   },
+   {
+    "i": 3,
+    "label": "Book XIV",
+    "recap": "",
+    "note": "Book XIV covers fruit trees, chiefly the vine and the wines made from it.",
+    "anchor": "BOOK XIV. THE NATURAL HISTORY OF THE FRUIT-TREES. 1 and"
+   },
+   {
+    "i": 4,
+    "label": "Book XV",
+    "recap": "",
+    "note": "Book XV covers fruit trees, chiefly the olive and its oil, plus peaches and plums.",
+    "anchor": "BOOK XV. THE NATURAL HISTORY OF THE FRUIT-TREES. 1. The"
+   },
+   {
+    "i": 5,
+    "label": "Book XVI",
+    "recap": "",
+    "note": "Book XVI covers forest trees: oaks and acorns, beech, pines and firs.",
+    "anchor": "BOOK XVI. THE NATURAL HISTORY OF THE FOREST TREES. 1."
+   },
+   {
+    "i": 6,
+    "label": "Book XVII",
+    "recap": "",
+    "note": "Book XVII covers cultivated trees: soils, manure, planting and spacing.",
+    "anchor": "BOOK XVII. THE NATURAL HISTORY OF THE CULTIVATED TREES. 1."
+   },
+   {
+    "i": 7,
+    "label": "Chap 1 — (1.)—The Extreme Smallness Of Insects",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—THE EXTREME SMALLNESS OF INSECTS. We shall now"
+   },
+   {
+    "i": 8,
+    "label": "Chap 2 — (3.)—Whether Insects Respire, And Whether They Have Blood",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (3.)—WHETHER INSECTS RESPIRE, AND WHETHER THEY HAVE BLOOD."
+   },
+   {
+    "i": 9,
+    "label": "Chap 3 — (4.)—The Bodies Of Insects",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3. (4.)—THE BODIES OF INSECTS. Insects, so far as"
+   },
+   {
+    "i": 10,
+    "label": "Chap 4 — (5.)—Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (5.)—BEES. But among them all, the first rank,"
+   },
+   {
+    "i": 11,
+    "label": "Chap 5 — (6.)—The Order Displayed In The Works Of Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (6.)—THE ORDER DISPLAYED IN THE WORKS OF BEES."
+   },
+   {
+    "i": 12,
+    "label": "Chap 6 — (5.)—The Meaning Of The Terms Commosis, Pissoceros, And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6. (5.)—THE MEANING OF THE TERMS COMMOSIS, PISSOCEROS, AND"
+   },
+   {
+    "i": 13,
+    "label": "Chap 7 — The Meaning Of Erithace, Sandaraca, Or Cerinthos",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7.—THE MEANING OF ERITHACE, SANDARACA, OR CERINTHOS. In addition"
+   },
+   {
+    "i": 14,
+    "label": "Chap 8 — (8.)—What Flowers Are Used By The Bees In Their Work",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8. (8.)—WHAT FLOWERS ARE USED BY THE BEES IN"
+   },
+   {
+    "i": 15,
+    "label": "Chap 10 — (10.)—The Mode In Which Bees Work",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10. (10.)—THE MODE IN WHICH BEES WORK. The manner"
+   },
+   {
+    "i": 16,
+    "label": "Chap 11 — Drones",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11.—DRONES. The drones have no sting,[29] and would seem"
+   },
+   {
+    "i": 17,
+    "label": "Chap 12 — The Qualities Of Honey",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12.—THE QUALITIES OF HONEY. In the lower part of"
+   },
+   {
+    "i": 18,
+    "label": "Chap 14 — (14.)—The Kinds Of Honey Peculiar To Various Places",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (14.)—THE KINDS OF HONEY PECULIAR TO VARIOUS PLACES."
+   },
+   {
+    "i": 19,
+    "label": "Chap 15 — (15.)—How Honey Is Tested. EricæUm. Tetralix, Or Sisirum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15. (15.)—HOW HONEY IS TESTED. ERICÆUM. TETRALIX, OR SISIRUM."
+   },
+   {
+    "i": 20,
+    "label": "Chap 16 — The Reproduction Of Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—THE REPRODUCTION OF BEES. How bees generate their young"
+   },
+   {
+    "i": 21,
+    "label": "Chap 17 — (17.)—The Mode Of Government Of The Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17. (17.)—THE MODE OF GOVERNMENT OF THE BEES. Let"
+   },
+   {
+    "i": 22,
+    "label": "Chap 18 — Happy Omens Sometimes Afforded By A Swarm Of Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—HAPPY OMENS SOMETIMES AFFORDED BY A SWARM OF BEES."
+   },
+   {
+    "i": 23,
+    "label": "Chap 19 — (18.)—The Various Kinds Of Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19. (18.)—THE VARIOUS KINDS OF BEES. There are field"
+   },
+   {
+    "i": 24,
+    "label": "Chap 20 — The Diseases Of Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20.—THE DISEASES OF BEES. Bees are also by nature"
+   },
+   {
+    "i": 25,
+    "label": "Chap 21 — Things That Are Noxious To Bees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—THINGS THAT ARE NOXIOUS TO BEES. Echo, or the"
+   },
+   {
+    "i": 26,
+    "label": "Chap 22 — (20.)—How To Keep Bees To The Hive",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22. (20.)—HOW TO KEEP BEES TO THE HIVE. The"
+   },
+   {
+    "i": 27,
+    "label": "Chap 24 — (21.)—Wasps And Hornets: Animals Which Appropriate What",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24. (21.)—WASPS AND HORNETS: ANIMALS WHICH APPROPRIATE WHAT BELONGS"
+   },
+   {
+    "i": 28,
+    "label": "Chap 26 — The Larvæ Of The Silk-Worm—Who First Invented Silk Cloths",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26.—THE LARVÆ OF THE SILK-WORM—WHO FIRST INVENTED SILK CLOTHS."
+   },
+   {
+    "i": 29,
+    "label": "Chap 27 — (23.)—The Silk-Worm Of Cos—How The Coan Vestments Are Made",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (23.)—THE SILK-WORM OF COS—HOW THE COAN VESTMENTS ARE"
+   },
+   {
+    "i": 30,
+    "label": "Chap 28 — (24.)—Spiders; The Kinds That Make Webs; The Materials Used",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28. (24.)—SPIDERS; THE KINDS THAT MAKE WEBS; THE MATERIALS"
+   },
+   {
+    "i": 31,
+    "label": "Chap 30 — (25.)—Scorpions",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (25.)—SCORPIONS. In a similar manner to the spider,"
+   },
+   {
+    "i": 32,
+    "label": "Chap 32 — The Grasshopper: That It Has Neither Mouth Nor Outlet For",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32.—THE GRASSHOPPER: THAT IT HAS NEITHER MOUTH NOR OUTLET"
+   },
+   {
+    "i": 33,
+    "label": "Chap 34 — The Beetle. The Glow-Worm. Other Kinds Of Beetles",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—THE BEETLE. THE GLOW-WORM. OTHER KINDS OF BEETLES. Some"
+   },
+   {
+    "i": 34,
+    "label": "Chap 35 — Locusts",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 35.—LOCUSTS. Those insects which have feet, move sideways. Some"
+   },
+   {
+    "i": 35,
+    "label": "Chap 36 — (30.)—Ants",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36. (30.)—ANTS. The greater part of the insects produce"
+   },
+   {
+    "i": 36,
+    "label": "Chap 39 — Insects That Are Parasites Of Man. Which Is The Smallest Of",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39.—INSECTS THAT ARE PARASITES OF MAN. WHICH IS THE"
+   },
+   {
+    "i": 37,
+    "label": "Chap 40 — (34.)—An Animal Which Has No Passage For The Evacuations",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40. (34.)—AN ANIMAL WHICH HAS NO PASSAGE FOR THE"
+   },
+   {
+    "i": 38,
+    "label": "Chap 41 — (35.)—Moths, Cantharides, Gnats—An Insect That Breeds In The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (35.)—MOTHS, CANTHARIDES, GNATS—AN INSECT THAT BREEDS IN THE"
+   },
+   {
+    "i": 39,
+    "label": "Chap 43 — The Animal Called Hemerobion",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43.—THE ANIMAL CALLED HEMEROBION. The Hypanis, a river of"
+   },
+   {
+    "i": 40,
+    "label": "Chap 44 — (37.)—The Nature And Characteristics Of All Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 44. (37.)—THE NATURE AND CHARACTERISTICS OF ALL ANIMALS CONSIDERED"
+   },
+   {
+    "i": 41,
+    "label": "Chap 45 — The Various Kinds Of Horns. Animals In Which They Are",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 45.—THE VARIOUS KINDS OF HORNS. ANIMALS IN WHICH THEY"
+   },
+   {
+    "i": 42,
+    "label": "Chap 47 — The Hair",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 47.—THE HAIR. Of all animals man has the longest"
+   },
+   {
+    "i": 43,
+    "label": "Chap 49 — The Brain",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49.—THE BRAIN. The brain exists in all animals which"
+   },
+   {
+    "i": 44,
+    "label": "Chap 50 — The Ears. Animals Which Hear Without Ears Or Apertures",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50.—THE EARS. ANIMALS WHICH HEAR WITHOUT EARS OR APERTURES."
+   },
+   {
+    "i": 45,
+    "label": "Chap 51 — The Face, The Forehead, And The Eye-Brows",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—THE FACE, THE FOREHEAD, AND THE EYE-BROWS. Man is"
+   },
+   {
+    "i": 46,
+    "label": "Chap 52 — The Eyes—Animals Which Have No Eyes, Or Have Only One Eye",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52.—THE EYES—ANIMALS WHICH HAVE NO EYES, OR HAVE ONLY"
+   },
+   {
+    "i": 47,
+    "label": "Chap 54 — The Theory Of Sight—Persons Who Can See By Night",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54.—THE THEORY OF SIGHT—PERSONS WHO CAN SEE BY NIGHT."
+   },
+   {
+    "i": 48,
+    "label": "Chap 55 — The Nature Of The Pupil—Eyes Which Do Not Shut",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 55.—THE NATURE OF THE PUPIL—EYES WHICH DO NOT SHUT."
+   },
+   {
+    "i": 49,
+    "label": "Chap 56 — The Hair Of The Eye-Lids; What Animals Are Without Them",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56.—THE HAIR OF THE EYE-LIDS; WHAT ANIMALS ARE WITHOUT"
+   },
+   {
+    "i": 50,
+    "label": "Chap 60 — The Mouth; The Lips; The Chin; And The Jaw-Bone",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60.—THE MOUTH; THE LIPS; THE CHIN; AND THE JAW-BONE."
+   },
+   {
+    "i": 51,
+    "label": "Chap 61 — The Teeth; The Various Kinds Of Teeth; In What Animals They",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 61.—THE TEETH; THE VARIOUS KINDS OF TEETH; IN WHAT"
+   },
+   {
+    "i": 52,
+    "label": "Chap 62 — The Teeth Of Serpents; Their Poison. A Bird Which Has Teeth",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 62.—THE TEETH OF SERPENTS; THEIR POISON. A BIRD WHICH"
+   },
+   {
+    "i": 53,
+    "label": "Chap 63 — Wonderful Circumstances Connected With The Teeth",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 63.—WONDERFUL CIRCUMSTANCES CONNECTED WITH THE TEETH. The other animals"
+   },
+   {
+    "i": 54,
+    "label": "Chap 64 — How An Estimate Is Formed Of The Age Of Animals From Their",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 64.—HOW AN ESTIMATE IS FORMED OF THE AGE OF"
+   },
+   {
+    "i": 55,
+    "label": "Chap 65 — The Tongue; Animals Which Have No Tongue. The Noise Made By",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 65.—THE TONGUE; ANIMALS WHICH HAVE NO TONGUE. THE NOISE"
+   },
+   {
+    "i": 56,
+    "label": "Chap 67 — The Neck; The Throat; The Dorsal Spine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 67.—THE NECK; THE THROAT; THE DORSAL SPINE. The neck"
+   },
+   {
+    "i": 57,
+    "label": "Chap 68 — The Throat; The Gullet; The Stomach",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 68.—THE THROAT; THE GULLET; THE STOMACH. Man only, and"
+   },
+   {
+    "i": 58,
+    "label": "Chap 69 — The Heart; The Blood; The Vital Spirit",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 69.—THE HEART; THE BLOOD; THE VITAL SPIRIT. In all"
+   },
+   {
+    "i": 59,
+    "label": "Chap 70 — Those Animals Which Have The Largest Heart, And Those Which",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 70.—THOSE ANIMALS WHICH HAVE THE LARGEST HEART, AND THOSE"
+   },
+   {
+    "i": 60,
+    "label": "Chap 71 — When The Custom Was First Adopted Of Examining The Heart In",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 71.—WHEN THE CUSTOM WAS FIRST ADOPTED OF EXAMINING THE"
+   },
+   {
+    "i": 61,
+    "label": "Chap 72 — The Lungs: In What Animals They Are The Largest, And In What",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 72.—THE LUNGS: IN WHAT ANIMALS THEY ARE THE LARGEST,"
+   },
+   {
+    "i": 62,
+    "label": "Chap 73 — The Liver: In What Animals, And In What Part There Are Two",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 73.—THE LIVER: IN WHAT ANIMALS, AND IN WHAT PART"
+   },
+   {
+    "i": 63,
+    "label": "Chap 74 — The Gall; Where Situate, And In What Animals It Is Double",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 74.—THE GALL; WHERE SITUATE, AND IN WHAT ANIMALS IT"
+   },
+   {
+    "i": 64,
+    "label": "Chap 75 — The Properties Of The Gall",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 75.—THE PROPERTIES OF THE GALL. When the gall is"
+   },
+   {
+    "i": 65,
+    "label": "Chap 77 — The Diaphragm. The Nature Of Laughter",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 77.—THE DIAPHRAGM. THE NATURE OF LAUGHTER. The entrails of"
+   },
+   {
+    "i": 66,
+    "label": "Chap 78 — The Belly: Animals Which Have No Belly. Which Are The Only",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 78.—THE BELLY: ANIMALS WHICH HAVE NO BELLY. WHICH ARE"
+   },
+   {
+    "i": 67,
+    "label": "Chap 79 — The Small Guts, The Front Intestines, The Anus, The Colon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 79.—THE SMALL GUTS, THE FRONT INTESTINES, THE ANUS, THE"
+   },
+   {
+    "i": 68,
+    "label": "Chap 80 — The Omentum: The Spleen; Animals Which Are Without It",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 80.—THE OMENTUM: THE SPLEEN; ANIMALS WHICH ARE WITHOUT IT."
+   },
+   {
+    "i": 69,
+    "label": "Chap 81 — The Kidneys: Animals Which Have Four Kidneys. Animals Which",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 81.—THE KIDNEYS: ANIMALS WHICH HAVE FOUR KIDNEYS. ANIMALS WHICH"
+   },
+   {
+    "i": 70,
+    "label": "Chap 84 — The Womb: The Womb Of The Sow: The Teats",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 84.—THE WOMB: THE WOMB OF THE SOW: THE TEATS."
+   },
+   {
+    "i": 71,
+    "label": "Chap 85 — Animals Which Have Suet: Animals Which Do Not Grow Fat",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 85.—ANIMALS WHICH HAVE SUET: ANIMALS WHICH DO NOT GROW"
+   },
+   {
+    "i": 72,
+    "label": "Chap 86 — The Marrow: Animals Which Have No Marrow",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 86.—THE MARROW: ANIMALS WHICH HAVE NO MARROW. The marrow"
+   },
+   {
+    "i": 73,
+    "label": "Chap 88 — The Nerve: Animals Which Have None",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 88.—THE NERVE: ANIMALS WHICH HAVE NONE. The nerves[312] take"
+   },
+   {
+    "i": 74,
+    "label": "Chap 89 — The Arteries; The Veins: Animals Without Arteries Or Veins",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 89.—THE ARTERIES; THE VEINS: ANIMALS WITHOUT ARTERIES OR VEINS."
+   },
+   {
+    "i": 75,
+    "label": "Chap 90 — (38.)—Animals, The Blood Of Which Coagulates With The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 90. (38.)—ANIMALS, THE BLOOD OF WHICH COAGULATES WITH THE"
+   },
+   {
+    "i": 76,
+    "label": "Chap 91 — Animals Which Are Without Blood At Certain Periods Of The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 91.—ANIMALS WHICH ARE WITHOUT BLOOD AT CERTAIN PERIODS OF"
+   },
+   {
+    "i": 77,
+    "label": "Chap 94 — The Hair And The Covering Of The Skin",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 94.—THE HAIR AND THE COVERING OF THE SKIN. Those"
+   },
+   {
+    "i": 78,
+    "label": "Chap 95 — The Paps: Birds That Have Paps. Remarkable Facts Connected",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 95.—THE PAPS: BIRDS THAT HAVE PAPS. REMARKABLE FACTS CONNECTED"
+   },
+   {
+    "i": 79,
+    "label": "Chap 96 — (41.)—The Milk: The Biestings. Cheese; Of What Milk Cheese",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 96. (41.)—THE MILK: THE BIESTINGS. CHEESE; OF WHAT MILK"
+   },
+   {
+    "i": 80,
+    "label": "Chap 97 — (42.)—Various Kinds Of Cheese",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 97. (42.)—VARIOUS KINDS OF CHEESE. The kinds of cheese"
+   },
+   {
+    "i": 81,
+    "label": "Chap 99 — The Fingers, The Arms",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 99.—THE FINGERS, THE ARMS. Some persons have six fingers"
+   },
+   {
+    "i": 82,
+    "label": "Chap 101 — (45.)—The Nails",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 101. (45.)—THE NAILS. It is generally supposed that the"
+   },
+   {
+    "i": 83,
+    "label": "Chap 103 — Parts Of The Human Body To Which Certain Religious Ideas Are",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 103.—PARTS OF THE HUMAN BODY TO WHICH CERTAIN RELIGIOUS"
+   },
+   {
+    "i": 84,
+    "label": "Chap 105 — The Gait, The Feet, The Legs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 105.—THE GAIT, THE FEET, THE LEGS. All animals take"
+   },
+   {
+    "i": 85,
+    "label": "Chap 106 — (46.)—Hoofs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 106. (46.)—HOOFS. The horn of the hoof grows again"
+   },
+   {
+    "i": 86,
+    "label": "Chap 107 — (47.)—The Feet Of Birds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 107. (47.)—THE FEET OF BIRDS. Among birds, some have"
+   },
+   {
+    "i": 87,
+    "label": "Chap 108 — (48.)—The Feet Of Animals, From Those Having Two Feet To",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 108. (48.)—THE FEET OF ANIMALS, FROM THOSE HAVING TWO"
+   },
+   {
+    "i": 88,
+    "label": "Chap 109 — The Sexual Parts.—Hermaphrodites",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 109.—THE SEXUAL PARTS.—HERMAPHRODITES. We have already spoken sufficiently[351] at"
+   },
+   {
+    "i": 89,
+    "label": "Chap 110 — The Testes—The Three Classes Of Eunuchs",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 110.—THE TESTES—THE THREE CLASSES OF EUNUCHS. In sheep and"
+   },
+   {
+    "i": 90,
+    "label": "Chap 111 — (50.)—The Tails Of Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 111. (50.)—THE TAILS OF ANIMALS. Nearly all the animals,"
+   },
+   {
+    "i": 91,
+    "label": "Chap 112 — (51.)—The Different Voices Of Animals",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 112. (51.)—THE DIFFERENT VOICES OF ANIMALS. Aristotle[355] is of"
+   },
+   {
+    "i": 92,
+    "label": "Chap 114 — Signs Of Vitality And Of The Moral Disposition Of Man, From",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 114.—SIGNS OF VITALITY AND OF THE MORAL DISPOSITION OF"
+   },
+   {
+    "i": 93,
+    "label": "Chap 115 — (53.)—Respiration And Nutriment",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 115. (53.)—RESPIRATION AND NUTRIMENT. The breath of the lion"
+   },
+   {
+    "i": 94,
+    "label": "Chap 116 — Animals Which When Fed Upon Poison Do Not Die, And The Flesh",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 116.—ANIMALS WHICH WHEN FED UPON POISON DO NOT DIE,"
+   },
+   {
+    "i": 95,
+    "label": "Chap 119 — What Things, By Merely Tasting Of Them, Allay Hunger And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 119.—WHAT THINGS, BY MERELY TASTING OF THEM, ALLAY HUNGER"
+   },
+   {
+    "i": 96,
+    "label": "Book XII",
+    "recap": "",
+    "note": "A second Book XII, opening on the place of trees in nature.",
+    "anchor": "BOOK XII. THE NATURAL HISTORY OF TREES. CHAP. 1.—THE HONOURABLE"
+   },
+   {
+    "i": 97,
+    "label": "Chap 2 — (1.)—The Early History Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (1.)—THE EARLY HISTORY OF TREES. The trees formed"
+   },
+   {
+    "i": 98,
+    "label": "Chap 5 — Remarkable Facts Connected With The Plane-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5.—REMARKABLE FACTS CONNECTED WITH THE PLANE-TREE. The first plane-trees"
+   },
+   {
+    "i": 99,
+    "label": "Chap 7 — (3.)—How The Citron Is Planted",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7. (3.)—HOW THE CITRON IS PLANTED. The cherry and"
+   },
+   {
+    "i": 100,
+    "label": "Chap 8 — (4.)—The Trees Of India",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8. (4.)—THE TREES OF INDIA. In describing the country"
+   },
+   {
+    "i": 101,
+    "label": "Chap 11 — The Indian Fig",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11.—THE INDIAN FIG. The Indian fig[454] bears but a"
+   },
+   {
+    "i": 102,
+    "label": "Chap 12 — (6.)—The Pala: The Fruit Called Ariena",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (6.)—THE PALA: THE FRUIT CALLED ARIENA. There is"
+   },
+   {
+    "i": 103,
+    "label": "Chap 13 — Indian Trees, The Names Of Which Are Unknown. Indian Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 13.—INDIAN TREES, THE NAMES OF WHICH ARE UNKNOWN. INDIAN"
+   },
+   {
+    "i": 104,
+    "label": "Chap 14 — (7.)—The Pepper-Tree.—The Various Kinds Of",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (7.)—THE PEPPER-TREE.—THE VARIOUS KINDS OF PEPPER—BREGMA—ZINGIBERI, OR ZIMPIBERI."
+   },
+   {
+    "i": 105,
+    "label": "Chap 15 — Caryophyllon, Lycion, And The Chironian Pyxacanthus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—CARYOPHYLLON, LYCION, AND THE CHIRONIAN PYXACANTHUS. There is, also,"
+   },
+   {
+    "i": 106,
+    "label": "Chap 18 — Trees Of Ariana, Gedrosia, And Hyrcania",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—TREES OF ARIANA, GEDROSIA, AND HYRCANIA. On the frontiers"
+   },
+   {
+    "i": 107,
+    "label": "Chap 19 — (9.)—Trees Of Bactriana, Bdellium, Or Brochon, Otherwise",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19. (9.)—TREES OF BACTRIANA, BDELLIUM, OR BROCHON, OTHERWISE MALACHA,"
+   },
+   {
+    "i": 108,
+    "label": "Chap 20 — Trees Of Persis",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20.—TREES OF PERSIS. Adjoining the countries which we have"
+   },
+   {
+    "i": 109,
+    "label": "Chap 21 — (10.)—Trees Of The Islands Of The Persian Sea. The Cotton",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21. (10.)—TREES OF THE ISLANDS OF THE PERSIAN SEA."
+   },
+   {
+    "i": 110,
+    "label": "Chap 26 — Nard. The Twelve Varieties Of The Plant",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26.—NARD. THE TWELVE VARIETIES OF THE PLANT. Of the"
+   },
+   {
+    "i": 111,
+    "label": "Chap 27 — (13.)—Asarum, Or Foal-Foot",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (13.)—ASARUM, OR FOAL-FOOT. The herb asarum,[505] too, has"
+   },
+   {
+    "i": 112,
+    "label": "Chap 28 — Amomum.—Amomis",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28.—AMOMUM.—AMOMIS. The clustered amomum[506] is very extensively used; it"
+   },
+   {
+    "i": 113,
+    "label": "Chap 30 — The Country Of Frankincense",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30.—THE COUNTRY OF FRANKINCENSE. Next in affinity to cardamomum"
+   },
+   {
+    "i": 114,
+    "label": "Chap 31 — The Trees That Bear Frankincense",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—THE TREES THAT BEAR FRANKINCENSE. Nor is it by"
+   },
+   {
+    "i": 115,
+    "label": "Chap 32 — Various Kinds Of Frankincense",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32.—VARIOUS KINDS OF FRANKINCENSE. In former times, when they"
+   },
+   {
+    "i": 116,
+    "label": "Chap 34 — The Trees Which Produce Myrrh",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—THE TREES WHICH PRODUCE MYRRH. The tree grows to"
+   },
+   {
+    "i": 117,
+    "label": "Chap 35 — The Nature And Various Kinds Of Myrrh",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 35.—THE NATURE AND VARIOUS KINDS OF MYRRH. Incisions are"
+   },
+   {
+    "i": 118,
+    "label": "Chap 36 — (17.)—Mastich",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36. (17.)—MASTICH. The transition, therefore,[536] is very easy to"
+   },
+   {
+    "i": 119,
+    "label": "Chap 37 — Ladanum And Stobolon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37.—LADANUM AND STOBOLON. Arabia, too, still boasts of her"
+   },
+   {
+    "i": 120,
+    "label": "Chap 38 — EnhæMon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38.—ENHÆMON. In Arabia, too, the olive-tree distils a sort"
+   },
+   {
+    "i": 121,
+    "label": "Chap 40 — The Tree Called Stobrum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40.—THE TREE CALLED STOBRUM. The Arabians import from Carmania"
+   },
+   {
+    "i": 122,
+    "label": "Chap 41 — (18.)—Why Arabia Was Called “Happy.”",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41. (18.)—WHY ARABIA WAS CALLED “HAPPY.” Arabia produces neither"
+   },
+   {
+    "i": 123,
+    "label": "Chap 42 — (19.)—Cinnamomum.[552] Xylocinnamum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 42. (19.)—CINNAMOMUM.[552] XYLOCINNAMUM. Fabulous antiquity, and Herodotus[553] more particularly,"
+   },
+   {
+    "i": 124,
+    "label": "Chap 43 — Cassia",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43.—CASSIA. Cassia[561] is a shrub also, which grows not"
+   },
+   {
+    "i": 125,
+    "label": "Chap 46 — Myrobalanum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 46.—MYROBALANUM. In the country of the Troglodytæ, the Thebais,"
+   },
+   {
+    "i": 126,
+    "label": "Chap 48 — The Sweet-Scented Calamus;[575] The Sweet-Scented Rush",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 48.—THE SWEET-SCENTED CALAMUS;[575] THE SWEET-SCENTED RUSH. Scented calamus also,"
+   },
+   {
+    "i": 127,
+    "label": "Chap 49 — Hammoniacum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49.—HAMMONIACUM. We have now departed from the lands which"
+   },
+   {
+    "i": 128,
+    "label": "Chap 50 — Sphagnos",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50.—SPHAGNOS. Below these countries, and in the province of"
+   },
+   {
+    "i": 129,
+    "label": "Chap 54 — (25.)—Balsamum; Opobalsamum; And Xylobalsamum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 54. (25.)—BALSAMUM; OPOBALSAMUM; AND XYLOBALSAMUM. But to all other"
+   },
+   {
+    "i": 130,
+    "label": "Chap 55 — Storax",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 55.—STORAX. That part of Syria joining up to Judæa,"
+   },
+   {
+    "i": 131,
+    "label": "Chap 57 — (26.)—Panax",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57. (26.)—PANAX. Syria, too, furnishes panax,[601] an ingredient used"
+   },
+   {
+    "i": 132,
+    "label": "Chap 59 — Malobathrum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 59.—MALOBATHRUM. Syria produces the malobathrum[603] also, a tree which"
+   },
+   {
+    "i": 133,
+    "label": "Chap 60 — (27.)—Omphacium",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60. (27.)—OMPHACIUM. Omphacium[604] is also a kind of oil,"
+   },
+   {
+    "i": 134,
+    "label": "Chap 61 — (28.)—Bryon, œNanthe, And Massaris",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 61. (28.)—BRYON, ŒNANTHE, AND MASSARIS. Bryon[608] also bears an"
+   },
+   {
+    "i": 135,
+    "label": "Chap 63 — Cinnamon Or Comacum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 63.—CINNAMON OR COMACUM. In Syria, too, is produced that"
+   },
+   {
+    "i": 136,
+    "label": "Chap 1 — (1.)—Unguents—At What Period They Were First Introduced",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—UNGUENTS—AT WHAT PERIOD THEY WERE FIRST INTRODUCED. Thus"
+   },
+   {
+    "i": 137,
+    "label": "Chap 2 — The Various Kinds Of Unguents—Twelve Principal Compositions",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2.—THE VARIOUS KINDS OF UNGUENTS—TWELVE PRINCIPAL COMPOSITIONS. The names"
+   },
+   {
+    "i": 138,
+    "label": "Chap 4 — (3.)—The Excesses To Which Luxury Has Run In Unguents",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (3.)—THE EXCESSES TO WHICH LUXURY HAS RUN IN"
+   },
+   {
+    "i": 139,
+    "label": "Chap 5 — When Unguents Were First Used By The Romans",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5.—WHEN UNGUENTS WERE FIRST USED BY THE ROMANS. I"
+   },
+   {
+    "i": 140,
+    "label": "Chap 6 — The Palm-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6.—THE PALM-TREE. In other respects, Egypt is the country"
+   },
+   {
+    "i": 141,
+    "label": "Chap 7 — The Nature Of The Palm-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7.—THE NATURE OF THE PALM-TREE. The palm-tree grows in"
+   },
+   {
+    "i": 142,
+    "label": "Chap 8 — How The Palm-Tree Is Planted",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8.—HOW THE PALM-TREE IS PLANTED. Palm-trees are also propagated"
+   },
+   {
+    "i": 143,
+    "label": "Chap 9 — The Different Varieties Of Palm-Trees, And Their",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9.—THE DIFFERENT VARIETIES OF PALM-TREES, AND THEIR CHARACTERISTICS. There"
+   },
+   {
+    "i": 144,
+    "label": "Chap 11 — The Cedar. Trees Which Have On Them The Fruit Of Three Years",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11.—THE CEDAR. TREES WHICH HAVE ON THEM THE FRUIT"
+   },
+   {
+    "i": 145,
+    "label": "Chap 12 — (6.)—The Terebinth.[831",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (6.)—THE TEREBINTH.[831] Syria, too, produces the terebinth, the"
+   },
+   {
+    "i": 146,
+    "label": "Chap 14 — (7.)—The Trees Of Egypt. The Fig-Tree Of Alexandria",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (7.)—THE TREES OF EGYPT. THE FIG-TREE OF ALEXANDRIA."
+   },
+   {
+    "i": 147,
+    "label": "Chap 15 — The Fig-Tree Of Cyprus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—THE FIG-TREE OF CYPRUS. The fig-tree that grows in"
+   },
+   {
+    "i": 148,
+    "label": "Chap 16 — (8.)—The Carob-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16. (8.)—THE CAROB-TREE. Similar to this is the carob-tree,"
+   },
+   {
+    "i": 149,
+    "label": "Chap 18 — The Cucus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—THE CUCUS. On the other hand, the wood of"
+   },
+   {
+    "i": 150,
+    "label": "Chap 19 — The Egyptian Thorn",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—THE EGYPTIAN THORN. No less esteemed, too, in the"
+   },
+   {
+    "i": 151,
+    "label": "Chap 20 — (11.)—Nine Kinds Of Gum. The Sarcocolla",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20. (11.)—NINE KINDS OF GUM. THE SARCOCOLLA. It is"
+   },
+   {
+    "i": 152,
+    "label": "Chap 21 — The Papyrus: The Use Of Paper; When It Was First Invented",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—THE PAPYRUS: THE USE OF PAPER; WHEN IT WAS"
+   },
+   {
+    "i": 153,
+    "label": "Chap 22 — The Mode Of Making Paper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22.—THE MODE OF MAKING PAPER. Papyrus grows either in"
+   },
+   {
+    "i": 154,
+    "label": "Chap 23 — (12)—The Nine Different Kinds Of Paper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 23. (12)—THE NINE DIFFERENT KINDS OF PAPER. Paper is"
+   },
+   {
+    "i": 155,
+    "label": "Chap 24 — The Mode Of Testing The Goodness Of Paper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24.—THE MODE OF TESTING THE GOODNESS OF PAPER. There"
+   },
+   {
+    "i": 156,
+    "label": "Chap 25 — The Peculiar Defects In Paper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25.—THE PECULIAR DEFECTS IN PAPER. The roughness and inequalities"
+   },
+   {
+    "i": 157,
+    "label": "Chap 26 — The Paste Used In The Preparation Of Paper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26.—THE PASTE USED IN THE PREPARATION OF PAPER. The"
+   },
+   {
+    "i": 158,
+    "label": "Chap 27 — (13.)—The Books Of Numa",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (13.)—THE BOOKS OF NUMA. There are some facts"
+   },
+   {
+    "i": 159,
+    "label": "Chap 29 — (15.)—The Trees Of Mount Atlas. The Citrus, And The Tables",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29. (15.)—THE TREES OF MOUNT ATLAS. THE CITRUS, AND"
+   },
+   {
+    "i": 160,
+    "label": "Chap 30 — The Points That Are Desirable Or Otherwise In These Tables",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30.—THE POINTS THAT ARE DESIRABLE OR OTHERWISE IN THESE"
+   },
+   {
+    "i": 161,
+    "label": "Chap 32 — (17.)—The Lotus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32. (17.)—THE LOTUS. Africa, too, at least that part"
+   },
+   {
+    "i": 162,
+    "label": "Chap 34 — Nine Varieties Of The Punic Apple. Balaustium",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—NINE VARIETIES OF THE PUNIC APPLE. BALAUSTIUM. But the"
+   },
+   {
+    "i": 163,
+    "label": "Chap 37 — The Tragos Or Scorpio; The Myrica Or Brya; The Ostrys",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37.—THE TRAGOS OR SCORPIO; THE MYRICA OR BRYA; THE"
+   },
+   {
+    "i": 164,
+    "label": "Chap 42 — The Ferula",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 42.—THE FERULA. We ought to place the ferula[982] also"
+   },
+   {
+    "i": 165,
+    "label": "Chap 43 — The Thapsia",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43.—THE THAPSIA. The seed of the ferula has been"
+   },
+   {
+    "i": 166,
+    "label": "Chap 47 — The Cytisus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 47.—THE CYTISUS. The cytisus[1001] is also a shrub, which,"
+   },
+   {
+    "i": 167,
+    "label": "Chap 48 — (25.)—The Trees And Shrubs Of The Mediterranean. The Phycos,",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 48. (25.)—THE TREES AND SHRUBS OF THE MEDITERRANEAN. THE"
+   },
+   {
+    "i": 168,
+    "label": "Chap 49 — The Sea Bryon",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49.—THE SEA BRYON. There is another kind of marine"
+   },
+   {
+    "i": 169,
+    "label": "Chap 51 — Plants Of The Indian Sea",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—PLANTS OF THE INDIAN SEA. The officers[1028] of Alexander"
+   },
+   {
+    "i": 170,
+    "label": "Chap 52 — The Plants Of The Troglodytic Sea; The Hair Of Isis: The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52.—THE PLANTS OF THE TROGLODYTIC SEA; THE HAIR OF"
+   },
+   {
+    "i": 171,
+    "label": "Book XIV",
+    "recap": "",
+    "note": "Book XIV resumes with the vine's nature, fruit and ancient grape varieties.",
+    "anchor": "BOOK XIV. THE NATURAL HISTORY OF THE FRUIT TREES. CHAPS."
+   },
+   {
+    "i": 172,
+    "label": "Chap 3 — The Nature Of The Grape, And The Cultivation Of The Vine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3.—THE NATURE OF THE GRAPE, AND THE CULTIVATION OF"
+   },
+   {
+    "i": 173,
+    "label": "Chap 4 — (2.)—Ninety-One Varieties Of The Vine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (2.)—NINETY-ONE VARIETIES OF THE VINE. Democritus, who has"
+   },
+   {
+    "i": 174,
+    "label": "Chap 6 — The Most Ancient Wines",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6.—THE MOST ANCIENT WINES. The wine of Maronea,[1231] on"
+   },
+   {
+    "i": 175,
+    "label": "Chap 7 — (5.)—The Nature Of Wines",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 7. (5.)—THE NATURE OF WINES. It is the property"
+   },
+   {
+    "i": 176,
+    "label": "Chap 8 — (6.)—Fifty Kinds Of Generous Wines",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8. (6.)—FIFTY KINDS OF GENEROUS WINES. Who can entertain"
+   },
+   {
+    "i": 177,
+    "label": "Chap 9 — (7.)—Thirty-Eight Varieties Of Foreign Wines",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9. (7.)—THIRTY-EIGHT VARIETIES OF FOREIGN WINES. We will now,"
+   },
+   {
+    "i": 178,
+    "label": "Chap 10 — (8.)—Seven Kinds Of Salted Wines",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10. (8.)—SEVEN KINDS OF SALTED WINES. Thus far we"
+   },
+   {
+    "i": 179,
+    "label": "Chap 11 — (9.)—Eighteen Varieties Of Sweet Wine. Raisin-Wine And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11. (9.)—EIGHTEEN VARIETIES OF SWEET WINE. RAISIN-WINE AND HEPSEMA."
+   },
+   {
+    "i": 180,
+    "label": "Chap 12 — (10.)—Three Varieties Of Second-Rate Wine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (10.)—THREE VARIETIES OF SECOND-RATE WINE. Those cannot properly"
+   },
+   {
+    "i": 181,
+    "label": "Chap 14 — (12.)—The Inspection Of Wine Ordered By King Romulus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14. (12.)—THE INSPECTION OF WINE ORDERED BY KING ROMULUS."
+   },
+   {
+    "i": 182,
+    "label": "Chap 15 — Wines Drunk By The Ancient Romans",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—WINES DRUNK BY THE ANCIENT ROMANS. The wines that"
+   },
+   {
+    "i": 183,
+    "label": "Chap 16 — (14.)—Some Remarkable Facts Connected With Wine-Lofts. The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16. (14.)—SOME REMARKABLE FACTS CONNECTED WITH WINE-LOFTS. THE OPIMIAN"
+   },
+   {
+    "i": 184,
+    "label": "Chap 18 — (16.)—The Uses Of The Wild Vine. What Juices Are Naturally",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18. (16.)—THE USES OF THE WILD VINE. WHAT JUICES"
+   },
+   {
+    "i": 185,
+    "label": "Chap 19 — Sixty-Six Varieties Of Artificial Wine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—SIXTY-SIX VARIETIES OF ARTIFICIAL WINE. The first of the"
+   },
+   {
+    "i": 186,
+    "label": "Chap 21 — Oxymeli",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—OXYMELI. Vinegar[1483] even has been mixed with honey; nothing,"
+   },
+   {
+    "i": 187,
+    "label": "Chap 22 — (18.)—Twelve Kinds Of Wine With Miraculous Properties",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22. (18.)—TWELVE KINDS OF WINE WITH MIRACULOUS PROPERTIES. There"
+   },
+   {
+    "i": 188,
+    "label": "Chap 24 — How Must Is Usually Prepared",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24.—HOW MUST IS USUALLY PREPARED. It will be as"
+   },
+   {
+    "i": 189,
+    "label": "Chap 25 — (20.)—Pitch And Resin",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25. (20.)—PITCH AND RESIN. Of the trees from which"
+   },
+   {
+    "i": 190,
+    "label": "Chap 27 — (21.)—Wine-Vessels—Wine-Cellars",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (21.)—WINE-VESSELS—WINE-CELLARS. The various methods of keeping and storing"
+   },
+   {
+    "i": 191,
+    "label": "Chap 28 — (22.)—Drunkenness",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28. (22.)—DRUNKENNESS. If any one will take the trouble"
+   },
+   {
+    "i": 192,
+    "label": "Chap 29 — Liquors With The Strength Of Wine Made From Water And Corn",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29.—LIQUORS WITH THE STRENGTH OF WINE MADE FROM WATER"
+   },
+   {
+    "i": 193,
+    "label": "Chap 1 — (1.)—The Olive.—How Long It Existed Only In Greece. At What",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—THE OLIVE.—HOW LONG IT EXISTED ONLY IN GREECE."
+   },
+   {
+    "i": 194,
+    "label": "Chap 2 — The Nature Of The Olive, And Of New Olive Oil",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2.—THE NATURE OF THE OLIVE, AND OF NEW OLIVE"
+   },
+   {
+    "i": 195,
+    "label": "Chap 4 — Fifteen Varieties Of Olives",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4.—FIFTEEN VARIETIES OF OLIVES. The first olive that is"
+   },
+   {
+    "i": 196,
+    "label": "Chap 5 — (4.)—The Nature Of Olive Oil",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (4.)—THE NATURE OF OLIVE OIL. It is one"
+   },
+   {
+    "i": 197,
+    "label": "Chap 6 — (5.)—The Culture Of The Olive: Its Mode Of Preservation. The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6. (5.)—THE CULTURE OF THE OLIVE: ITS MODE OF"
+   },
+   {
+    "i": 198,
+    "label": "Chap 8 — (8.)—Amurca",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8. (8.)—AMURCA. But it is upon the praises of"
+   },
+   {
+    "i": 199,
+    "label": "Chap 10 — (11.)—The Quince. Four Kinds Of Cydonia, And Four Varieties",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10. (11.)—THE QUINCE. FOUR KINDS OF CYDONIA, AND FOUR"
+   },
+   {
+    "i": 200,
+    "label": "Chap 11 — Six Varieties Of The Peach",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11.—SIX VARIETIES OF THE PEACH. Under the head of"
+   },
+   {
+    "i": 201,
+    "label": "Chap 12 — (13).—Twelve Kinds Of Plums",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12. (13).—TWELVE KINDS OF PLUMS. Next comes a vast"
+   },
+   {
+    "i": 202,
+    "label": "Chap 13 — The Peach",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 13.—THE PEACH. The name of “Persica,” or “Persian apple,”"
+   },
+   {
+    "i": 203,
+    "label": "Chap 15 — The Fruits That Have Been Most Recently Introduced",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—THE FRUITS THAT HAVE BEEN MOST RECENTLY INTRODUCED. Why"
+   },
+   {
+    "i": 204,
+    "label": "Chap 16 — (15.)—Forty-One Varieties Of The Pear",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16. (15.)—FORTY-ONE VARIETIES OF THE PEAR. A similar degree"
+   },
+   {
+    "i": 205,
+    "label": "Chap 17 — Various Methods Of Grafting Trees. Expiations For Lightning",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17.—VARIOUS METHODS OF GRAFTING TREES. EXPIATIONS FOR LIGHTNING. This"
+   },
+   {
+    "i": 206,
+    "label": "Chap 18 — (16.)—The Mode Of Keeping Various Fruits And Grapes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18. (16.)—THE MODE OF KEEPING VARIOUS FRUITS AND GRAPES."
+   },
+   {
+    "i": 207,
+    "label": "Chap 19 — (18.)—Twenty-Nine Varieties Of The Fig",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19. (18.)—TWENTY-NINE VARIETIES OF THE FIG. Of all the"
+   },
+   {
+    "i": 208,
+    "label": "Chap 20 — Historical Anecdotes Connected With The Fig",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20.—HISTORICAL ANECDOTES CONNECTED WITH THE FIG. [1899] The mention"
+   },
+   {
+    "i": 209,
+    "label": "Chap 21 — Caprification",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—CAPRIFICATION. The fig, the only one among all the"
+   },
+   {
+    "i": 210,
+    "label": "Chap 22 — (20.)—Three Varieties Of The Medlar",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22. (20.)—THREE VARIETIES OF THE MEDLAR. The medlar and"
+   },
+   {
+    "i": 211,
+    "label": "Chap 24 — (22.)—Nine Varieties Of The Nut",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24. (22.)—NINE VARIETIES OF THE NUT. The walnut,[1943] which"
+   },
+   {
+    "i": 212,
+    "label": "Chap 25 — (23.)—Eighteen Varieties Of The Chesnut",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25. (23.)—EIGHTEEN VARIETIES OF THE CHESNUT. We give the"
+   },
+   {
+    "i": 213,
+    "label": "Chap 27 — The Fleshy Fruits. The Mulberry",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27.—THE FLESHY FRUITS. THE MULBERRY. The other fruits belong"
+   },
+   {
+    "i": 214,
+    "label": "Chap 28 — The Fruit Of The Arbutus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28.—THE FRUIT OF THE ARBUTUS. The flesh of the"
+   },
+   {
+    "i": 215,
+    "label": "Chap 29 — The Relative Natures Of Berry Fruits",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29.—THE RELATIVE NATURES OF BERRY FRUITS. There is a"
+   },
+   {
+    "i": 216,
+    "label": "Chap 30 — (25.)—Nine Varieties Of The Cherry",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (25.)—NINE VARIETIES OF THE CHERRY. The cherry did"
+   },
+   {
+    "i": 217,
+    "label": "Chap 32 — (27.)—Thirteen Different Flavours Of Juices",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32. (27.)—THIRTEEN DIFFERENT FLAVOURS OF JUICES. While upon this"
+   },
+   {
+    "i": 218,
+    "label": "Chap 33 — (28.)—The Colour And Smell Of Juices",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33. (28.)—THE COLOUR AND SMELL OF JUICES. Among the"
+   },
+   {
+    "i": 219,
+    "label": "Chap 34 — The Various Natures Of Fruit",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—THE VARIOUS NATURES OF FRUIT. Thus much, then, for"
+   },
+   {
+    "i": 220,
+    "label": "Chap 36 — Historical Anecdotes Relative To The Myrtle",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36.—HISTORICAL ANECDOTES RELATIVE TO THE MYRTLE. This tree was"
+   },
+   {
+    "i": 221,
+    "label": "Chap 37 — Eleven Varieties Of The Myrtle",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37.—ELEVEN VARIETIES OF THE MYRTLE. Cato[2071] makes mention of"
+   },
+   {
+    "i": 222,
+    "label": "Chap 38 — The Myrtle Used At Rome In Ovations",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38.—THE MYRTLE USED AT ROME IN OVATIONS. The myrtle"
+   },
+   {
+    "i": 223,
+    "label": "Chap 39 — (30.)—The Laurel; Thirteen Varieties Of It",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39. (30.)—THE LAUREL; THIRTEEN VARIETIES OF IT. The laurel"
+   },
+   {
+    "i": 224,
+    "label": "Chap 40 — Historical Anecdotes Connected With The Laurel",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40.—HISTORICAL ANECDOTES CONNECTED WITH THE LAUREL. This tree is"
+   },
+   {
+    "i": 225,
+    "label": "Chap 1 — Countries That Have No Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1.—COUNTRIES THAT HAVE NO TREES. We have given the"
+   },
+   {
+    "i": 226,
+    "label": "Chap 2 — Wonders Connected With Trees In The Northern Regions",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2.—WONDERS CONNECTED WITH TREES IN THE NORTHERN REGIONS. Another"
+   },
+   {
+    "i": 227,
+    "label": "Chap 3 — (4.)—The Acorn Oak. The Civic Crown",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3. (4.)—THE ACORN OAK. THE CIVIC CROWN. It is"
+   },
+   {
+    "i": 228,
+    "label": "Chap 4 — The Origin Of The Presentation Of Crowns",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4.—THE ORIGIN OF THE PRESENTATION OF CROWNS. In ancient"
+   },
+   {
+    "i": 229,
+    "label": "Chap 5 — Persons Presented With A Crown Of Leaves",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5.—PERSONS PRESENTED WITH A CROWN OF LEAVES. Romulus presented"
+   },
+   {
+    "i": 230,
+    "label": "Chap 6 — (5.)—Thirteen Varieties Of The Acorn",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6. (5.)—THIRTEEN VARIETIES OF THE ACORN. It is a"
+   },
+   {
+    "i": 231,
+    "label": "Chap 8 — The Other Acorns—Wood For Fuel",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8.—THE OTHER ACORNS—WOOD FOR FUEL. The other trees that"
+   },
+   {
+    "i": 232,
+    "label": "Chap 9 — The Gall-Nut",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9.—THE GALL-NUT. All[2250] the glandiferous trees produce the gall-nut"
+   },
+   {
+    "i": 233,
+    "label": "Chap 10 — Other Productions On These Trees Besides The Acorn",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10.—OTHER PRODUCTIONS ON THESE TREES BESIDES THE ACORN. The"
+   },
+   {
+    "i": 234,
+    "label": "Chap 11 — (8.)—Cachrys",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11. (8.)—CACHRYS. The robur bears cachrys,[2264] too; such being"
+   },
+   {
+    "i": 235,
+    "label": "Chap 13 — Agaric",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 13.—AGARIC. It is in the Gallic provinces more particularly"
+   },
+   {
+    "i": 236,
+    "label": "Chap 15 — (10.)—Shingles",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15. (10.)—SHINGLES. The best shingles are those made of"
+   },
+   {
+    "i": 237,
+    "label": "Chap 16 — The Pine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—THE PINE. In those days they regarded as exotics,"
+   },
+   {
+    "i": 238,
+    "label": "Chap 18 — The Pitch-Tree: The Fir",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—THE PITCH-TREE: THE FIR. The pitch-tree[2301] loves the mountain"
+   },
+   {
+    "i": 239,
+    "label": "Chap 19 — The Larch: The Torch-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—THE LARCH: THE TORCH-TREE. The fifth kind of resinous"
+   },
+   {
+    "i": 240,
+    "label": "Chap 20 — The Yew",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20.—THE YEW. Not to omit any one of them,"
+   },
+   {
+    "i": 241,
+    "label": "Chap 22 — Methods By Which Thick Pitch Is Prepared",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 22.—METHODS BY WHICH THICK PITCH IS PREPARED. The liquid"
+   },
+   {
+    "i": 242,
+    "label": "Chap 23 — (12.)—How The Resin Called Zopissa Is Prepared",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 23. (12.)—HOW THE RESIN CALLED ZOPISSA IS PREPARED. We"
+   },
+   {
+    "i": 243,
+    "label": "Chap 24 — (13.)—Trees The Wood Of Which Is Highly Valued. Four",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24. (13.)—TREES THE WOOD OF WHICH IS HIGHLY VALUED."
+   },
+   {
+    "i": 244,
+    "label": "Chap 25 — (14.)—Two Varieties Of The Linden-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25. (14.)—TWO VARIETIES OF THE LINDEN-TREE. In the linden-tree"
+   },
+   {
+    "i": 245,
+    "label": "Chap 26 — (15.)—Ten Varieties Of The Maple",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26. (15.)—TEN VARIETIES OF THE MAPLE. The maple, which"
+   },
+   {
+    "i": 246,
+    "label": "Chap 27 — (16.)—Bruscum: Molluscum; The Staphylodendron",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27. (16.)—BRUSCUM: MOLLUSCUM; THE STAPHYLODENDRON. But the most beautiful"
+   },
+   {
+    "i": 247,
+    "label": "Chap 28 — Three Varieties Of The Box-Tree",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28.—THREE VARIETIES OF THE BOX-TREE. One of the most"
+   },
+   {
+    "i": 248,
+    "label": "Chap 29 — (17.)—Four Varieties Of The Elm",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29. (17.)—FOUR VARIETIES OF THE ELM. Midway between the"
+   },
+   {
+    "i": 249,
+    "label": "Chap 30 — (18.)—The Natures Of The Various Trees According To Their",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30. (18.)—THE NATURES OF THE VARIOUS TREES ACCORDING TO"
+   },
+   {
+    "i": 250,
+    "label": "Chap 31 — Trees Which Grow On A Dry Soil: Those Which Are Found In Wet",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—TREES WHICH GROW ON A DRY SOIL: THOSE WHICH"
+   },
+   {
+    "i": 251,
+    "label": "Chap 33 — (20.)—Trees Which Do Not Lose Their Foliage. The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33. (20.)—TREES WHICH DO NOT LOSE THEIR FOLIAGE. THE"
+   },
+   {
+    "i": 252,
+    "label": "Chap 34 — (22.)—The Nature Of The Leaves Which Wither And Fall",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34. (22.)—THE NATURE OF THE LEAVES WHICH WITHER AND"
+   },
+   {
+    "i": 253,
+    "label": "Chap 36 — Leaves Which Turn Round Every Year",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 36.—LEAVES WHICH TURN ROUND EVERY YEAR. We find a"
+   },
+   {
+    "i": 254,
+    "label": "Chap 38 — Remarkable Facts Connected With Leaves",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38.—REMARKABLE FACTS CONNECTED WITH LEAVES. The broadest leaves are"
+   },
+   {
+    "i": 255,
+    "label": "Chap 39 — (25.)—The Natural Order Of The Production Of Plants",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39. (25.)—THE NATURAL ORDER OF THE PRODUCTION OF PLANTS."
+   },
+   {
+    "i": 256,
+    "label": "Chap 40 — Trees Which Never Blossom. The Juniper",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40.—TREES WHICH NEVER BLOSSOM. THE JUNIPER. The appearance of"
+   },
+   {
+    "i": 257,
+    "label": "Chap 41 — The Fecundation Of Trees. Germination: The Appearance Of The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 41.—THE FECUNDATION OF TREES. GERMINATION: THE APPEARANCE OF THE"
+   },
+   {
+    "i": 258,
+    "label": "Chap 42 — In What Order The Trees Blossom",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 42.—IN WHAT ORDER THE TREES BLOSSOM. Of the trees"
+   },
+   {
+    "i": 259,
+    "label": "Chap 43 — (26.)—At What Period Each Tree Bears Fruit. The Cornel",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43. (26.)—AT WHAT PERIOD EACH TREE BEARS FRUIT. THE"
+   },
+   {
+    "i": 260,
+    "label": "Chap 46 — Trees Which Lose Their Fruit Or Flowers Most Readily",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 46.—TREES WHICH LOSE THEIR FRUIT OR FLOWERS MOST READILY."
+   },
+   {
+    "i": 261,
+    "label": "Chap 49 — Trees In Which The Fruit Appears Before The Leaves",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 49.—TREES IN WHICH THE FRUIT APPEARS BEFORE THE LEAVES."
+   },
+   {
+    "i": 262,
+    "label": "Chap 50 — (27.)—Trees That Bear Two Crops In A Year. Trees That Bear",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 50. (27.)—TREES THAT BEAR TWO CROPS IN A YEAR."
+   },
+   {
+    "i": 263,
+    "label": "Chap 51 — Which Trees Become Old With The Greatest Rapidity, And Which",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 51.—WHICH TREES BECOME OLD WITH THE GREATEST RAPIDITY, AND"
+   },
+   {
+    "i": 264,
+    "label": "Chap 52 — Trees Which Bear Various Products. CratæGum",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 52.—TREES WHICH BEAR VARIOUS PRODUCTS. CRATÆGUM. Many trees bear"
+   },
+   {
+    "i": 265,
+    "label": "Chap 53 — Differences In Trees In Respect Of The Trunks And Branches",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 53.—DIFFERENCES IN TREES IN RESPECT OF THE TRUNKS AND"
+   },
+   {
+    "i": 266,
+    "label": "Chap 55 — (31.)—The Bark Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 55. (31.)—THE BARK OF TREES. In some trees the"
+   },
+   {
+    "i": 267,
+    "label": "Chap 56 — The Roots Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 56.—THE ROOTS OF TREES. There are great differences, too,"
+   },
+   {
+    "i": 268,
+    "label": "Chap 57 — Trees Which Have Grown Spontaneously From The Ground",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 57.—TREES WHICH HAVE GROWN SPONTANEOUSLY FROM THE GROUND. It"
+   },
+   {
+    "i": 269,
+    "label": "Chap 59 — Plants That Will Not Grow In Certain Places",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 59.—PLANTS THAT WILL NOT GROW IN CERTAIN PLACES. Balsamum[2557]"
+   },
+   {
+    "i": 270,
+    "label": "Chap 60 — (33.)—The Cypress",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 60. (33.)—THE CYPRESS. The cypress[2568] is an exotic, and"
+   },
+   {
+    "i": 271,
+    "label": "Chap 62 — (34.)—The Ivy.—Twenty Varieties Of It",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 62. (34.)—THE IVY.—TWENTY VARIETIES OF IT. It is said"
+   },
+   {
+    "i": 272,
+    "label": "Chap 63 — (35.)—The Smilax",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 63. (35.)—THE SMILAX. Very similar to the ivy is"
+   },
+   {
+    "i": 273,
+    "label": "Chap 64 — (36.)—Water Plants: The Rush: Twenty-Eight Varieties Of The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 64. (36.)—WATER PLANTS: THE RUSH: TWENTY-EIGHT VARIETIES OF THE"
+   },
+   {
+    "i": 274,
+    "label": "Chap 65 — Reeds Used For Arrows, And For The Purpose Of Writing",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 65.—REEDS USED FOR ARROWS, AND FOR THE PURPOSE OF"
+   },
+   {
+    "i": 275,
+    "label": "Chap 66 — Flute Reeds: The Reed Of Orchomenus; Reeds Used For Fowling",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 66.—FLUTE REEDS: THE REED OF ORCHOMENUS; REEDS USED FOR"
+   },
+   {
+    "i": 276,
+    "label": "Chap 67 — The Vine-Dressers’ Reed",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 67.—THE VINE-DRESSERS’ REED. The reed is employed in Italy"
+   },
+   {
+    "i": 277,
+    "label": "Chap 69 — Trees In Addition To The Willow, Which Are Of Use In Making",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 69.—TREES IN ADDITION TO THE WILLOW, WHICH ARE OF"
+   },
+   {
+    "i": 278,
+    "label": "Chap 70 — Rushes: Candle-Rushes: Rushes For Thatching",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 70.—RUSHES: CANDLE-RUSHES: RUSHES FOR THATCHING. The rush,[2648] so frail"
+   },
+   {
+    "i": 279,
+    "label": "Chap 71 — The Elder: The Bramble",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 71.—THE ELDER: THE BRAMBLE. Of a peculiar nature, too,"
+   },
+   {
+    "i": 280,
+    "label": "Chap 72 — (38.)—The Juices Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 72. (38.)—THE JUICES OF TREES. There is a juice"
+   },
+   {
+    "i": 281,
+    "label": "Chap 73 — The Veins And Fibres Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 73.—THE VEINS AND FIBRES OF TREES. In the flesh"
+   },
+   {
+    "i": 282,
+    "label": "Chap 74 — The Felling Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 74.—THE FELLING OF TREES. The proper time for felling"
+   },
+   {
+    "i": 283,
+    "label": "Chap 75 — The Opinion Of Cato On The Felling Of Timber",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 75.—THE OPINION OF CATO ON THE FELLING OF TIMBER."
+   },
+   {
+    "i": 284,
+    "label": "Chap 76 — The Size Of Trees: The Nature Of Wood: The Sappinus",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 76.—THE SIZE OF TREES: THE NATURE OF WOOD: THE"
+   },
+   {
+    "i": 285,
+    "label": "Chap 77 — Methods Of Obtaining Fire From Wood",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 77.—METHODS OF OBTAINING FIRE FROM WOOD. This is a"
+   },
+   {
+    "i": 286,
+    "label": "Chap 79 — Historical Facts Connected With The Durability Of Wood",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 79.—HISTORICAL FACTS CONNECTED WITH THE DURABILITY OF WOOD. Of"
+   },
+   {
+    "i": 287,
+    "label": "Chap 80 — (41.)—Varieties Of The Teredo",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 80. (41.)—VARIETIES OF THE TEREDO. There are four kinds"
+   },
+   {
+    "i": 288,
+    "label": "Chap 81 — (42.)—The Woods Used In Building",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 81. (42.)—THE WOODS USED IN BUILDING. We have in"
+   },
+   {
+    "i": 289,
+    "label": "Chap 83 — (43.)—Woods United With Glue",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 83. (43.)—WOODS UNITED WITH GLUE. Glue, too, plays one"
+   },
+   {
+    "i": 290,
+    "label": "Chap 84 — Veneering",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 84.—VENEERING. The wood, too, of the beech is easily"
+   },
+   {
+    "i": 291,
+    "label": "Chap 85 — (44.)—The Age Of Trees. A Tree That Was Planted By The First",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 85. (44.)—THE AGE OF TREES. A TREE THAT WAS"
+   },
+   {
+    "i": 292,
+    "label": "Chap 88 — Trees Planted By Agamemnon The First Year Of The Trojan War:",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 88.—TREES PLANTED BY AGAMEMNON THE FIRST YEAR OF THE"
+   },
+   {
+    "i": 293,
+    "label": "Chap 91 — Trees That Have Been Rendered Famous By Remarkable Events",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 91.—TREES THAT HAVE BEEN RENDERED FAMOUS BY REMARKABLE EVENTS."
+   },
+   {
+    "i": 294,
+    "label": "Chap 92 — Plants That Have No Peculiar Spot For Their Growth: Others",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 92.—PLANTS THAT HAVE NO PECULIAR SPOT FOR THEIR GROWTH:"
+   },
+   {
+    "i": 295,
+    "label": "Chap 93 — Three Varieties Of Mistletoe. The Nature Of Mistletoe And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 93.—THREE VARIETIES OF MISTLETOE. THE NATURE OF MISTLETOE AND"
+   },
+   {
+    "i": 296,
+    "label": "Chap 94 — The Method Of Making Birdlime",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 94.—THE METHOD OF MAKING BIRDLIME. Birdlime is made of"
+   },
+   {
+    "i": 297,
+    "label": "Chap 95 — Historical Facts Connected With The Mistletoe",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 95.—HISTORICAL FACTS CONNECTED WITH THE MISTLETOE. Upon this occasion"
+   },
+   {
+    "i": 298,
+    "label": "Chap 1 — (1.)—Trees Which Have Been Sold At Enormous Prices",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 1. (1.)—TREES WHICH HAVE BEEN SOLD AT ENORMOUS PRICES."
+   },
+   {
+    "i": 299,
+    "label": "Chap 2 — (2.)—The Influence Of Weather Upon The Trees: What Is The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 2. (2.)—THE INFLUENCE OF WEATHER UPON THE TREES: WHAT"
+   },
+   {
+    "i": 300,
+    "label": "Chap 3 — What Soils Are To Be Considered The Best",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 3.—WHAT SOILS ARE TO BE CONSIDERED THE BEST. Next"
+   },
+   {
+    "i": 301,
+    "label": "Chap 4 — (6.)—The Eight Kinds Of Earth Boasted Of By The Gauls And",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 4. (6.)—THE EIGHT KINDS OF EARTH BOASTED OF BY"
+   },
+   {
+    "i": 302,
+    "label": "Chap 5 — (9.)—The Employment Of Ashes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 5. (9.)—THE EMPLOYMENT OF ASHES. The agriculturists of the"
+   },
+   {
+    "i": 303,
+    "label": "Chap 6 — Manure",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 6.—MANURE. There are various kinds of manure, the use"
+   },
+   {
+    "i": 304,
+    "label": "Chap 8 — The Proper Mode Of Using Manure",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 8.—THE PROPER MODE OF USING MANURE. It is recommended,[2914]"
+   },
+   {
+    "i": 305,
+    "label": "Chap 9 — (10.)—The Modes In Which Trees Bear",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 9. (10.)—THE MODES IN WHICH TREES BEAR. Having now"
+   },
+   {
+    "i": 306,
+    "label": "Chap 10 — Plants Which Are Propagated By Seed",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 10.—PLANTS WHICH ARE PROPAGATED BY SEED. It is Nature"
+   },
+   {
+    "i": 307,
+    "label": "Chap 11 — Trees Which Never Degenerate",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 11.—TREES WHICH NEVER DEGENERATE. On the other hand, there"
+   },
+   {
+    "i": 308,
+    "label": "Chap 12 — Propagation By Suckers",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 12.—PROPAGATION BY SUCKERS. Nature, too,[2936] has taught us the"
+   },
+   {
+    "i": 309,
+    "label": "Chap 13 — Propagation By Slips And Cuttings",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 13.—PROPAGATION BY SLIPS AND CUTTINGS. Nature has also discovered"
+   },
+   {
+    "i": 310,
+    "label": "Chap 14 — Seed-Plots",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 14.—SEED-PLOTS. In laying out a seed-plot it is necessary"
+   },
+   {
+    "i": 311,
+    "label": "Chap 15 — The Mode Of Propagating The Elm",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 15.—THE MODE OF PROPAGATING THE ELM. The elm seed"
+   },
+   {
+    "i": 312,
+    "label": "Chap 16 — The Holes For Transplanting",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 16.—THE HOLES FOR TRANSPLANTING. But it is more particularly"
+   },
+   {
+    "i": 313,
+    "label": "Chap 17 — (12.)—The Intervals To Be Left Between Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 17. (12.)—THE INTERVALS TO BE LEFT BETWEEN TREES. The"
+   },
+   {
+    "i": 314,
+    "label": "Chap 18 — The Nature Of The Shadow Thrown By Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 18.—THE NATURE OF THE SHADOW THROWN BY TREES. The"
+   },
+   {
+    "i": 315,
+    "label": "Chap 19 — The Droppings Of Water From The Leaves",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 19.—THE DROPPINGS OF WATER FROM THE LEAVES. A very"
+   },
+   {
+    "i": 316,
+    "label": "Chap 20 — (13.)—Trees Which Grow But Slowly: Those Which Grow With",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 20. (13.)—TREES WHICH GROW BUT SLOWLY: THOSE WHICH GROW"
+   },
+   {
+    "i": 317,
+    "label": "Chap 21 — Trees Propagated From Layers",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 21.—TREES PROPAGATED FROM LAYERS. Nature, too, has taught us"
+   },
+   {
+    "i": 318,
+    "label": "Chap 24 — The Various Kinds Of Grafting",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 24.—THE VARIOUS KINDS OF GRAFTING. A different mode of"
+   },
+   {
+    "i": 319,
+    "label": "Chap 25 — Grafting The Vine",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 25.—GRAFTING THE VINE. Cato[3024] speaks of three[3025] methods of"
+   },
+   {
+    "i": 320,
+    "label": "Chap 26 — (16)—Grafting By Scutcheons.[3029",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 26. (16)—GRAFTING BY SCUTCHEONS.[3029] Grafting by scutcheons would appear"
+   },
+   {
+    "i": 321,
+    "label": "Chap 27 — Plants Which Grow From A Branch",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 27.—PLANTS WHICH GROW FROM A BRANCH. It is accident"
+   },
+   {
+    "i": 322,
+    "label": "Chap 28 — Trees Which Grow From Cuttings; The Mode Of Planting Them",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 28.—TREES WHICH GROW FROM CUTTINGS; THE MODE OF PLANTING"
+   },
+   {
+    "i": 323,
+    "label": "Chap 29 — (18.)—The Cultivation Of The Olive",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 29. (18.)—THE CULTIVATION OF THE OLIVE. Cato[3041] has treated"
+   },
+   {
+    "i": 324,
+    "label": "Chap 30 — Transplanting Operations As Distributed Throughout The",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 30.—TRANSPLANTING OPERATIONS AS DISTRIBUTED THROUGHOUT THE VARIOUS SEASONS OF"
+   },
+   {
+    "i": 325,
+    "label": "Chap 31 — Cleaning And Baring The Roots, And Moulding Them",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 31.—CLEANING AND BARING THE ROOTS, AND MOULDING THEM. In"
+   },
+   {
+    "i": 326,
+    "label": "Chap 32 — (20.)—Willow-Beds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 32. (20.)—WILLOW-BEDS. It now remains to give an account"
+   },
+   {
+    "i": 327,
+    "label": "Chap 33 — Reed-Beds",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 33.—REED-BEDS. The reed[3064] requires a soil still moister even"
+   },
+   {
+    "i": 328,
+    "label": "Chap 34 — Other Plants That Are Cut For Poles And Stakes",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 34.—OTHER PLANTS THAT ARE CUT FOR POLES AND STAKES."
+   },
+   {
+    "i": 329,
+    "label": "Chap 35 — (21.)—The Culture Of The Vine And The Various Shrubs Which",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 35. (21.)—THE CULTURE OF THE VINE AND THE VARIOUS"
+   },
+   {
+    "i": 330,
+    "label": "Chap 37 — The Diseases Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 37.—THE DISEASES OF TREES. Having now treated sufficiently at"
+   },
+   {
+    "i": 331,
+    "label": "Chap 38 — (25.)—Prodigies Connected With Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 38. (25.)—PRODIGIES CONNECTED WITH TREES. Among the maladies which"
+   },
+   {
+    "i": 332,
+    "label": "Chap 39 — (26.)—Treatment Of The Diseases Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 39. (26.)—TREATMENT OF THE DISEASES OF TREES. Having set"
+   },
+   {
+    "i": 333,
+    "label": "Chap 40 — Methods Of Irrigation",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 40.—METHODS OF IRRIGATION. Watering is good for trees during"
+   },
+   {
+    "i": 334,
+    "label": "Chap 43 — Other Remedies For The Diseases Of Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 43.—OTHER REMEDIES FOR THE DISEASES OF TREES. The medical"
+   },
+   {
+    "i": 335,
+    "label": "Chap 44 — Caprification, And Particulars Connected With The Fig",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 44.—CAPRIFICATION, AND PARTICULARS CONNECTED WITH THE FIG. It is"
+   },
+   {
+    "i": 336,
+    "label": "Chap 47 — Medicaments For Trees",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAP. 47.—MEDICAMENTS FOR TREES. Wounds and incisions of trees are"
+   }
+  ]
+ }
+}

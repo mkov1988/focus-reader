@@ -1,0 +1,204 @@
+{
+ "id": "51291",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Contents-page parts had chapter notes, and one part had a garbled title and a note that did not match its text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing, not the chapter",
+   "index": 0,
+   "part_field": "note",
+   "old": "Cartier's 1534 and 1535 voyages from St. Malo up the St. Lawrence to Hochelaga, and his return downstream.",
+   "new": "Contents listing for Chapter II on Cartier and his successors, with its illustrations, autographs and maps.",
+   "anchor": "CHAPTER II. JACQUES CARTIER AND HIS SUCCESSORS. _Benjamin F. De"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing, not the chapter",
+   "index": 1,
+   "part_field": "note",
+   "old": "French exploration of the Great Lakes: Joliet, Marquette, La Salle, Hennepin and La Hontan, with critical notes.",
+   "new": "Contents listing for Chapter V on discovery along the Great Lakes, with its illustrations, autographs and maps.",
+   "anchor": "CHAPTER V. DISCOVERY ALONG THE GREAT LAKES. _Edward D. Neill_"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing, not the chapter",
+   "index": 2,
+   "part_field": "note",
+   "old": "The Jesuits and Recollects and their work among the Indians, drawn from the Jesuit Relations and missionary records.",
+   "new": "Contents listing for Chapter VI on the Jesuits, Recollects and the Indians, with its illustrations and autographs.",
+   "anchor": "CHAPTER VI. THE JESUITS, RECOLLECTS, AND THE INDIANS. _John Gilmary"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents listing, not the chapter",
+   "index": 3,
+   "part_field": "note",
+   "old": "Frontenac's governorship of New France and the colony's conflicts with the English, Iroquois and neighboring colonial authorities.",
+   "new": "Contents listing for Chapter VII on Frontenac and his times, with its illustrations, autographs and plans.",
+   "anchor": "CHAPTER VII. FRONTENAC AND HIS TIMES. _George Stewart, Jr._ 317"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title cut from a footnote",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chap II — Ed",
+   "new": "Chapter III (continued)",
+   "anchor": "chap. ii.—ED.]] Their stay here was brief, its chief feature"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Champlain's coastal voyage, not a map survey",
+   "index": 9,
+   "part_field": "note",
+   "old": "Editorial survey of early maps of the northeast American coast, from Chaves and Rotz through Mercator and Ortelius.",
+   "new": "Champlain's voyage along the New England coast and his meetings with the natives there.",
+   "anchor": "chap. ii.—ED.]] Their stay here was brief, its chief feature"
+  }
+ ],
+ "page": {
+  "hook": "French explorers and settlers in North America, alongside Portuguese, Dutch, and Swedish efforts.",
+  "era": "North America, 1500 to 1700",
+  "voice": "other",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "A dense, scholarly survey with long lists of dates, names, sources and map references, moving slowly and steadily, with brief bursts of vivid incident.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "exploration",
+   "colonization",
+   "missions",
+   "fur-trade",
+   "geography"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Cartier's 1534 and 1535 voyages from St. Malo up the St. Lawrence to Hochelaga, and his return downstream.",
+    "anchor": "CHAPTER II. JACQUES CARTIER AND HIS SUCCESSORS. _Benjamin F. De"
+   },
+   {
+    "i": 1,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "French exploration of the Great Lakes: Joliet, Marquette, La Salle, Hennepin and La Hontan, with critical notes.",
+    "anchor": "CHAPTER V. DISCOVERY ALONG THE GREAT LAKES. _Edward D. Neill_"
+   },
+   {
+    "i": 2,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The Jesuits and Recollects and their work among the Indians, drawn from the Jesuit Relations and missionary records.",
+    "anchor": "CHAPTER VI. THE JESUITS, RECOLLECTS, AND THE INDIANS. _John Gilmary"
+   },
+   {
+    "i": 3,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Frontenac's governorship of New France and the colony's conflicts with the English, Iroquois and neighboring colonial authorities.",
+    "anchor": "CHAPTER VII. FRONTENAC AND HIS TIMES. _George Stewart, Jr._ 317"
+   },
+   {
+    "i": 4,
+    "label": "Part I",
+    "recap": "",
+    "note": "Introduction, Part I: the continents' shapes, climates and resources, and North America's physical conditions.",
+    "anchor": "Part I. PHYSIOGRAPHY OF NORTH AMERICA. THE continents of the"
+   },
+   {
+    "i": 5,
+    "label": "Part II",
+    "recap": "",
+    "note": "Introduction, Part II: how North America's physiography shaped European settlement, favoring English colonies and affecting French and Dutch efforts.",
+    "anchor": "Part II. EFFECT OF THE PHYSIOGRAPHY OF NORTH AMERICA ON"
+   },
+   {
+    "i": 6,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The Cortereal, Verrazano, Gomez and Thevet voyages, the sources and disputes about them, and early French and Portuguese claims.",
+    "anchor": "CHAPTER I. CORTEREAL, VERRAZANO, GOMEZ, THEVET. BY GEORGE DEXTER. JOHN"
+   },
+   {
+    "i": 7,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Cartier's voyages and his successors, and early French attempts to found settlements on the St. Lawrence.",
+    "anchor": "CHAPTER II. JACQUES CARTIER AND HIS SUCCESSORS. BY THE REV."
+   },
+   {
+    "i": 8,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Champlain's life and early voyages, the Tadoussac survey, the founding of Quebec, and his western expeditions.",
+    "anchor": "CHAPTER III. CHAMPLAIN. BY THE REV. EDMUND F. SLAFTER. FROM"
+   },
+   {
+    "i": 9,
+    "label": "Chap II — Ed",
+    "recap": "",
+    "note": "Editorial survey of early maps of the northeast American coast, from Chaves and Rotz through Mercator and Ortelius.",
+    "anchor": "chap. ii.—ED.]] Their stay here was brief, its chief feature"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Acadia's history: De Monts's colony, Port Royal, Champlain's coastal surveys, and later French and English conflicts.",
+    "anchor": "CHAPTER IV. ACADIA. BY CHARLES C. SMITH, _Treasurer of the"
+   },
+   {
+    "i": 11,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Exploration of the Great Lakes by Champlain's successors, the fur trade, Nicolet, Radisson, Groseilliers and Menard.",
+    "anchor": "CHAPTER V. DISCOVERY ALONG THE GREAT LAKES. BY THE REV."
+   },
+   {
+    "i": 12,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Jesuit, Recollect and Franciscan missions to the Indian nations of New France, from the early 1600s to Jogues' capture.",
+    "anchor": "CHAPTER VI. THE JESUITS, RECOLLECTS, AND THE INDIANS. BY JOHN"
+   },
+   {
+    "i": 13,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Frontenac's first rule: clashes with clergy and officials, Fort Frontenac, La Barre's failure, Denonville's raids, Phips's failed siege.",
+    "anchor": "CHAPTER VII. FRONTENAC AND HIS TIMES. BY GEORGE STEWART, JR.,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "New Netherland from Dutch commercial origins and Hudson's voyage to the English conquest and the 1673-74 recapture.",
+    "anchor": "CHAPTER VIII. NEW NETHERLAND, OR THE DUTCH IN NORTH AMERICA BY BERTHOLD FERNOW, _Keeper of"
+   },
+   {
+    "i": 15,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "New Sweden on the Delaware, from Usselinx's schemes through Minuit, Printz, and the Dutch and English rivals.",
+    "anchor": "CHAPTER IX. NEW SWEDEN, OR THE SWEDES ON THE DELAWARE. BY GREGORY B. KEEN, _Late"
+   }
+  ]
+ }
+}

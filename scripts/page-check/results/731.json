@@ -1,0 +1,325 @@
+{
+ "id": "731",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several chapter titles were cut off, the first part showed the contents page under a wrong title, one part had a garbled footnote title, and three notes described the wrong text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter VI",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter VI — Death Of Severus, Tyranny Of Caracalla, Usurpation",
+   "new": "Contents",
+   "anchor": "Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The list of chapters and their subjects.",
+   "anchor": "Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Gibbon's first chapter, not an editor's introduction",
+   "index": 2,
+   "part_field": "note",
+   "old": "Editor Milman praises Gibbon's scope and arrangement, but warns that his treatment of Christianity is biased and annotated for correction.",
+   "new": "The empire's extent under the Antonines, Augustus's policy of moderation, and the Roman army and navy.",
+   "anchor": "Introduction. The Extent And Military Force Of The Empire In"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 3,
+   "part_field": "label",
+   "old": "Chapter II — The Internal Prosperity In The Age Of The",
+   "new": "Chapter II — The Internal Prosperity In The Age Of The Antonines",
+   "anchor": "Chapter II: The Internal Prosperity In The Age Of The Antonines.—Part I. Of The Union And Internal Prosperity Of The Roman Empire, In The Age Of The Antonines. It is"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chapter III — The Constitution In The Age Of The Antonines.—Part",
+   "new": "Chapter III — The Constitution In The Age Of The Antonines",
+   "anchor": "Chapter III: The Constitution In The Age Of The Antonines.—Part I. Of The Constitution Of The Roman Empire, In The Age Of The Antonines. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter VI — Death Of Severus, Tyranny Of Caracalla, Usurpation Of",
+   "new": "Chapter VI — Death Of Severus, Tyranny Of Caracalla, Usurpation Of Macrinus",
+   "anchor": "Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus.—Part I. The Death Of Severus.—Tyranny Of Caracalla.—Usurpation Of Macrinus.—Follies Of Elagabalus.—Virtues Of Alexander Severus.—Licentiousness Of The Army.—General State Of The Roman Finances. The ascent"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 9,
+   "part_field": "label",
+   "old": "Chapter VII — Tyranny Of Maximin, Rebellion, Civil Wars, Death Of",
+   "new": "Chapter VII — Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin",
+   "anchor": "Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin.—Part I. The Elevation And Tyranny Of Maximin.—Rebellion In Africa And Italy, Under The Authority Of The Senate.—Civil Wars And Seditions.—Violent Deaths Of Maximin And His Son, Of Maximus And Balbinus, And Of The Three Gordians.— Usurpation And Secular Games Of Philip. Of the various"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter VIII — State Of Persia And Restoration Of The",
+   "new": "Chapter VIII — State Of Persia And Restoration Of The Monarchy",
+   "anchor": "Chapter VIII: State Of Persia And Restoration Of The Monarchy.—Part I. Of The State Of Persia After The Restoration Of The Monarchy By Artaxerxes. Whenever"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title taken from a footnote",
+   "index": 11,
+   "part_field": "label",
+   "old": "Section 2 — G",
+   "new": "Chapter VIII, continued",
+   "anchor": "Section 2.—G.] 11 (return) [ The modern Parsees (and in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "More on Zoroastrian belief, the Magi and their power, and Artaxerxes' wars with Rome.",
+   "anchor": "Section 2.—G.] 11 (return) [ The modern Parsees (and in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter X — Emperors Decius, Gallus, æMilianus, Valerian And",
+   "new": "Chapter X — Emperors Decius, Gallus, Æmilianus, Valerian And Gallienus",
+   "anchor": "Chapter X: Emperors Decius, Gallus, Æmilianus, Valerian And Gallienus—Part I. The Emperors Decius, Gallus, Æmilianus, Valerian, And Gallienus.—The General Irruption Of The Barbari Ans.—The Thirty Tyrants. From the great secular"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter XII — Reigns Of Tacitus, Probus, Carus And His Sons.—Part",
+   "new": "Chapter XII — Reigns Of Tacitus, Probus, Carus And His Sons",
+   "anchor": "Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.—Part I. Conduct Of The Army And Senate After The Death Of Aurelian. —Reigns Of Tacitus, Probus, Carus, And His Sons. Such was the unhappy condition"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the previous chapter",
+   "index": 15,
+   "part_field": "note",
+   "old": "Aurelian defeats the Alemanni, Gallic and Palmyrene rebels and triumphs; after his death Tacitus is elected.",
+   "new": "The pause after Aurelian's death, the senate's choice of Tacitus, and the reigns of Probus, Carus and his sons.",
+   "anchor": "Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.—Part I. Conduct Of The Army And Senate After The Death Of Aurelian. —Reigns Of Tacitus, Probus, Carus, And His Sons. Such was the unhappy condition"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter XIII — Reign Of Diocletian And His Three Associates.—Part",
+   "new": "Chapter XIII — Reign Of Diocletian And His Three Associates",
+   "anchor": "Chapter XIII: Reign Of Diocletian And His Three Associates.—Part I. The Reign Of Diocletian And His Three Associates, Maximian, Galerius, And Constantius.—General Reestablishment Of Order And Tranquillity.—The Persian War, Victory, And Triumph.—The New Form Of Administration.—Abdication And Retirement Of Diocletian And Maximian. As the reign"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the previous chapter",
+   "index": 16,
+   "part_field": "note",
+   "old": "Probus restores the frontiers; Carus campaigns in Persia; his sons rule briefly; Diocletian takes power.",
+   "new": "Diocletian's rise, his colleagues Maximian, Galerius and Constantius, the Persian war, and his new system of government.",
+   "anchor": "Chapter XIII: Reign Of Diocletian And His Three Associates.—Part I. The Reign Of Diocletian And His Three Associates, Maximian, Galerius, And Constantius.—General Reestablishment Of Order And Tranquillity.—The Persian War, Victory, And Triumph.—The New Form Of Administration.—Abdication And Retirement Of Diocletian And Maximian. As the reign"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off",
+   "index": 17,
+   "part_field": "label",
+   "old": "Chapter XIV — Six Emperors At The Same Time, Reunion Of The",
+   "new": "Chapter XIV — Six Emperors At The Same Time, Reunion Of The Empire",
+   "anchor": "Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire.—Part I. Troubles After The Abdication Of Diocletian.—Death Of Constantius.—Elevation Of Constantine And Maxen Tius.— Six Emperors At The Same Time.—Death Of Maximian And Galerius.—Victories Of Constantine Over Maxentius And Licinus.—Reunion Of The Empire Under The Authority Of Constantine. The balance of power established"
+  }
+ ],
+ "page": {
+  "hook": "Gibbon's great history opens with the Roman Empire at its height under the Antonines, before its long decline.",
+  "era": "Roman Empire, second century onward",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, ornate and heavily footnoted, it alternates vivid episodes of palace intrigue and war with long learned digressions on institutions and religion.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "empire",
+   "decline",
+   "power",
+   "religion",
+   "war"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter VI — Death Of Severus, Tyranny Of Caracalla, Usurpation",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of"
+   },
+   {
+    "i": 1,
+    "label": "Preface — To The Fourth Volume Of The Original Quarto Edition",
+    "recap": "",
+    "note": "Gibbon's preface to the fourth quarto volume: he reflects on completing the work, his sources, and retirement.",
+    "anchor": "Preface To The Fourth Volume Of The Original Quarto Edition. I now discharge my promise,"
+   },
+   {
+    "i": 2,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Editor Milman praises Gibbon's scope and arrangement, but warns that his treatment of Christianity is biased and annotated for correction.",
+    "anchor": "Introduction. The Extent And Military Force Of The Empire In"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II — The Internal Prosperity In The Age Of The",
+    "recap": "",
+    "note": "Religious toleration, spread of citizenship, Latin and Greek, slavery, and the empire's population.",
+    "anchor": "Chapter II: The Internal Prosperity In The Age Of The Antonines.—Part I. Of The Union And Internal Prosperity Of The Roman Empire, In The Age Of The Antonines. It is"
+   },
+   {
+    "i": 4,
+    "label": "Part IV",
+    "recap": "",
+    "note": "Roman roads, posts and sea routes, trade, and how long peace softened martial spirit.",
+    "anchor": "Part IV. All these cities were connected with each other,"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III — The Constitution In The Age Of The Antonines.—Part",
+    "recap": "",
+    "note": "Augustus's disguised monarchy, the emperors' combined powers, the senate's lost independence, and the Antonine succession.",
+    "anchor": "Chapter III: The Constitution In The Age Of The Antonines.—Part I. Of The Constitution Of The Roman Empire, In The Age Of The Antonines. The"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV — The Cruelty, Follies And Murder Of Commodus.—Part I",
+    "recap": "",
+    "note": "Commodus's cruelty and follies, the falls of Perennis and Cleander, and Pertinax's brief reign and murder.",
+    "anchor": "Chapter IV: The Cruelty, Follies And Murder Of Commodus.—Part I. The Cruelty, Follies, And Murder Of Commodus—Election Of Pertinax—His Attempts To Reform The State—His Assassination By The Prætorian Guards. The"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V — Sale Of The Empire To Didius Julianus.—Part I",
+    "recap": "",
+    "note": "Praetorians sell the throne to Didius Julianus, rival generals rise, and Severus marches on Rome.",
+    "anchor": "Chapter V: Sale Of The Empire To Didius Julianus.—Part I. Public Sale Of The Empire To Didius Julianus By The Prætorian Guards—Clodius Albinus In Britain, Pescennius Niger In Syria, And Septimius Severus In Pannonia, Declare Against The Murderers Of Pertinax—Civil Wars And Victory Of Severus Over His Three Rivals—Relaxation Of Discipline—New Maxims Of Government. The"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI — Death Of Severus, Tyranny Of Caracalla, Usurpation Of",
+    "recap": "",
+    "note": "Severus's death, Caracalla, Macrinus, Elagabalus, Alexander Severus, army indiscipline, and state finances.",
+    "anchor": "Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus.—Part I. The Death Of Severus.—Tyranny Of Caracalla.—Usurpation Of Macrinus.—Follies Of Elagabalus.—Virtues Of Alexander Severus.—Licentiousness Of The Army.—General State Of The Roman Finances. The ascent"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII — Tyranny Of Maximin, Rebellion, Civil Wars, Death Of",
+    "recap": "",
+    "note": "Maximin's rise and tyranny, the Gordians' revolt, the senate's chosen emperors, Maximin's fall, and Philip's secular games.",
+    "anchor": "Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin.—Part I. The Elevation And Tyranny Of Maximin.—Rebellion In Africa And Italy, Under The Authority Of The Senate.—Civil Wars And Seditions.—Violent Deaths Of Maximin And His Son, Of Maximus And Balbinus, And Of The Three Gordians.— Usurpation And Secular Games Of Philip. Of the various"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII — State Of Persia And Restoration Of The",
+    "recap": "",
+    "note": "Persia's revival under Artaxerxes, its dynastic origins, and the doctrines of Zoroaster.",
+    "anchor": "Chapter VIII: State Of Persia And Restoration Of The Monarchy.—Part I. Of The State Of Persia After The Restoration Of The Monarchy By Artaxerxes. Whenever"
+   },
+   {
+    "i": 11,
+    "label": "Section 2 — G",
+    "recap": "",
+    "note": "",
+    "anchor": "Section 2.—G.] 11 (return) [ The modern Parsees (and in"
+   },
+   {
+    "i": 12,
+    "label": "Chapter IX — State Of Germany Until The Barbarians.—Part I",
+    "recap": "",
+    "note": "Germany's peoples, climate, poverty, government, warrior bands, and religion, drawn largely from Tacitus.",
+    "anchor": "Chapter IX: State Of Germany Until The Barbarians.—Part I. The State Of Germany Till The Invasion Of The Barbarians In The Time Of The Emperor Decius. The government and religion"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X — Emperors Decius, Gallus, æMilianus, Valerian And",
+    "recap": "",
+    "note": "Third-century crisis: Decius, Gothic raids, Frankish and Alemannic invasions, and Valerian's capture by Persia.",
+    "anchor": "Chapter X: Emperors Decius, Gallus, Æmilianus, Valerian And Gallienus—Part I. The Emperors Decius, Gallus, Æmilianus, Valerian, And Gallienus.—The General Irruption Of The Barbari Ans.—The Thirty Tyrants. From the great secular"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI — Reign Of Claudius, Defeat Of The Goths.—Part I",
+    "recap": "",
+    "note": "Claudius defeats the Goths; Aurelian succeeds and secures the frontiers by treaty with the Goths.",
+    "anchor": "Chapter XI: Reign Of Claudius, Defeat Of The Goths.—Part I. Reign Of Claudius.—Defeat Of The Goths.—Victories, Triumph, And Death Of Aurelian. Under the deplorable reigns"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XII — Reigns Of Tacitus, Probus, Carus And His Sons.—Part",
+    "recap": "",
+    "note": "Aurelian defeats the Alemanni, Gallic and Palmyrene rebels and triumphs; after his death Tacitus is elected.",
+    "anchor": "Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons.—Part I. Conduct Of The Army And Senate After The Death Of Aurelian. —Reigns Of Tacitus, Probus, Carus, And His Sons. Such was the unhappy condition"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIII — Reign Of Diocletian And His Three Associates.—Part",
+    "recap": "",
+    "note": "Probus restores the frontiers; Carus campaigns in Persia; his sons rule briefly; Diocletian takes power.",
+    "anchor": "Chapter XIII: Reign Of Diocletian And His Three Associates.—Part I. The Reign Of Diocletian And His Three Associates, Maximian, Galerius, And Constantius.—General Reestablishment Of Order And Tranquillity.—The Persian War, Victory, And Triumph.—The New Form Of Administration.—Abdication And Retirement Of Diocletian And Maximian. As the reign"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV — Six Emperors At The Same Time, Reunion Of The",
+    "recap": "",
+    "note": "Constantine and Maxentius clash, six emperors reign together, Galerius dies, and Constantine's rivalry with Licinius begins.",
+    "anchor": "Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire.—Part I. Troubles After The Abdication Of Diocletian.—Death Of Constantius.—Elevation Of Constantine And Maxen Tius.— Six Emperors At The Same Time.—Death Of Maximian And Galerius.—Victories Of Constantine Over Maxentius And Licinus.—Reunion Of The Empire Under The Authority Of Constantine. The balance of power established"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV — Progress Of The Christian Religion.—Part I",
+    "recap": "",
+    "note": "Opens the inquiry into Christianity's rise, examining Jewish exclusiveness and ancient intolerance.",
+    "anchor": "Chapter XV: Progress Of The Christian Religion.—Part I. The Progress Of The Christian Religion, And The Sentiments, Manners, Numbers, And Condition Of The Primitive Christians. 101 101 (return) [ In"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "id": "21200",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era described only the first letter, the preface note mentioned the edition, and the part titles and notes did not match where each part begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the first letter, not the whole correspondence",
+   "old": "Cicero writes to his friend Atticus in grief over the death of a cousin, weighing their shared loss.",
+   "new": "Cicero's own letters to Atticus, his brother and Rome's great men, 68–52 BC: ambition, exile and friendship as the Republic strains."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "covers 68 to 52 BC, not a single year",
+   "old": "Rome, 68 BC",
+   "new": "Late Roman Republic, 68–52 BC"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "index": 0,
+   "part_field": "note",
+   "old": "The translator explains the edition's purpose, his translation choices and his debt to earlier scholars, and sets out what readers will find.",
+   "new": "The translator explains the book's purpose, his translation choices and his debt to earlier scholars, and what readers will find.",
+   "anchor": "PREFACE The object of this book is to give the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "sentence fragment cut from a letter",
+   "index": 1,
+   "part_field": "label",
+   "old": "Introduction — (Not Because I Felt That They Had Much Weight With You, But",
+   "new": "Early Letters",
+   "anchor": "introduction (not because I felt that they had much weight"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part is letters, not a biographical overview",
+   "index": 1,
+   "part_field": "note",
+   "old": "Overview of Cicero's life and career from 68 to 52 BC: consulship, Catilinarian affair, Clodius, exile and the triumvirate.",
+   "new": "Letters from 68 to 58 BC: Cicero's rise and consulship, the Catiline affair, Clodius and the first triumvirate.",
+   "anchor": "introduction (not because I felt that they had much weight"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Letter LXXI",
+   "index": 2,
+   "part_field": "label",
+   "old": "Letter LXIII",
+   "new": "Letter LXXI",
+   "anchor": "Letter LXIII.] LXXI (Q FR I, 4) TO HIS BROTHER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins in exile in 58 BC and runs on to about 54",
+   "index": 2,
+   "part_field": "note",
+   "old": "Letters from 60 to 58 BC, ending with Cicero's exile in Thessalonica, anxious for news from Rome and his brother Quintus's fate.",
+   "new": "Letters from 58 to 54 BC: exile in Thessalonica, recall to Rome, and his return to public life.",
+   "anchor": "Letter LXIII.] LXXI (Q FR I, 4) TO HIS BROTHER"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with Letter CLXVII",
+   "index": 3,
+   "part_field": "label",
+   "old": "Letter CXXV",
+   "new": "Letter CLXVII",
+   "anchor": "Letter CXXV.] [Footnote 695: Samobriva (Amiens), where Trebatius was, or"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "estate works and Gabinius trial come in the earlier part",
+   "index": 3,
+   "part_field": "note",
+   "old": "Letters from 54 to 52 BC on his brother's estate works, the Gabinius trial, senate politics, his son's education, and Caesar and Pompey.",
+   "new": "Letters from 53 to 52 BC, beginning with letters to the young Curio, on Roman politics and friends abroad.",
+   "anchor": "Letter CXXV.] [Footnote 695: Samobriva (Amiens), where Trebatius was, or"
+  }
+ ],
+ "page": {
+  "hook": "Cicero writes to his friend Atticus in grief over the death of a cousin, weighing their shared loss.",
+  "era": "Rome, 68 BC",
+  "voice": "letters",
+  "moods": [
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Dense, expository front matter gives way to brisk, talky letters that shift quickly between politics, family and grief, darkening during the exile.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "politics",
+   "exile",
+   "friendship",
+   "ambition",
+   "family"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The translator explains the edition's purpose, his translation choices and his debt to earlier scholars, and sets out what readers will find.",
+    "anchor": "PREFACE The object of this book is to give the"
+   },
+   {
+    "i": 1,
+    "label": "Introduction — (Not Because I Felt That They Had Much Weight With You, But",
+    "recap": "",
+    "note": "Overview of Cicero's life and career from 68 to 52 BC: consulship, Catilinarian affair, Clodius, exile and the triumvirate.",
+    "anchor": "introduction (not because I felt that they had much weight"
+   },
+   {
+    "i": 2,
+    "label": "Letter LXIII",
+    "recap": "",
+    "note": "Letters from 60 to 58 BC, ending with Cicero's exile in Thessalonica, anxious for news from Rome and his brother Quintus's fate.",
+    "anchor": "Letter LXIII.] LXXI (Q FR I, 4) TO HIS BROTHER"
+   },
+   {
+    "i": 3,
+    "label": "Letter CXXV",
+    "recap": "",
+    "note": "Letters from 54 to 52 BC on his brother's estate works, the Gabinius trial, senate politics, his son's education, and Caesar and Pompey.",
+    "anchor": "Letter CXXV.] [Footnote 695: Samobriva (Amiens), where Trebatius was, or"
+   }
+  ]
+ }
+}

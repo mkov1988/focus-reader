@@ -1,0 +1,150 @@
+{
+ "id": "60518",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The last part was the endnotes mislabeled as Chapter I and had no note; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part is the endnotes, not Chapter I",
+   "index": 13,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Notes",
+   "anchor": "Chapter I.). [297] Description and plan in Blanchetière, _Le Donjon"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note was missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "The author's notes and references for each chapter.",
+   "anchor": "Chapter I.). [297] Description and plan in Blanchetière, _Le Donjon"
+  }
+ ],
+ "page": {
+  "hook": "A scholar traces how English castles and walled towns grew from earthworks into stone fortresses.",
+  "era": "Medieval England, castles and fortifications",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "Expository and measured, this history moves through sites and periods in dense architectural detail, with long lists of examples and little narrative momentum.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "fortification",
+   "castles",
+   "architecture",
+   "feudalism",
+   "warfare"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Reviews earlier castle studies, argues the castle rather than the burh is the unit of study, and thanks contributors.",
+    "anchor": "PREFACE Apart from the late Mr G. T. Clark’s _Mediæval"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Prehistoric hill-camps, contour forts, stone enclosures, and Roman stations, walls, and roads in Britain.",
+    "anchor": "CHAPTER I EARLY EARTHWORKS AND ROMAN STATIONS The history of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Saxon and Danish fortification: the burhs of Alfred, Edward, and Æthelflæd, and Viking raids in England and France.",
+    "anchor": "CHAPTER II THE SAXON AND DANISH PERIOD The Saxon invasions"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The castle as a Norman importation: timber mount and bailey, early and adulterine castles, and their construction.",
+    "anchor": "CHAPTER III THE ENGLISH CASTLE AFTER THE CONQUEST A castle"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Siege methods from Roman times through the Crusades, with engines, mantlets, and the defences against them.",
+    "anchor": "CHAPTER IV THE PROGRESS OF ATTACK AND DEFENCE The earthwork"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Castles in northeast England, the start of stone curtain walls, gatehouses, and early castle chapels.",
+    "anchor": "CHAPTER V THE BEGINNING OF THE STONE CASTLE [Illustration: Map"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The rise of the stone keep under Henry I and II, with Norman examples including the White Tower and Colchester.",
+    "anchor": "CHAPTER VI THE KEEP OF THE NORMAN CASTLE We have"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Cylindrical tower-keeps, the move from rectangular keeps, and French and English examples.",
+    "anchor": "CHAPTER VII THE PERIOD OF TRANSITION: CYLINDRICAL TOWER-KEEPS The development"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The dwelling-house inside castles: halls, great chambers, kitchens, and chapels.",
+    "anchor": "CHAPTER VIII THE DWELLING-HOUSE IN THE CASTLE The castle needed,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Thirteenth-century curtain fortification: flanking towers, gatehouses, barbicans, and parapets.",
+    "anchor": "CHAPTER IX CASTLES OF THE THIRTEENTH CENTURY: THE FORTIFICATION OF"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Edwardian concentric castles, especially Carnarvon, Conway, Caerphilly, and Beaumaris.",
+    "anchor": "CHAPTER X THE EDWARDIAN CASTLE AND THE CONCENTRIC PLAN Castles"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Gunpowder's effect on castles, plus fortified towns, gateways, bridges, and fortified church enclosures.",
+    "anchor": "CHAPTER XI MILITARY ARCHITECTURE IN THE LATER MIDDLE AGES: FORTIFIED"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Shift from military castles to fortified dwelling-houses in the later fourteenth and fifteenth centuries, ending with Tudor surveys of decay.",
+    "anchor": "CHAPTER XII THE AGE OF TRANSITION: THE FORTIFIED DWELLING-HOUSE Some"
+   },
+   {
+    "i": 13,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter I.). [297] Description and plan in Blanchetière, _Le Donjon"
+   }
+  ]
+ }
+}

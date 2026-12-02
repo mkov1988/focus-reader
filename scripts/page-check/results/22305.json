@@ -1,0 +1,133 @@
+{
+ "id": "22305",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era stopped at the Revolution though the book reaches 1812; one recap misplaced the Macedonian fight in the 1812 frigate duels.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book runs past the Revolution to the Quasi-War, Tripoli and 1812",
+   "old": "Colonial America to Revolutionary War",
+   "new": "Colonial era to War of 1812"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "1812 frigate duels had already begun before the Macedonian fight",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The Macedonian's crew learns that an American frigate is approaching and prepares to fight her, leading to the frigate duels of 1812.",
+   "new": "The Macedonian's crew learns that the approaching stranger is an American frigate and clears the ship for action.",
+   "anchor": "A whisper ran along the crew, that the stranger ship was a Yankee"
+  }
+ ],
+ "page": {
+  "hook": "Willis Abbot traces the early American navy from colonial buccaneers and pirates to Revolutionary privateers and the exploits of Paul Jones.",
+  "era": "Colonial America to Revolutionary War",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk, plain-spoken naval history that moves from one engagement to the next, with long battle accounts broken up by quoted reports and anecdotes about individual sailors.",
+  "pace": 4,
+  "cast": [],
+  "themes": [
+   "navy",
+   "war",
+   "seamanship",
+   "privateering",
+   "courage"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Colonial Sloop Hunts Murderers",
+    "recap": "A colonial trader finds a pinnace held by Indians and decides whether to attack her, in an early account of colonial sea fighting.",
+    "note": "",
+    "anchor": "In May, 1636, a stanch little sloop of some twenty tons was standing"
+   },
+   {
+    "i": 1,
+    "label": "The Maidstone Press-Gang",
+    "recap": "British officers board a returning merchant brig at Newport to take men for the king's navy, one of the revenue-era clashes before the Revolution.",
+    "note": "",
+    "anchor": "One breezy afternoon, a stanch brig, under full sail, came up the bay,"
+   },
+   {
+    "i": 2,
+    "label": "Machias Hears of Lexington",
+    "recap": "News of Lexington reaches a Maine port, and the townsmen plan to seize a British schooner in one of the first privateer actions.",
+    "note": "",
+    "anchor": "On the 9th of May, a coasting schooner from Boston put into the little"
+   },
+   {
+    "i": 3,
+    "label": "Attack on Leith Planned",
+    "recap": "Paul Jones's squadron plans a raid on the Scottish port of Leith, which is guarded by only one armed vessel.",
+    "note": "",
+    "anchor": "On the 15th of September, the three vessels lay off the port of Leith,"
+   },
+   {
+    "i": 4,
+    "label": "Close Fight at Sea",
+    "recap": "Jones's Bonhomme Richard and the British Serapis fight at point-blank range off England, with heavy damage on both sides.",
+    "note": "",
+    "anchor": "Jones himself left the quarter-deck, and rushed forward among the men"
+   },
+   {
+    "i": 5,
+    "label": "The Randolph Sails",
+    "recap": "Nicholas Biddle takes the new frigate Randolph to sea, and a gale leaves her crippled.",
+    "note": "",
+    "anchor": "It was in February, 1777, that the stanch new frigate"
+   },
+   {
+    "i": 6,
+    "label": "The State Cruiser",
+    "recap": "A Pennsylvania state cruiser meets a British sloop-of-war on Delaware Bay, one of the river and bay actions of the Revolution.",
+    "note": "",
+    "anchor": "Of all the actions fought by the State cruisers, the most hotly"
+   },
+   {
+    "i": 7,
+    "label": "A Powder-Laden Floating Mine",
+    "recap": "Preble has an old ketch filled with powder to send into the enemy fleet at Tripoli as a floating mine.",
+    "note": "",
+    "anchor": "The ketch \"Intrepid,\" which had carried Decatur and his daring"
+   },
+   {
+    "i": 8,
+    "label": "Frigates Meet at Dusk",
+    "recap": "Truxton's Constellation chases the French frigate La Vengeance, and the two ships fight through the night in the naval war with France.",
+    "note": "",
+    "anchor": "It was then growing dark, though the faint glow of the long tropic"
+   },
+   {
+    "i": 9,
+    "label": "Constitution Becalmed Among Enemies",
+    "recap": "Hull's Constitution is hemmed in by British frigates with no wind at the start of the War of 1812, and must find a way out.",
+    "note": "",
+    "anchor": "It was on the 17th of July, 1812, that the \"Constitution,\" after"
+   },
+   {
+    "i": 10,
+    "label": "Crew Prepares for Battle",
+    "recap": "The Macedonian's crew learns that an American frigate is approaching and prepares to fight her, leading to the frigate duels of 1812.",
+    "note": "",
+    "anchor": "A whisper ran along the crew, that the stranger ship was a Yankee"
+   },
+   {
+    "i": 11,
+    "label": "Essex Begins Its Long Cruise",
+    "recap": "Porter's Essex rounds Cape Horn into the Pacific with no friendly port nearby, facing storms and a long voyage.",
+    "note": "",
+    "anchor": "A winter voyage around Cape Horn, even in the stoutest of ships, is an"
+   }
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "5343",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles and one recap gave away events; fixed them.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away Faith's surprise speech in church",
+   "index": 3,
+   "part_field": "label",
+   "old": "Faith Speaks Up",
+   "new": "Dr. Cooper's Sermon",
+   "anchor": "The Rev. Dr. Cooper preached in Glen St. Mary the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title hints at the proposal in this part",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Question Asked",
+   "new": "A Winter Night in Rainbow Valley",
+   "anchor": "John Meredith walked meditatively through the clear crispness of a"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the proposal and why it fails",
+   "index": 6,
+   "part_field": "recap",
+   "old": "John Meredith proposes to Rosemary West, who is bound by a promise she made years ago.",
+   "new": "On a moonlit winter night in Rainbow Valley, the lonely widowed minister meets Rosemary West, and a friendship begins.",
+   "anchor": "John Meredith walked meditatively through the clear crispness of a"
+  }
+ ],
+ "page": {
+  "hook": "On a spring evening in Four Winds Harbour, Miss Cornelia heads to Ingleside eager to share the village's latest gossip.",
+  "era": "Prince Edward Island village, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "funny"
+  ],
+  "pacing": "Chatty and comic at the start, it grows livelier and more eventful as the children's scrapes and scandals pile up, in plain, conversational prose with lyrical touches.",
+  "pace": 4,
+  "cast": [
+   "Faith Meredith, the spirited, impulsive daughter of the new minister",
+   "Una Meredith, Faith's gentle, sensitive younger sister",
+   "Rev. John Meredith, a widowed, absent-minded Presbyterian minister",
+   "Walter Blythe, a sensitive, proud boy from Ingleside",
+   "Miss Cornelia Bryant Elliott, a brisk, opinionated Glen St. Mary neighbour and gossip",
+   "Mary Vance, a sharp-tongued, neglected runaway girl"
+  ],
+  "themes": [
+   "childhood",
+   "community",
+   "loneliness",
+   "loyalty",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Gossip on the Harbour Road",
+    "recap": "Miss Cornelia walks up to Ingleside to welcome the doctor and his wife home and to share three months of village news.",
+    "note": "",
+    "anchor": "It was a clear, apple-green evening in May, and Four"
+   },
+   {
+    "i": 1,
+    "label": "Rustling in the Barn",
+    "recap": "On a free Saturday the manse children investigate a strange rustle in an old barn.",
+    "note": "",
+    "anchor": "It was early on Saturday morning and the Merediths were"
+   },
+   {
+    "i": 2,
+    "label": "A Difficult Interview",
+    "recap": "Miss Cornelia confronts the absent-minded minister about the stray girl in his household, while Una pleads on the girl's behalf.",
+    "note": "",
+    "anchor": "Miss Cornelia had an interview with Mr. Meredith which proved"
+   },
+   {
+    "i": 3,
+    "label": "Faith Speaks Up",
+    "recap": "Faith, mortified by a rumour that she and Una desecrated the Sabbath, rises before the whole congregation to clear her father's name.",
+    "note": "",
+    "anchor": "The Rev. Dr. Cooper preached in Glen St. Mary the"
+   },
+   {
+    "i": 4,
+    "label": "A Call on Norman Douglas",
+    "recap": "Faith sets out alone to persuade the feared, surly Norman Douglas to resume paying toward the minister's salary.",
+    "note": "",
+    "anchor": "With Faith, to decide was to act. She lost no"
+   },
+   {
+    "i": 5,
+    "label": "The Schoolyard Quarrel",
+    "recap": "Dan Reese taunts Faith at recess, and Walter Blythe challenges him to a fight after school to defend her and his mother.",
+    "note": "",
+    "anchor": "Faith was glad to escape him and run home. Dan"
+   },
+   {
+    "i": 6,
+    "label": "A Question Asked",
+    "recap": "John Meredith proposes to Rosemary West, who is bound by a promise she made years ago.",
+    "note": "",
+    "anchor": "John Meredith walked meditatively through the clear crispness of a"
+   },
+   {
+    "i": 7,
+    "label": "Miss Cornelia Reconsiders",
+    "recap": "The Journal prints Faith's scandalous letter, and Miss Cornelia frets over the manse children's reputation until Anne offers a bolder defence.",
+    "note": "",
+    "anchor": "CHAPTER XXVI. MISS CORNELIA GETS A NEW POINT OF VIEW"
+   },
+   {
+    "i": 8,
+    "label": "A Night Penance",
+    "recap": "After fleeing a supposed ghost, Carl must sit alone in the graveyard until midnight, in a cold rain, as punishment.",
+    "note": "",
+    "anchor": "“I don’t see why we should be punished at all,”"
+   },
+   {
+    "i": 9,
+    "label": "Una Goes Calling",
+    "recap": "Una, convinced her father is desperately unhappy, walks up the hill to plead with Rosemary West on his behalf.",
+    "note": "",
+    "anchor": "Una went upstairs. Carl and Faith were already on their"
+   }
+  ]
+ }
+}

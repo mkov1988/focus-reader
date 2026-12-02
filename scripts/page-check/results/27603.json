@@ -1,0 +1,140 @@
+{
+ "id": "27603",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era left out the 19th-century stories, and part 4's title wrongly named the Armada.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Stories run to 1860 Australia and 1893 Matabeleland, beyond Europe and 1745",
+   "old": "Europe, medieval to 1745",
+   "new": "Medieval times to the 1890s"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Grenville's fight was off the Azores in 1591, not the Armada",
+   "index": 4,
+   "part_field": "label",
+   "old": "Grenville Faces the Armada",
+   "new": "Grenville and the Revenge",
+   "anchor": "SIR RICHARD GRENVILLE, of Bideford, in Devon, was one of"
+  }
+ ],
+ "page": {
+  "hook": "A collection of true stories of brave deeds and historic episodes, from the life of Joan of Arc to a Scottish prince's rising.",
+  "era": "Europe, medieval to 1745",
+  "voice": "other",
+  "moods": [
+   "adventurous",
+   "tragic"
+  ],
+  "pacing": "A string of self-contained true tales, mostly brisk and vivid with plain speech and dry asides, though a few openings and the long Joan section slow into historical detail.",
+  "pace": 3,
+  "cast": [
+   "Joan of Arc, a peasant girl of Domremy who hears voices",
+   "Sir Richard Grenville, English sea captain of the Revenge",
+   "Francisco Pizarro, illiterate former swineherd who sets out to find Peru",
+   "Burke, leader of an exploring expedition and a former cavalry captain",
+   "Major Allan Wilson, commander of the Victoria patrol in Matabeleland",
+   "Alexander Gordon of Earlstoun, a Covenanter gentleman with a price on his head"
+  ],
+  "themes": [
+   "courage",
+   "loyalty",
+   "war",
+   "endurance",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Road to War",
+    "recap": "Settlers, raiding warriors and a chartered company push Matabeleland toward open conflict, and a British patrol sets out in pursuit of King Lobengula.",
+    "note": "",
+    "anchor": "TO make it clear how Major Wilson and his companions"
+   },
+   {
+    "i": 1,
+    "label": "A Village Girl's Voices",
+    "recap": "In war-torn France, a peasant girl of Domremy begins to hear voices telling her she must save her country and help its doubting king.",
+    "note": "",
+    "anchor": "FOUR hundred and seventy years ago, the children of Domremy,"
+   },
+   {
+    "i": 2,
+    "label": "Cavaliers on the Bass Rock",
+    "recap": "Four young Cavaliers seize a fortress rock off the Scottish coast and hold it for King James against the Whig government.",
+    "note": "",
+    "anchor": "THE Bass Rock is a steep black mass of stone,"
+   },
+   {
+    "i": 3,
+    "label": "A Haunting Gascon Tale",
+    "recap": "After a quarrel with a clerk over tithes, a knight of Corasse is visited by an invisible messenger whose calls grow stranger.",
+    "note": "",
+    "anchor": "GREAT marvel it is to think and consider of a"
+   },
+   {
+    "i": 4,
+    "label": "Grenville Faces the Armada",
+    "recap": "Sir Richard Grenville, with his ship unready and his crew ashore, must decide whether to run from a Spanish fleet of fifty-three ships.",
+    "note": "",
+    "anchor": "SIR RICHARD GRENVILLE, of Bideford, in Devon, was one of"
+   },
+   {
+    "i": 5,
+    "label": "Marbot Carries the Despatch",
+    "recap": "A young aide-de-camp is sent with news of a victory on a shortcut over Spanish mountains, where hidden fighters are known to lurk.",
+    "note": "",
+    "anchor": "I HAVE now [says General Marbot, speaking of his Spanish"
+   },
+   {
+    "i": 6,
+    "label": "The Wager Sails",
+    "recap": "An old, poorly fitted ship sets out late on a squadron voyage with a dispirited crew and a top-heavy load.",
+    "note": "",
+    "anchor": "From the set-out the expedition was unfortunate. Almost all the"
+   },
+   {
+    "i": 7,
+    "label": "Kidnapped to the Colonies",
+    "recap": "A boy is lured aboard a ship on the Aberdeen quay and carried off to be sold as a servant overseas.",
+    "note": "",
+    "anchor": "I WAS born in Hirulay, in the county of Aberdeen."
+   },
+   {
+    "i": 8,
+    "label": "Departure from Melbourne",
+    "recap": "Crowds in Melbourne see off a lavishly equipped expedition that aims to cross Australia from the south to the northern seas.",
+    "note": "",
+    "anchor": "ON August 21, 1860, in the most lovely season of"
+   },
+   {
+    "i": 9,
+    "label": "Emund's Veiled Complaint",
+    "recap": "A Swedish lawman brings a pointed legal case before King Olaf, who has broken faith with Norway and angered his own people.",
+    "note": "",
+    "anchor": "THERE was a man named Emund of Skara; lawman in"
+   },
+   {
+    "i": 10,
+    "label": "The Bull of Earlstoun",
+    "recap": "A Covenanter gentleman, hunted by the King's troops after the battle at Bothwell, takes to the hills with a price on his head.",
+    "note": "",
+    "anchor": "THIS is the story of the life of Alexander Gordon,"
+   },
+   {
+    "i": 11,
+    "label": "Pizarro's Long Quest",
+    "recap": "A poor Spanish adventurer and his partners struggle through disease, storms and hunger in search of the rich empire of Peru.",
+    "note": "",
+    "anchor": "AT the time when the news of the conquest of"
+   }
+  ]
+ }
+}

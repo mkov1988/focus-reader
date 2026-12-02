@@ -1,0 +1,134 @@
+{
+ "id": "21976",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook said the book ended at the Peninsula campaign, and part 10's recap described a later campaign instead of its own text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "mentions a later campaign, not this text",
+   "index": 10,
+   "part_field": "recap",
+   "old": "After a long night march the corps reaches the lines before Petersburgh, before the Shenandoah campaign of 1864.",
+   "new": "After crossing the James, the corps makes a hard night march to the lines before Petersburgh in June 1864.",
+   "anchor": "At sunset on the 16th, the Sixth corps gathered upon the banks of"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "book runs to 1865, not just the Peninsula",
+   "new": "A surgeon of the 77th New York recounts three years in the Union Army's Sixth Corps, from Washington's camps in 1861 to the war's close in 1865."
+  }
+ ],
+ "page": {
+  "hook": "A surgeon of the 77th New York recounts three years in the Union Army's Sixth Corps, from Washington's camps to the Peninsula campaign.",
+  "era": "American Civil War, 1861-1865",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "adventurous"
+  ],
+  "pacing": "Steady and plain, with long stretches of marching and camp life broken by dense, detailed accounts of battles, casualties and hospital scenes.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "war",
+   "duty",
+   "endurance",
+   "loss",
+   "command"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Regiment Leaves Saratoga",
+    "recap": "The Seventy-seventh New York leaves Saratoga for Washington in November 1861, cheered at every station along the way.",
+    "note": "",
+    "anchor": "Our regiment was organized at Saratoga Springs, the historic scene of"
+   },
+   {
+    "i": 1,
+    "label": "Spring Marching Orders",
+    "recap": "In March 1862 the army prepares to march out of Washington toward Fairfax Court House through heavy rain.",
+    "note": "",
+    "anchor": "The first week in March brought lovely weather: birds sang more sweetly,"
+   },
+   {
+    "i": 2,
+    "label": "The Williamsburgh Morning",
+    "recap": "Skirmishing opens at Williamsburgh while the army lacks a clear organization and its roads are choked with mud.",
+    "note": "",
+    "anchor": "Early on the morning of the 5th skirmishing commenced."
+   },
+   {
+    "i": 3,
+    "label": "A Cannonade Begins",
+    "recap": "During the retreat to the James, the division rests near White Oak creek until a hidden battery opens fire on it.",
+    "note": "",
+    "anchor": "Suddenly, like a thunderbolt, seventy-five pieces of artillery belched"
+   },
+   {
+    "i": 4,
+    "label": "Return to Alexandria",
+    "recap": "After Pope's campaign and a short advance toward Centreville, the corps marches back to Alexandria.",
+    "note": "",
+    "anchor": "The Sixth corps, on Monday evening, was marched back to Fairfax Court"
+   },
+   {
+    "i": 5,
+    "label": "The Battle of Antietam",
+    "recap": "Hooker's men press Jackson's corps through a cornfield as the great battle in Maryland begins.",
+    "note": "",
+    "anchor": "At an early hour on the morning of the 17th, the great battle commenced"
+   },
+   {
+    "i": 6,
+    "label": "The Battle of Fredericksburgh",
+    "recap": "The army crosses the Rappahannock in December, and surgeons set up a hospital in a fine house under shell fire.",
+    "note": "",
+    "anchor": "A fine stone mansion of large dimensions, situated on the south bank of"
+   },
+   {
+    "i": 7,
+    "label": "The Gettysburgh Campaign",
+    "recap": "The corps slips out of camp at night and marches hard through rain toward the field at Gettysburgh.",
+    "note": "",
+    "anchor": "On the night of the 26th of June, the Sixth corps left Bristow Station."
+   },
+   {
+    "i": 8,
+    "label": "News From New York",
+    "recap": "New York soldiers hear of the draft riots at home and feel deep shame for their state.",
+    "note": "",
+    "anchor": "Notwithstanding our glorious success at Gettysburgh, and the good news"
+   },
+   {
+    "i": 9,
+    "label": "Ordered Out in May",
+    "recap": "Grant's spring orders send the army back across the Rapidan toward the Wilderness and a bloody new campaign.",
+    "note": "",
+    "anchor": "At length the order for moving came. On the morning of the 4th"
+   },
+   {
+    "i": 10,
+    "label": "Arrival Before Petersburgh",
+    "recap": "After a long night march the corps reaches the lines before Petersburgh, before the Shenandoah campaign of 1864.",
+    "note": "",
+    "anchor": "At sunset on the 16th, the Sixth corps gathered upon the banks of"
+   },
+   {
+    "i": 11,
+    "label": "Pursuit of Lee's Army",
+    "recap": "In 1865 the corps joins the chase after Lee's retreating army, leading to the end of the war and the corps' disbanding.",
+    "note": "",
+    "anchor": "We all joined in the pursuit next morning"
+   }
+  ]
+ }
+}

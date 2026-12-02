@@ -1,0 +1,326 @@
+{
+ "id": "61475",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Chapter notes from IX onward were shifted by one, IX had no note, and a stray footnote fragment had a garbled title and note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing for this chapter",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "The Wall of Manuel Comnenus: its building, towers, gates, and the Crusader camp of 1203 beside it.",
+   "anchor": "CHAPTER IX. THE WALL OF THE EMPEROR MANUEL COMNENUS. According"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title from a footnote fragment",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chap IV",
+   "new": "Notes",
+   "anchor": "Chap. iv. Footnote 496: _Notitia, ad Reg._ XIV. Footnote 497:"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the text, not the book",
+   "index": 10,
+   "part_field": "note",
+   "old": "A stray cross-reference to an earlier chapter appears in the palace notes; no true chapter heading.",
+   "new": "Source references for the chapter on the Wall of Manuel Comnenus.",
+   "anchor": "Chap. iv. Footnote 496: _Notitia, ad Reg._ XIV. Footnote 497:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 11,
+   "part_field": "note",
+   "old": "The Wall of Manuel Comnenus: its building, towers, gates, inscriptions, and the Blachernæ Palace it protected.",
+   "new": "The towers of Isaac Angelus and Anemas: architecture, dates, and the uncertain identification of each.",
+   "anchor": "CHAPTER X. THE TOWER OF ANEMAS—THE TOWER OF ISAAC ANGELUS."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 12,
+   "part_field": "note",
+   "old": "The towers of Isaac Angelus and Anemas: architecture, dates, and the uncertain identification of each.",
+   "new": "Prisoners held in the Tower of Anemas, from Michael Anemas onward to the Palæologan imperial family.",
+   "anchor": "CHAPTER XI. INMATES OF THE PRISON OF ANEMAS. Michael Anemas,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the following chapter's neighbour",
+   "index": 13,
+   "part_field": "note",
+   "old": "Prisoners held in the Tower of Anemas, from the Duke of Trebizond to the Palæologan imperial family.",
+   "new": "The Heraclian and Leo walls, the Single Wall of Blachernæ, sieges fought there, and the Xylo Porta.",
+   "anchor": "CHAPTER XII. THE WALL OF THE EMPEROR HERACLIUS: THE WALL"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 14,
+   "part_field": "note",
+   "old": "The Heraclian and Leo walls, the Single Wall of Blachernæ, sieges fought there, and the Xylo Porta.",
+   "new": "The seaward walls: history, storms, earthquakes, Theophilus's inscriptions, later repairs, and attacks from the sea.",
+   "anchor": "CHAPTER XIII. THE SEAWARD WALLS. Owing to the unique maritime"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 15,
+   "part_field": "note",
+   "old": "The seaward walls: history, storms, earthquakes, Theophilus's inscriptions, later repairs, and Genoese attacks.",
+   "new": "The Golden Horn harbour walls: their course, towers, gates, and the quarters behind them.",
+   "anchor": "CHAPTER XIV. THE WALLS ALONG THE GOLDEN HORN. The Harbour"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 16,
+   "part_field": "note",
+   "old": "Golden Horn harbour walls: gates, quarters, Venetian and Genoese districts, and the Imperial Gate debate.",
+   "new": "More Golden Horn gates, Venetian and Genoese districts, the Gate of Eugenius and chain, and the Basilikè Pylè question.",
+   "anchor": "CHAPTER XV. THE WALLS ALONG THE GOLDEN HORN—_continued_. The next"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the previous chapter",
+   "index": 17,
+   "part_field": "note",
+   "old": "More Golden Horn gates, the Gate of Eugenius and chain, the Basilikè Pylè question, and the 1453 ship route.",
+   "new": "The Sea of Marmora walls: their course, towers, gates, inscriptions, and repairs.",
+   "anchor": "CHAPTER XVI. THE WALLS ALONG THE SEA OF MARMORA. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the following chapter",
+   "index": 18,
+   "part_field": "note",
+   "old": "The Sea of Marmora walls and harbours, including the New Harbour (Julian's or Sophia's) at Kadriga Limani.",
+   "new": "The harbours along the Sea of Marmora shore and how they were made.",
+   "anchor": "CHAPTER XVII. THE HARBOURS ON THE SEA OF MARMORA. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the following chapter",
+   "index": 19,
+   "part_field": "note",
+   "old": "The Hebdomon suburb at Makrikeui: its churches, palaces, and imperial ceremonies.",
+   "new": "More Marmora harbours, including the New Harbour (Julian's or Sophia's) at Kadriga Limani.",
+   "anchor": "CHAPTER XVIII. THE HARBOURS ON THE SEA OF MARMORA—_continued_. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes the following chapter",
+   "index": 20,
+   "part_field": "note",
+   "old": "The Anastasian Long Wall: its extent, repairs, attacks upon it, and limited value.",
+   "new": "The Hebdomon suburb at Makrikeui: its churches, palaces, and imperial ceremonies.",
+   "anchor": "CHAPTER XIX. THE HEBDOMON. The Hebdomon (τὸ Ἕβδομον, “Septimum”) was"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note omits the chapter's actual subject",
+   "index": 21,
+   "part_field": "note",
+   "old": "Closing matter: the table of emperors and the index of names.",
+   "new": "The Anastasian Long Wall: its extent, repairs, attacks upon it, and limited value.",
+   "anchor": "CHAPTER XX. THE ANASTASIAN WALL. Some notice, however brief, may"
+  }
+ ],
+ "page": {
+  "hook": "A walking study of Byzantine Constantinople's great walls and historic sites, with maps and plans.",
+  "era": "Byzantine Constantinople, medieval era",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "A scholarly, dense topographical study full of citations and site identifications, enlivened by vivid episodes such as the prisoners of the Tower of Anemas and the Hebdomon coronations.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "fortification",
+   "topography",
+   "empire",
+   "siege",
+   "architecture"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. In the following pages I venture to take part"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The site's hills and harbours, and the earliest circuits of walls around ancient Byzantium.",
+    "anchor": "CHAPTER I. THE SITE OF CONSTANTINOPLE—THE LIMITS OF BYZANTIUM. Without"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Constantine's enlarged city: its limits, gates, streets, public buildings, and population measures.",
+    "anchor": "CHAPTER II. THE CITY OF CONSTANTINE—ITS LIMITS—FORTIFICATIONS—INTERIOR ARRANGEMENT. In the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Theodosian land walls: construction under Anthemius, inscriptions, the Inner and Outer Walls, and the moat.",
+    "anchor": "CHAPTER III. THE THEODOSIAN WALLS. The enduring character of the"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Theodosian gates, beginning with the Golden Gate: its triumphal arch, inscription, ceremonies, and military history.",
+    "anchor": "CHAPTER IV. THE GATES IN THE THEODOSIAN WALLS. The Golden"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The remaining Theodosian gates north of the Golden Gate: their names, identities, and events, including sieges.",
+    "anchor": "CHAPTER V. THE GATES IN THE THEODOSIAN WALLS—_continued_. The entrance"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Repairs to the Theodosian walls from Anthemius onward, traced through inscriptions, earthquakes, and restorations.",
+    "anchor": "CHAPTER VI. REPAIRS ON THE THEODOSIAN WALLS. The maintenance of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Palace of the Porphyrogenitus: its identification, architecture, decoration, and mentions in Byzantine history.",
+    "anchor": "CHAPTER VII. THE PALACE OF THE PORPHYROGENITUS. The ruined Byzantine"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Northwestern fortifications before the seventh century, and two competing views of the Theodosian line.",
+    "anchor": "CHAPTER VIII. THE FORTIFICATIONS ON THE NORTH-WESTERN SIDE OF THE"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX. THE WALL OF THE EMPEROR MANUEL COMNENUS. According"
+   },
+   {
+    "i": 10,
+    "label": "Chap IV",
+    "recap": "",
+    "note": "A stray cross-reference to an earlier chapter appears in the palace notes; no true chapter heading.",
+    "anchor": "Chap. iv. Footnote 496: _Notitia, ad Reg._ XIV. Footnote 497:"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The Wall of Manuel Comnenus: its building, towers, gates, inscriptions, and the Blachernæ Palace it protected.",
+    "anchor": "CHAPTER X. THE TOWER OF ANEMAS—THE TOWER OF ISAAC ANGELUS."
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The towers of Isaac Angelus and Anemas: architecture, dates, and the uncertain identification of each.",
+    "anchor": "CHAPTER XI. INMATES OF THE PRISON OF ANEMAS. Michael Anemas,"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Prisoners held in the Tower of Anemas, from the Duke of Trebizond to the Palæologan imperial family.",
+    "anchor": "CHAPTER XII. THE WALL OF THE EMPEROR HERACLIUS: THE WALL"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The Heraclian and Leo walls, the Single Wall of Blachernæ, sieges fought there, and the Xylo Porta.",
+    "anchor": "CHAPTER XIII. THE SEAWARD WALLS. Owing to the unique maritime"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The seaward walls: history, storms, earthquakes, Theophilus's inscriptions, later repairs, and Genoese attacks.",
+    "anchor": "CHAPTER XIV. THE WALLS ALONG THE GOLDEN HORN. The Harbour"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Golden Horn harbour walls: gates, quarters, Venetian and Genoese districts, and the Imperial Gate debate.",
+    "anchor": "CHAPTER XV. THE WALLS ALONG THE GOLDEN HORN—_continued_. The next"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "More Golden Horn gates, the Gate of Eugenius and chain, the Basilikè Pylè question, and the 1453 ship route.",
+    "anchor": "CHAPTER XVI. THE WALLS ALONG THE SEA OF MARMORA. The"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "The Sea of Marmora walls and harbours, including the New Harbour (Julian's or Sophia's) at Kadriga Limani.",
+    "anchor": "CHAPTER XVII. THE HARBOURS ON THE SEA OF MARMORA. The"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "The Hebdomon suburb at Makrikeui: its churches, palaces, and imperial ceremonies.",
+    "anchor": "CHAPTER XVIII. THE HARBOURS ON THE SEA OF MARMORA—_continued_. The"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Anastasian Long Wall: its extent, repairs, attacks upon it, and limited value.",
+    "anchor": "CHAPTER XIX. THE HEBDOMON. The Hebdomon (τὸ Ἕβδομον, “Septimum”) was"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Closing matter: the table of emperors and the index of names.",
+    "anchor": "CHAPTER XX. THE ANASTASIAN WALL. Some notice, however brief, may"
+   }
+  ]
+ }
+}

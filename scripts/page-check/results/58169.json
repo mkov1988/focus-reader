@@ -1,0 +1,80 @@
+{
+ "id": "58169",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "First part was labelled and described as the later Transition Period chapter; it actually holds the contents and the medieval philosophy section.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the contents list and covers medieval philosophy, not the later Transition chapter",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter II — Transition Period 360",
+   "new": "Contents and Medieval Philosophy",
+   "anchor": "CHAPTER II.—TRANSITION PERIOD 360 A. Idealism and Scepticism 363 1."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part covers medieval thought before the Renaissance and Reformation",
+   "index": 0,
+   "part_field": "note",
+   "old": "Covers the transition period: the Renaissance revival of learning and the Reformation, ending at the threshold of modern philosophy.",
+   "new": "Covers medieval philosophy, from the Arabians and Scholastics to the revival of learning and the Reformation.",
+   "anchor": "CHAPTER II.—TRANSITION PERIOD 360 A. Idealism and Scepticism 363 1."
+  }
+ ],
+ "page": {
+  "hook": "Hegel's lectures on the history of philosophy, moving from the Middle Ages through the early modern thinkers.",
+  "era": "Europe, medieval to early modern",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative lecture prose that moves slowly and steadily through long surveys, quotations and critiques of one thinker after another, with little dramatic movement.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "philosophy",
+   "reason",
+   "faith",
+   "spirit",
+   "freedom"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter II — Transition Period 360",
+    "recap": "",
+    "note": "Covers the transition period: the Renaissance revival of learning and the Reformation, ending at the threshold of modern philosophy.",
+    "anchor": "CHAPTER II.—TRANSITION PERIOD 360 A. Idealism and Scepticism 363 1."
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Surveys modern culture after the Reformation and sets out the main oppositions and stages of modern philosophy.",
+    "anchor": "INTRODUCTION If we cast a glance back over the period"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Treats Descartes's cogito, proof of God and mind-body relation, then Spinoza, Malebranche, Locke, Leibnitz and Wolff.",
+    "anchor": "CHAPTER I THE METAPHYSICS OF THE UNDERSTANDING Metaphysics is what"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Covers Berkeley, Hume, Scottish common sense, French materialism and the German Enlightenment, then Kant, Fichte and Schelling, ending with Hegel's farewell.",
+    "anchor": "CHAPTER II TRANSITION PERIOD The decadence which we find in"
+   }
+  ]
+ }
+}

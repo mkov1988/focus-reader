@@ -1,0 +1,453 @@
+{
+ "id": "51326",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing and most part notes were missing, the preface note mentioned the edition, and several part titles were garbled fragments or had wrong chapter numbers.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Slow and dense, packed with experimental detail, figures and long footnotes, but written in clear, reasoning prose; best read a section at a time."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the edition",
+   "index": 0,
+   "part_field": "note",
+   "old": "Translator's preface to the 1897 English edition, introducing the periodic law and the work's aims.",
+   "new": "The translators' preface, introducing the author's method and his periodic law.",
+   "anchor": "PREFACE TO THE ENGLISH TRANSLATION The first English edition of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Whether water is a compound, how it splits into hydrogen and oxygen, and hydrogen's properties.",
+   "anchor": "CHAPTER II THE COMPOSITION OF WATER, HYDROGEN The question now"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 3,
+   "part_field": "label",
+   "old": "Conclusion — The Fundamental Experiments Which Proved The Complexity",
+   "new": "The Synthesis of Water",
+   "anchor": "conclusion. The fundamental experiments which proved the complexity of water"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "The historic experiments that formed water by burning hydrogen and fixed its composition.",
+   "anchor": "conclusion. The fundamental experiments which proved the complexity of water"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 4,
+   "part_field": "note",
+   "old": "",
+   "new": "Oxygen, the most widespread element, and the main kinds of compounds and salts it forms.",
+   "anchor": "CHAPTER III OXYGEN AND THE CHIEF ASPECTS OF ITS SALINE"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "Ozone, hydrogen peroxide, and Dalton's law of multiple proportions.",
+   "anchor": "CHAPTER IV OZONE AND HYDROGEN PEROXIDE--DALTON'S LAW VAN MARUM, during"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Nitrogen and the makeup of the atmosphere.",
+   "anchor": "CHAPTER V NITROGEN AND AIR Gaseous _nitrogen_ forms about four-fifths"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 7,
+   "part_field": "note",
+   "old": "",
+   "new": "Ammonia and the oxides and acids of nitrogen.",
+   "anchor": "CHAPTER VI THE COMPOUNDS OF NITROGEN WITH HYDROGEN AND OXYGEN"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "garbled title, wrong chapter number",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter XX — Water Destroys This Compound, Forming Sulphuric Acid",
+   "new": "Nitrogen Oxides and Sulphuric Acid",
+   "anchor": "Chapter XX.) Water destroys this compound, forming sulphuric acid and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 8,
+   "part_field": "note",
+   "old": "",
+   "new": "How oxides of nitrogen help turn sulphurous anhydride into sulphuric acid.",
+   "anchor": "Chapter XX.) Water destroys this compound, forming sulphuric acid and"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "Combining volumes of gases, molecules and atoms, and the laws of Gay-Lussac and Avogadro-Gerhardt.",
+   "anchor": "CHAPTER VII MOLECULES AND ATOMS. THE LAWS OF GAY-LUSSAC AND"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Carbon in its various forms, and the hydrocarbons.",
+   "anchor": "CHAPTER VIII CARBON AND THE HYDROCARBONS It is necessary to"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "Carbon's compounds with oxygen and nitrogen, starting with carbonic anhydride.",
+   "anchor": "CHAPTER IX COMPOUNDS OF CARBON WITH OXYGEN AND NITROGEN [Illustration:"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "wrong chapter title for these notes",
+   "index": 12,
+   "part_field": "label",
+   "old": "Chapter XIV",
+   "new": "Notes on Acid Basicity",
+   "anchor": "Chapter XIV. [13] Up to the year 1840, or thereabout,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 13,
+   "part_field": "note",
+   "old": "",
+   "new": "Common salt, Berthollet's laws of chemical exchange, and hydrochloric acid.",
+   "anchor": "CHAPTER X SODIUM CHLORIDE--BERTHOLLET'S LAWS--HYDROCHLORIC ACID In the preceding chapters"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 14,
+   "part_field": "note",
+   "old": "",
+   "new": "Chlorine, bromine, iodine and fluorine, the halogen family.",
+   "anchor": "CHAPTER XI THE HALOGENS: CHLORINE, BROMINE, IODINE, AND FLUORINE Although"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled fragment, wrong chapter",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter II — Note 27. According To F. Freyer And V. Meyer (1892),",
+   "new": "Notes on Chlorides and Bromides",
+   "anchor": "Chapter II. Note 27. According to F. Freyer and V."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled fragment, wrong chapter",
+   "index": 16,
+   "part_field": "label",
+   "old": "Chapter I — Note 49) On The Temperature Of The Formation Of Ice",
+   "new": "Notes on Bromine and Iodine",
+   "anchor": "Chapter I. Note 49) on the temperature of the formation"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled fragment",
+   "index": 19,
+   "part_field": "label",
+   "old": "Chapter XIII — These Deposits Also Contain Much _kainite_,",
+   "new": "Notes on Double Salts",
+   "anchor": "Chapter XIII. These deposits also contain much _kainite_, KMgCl(SO_{4}),3H_{2}O (sp."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "advert fragment as title",
+   "index": 20,
+   "part_field": "label",
+   "old": "Part IV — Carbon Compounds. Fcp. 8vo., 4_s._",
+   "new": "Publisher's Advertisements",
+   "anchor": "Part IV. Carbon Compounds. Fcp. 8vo., 4_s._ _SHENSTONE._--Works by W."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "advert fragment as title",
+   "index": 21,
+   "part_field": "label",
+   "old": "Part III — Materials. Advanced Course, And Course For Honours. With 188",
+   "new": "Publisher's Advertisements",
+   "anchor": "Part III. Materials. Advanced Course, and Course for Honours. With"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "advert fragment as title",
+   "index": 22,
+   "part_field": "label",
+   "old": "Part I — General Principles, Fastenings, And Transmissive Machinery",
+   "new": "Publisher's Advertisements",
+   "anchor": "Part I. General Principles, Fastenings, and Transmissive Machinery. With 304"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "advert fragment as title",
+   "index": 23,
+   "part_field": "label",
+   "old": "Introduction — To The Study Of Chemical Philosophy. By William A. Tilden,",
+   "new": "Publisher's Advertisements",
+   "anchor": "INTRODUCTION TO THE STUDY OF CHEMICAL PHILOSOPHY. By WILLIAM A."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "advert fragment as title",
+   "index": 24,
+   "part_field": "label",
+   "old": "Part II — Chiefly On Engine Details. With 174 Illustrations. Fcp",
+   "new": "Publisher's Advertisements",
+   "anchor": "PART II. Chiefly on Engine Details. With 174 Illustrations. Fcp."
+  }
+ ],
+ "page": {
+  "hook": "A chemistry textbook that teaches the laws behind matter, starting with observation and experiment.",
+  "era": "Late 1800s Russia, chemistry textbook",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "chemistry",
+   "elements",
+   "compounds",
+   "periodicity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Translator's preface to the 1897 English edition, introducing the periodic law and the work's aims.",
+    "anchor": "PREFACE TO THE ENGLISH TRANSLATION The first English edition of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Water's occurrence in nature as vapour, liquid and ice, and the salts it carries in solution.",
+    "anchor": "CHAPTER I ON WATER AND ITS COMPOUNDS Water is found"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II THE COMPOSITION OF WATER, HYDROGEN The question now"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion — The Fundamental Experiments Which Proved The Complexity",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. The fundamental experiments which proved the complexity of water"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III OXYGEN AND THE CHIEF ASPECTS OF ITS SALINE"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IV OZONE AND HYDROGEN PEROXIDE--DALTON'S LAW VAN MARUM, during"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER V NITROGEN AND AIR Gaseous _nitrogen_ forms about four-fifths"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VI THE COMPOUNDS OF NITROGEN WITH HYDROGEN AND OXYGEN"
+   },
+   {
+    "i": 8,
+    "label": "Chapter XX — Water Destroys This Compound, Forming Sulphuric Acid",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter XX.) Water destroys this compound, forming sulphuric acid and"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII MOLECULES AND ATOMS. THE LAWS OF GAY-LUSSAC AND"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VIII CARBON AND THE HYDROCARBONS It is necessary to"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX COMPOUNDS OF CARBON WITH OXYGEN AND NITROGEN [Illustration:"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Note on the history of acid basicity and how replaceable hydrogen atoms determine it.",
+    "anchor": "Chapter XIV. [13] Up to the year 1840, or thereabout,"
+   },
+   {
+    "i": 13,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X SODIUM CHLORIDE--BERTHOLLET'S LAWS--HYDROCHLORIC ACID In the preceding chapters"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XI THE HALOGENS: CHLORINE, BROMINE, IODINE, AND FLUORINE Although"
+   },
+   {
+    "i": 15,
+    "label": "Chapter II — Note 27. According To F. Freyer And V. Meyer (1892),",
+    "recap": "",
+    "note": "Note comparing boiling points of chlorides and bromides of several elements, after Freyer and Meyer.",
+    "anchor": "Chapter II. Note 27. According to F. Freyer and V."
+   },
+   {
+    "i": 16,
+    "label": "Chapter I — Note 49) On The Temperature Of The Formation Of Ice",
+    "recap": "",
+    "note": "Notes on bromine and iodine in solution and their hydrates, and iodine recovered from seaweed ash.",
+    "anchor": "Chapter I. Note 49) on the temperature of the formation"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Lithium, potassium, rubidium and caesium: alkali metals resembling sodium, and their salts.",
+    "anchor": "CHAPTER XIII POTASSIUM, RUBIDIUM, CÆSIUM, AND LITHIUM. SPECTRUM ANALYSIS Just"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Equivalent weights and valency of metals, including magnesium, calcium, strontium, barium and beryllium.",
+    "anchor": "CHAPTER XIV THE VALENCY AND SPECIFIC HEAT OF THE METALS."
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIII — These Deposits Also Contain Much _kainite_,",
+    "recap": "",
+    "note": "Notes on double salts such as kainite and carnallite, and whether water decomposes them.",
+    "anchor": "Chapter XIII. These deposits also contain much _kainite_, KMgCl(SO_{4}),3H_{2}O (sp."
+   },
+   {
+    "i": 20,
+    "label": "Part IV — Carbon Compounds. Fcp. 8vo., 4_s._",
+    "recap": "",
+    "note": "Publisher's advertisements for Longmans' science textbooks; not part of Mendeleyev's text.",
+    "anchor": "Part IV. Carbon Compounds. Fcp. 8vo., 4_s._ _SHENSTONE._--Works by W."
+   },
+   {
+    "i": 21,
+    "label": "Part III — Materials. Advanced Course, And Course For Honours. With 188",
+    "recap": "",
+    "note": "Publisher's advertisement listing engineering and materials textbooks; not part of the text.",
+    "anchor": "Part III. Materials. Advanced Course, and Course for Honours. With"
+   },
+   {
+    "i": 22,
+    "label": "Part I — General Principles, Fastenings, And Transmissive Machinery",
+    "recap": "",
+    "note": "Publisher's advertisement listing engineering and machinery textbooks; not part of the text.",
+    "anchor": "Part I. General Principles, Fastenings, and Transmissive Machinery. With 304"
+   },
+   {
+    "i": 23,
+    "label": "Introduction — To The Study Of Chemical Philosophy. By William A. Tilden,",
+    "recap": "",
+    "note": "Publisher's catalogue of science and engineering titles; not part of Mendeleyev's text.",
+    "anchor": "INTRODUCTION TO THE STUDY OF CHEMICAL PHILOSOPHY. By WILLIAM A."
+   },
+   {
+    "i": 24,
+    "label": "Part II — Chiefly On Engine Details. With 174 Illustrations. Fcp",
+    "recap": "",
+    "note": "Publisher's catalogue of engineering and science titles; not part of Mendeleyev's text.",
+    "anchor": "PART II. Chiefly on Engine Details. With 174 Illustrations. Fcp."
+   }
+  ]
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "id": "65247",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The opening part was a contents list given the wrong title and a note about the file, and the era left out the long history before Christ.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter X",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chap X — The Great Forty Days, And The Ascension",
+   "new": "Contents",
+   "anchor": "CHAP. X. The Great Forty Days, and the Ascension BOOK"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the file's segments and misdescribes the contents list",
+   "index": 0,
+   "part_field": "note",
+   "old": "The forty days after Easter and the Ascension; text sits outside the main run of the readers' segments.",
+   "new": "The list of the book's chapters, from the Ascension through the apostolic history.",
+   "anchor": "CHAP. X. The Great Forty Days, and the Ascension BOOK"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book runs from about 413 BC to AD 68, not only the first century",
+   "old": "First-century Judea and Rome",
+   "new": "Fourth century BC to AD 68"
+  }
+ ],
+ "page": {
+  "hook": "A clear school text retelling the New Testament story, with notes, maps and careful references to authorities.",
+  "era": "First-century Judea and Rome",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "cozy"
+  ],
+  "pacing": "Plain, dense and expository, moving in order through dates, sources and scripture with commentary, so it reads steadily and unhurriedly rather than gripping.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Messiah",
+   "Judaea",
+   "Apostles",
+   "Persecution",
+   "Mission"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chap X — The Great Forty Days, And The Ascension",
+    "recap": "",
+    "note": "The forty days after Easter and the Ascension; text sits outside the main run of the readers' segments.",
+    "anchor": "CHAP. X. The Great Forty Days, and the Ascension BOOK"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "High-priest Jaddua, the Samaritan temple on Gerizim, and Alexander's reported visit to Jerusalem.",
+    "anchor": "CHAPTER I. _HIGH-PRIESTHOOD OF JADDUA――ALEXANDER AT JERUSALEM._ B.C. 413–332. “AFTER"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Ptolemy Soter takes Jerusalem and deports Jews to Egypt; Philadelphus honours them and the Septuagint begins.",
+    "anchor": "CHAPTER II. _PTOLEMY SOTER AND PTOLEMY PHILADELPHUS._ B.C. 323–247. ON"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Joseph's tax-farming, Philopator's failed Temple entry, and the conquests of Antiochus the Great.",
+    "anchor": "CHAPTER III. _PTOLEMY EUERGETES AND PTOLEMY PHILOPATOR._ B.C. 247–222. ON"
+   },
+   {
+    "i": 4,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Antiochus the Great's defeat by Rome and death; Seleucus Philopator's attempt on the Temple treasure.",
+    "anchor": "CHAPTER I. _ANTIOCHUS THE GREAT――SELEUCUS PHILOPATOR._ B.C. 198–175. THE battle"
+   },
+   {
+    "i": 5,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Epiphanes' Hellenizing, the bribed high-priesthoods of Jason and Menelaus, and the sack of Jerusalem.",
+    "anchor": "CHAPTER II. _REIGN OF ANTIOCHUS EPIPHANES._ B.C. 175–170. THE long-continued"
+   },
+   {
+    "i": 6,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Apollonius's massacre, Rome halts Antiochus in Egypt, and the enforced idolatry of the persecution.",
+    "anchor": "CHAPTER III. _PERSECUTION OF THE JEWS UNDER EPIPHANES._ B.C. 169–167."
+   },
+   {
+    "i": 7,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Mattathias's revolt at Modin, the Sabbath fight, and Judas taking command.",
+    "anchor": "CHAPTER I. _MATTATHIAS AND JUDAS MACCABÆUS._ B.C. 167–165. NEVER did"
+   },
+   {
+    "i": 8,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Judas's victories at Emmaus and Beth-horon, and the re-dedication of the Temple.",
+    "anchor": "CHAPTER II. _BATTLE OF EMMAUS――RE-DEDICATION OF THE TEMPLE._ B.C. 165."
+   },
+   {
+    "i": 9,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Judas's campaigns, Lysias's invasion, the alliance with Rome, and Judas's death in battle.",
+    "anchor": "CHAPTER III. _EXPLOITS AND DEATH OF JUDAS MACCABÆUS._ B.C. 165–161."
+   },
+   {
+    "i": 10,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Jonathan's guerrilla war, peace with Bacchides, and his rise as high priest under Balas.",
+    "anchor": "CHAPTER IV. _JONATHAN MACCABÆUS._ B.C. 161–146. THE death of their"
+   },
+   {
+    "i": 11,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Jonathan's service to rival Syrian kings, the Ptolemais betrayal, and his capture by Tryphon.",
+    "anchor": "CHAPTER V. _EXPLOITS AND DEATH OF JONATHAN._ B.C. 146–144. THE"
+   },
+   {
+    "i": 12,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Simon takes command, wins recognition, takes the Acra, and gains hereditary rule.",
+    "anchor": "CHAPTER VI. _SIMON MACCABÆUS._ B.C. 144–135. NEWS of these occurrences"
+   },
+   {
+    "i": 13,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "John Hyrcanus's wars, the fall of the Samaritan temple, and the bloody reigns of Aristobulus and Jannæus.",
+    "anchor": "CHAPTER VII. _JOHN HYRCANUS, AND ALEXANDER JANNÆUS._ B.C. 135–79. THOUGH"
+   },
+   {
+    "i": 14,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The rivalry of Hyrcanus and Aristobulus, Pompey's arrival, the Temple siege, and Crassus's plunder.",
+    "anchor": "CHAPTER I. _HYRCANUS II. AND ARISTOBULUS; POMPEIUS AND CRASSUS._ B.C."
+   },
+   {
+    "i": 15,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Antipater's rise, Caesar's favour, Herod's Galilean command, and Antony's making the brothers tetrarchs.",
+    "anchor": "CHAPTER II. _ANTIPATER AND HEROD; JULIUS CÆSAR AND ANTONIUS._ B.C."
+   },
+   {
+    "i": 16,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Herod made king by Roman decree, the siege of Jerusalem, and the death of Antigonus.",
+    "anchor": "CHAPTER III. _HEROD, KING OF JUDÆA._ B.C. 40–33. MEANWHILE the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Herod's Arabian campaign, Actium, the executions of Hyrcanus and Mariamne, and his building works.",
+    "anchor": "CHAPTER IV. _HEROD, KING OF JUDÆA._ B.C. 34–24. MEANWHILE the"
+   },
+   {
+    "i": 18,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Herod's favour with Augustus, the rebuilding of the Temple, and its courts and architecture.",
+    "anchor": "CHAPTER V. _HEROD, KING OF JUDÆA._ B.C. 24–14. THUS Judæa"
+   },
+   {
+    "i": 19,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Court intrigues, the deaths of Herod's sons and of Antipater, and Herod's own painful death.",
+    "anchor": "CHAPTER VI. _HEROD, KING OF JUDÆA._ B.C. 15–4. BUT the"
+   },
+   {
+    "i": 20,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The dispersion of the Jews, the spread of Greek, and the rise of the synagogues.",
+    "anchor": "CHAPTER I. _DISPERSION OF THE JEWS――RISE OF SYNAGOGUES._ ARRIVED at"
+   },
+   {
+    "i": 21,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Sadducees, Pharisees, Essenes and Herodians, then the Samaritans and their feud with the Jews.",
+    "anchor": "CHAPTER II. _THE JEWISH SECTS._ HAVING considered in the previous"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The annunciation to Zacharias, John the Baptist's birth, and his desert life.",
+    "anchor": "CHAPTER I. _THE BIRTH OF JOHN THE BAPTIST._ A.U.C. 749,"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Christ's birth at Bethlehem, the shepherds, Simeon and Anna, and the Magi.",
+    "anchor": "CHAPTER II. _THE NATIVITY OF CHRIST._ A.U.C. 750, B.C. 4."
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The flight to Egypt, Herod's massacre, boyhood at Nazareth, Archelaus's exile, and Pilate's standards.",
+    "anchor": "CHAPTER III. _THE SAVIOUR’S EARLY LIFE AT NAZARETH._ B.C. 4‒A.D."
+   },
+   {
+    "i": 25,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "John the Baptist preaches and baptizes Jesus; Jesus is tempted in the wilderness.",
+    "anchor": "CHAPTER I. _THE PREACHING OF JOHN――THE BAPTISM OF CHRIST._ A.U.C."
+   },
+   {
+    "i": 26,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The first disciples join Jesus; water becomes wine at Cana.",
+    "anchor": "CHAPTER II. _CALL OF THE FIRST DISCIPLES――THE MARRIAGE AT CANA._"
+   },
+   {
+    "i": 27,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The first Passover: the Temple cleansed and Nicodemus's night visit.",
+    "anchor": "CHAPTER III. _THE FIRST PASSOVER, AND CLEANSING OF THE TEMPLE._"
+   },
+   {
+    "i": 28,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "John is imprisoned; Jesus speaks with the Samaritan woman at the well.",
+    "anchor": "CHAPTER I. _IMPRISONMENT OF THE BAPTIST――THE WOMAN OF SAMARIA._ A.D."
+   },
+   {
+    "i": 29,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Healing of a nobleman's son and a paralytic at Bethesda, bringing Jewish hostility.",
+    "anchor": "CHAPTER II. _SECOND VISIT TO CANA AND JERUSALEM._ A.D. 29."
+   },
+   {
+    "i": 30,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Rejection at Nazareth, settling at Capernaum, and early healings.",
+    "anchor": "CHAPTER III. _MIRACLES AT NAZARETH AND CAPERNAUM._ A.D. 29. AMONGST"
+   },
+   {
+    "i": 31,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Matthew called; a paralytic forgiven; Pharisees question feasting and Sabbath healing.",
+    "anchor": "CHAPTER IV. _CALL OF MATTHEW――HOSTILITY OF THE PHARISEES._ A.D. 28."
+   },
+   {
+    "i": 32,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The Twelve chosen, the Sermon on the Mount, and the centurion's servant healed.",
+    "anchor": "CHAPTER I. _CALL OF THE APOSTLES――SERMON ON THE MOUNT._ A.D."
+   },
+   {
+    "i": 33,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Galilean teaching: the sinful woman, the Beelzebub charge, parables, the storm, and the Gadarene demoniac.",
+    "anchor": "CHAPTER II. _TEACHING IN GALILEE._ A.D. 28–9. APPARENTLY while He"
+   },
+   {
+    "i": 34,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Jairus's daughter raised, a woman healed by touch, and John the Baptist beheaded.",
+    "anchor": "CHAPTER III. _MIRACLES AT CAPERNAUM――DEATH OF THE BAPTIST._ A.D. 29."
+   },
+   {
+    "i": 35,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The five thousand fed, and Jesus walks on the lake.",
+    "anchor": "CHAPTER I. _THE FEEDING OF THE FIVE THOUSAND, AND THE"
+   },
+   {
+    "i": 36,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The bread of life discourse in the Capernaum synagogue; many disciples withdraw.",
+    "anchor": "CHAPTER II. _THE DISCOURSE IN THE SYNAGOGUE OF CAPERNAUM._ A.D."
+   },
+   {
+    "i": 37,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The four thousand fed, a sign refused, and Peter's confession at Cæsarea Philippi.",
+    "anchor": "CHAPTER III. _THE FOUR THOUSAND FED――THE CONFESSION OF ST PETER._"
+   },
+   {
+    "i": 38,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Transfiguration, then the healing of an afflicted boy after the disciples fail.",
+    "anchor": "CHAPTER IV. _THE TRANSFIGURATION――THE LUNATIC CHILD._ A.D. 29. AFTER the"
+   },
+   {
+    "i": 39,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "A second foretelling of his death, the Temple tax coin in a fish, and teaching on humility.",
+    "anchor": "CHAPTER V. _THE COIN IN THE FISH’S MOUTH――TOUR THROUGH SAMARIA._"
+   },
+   {
+    "i": 40,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Jesus teaches at Tabernacles as the Sanhedrin plots; the adulteress is spared.",
+    "anchor": "CHAPTER I. _THE FEAST OF TABERNACLES――HOSTILITY OF THE SANHEDRIN._ A.D."
+   },
+   {
+    "i": 41,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "A man born blind is healed on the Sabbath; Jesus speaks of the Shepherd.",
+    "anchor": "CHAPTER II. _THE OPENING OF THE EYES OF ONE BORN"
+   },
+   {
+    "i": 42,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The seventy sent out; Martha and Mary visited; warnings on covetousness and anxiety.",
+    "anchor": "CHAPTER III. _MISSION OF THE SEVENTY――DISCOURSES AND MIRACLES._ A.D. 29."
+   },
+   {
+    "i": 43,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "At Dedication Jesus claims unity with the Father, withdraws to Peræa, and tells parables of lost things.",
+    "anchor": "CHAPTER IV. _THE FEAST OF DEDICATION――TOUR IN PERÆA._ A.D. 29."
+   },
+   {
+    "i": 44,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Lazarus falls sick and dies; Jesus raises him at Bethany.",
+    "anchor": "CHAPTER V. _THE RAISING OF LAZARUS._ A.D. 30. WHILE the"
+   },
+   {
+    "i": 45,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The Sanhedrin resolves on Jesus's death; he withdraws to Ephraim and heals ten lepers.",
+    "anchor": "CHAPTER VI. _RESOLVE OF THE SANHEDRIN――JESUS RETIRES TO EPHRAIM._ A.D."
+   },
+   {
+    "i": 46,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Mary anoints Jesus at Bethany; the entry into Jerusalem amid Hosannas.",
+    "anchor": "CHAPTER I. _THE ANOINTING AT BETHANY――THE TRIUMPHAL ENTRY._ A.D. 30."
+   },
+   {
+    "i": 47,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The fig-tree withered, the Temple cleansed again, and challenges to his authority.",
+    "anchor": "CHAPTER II. _THE SECOND CLEANSING OF THE TEMPLE._ A.D. 30."
+   },
+   {
+    "i": 48,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Questions on tribute, resurrection and the greatest command; Greeks ask to see Jesus.",
+    "anchor": "CHAPTER III. _THE DAY OF QUESTIONS――THE ENQUIRING GREEKS._ A.D. 30."
+   },
+   {
+    "i": 49,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Judas agrees to betray Jesus; the Last Supper, foot-washing and the Eucharist.",
+    "anchor": "CHAPTER IV. _THE COMPACT OF JUDAS――THE LAST SUPPER._ A.D. 30."
+   },
+   {
+    "i": 50,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Gethsemane, the betrayal by Judas, and Peter's denial.",
+    "anchor": "CHAPTER V. _THE AGONY AND BETRAYAL――PETER’S DENIAL._ A.D. 30. THE"
+   },
+   {
+    "i": 51,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Trial before the Sanhedrin, the death of Judas, and the council sends Jesus to Pilate.",
+    "anchor": "CHAPTER VI. _THE JEWISH TRIAL――REMORSE AND SUICIDE OF JUDAS._ A.D."
+   },
+   {
+    "i": 52,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Pilate examines Jesus, sends him to Herod, and yields to the crowd.",
+    "anchor": "CHAPTER VII. _THE TRIAL BEFORE PILATE――THE CONDEMNATION._ A.D. 30. WHAT"
+   },
+   {
+    "i": 53,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The crucifixion at Golgotha, darkness over the land, and the torn Temple veil.",
+    "anchor": "CHAPTER VIII. _THE CRUCIFIXION._ A.D. 30. THUS the Holy One"
+   },
+   {
+    "i": 54,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Burial in Joseph's tomb, the sealed stone, and the women finding the tomb empty.",
+    "anchor": "CHAPTER IX. _THE BURIAL AND RESURRECTION._ A.D. 30. THE day"
+   },
+   {
+    "i": 55,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Christ's appearances at Emmaus, in the upper room, to Thomas, and in Galilee; the Ascension.",
+    "anchor": "CHAPTER X. _THE GREAT FORTY DAYS AND THE ASCENSION._ A.D."
+   },
+   {
+    "i": 56,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Matthias chosen; the Spirit at Pentecost; Peter's sermon and about three thousand converts.",
+    "anchor": "CHAPTER I. _THE ELECTION OF MATTHIAS――THE PENTECOSTAL EFFUSION._ A.D. 30."
+   },
+   {
+    "i": 57,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Peter and John heal a lame man, preach, are arrested, and are warned.",
+    "anchor": "CHAPTER II. _ACTIVITY OF THE APOSTLES PETER AND JOHN._ A.D."
+   },
+   {
+    "i": 58,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Ananias and Sapphira die for lying; renewed persecution by the Sadducees.",
+    "anchor": "CHAPTER III. _ANANIAS AND SAPPHIRA――RENEWED HOSTILITY OF THE SADDUCEES._ A.D."
+   },
+   {
+    "i": 59,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Seven appointed; Stephen's defence before the council and his stoning.",
+    "anchor": "CHAPTER IV. _THE INSTITUTION OF DEACONS――MARTYRDOM OF STEPHEN._ A.D. 34–36."
+   },
+   {
+    "i": 60,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Persecution scatters believers; Philip preaches in Samaria and meets the Ethiopian.",
+    "anchor": "CHAPTER I. _DISPERSION OF THE CHRISTIANS――ACTIVITY OF PHILIP._ A.D. 36."
+   },
+   {
+    "i": 61,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Saul's conversion on the Damascus road, baptism by Ananias, and flight to Arabia.",
+    "anchor": "CHAPTER II. _THE CONVERSION OF ST PAUL._ A.D. 36 or"
+   },
+   {
+    "i": 62,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Saul goes to Jerusalem and Tarsus; Peter heals Aeneas and raises Tabitha.",
+    "anchor": "CHAPTER III. _ST PAUL’S FIRST VISIT TO JERUSALEM――PETER AT JOPPA._"
+   },
+   {
+    "i": 63,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Peter's vision at Joppa, the baptism of Cornelius, and his defence at Jerusalem.",
+    "anchor": "CHAPTER IV. _THE CONVERSION OF CORNELIUS._ A.D. 41–43. DURING the"
+   },
+   {
+    "i": 64,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Agrippa kills James and imprisons Peter, who is freed by an angel; Agrippa's death.",
+    "anchor": "CHAPTER V. _MARTYRDOM OF ST JAMES――DEATH OF HEROD._ A.D. 44."
+   },
+   {
+    "i": 65,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Paul and Barnabas in Cyprus and Pisidian Antioch; the confrontation with Elymas.",
+    "anchor": "CHAPTER I. _CYPRUS, PERGA, THE PISIDIAN ANTIOCH._ A.D. 45, 46."
+   },
+   {
+    "i": 66,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Iconium and Lystra: Paul is taken for a god, then stoned; return to Antioch.",
+    "anchor": "CHAPTER II. _VISIT TO LYSTRA, DERBE――DISPUTES AT ANTIOCH._ A.D. 48–50."
+   },
+   {
+    "i": 67,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The dispute over circumcision and the Jerusalem council's decision for Gentile converts.",
+    "anchor": "CHAPTER III. _THE COUNCIL AT JERUSALEM._ A.D. 50. FOLLOWING the"
+   },
+   {
+    "i": 68,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Paul and Barnabas part over Mark; Paul travels through Phrygia and Galatia and takes Timothy.",
+    "anchor": "CHAPTER I. _THE SHARP CONTEST――TOUR IN PHRYGIA AND GALATIA._ A.D."
+   },
+   {
+    "i": 69,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Macedonian call at Troas; Lydia and the jailer at Philippi.",
+    "anchor": "CHAPTER II. _PAUL AND SILAS AT PHILIPPI._ A.D. 52. THE"
+   },
+   {
+    "i": 70,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Thessalonica, Berea, and Paul's address to the philosophers at Athens.",
+    "anchor": "CHAPTER III. _THESSALONICA, BERŒA, ATHENS._ A.D. 52. LEAVING, then, their"
+   },
+   {
+    "i": 71,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Corinth with Aquila and Priscilla; Paul before Gallio; letters to the Thessalonians.",
+    "anchor": "CHAPTER IV. _ARRIVAL AND STAY OF ST PAUL AT CORINTH._"
+   },
+   {
+    "i": 72,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Paul's Ephesian ministry, Apollos instructed, and magical books burned.",
+    "anchor": "CHAPTER I. _VISIT TO EPHESUS._ A.D. 54–57. AFTER staying some"
+   },
+   {
+    "i": 73,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Disorder at Corinth prompts Paul's first letter; the silversmith's riot at Ephesus.",
+    "anchor": "CHAPTER II. _LETTER TO THE CORINTHIANS――DISTURBANCE AT EPHESUS._ A.D. 57."
+   },
+   {
+    "i": 74,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Waiting for Titus, the second Corinthian letter, Eutychus raised, and the Ephesian elders' farewell.",
+    "anchor": "CHAPTER III. _TROAS――SECOND JOURNEY TO GREECE._ A.D. 57, 58. ON"
+   },
+   {
+    "i": 75,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Paul sails to Jerusalem, takes a Nazarite vow, and is seized in the Temple.",
+    "anchor": "CHAPTER IV. _THE RETURN TO JERUSALEM――THE TUMULT IN THE TEMPLE._"
+   },
+   {
+    "i": 76,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Paul addresses the crowd, claims citizenship to escape scourging, and is sent to Felix.",
+    "anchor": "CHAPTER V. _THE IMPRISONMENT AT CÆSAREA._ A.D. 58. STANDING then"
+   },
+   {
+    "i": 77,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Paul's defence before Felix, Festus and Agrippa; appeal to Caesar.",
+    "anchor": "CHAPTER VI. _PAUL BEFORE FELIX AND FESTUS._ A.D. 58–60. FIVE"
+   },
+   {
+    "i": 78,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Paul sails for Rome as a prisoner; storm and wreck.",
+    "anchor": "CHAPTER I. _THE VOYAGE FROM CÆSAREA._ A.D. 60. AS soon,"
+   },
+   {
+    "i": 79,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Shipwreck on Malta, the viper, and Paul's journey to Rome.",
+    "anchor": "CHAPTER II. _THE RECEPTION AT MALTA, AND ARRIVAL AT ROME._"
+   },
+   {
+    "i": 80,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Paul under guard in Rome, preaching freely; Onesimus sent back to Philemon.",
+    "anchor": "CHAPTER III. _THE FIRST IMPRISONMENT AT ROME._ A.D. 61–63. BEYOND"
+   },
+   {
+    "i": 81,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Paul's acquittal, travels, pastoral letters, second arrest and martyrdom; notes on James, Peter, John and Jude; tables and footnotes.",
+    "anchor": "CHAPTER IV. _ST PAUL’S SECOND IMPRISONMENT AND DEATH._ A.D. 63–68."
+   }
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "67707",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a footnote fragment used as a part title, filled in three missing notes, and corrected two notes that described other chapters.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title taken from a footnote fragment",
+   "index": 5,
+   "part_field": "label",
+   "old": "Chap XXIV",
+   "new": "Chapter III (continued)",
+   "anchor": "chap. xxiv. Footnote 843: Theoph. de Lapid. § 23. -----"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "More on precious stones, with emeralds and other gems known to the ancients.",
+   "anchor": "chap. xxiv. Footnote 843: Theoph. de Lapid. § 23. -----"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "boats and ships belong to the later navigation chapter",
+   "index": 9,
+   "part_field": "note",
+   "old": "Textiles, dyes and fisheries; later, early boats, ship design, the great ship of Syracuse and the winds.",
+   "new": "Spinning and weaving, leather and shoe trades, hatters, purple dyeing and fisheries.",
+   "anchor": "CHAPTER VII. INDUSTRY: WEAVERS, GLOVERS, SOCK-MAKERS, CORDWAINERS, TANNERS, HATTERS, DYERS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Attic commerce is the next chapter",
+   "index": 10,
+   "part_field": "note",
+   "old": "Commerce of the Doric states, then Attic commerce: markets, credit, trade law and the grain supply.",
+   "new": "A brief view of Greek commerce, beginning with the trade of the Doric states.",
+   "anchor": "CHAPTER VIII. COMMERCE OF DORIC STATES. On the commerce of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 11,
+   "part_field": "note",
+   "old": "",
+   "new": "The commerce of Attica, the most extensive and important trade of the ancient world.",
+   "anchor": "CHAPTER IX. COMMERCE OF ATTICA. To speak now of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 12,
+   "part_field": "note",
+   "old": "",
+   "new": "Navigation: early boats, Greek ship design and seafaring.",
+   "anchor": "CHAPTER X. NAVIGATION. As the art of navigation was not"
+  }
+ ],
+ "page": {
+  "hook": "A study of Greek daily life, beginning with the origins and condition of the slaves who did its drudgery.",
+  "era": "Ancient Greece, daily life and slavery",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Scholarly, catalogue-heavy and footnote-laden, with a slow, plain survey of trades and commerce, lifted by occasional anecdotes and a more reflective closing section on death.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "slavery",
+   "trade",
+   "industry",
+   "death",
+   "custom"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Slavery in Greek states: origins, Athenian protections for slaves, household and public slave roles, prices, and the slave trade.",
+    "anchor": "CHAPTER VII. SLAVES. It will have been remarked, that both"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Helots of Sparta and serfs of Crete, Thessaly and elsewhere, with disputed accounts of their treatment.",
+    "anchor": "CHAPTER VIII. SERFS OF SPARTA, CRETE, THESSALY, ETC. If we"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The poor at Athens: early conditions, state relief for disabled citizens and orphans, and benefit clubs.",
+    "anchor": "CHAPTER I. CONDITION OF THE POOR. Respecting the condition of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Athenian laws against idleness and trade regulation, then millers, public mills and hand-grinding.",
+    "anchor": "CHAPTER II. INDUSTRY: MILLERS, BAKERS, VINTNERS, MARKETS, ETC. We have"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Perfumers, barbers, goldsmiths and lapidaries: their shops, wares, cosmetics and jewellery in Athens.",
+    "anchor": "CHAPTER III. INDUSTRY: PERFUMERS, BARBERS, GOLDSMITHS, LAPIDARIES, ETC. It has"
+   },
+   {
+    "i": 5,
+    "label": "Chap XXIV",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xxiv. Footnote 843: Theoph. de Lapid. § 23. -----"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Smiths, cutlers and armourers, with mining at Laurion, charcoal-making and early methods of kindling fire.",
+    "anchor": "CHAPTER IV. INDUSTRY: SMITHS, CUTLERS, ARMOURERS, THE ART OF MINING,"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "House-builders, carpenters, cabinet-makers, instrument makers, potters and glass-workers, with their materials and methods.",
+    "anchor": "CHAPTER V. INDUSTRY: HOUSE-BUILDERS, CARPENTERS, CABINET-MAKERS, TURNERS, MUSICAL INSTRUMENT-MAKERS, POTTERS,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Oil and colour merchants, druggists, and the herb-gatherers who supplied medicinal plants.",
+    "anchor": "CHAPTER VI. INDUSTRY: OIL AND COLOUR MEN.—ITALIAN WAREHOUSES.—DRUGGISTS.—COLLECTORS OF SIMPLES."
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Textiles, dyes and fisheries; later, early boats, ship design, the great ship of Syracuse and the winds.",
+    "anchor": "CHAPTER VII. INDUSTRY: WEAVERS, GLOVERS, SOCK-MAKERS, CORDWAINERS, TANNERS, HATTERS, DYERS"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Commerce of the Doric states, then Attic commerce: markets, credit, trade law and the grain supply.",
+    "anchor": "CHAPTER VIII. COMMERCE OF DORIC STATES. On the commerce of"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER IX. COMMERCE OF ATTICA. To speak now of the"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER X. NAVIGATION. As the art of navigation was not"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Exports of Attica, the Peloponnese, Boeotia, Thessaly, Macedonia and the Pontic lands.",
+    "anchor": "CHAPTER XI. EXPORTS AND IMPORTS. Although we have above glanced"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Commerce of the Aegean islands, Italy, Sicily, Gaul and Spain, cataloguing wines, minerals and foods.",
+    "anchor": "CHAPTER XII. EXPORTS OF THE ISLANDS, ITALY, GAUL, AND SPAIN."
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Trade goods from Africa, Egypt, Syria, Arabia, Persia and India, including spices, gums, gold, ivory and silk.",
+    "anchor": "CHAPTER XIII. EXPORTS FROM AFRICA AND THE EAST. Having thus"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Greek funeral customs: beliefs about death, laying out, mourning, burial, public funerals, tombs and tomb-plundering.",
+    "anchor": "CHAPTER XIV. FUNERAL CEREMONIES. Having now gone through the whole"
+   }
+  ]
+ }
+}

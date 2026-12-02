@@ -1,0 +1,394 @@
+{
+ "id": "61178",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1 was mislabelled front matter, and part 15 had a garbled title; both also needed notes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list and illustrations list, not Book IX",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book IX",
+   "new": "Contents and Illustrations",
+   "anchor": "BOOK IX. CHINA. I. INTRODUCTORY 685 II. PAGODAS--Temple of the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "non-story part needs a note on what it covers",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "The table of contents, maps and list of illustrations for the whole work.",
+   "anchor": "BOOK IX. CHINA. I. INTRODUCTORY 685 II. PAGODAS--Temple of the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment from mid-chapter",
+   "index": 15,
+   "part_field": "label",
+   "old": "Introduction — There Was At All Times For The Last Fifteen Centuries A",
+   "new": "Chapter V (continued)",
+   "anchor": "introduction. There was at all times for the last fifteen"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "non-story part needs a note on what it covers",
+   "index": 15,
+   "part_field": "note",
+   "old": "",
+   "new": "Continues the southern Jaina chapter, weighing a possible Christian source for a Jaina device.",
+   "anchor": "introduction. There was at all times for the last fifteen"
+  }
+ ],
+ "page": {
+  "hook": "A survey of the temples, shrines and monuments of India and the East, illustrated throughout.",
+  "era": "Nineteenth-century India and the East, architecture",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "A dense, learned survey that moves steadily region by region through sites, dates and arguments, with long stretches of measurement and comparison and almost no narrative movement.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "architecture",
+   "religion",
+   "history",
+   "chronology",
+   "Buddhism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Notes recent progress in Indian architectural study, the value of photographs, and the limits on coverage of Further India.",
+    "anchor": "PREFACE. During the nine years that have elapsed since I"
+   },
+   {
+    "i": 1,
+    "label": "Book IX",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK IX. CHINA. I. INTRODUCTORY 685 II. PAGODAS--Temple of the"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Why early Indian buildings were in wood, and a five-part classification of Buddhist architecture.",
+    "anchor": "CHAPTER I. INTRODUCTION AND CLASSIFICATION. It may create a feeling"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Asoka's stone pillars (lats or stambhas): their inscriptions, capitals, and possible foreign influences.",
+    "anchor": "CHAPTER II. STAMBHAS OR LÂTS. It is not clear whether"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Topes or stupas and relic worship, with surviving examples at Bhilsa, Sarnath, Buddh Gaya, Amravati, Gandhara and Manikyala.",
+    "anchor": "CHAPTER III. STUPAS. CONTENTS. Bhilsa Topes--Topes at Sarnath and in"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Rails enclosing Buddhist monuments, with the oldest examples at Buddh Gaya and Bharhut described in detail.",
+    "anchor": "CHAPTER IV. RAILS. CONTENTS. Rails at Bharhut, Muttra, Sanchi, and"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Rock-cut chaitya halls of western and eastern India: façades, roofs, dates, and changing Buddha images.",
+    "anchor": "CHAPTER V. CHAITYA HALLS. CONTENTS. Behar Caves--Western Chaitya Halls, &c."
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Monastery caves and structural viharas, including Nalanda, Nassick, Ajunta, Bagh, Salsette, Ellora and Junir.",
+    "anchor": "CHAPTER VI. VIHARAS,[158] OR MONASTERIES. CONTENTS. Structural Viharas--Bengal and Western"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Gandhara monasteries near Peshawur and Shah Dehri: plans, Corinthian capitals, Buddha figures, and debated dating.",
+    "anchor": "CHAPTER VII. GANDHARA MONASTERIES. CONTENTS. Monasteries at Jamalgiri, Takht-i-Bahi, and"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Ceylon's topes, pillared halls, moonstones and the Bo-tree at Anuradhapura, plus the later ruins at Pollonarua.",
+    "anchor": "CHAPTER VIII. CEYLON. CONTENTS. Introductory--Anuradhapura--Pollonarua. INTRODUCTORY. If the materials existed"
+   },
+   {
+    "i": 10,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Introduction to Jaina architecture, its uncertain early history, and its links with Buddhist and Gandhara forms.",
+    "anchor": "CHAPTER I. INTRODUCTORY. There are few of the problems connected"
+   },
+   {
+    "i": 11,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Arches and domes: horizontal versus radiating construction in Indian and classical building, and corbelled roofing.",
+    "anchor": "CHAPTER II. CONSTRUCTION. CONTENTS. Arches--Domes--Plans--Sikras. ARCHES. Before proceeding to describe"
+   },
+   {
+    "i": 12,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Northern Jaina temple groups at Palitana, Girnar, Mount Abu, Parisnath, Gwalior and Khajuraho.",
+    "anchor": "CHAPTER III. NORTHERN JAINA STYLE. CONTENTS. Palitana--Girnar--Mount Abu--Parisnath--Gualior--Khajurâho. PALITANA. The"
+   },
+   {
+    "i": 13,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Modern Jaina work at Sonaghur and Muktagiri, Jaina caves at Ellora, and mosques converted from temples.",
+    "anchor": "CHAPTER IV. MODERN JAINA STYLE. CONTENTS. Jaina Temple, Delhi--Jaina Caves--Converted"
+   },
+   {
+    "i": 14,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Southern Jaina style: bettus and bastis, serpent and tree worship, colossal statues, and Canara temples.",
+    "anchor": "CHAPTER V. JAINA STYLE IN SOUTHERN INDIA. CONTENTS. Bettus--Bastis. A"
+   },
+   {
+    "i": 15,
+    "label": "Introduction — There Was At All Times For The Last Fifteen Centuries A",
+    "recap": "",
+    "note": "",
+    "anchor": "introduction. There was at all times for the last fifteen"
+   },
+   {
+    "i": 16,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Kashmir: earlier investigators, dating disputes over two anomalous monuments, and the valley's temple sequence.",
+    "anchor": "CHAPTER I. KASHMIR. CONTENTS. Temples--Marttand--Avantipore--Bhaniyar. Although neither so beautiful in"
+   },
+   {
+    "i": 17,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Nepal: Buddhist stupas and chaityas, tiered temples, Hindu settlement, and Thibetan connections.",
+    "anchor": "CHAPTER II. NEPAL. CONTENTS. Stupas or Chaityas--Wooden Temples--Thibet--Temples at Kangra."
+   },
+   {
+    "i": 18,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Dravidian introduction: the region, the question of origin, the three southern kingdoms, and religious history.",
+    "anchor": "CHAPTER I. INTRODUCTORY. The limits within which the Dravidian style"
+   },
+   {
+    "i": 19,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Dravidian rock-cut temples: the Mahavellipore raths, the Kylas at Ellora, Pattadkal, and the economics of excavation.",
+    "anchor": "CHAPTER II. DRAVIDIAN ROCK-CUT TEMPLES. CONTENTS. Mahavellipore--Kylas, Ellora. Although it"
+   },
+   {
+    "i": 20,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Dravidian temples: social causes of temple-building, the Tanjore pagoda, Tiruvalur, and Seringham's enclosures and gopuras.",
+    "anchor": "CHAPTER III. DRAVIDIAN TEMPLES. CONTENTS. Tanjore--Tiruvalur--Seringham--Chillambaram--Ramisseram-- Mádura--Tinnevelly--Combaconum--Conjeveram--Vellore and Peroor--Vijayanagar. When"
+   },
+   {
+    "i": 21,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Southern civil architecture: palaces at Madura, Tanjore and Vijayanagar, and the absence of southern tombs.",
+    "anchor": "CHAPTER IV. CIVIL ARCHITECTURE. CONTENTS. Palaces at Mádura and Tanjore--Garden"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Introduces the Chalukyan style, its uncertain origins, the neglected Nizam's territory, and the temple at Buchropully.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CONTENTS. Temple at Buchropully--Kirti Stambha at Worangul--Temples"
+   },
+   {
+    "i": 23,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Opens the northern or Indo-Aryan style: its geography, origins, and why Mahomedan destruction does not explain its scarcity.",
+    "anchor": "BOOK VI. NORTHERN OR INDO-ARYAN STYLE. CHAPTER I. INTRODUCTORY. CONTENTS."
+   },
+   {
+    "i": 24,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Orissan history and earliest temples, from Parasurameswara and Mukteswara to the Great Temple at Bhuvaneswar.",
+    "anchor": "CHAPTER II. ORISSA. CONTENTS. History--Temples at Bhuvaneswar, Kanaruc, Puri, Jajepur,"
+   },
+   {
+    "i": 25,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Summarises the steady development of the Orissan style, with dates and dimensions.",
+    "anchor": "CONCLUSION. The above may be considered as a somewhat meagre"
+   },
+   {
+    "i": 26,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Dharwar's temples, and dating of the Badami and Ellora caves by inscription, comparison and the Chinese pilgrim.",
+    "anchor": "CHAPTER III. WESTERN INDIA. CONTENTS. Dharwar--Brahmanical Rock-cut Temples. DHARWAR. If"
+   },
+   {
+    "i": 27,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Temples of Central and Northern India: Chandravati, Gualior, Khajuraho, Udaipur, Bindrabun, Bengal and Amritsar.",
+    "anchor": "CHAPTER IV. CENTRAL AND NORTHERN INDIA. CONTENTS. Temples at Gualior,"
+   },
+   {
+    "i": 28,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Rajput cenotaphs, palaces, ghâts, reservoirs and dams, and the decline of Hindu design.",
+    "anchor": "CHAPTER V. CIVIL ARCHITECTURE. CONTENTS. Cenotaphs--Palaces at Gualior, Ambêr, Deeg--Ghâts--Reservoirs--Dams."
+   },
+   {
+    "i": 29,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Opens Indian Saracenic architecture with the early civilisations of Central Asia.",
+    "anchor": "CHAPTER I. INTRODUCTORY. From a very early period in the"
+   },
+   {
+    "i": 30,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Ghazni: Mahmud's tomb, the Somnath gates, and the victory minars.",
+    "anchor": "CHAPTER II. GHAZNI. CONTENTS. Tomb of Mahmúd--Gates of Somnath--Minars on"
+   },
+   {
+    "i": 31,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Pathan architecture at Delhi and Ajmir, the Kutub Minar, and later Pathan tombs.",
+    "anchor": "CHAPTER III. PATHAN STYLE. CONTENTS. Mosque at Old Delhi--Kutub Minar--Tomb"
+   },
+   {
+    "i": 32,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Jaunpore's mosques, where arched and pillared forms sit side by side.",
+    "anchor": "CHAPTER IV. JAUNPORE. CONTENTS. Mosques of Jumma Musjid and Lall"
+   },
+   {
+    "i": 33,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Gujerat: Ahmedabad's mosques and tombs, with provincial buildings at Cambay and Dolka.",
+    "anchor": "CHAPTER V. GUJERAT. CONTENTS. Jumma Musjid and other Mosques at"
+   },
+   {
+    "i": 34,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Malwa: the Great Mosque and tombs at Mandu, the Dhar and Lat mosques, and the Jehaj Mehal.",
+    "anchor": "CHAPTER VI. MALWA. CONTENTS. The Great Mosque at Mandu. CHRONOLOGY."
+   },
+   {
+    "i": 35,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Bengal's brick architecture at Gaur and Maldah, including the Adinah mosque.",
+    "anchor": "CHAPTER VII. BENGAL. CONTENTS. Kudam ul Roussoul Mosque, Gaur--Adinah Mosque,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Deccan: Kalburgah's fully roofed mosque and the Bahmani capitals at Kalburgah and Bidar.",
+    "anchor": "CHAPTER VIII. KALBURGAH. CONTENTS. The Mosque at Kalburgah. CHRONOLOGY. Ala"
+   },
+   {
+    "i": 37,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Bijapur's Jumma Musjid, domed tombs, and audience hall, plus the Scinde tombs.",
+    "anchor": "CHAPTER IX. BIJAPUR. CONTENTS. The Jumma Musjid--Tombs of Ibrahim and"
+   },
+   {
+    "i": 38,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Mogul buildings from Shere Shah and Akbar to the Taj, Delhi palace, Aurungzebe's decline, Lucknow and Junagadh.",
+    "anchor": "CHAPTER X. MOGUL ARCHITECTURE. CONTENTS. Dynasties--Tomb of Mohammad Ghaus, Gualior--Mosque"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Wooden mosques at Srinagar in Kashmir and their links to Orissan and Buddhist forms.",
+    "anchor": "CHAPTER XI. WOODEN ARCHITECTURE. CONTENTS. Mosque of Shah Hamadan, Srinugger."
+   },
+   {
+    "i": 40,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Burmese architecture: Thatun, Prome and Pagan temples, circular dagobas, and wooden monasteries.",
+    "anchor": "CHAPTER I. BURMAH. CONTENTS. Introductory--Ruins of Thatún, Prome, and Pagan--Circular"
+   },
+   {
+    "i": 41,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Siam: pagodas and audience halls at Ayuthia and Bangkok, and the shifting capitals.",
+    "anchor": "CHAPTER II. SIAM. CONTENTS. Pagodas at Ayuthia and Bangkok--Hall of"
+   },
+   {
+    "i": 42,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Java: its history, Boro Buddor, the Brambanam and Mendoet temples, and tree and serpent temples.",
+    "anchor": "CHAPTER III. JAVA. CONTENTS. History--Boro Buddor--Temples at Mendoet and Brambanam--Tree"
+   },
+   {
+    "i": 43,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Cambodia: the rediscovery of its ruins, Nakhon Wat, and the Ongcor cities.",
+    "anchor": "CHAPTER IV. CAMBODIA. CONTENTS. Introductory--Temples of Nakhon Wat, Ongcor Thom,"
+   },
+   {
+    "i": 44,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "China's lack of monuments, explained by religion, social structure and the use of wood.",
+    "anchor": "CHAPTER I. INTRODUCTORY. CHRONOLOGY. Period of Hea B.C. 2100 Woo"
+   },
+   {
+    "i": 45,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "China's pagodas, tombs, pailoos and domestic buildings, with the Great Wall and Japan.",
+    "anchor": "CHAPTER II. PAGODAS. CONTENTS. Temple of the Great Dragon--Buddhist Temples--Taas--Tombs--Pailoos--Domestic"
+   }
+  ]
+ }
+}

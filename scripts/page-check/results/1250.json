@@ -1,0 +1,105 @@
+{
+ "id": "1250",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One fix: the recap for part 6 described a search, but the part opens after they have found their house.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens once they have already found their home; it is not a search",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Crossing the mountains with the Golden One, he searches for a place to live that lies beyond the City's reach.",
+   "new": "Beyond the mountains, he and the Golden One settle in a house left from an ancient age, full of things the City has forgotten.",
+   "anchor": "We are sitting at a table and we are writing"
+  }
+ ],
+ "page": {
+  "hook": "In an underground tunnel by candlelight, a man secretly writes his thoughts, a crime more serious than any the laws name.",
+  "era": "Far future, a collectivist city underground",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "A short, spare book that moves from a cramped, confessional tunnel to open forest and mountains, slow and thoughtful at first, then quicker and more declarative toward the end.",
+  "pace": 3,
+  "cast": [
+   "Equality 7-2521, the narrator, a tall Street Sweeper who secretly studies science",
+   "Liberty 5-3000, the Golden One, a woman of the fields who answers his glances",
+   "International 4-8818, his friend among the Street Sweepers who shares his secret tunnel",
+   "Union 5-3992, a sickly lad of the Street Sweepers' brigade",
+   "Collective 0-0009, the oldest and wisest member of the World Council of Scholars",
+   "Fraternity 9-3452, a Scholar who scorns those who think alone"
+  ],
+  "themes": [
+   "individualism",
+   "freedom",
+   "conformity",
+   "reason",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Writing Against the Law",
+    "recap": "A man secretly writes down his thoughts, knowing that thinking alone and keeping words no one else may read is the gravest sin in his world.",
+    "note": "",
+    "anchor": "It is a sin to write this. It is a"
+   },
+   {
+    "i": 1,
+    "label": "The Golden One",
+    "recap": "A Street Sweeper is drawn to a woman he glimpses in the fields, and their forbidden exchanges begin at the hedge.",
+    "note": "",
+    "anchor": "Liberty 5-3000... Liberty five-three thousand ... Liberty 5-3000.... We wish"
+   },
+   {
+    "i": 2,
+    "label": "Experiments in Secret",
+    "recap": "Working alone with a dead frog and bits of metal, he stumbles on something new and keeps it hidden along with his buried work.",
+    "note": "",
+    "anchor": "We, Equality 7-2521, have discovered a new power of nature."
+   },
+   {
+    "i": 3,
+    "label": "Late From the Tunnel",
+    "recap": "Returning late from his hidden tunnel, he is questioned by the Judges about where he has been, and he will not say.",
+    "note": "",
+    "anchor": "We have not written for thirty days. For thirty days"
+   },
+   {
+    "i": 4,
+    "label": "Before the Scholars",
+    "recap": "Carrying a glass box that holds his discovery, he goes before the World Council of Scholars, hoping to be welcomed as a gift to men.",
+    "note": "",
+    "anchor": "It is dark here in the forest. The leaves rustle"
+   },
+   {
+    "i": 5,
+    "label": "A New Morning",
+    "recap": "Alone in the forest, away from the City and its rules, he finds out what it is to live by his own will.",
+    "note": "",
+    "anchor": "It has been a day of wonder, this, our first"
+   },
+   {
+    "i": 6,
+    "label": "Beyond the Mountains",
+    "recap": "Crossing the mountains with the Golden One, he searches for a place to live that lies beyond the City's reach.",
+    "note": "",
+    "anchor": "We are sitting at a table and we are writing"
+   },
+   {
+    "i": 7,
+    "label": "Reading the Old Books",
+    "recap": "Among old books left behind from an earlier age, he thinks over who he and the Golden One are and what they must build.",
+    "note": "",
+    "anchor": "It was when I read the first of the books"
+   }
+  ]
+ }
+}

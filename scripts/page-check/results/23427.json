@@ -1,0 +1,324 @@
+{
+ "id": "23427",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Notes for chapters XVIII–XXI were shifted two chapters ahead, several notes were empty, one title was a sentence fragment, and the appendix chapters reused 'Chapter I/II'.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "Butler explains why he numbers his books, as musicians number their works.",
+   "anchor": "PREFACE. Contrary to the advice of my friends, who caution"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from mid-chapter",
+   "index": 12,
+   "part_field": "label",
+   "old": "Conclusion — We Find Passages Which Show A Clear Apprehension Of Facts",
+   "new": "Chapter XI (continued)",
+   "anchor": "conclusion. We find passages which show a clear apprehension of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter",
+   "index": 19,
+   "part_field": "note",
+   "old": "Argues natural selection is a confused means of modification, equivalent to conditions of existence.",
+   "new": "Weighs the evolution theories of Patrick Matthew, Etienne and Isidore Geoffroy St. Hilaire, and Herbert Spencer.",
+   "anchor": "CHAPTER XVIII. MR. PATRICK MATTHEW, MM. ETIENNE AND ISIDORE GEOFFROY ST. HILAIRE, AND MR. HERBERT SPENCER. The same complaint must"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter",
+   "index": 20,
+   "part_field": "note",
+   "old": "Defends Butler's criticism of the term natural selection, quoting Mivart's objections at length.",
+   "new": "Compares the older purposive evolution of Buffon, Erasmus Darwin and Lamarck with that of Darwin and Wallace.",
+   "anchor": "CHAPTER XIX. MAIN POINTS OF AGREEMENT AND OF DIFFERENCE BETWEEN THE OLD AND NEW THEORIES OF EVOLUTION. Having put before"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes a later chapter",
+   "index": 21,
+   "part_field": "note",
+   "old": "Works through the Madeira beetle case; closes the main text with notes on longevity and rudimentary organs.",
+   "new": "Questions what Darwin means by calling natural selection a means of modification.",
+   "anchor": "CHAPTER XX. NATURAL SELECTION CONSIDERED AS A MEANS OF MODIFICATION. THE CONFUSION WHICH THIS EXPRESSION OCCASIONS. When Mr. Darwin says"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the appendix, not this chapter",
+   "index": 22,
+   "part_field": "note",
+   "old": "Appendix material: hostile reviews of the book with Butler's replies, and discussion of Rome and Pantheism.",
+   "new": "Follows Darwin's defence of the term natural selection and Mivart's objections to it.",
+   "anchor": "CHAPTER XXI. MR. DARWIN'S DEFENCE OF THE EXPRESSION, NATURAL SELECTION--PROFESSOR MIVART AND NATURAL SELECTION. So"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 23,
+   "part_field": "note",
+   "old": "",
+   "new": "Uses the Madeira beetles to contrast Lamarck's evolution with Darwin's, then concludes the main argument.",
+   "anchor": "CHAPTER XXII. THE CASE OF THE MADEIRA BEETLES AS ILLUSTRATING THE DIFFERENCE BETWEEN THE EVOLUTION OF LAMARCK AND OF MR. CHARLES DARWIN--CONCLUSION. An island of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "appendix chapter repeats an earlier chapter title",
+   "index": 24,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Appendix, Chapter I",
+   "anchor": "CHAPTER I. REVIEWS OF 'EVOLUTION, OLD AND NEW.' Those who"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 24,
+   "part_field": "note",
+   "old": "",
+   "new": "Appendix: reviews of the book, with Butler's brief replies.",
+   "anchor": "CHAPTER I. REVIEWS OF 'EVOLUTION, OLD AND NEW.' Those who"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "appendix chapter repeats an earlier chapter title",
+   "index": 25,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Appendix, Chapter II",
+   "anchor": "CHAPTER II. ROME AND PANTHEISM. Evolution would after all be"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 25,
+   "part_field": "note",
+   "old": "",
+   "new": "Appendix: how evolution bears on religion, the Church of Rome and Pantheism.",
+   "anchor": "CHAPTER II. ROME AND PANTHEISM. Evolution would after all be"
+  }
+ ],
+ "page": {
+  "hook": "A sharp Victorian argument about evolution, pitting older naturalists against Darwin, by an author who admires him yet feels he treated him badly.",
+  "era": "Britain, 1880s evolution debate",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, argumentative and ornate, with long quotations and sharp asides that keep the pace slow and unhurried rather than driven by events.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "evolution",
+   "design",
+   "heredity",
+   "science",
+   "criticism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. Contrary to the advice of my friends, who caution"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Asks whether organs show design; Haeckel, Clifford and Darwin deny purpose, Sir William Thomson dissents.",
+    "anchor": "CHAPTER I. STATEMENT OF THE QUESTION. CURRENT OPINION ADVERSE TO TELEOLOGY. Of all the questions"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Weighs Paley's watch and neck-joint arguments for design, and Fontenelle's view that true theories make themselves.",
+    "anchor": "CHAPTER II THE TELEOLOGY OF PALEY AND THE THEOLOGIANS. Let"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Finds Paley's designer empty and places design within the organism itself, citing Lewes on embryology.",
+    "anchor": "CHAPTER III. IMPOTENCE OF PALEY'S CONCLUSION. THE TELEOLOGY OF THE EVOLUTIONIST. Though the ideas of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues early evolutionists wrongly rejected purpose; heredity and habit explain rudimentary organs.",
+    "anchor": "CHAPTER IV. FAILURE OF THE FIRST EVOLUTIONISTS TO SEE THEIR POSITION AS TELEOLOGICAL. It follows"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Shows purpose building step by step, from amoeba to swimming bird; Butler distances himself from Von Hartmann.",
+    "anchor": "CHAPTER V. THE TELEOLOGICAL EVOLUTION OF ORGANISM--THE PHILOSOPHY OF THE UNCONSCIOUS. I have stated the"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Outlines the book's plan and six phases of evolutionary thought, from ancient ideas to modern Darwinism.",
+    "anchor": "CHAPTER VI. SCHEME OF THE REMAINDER OF THE WORK. HISTORICAL SKETCH OF THE THEORY OF EVOLUTION. I have long felt"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Pre-Buffon writers from Bacon to Raleigh, and Goethe, Treviranus and Oken, judged minor contributors.",
+    "anchor": "CHAPTER VII. PRE-BUFFONIAN EVOLUTION, AND SOME GERMAN WRITERS. Let us"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Buffon's biography: his family, a son guillotined, and his remark that style is the man.",
+    "anchor": "CHAPTER VIII. BUFFON--MEMOIR. Buffon, says M. Flourens, was born at"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Buffon's classification by usefulness, and Butler's reading of his work as deliberately ironic.",
+    "anchor": "CHAPTER IX. BUFFON'S METHOD--THE IRONICAL CHARACTER OF HIS WORK. Buffon's"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Rebuts charges that Buffon wavered on species; faults Isidore Geoffroy and shows Buffon favoured mutability.",
+    "anchor": "CHAPTER X. SUPPOSED FLUCTUATIONS OF OPINION--CAUSES OR MEANS OF THE TRANSFORMATION OF SPECIES. Enough, perhaps,"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Long Buffon quotations on mutability, animal reason, the brain, hybrids, dogs and fecundity.",
+    "anchor": "CHAPTER XI. BUFFON--FULLER QUOTATIONS. Let us now proceed to those"
+   },
+   {
+    "i": 12,
+    "label": "Conclusion — We Find Passages Which Show A Clear Apprehension Of Facts",
+    "recap": "",
+    "note": "Buffon's passages show clear insight into facts, set against others denying animal memory and reason.",
+    "anchor": "conclusion. We find passages which show a clear apprehension of"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Biographical sketch of Erasmus Darwin's early life, character, marriage and anecdotes.",
+    "anchor": "CHAPTER XII. SKETCH OF DR. ERASMUS DARWIN'S LIFE. Proceeding now"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Reviews Darwin's reputation, his views on instinct, and his theory of plant sensation.",
+    "anchor": "CHAPTER XIII. PHILOSOPHY OF DR. ERASMUS DARWIN. Considering the wide"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Quotes Zoonomia on embryonic development, reproduction, and modification by desire and use.",
+    "anchor": "CHAPTER XIV. FULLER QUOTATIONS FROM THE 'ZOONOMIA.' The following are"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Memoir of Lamarck's military youth, botany, zoology professorship and old age.",
+    "anchor": "CHAPTER XV. MEMOIR OF LAMARCK. I take the following memoir"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Lamarck's late conversion to evolution, his neglect, and comparisons with Buffon and Darwin.",
+    "anchor": "CHAPTER XVI. GENERAL MISCONCEPTION CONCERNING LAMARCK--HIS PHILOSOPHICAL POSITION. \"If Cuvier,\""
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Summarises Lamarck's Philosophie Zoologique on classification, environment, use and disuse, and man's origin.",
+    "anchor": "CHAPTER XVII. SUMMARY OF THE 'PHILOSOPHIE ZOOLOGIQUE.' The first part"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Argues natural selection is a confused means of modification, equivalent to conditions of existence.",
+    "anchor": "CHAPTER XVIII. MR. PATRICK MATTHEW, MM. ETIENNE AND ISIDORE GEOFFROY ST. HILAIRE, AND MR. HERBERT SPENCER. The same complaint must"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Defends Butler's criticism of the term natural selection, quoting Mivart's objections at length.",
+    "anchor": "CHAPTER XIX. MAIN POINTS OF AGREEMENT AND OF DIFFERENCE BETWEEN THE OLD AND NEW THEORIES OF EVOLUTION. Having put before"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Works through the Madeira beetle case; closes the main text with notes on longevity and rudimentary organs.",
+    "anchor": "CHAPTER XX. NATURAL SELECTION CONSIDERED AS A MEANS OF MODIFICATION. THE CONFUSION WHICH THIS EXPRESSION OCCASIONS. When Mr. Darwin says"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Appendix material: hostile reviews of the book with Butler's replies, and discussion of Rome and Pantheism.",
+    "anchor": "CHAPTER XXI. MR. DARWIN'S DEFENCE OF THE EXPRESSION, NATURAL SELECTION--PROFESSOR MIVART AND NATURAL SELECTION. So"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXII. THE CASE OF THE MADEIRA BEETLES AS ILLUSTRATING THE DIFFERENCE BETWEEN THE EVOLUTION OF LAMARCK AND OF MR. CHARLES DARWIN--CONCLUSION. An island of"
+   },
+   {
+    "i": 24,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I. REVIEWS OF 'EVOLUTION, OLD AND NEW.' Those who"
+   },
+   {
+    "i": 25,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II. ROME AND PANTHEISM. Evolution would after all be"
+   }
+  ]
+ }
+}

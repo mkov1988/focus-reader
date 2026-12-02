@@ -1,0 +1,92 @@
+{
+ "id": "27478",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were cut off and their notes were missing. The rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 1,
+   "part_field": "label",
+   "old": "Part II — (Pp. 23-43) Treats Of The Relation Between Philosophy And",
+   "new": "Opus Majus, Part II: Philosophy and Theology",
+   "anchor": "Part II. (pp. 23-43) treats of the relation between philosophy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Roger Bacon's view that all true wisdom lies in Scripture and that philosophy should lead to knowledge of God.",
+   "anchor": "Part II. (pp. 23-43) treats of the relation between philosophy"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off mid-phrase",
+   "index": 2,
+   "part_field": "label",
+   "old": "Part VI — (Pp. 445-477) Treats Of Experimental Science, _domina Omnium",
+   "new": "Opus Majus, Part VI: Experimental Science",
+   "anchor": "Part VI. (pp. 445-477) treats of experimental science, _domina omnium"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Roger Bacon's case that experience, not argument alone, gives certain knowledge.",
+   "anchor": "Part VI. (pp. 445-477) treats of experimental science, _domina omnium"
+  }
+ ],
+ "page": {
+  "hook": "The 1911 encyclopaedia's third volume, covering entries from Austria, Lower through to Bacon, with each article signed by its expert contributor.",
+  "era": "Written in 1910s England",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "Encyclopedia",
+   "Contributors",
+   "Philosophy",
+   "Science"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume III",
+    "recap": "",
+    "note": "Front matter: a list of contributor initials, their biographies, and the articles each signed.",
+    "anchor": "VOLUME III AUSTRIA LOWER to BISECTRIX [E-Text Edition of Volume"
+   },
+   {
+    "i": 1,
+    "label": "Part II — (Pp. 23-43) Treats Of The Relation Between Philosophy And",
+    "recap": "",
+    "note": "",
+    "anchor": "Part II. (pp. 23-43) treats of the relation between philosophy"
+   },
+   {
+    "i": 2,
+    "label": "Part VI — (Pp. 445-477) Treats Of Experimental Science, _domina Omnium",
+    "recap": "",
+    "note": "",
+    "anchor": "Part VI. (pp. 445-477) treats of experimental science, _domina omnium"
+   }
+  ]
+ }
+}

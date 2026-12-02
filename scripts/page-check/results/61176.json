@@ -1,0 +1,83 @@
+{
+ "id": "61176",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1's title and note were cut off, the Preface note was empty, and the era stopped too early.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off quotation fragment",
+   "index": 1,
+   "part_field": "label",
+   "old": "Conclusion — “The Great Synod Has Strictly Forbidden To Bishop, Priest,",
+   "new": "The Council of Nicaea and After",
+   "anchor": "conclusion. “The Great Synod has strictly forbidden to bishop, priest,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is cut off mid-sentence and starts before this part's text",
+   "index": 1,
+   "part_field": "note",
+   "old": "Traces asceticism from early Judaism and Buddhism through Paul and the ante-Nicene church to Nicaea, then follows celibacy law and its resistance through the",
+   "new": "Picks up at the Nicene canon on resident women and follows clerical celibacy law, and resistance to it, through the later centuries.",
+   "anchor": "conclusion. “The Great Synod has strictly forbidden to bishop, priest,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "the note is empty",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The author explains why he wrote this history of celibacy and why it matters now.",
+   "anchor": "PREFACE. The following work was written several years since, simply"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book runs past the Middle Ages through the Reformation and Trent",
+   "old": "Early Christian church to medieval Europe",
+   "new": "Early church to nineteenth century"
+  }
+ ],
+ "page": {
+  "hook": "A historian traces how the Christian church came to require celibacy of its priests, century by century.",
+  "era": "Early Christian church to medieval Europe",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "grim"
+  ],
+  "pacing": "Dense, scholarly and expository, moving through councils, decrees and regions in long footnoted paragraphs, with occasional vivid anecdotes breaking up an otherwise slow, talky argument.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "celibacy",
+   "church",
+   "reform",
+   "marriage",
+   "power"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. The following work was written several years since, simply"
+   },
+   {
+    "i": 1,
+    "label": "Conclusion — “The Great Synod Has Strictly Forbidden To Bishop, Priest,",
+    "recap": "",
+    "note": "Traces asceticism from early Judaism and Buddhism through Paul and the ante-Nicene church to Nicaea, then follows celibacy law and its resistance through the",
+    "anchor": "conclusion. “The Great Synod has strictly forbidden to bishop, priest,"
+   }
+  ]
+ }
+}

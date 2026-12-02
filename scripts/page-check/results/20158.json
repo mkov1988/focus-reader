@@ -1,0 +1,146 @@
+{
+ "id": "20158",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two recaps gave away outcomes (the brothers' deaths in Chillon, Faliero's trial and sentence), and the Manfred recap wrongly implied the play runs past three acts.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the brothers' deaths in the poem",
+   "index": 1,
+   "part_field": "recap",
+   "old": "After a historical note on the Genevan patriot Bonivard, a prisoner in Chillon castle recounts in his own voice his years in the dungeon and his brothers' deaths.",
+   "new": "After a historical note on the Genevan patriot Bonivard, a prisoner in Chillon castle recounts in his own voice his years chained in the dungeon beside his brothers.",
+   "anchor": "For the first two years he was lodged in a room near the governor's"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Manfred has only three acts and all of them fall in this part",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A dramatic poem, with its introduction, about a solitary nobleman haunted by guilt who calls on spirits among the Alps; the first three acts are here.",
+   "new": "A dramatic poem about a solitary nobleman haunted by guilt who calls on spirits among the Alps.",
+   "anchor": "The Moon is rising broad, and round, and bright;"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the conspiracy fails and the Doge is tried and sentenced",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A historical tragedy, with Byron's preface, about the aged Doge who joins a conspiracy against the Venetian Senate; the trial and sentence follow.",
+   "new": "A historical tragedy, with Byron's preface, about the aged Doge who joins a conspiracy against the Venetian Senate.",
+   "anchor": "I am before the hour, the hour whose voice,"
+  }
+ ],
+ "page": {
+  "hook": "Byron's fourth volume gathers mature poems written in Switzerland and Italy between 1816 and 1823, including Manfred and Mazeppa.",
+  "era": "Switzerland and Italy, 1816-1823",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "tragic"
+  ],
+  "pacing": "Learned prose notes alternate with poems and verse plays at a measured pace, with brisker stretches in the narrative poems and the closing comic dialogue.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "exile",
+   "love",
+   "power",
+   "mortality"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface",
+    "recap": "The editor explains that the volume gathers long and occasional poems Byron wrote abroad between 1816 and 1821.",
+    "note": "",
+    "anchor": "The poems included in this volume consist of thirteen longer or more"
+   },
+   {
+    "i": 1,
+    "label": "The Prisoner of Chillon",
+    "recap": "After a historical note on the Genevan patriot Bonivard, a prisoner in Chillon castle recounts in his own voice his years in the dungeon and his brothers' deaths.",
+    "note": "",
+    "anchor": "For the first two years he was lodged in a room near the governor's"
+   },
+   {
+    "i": 2,
+    "label": "Manfred",
+    "recap": "A dramatic poem, with its introduction, about a solitary nobleman haunted by guilt who calls on spirits among the Alps; the first three acts are here.",
+    "note": "",
+    "anchor": "The Moon is rising broad, and round, and bright;"
+   },
+   {
+    "i": 3,
+    "label": "The Lament of Tasso",
+    "recap": "The poet Tasso, confined for years in a Ferrara cell, laments his suffering and his love for Leonora.",
+    "note": "",
+    "anchor": "Long years!--It tries the thrilling frame to bear"
+   },
+   {
+    "i": 4,
+    "label": "Beppo",
+    "recap": "A light, chatty Venetian tale in stanzas about Carnival, a wife whose husband has been long absent, and her attentive escort.",
+    "note": "",
+    "anchor": "'Tis known, at least it should be, that throughout All countries of the Catholic"
+   },
+   {
+    "i": 5,
+    "label": "Mazeppa",
+    "recap": "After the defeat at Poltava, the wounded King Charles XII asks the old Cossack hetman Mazeppa to tell the story of his youth.",
+    "note": "",
+    "anchor": "Around a slaughtered army lay, No more to combat and to bleed."
+   },
+   {
+    "i": 6,
+    "label": "The Prophecy of Dante",
+    "recap": "The exiled Dante speaks of Florence and foretells the sorrows and hopes of Italy.",
+    "note": "",
+    "anchor": "Once more in Man's frail world! which I had left"
+   },
+   {
+    "i": 7,
+    "label": "Morgante Maggiore",
+    "recap": "Byron's introduction and translation of Pulci's first canto, in which the paladin Orlando meets monks harassed by giants.",
+    "note": "",
+    "anchor": "There being a want of water in the place,"
+   },
+   {
+    "i": 8,
+    "label": "Marino Faliero, Doge of Venice",
+    "recap": "A historical tragedy, with Byron's preface, about the aged Doge who joins a conspiracy against the Venetian Senate; the trial and sentence follow.",
+    "note": "",
+    "anchor": "I am before the hour, the hour whose voice,"
+   },
+   {
+    "i": 9,
+    "label": "The Vision of Judgment",
+    "recap": "A satire on the laureate Southey's poem in which Saint Peter and Satan dispute the soul of the dead King George III.",
+    "note": "",
+    "anchor": "But ere he could return to his repose, A Cherub flapped his right wing"
+   },
+   {
+    "i": 10,
+    "label": "Poems on Rogers and Venice",
+    "recap": "Shorter pieces including the Moorish ballad of Alhama, a midnight view of Venice, and verses mocking Samuel Rogers, with footnotes.",
+    "note": "",
+    "anchor": "Byron seems to have been more than usually provocative and"
+   },
+   {
+    "i": 11,
+    "label": "The Blues",
+    "recap": "A two-part comic verse dialogue in which literary society gossips at a lecture and at a luncheon.",
+    "note": "",
+    "anchor": "I know it too well, and have worn out my patience"
+   }
+  ]
+ }
+}
