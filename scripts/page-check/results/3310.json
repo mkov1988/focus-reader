@@ -1,0 +1,351 @@
+{
+ "id": "3310",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook wrongly framed the book as the travelers' own account, and one part title was cut off.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "Presents the book as the two travelers' story; it is Sewell's history, with their chronicles translated",
+   "old": "Two Portuguese travelers witness a vanished Indian empire at the height of its glittering power.",
+   "new": "A history of southern India's Vijayanagar empire, with the first English translations of two Portuguese eyewitness chronicles of its splendour."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Title is cut off mid-quotation",
+   "index": 42,
+   "part_field": "label",
+   "old": "Chapter II — \"Going The Next Morning To The Palace-Stairs, We Saw",
+   "new": "Chapter II",
+   "anchor": "chapter ii. \"Going the next Morning to the Palace-Stairs, we"
+  }
+ ],
+ "page": {
+  "hook": "Two Portuguese travelers witness a vanished Indian empire at the height of its glittering power.",
+  "era": "medieval southern India",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "contemplative",
+   "grim"
+  ],
+  "pacing": "Plain, scholarly and talky, with long quoted chronicle passages, dense dates and lists of names that move steadily through sources rather than scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "empire",
+   "history",
+   "war",
+   "succession",
+   "Portuguese"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Describes the Paris manuscripts of the Nuniz and Paes chronicles and how copies were likely made for Barros.",
+    "anchor": "Preface The two Portuguese chronicles, a translation of which into"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Sets the 1336 founding against Muslim invasions of the south and examines Muhammad Taghlaq, linked to the city's origins.",
+    "anchor": "Introduction Introductory remarks -- Sources of information -- Sketch of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Traces rival founding legends, the capture of Anegundi, and the rise of Harihara and Bukka.",
+    "anchor": "CHAPTER 2 Origin of the Empire (A.D. 1316) Muhammad's capture"
+   },
+   {
+    "i": 3,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Covers the first kings' reigns, the Bahmani kingdom's founding, and Sultan Mujahid's war and death.",
+    "anchor": "CHAPTER 3 The First Kings (A.D. 1336 to 1379) Rapid"
+   },
+   {
+    "i": 4,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Covers Harihara II, Bukka II, and Firuz Shah's war against Vijayanagar, ending in a treaty.",
+    "anchor": "CHAPTER 4 Growth of the Empire (A.D. 1379 to 1406)"
+   },
+   {
+    "i": 5,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Recounts Deva Raya I's pursuit of a farmer's daughter, the resulting war, and the sultan's marriage demand.",
+    "anchor": "CHAPTER 5 Deva Raya I. (A.D. 1406 to 1419) The"
+   },
+   {
+    "i": 6,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Covers Deva Raya II's wars with Firuz and Ahmad Shah, and the attempt on his life.",
+    "anchor": "CHAPTER 6 Deva Raya II. (A.D. 1419 to 1444 or"
+   },
+   {
+    "i": 7,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Describes the capital through Conti's and Abdur Razzak's accounts: walls, bazaars, and festivals.",
+    "anchor": "CHAPTER 7 The City of Vijayanagar in the Reign of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Traces the chaos after Deva Raya II, the Bahmani kingdom's breakup, and Nikitin's account of the Deccan.",
+    "anchor": "CHAPTER 8 Close of the First Dynasty (A.D. 1449 to"
+   },
+   {
+    "i": 9,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "Covers Narasimha's usurpation, conflicting accounts by Firishtah and Nuniz, and early Portuguese arrivals in India.",
+    "anchor": "CHAPTER 9 The First Kings of the Second Dynasty (A.D."
+   },
+   {
+    "i": 10,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Introduces Krishna Deva Raya, his character, Portuguese dealings at Goa, and his early eastern conquests.",
+    "anchor": "CHAPTER 10 The Reign of Krishna Deva Raya (A.D. 1509"
+   },
+   {
+    "i": 11,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Opens the Raichur campaign and argues the battle's date from Paes's festival evidence.",
+    "anchor": "CHAPTER 11 The Siege and Battle of Raichur, and Close"
+   },
+   {
+    "i": 12,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "Covers Krishna Deva's temples, irrigation works, the Narasimha statue, and his dated inscriptions.",
+    "anchor": "CHAPTER 12 The Buildings, Works, and Inscriptions of Krishna Deva"
+   },
+   {
+    "i": 13,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Covers Achyuta's reign, Asada Khan's dealings with Bijapur and the Portuguese, and Firishtah's court account.",
+    "anchor": "CHAPTER 13 The Reign of Achyuta Raya Achyuta Raya --"
+   },
+   {
+    "i": 14,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "Covers Sadasiva's nominal reign, Rama Raya's arrogance, the league of Muslim kings, and Talikota.",
+    "anchor": "CHAPTER 14 The Beginning of the End Reign of Sadasiva"
+   },
+   {
+    "i": 15,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "Covers the destruction of Vijayanagar, Federici's and Couto's evidence, and the decline of Portuguese trade.",
+    "anchor": "CHAPTER 15 Destruction of Vijayanagar (A.D. 1565) Arrogance of Rama"
+   },
+   {
+    "i": 16,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "Covers the third dynasty's genealogy, later Muslim conquests, and the empire's decline.",
+    "anchor": "CHAPTER 16 The Third Dynasty Genealogy -- The Muhammadan States"
+   },
+   {
+    "i": 17,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "Covers Barradas's 1616 letter on a succession dispute at Chandragiri and later kings' records.",
+    "anchor": "CHAPTER 17 The Story of Barradas (1614) Chandragiri in 1614"
+   },
+   {
+    "i": 18,
+    "label": "Chapter 1",
+    "recap": "",
+    "note": "Delhi's ruler defeats the Bisnaga king, who kills his own family before the fortress falls.",
+    "anchor": "CHAPTER 1 Copy and Summary of a Chronicle of the"
+   },
+   {
+    "i": 19,
+    "label": "Chapter 2",
+    "recap": "",
+    "note": "Delhi's ruler leaves a Moorish governor in the conquered lands, then returns home.",
+    "anchor": "CHAPTER 2 Origin of the Empire (A.D. 1316) Muhammad's capture"
+   },
+   {
+    "i": 20,
+    "label": "Chapter 3",
+    "recap": "",
+    "note": "Six captured officials choose a new king, Deorao, from among themselves.",
+    "anchor": "CHAPTER 3 The First Kings (A.D. 1336 to 1379) Rapid"
+   },
+   {
+    "i": 21,
+    "label": "Chapter 4",
+    "recap": "",
+    "note": "Deorao founds Bisnaga after a hare episode; the chronicle lists the kings who follow.",
+    "anchor": "CHAPTER 4 Growth of the Empire (A.D. 1379 to 1406)"
+   },
+   {
+    "i": 22,
+    "label": "Chapter 5",
+    "recap": "",
+    "note": "Crisnarao takes a fortress, wins a river battle, and campaigns into Orya.",
+    "anchor": "CHAPTER 5 Deva Raya I. (A.D. 1406 to 1419) The"
+   },
+   {
+    "i": 23,
+    "label": "Chapter 6",
+    "recap": "",
+    "note": "Crisnarao diverts a river to take Catuir, then sends Salvatinea to govern Comdovy.",
+    "anchor": "CHAPTER 6 Deva Raya II. (A.D. 1419 to 1444 or"
+   },
+   {
+    "i": 24,
+    "label": "Chapter 7",
+    "recap": "",
+    "note": "Crisnarao plans to take Rachol after a Moor flees with money from Goa.",
+    "anchor": "CHAPTER 7 The City of Vijayanagar in the Reign of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter 8",
+    "recap": "",
+    "note": "Describes the royal camp at Rachol: its order, markets, and supplies.",
+    "anchor": "CHAPTER 8 Close of the First Dynasty (A.D. 1449 to"
+   },
+   {
+    "i": 26,
+    "label": "Chapter 9",
+    "recap": "",
+    "note": "The Ydallcao crosses the river, and his army is routed in battle.",
+    "anchor": "CHAPTER 9 The First Kings of the Second Dynasty (A.D."
+   },
+   {
+    "i": 27,
+    "label": "Chapter 10",
+    "recap": "",
+    "note": "Spoils, cremation of the dead, and Figueiredo's musketry against Rachol's walls.",
+    "anchor": "CHAPTER 10 The Reign of Krishna Deva Raya (A.D. 1509"
+   },
+   {
+    "i": 28,
+    "label": "Chapter 11",
+    "recap": "",
+    "note": "Rachol's defenders surrender, and the king grants them quarter.",
+    "anchor": "CHAPTER 11 The Siege and Battle of Raichur, and Close"
+   },
+   {
+    "i": 29,
+    "label": "Chapter 12",
+    "recap": "",
+    "note": "The king enters Rachol, holds feasts, and warns rival lords who threaten him.",
+    "anchor": "CHAPTER 12 The Buildings, Works, and Inscriptions of Krishna Deva"
+   },
+   {
+    "i": 30,
+    "label": "Chapter 13",
+    "recap": "",
+    "note": "Refugees leave Rachol with the king's help; he returns to Bisnaga.",
+    "anchor": "CHAPTER 13 The Reign of Achyuta Raya Achyuta Raya --"
+   },
+   {
+    "i": 31,
+    "label": "Chapter 14",
+    "recap": "",
+    "note": "Ydallcao's envoy Matucotam presents his master's grievances to the king.",
+    "anchor": "CHAPTER 14 The Beginning of the End Reign of Sadasiva"
+   },
+   {
+    "i": 32,
+    "label": "Chapter 15",
+    "recap": "",
+    "note": "The king demands homage; the Ydallcao's evasive answer prompts a meeting.",
+    "anchor": "CHAPTER 15 Destruction of Vijayanagar (A.D. 1565) Arrogance of Rama"
+   },
+   {
+    "i": 33,
+    "label": "Chapter 16",
+    "recap": "",
+    "note": "Acadacao secures the execution of Salabatacao and flees to Bilgao.",
+    "anchor": "CHAPTER 16 The Third Dynasty Genealogy -- The Muhammadan States"
+   },
+   {
+    "i": 34,
+    "label": "Chapter 17",
+    "recap": "",
+    "note": "The king misses the Ydallcao, sacks Culbergura, and installs a Daquem king.",
+    "anchor": "CHAPTER 17 The Story of Barradas (1614) Chandragiri in 1614"
+   },
+   {
+    "i": 35,
+    "label": "Chapter 18",
+    "recap": "",
+    "note": "Crisnarao abdicates, his son dies, and the minister's family is imprisoned.",
+    "anchor": "CHAPTER 18 How this King, during his own lifetime, raised"
+   },
+   {
+    "i": 36,
+    "label": "Chapter 19",
+    "recap": "",
+    "note": "The Ydallcao attacks Rachol, and Crisnarao plans war over Bilgao.",
+    "anchor": "CHAPTER 19 How the Ydallcao came against Rachol, and did"
+   },
+   {
+    "i": 37,
+    "label": "Chapter 20",
+    "recap": "",
+    "note": "Achetarao succeeds, and a weak king makes a costly peace with the Ydallcao.",
+    "anchor": "CHAPTER 20 How on the death of Crisnarao his brother"
+   },
+   {
+    "i": 38,
+    "label": "Chapter 21",
+    "recap": "",
+    "note": "Describes the royal household, wives, guards, and the captains' revenues.",
+    "anchor": "CHAPTER 21 Of the manner of attendance on these kings,"
+   },
+   {
+    "i": 39,
+    "label": "Chapter 22",
+    "recap": "",
+    "note": "Describes the Salaam, the nine-day festival, horse-stables, and royal punishments.",
+    "anchor": "CHAPTER 22 Of the manner in which obeisance is done"
+   },
+   {
+    "i": 40,
+    "label": "Chapter 23",
+    "recap": "",
+    "note": "Brahman death rites, cremation, and the custom of wives burning themselves.",
+    "anchor": "CHAPTER 23 Of the ceremonies practised at the death of"
+   },
+   {
+    "i": 41,
+    "label": "Chapter C",
+    "recap": "",
+    "note": "Lists Portuguese viceroys and governors of Goa from 1505 to 1568.",
+    "anchor": "CHAPTER C Portuguese Viceroys and Governors of Goa (A.D. 1505"
+   },
+   {
+    "i": 42,
+    "label": "Chapter II — \"Going The Next Morning To The Palace-Stairs, We Saw",
+    "recap": "",
+    "note": "Fryer's account of Goa's Inquisition, its meat rules, and punishments.",
+    "anchor": "chapter ii. \"Going the next Morning to the Palace-Stairs, we"
+   }
+  ]
+ }
+}

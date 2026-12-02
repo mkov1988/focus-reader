@@ -1,0 +1,133 @@
+{
+ "id": "46921",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 0 recap mentioned the edition, and the voice was wrongly given as third-person.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions the translation and edition",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The editor sketches Pascal's family, his two conversions, the Port Royal circle that shaped him, and the translation behind this edition.",
+   "new": "The editor sketches Pascal's family, his two conversions, and the Port Royal circle that shaped him.",
+   "anchor": "Those to whom the Life of Pascal and the Story"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "fragmentary notes, often in Pascal's own 'I', not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  }
+ ],
+ "page": {
+  "hook": "The scattered thoughts of a mathematical genius wrestling with faith, doubt, and the misery and greatness of man.",
+  "era": "17th-century France",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Fragmentary and aphoristic, the book jumps between sharp one-line thoughts, scriptural quotations and longer reasoned arguments, with little narrative drive, so it reads slowly.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "faith",
+   "reason",
+   "misery",
+   "wager",
+   "prophecy"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface and Pascal's Life",
+    "recap": "The editor sketches Pascal's family, his two conversions, the Port Royal circle that shaped him, and the translation behind this edition.",
+    "note": "",
+    "anchor": "Those to whom the Life of Pascal and the Story"
+   },
+   {
+    "i": 1,
+    "label": "Man Between Two Infinities",
+    "recap": "Man is placed between the vast universe and the infinitely small, unable to grasp either extreme, and urged toward humility.",
+    "note": "",
+    "anchor": "This is where our intuitive knowledge leads us. If it"
+   },
+   {
+    "i": 2,
+    "label": "Justice, Custom, and Power",
+    "recap": "Pascal argues that justice shifts with climate and custom, so law rests on habit and force rather than on reason.",
+    "note": "",
+    "anchor": "On what shall man found the economy of the world"
+   },
+   {
+    "i": 3,
+    "label": "Seeking Happiness Without Faith",
+    "recap": "All people seek happiness, yet none without faith has found it; the section asks whether reason can reach God and offers the wager.",
+    "note": "",
+    "anchor": "All men seek happiness. To this there is no exception,"
+   },
+   {
+    "i": 4,
+    "label": "Prophecies as Proof",
+    "recap": "Jewish prophecies, carried by one people for thousands of years, are argued to foretell Jesus Christ and so to support the Christian faith.",
+    "note": "",
+    "anchor": "The prophecies are the strongest proofs of Jesus Christ. For"
+   },
+   {
+    "i": 5,
+    "label": "Beginning for Port Royal",
+    "recap": "The true religion must explain both man's greatness and his vileness, and the note asks whether any faith but Christianity can cure both.",
+    "note": "",
+    "anchor": "_For Port Royal. The Beginning, after having explained the incomprehensibility._--Since"
+   },
+   {
+    "i": 6,
+    "label": "Perpetuity of Expectation",
+    "recap": "Expectation of the Messiah, from Abraham through Moses and the prophets, is said to have continued unbroken until Jesus came.",
+    "note": "",
+    "anchor": "_Perpetuity._--Let it be considered that from the beginning of the"
+   },
+   {
+    "i": 7,
+    "label": "Mission and Greatness of Christ",
+    "recap": "Knowledge of God and of ourselves is said to come only through Jesus Christ and the prophecies fulfilled in him.",
+    "note": "",
+    "anchor": "We know God only by Jesus Christ. Without this mediator"
+   },
+   {
+    "i": 8,
+    "label": "Faithful Versus Casuists' Laxity",
+    "recap": "The faithful are told the Church stays sound despite the laxity of casuists and the failings of some religious.",
+    "note": "",
+    "anchor": "And thus the faithful have no pretext to follow that"
+   },
+   {
+    "i": 9,
+    "label": "Peace Must Serve Truth",
+    "recap": "Peace is just only when it protects truth, so the Church must sometimes fight rather than keep quiet.",
+    "note": "",
+    "anchor": "As peace in States has for its sole object the"
+   },
+   {
+    "i": 10,
+    "label": "Two Supernatural Foundations",
+    "recap": "Religion is said to rest on visible and invisible supernatural foundations, with miracles offered as proof.",
+    "note": "",
+    "anchor": "There are two supernatural foundations of our wholly supernatural Religion,"
+   },
+   {
+    "i": 11,
+    "label": "Will and Belief",
+    "recap": "The will steers the intellect toward the side it prefers, while the heart knows things that reason cannot see.",
+    "note": "",
+    "anchor": "The will is one of the principal organs of belief,"
+   }
+  ]
+ }
+}

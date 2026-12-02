@@ -1,0 +1,407 @@
+{
+ "id": "23409",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part notes were shifted one chapter out of place, part 1 was mislabeled, and the last two parts had empty notes plus a garbled title.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the contents list followed by Chapter I, not Chapter VIII",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter VIII",
+   "new": "Contents and Chapter I",
+   "anchor": "CHAPTER VIII. A Blue-Nosed Pair of the most Cerulean Hue--Prospects"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note describes Chapter II",
+   "index": 1,
+   "part_field": "note",
+   "old": "Trip to Chezzetcook, with Acadian peasants, a Black settlement, and a brief history of early Acadia.",
+   "new": "Table of contents, then arrival at foggy Halifax and a civic procession.",
+   "anchor": "CHAPTER VIII. A Blue-Nosed Pair of the most Cerulean Hue--Prospects"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 2,
+   "part_field": "note",
+   "old": "Visit to the Acadian village and Deer's Castle with Mrs. Deer; the schooner voyage begins.",
+   "new": "Fog lifts; a June drive past Acadian peasants, a Black settlement and Deer's Castle to Chezzetcook, with early Acadian history.",
+   "anchor": "CHAPTER II. Fog clears Up--The One Idea not comprehended by the American Mind--A June Morning in the Province--The Beginning of the Evangeliad--Intuitive Perception of Genius--The Forest Primeval--Acadian Peasants--A Negro Settlement--Deer's Castle--The Road to Chezzetcook--Acadian Scenery--A Glance at the Early History of Acadia--First Encroachments of the English--The Harbor and Village of Chezzetcook--Etc., etc. The celebration being"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 3,
+   "part_field": "note",
+   "old": "Fog and calm aboard the Balaklava, fishing, leisurely meals, and a near miss off Louisburgh.",
+   "new": "Leaving the Acadian village, wild flowers and Mrs. Deer's wit, then boarding the Balaklava schooner with Picton for Louisburgh.",
+   "anchor": "CHAPTER III. A Romp at Three Fathom Harbor--The Moral Condition of the Acadians--The Wild Flowers of Nova Scotia--Mrs. Deer's Wit--No Fish--Picton--The Balaklava Schooner--And a Voyage to Louisburgh. Pony is very"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 4,
+   "part_field": "note",
+   "old": "History of the French fortress at Louisburgh and its sieges, then a fisherman's hutch and fishing.",
+   "new": "Fog and calm aboard the Balaklava, mackerel and cod fishing, and the approach to Louisburgh.",
+   "anchor": "CHAPTER IV. The Voyage of the \"Balaklava\"--Something of a Fog--A Novel Sensation--Picton bursts out--\"Nothing to do\"--Breakfast under Way--A Phantom Boat--Mackerel--Gone, Hook and Line--The Colonists--Sectionalism and Prejudices--Cod-fishing and an Unexpected Banquet--Past the Old French Town--A Pretty Respectable Breeze--We get past the Rocks--Louisburgh. \"Picton!\" \"Hallo!\" replied the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 5,
+   "part_field": "note",
+   "old": "Evening in a fisherman's hutch with songs and stories of General Wolfe and the siege.",
+   "new": "History of the French fortress at Louisburgh and its sieges, then a fisherman's hutch and fishing.",
+   "anchor": "CHAPTER V. Louisburgh--The Great French Fortress--Incidents of the Old French War--Relics of the Siege--Description of the Town--The two Expeditions--A Yankee _ruse de guerre_--The Rev. Samuel Moody's Grace--Wolfe's Landing--The Fisherman's Hutch--The Lost Coaster--The Fisheries--Picton tries his hand at a fish-pugh. Nearly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 6,
+   "part_field": "note",
+   "old": "Disappointing shopping, an evening with Red-Cap and his sons, and a visit to the lighthouse.",
+   "new": "An evening in the fisherman's hutch with old songs and stories of Wolfe and the siege.",
+   "anchor": "CHAPTER VI. A most acceptable Invitation--- An Evening in the Hutch--Old Songs--Picton in High Feather--Wolfe and Montcalm--Reminiscences of the Siege--Anecdotes of Wolfe--A Touch of Rhetoric and its Consequences. Quite a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 7,
+   "part_field": "note",
+   "old": "Hiring a carter from McGibbet, a rough wagon journey to Sydney, and a Micmac boat trip.",
+   "new": "A disappointing foraging trip across the harbor, twilight at Louisburgh, a shark story, hospitable fishermen, and plans to go overland to Sydney.",
+   "anchor": "CHAPTER VII. The other side of the Harbor--A Foraging Party--Disappointment--Twilight at Louisburgh--Long Days and Early Mornings--A Visit and View of an Interior--A Shark Story--Picton inquires about a Measure--Hospitality and the Two Brave Boys--Proposals for a Trip overland to Sydney. To"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 8,
+   "part_field": "note",
+   "old": "The Micmac camp, a wigwam visit, and a failed bargain for a canoe trip.",
+   "new": "Hiring a carter, farewell to the Balaklava, a midnight journey to Sydney, and a boat trip to the Micmacs.",
+   "anchor": "CHAPTER VIII. A Blue-Nosed Pair of the most Cerulean Hue--Prospects"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 9,
+   "part_field": "note",
+   "old": "Crossing the bay to the coal mines, a descent into the pit, and talk of race.",
+   "new": "The Micmac camp, a wigwam visit, a bargain with the Indians, and a night at the inn.",
+   "anchor": "CHAPTER IX. The Micmac Camp--Indian Church-warden and Broker--Interior of a Wigwam--A Madonna--A Digression--Malcolm discharged--An Indian Bargain--The Inn Parlor, and a Comfortable Night's Rest. The threat"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 10,
+   "part_field": "note",
+   "old": "Parting from Picton, a stage ride along the Bras d'Or, Highlanders, and the canal at St. Peter's.",
+   "new": "Crossing the bay to the North Sydney coal mines, a descent into the pit, and talk of race.",
+   "anchor": "CHAPTER X. Over the Bay--A Gigantic Dumb Waiter--Erebus--Reflections--White and Black Squares of the Chess-board--Leave-taking--An Interruption--The Aibstract Preencipels of Feenance. Bright"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "note does not cover the chapter's start",
+   "index": 11,
+   "part_field": "note",
+   "old": "The stage journey continues toward the Strait of Canseau.",
+   "new": "Farewell to Picton and a stage ride along the Bras d'Or past Highlanders and St. Peter's to the Strait of Canseau.",
+   "anchor": "CHAPTER XI. The Bras d'Or Road--Farewell to Picton--Home sweet Home--The Rob Roys of Cape Breton--Note and Query--Chapel Island--St. Peter's--Enterprise--The Strait of Canseau--West River--The last Out-post of the Scottish Chiefs. The"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Marie de la Tour belongs to the next chapter",
+   "index": 13,
+   "part_field": "note",
+   "old": "Arrival in Halifax and the account of Marie de la Tour's defense of her fort.",
+   "new": "From Truro toward Halifax with a soldier of the Foreign Legion, past the Shubenacadie lakes to the Hotel Waverley.",
+   "anchor": "CHAPTER XIII. Truro--On the Road to Halifax--Drive to the Left--A Member of the Foreign Legion--Irish Wit at Government Expense--The first Battle of the Legion--Ten Pounds Reward--Sir John Gaspard's Revenge--The Shubenacadie Lakes--Dartmouth Ferry, and the Hotel Waverley. Pleasant Truro! At last"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 14,
+   "part_field": "note",
+   "old": "Bedford Basin legend of the French admirals and a visit to the ruined Prince's Lodge.",
+   "new": "Back at the Hotel Waverley in Halifax, and the story of Marie de la Tour and her fort.",
+   "anchor": "CHAPTER XIV. Halifax again--Hotel Waverley--\"Gone the Old Familiar Faces\"--The Story of Marie de la Tour. Again in old quarters! It"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 15,
+   "part_field": "note",
+   "old": "Farewell to Halifax, French and English claims on Acadia, and Church's brutal raids on the Acadians.",
+   "new": "Bedford Basin, the legend of two French admirals, and a visit to the ruined Prince's Lodge.",
+   "anchor": "CHAPTER XV. Bedford Basin--Legend of the two French Admirals--An Invitation to the Queen--Visit to the Prince's Lodge--A Touch of Old England--The Ruins. The harbor of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 16,
+   "part_field": "note",
+   "old": "Oath disputes, the Louisburg wars, the siege of Beau Sejour, and the Norridgewock massacre.",
+   "new": "A last night in Halifax, then the history after La Tour's marriage and Colonel Church's raids on the Acadians.",
+   "anchor": "CHAPTER XVI. The Last Night--Farewell Hotel Waverley--Friends Old and New--What followed the Marriage of La Tour le Borgne--Invasion of Col. Church. Faint nebulous spots in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 17,
+   "part_field": "note",
+   "old": "Railway ride from Halifax to Windsor, a description of Sable Island, and a note on Judge Haliburton.",
+   "new": "Acadia lost to England, the oath of allegiance, the founding of Halifax, and the Norridgewock massacre.",
+   "anchor": "CHAPTER XVII. A few more Threads of History--Acadia again lost--The Oath of Allegiance--Settlement of Halifax--The brave Three Hundred--Massacre at Norridgewoack--Le Pere Ralle. During the invasion"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 18,
+   "part_field": "note",
+   "old": "Arrival at Windsor and Grand-Pré, Reynal's account of the Acadian settlement, and reflections.",
+   "new": "Railway ride from Halifax to Windsor, talk of Sable Island shipwrecks, and a note on Sam Slick.",
+   "anchor": "CHAPTER XVIII. On the road to Windsor--The great Nova Scotia Railway--A Fellow Passenger--Cape Sable Shipwrecks--Seals--Ponies--Windsor--Sam Slick--A lively Example. A dewy,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "notes shifted by one chapter",
+   "index": 19,
+   "part_field": "note",
+   "old": "Morning in the Grand-Pré dykes, Winslow's expulsion order, and closing remarks on New England.",
+   "new": "Windsor on the Avon, a ride to the Gaspereau and the Basin of Minas, and the Acadian land of Grand-Pré.",
+   "anchor": "CHAPTER XIX. Windsor-upon-Avon--Ride to the Gasperau--The Basin of Minas--Blomidon--This is the Acadian Land--Basil, the Blacksmith--A Yankee Settlement--Useless Reflections. Windsor lies"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 20,
+   "part_field": "note",
+   "old": "",
+   "new": "A morning ride over the Grand-Pré dykes and the Gaspereau, the history of the expulsion, and closing remarks.",
+   "anchor": "CHAPTER XX. The Valley of Acadia--A Morning Ride to the Dykes--An unexpected Wild-duck Chase--High Tides--The Gasperau--Sunset--The Lamp of History--Conclusion. The"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence; this is an appended note",
+   "index": 21,
+   "part_field": "label",
+   "old": "Chapter I — No Person Can Trifle Or Jest With The _object_ Of So Noble A",
+   "new": "Note to Chapter I",
+   "anchor": "Chapter I. No person can trifle or jest with the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is empty",
+   "index": 21,
+   "part_field": "note",
+   "old": "",
+   "new": "An appended account of the Halifax Lunatic Asylum, whose procession appears in Chapter I.",
+   "anchor": "Chapter I. No person can trifle or jest with the"
+  }
+ ],
+ "page": {
+  "hook": "A witty gentleman traveler spends a foggy June rambling the fishing villages and Evangeline country of old Nova Scotia.",
+  "era": "1850s Nova Scotia",
+  "voice": "first-person",
+  "moods": [
+   "pastoral",
+   "adventurous",
+   "funny"
+  ],
+  "pacing": "Talkative and ornate, with long historical digressions broken up by lively comic dialogue and a brisk coach episode.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Acadia",
+   "travel",
+   "history",
+   "exile",
+   "humor"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Author explains his Acadian portraits, his sources, and his view of the French in America.",
+    "anchor": "PREFACE. As I have a sort of religion in literature,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Trip to Chezzetcook, with Acadian peasants, a Black settlement, and a brief history of early Acadia.",
+    "anchor": "CHAPTER VIII. A Blue-Nosed Pair of the most Cerulean Hue--Prospects"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Visit to the Acadian village and Deer's Castle with Mrs. Deer; the schooner voyage begins.",
+    "anchor": "CHAPTER II. Fog clears Up--The One Idea not comprehended by the American Mind--A June Morning in the Province--The Beginning of the Evangeliad--Intuitive Perception of Genius--The Forest Primeval--Acadian Peasants--A Negro Settlement--Deer's Castle--The Road to Chezzetcook--Acadian Scenery--A Glance at the Early History of Acadia--First Encroachments of the English--The Harbor and Village of Chezzetcook--Etc., etc. The celebration being"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Fog and calm aboard the Balaklava, fishing, leisurely meals, and a near miss off Louisburgh.",
+    "anchor": "CHAPTER III. A Romp at Three Fathom Harbor--The Moral Condition of the Acadians--The Wild Flowers of Nova Scotia--Mrs. Deer's Wit--No Fish--Picton--The Balaklava Schooner--And a Voyage to Louisburgh. Pony is very"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "History of the French fortress at Louisburgh and its sieges, then a fisherman's hutch and fishing.",
+    "anchor": "CHAPTER IV. The Voyage of the \"Balaklava\"--Something of a Fog--A Novel Sensation--Picton bursts out--\"Nothing to do\"--Breakfast under Way--A Phantom Boat--Mackerel--Gone, Hook and Line--The Colonists--Sectionalism and Prejudices--Cod-fishing and an Unexpected Banquet--Past the Old French Town--A Pretty Respectable Breeze--We get past the Rocks--Louisburgh. \"Picton!\" \"Hallo!\" replied the"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Evening in a fisherman's hutch with songs and stories of General Wolfe and the siege.",
+    "anchor": "CHAPTER V. Louisburgh--The Great French Fortress--Incidents of the Old French War--Relics of the Siege--Description of the Town--The two Expeditions--A Yankee _ruse de guerre_--The Rev. Samuel Moody's Grace--Wolfe's Landing--The Fisherman's Hutch--The Lost Coaster--The Fisheries--Picton tries his hand at a fish-pugh. Nearly"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Disappointing shopping, an evening with Red-Cap and his sons, and a visit to the lighthouse.",
+    "anchor": "CHAPTER VI. A most acceptable Invitation--- An Evening in the Hutch--Old Songs--Picton in High Feather--Wolfe and Montcalm--Reminiscences of the Siege--Anecdotes of Wolfe--A Touch of Rhetoric and its Consequences. Quite a"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Hiring a carter from McGibbet, a rough wagon journey to Sydney, and a Micmac boat trip.",
+    "anchor": "CHAPTER VII. The other side of the Harbor--A Foraging Party--Disappointment--Twilight at Louisburgh--Long Days and Early Mornings--A Visit and View of an Interior--A Shark Story--Picton inquires about a Measure--Hospitality and the Two Brave Boys--Proposals for a Trip overland to Sydney. To"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "The Micmac camp, a wigwam visit, and a failed bargain for a canoe trip.",
+    "anchor": "CHAPTER VIII. A Blue-Nosed Pair of the most Cerulean Hue--Prospects"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Crossing the bay to the coal mines, a descent into the pit, and talk of race.",
+    "anchor": "CHAPTER IX. The Micmac Camp--Indian Church-warden and Broker--Interior of a Wigwam--A Madonna--A Digression--Malcolm discharged--An Indian Bargain--The Inn Parlor, and a Comfortable Night's Rest. The threat"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Parting from Picton, a stage ride along the Bras d'Or, Highlanders, and the canal at St. Peter's.",
+    "anchor": "CHAPTER X. Over the Bay--A Gigantic Dumb Waiter--Erebus--Reflections--White and Black Squares of the Chess-board--Leave-taking--An Interruption--The Aibstract Preencipels of Feenance. Bright"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The stage journey continues toward the Strait of Canseau.",
+    "anchor": "CHAPTER XI. The Bras d'Or Road--Farewell to Picton--Home sweet Home--The Rob Roys of Cape Breton--Note and Query--Chapel Island--St. Peter's--Enterprise--The Strait of Canseau--West River--The last Out-post of the Scottish Chiefs. The"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Coach ride from West River; a clergyman talks of Acadian history and Baron de Castine.",
+    "anchor": "CHAPTER XII. The Ride from West River--A Fellow Passenger--Parallels of History--One Hundred Romances--Baron de Castine--His Character--Made Chief of the Abenaquis--Duke of York's Charter--Encroachments of the Puritans--Church's Indian Wars--False Reports--Reflections. It"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Arrival in Halifax and the account of Marie de la Tour's defense of her fort.",
+    "anchor": "CHAPTER XIII. Truro--On the Road to Halifax--Drive to the Left--A Member of the Foreign Legion--Irish Wit at Government Expense--The first Battle of the Legion--Ten Pounds Reward--Sir John Gaspard's Revenge--The Shubenacadie Lakes--Dartmouth Ferry, and the Hotel Waverley. Pleasant Truro! At last"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Bedford Basin legend of the French admirals and a visit to the ruined Prince's Lodge.",
+    "anchor": "CHAPTER XIV. Halifax again--Hotel Waverley--\"Gone the Old Familiar Faces\"--The Story of Marie de la Tour. Again in old quarters! It"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Farewell to Halifax, French and English claims on Acadia, and Church's brutal raids on the Acadians.",
+    "anchor": "CHAPTER XV. Bedford Basin--Legend of the two French Admirals--An Invitation to the Queen--Visit to the Prince's Lodge--A Touch of Old England--The Ruins. The harbor of"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Oath disputes, the Louisburg wars, the siege of Beau Sejour, and the Norridgewock massacre.",
+    "anchor": "CHAPTER XVI. The Last Night--Farewell Hotel Waverley--Friends Old and New--What followed the Marriage of La Tour le Borgne--Invasion of Col. Church. Faint nebulous spots in"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Railway ride from Halifax to Windsor, a description of Sable Island, and a note on Judge Haliburton.",
+    "anchor": "CHAPTER XVII. A few more Threads of History--Acadia again lost--The Oath of Allegiance--Settlement of Halifax--The brave Three Hundred--Massacre at Norridgewoack--Le Pere Ralle. During the invasion"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Arrival at Windsor and Grand-Pré, Reynal's account of the Acadian settlement, and reflections.",
+    "anchor": "CHAPTER XVIII. On the road to Windsor--The great Nova Scotia Railway--A Fellow Passenger--Cape Sable Shipwrecks--Seals--Ponies--Windsor--Sam Slick--A lively Example. A dewy,"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Morning in the Grand-Pré dykes, Winslow's expulsion order, and closing remarks on New England.",
+    "anchor": "CHAPTER XIX. Windsor-upon-Avon--Ride to the Gasperau--The Basin of Minas--Blomidon--This is the Acadian Land--Basil, the Blacksmith--A Yankee Settlement--Useless Reflections. Windsor lies"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XX. The Valley of Acadia--A Morning Ride to the Dykes--An unexpected Wild-duck Chase--High Tides--The Gasperau--Sunset--The Lamp of History--Conclusion. The"
+   },
+   {
+    "i": 21,
+    "label": "Chapter I — No Person Can Trifle Or Jest With The _object_ Of So Noble A",
+    "recap": "",
+    "note": "",
+    "anchor": "Chapter I. No person can trifle or jest with the"
+   }
+  ]
+ }
+}

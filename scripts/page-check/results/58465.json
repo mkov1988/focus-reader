@@ -1,0 +1,175 @@
+{
+ "id": "58465",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed a cut-off chapter title, filled the empty era, and corrected the voice to first-person.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "stray footnote marker cut into title",
+   "index": 14,
+   "part_field": "label",
+   "old": "Chapter XIV — [21",
+   "new": "Chapter XIV",
+   "anchor": "CHAPTER XIV. [21] A GYPSY MAGIC SPELL.--HOKKANI BASO--LELLIN DUDIKABIN, OR"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Late Victorian, 1891"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "author writes throughout as \"I\"",
+   "old": "third-person",
+   "new": "first-person"
+  }
+ ],
+ "page": {
+  "hook": "A curious collection of gypsy spells, charms, and fortune-telling, drawn from firsthand lore.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "Unhurried and digressive, with learned asides, quotations, long rhymes and anecdotes interrupting plain descriptions of charms and beliefs.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "superstition",
+   "witchcraft",
+   "folklore",
+   "charms",
+   "fortune-telling"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "States the book's aim: to collect gypsy and folk sorcery and show that such beliefs matter to folklore and science.",
+    "anchor": "PREFACE. This work contains a collection of the customs, usages,"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Traces witchcraft and shamanism to early fear of spirits, and links gypsy magic to Asian roots and modern superstition.",
+    "anchor": "CHAPTER I. THE ORIGIN OF WITCHCRAFT, SHAMANISM, AND SORCERY.--VINDICTIVE AND"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Hungarian gypsy cures for fever, headache, eye pain and hair, with parallels from European and classical folklore.",
+    "anchor": "CHAPTER II. CHARMS AND CONJURATIONS TO CURE THE DISORDERS OF"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Child-cure rites, exorcisms, Italian spells, garlic lore, and Lilith, the child-stealing queen of the witches.",
+    "anchor": "CHAPTER III. GYPSY CONJURATIONS AND EXORCISMS--THE CURE OF CHILDREN--HUNGARIAN GYPSY"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "South Slavonian witch names, spirits of earth, air and water, and egg superstitions, with tales of witches' boats.",
+    "anchor": "CHAPTER IV. SOUTH SLAVONIAN AND OTHER GYPSY WITCH-LORE.--THE WORDS FOR"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Charms protecting horses, cattle and swine from theft, illness and spirits, with explanations of their symbolism.",
+    "anchor": "CHAPTER V. CHARMS OR CONJURATIONS TO CURE OR PROTECT ANIMALS."
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Charms for conception, pregnancy and childbirth, the boar's tooth amulet, and rhymes to stop bleeding.",
+    "anchor": "CHAPTER VI. OF PREGNANCY AND CHARMS, OR FOLK-LORE CONNECTED WITH"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Finding stolen property, love-charms, shoe customs and love-philtres, some with grim ingredients, with the author's comments.",
+    "anchor": "CHAPTER VII. THE RECOVERY OF STOLEN PROPERTY--LOVE-CHARMS--SHOES AND LOVE-POTIONS, OR"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Roumanian and Transylvanian superstitions, their mixed sources, and calendar taboos on work and washing.",
+    "anchor": "CHAPTER VIII. ROUMANIAN AND TRANSYLVANIAN SORCERIES AND SUPERSTITIONS, CONNECTED WITH"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Witches gather at crossroads on saints' days' eves; peasants guard cattle with garlands, thistles and rites.",
+    "anchor": "CHAPTER IX. THE RENDEZVOUS OR MEETINGS OF WITCHES, SORCERERS, AND"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Witch haunts and habits in South Slavic lands, with tales of witches' traces, dangers and ways of escape.",
+    "anchor": "CHAPTER X. OF THE HAUNTS, HOMES, AND HABITS OF WITCHES"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Argues that the dreaming mind, trained through memory and perception, underlies fortune-telling and apparent magic.",
+    "anchor": "CHAPTER XI. GYPSY WITCHCRAFT.--THE MAGICAL POWER WHICH IS INNATE IN"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Anecdotes of gypsy fortune-telling, some apparently fulfilled, with reflections on hope and romance.",
+    "anchor": "CHAPTER XII. FORTUNE-TELLING (continued).--ROMANCE BASED ON CHANCE, OR HOPE, AS"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Proverbs, sayings and rhymes about witches, gypsies and fairies from many lands.",
+    "anchor": "CHAPTER XIII. PROVERBS REFERRING TO WITCHES, GYPSIES, AND FAIRIES. \"Of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV — [21",
+    "recap": "",
+    "note": "A gypsy counting-out rhyme, the gypsy trick of defrauding householders, and related children's spells.",
+    "anchor": "CHAPTER XIV. [21] A GYPSY MAGIC SPELL.--HOKKANI BASO--LELLIN DUDIKABIN, OR"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Gypsy amulets, shells, executioners' knives, jade and thunderbolts, and the cruelties surrounding charms.",
+    "anchor": "CHAPTER XV. GYPSY AMULETS. \"Knew many an amulet and charm"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Toads in gypsy and European lore, from witch-animals and penitent sinners to lucky charms, ending with a Faust puppet play.",
+    "anchor": "CHAPTER XVI. GYPSIES, TOADS, AND TOAD-LORE. \"I went to the"
+   }
+  ]
+ }
+}

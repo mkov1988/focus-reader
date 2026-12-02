@@ -1,0 +1,99 @@
+{
+ "id": "3013",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One recap had the masked visitor's purpose backwards; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Prometheus comes to bring news of the gods, not to ask for it",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A cloaked stranger comes to Pisthetaerus in secret, eager to know how matters stand among the gods.",
+   "new": "A cloaked stranger slips in to see Pisthetaerus in secret, terrified that Zeus will spot him, with news to share about the gods.",
+   "anchor": "PROMETHEUS Ah! by the gods! if only Zeus does not"
+  }
+ ],
+ "page": {
+  "hook": "Two weary Athenians flee the city to persuade the birds to build a kingdom in the clouds.",
+  "era": "mythic ancient Greece",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "whimsical",
+   "adventurous"
+  ],
+  "pacing": "A brisk comic play of wordplay, slapstick, and visitors coming and going, with lyric choral songs that pause the action for spectacle.",
+  "pace": 4,
+  "cast": [
+   "Pisthetaerus, a shrewd Athenian who devises a plan to found a city of birds",
+   "Euelpides, an Athenian old man weary of lawsuits, who leaves the city with him",
+   "Epops, the hoopoe, a former man now king of the birds",
+   "Trochilus, the wren, Epops's bustling servant",
+   "Chorus of Birds, the feathered assembly who sing and debate",
+   "Iris, a messenger of the gods"
+  ],
+  "themes": [
+   "ambition",
+   "utopia",
+   "satire",
+   "power",
+   "gods"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Lost on the Road",
+    "recap": "Two weary Athenians, led by a jay and a crow, wander a bare countryside searching for the hoopoe and seem to be going in circles.",
+    "note": "",
+    "anchor": "EUELPIDES (TO HIS JAY)(1) Do you think I should walk"
+   },
+   {
+    "i": 1,
+    "label": "Calling the Birds",
+    "recap": "The hoopoe sings to summon birds from every quarter while the two Athenians wait, unsure whether any will answer.",
+    "note": "",
+    "anchor": "EPOPS (IN THE COPPICE) Epopoi poi popoi, epopoi, popoi, here,"
+   },
+   {
+    "i": 2,
+    "label": "Birds Take the Stage",
+    "recap": "The flock arrives in a rush and turns angry on learning that humans have been admitted among them.",
+    "note": "",
+    "anchor": "CHORUS Popopopopopopopoi. Where is he who called me? Where am"
+   },
+   {
+    "i": 3,
+    "label": "A Kingdom in the Air",
+    "recap": "Pisthetaerus sets out a plan for the birds to wall off the sky, rival the gods, and claim the offerings meant for them.",
+    "note": "",
+    "anchor": "PISTHETAERUS First I advise that the birds gather together in"
+   },
+   {
+    "i": 4,
+    "label": "Trouble at the Wall",
+    "recap": "A messenger reports that someone from the gods has slipped past the guards, and the birds scramble to find the intruder.",
+    "note": "",
+    "anchor": "SECOND MESSENGER A horrible outrage has occurred; a god sent"
+   },
+   {
+    "i": 5,
+    "label": "A Hidden Visitor",
+    "recap": "A cloaked stranger comes to Pisthetaerus in secret, eager to know how matters stand among the gods.",
+    "note": "",
+    "anchor": "PROMETHEUS Ah! by the gods! if only Zeus does not"
+   },
+   {
+    "i": 6,
+    "label": "Wedding Song",
+    "recap": "A messenger announces Pisthetaerus's return with his bride, and the chorus greets the couple with hymns.",
+    "note": "",
+    "anchor": "A MESSENGER Oh, you, whose unbounded happiness I cannot express"
+   }
+  ]
+ }
+}

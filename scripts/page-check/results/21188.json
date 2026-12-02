@@ -1,0 +1,91 @@
+{
+ "id": "21188",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "One part recap misdescribed the plane's situation; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The text says the plane cannot reach the lake and its motors are failing; it is not over the lake or short on fuel.",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Tom's crippled seaplane is high above the lake with its fuel running low, and he must find a way to keep it flying.",
+   "new": "Tom's crippled seaplane is losing its motors short of the lake, and he must find a way to bring everyone down safely.",
+   "anchor": "Tom had headed the ship up at a steep angle"
+  }
+ ],
+ "page": {
+  "hook": "A boy inventor unveils a new space eye to his skeptical chum, the first step toward peering into the distant planets.",
+  "era": "1930s America",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk, action-driven stretches of sabotage, crashes, and rescues alternate with lighter domestic talk and bantering dialogue, all in plain, earnest prose.",
+  "pace": 4,
+  "cast": [
+   "Tom Swift, young inventor who builds wondrous devices",
+   "Ned Newton, Tom's chum and business manager, cautious and loyal",
+   "Mr. Damon, eccentric portly friend who blesses things and is hounded by his wife",
+   "Koku, Tom's huge servant from Giant Land",
+   "Captain John Britten, gruff retired salvage diver",
+   "Mr. Stern, head of the rival Apex Glass Works"
+  ],
+  "themes": [
+   "invention",
+   "rivalry",
+   "sabotage",
+   "adventure",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Secret Invention",
+    "recap": "Tom proudly shows his chum Ned a strange green disk that makes objects vanish and might one day reveal far-off worlds.",
+    "note": "",
+    "anchor": "Tom Swift appeared to be calm, although in reality he"
+   },
+   {
+    "i": 1,
+    "label": "Damage to the Plane",
+    "recap": "Tom finds holes drilled in his seaplane's pontoons and suspects someone close to his company wants his work to fail.",
+    "note": "",
+    "anchor": "Upon inspection, it was found that three half-inch holes had"
+   },
+   {
+    "i": 2,
+    "label": "Trouble Over the Water",
+    "recap": "Tom's crippled seaplane is high above the lake with its fuel running low, and he must find a way to keep it flying.",
+    "note": "",
+    "anchor": "Tom had headed the ship up at a steep angle"
+   },
+   {
+    "i": 3,
+    "label": "Voyage to Cuba",
+    "recap": "Tom, Ned, and a gruff salvage captain fly south to the Cuban coast to search for a lost meteorite Tom needs.",
+    "note": "",
+    "anchor": "\"This is travelin' in style, all right,\" approvingly remarked Captain"
+   },
+   {
+    "i": 4,
+    "label": "Danger Beneath the Waves",
+    "recap": "Divers working the sea floor are in trouble, and Tom volunteers to go down in an armored suit to help them.",
+    "note": "",
+    "anchor": "\"Loose the winches a little!\" ordered Captain Britten sharply. \"The"
+   },
+   {
+    "i": 5,
+    "label": "Back to the Chase",
+    "recap": "Tom returns home with a sample of the meteorite and learns that someone has broken into his secret vault.",
+    "note": "",
+    "anchor": "\"Me tell!\" said Koku. \"Hear bell, know bad mans hide"
+   }
+  ]
+ }
+}

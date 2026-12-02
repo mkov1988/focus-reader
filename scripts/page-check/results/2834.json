@@ -1,0 +1,165 @@
+{
+ "id": "2834",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Cast line for Isabel gave away her engagement; part 2 wrongly called Goodwood's visit unexpected; part 6 title and recap revealed how Warburton's suit for Pansy ends.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Isabel is not engaged when first met; Osmond only declares himself in part 1",
+   "index": 0,
+   "old": "Isabel Archer, an intelligent, proud young American woman, newly engaged to Osmond",
+   "new": "Isabel Archer, an intelligent, proud young American heiress traveling in Italy"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Isabel is expecting Goodwood, so he is not unexpected",
+   "index": 2,
+   "part_field": "label",
+   "old": "An Unexpected Visitor",
+   "new": "Goodwood Comes to Florence",
+   "anchor": "It was not of him, nevertheless, that she was thinking"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "she expects his visit, so he does not come without warning",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Caspar Goodwood arrives in Florence without warning to argue against Isabel's engagement, and his stubborn insistence unsettles her.",
+   "new": "Caspar Goodwood comes to Florence to argue against Isabel's engagement, and his stubborn insistence unsettles her.",
+   "anchor": "It was not of him, nevertheless, that she was thinking"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals that Warburton leaves",
+   "index": 6,
+   "part_field": "label",
+   "old": "A Farewell and a Reproach",
+   "new": "Waiting on Lord Warburton",
+   "anchor": "Lord Warburton was not seen in Mrs. Osmond’s drawing-room for"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the Pansy matter turns out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Lord Warburton bids farewell to Isabel and Osmond, and Osmond holds Isabel responsible for how the matter with Pansy has gone.",
+   "new": "Osmond waits impatiently for Lord Warburton's word about Pansy, and the uncertainty strains things between Isabel and her husband.",
+   "anchor": "Lord Warburton was not seen in Mrs. Osmond’s drawing-room for"
+  }
+ ],
+ "page": {
+  "hook": "A spirited young woman discovers the cost of the choices that have narrowed around her.",
+  "era": "19th-century Europe",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Talky and ornate, with long stretches of Isabel's inner reflection broken by tense, sharp conversations; it moves unhurriedly but steadily toward its confrontations.",
+  "pace": 2,
+  "cast": [
+   "Isabel Archer, an intelligent, proud young American woman, newly engaged to Osmond",
+   "Gilbert Osmond, a refined Italian-American collector who courts Isabel in Rome",
+   "Madame Merle, Isabel's worldly, composed older friend",
+   "Ralph Touchett, Isabel's ailing, sardonic and devoted cousin",
+   "Lord Warburton, an English peer and radical who once proposed to Isabel",
+   "Pansy Osmond, Gilbert's young daughter, raised in a convent"
+  ],
+  "themes": [
+   "marriage",
+   "freedom",
+   "deception",
+   "duty",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "An Evening at the Opera",
+    "recap": "Lord Warburton seeks out Isabel at the opera, where she sits with Gilbert Osmond, while her cousin Ralph jokes and cannot lift his own low spirits.",
+    "note": "",
+    "anchor": "On the morrow, in the evening, Lord Warburton went again"
+   },
+   {
+    "i": 1,
+    "label": "A Declaration in Rome",
+    "recap": "In a hotel sitting-room Osmond tells Isabel plainly that he loves her, and she fears being pressed to make a choice.",
+    "note": "",
+    "anchor": "“I’m not afraid; I should fold my arms and admire"
+   },
+   {
+    "i": 2,
+    "label": "An Unexpected Visitor",
+    "recap": "Caspar Goodwood arrives in Florence without warning to argue against Isabel's engagement, and his stubborn insistence unsettles her.",
+    "note": "",
+    "anchor": "It was not of him, nevertheless, that she was thinking"
+   },
+   {
+    "i": 3,
+    "label": "Watching from a Distance",
+    "recap": "Ralph sees less of Isabel and nurses his fears while Rome's social circle shifts around the newly married couple.",
+    "note": "",
+    "anchor": "It will probably not surprise the reflective reader that Ralph"
+   },
+   {
+    "i": 4,
+    "label": "Rosier and Warburton",
+    "recap": "Madame Merle tells Isabel that Edward Rosier is jealous of Lord Warburton and urges her to help Warburton court Pansy.",
+    "note": "",
+    "anchor": "“I can’t ask him; he has ceased to come to"
+   },
+   {
+    "i": 5,
+    "label": "Henrietta Makes Plans",
+    "recap": "Henrietta Stackpole calls on the Countess Gemini, shares her worries about Isabel's unhappiness, and plans her own journey to Rome.",
+    "note": "",
+    "anchor": "The Countess Gemini was often extremely bored--bored, in her own"
+   },
+   {
+    "i": 6,
+    "label": "A Farewell and a Reproach",
+    "recap": "Lord Warburton bids farewell to Isabel and Osmond, and Osmond holds Isabel responsible for how the matter with Pansy has gone.",
+    "note": "",
+    "anchor": "Lord Warburton was not seen in Mrs. Osmond’s drawing-room for"
+   },
+   {
+    "i": 7,
+    "label": "Old Allies Quarrel",
+    "recap": "Osmond and Madame Merle trade cold, guarded accusations about their shared past and about Isabel's unhappiness in the marriage.",
+    "note": "",
+    "anchor": "“Is this the way we’re to end?” Osmond asked with"
+   },
+   {
+    "i": 8,
+    "label": "News from England",
+    "recap": "A telegram says Ralph is gravely ill and wants to see Isabel, but Osmond opposes her going, and the Countess has a story to tell.",
+    "note": "",
+    "anchor": "The Countess was not banished, but she felt the insecurity"
+   },
+   {
+    "i": 9,
+    "label": "Pansy at the Convent",
+    "recap": "Isabel visits Pansy at the convent, finds Madame Merle has also come, and prepares to leave for England.",
+    "note": "",
+    "anchor": "There was a train for Turin and Paris that evening;"
+   },
+   {
+    "i": 10,
+    "label": "Last Days in England",
+    "recap": "Isabel stays at Gardencourt by Ralph's bedside, while Caspar Goodwood's intense presence presses on her future and tests her resolve.",
+    "note": "",
+    "anchor": "He had told her, the first evening she ever spent"
+   }
+  ]
+ }
+}

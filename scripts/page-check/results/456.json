@@ -1,0 +1,122 @@
+{
+ "id": "456",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong for a mixed-narration collection, and the last part's title and recap gave away the ending of The Country of the Blind.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "only some stories are first-person; The Star, The Cone, The Country of the Blind and others are third-person",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals that Nunez escapes",
+   "index": 7,
+   "part_field": "label",
+   "old": "The Way Out",
+   "new": "The Morning of the Sacrifice",
+   "anchor": "He had fully meant to go to a lonely place"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final part ends",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Nunez, bound to a sacrifice he has agreed to, turns from the woman he loves and climbs toward the mountains.",
+   "new": "Nunez walks out alone on the morning he has agreed to lose his sight for Medina-saroté, and the mountain sunrise stirs him.",
+   "anchor": "He had fully meant to go to a lonely place"
+  }
+ ],
+ "page": {
+  "hook": "A successful man confides the haunting memory of a green door that opened, just once, onto a garden of impossible peace.",
+  "era": "Edwardian England",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "contemplative"
+  ],
+  "pacing": "The stories range from talky, reflective confessions to brisk, violent set pieces, all told in plain, precise prose that keeps each one short and sharp.",
+  "pace": 3,
+  "cast": [
+   "Lionel Wallace, a reticent, successful politician haunted by a childhood glimpse of a door in a wall",
+   "Redmond, the narrator and an old school friend who hears Wallace's confidence",
+   "Nunez, a sighted mountaineer who falls into a valley of blind people",
+   "Medina-sarote, the youngest daughter of Yacob, in the hidden valley",
+   "Azuma-zi, a stoker from the Straits Settlements who reveres the great dynamo",
+   "Holroyd, a red-haired, whisky-loving electrician who bullies his helper"
+  ],
+  "themes": [
+   "longing",
+   "science",
+   "obsession",
+   "perception",
+   "fate"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Confession Over Dinner",
+    "recap": "The narrator recalls his friend Wallace's strange confidence about a door in a wall, and by the next morning begins to doubt it.",
+    "note": "",
+    "anchor": "One confidential evening, not three months ago, Lionel Wallace told"
+   },
+   {
+    "i": 1,
+    "label": "Through the Green Door",
+    "recap": "As a small boy, Wallace slips through a green door into a garden that feels more welcoming than his own home.",
+    "note": "",
+    "anchor": "Then, he said, he had a gust of emotion. He"
+   },
+   {
+    "i": 2,
+    "label": "A Star Approaches",
+    "recap": "An unfamiliar bright body appears in the sky and draws steadily nearer to Earth, threatening disaster.",
+    "note": "",
+    "anchor": "It was on the first day of the New Year"
+   },
+   {
+    "i": 3,
+    "label": "The Man on the Train",
+    "recap": "A pale stranger tells the narrator of a recurring dream in which he lives another life and loves a woman there.",
+    "note": "",
+    "anchor": "The man with the white face entered the carriage at"
+   },
+   {
+    "i": 4,
+    "label": "A Quarrel by the Window",
+    "recap": "Raut and a married woman are caught by her husband, whose quiet suspicion builds an uneasy tension.",
+    "note": "",
+    "anchor": "The night was hot and overcast, the sky red, rimmed"
+   },
+   {
+    "i": 5,
+    "label": "A Diamond by Gaslight",
+    "recap": "On a cool London night, the narrator meets a ragged man who claims he has learned to make diamonds.",
+    "note": "",
+    "anchor": "Some business had detained me in Chancery Lane until nine"
+   },
+   {
+    "i": 6,
+    "label": "A Valley Out of Sight",
+    "recap": "A mountaineer falls into a hidden Andean valley whose people have lived for generations without sight.",
+    "note": "",
+    "anchor": "Three hundred miles and more from Chimborazo, one hundred from"
+   },
+   {
+    "i": 7,
+    "label": "The Way Out",
+    "recap": "Nunez, bound to a sacrifice he has agreed to, turns from the woman he loves and climbs toward the mountains.",
+    "note": "",
+    "anchor": "He had fully meant to go to a lonely place"
+   }
+  ]
+ }
+}

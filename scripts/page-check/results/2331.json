@@ -1,0 +1,149 @@
+{
+ "id": "2331",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Two part titles and notes did not match where their text begins; fixed. Everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins partway through the colonies, not the cities",
+   "index": 2,
+   "part_field": "label",
+   "old": "Cities and Colonies",
+   "new": "Colonies in the West",
+   "anchor": "As with the Black Sea, so with the Adriatic, the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins partway through the colonies, not the cities",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Surveys the chief Phoenician cities and their rivalries, then traces the colonies planted westward across the Mediterranean.",
+   "new": "Follows Phoenician colonisation westward from Crete and Cythera to Sicily, North Africa and beyond.",
+   "anchor": "As with the Black Sea, so with the Adriatic, the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with art; the architecture comes before it",
+   "index": 3,
+   "part_field": "label",
+   "old": "Architecture and Art",
+   "new": "Sculpture and Art",
+   "anchor": "Phoenician æsthetic art embraced sculpture, metal-casting, intaglio, and painting to"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with art, not rock dwellings or stonework",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Covers rock dwellings and massive stonework, then argues that the practical Phoenicians produced art of their own, judged from sculpture, relief and metalwork.",
+   "new": "Argues that the practical Phoenicians produced art of their own, judged from sculpture, metal-casting, intaglio and painting.",
+   "anchor": "Phoenician æsthetic art embraced sculpture, metal-casting, intaglio, and painting to"
+  }
+ ],
+ "page": {
+  "hook": "A rich history of the seafaring Phoenicians, the palm-land people whose ships and colonies shaped the ancient Mediterranean.",
+  "era": "ancient Phoenicia",
+  "voice": "third-person",
+  "moods": [
+   "contemplative",
+   "adventurous"
+  ],
+  "pacing": "A long, measured scholarly survey, expository and rich in quotation, that moves from land and culture to a steady political narrative with little dramatic urgency.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "trade",
+   "seafaring",
+   "empire",
+   "religion",
+   "colonies"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface: Why a New History",
+    "recap": "The author explains why earlier histories are outdated and how recent travellers, excavators and antiquaries justify a fresh account of the Phoenicians.",
+    "note": "",
+    "anchor": "Histories of Phoenicia or of the Phoenicians were written towards"
+   },
+   {
+    "i": 1,
+    "label": "The Land and Its Name",
+    "recap": "Describes how the Greeks named the coast Phoenicia, its extent, plains, mountains, rivers, climate and the natural life of the region.",
+    "note": "",
+    "anchor": "Phoenicé, or Phoenicia, was the name originally given by the"
+   },
+   {
+    "i": 2,
+    "label": "Cities and Colonies",
+    "recap": "Surveys the chief Phoenician cities and their rivalries, then traces the colonies planted westward across the Mediterranean.",
+    "note": "",
+    "anchor": "As with the Black Sea, so with the Adriatic, the"
+   },
+   {
+    "i": 3,
+    "label": "Architecture and Art",
+    "recap": "Covers rock dwellings and massive stonework, then argues that the practical Phoenicians produced art of their own, judged from sculpture, relief and metalwork.",
+    "note": "",
+    "anchor": "Phoenician æsthetic art embraced sculpture, metal-casting, intaglio, and painting to"
+   },
+   {
+    "i": 4,
+    "label": "Industries and Trade",
+    "recap": "Describes textiles, the murex purple dye, glass and ceramics, then the sea and caravan trade as seen in Ezekiel's account of Tyre.",
+    "note": "",
+    "anchor": "Phoenicia was celebrated from a remote antiquity for the manufacture"
+   },
+   {
+    "i": 5,
+    "label": "Religion",
+    "recap": "Traces Phoenician religion from an early single deity through gods, rites and sacrifice.",
+    "note": "",
+    "anchor": "There can be no doubt that the Phoenicians were a people in whose minds"
+   },
+   {
+    "i": 6,
+    "label": "Alphabet and Literature",
+    "recap": "Examines how Phoenician letters arose, the few surviving writings, and doubts about the Sanchoniathon history.",
+    "note": "",
+    "anchor": "On the whole, it seems most probable that the Phoenicians"
+   },
+   {
+    "i": 7,
+    "label": "Sidon, Tyre and Hiram",
+    "recap": "Follows the political rise of Sidon and then Tyre, including Hiram's partnership with David and Solomon.",
+    "note": "",
+    "anchor": "When the Phoenician immigrants, in scattered bands, and at longer"
+   },
+   {
+    "i": 8,
+    "label": "Conquest and Alexander",
+    "recap": "Describes Phoenicia caught between Egypt, Assyria and Babylon, then Persian rule and the approach of Alexander's army.",
+    "note": "",
+    "anchor": "Decline of Assyria--Scythic troubles--Fall of Nineveh--Union of the Phoenician cities"
+   },
+   {
+    "i": 9,
+    "label": "Under Rome",
+    "recap": "Covers the Seleucid decline, Rome's annexation of Syria, the Parthian invasion and the later status of Tyre and Sidon.",
+    "note": "",
+    "anchor": "The kingdom of the Seleucidæ came to an end through"
+   },
+   {
+    "i": 10,
+    "label": "Porphyry and Late Phoenicia",
+    "recap": "Discusses Tyre's philosopher Porphyry, later commerce and surviving old rites, and the fading of Phoenician nationality.",
+    "note": "",
+    "anchor": "Tyre also made herself obnoxious to the Christian world in"
+   }
+  ]
+ }
+}

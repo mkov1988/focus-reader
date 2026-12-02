@@ -1,0 +1,120 @@
+{
+ "id": "28240",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice was wrong (third-person, not first-person), and part 5's recap described the earlier raid instead of the text there.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Told by an outside narrator about the characters, not by a character",
+   "old": "first-person",
+   "new": "third-person"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The raid has already happened; this part opens with the gentry asleep in Soplicowo",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The Count's men move on Soplicowo in the night, and Russian soldiers are near, putting the Soplicas and their allies in danger.",
+   "new": "After their raid, the Count's gentry lie asleep in Soplicowo while Russian soldiers arrive, putting the Soplicas and their foes in danger.",
+   "anchor": "And they snored in so sound a sleep that they"
+  }
+ ],
+ "page": {
+  "hook": "Among quarreling Polish gentlefolk, an old feud and young love unfold on the eve of war.",
+  "era": "1811-1812 Lithuania",
+  "voice": "first-person",
+  "moods": [
+   "pastoral",
+   "romantic",
+   "adventurous"
+  ],
+  "pacing": "Slow, ornate description and digressions on nature and custom alternate with brisk brawls, raids and a lavish closing banquet, so the poem moves in waves.",
+  "pace": 3,
+  "cast": [
+   "Thaddeus Soplica, a young gentleman returning home from school in Wilno to his uncle's farm",
+   "Zosia, Telimena's young ward, a lively girl raised in the country",
+   "Telimena, a worldly, flirtatious relative of the Soplicas who has lived in St. Petersburg",
+   "Judge Soplica, Thaddeus's uncle, the proud head of the household and party to a lawsuit over the castle",
+   "Gerwazy, the Warden, a grizzled old retainer who guards the Horeszko castle",
+   "The Count, a wealthy, romantic young landowner and kinsman of the Horeszkos"
+  ],
+  "themes": [
+   "feud",
+   "love",
+   "homeland",
+   "war",
+   "tradition"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Return to the Old House",
+    "recap": "Thaddeus comes home from school to his uncle's house in Lithuania in 1811 and wanders its rooms of memories and portraits.",
+    "note": "",
+    "anchor": "A young gentleman had just entered in a two-horse carriage,"
+   },
+   {
+    "i": 1,
+    "label": "The Count's Garden Walk",
+    "recap": "The Count, stirred by the old castle and his romantic nature, notices a graceful girl tending the cucumbers and tries to approach her.",
+    "note": "",
+    "anchor": "So whispering he applied the spurs, and the horse flew"
+   },
+   {
+    "i": 2,
+    "label": "The Hunters Return",
+    "recap": "Back at the house after the hunt, Telimena presents her young ward to the guests, and Thaddeus is startled.",
+    "note": "",
+    "anchor": "The neighing of horses is heard and the chatter of"
+   },
+   {
+    "i": 3,
+    "label": "A Tense Supper",
+    "recap": "At a strained supper, Telimena's sharp words leave Thaddeus angry and confused.",
+    "note": "",
+    "anchor": "The Seneschal extricated Thaddeus from his confusion. Seeing that he"
+   },
+   {
+    "i": 4,
+    "label": "The Dobrzyn Gathering",
+    "recap": "The local gentry argue over whether and how to rise against the Russians as talk of war with France spreads.",
+    "note": "",
+    "anchor": "IT came the turn of the deputy Bartek to state"
+   },
+   {
+    "i": 5,
+    "label": "Soplicowo Under Arms",
+    "recap": "The Count's men move on Soplicowo in the night, and Russian soldiers are near, putting the Soplicas and their allies in danger.",
+    "note": "",
+    "anchor": "And they snored in so sound a sleep that they"
+   },
+   {
+    "i": 6,
+    "label": "The Year 1812",
+    "recap": "The narrator opens the spring of 1812, with omens in nature and a country strangely expectant of war.",
+    "note": "",
+    "anchor": "MEMORABLE year! Happy is he who beheld thee in our"
+   },
+   {
+    "i": 7,
+    "label": "The Seneschal's Table",
+    "recap": "The Seneschal takes charge of a grand banquet and seats the guests before the feast begins.",
+    "note": "",
+    "anchor": "FINALLY with a crash the doors of the hall were"
+   },
+   {
+    "i": 8,
+    "label": "The Dance Begins",
+    "recap": "The Chamberlain leads the first polonaise, and the dance becomes a contest of pride among the rivals.",
+    "note": "",
+    "anchor": "It was time to begin the polanaise.—The Chamberlain stepped forward,"
+   }
+  ]
+ }
+}

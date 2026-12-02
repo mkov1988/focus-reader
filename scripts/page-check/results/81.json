@@ -1,0 +1,157 @@
+{
+ "id": "81",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Four recaps fixed: three gave away their own part's events or a hidden identity, and one did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "calling the passenger Russian hints at his hidden identity",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Lord Tennington offers to carry his guests and a Russian passenger to England on his yacht, and the party quickly agrees.",
+   "new": "Lord Tennington offers to carry his guests and a fellow passenger on to England aboard his yacht, and the party quickly agrees.",
+   "anchor": "“Yes, Tennington, of course,” ventured Clayton; “it must be a"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the lifeboat dilemma is resolved",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Starving castaways in a lifeboat decide by lot which of them must die so the others can live.",
+   "new": "After the wreck, Jane wakes in a lifeboat cut off from the others, and the castaways face hunger, thirst and desperate choices.",
+   "anchor": "Jane Porter had been the first of those in the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part opens with the lifeboat, not the march",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Tarzan leads fifty Waziri warriors across the mountains toward a walled ruined city said to hold gold.",
+   "new": "As Tarzan becomes chief of the Waziri, Jane's lifeboat drifts near death at sea, and he hears of a ruined city of gold.",
+   "anchor": "The very night that Tarzan of the Apes became chief"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the abduction that happens within this part",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Jane is seized by a band of brutish men from the shore while Clayton lies ill, and Tarzan learns she is gone.",
+   "new": "Stranded on the jungle coast, Jane and Clayton wonder who saved them from a beast, while Clayton's strength begins to fail.",
+   "anchor": "For several long minutes Jane Porter and William Cecil Clayton"
+  }
+ ],
+ "page": {
+  "hook": "Drawn back from civilization, the ape-man is swept into intrigue, the desert, and a lost city.",
+  "era": "1910s liner and Africa",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "romantic"
+  ],
+  "pacing": "Brisk and eventful, with ambushes, duels, shipwreck and battle told in plain, direct prose, easing into a quieter, more reflective close.",
+  "pace": 4,
+  "cast": [
+   "Tarzan, the ape-man raised in the African jungle, now seeking a place in the civilized world",
+   "Jane Porter, an American belle and Tarzan's beloved, engaged to another man",
+   "Nikolas Rokoff, a bearded Russian spy with a grudge against Tarzan",
+   "Count Raoul de Coude, a French official in the ministry of war, traveling with his young wife Olga",
+   "Paul D'Arnot, a French naval lieutenant and Tarzan's loyal friend in Paris",
+   "William Cecil Clayton, Jane's fiancé, a rigid English lord"
+  ],
+  "themes": [
+   "identity",
+   "revenge",
+   "love",
+   "civilization",
+   "loyalty"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Cards at Sea",
+    "recap": "On a liner bound for France, a count's wife takes an interest in a stranger, and a smoking-room card game ends in an accusation of cheating.",
+    "note": "",
+    "anchor": "“Magnifique!” ejaculated the Countess de Coude, beneath her breath. “Eh?”"
+   },
+   {
+    "i": 1,
+    "label": "The Rue Maule",
+    "recap": "Back in Paris, Tarzan hears a woman's cries and enters a tenement, where he finds a room full of armed men.",
+    "note": "",
+    "anchor": "On his arrival in Paris, Tarzan had gone directly to"
+   },
+   {
+    "i": 2,
+    "label": "A Secret Mission",
+    "recap": "Tarzan goes undercover in Algeria to watch an officer suspected of selling military secrets, and a mysterious stranger starts to follow him.",
+    "note": "",
+    "anchor": "Chapter VII The Dancing Girl of Sidi Aissa Tarzan’s first"
+   },
+   {
+    "i": 3,
+    "label": "Into the Mountains",
+    "recap": "Left alone in a mountain valley, Tarzan is taken by Arabs, and an old enemy arrives with plans for him in the desert.",
+    "note": "",
+    "anchor": "Chapter X Through the Valley of the Shadow As Tarzan"
+   },
+   {
+    "i": 4,
+    "label": "A Railway Platform",
+    "recap": "At a Wisconsin station, Clayton receives a cablegram that changes his prospects, while Tarzan announces he is leaving.",
+    "note": "",
+    "anchor": "Let us go back a few months to the little,"
+   },
+   {
+    "i": 5,
+    "label": "An Invitation to Sail",
+    "recap": "Lord Tennington offers to carry his guests and a Russian passenger to England on his yacht, and the party quickly agrees.",
+    "note": "",
+    "anchor": "“Yes, Tennington, of course,” ventured Clayton; “it must be a"
+   },
+   {
+    "i": 6,
+    "label": "The Jungle Coast",
+    "recap": "Tarzan, thrown overboard by an enemy, swims ashore and finds his old cabin on the African coast.",
+    "note": "",
+    "anchor": "As Tarzan struck the water, his first impulse was to"
+   },
+   {
+    "i": 7,
+    "label": "Raiders at Dawn",
+    "recap": "Arab raiders and their slave warriors attack a Waziri village, and the tribe's fighters struggle to hold their ground.",
+    "note": "",
+    "anchor": "Waziri’s warriors marched at a rapid trot through the jungle"
+   },
+   {
+    "i": 8,
+    "label": "Short of Food",
+    "recap": "Starving castaways in a lifeboat decide by lot which of them must die so the others can live.",
+    "note": "",
+    "anchor": "Jane Porter had been the first of those in the"
+   },
+   {
+    "i": 9,
+    "label": "Toward the Ruins",
+    "recap": "Tarzan leads fifty Waziri warriors across the mountains toward a walled ruined city said to hold gold.",
+    "note": "",
+    "anchor": "The very night that Tarzan of the Apes became chief"
+   },
+   {
+    "i": 10,
+    "label": "Strange Men Ashore",
+    "recap": "Jane is seized by a band of brutish men from the shore while Clayton lies ill, and Tarzan learns she is gone.",
+    "note": "",
+    "anchor": "For several long minutes Jane Porter and William Cecil Clayton"
+   }
+  ]
+ }
+}

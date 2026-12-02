@@ -1,0 +1,149 @@
+{
+ "id": "166",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place instead of a time, Annabel Balch's cast line was wrong, and one recap gave away how its part resolves.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time",
+   "old": "New England village",
+   "new": "Early 1900s New England"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Charity envies Annabel rather than admiring her",
+   "index": 5,
+   "old": "Annabel Balch, a wealthy visitor from Springfield whom Charity admires",
+   "new": "Annabel Balch, a stylish young visitor from Springfield and a guest at Miss Hatchard's"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells who finds her and how her plight resolves",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Stranded and weak above the valleys, Charity is found by Mr. Royall, who has come searching and offers her a way home.",
+   "new": "Cold, weak and alone high on the Mountain, Charity must decide where she and her coming child can possibly turn.",
+   "anchor": "As she continued to climb the air grew keener, and"
+  }
+ ],
+ "page": {
+  "hook": "In a drowsy New England village, a restless young woman's summer awakening upends her quiet life.",
+  "era": "New England village",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Ornate, reflective prose and rich landscape passages sit alongside a steady run of quarrels, secrets and revelations, so the book feels eventful without ever hurrying.",
+  "pace": 3,
+  "cast": [
+   "Charity Royall, a restless young librarian in North Dormer, raised by her guardian after being brought down from the Mountain",
+   "Lucius Harney, a shy city architect who has come to study the old houses",
+   "Mr. Royall, the village lawyer and Charity's guardian, a proud man with a drinking problem",
+   "Ally Hawes, a poor seamstress and Charity's loyal friend",
+   "Miss Hatchard, the frail elderly cousin who runs the Hatchard Memorial Library",
+   "Annabel Balch, a wealthy visitor from Springfield whom Charity admires"
+  ],
+  "themes": [
+   "Desire",
+   "Class",
+   "Guardianship",
+   "Shame",
+   "Escape"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Girl on the Step",
+    "recap": "Charity, restless in sleepy North Dormer, chafes at her guardian's house and resents the village and the people around her.",
+    "note": "",
+    "anchor": "A girl came out of lawyer Royall's house, at the"
+   },
+   {
+    "i": 1,
+    "label": "A Visitor to the Library",
+    "recap": "A stranger wanders into the library where Charity works and asks an odd question that she has no way to answer.",
+    "note": "",
+    "anchor": "Suddenly the door opened, and before she had raised her"
+   },
+   {
+    "i": 2,
+    "label": "A Question at Home",
+    "recap": "Her guardian Mr. Royall puts a marriage proposal to Charity, and the atmosphere in the house turns tense.",
+    "note": "",
+    "anchor": "“See here,” he said at length as though utterance were"
+   },
+   {
+    "i": 3,
+    "label": "The Fourth of July",
+    "recap": "Charity secretly travels to Nettleton with Harney for the holiday and is dazzled by the crowds and sights.",
+    "note": "",
+    "anchor": "It was arranged that she should walk to a point"
+   },
+   {
+    "i": 4,
+    "label": "Old Home Week",
+    "recap": "The village prepares a celebration of its past while Charity, secretly in love with Harney, is lost in her own feelings.",
+    "note": "",
+    "anchor": "ONE afternoon toward the end of August a group of"
+   },
+   {
+    "i": 5,
+    "label": "Another Trip to Nettleton",
+    "recap": "Worried about her condition, Charity travels to Nettleton to consult a doctor and is met with cold, mercenary treatment.",
+    "note": "",
+    "anchor": "Two days later, she descended from the train at Nettleton,"
+   },
+   {
+    "i": 6,
+    "label": "Letter at the Gate",
+    "recap": "Ally hands Charity a letter from the post office, and Charity hurries inside to read Harney's reply alone.",
+    "note": "",
+    "anchor": "That evening, at the gate of the red house, she"
+   },
+   {
+    "i": 7,
+    "label": "Candle in the Office",
+    "recap": "Looking for writing paper downstairs, Charity meets Mr. Royall in his dark office, and his stern look unsettles her badly.",
+    "note": "",
+    "anchor": "At that hour she was not likely to find him"
+   },
+   {
+    "i": 8,
+    "label": "Faint on the Road",
+    "recap": "Weak and alone on the mountain road, Charity is found by Liff Hyatt and Mr. Miles while trying to reach her mother.",
+    "note": "",
+    "anchor": "She opened her eyes, and saw a buggy drawn up"
+   },
+   {
+    "i": 9,
+    "label": "The Hut on the Mountain",
+    "recap": "Charity reaches the squalid hut on the Mountain where her mother lies, while Mr. Miles reads a service before a rough crowd.",
+    "note": "",
+    "anchor": "He knelt down by the mattress, and pressed the lids"
+   },
+   {
+    "i": 10,
+    "label": "Alone on the Ridge",
+    "recap": "Stranded and weak above the valleys, Charity is found by Mr. Royall, who has come searching and offers her a way home.",
+    "note": "",
+    "anchor": "As she continued to climb the air grew keener, and"
+   },
+   {
+    "i": 11,
+    "label": "A Note from Nettleton",
+    "recap": "Back in Nettleton, Charity writes Harney a brief letter and weighs how much of the truth to tell him.",
+    "note": "",
+    "anchor": "The last words were not in the least what she"
+   }
+  ]
+ }
+}

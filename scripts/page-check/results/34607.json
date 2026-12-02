@@ -1,0 +1,139 @@
+{
+ "id": "34607",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 8 had a broken title and the wrong note, and part 9's note skipped the ten-day trip it opens with; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off cross-reference, not a chapter label",
+   "index": 8,
+   "part_field": "label",
+   "old": "Chapter II — Put A Little More Than A Pint Of Water In Your Kettle And",
+   "new": "Chapter VII, continued",
+   "anchor": "Chapter II): Put a little more than a pint of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here continues the cooking recipes, not the ten-day trip",
+   "index": 8,
+   "part_field": "note",
+   "old": "Recounts a solo ten-day trek through Michigan wilderness, with encounters with deer, bear, hog and turkeys.",
+   "new": "Continues the camp recipes, starting with corn-meal mush baked into bread.",
+   "anchor": "Chapter II): Put a little more than a pint of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with the solo ten-day trip, not canoes",
+   "index": 9,
+   "part_field": "note",
+   "old": "Argues for light canoes, describes the author's boats and their weights, and explains canoe fitting and paddles.",
+   "new": "Recounts a solo ten-day trek through Michigan wilderness, then argues for light canoes and explains their fitting and paddles.",
+   "anchor": "Chapter VIII A TEN DAYS' TRIP IN THE WILDERNESS--GOING IT"
+  }
+ ],
+ "page": {
+  "hook": "A plainspoken guide to camping light and living well in the woods, from a beloved old woodsman.",
+  "era": "19th-century American wilderness",
+  "voice": "first-person",
+  "moods": [
+   "pastoral",
+   "contemplative"
+  ],
+  "pacing": "A plainspoken, conversational guide that reads steadily, with occasional lively anecdotes breaking up the practical advice.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "woodcraft",
+   "camping",
+   "simplicity",
+   "fishing",
+   "self-reliance"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "Preface _Woodcraft_ is dedicated to the Grand Army of \"Outers,\""
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that outers are cheated of recreation and urges travelers to go light, with advice on clothing and footwear.",
+    "anchor": "Chapter I OVERWORK AND RECREATION--OUTING AND OUTERS HOW TO DO"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Covers the knapsack, the prized pocket-axe, knives, a five-piece tin kit, rods, and the ditty-bag.",
+    "anchor": "Chapter II KNAPSACK, HATCHET, KNIVES, TINWARE, RODS, FISHING TACKLE, DITTY-BAG"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Discusses getting lost, insect pests and a repellent, pillows, and how to build various camps.",
+    "anchor": "Chapter III GETTING LOST--CAMPING OUT--ROUGHING IT OR SMOOTHING IT--INSECTS--CAMPS, AND"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Explains why camp-fires are usually wasteful and shows the right way to build one, with anecdotes.",
+    "anchor": "Chapter IV CAMP-FIRES AND THEIR IMPORTANCE--THE WASTEFUL WRONG WAY THEY"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers fly and bait fishing, flies, spring-hole tactics, hook rigs, frog bait, headlights and frogging.",
+    "anchor": "Chapter V FISHING, WITH AND WITHOUT FLIES--SOME TACKLE AND LURES--DISCURSIVE"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Shows a young party bungling camp cooking and the old woodsman teaching them neat, plain camp habits.",
+    "anchor": "Chapter VI CAMP COOKERY--HOW IT IS USUALLY DONE, WITH A"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Gives recipes for bread, coffee, potatoes, beans, soups, stews and game, plus hunting and seasoning tips.",
+    "anchor": "Chapter VII MORE HINTS ON COOKING, WITH SOME SIMPLE RECEIPTS--BREAD,"
+   },
+   {
+    "i": 8,
+    "label": "Chapter II — Put A Little More Than A Pint Of Water In Your Kettle And",
+    "recap": "",
+    "note": "Recounts a solo ten-day trek through Michigan wilderness, with encounters with deer, bear, hog and turkeys.",
+    "anchor": "Chapter II): Put a little more than a pint of"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues for light canoes, describes the author's boats and their weights, and explains canoe fitting and paddles.",
+    "anchor": "Chapter VIII A TEN DAYS' TRIP IN THE WILDERNESS--GOING IT"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Recommends outing places, explains cedar clinker construction, tells of a capsize, and closes with final advice.",
+    "anchor": "Chapter X ODDS AND ENDS--WHERE TO GO FOR AN OUTING--WHY"
+   }
+  ]
+ }
+}

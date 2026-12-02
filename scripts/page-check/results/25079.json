@@ -1,0 +1,137 @@
+{
+ "id": "25079",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Pacing gave away the shipwreck and ending; one recap did not match its opening; one recap hinted at Aunt Dorothy's fate.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "names the shipwreck, a rescue and a final reveal",
+   "old": "The book moves briskly through scares, family squabbles, a rescue and a shipwreck in lively prose, though the English middle stretch is talkier and ends on a sharp reveal.",
+   "new": "Brisk and lively, moving between scares, family squabbles and adventure in plain, warm prose, though the chapters set in England near the end are talkier and slower."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens on the morning after Miss Chase saved Nesta, not on setting sail",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The family sets out for England on a calm sea, but a sudden night collision sends everyone scrambling for the boats.",
+   "new": "The morning after Miss Chase's bold deed to save Nesta, the family prepares to sail for England, where the voyage brings sudden danger at night.",
+   "anchor": "\"Really, Miss Chase,\" said Bob next morning, \"I'm glad you"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at what became of Aunt Dorothy",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Peter tells what he remembers of the wreck, and the family hears what it has meant for Aunt Dorothy and for him.",
+   "new": "Peter tries to remember the night of the wreck and what Aunt Dorothy said and did as they left the ship.",
+   "anchor": "\"She said,\" Peter went on obediently, \"'Don't be frightened; I"
+  }
+ ],
+ "page": {
+  "hook": "Four children on a remote Queensland plantation long for far-off England, until nights of terror and mystery test their courage.",
+  "era": "colonial Queensland, Australia",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "cozy",
+   "thrilling"
+  ],
+  "pacing": "The book moves briskly through scares, family squabbles, a rescue and a shipwreck in lively prose, though the English middle stretch is talkier and ends on a sharp reveal.",
+  "pace": 4,
+  "cast": [
+   "Eustace Orban, the fourteen-year-old elder twin, brave but anxious",
+   "Nesta Orban, his fair, lively and headstrong twin sister",
+   "Peter Orban, their ten-year-old brother, quick-tempered and dreamy",
+   "Mrs. Orban, their gentle, fearful mother",
+   "Bob Cochrane, the big, cheerful young neighbour the children look up to",
+   "Dorothy Chase, Mrs. Orban's lively sister, newly come from England"
+  ],
+  "themes": [
+   "homesickness",
+   "courage",
+   "family",
+   "belonging",
+   "mystery"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Parcel From England",
+    "recap": "A long-awaited parcel arrives from England, but Father's plan to go to Brisbane leaves Mother anxious and the children uneasy about their isolated home.",
+    "note": "",
+    "anchor": "\"It has come, it has come, it has come! Oh,"
+   },
+   {
+    "i": 1,
+    "label": "Steps on the Veranda",
+    "recap": "While Mrs. Orban tells a story by lamplight, she and Eustace hear barefoot steps outside and must find out who is there.",
+    "note": "",
+    "anchor": "\"Mrs. Orban,\" called a voice softly--a familiar English-speaking voice; \"Mrs."
+   },
+   {
+    "i": 2,
+    "label": "The Storekeeper's Tale",
+    "recap": "A Chinese storekeeper tells a suspicious story about goods he was made to buy, and the family begins to wonder where those goods came from.",
+    "note": "",
+    "anchor": "Some nights before Sinkum Fung was sitting in his store"
+   },
+   {
+    "i": 3,
+    "label": "A Faint Call",
+    "recap": "Eustace rides off alone after a faint cry for help and loses his bearings in the dense bush.",
+    "note": "",
+    "anchor": "In the exultation of the thought Eustace plunged into the"
+   },
+   {
+    "i": 4,
+    "label": "Night at Sea",
+    "recap": "The family sets out for England on a calm sea, but a sudden night collision sends everyone scrambling for the boats.",
+    "note": "",
+    "anchor": "\"Really, Miss Chase,\" said Bob next morning, \"I'm glad you"
+   },
+   {
+    "i": 5,
+    "label": "Peter's Account",
+    "recap": "Peter tells what he remembers of the wreck, and the family hears what it has meant for Aunt Dorothy and for him.",
+    "note": "",
+    "anchor": "\"She said,\" Peter went on obediently, \"'Don't be frightened; I"
+   },
+   {
+    "i": 6,
+    "label": "Arrival at Maze Court",
+    "recap": "The Orban children reach their English family home, where the cousins greet them coolly and strict house rules shut them in.",
+    "note": "",
+    "anchor": "In the length and breadth of England there could hardly"
+   },
+   {
+    "i": 7,
+    "label": "A Morning Search",
+    "recap": "Peter wanders off during a tour of the house, and the household searches anxiously for him.",
+    "note": "",
+    "anchor": "But for Peter and Becky schoolroom breakfast next morning would"
+   },
+   {
+    "i": 8,
+    "label": "Words Spoken in Anger",
+    "recap": "Herbert blames Peter for what happened on the ship, and the twins, threatened with school, quarrel and wish to be sent home.",
+    "note": "",
+    "anchor": "The words fell like a thunderbolt into the midst of"
+   },
+   {
+    "i": 9,
+    "label": "A Visitor at Dusk",
+    "recap": "A figure appears secretly at the drive and asks Eustace to fetch his father, with news too hard to put in a letter.",
+    "note": "",
+    "anchor": "Before the boy had recovered sufficiently to make a sound,"
+   }
+  ]
+ }
+}

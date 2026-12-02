@@ -1,0 +1,155 @@
+{
+ "id": "56852",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Voice did not fit an essay, era was empty, and the three contents summaries were labelled as the chapters themselves and had no notes.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a philosophical essay in an authorial 'we', not third-person narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "field is empty",
+   "old": "",
+   "new": "Late nineteenth-century France"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the chapter's summary in the contents, not the chapter itself",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter I",
+   "new": "Contents: Chapter I",
+   "anchor": "CHAPTER I THE INTENSITY OF PSYCHIC STATES Quantitative differences applicable"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "An outline of the first chapter's topics, on the intensity of psychic states.",
+   "anchor": "CHAPTER I THE INTENSITY OF PSYCHIC STATES Quantitative differences applicable"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the chapter's summary in the contents, not the chapter itself",
+   "index": 1,
+   "part_field": "label",
+   "old": "Chapter II",
+   "new": "Contents: Chapter II",
+   "anchor": "CHAPTER II THE MULTIPLICITY OF CONSCIOUS STATES THE IDEA OF"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "An outline of the second chapter's topics, on number, space and duration.",
+   "anchor": "CHAPTER II THE MULTIPLICITY OF CONSCIOUS STATES THE IDEA OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this is the chapter's summary in the contents, not the chapter itself",
+   "index": 2,
+   "part_field": "label",
+   "old": "Chapter III",
+   "new": "Contents: Chapter III",
+   "anchor": "CHAPTER III THE ORGANIZATION OF CONSCIOUS STATES FREE WILL Dynamism"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "An outline of the third chapter's topics, on determinism and free will.",
+   "anchor": "CHAPTER III THE ORGANIZATION OF CONSCIOUS STATES FREE WILL Dynamism"
+  }
+ ],
+ "page": {
+  "hook": "Bergson unravels how we misjudge our inner life by measuring what cannot be measured.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, abstract argument that advances by careful distinctions and occasional concrete examples, with little narrative drive and long chains of reasoning.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "freedom",
+   "time",
+   "consciousness",
+   "space",
+   "determinism"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER I THE INTENSITY OF PSYCHIC STATES Quantitative differences applicable"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER II THE MULTIPLICITY OF CONSCIOUS STATES THE IDEA OF"
+   },
+   {
+    "i": 2,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III THE ORGANIZATION OF CONSCIOUS STATES FREE WILL Dynamism"
+   },
+   {
+    "i": 3,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues that the intensity of sensations and feelings is qualitative, not a magnitude that can be measured.",
+    "anchor": "CHAPTER I THE INTENSITY OF PSYCHIC STATES Quantitative differences applicable"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues that counting depends on space, and that inner duration is a qualitative multiplicity, not a measurable quantity.",
+    "anchor": "CHAPTER II THE MULTIPLICITY OF CONSCIOUS STATES THE IDEA OF"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Opens the free-will question by setting mechanism against dynamism and introducing physical determinism.",
+    "anchor": "CHAPTER III THE ORGANIZATION OF CONSCIOUS STATES FREE WILL Dynamism"
+   },
+   {
+    "i": 6,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Sums up the argument, contrasting space with duration, and concludes that freedom is a fact of lived time.",
+    "anchor": "CONCLUSION [Sidenote: Modern psychology holds hat we perceive things through"
+   }
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "28097",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era and relabeled two mid-chapter parts whose titles did not fit their text.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Turn-of-the-century American schools"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "outline heading inside the exposition chapter, not a book introduction",
+   "index": 6,
+   "part_field": "label",
+   "old": "Introduction — (1-8)",
+   "new": "Chapter V (continued)",
+   "anchor": "INTRODUCTION (1-8). A. Milton's poetry has given him his position"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "continues the sentence chapter, not a book conclusion",
+   "index": 10,
+   "part_field": "label",
+   "old": "Conclusion",
+   "new": "Chapter VIII (continued)",
+   "anchor": "conclusion. Subdue Unimportant Elements. Emphasis is gained by placing words"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "omits where the part actually begins",
+   "index": 10,
+   "part_field": "note",
+   "old": "Closing summary of the sentence chapter, followed by questions on model passages from several authors.",
+   "new": "Emphasis by subduing unimportant elements, then a summary of the sentence chapter and questions on model passages.",
+   "anchor": "conclusion. Subdue Unimportant Elements. Emphasis is gained by placing words"
+  }
+ ],
+ "page": {
+  "hook": "A guide to the forms of discourse and the craft of putting words together well.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Measured and didactic: a textbook that explains its principles at length through definitions, quoted model passages, and exercises, with little urgency.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "composition",
+   "style",
+   "argument",
+   "vocabulary",
+   "verse"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The author explains the origin of his course and its aim: simple, direct, accurate expression taught through whole compositions.",
+    "anchor": "PREFACE In July, 1898, I presented at the National Educational"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines composition and English composition, and the five forms of discourse and how to tell them apart.",
+    "anchor": "CHAPTER I FORMS OF DISCOURSE Composition. Composition, from the Latin"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Principles for choosing a subject: suited to the form and the writer's ability, familiar, not trivial, and interesting.",
+    "anchor": "CHAPTER II CHOICE OF SUBJECT Form and Material. From the"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Covers main incident, unity, plot, movement, and keeping characters and time few and short.",
+    "anchor": "CHAPTER III NARRATION Material of Narration. Narration has been defined"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Covers the limits of language for pictures, point of view, observation, enumerative versus suggestive description, and word choice.",
+    "anchor": "CHAPTER IV DESCRIPTION Difficulties of Language for making Pictures. Description"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Covers defining terms, methods of explanation, choosing subject and theme, selecting and arranging material, and emphasis.",
+    "anchor": "CHAPTER V EXPOSITION So far we have studied discourse which"
+   },
+   {
+    "i": 6,
+    "label": "Introduction — (1-8)",
+    "recap": "",
+    "note": "Outline of the first eight paragraphs of Macaulay's essay on Milton, showing its main divisions and sub-topics.",
+    "anchor": "INTRODUCTION (1-8). A. Milton's poetry has given him his position"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Covers induction, deduction, syllogisms, proof by cause, sign, and example, and planning the brief.",
+    "anchor": "CHAPTER VI ARGUMENT Argument has been defined as that form"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Covers paragraph definition, length, topic sentences, unity, mass, coherence, and patterns of development.",
+    "anchor": "CHAPTER VII PARAGRAPHS Definition. So far we have been dealing"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Covers simple and compound sentences, unity, emphasis, loose and periodic structure, parallelism, and clear reference.",
+    "anchor": "CHAPTER VIII SENTENCES Definition and Classification. Simple Sentences. A sentence"
+   },
+   {
+    "i": 10,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Closing summary of the sentence chapter, followed by questions on model passages from several authors.",
+    "anchor": "conclusion. Subdue Unimportant Elements. Emphasis is gained by placing words"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Covers why a large vocabulary matters, reputable and national usage, specific diction, and present meaning.",
+    "anchor": "CHAPTER IX WORDS A word is the sign of an"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Defines figurative language and explains metaphor, epithet, personification, apostrophe, allegory, and simile, with exercises.",
+    "anchor": "CHAPTER X FIGURES OF SPEECH Figurative Language. There is a"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Explains poetic feet, line lengths, stanzas, scansion, and metrical variations, with exercises in identifying metre.",
+    "anchor": "CHAPTER XI VERSE FORMS[56] Preparer's note: In this chapter, the"
+   }
+  ]
+ }
+}

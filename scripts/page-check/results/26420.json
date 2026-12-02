@@ -1,0 +1,154 @@
+{
+ "id": "26420",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The first part's title and recap had Vida arriving late when she comes early, and one recap wrongly made a known visit secret.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "She arrives fifteen minutes early, not late",
+   "index": 0,
+   "part_field": "label",
+   "old": "Late for Dinner",
+   "new": "Before Dinner",
+   "anchor": "The tall young lady who arrived fifteen minutes before the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "She arrives early, not late",
+   "index": 0,
+   "part_field": "recap",
+   "old": "Vida Levering arrives late at a society dinner and is led up to the nursery, where the Tunbridge children greet her warmly.",
+   "new": "Vida Levering arrives early at a society dinner and is led up to the nursery, where the Tunbridge children greet her warmly.",
+   "anchor": "The tall young lady who arrived fifteen minutes before the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Her sister knows of the visit; it is not secret",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Vida secretly shelters a militant Suffragette from her household and presses her on why the movement turns to violence.",
+   "new": "Vida invites a militant Suffragette to Queen Anne's Gate, to her sister's dismay, and presses her on why the movement turns to violence.",
+   "anchor": "It was Friday, and Mrs. Fox-Moore was setting out to"
+  }
+ ],
+ "page": {
+  "hook": "Drawn toward the women's suffrage cause, a poised society beauty finds her drawing-room world giving way to conviction in Edwardian London.",
+  "era": "Edwardian England",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Talky, witty drawing-room scenes alternate with lively, crowded public meetings, then give way to tense private confrontations; the whole reads at a steady, conversational pace.",
+  "pace": 3,
+  "cast": [
+   "Vida Levering, a self-possessed, wealthy and beautiful young society woman",
+   "Geoffrey Stonor, a wealthy, aloof Conservative politician",
+   "Jean Dunbarton, a young, impulsive Scottish heiress admiring of Vida",
+   "Lord Borrodaile, Vida's witty, cynical brother-in-law and friend",
+   "Ernestine Blunt, a small, fearless young Suffragette speaker",
+   "Janet Fox-Moore, Vida's sober, dutiful half-sister"
+  ],
+  "themes": [
+   "suffrage",
+   "conviction",
+   "class",
+   "womanhood",
+   "past"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Late for Dinner",
+    "recap": "Vida Levering arrives late at a society dinner and is led up to the nursery, where the Tunbridge children greet her warmly.",
+    "note": "",
+    "anchor": "The tall young lady who arrived fifteen minutes before the"
+   },
+   {
+    "i": 1,
+    "label": "A Maid's Request",
+    "recap": "Vida's long-serving maid Wark asks for leave to take another post, unsettling a mistress who has always depended on her.",
+    "note": "",
+    "anchor": "The darkness and the quiet of Vida Levering's bedroom were"
+   },
+   {
+    "i": 2,
+    "label": "Plain Clothes in Town",
+    "recap": "Vida and her sister Janet slip out in plain clothes to see the Suffragettes in Trafalgar Square, risking social embarrassment.",
+    "note": "",
+    "anchor": "About Vida's little enterprise on a certain Sunday a few"
+   },
+   {
+    "i": 3,
+    "label": "The Park Crowd",
+    "recap": "Alone in Hyde Park, Vida is drawn into a jeering crowd gathered around women speakers who refuse to be silenced.",
+    "note": "",
+    "anchor": "Devoutly thankful at having escaped from her compromising position unrecognized,"
+   },
+   {
+    "i": 4,
+    "label": "A Caller at Tea",
+    "recap": "Geoffrey Stonor visits Jean Dunbarton at her hostess's house, and their easy talk of Scotland and poetry hints at a growing attraction.",
+    "note": "",
+    "anchor": "Jean Dunbarton received Mr. Geoffrey Stonor upon his entrance into"
+   },
+   {
+    "i": 5,
+    "label": "A Hidden Visitor",
+    "recap": "Vida secretly shelters a militant Suffragette from her household and presses her on why the movement turns to violence.",
+    "note": "",
+    "anchor": "It was Friday, and Mrs. Fox-Moore was setting out to"
+   },
+   {
+    "i": 6,
+    "label": "Riverside Bench",
+    "recap": "Vida and Lord Borrodaile sit among unemployed men and tramps by the river while Suffrage speakers address a restless crowd.",
+    "note": "",
+    "anchor": "The following afternoon, at half-past five, the carelessly dressed, rather"
+   },
+   {
+    "i": 7,
+    "label": "News at Ulland",
+    "recap": "Jean is delighted when Stonor arrives at her Scottish home, but a message and her own impulse pull her back toward London.",
+    "note": "",
+    "anchor": "She did not look round when Dick Farnborough ran in"
+   },
+   {
+    "i": 8,
+    "label": "After the Luncheon",
+    "recap": "As guests leave a luncheon, Geoffrey Stonor seems strangely distracted by a handkerchief he has picked up.",
+    "note": "",
+    "anchor": "The little group trailed across the great room, escorting the"
+   },
+   {
+    "i": 9,
+    "label": "Trafalgar Square Meeting",
+    "recap": "Stonor, Jean and her aunt reach a crowded open-air Suffrage meeting, where Stonor wants his presence kept quiet.",
+    "note": "",
+    "anchor": "The last of the Trafalgar Square meetings was half over"
+   },
+   {
+    "i": 10,
+    "label": "Reckoning at Home",
+    "recap": "Jean confronts Stonor with what she has pieced together about his past, and each presses the other hard.",
+    "note": "",
+    "anchor": "A little before six o'clock on that same Sunday, Jean"
+   },
+   {
+    "i": 11,
+    "label": "Vida Faces Stonor",
+    "recap": "Stonor returns to Vida, and the two circle old wounds and what he might now offer to make amends.",
+    "note": "",
+    "anchor": "The look she bent on Stonor as he came in"
+   }
+  ]
+ }
+}

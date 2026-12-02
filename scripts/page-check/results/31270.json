@@ -1,0 +1,127 @@
+{
+ "id": "31270",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The hook covered only the Crisis papers and the era named only one revolution; also fixed a garbled phrase in one recap.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the Crisis pamphlets, but the book also holds Rights of Man, The Age of Reason and more",
+   "old": "Paine's rousing wartime pamphlets that steadied a young nation through its darkest hours.",
+   "new": "Paine's collected writings, from the Revolutionary Crisis papers to Rights of Man and The Age of Reason, arguing for liberty, reason and self-government."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book spans both the American and French Revolutions",
+   "old": "American Revolution",
+   "new": "American and French Revolutions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled phrase 'taxes cuts'",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Paine defines a constitution as the people's act, criticizes England's government, and proposes relief for the poor, the aged, and taxes cuts.",
+   "new": "Paine defines a constitution as the people's act, criticizes England's government, and proposes relief for the poor, the aged, and tax cuts.",
+   "anchor": "That men mean distinct and separate things when they speak"
+  }
+ ],
+ "page": {
+  "hook": "Paine's rousing wartime pamphlets that steadied a young nation through its darkest hours.",
+  "era": "American Revolution",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "philosophical",
+   "grim"
+  ],
+  "pacing": "Dense, argumentative essays, speeches and letters move by sustained rhetoric and reasoning rather than events, so the reading is slow and deliberate.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "liberty",
+   "reason",
+   "government",
+   "revolution",
+   "religion"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Crisis, Wartime Pamphlets",
+    "recap": "Paine's opening Crisis papers urge Americans to hold firm during the retreat, answer Lord Howe's proclamation, and argue why independence is right.",
+    "note": "",
+    "anchor": "THESE are the times that try men's souls. The summer"
+   },
+   {
+    "i": 1,
+    "label": "Later Crisis Papers",
+    "recap": "Paine addresses British merchants and ministers, compares tax burdens, and appeals to Sir Guy Carleton over the Asgill affair.",
+    "note": "",
+    "anchor": "To the great bulwark of the nation, I mean the"
+   },
+   {
+    "i": 2,
+    "label": "Rights of Man, Part One",
+    "recap": "Paine answers Burke's attack on the French Revolution, recounts the Bastille and Versailles events, and argues against titles and hereditary privilege.",
+    "note": "",
+    "anchor": "RIGHTS OF MAN. PART THE FIRST BEING AN ANSWER TO MR. BURKE'S ATTACK ON THE FRENCH REVOLUTION Among"
+   },
+   {
+    "i": 3,
+    "label": "Rights of Man, Part Two",
+    "recap": "Paine defines a constitution as the people's act, criticizes England's government, and proposes relief for the poor, the aged, and taxes cuts.",
+    "note": "",
+    "anchor": "That men mean distinct and separate things when they speak"
+   },
+   {
+    "i": 4,
+    "label": "Prosecution and Letters",
+    "recap": "Editor's notes and Paine's letters respond to the English prosecution of Rights of Man, special juries, and his acceptance of French citizenship.",
+    "note": "",
+    "anchor": "In a letter of Lafayette to Washington (\"Paris, 12 Jan.,"
+   },
+   {
+    "i": 5,
+    "label": "Convention, Prison, Washington",
+    "recap": "Paine's speeches on trying Louis XVI, his letters from France, his imprisonment appeal, the Monroe memorial, and his attack on Washington.",
+    "note": "",
+    "anchor": "A Secretary read the opinion of Thomas Paine. I think"
+   },
+   {
+    "i": 6,
+    "label": "Finance, Forgetfulness, Fructidor",
+    "recap": "Paine analyzes the English funding system, reflects on grief and attempted suicides, proposes Agrarian Justice, and begins examining the Eighteenth Fructidor.",
+    "note": "",
+    "anchor": "Nothing, they say, is more certain than death, and nothing"
+   },
+   {
+    "i": 7,
+    "label": "American Letters, 1797-1806",
+    "recap": "Paine addresses American politics, Federalists, Louisiana and elections, and writes his private letters to Jefferson and others.",
+    "note": "",
+    "anchor": "Since the establishment of Independence, no period has arrived that"
+   },
+   {
+    "i": 8,
+    "label": "The Age of Reason Begins",
+    "recap": "Paine states his creed of one God and rejects every church, then begins reasoning about creation and the Old Testament.",
+    "note": "",
+    "anchor": "IT has been my intention, for several years past, to"
+   },
+   {
+    "i": 9,
+    "label": "Testing the New Testament",
+    "recap": "Paine tests the New Testament's accounts for contradictions, argues the canon was chosen by vote, and concludes that deism and nature are the true faith.",
+    "note": "",
+    "anchor": "THE New Testament, they tell us, is founded upon the"
+   }
+  ]
+ }
+}

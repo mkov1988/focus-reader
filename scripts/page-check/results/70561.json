@@ -1,0 +1,759 @@
+{
+ "id": "70561",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era was blank, and the first part was mistitled with no note. The rest is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Early Christian, third century AD"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text here is the end of the contents and the introductory notice, not Book IV Chapter I",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chap I — That The Scriptures Are Divinely Inspired, 274",
+   "new": "Introductory Notice",
+   "anchor": "Chap. I. That the Scriptures are divinely inspired, 274 INDEX,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The editor introduces Origen and the works in this volume: On First Principles, the Africanus letters, and Against Celsus.",
+   "anchor": "Chap. I. That the Scriptures are divinely inspired, 274 INDEX,"
+  }
+ ],
+ "page": {
+  "hook": "The bold and controversial theology of an early Church thinker, tracing the first principles of creation and the soul.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, ornate doctrinal argument built on long scriptural quotations, moving by reasoning rather than events; slow going, relieved a little by the letters and the reply to Celsus.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "God",
+   "soul",
+   "freedom",
+   "scripture",
+   "resurrection"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chap I — That The Scriptures Are Divinely Inspired, 274",
+    "recap": "",
+    "note": "",
+    "anchor": "Chap. I. That the Scriptures are divinely inspired, 274 INDEX,"
+   },
+   {
+    "i": 1,
+    "label": "Prologue — Of Rufinus To The De Principiis",
+    "recap": "",
+    "note": "Rufinus explains how he translated Origen and warns copyists against altering the text.",
+    "anchor": "PROLOGUE OF RUFINUS TO THE DE PRINCIPIIS. I know that"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "God is incorporeal light and spirit; scriptural mentions of fire and spirit are read figuratively.",
+    "anchor": "CHAPTER I. ON GOD. 1. I know that some will"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Christ as eternal Wisdom, Word and image of the invisible God, begotten of the Father.",
+    "anchor": "CHAPTER II. ON CHRIST. 1. In the first place, we"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Holy Spirit is a sanctifying power, not a body, shared by the saints.",
+    "anchor": "CHAPTER III. ON THE HOLY SPIRIT. 1. The next point"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Falling away: knowledge is lost through neglect, like a geometer forgetting his art.",
+    "anchor": "CHAPTER IV. ON DEFECTION, OR FALLING AWAY. 1. To exhibit"
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Rational natures: angelic orders and powers arise from merit, illustrated by Ezekiel and Isaiah.",
+    "anchor": "CHAPTER V. ON RATIONAL NATURES. 1. After the dissertation, which"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The end and consummation: all enemies subdued and all things restored to unity under Christ.",
+    "anchor": "CHAPTER VI. ON THE END OR CONSUMMATION. 1. An end"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Created souls are incorporeal yet made; sun, moon and stars are examined.",
+    "anchor": "CHAPTER VII. ON INCORPOREAL AND CORPOREAL BEINGS. 1. The subjects"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Angels receive offices by merit; the idea that souls sink into animal bodies is rejected.",
+    "anchor": "CHAPTER VIII. ON THE ANGELS. 1. A similar method must"
+   },
+   {
+    "i": 10,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "The world's diversity arises from fallen rational beings, held together by God like one living creature.",
+    "anchor": "CHAPTER I. ON GOD. 1. I know that some will"
+   },
+   {
+    "i": 11,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Whether bodily nature is eternal, and how the resurrection body is clothed by a perfected soul.",
+    "anchor": "CHAPTER II. ON CHRIST. 1. In the first place, we"
+   },
+   {
+    "i": 12,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Whether earlier worlds existed, whether worlds repeat exactly, and what follows the end.",
+    "anchor": "CHAPTER III. ON THE HOLY SPIRIT. 1. The next point"
+   },
+   {
+    "i": 13,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The God of the law and prophets is the Father of Christ, argued from Gospel, Acts and Paul.",
+    "anchor": "CHAPTER IV. ON DEFECTION, OR FALLING AWAY. 1. To exhibit"
+   },
+   {
+    "i": 14,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Justice and goodness are one in God; the division between them is refuted.",
+    "anchor": "CHAPTER V. ON RATIONAL NATURES. 1. After the dissertation, which"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Opens the incarnation: the Son as mediator takes on humanity; discussion left unfinished.",
+    "anchor": "CHAPTER VI. ON THE END OR CONSUMMATION. 1. An end"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Holy Spirit's unity, its gifts to believers, and its role as Paraclete, or comforter.",
+    "anchor": "CHAPTER VII. ON INCORPOREAL AND CORPOREAL BEINGS. 1. The subjects"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Which living things have souls, whether angels do, and why soul may mean cooled understanding.",
+    "anchor": "CHAPTER VIII. ON THE ANGELS. 1. A similar method must"
+   },
+   {
+    "i": 18,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Why rational creatures differ in rank, birth and circumstance, and how this fits God's justice.",
+    "anchor": "CHAPTER IX. ON THE WORLD AND THE MOVEMENTS OF RATIONAL"
+   },
+   {
+    "i": 19,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Resurrection, judgment and hell: the spiritual body, purifying fire, and the darkness of ignorance.",
+    "anchor": "CHAPTER X. ON THE RESURRECTION, AND THE JUDGMENT, THE FIRE"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Literal and spiritual views of heaven, the mind's desire to know God, and future learning.",
+    "anchor": "CHAPTER XI. ON COUNTER PROMISES.[330] 1. Let us now briefly"
+   },
+   {
+    "i": 21,
+    "label": "Book III",
+    "recap": "",
+    "note": "Rufinus's preface to Book III: his translation method, warnings to readers, defence of Origen.",
+    "anchor": "BOOK III. PREFACE OF RUFINUS. Reader, remember me in your"
+   },
+   {
+    "i": 22,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Freedom of the will: scripture that seems to deny it, Pharaoh's hardening, the potter's vessels.",
+    "anchor": "CHAPTER I. ON GOD. 1. I know that some will"
+   },
+   {
+    "i": 23,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Scripture's hostile powers tempting people, weighed against bodily appetites and free will as causes of sin.",
+    "anchor": "CHAPTER II. ON CHRIST. 1. In the first place, we"
+   },
+   {
+    "i": 24,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Three kinds of wisdom; demonic powers said to inspire poets, diviners and heretical teachers.",
+    "anchor": "CHAPTER III. ON THE HOLY SPIRIT. 1. The next point"
+   },
+   {
+    "i": 25,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Whether each person has one soul, two, or three parts, and whether the flesh has its own will.",
+    "anchor": "CHAPTER IV. ON DEFECTION, OR FALLING AWAY. 1. To exhibit"
+   },
+   {
+    "i": 26,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues from Scripture that the world began in time and will end; answers what God did before creation.",
+    "anchor": "CHAPTER V. ON RATIONAL NATURES. 1. After the dissertation, which"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The highest good as likeness to God, restoration of all creatures, and spiritual bodies at the consummation.",
+    "anchor": "CHAPTER VI. ON THE END OR CONSUMMATION. 1. An end"
+   },
+   {
+    "i": 28,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Scripture is divinely inspired, shown by fulfilled prophecy; how to read its hidden meanings.",
+    "anchor": "CHAPTER I. ON GOD. 1. I know that some will"
+   },
+   {
+    "i": 29,
+    "label": "Preface",
+    "recap": "",
+    "note": "Why Origen answers Celsus, and Christ's silence before false accusers.",
+    "anchor": "PREFACE. 1. When false witnesses testified against our Lord and"
+   },
+   {
+    "i": 30,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The gospel's own proof of power and prophecy outweighs Greek dialectic.",
+    "anchor": "CHAPTER II. ON CHRIST. 1. In the first place, we"
+   },
+   {
+    "i": 31,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Persecution of Christians compared with Socrates and Pythagoras.",
+    "anchor": "CHAPTER III. ON THE HOLY SPIRIT. 1. The next point"
+   },
+   {
+    "i": 32,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Natural moral sense, and the law God wrote on human hearts.",
+    "anchor": "CHAPTER IV. ON DEFECTION, OR FALLING AWAY. 1. To exhibit"
+   },
+   {
+    "i": 33,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Rejection of idols, with Heraclitus and Zeno cited against images.",
+    "anchor": "CHAPTER V. ON RATIONAL NATURES. 1. After the dissertation, which"
+   },
+   {
+    "i": 34,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Jesus' name expels evil spirits; Celsus is faulted for malice or ignorance.",
+    "anchor": "CHAPTER VI. ON THE END OR CONSUMMATION. 1. An end"
+   },
+   {
+    "i": 35,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Christian doctrine is not secret; compared with philosophic and pagan mysteries.",
+    "anchor": "CHAPTER VII. ON INCORPOREAL AND CORPOREAL BEINGS. 1. The subjects"
+   },
+   {
+    "i": 36,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Celsus contradicts himself on confessing faith under threat of danger.",
+    "anchor": "CHAPTER VIII. ON THE ANGELS. 1. A similar method must"
+   },
+   {
+    "i": 37,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Faith versus reason; divine help in the moral reform of believers.",
+    "anchor": "CHAPTER IX. ON THE WORLD AND THE MOVEMENTS OF RATIONAL"
+   },
+   {
+    "i": 38,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Philosophical sects also rest on belief rather than full examination.",
+    "anchor": "CHAPTER X. ON THE RESURRECTION, AND THE JUDGMENT, THE FIRE"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Trusting God parallels the hope that drives every human venture.",
+    "anchor": "CHAPTER XI. ON COUNTER PROMISES.[330] 1. Let us now briefly"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Celsus's boast of knowing all doctrines is shown to be presumptuous.",
+    "anchor": "Chapter XII. In the next place, when Celsus says in"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Wisdom of this world contrasted with the foolishness of preaching.",
+    "anchor": "Chapter XIII. But since Celsus has declared it to be"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Celsus credits pagan histories but rejects Jewish ones without reason.",
+    "anchor": "Chapter XIV. Celsus, being of opinion that there is to"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Numenius and others praise Jewish learning and their incorporeal God.",
+    "anchor": "Chapter XV. How much more impartial than Celsus is Numenius"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Jewish antiquity attested by Josephus; Celsus wrongly omits Moses.",
+    "anchor": "Chapter XVI. I must express my surprise that Celsus should"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Celsus's mockery of pagan gods set against Moses' account of God.",
+    "anchor": "Chapter XVII. In what follows, Celsus, assailing the Mosaic history,"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Moses' laws compared with the poets; a challenge to Celsus.",
+    "anchor": "Chapter XVIII. And challenging a comparison of book with book,"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Celsus on eternal conflagrations and floods, and Moses' spirit.",
+    "anchor": "Chapter XIX. After these statements, Celsus, from a secret desire"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Egyptian animal worship set against Moses' account of one Creator.",
+    "anchor": "Chapter XX. And yet, against his will, Celsus is entangled"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Whether Moses' doctrine was borrowed or true; God's immutability defended.",
+    "anchor": "Chapter XXI. The following is the view of Celsus and"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Origin of circumcision, and Abraham's name in pagan spells.",
+    "anchor": "Chapter XXII. After this, Celsus, without condemning circumcision as practised"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Celsus's claim that shepherds invented one God is turned back on him.",
+    "anchor": "Chapter XXIII. After this, Celsus next asserts that “Those herdsmen"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Theories of names, and the power of Hebrew divine names.",
+    "anchor": "Chapter XXIV. After this he continues: “These herdsmen and shepherds"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Divine names misapplied to gods and things; Christian refusal of Zeus.",
+    "anchor": "Chapter XXV. And perhaps there is a danger as great"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Celsus's charges that Jews worship angels and practise sorcery.",
+    "anchor": "Chapter XXVI. But let us see the manner in which"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Christianity's spread despite opposition suggests divine help.",
+    "anchor": "Chapter XXVII. Any one who examines the subject will see"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "A mocking Jewish voice attacks Jesus's virgin birth.",
+    "anchor": "Chapter XXVIII. And since, in imitation of a rhetorician training"
+   },
+   {
+    "i": 57,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Humble birth and fame: Jesus compared with Themistocles.",
+    "anchor": "Chapter XXIX. For birth is an aid towards an individual’s"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Jesus' reputation surpasses that of famed philosophers and generals.",
+    "anchor": "Chapter XXX. Now, would not any one who investigated with"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XXXI",
+    "recap": "",
+    "note": "Disciples' willingness to die for their teaching is said to show its truth.",
+    "anchor": "Chapter XXXI. And besides this, one may well wonder how"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XXXII",
+    "recap": "",
+    "note": "Rebuttal of the Panthera adultery story; a miraculous birth is fitting.",
+    "anchor": "Chapter XXXII. But let us now return to where the"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XXXIII",
+    "recap": "",
+    "note": "Why a special soul needs a fitting body; physiognomy considered.",
+    "anchor": "Chapter XXXIII. Now if a particular soul, for certain mysterious"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XXXIV",
+    "recap": "",
+    "note": "Isaiah's virgin-birth sign defended against Jewish quibbles.",
+    "anchor": "Chapter XXXIV. But it was, as the prophets also predicted,"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XXXV",
+    "recap": "",
+    "note": "The Immanuel sign argued from the text; Greek fables dismissed.",
+    "anchor": "Chapter XXXV. But that we may not seem, because of"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XXXVI",
+    "recap": "",
+    "note": "Why the Jews needed prophets to keep them from pagan divination.",
+    "anchor": "Chapter XXXVI. And now, since we have touched upon the"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XXXVII",
+    "recap": "",
+    "note": "Virgin birth made credible by animal parallels and Greek legends.",
+    "anchor": "Chapter XXXVII. I think, then, that it has been pretty"
+   },
+   {
+    "i": 66,
+    "label": "Chapter XXXVIII",
+    "recap": "",
+    "note": "The flight to Egypt; Celsus's claim that Jesus learned magic there.",
+    "anchor": "Chapter XXXVIII. But, moreover, taking the history, contained in the"
+   },
+   {
+    "i": 67,
+    "label": "Chapter XXXIX",
+    "recap": "",
+    "note": "Scoffing remarks about Mary's beauty and poverty are dismissed.",
+    "anchor": "Chapter XXXIX. I do not think it necessary to grapple"
+   },
+   {
+    "i": 68,
+    "label": "Chapter XL",
+    "recap": "",
+    "note": "Celsus's disordered attacks on the Gospel accounts.",
+    "anchor": "Chapter XL. After these assertions, he takes from the Gospel"
+   },
+   {
+    "i": 69,
+    "label": "Chapter XLI",
+    "recap": "",
+    "note": "Jewish objection that only Jesus saw the dove at baptism.",
+    "anchor": "Chapter XLI. But, that we may not have the appearance"
+   },
+   {
+    "i": 70,
+    "label": "Chapter XLII",
+    "recap": "",
+    "note": "Difficulty of proving historical events; how to read such accounts.",
+    "anchor": "Chapter XLII. Before we begin our reply, we have to"
+   },
+   {
+    "i": 71,
+    "label": "Chapter XLIII",
+    "recap": "",
+    "note": "Ezekiel's and Isaiah's visions set beside the opening of heaven at Jesus' baptism.",
+    "anchor": "Chapter XLIII. We shall therefore say, in the first place,"
+   },
+   {
+    "i": 72,
+    "label": "Chapter XLIV",
+    "recap": "",
+    "note": "Spiritual perception explains visions that were not physical sights.",
+    "anchor": "Chapter XLIV. And with these arguments I answer the Jew,"
+   },
+   {
+    "i": 73,
+    "label": "Chapter XLV",
+    "recap": "",
+    "note": "A debate about the proofs for Moses and for Jesus.",
+    "anchor": "Chapter XLV. And I remember on one occasion, at a"
+   },
+   {
+    "i": 74,
+    "label": "Chapter XLVI",
+    "recap": "",
+    "note": "The law and prophets speak of Jesus; the Spirit sent after him.",
+    "anchor": "Chapter XLVI. For the law and the prophets are full"
+   },
+   {
+    "i": 75,
+    "label": "Chapter XLVII",
+    "recap": "",
+    "note": "Josephus's testimony on John the Baptist and James the Just.",
+    "anchor": "Chapter XLVII. I would like to say to Celsus, who"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XLVIII",
+    "recap": "",
+    "note": "Visions in dreams and waking; the senses of the soul explain the prophets.",
+    "anchor": "Chapter XLVIII. Although the Jew, then, may offer no defence"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XLIX",
+    "recap": "",
+    "note": "Celsus disregards prophecies of the Son of God.",
+    "anchor": "Chapter XLIX. After this he wilfully sets aside, I know"
+   },
+   {
+    "i": 78,
+    "label": "Chapter L",
+    "recap": "",
+    "note": "Prophecies of Christ's birth, suffering and works summarised.",
+    "anchor": "Chapter L. In the next place, as if the only"
+   },
+   {
+    "i": 79,
+    "label": "Chapter LI",
+    "recap": "",
+    "note": "Micah's Bethlehem prophecy and the cave still shown there.",
+    "anchor": "Chapter LI. Now the Scripture speaks, respecting the place of"
+   },
+   {
+    "i": 80,
+    "label": "Chapter LII",
+    "recap": "",
+    "note": "Prejudice and tradition keep people from accepting clear truths.",
+    "anchor": "Chapter LII. Strife and prejudice are powerful instruments in leading"
+   },
+   {
+    "i": 81,
+    "label": "Chapter LIII",
+    "recap": "",
+    "note": "Jacob's blessing on Judah; the ruler reserved for the Gentiles.",
+    "anchor": "Chapter LIII. And if we should ask for a second"
+   },
+   {
+    "i": 82,
+    "label": "Chapter LIV",
+    "recap": "",
+    "note": "Isaiah's suffering servant quoted and set against Celsus's objections.",
+    "anchor": "Chapter LIV. And since Celsus, although professing to know all"
+   },
+   {
+    "i": 83,
+    "label": "Chapter LV",
+    "recap": "",
+    "note": "A Jewish reading of the servant as the nation, refuted in debate.",
+    "anchor": "Chapter LV. Now I remember that, on one occasion, at"
+   },
+   {
+    "i": 84,
+    "label": "Chapter LVI",
+    "recap": "",
+    "note": "Two advents of Christ; Psalm forty-five addressed to God.",
+    "anchor": "Chapter LVI. Now it escaped the notice of Celsus, and"
+   },
+   {
+    "i": 85,
+    "label": "Chapter LVII",
+    "recap": "",
+    "note": "Other claimants such as Theudas, Judas, Dositheus and Simon Magus.",
+    "anchor": "Chapter LVII. The Jew, moreover, in the treatise, addresses the"
+   },
+   {
+    "i": 86,
+    "label": "Chapter LVIII",
+    "recap": "",
+    "note": "Magi versus Chaldeans; Herod's slaughter of infants in Bethlehem.",
+    "anchor": "Chapter LVIII. After these matters this Jew of Celsus, instead"
+   },
+   {
+    "i": 87,
+    "label": "Chapter LIX",
+    "recap": "",
+    "note": "The star at Jesus' birth, compared with comets and Balaam's prophecy.",
+    "anchor": "Chapter LIX. It has been observed that, on the occurrence"
+   },
+   {
+    "i": 88,
+    "label": "Chapter LX",
+    "recap": "",
+    "note": "Magi, demons, and the gifts offered to the newborn king.",
+    "anchor": "Chapter LX. To the Greeks, then, I have to say"
+   },
+   {
+    "i": 89,
+    "label": "Chapter LXI",
+    "recap": "",
+    "note": "Herod's plot and the angel's warning; Jesus' kingdom not of this world.",
+    "anchor": "Chapter LXI. That Herod conspired against the child (although the"
+   },
+   {
+    "i": 90,
+    "label": "Chapter LXII",
+    "recap": "",
+    "note": "The apostles' humble origins are said to show their success was divine.",
+    "anchor": "Chapter LXII. And after such statements, showing his ignorance even"
+   },
+   {
+    "i": 91,
+    "label": "Chapter LXIII",
+    "recap": "",
+    "note": "Apostles as sinners; Paul's change from persecutor to preacher.",
+    "anchor": "Chapter LXIII. And since Celsus has termed the apostles of"
+   },
+   {
+    "i": 92,
+    "label": "Chapter LXIV",
+    "recap": "",
+    "note": "Converted sinners: Phaedo, Polemo and Christian converts.",
+    "anchor": "Chapter LXIV. But if we were to reproach those who"
+   },
+   {
+    "i": 93,
+    "label": "Chapter LXV",
+    "recap": "",
+    "note": "Jesus' flight from danger compared with Aristotle's withdrawal.",
+    "anchor": "Chapter LXV. And since Jesus, in teaching His disciples not"
+   },
+   {
+    "i": 94,
+    "label": "Chapter LXVI",
+    "recap": "",
+    "note": "Flight to Egypt under an angel's dream, and divine prudence.",
+    "anchor": "Chapter LXVI. And in addition to the above, this Jew"
+   },
+   {
+    "i": 95,
+    "label": "Chapter LXVII",
+    "recap": "",
+    "note": "Heroes of myth set against Jesus' lasting works and converts.",
+    "anchor": "Chapter LXVII. After the above, this Jew of Celsus, as"
+   },
+   {
+    "i": 96,
+    "label": "Chapter LXVIII",
+    "recap": "",
+    "note": "Miracles compared to jugglers and Egyptian tricks; Jesus' moral aim.",
+    "anchor": "Chapter LXVIII. But after this, Celsus, having a suspicion that"
+   },
+   {
+    "i": 97,
+    "label": "Chapter LXIX",
+    "recap": "",
+    "note": "Jesus' human body and sinlessness, answering the claim of impurity.",
+    "anchor": "Chapter LXIX. After this, Celsus, confusing together the Christian doctrine"
+   },
+   {
+    "i": 98,
+    "label": "Chapter LXX",
+    "recap": "",
+    "note": "Jesus' food, thirst and voice defended, with Apollo's oracles cited.",
+    "anchor": "Chapter LXX. He asserts, moreover, that “the body of a"
+   },
+   {
+    "i": 99,
+    "label": "Chapter LXXI",
+    "recap": "",
+    "note": "Celsus calls Jesus a hated sorcerer; Origen closes Book I of the reply.",
+    "anchor": "Chapter LXXI. Continuing to pour abuse upon Jesus as one"
+   }
+  ]
+ }
+}

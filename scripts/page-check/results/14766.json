@@ -1,0 +1,125 @@
+{
+ "id": "14766",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, removed edition talk from the first recap, and took out two recap spoilers (Shepherd Boy, Widow and Merchant).",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1870s American schoolroom"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "describes the edition's revision, not the book",
+   "index": 0,
+   "part_field": "recap",
+   "old": "The preface explains the revision of the reader and how teachers should use the exercises to teach children to read and write.",
+   "new": "Notes for teachers on how to use the lessons to teach children to read and write.",
+   "anchor": "The exercises are still suitable, and perhaps more helpful than"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the poem's reveal about the sheep and pasture",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Little Roy imagines a grand pasture and herd from his town window, while the sheep turn out to be pebbles from the shore.",
+   "new": "Little Roy leads his sheep and cows to a strange pasture where the cows never drink and the sheep never need a crook.",
+   "anchor": "1. Little Roy led his sheep down to pasture, And"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the merchant's note turns out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A poor widow asks a merchant for five dollars, and a note he writes leads a banker to pay out a much larger sum.",
+   "new": "A poor widow, left in distress by her musician husband's death, asks a music-loving merchant for help.",
+   "anchor": "THE WIDOW AND THE MERCHANT. 1. A merchant, who was"
+  }
+ ],
+ "page": {
+  "hook": "A classic schoolroom reader of short prose and verse lessons for teaching children to read aloud.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "cozy",
+   "contemplative"
+  ],
+  "pacing": "The book moves in short, self-contained lessons, mostly plain and didactic, with a few brief dialogues and rhymed verses breaking up the prose, each closing on a moral.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "morality",
+   "school",
+   "honesty",
+   "kindness",
+   "temperance"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Teacher's Introductory Notes",
+    "recap": "The preface explains the revision of the reader and how teachers should use the exercises to teach children to read and write.",
+    "note": "",
+    "anchor": "The exercises are still suitable, and perhaps more helpful than"
+   },
+   {
+    "i": 1,
+    "label": "The Shepherd Boy",
+    "recap": "Little Roy imagines a grand pasture and herd from his town window, while the sheep turn out to be pebbles from the shore.",
+    "note": "",
+    "anchor": "1. Little Roy led his sheep down to pasture, And"
+   },
+   {
+    "i": 2,
+    "label": "The Truant",
+    "recap": "James Brown skips school to keep company with idle friends, lies to his mother about his lessons, and goes out on the water with them.",
+    "note": "",
+    "anchor": "THE TRUANT. 1. James Brown was ten years old when"
+   },
+   {
+    "i": 3,
+    "label": "The Widow and the Merchant",
+    "recap": "A poor widow asks a merchant for five dollars, and a note he writes leads a banker to pay out a much larger sum.",
+    "note": "",
+    "anchor": "THE WIDOW AND THE MERCHANT. 1. A merchant, who was"
+   },
+   {
+    "i": 4,
+    "label": "George's Feast",
+    "recap": "George, gathering wood for his sick mother, finds wild strawberries and must decide whether to eat them or save them.",
+    "note": "",
+    "anchor": "GEORGE'S FEAST. 1. George's mother was very poor. Instead of"
+   },
+   {
+    "i": 5,
+    "label": "Beware of the First Drink",
+    "recap": "Uncle Philip tells his nephews about Tom Smith, once a decent boy, whose downfall began with a few careless habits.",
+    "note": "",
+    "anchor": "112 ECLECTIC SERIES. 7. \"He did come home. After all,"
+   },
+   {
+    "i": 6,
+    "label": "True Courage",
+    "recap": "Three boys dare George to throw a snowball at the schoolhouse door, and he struggles against the pressure to go along.",
+    "note": "",
+    "anchor": "LESSON LII. TRUE COURAGE. One cold winter's day, three boys"
+   },
+   {
+    "i": 7,
+    "label": "Mary's Dime",
+    "recap": "Mary remembers the dime she meant to spend on a sugar apple, and the hungry beggar girl she saw outside the store.",
+    "note": "",
+    "anchor": "MARY'S DIME. 1. There! I have drawn the chairs into"
+   }
+  ]
+ }
+}

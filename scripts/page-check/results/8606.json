@@ -1,0 +1,145 @@
+{
+ "id": "8606",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Several recaps gave away outcomes or had facts wrong (Light in the Land of Memory, Night's doors, the forest fight, the Luxuries, the graveyard).",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Light does not go with them here; the recap also told how the visit goes",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Guided by Light, the children visit their dead grandparents and siblings, who wake only when the living remember them, and share a meal.",
+   "new": "Alone, the children seek the Blue Bird in the Land of Memory, where their dead grandparents and siblings wake only when the living remember them.",
+   "anchor": "_A thick fog, from which stands out, on the right,"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Nothing is released into the world; the recap also told the outcome",
+   "index": 2,
+   "part_field": "recap",
+   "old": "In Night's palace the children unlock forbidden doors, releasing frightening things into the world, in their determination to reach the Blue Bird.",
+   "new": "In Night's palace, Tyltyl demands the keys to her forbidden doors and means to open them one by one in search of the Blue Bird.",
+   "anchor": "_A large and wonderful hall of an austere, rigid, metallic"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Gives away the attack and the fight",
+   "index": 3,
+   "part_field": "recap",
+   "old": "The trees and animals gather to decide the children's fate, and the children must fight for their safety in the dark forest.",
+   "new": "The Cat leads the children into a moonlit forest, where the trees and animals, long wronged by mankind, gather to judge them.",
+   "anchor": "_A forest. It is night. The moon is shining. Old"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Tells how the temptation ends, and gives the wrong rescuer",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Lavish luxuries tempt the children to feast, until Light steps in and leads them toward the greater Joys.",
+   "new": "In a lavish palace the fat Luxuries tempt the children to join their endless feast, and the Blue Bird may be hiding somewhere here.",
+   "anchor": "_When the curtain of clouds opens, the stage represents, in"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Says the dead rise, which is misleading and points at the scene's twist",
+   "index": 5,
+   "part_field": "recap",
+   "old": "The children wait among the graves for midnight, hoping the Blue Bird may be hidden where the dead rise.",
+   "new": "The children wait among the graves for midnight, when Tyltyl must turn the diamond to see whether the dead hide the Blue Bird.",
+   "anchor": "_It is night. The moon is shining on a country"
+  }
+ ],
+ "page": {
+  "hook": "Two children journey through wondrous lands in search of the elusive Blue Bird of happiness.",
+  "era": "fairy-tale realm",
+  "voice": "play",
+  "moods": [
+   "whimsical",
+   "contemplative"
+  ],
+  "pacing": "A sequence of vivid, allegorical scenes that mixes playful dialogue with rising danger and tender farewells, moving at a steady, dreamlike pace.",
+  "pace": 3,
+  "cast": [
+   "Tyltyl, a wood-cutter's young son who sets out to find the Blue Bird",
+   "Mytyl, his little sister who goes with him",
+   "Light, a radiant guide who leads the children",
+   "The Fairy Bérylune, an old woman who sends the children on the quest",
+   "The Cat (Tylette), a sly animal soul who schemes against the children",
+   "The Dog (Tylô), a loyal but unruly animal soul devoted to Tyltyl"
+  ],
+  "themes": [
+   "happiness",
+   "childhood",
+   "death",
+   "memory",
+   "wonder"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Fairy's Hall",
+    "recap": "On Christmas Eve the children are sent to find the Blue Bird, while the Cat, Fire and Sugar plot against them, fearing a loss of their own freedom.",
+    "note": "",
+    "anchor": "_A magnificent entrance-hall in the palace of the_ FAIRY BÉRYLUNE."
+   },
+   {
+    "i": 1,
+    "label": "Land of Memory",
+    "recap": "Guided by Light, the children visit their dead grandparents and siblings, who wake only when the living remember them, and share a meal.",
+    "note": "",
+    "anchor": "_A thick fog, from which stands out, on the right,"
+   },
+   {
+    "i": 2,
+    "label": "Palace of Night",
+    "recap": "In Night's palace the children unlock forbidden doors, releasing frightening things into the world, in their determination to reach the Blue Bird.",
+    "note": "",
+    "anchor": "_A large and wonderful hall of an austere, rigid, metallic"
+   },
+   {
+    "i": 3,
+    "label": "Trees in the Forest",
+    "recap": "The trees and animals gather to decide the children's fate, and the children must fight for their safety in the dark forest.",
+    "note": "",
+    "anchor": "_A forest. It is night. The moon is shining. Old"
+   },
+   {
+    "i": 4,
+    "label": "Palace of Happiness",
+    "recap": "Lavish luxuries tempt the children to feast, until Light steps in and leads them toward the greater Joys.",
+    "note": "",
+    "anchor": "_When the curtain of clouds opens, the stage represents, in"
+   },
+   {
+    "i": 5,
+    "label": "Midnight Graveyard",
+    "recap": "The children wait among the graves for midnight, hoping the Blue Bird may be hidden where the dead rise.",
+    "note": "",
+    "anchor": "_It is night. The moon is shining on a country"
+   },
+   {
+    "i": 6,
+    "label": "Kingdom of the Future",
+    "recap": "In a blue hall the children meet unborn children waiting for their turn, while Time governs who may go down to Earth.",
+    "note": "",
+    "anchor": "_The immense halls of the Azure Palace, where the children"
+   },
+   {
+    "i": 7,
+    "label": "Morning Light",
+    "recap": "The children come home at dawn at the end of their long journey, still carrying the question of the Blue Bird.",
+    "note": "",
+    "anchor": "_The stage represents a wall with a small door. It"
+   }
+  ]
+ }
+}

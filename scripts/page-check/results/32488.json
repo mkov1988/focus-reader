@@ -1,0 +1,121 @@
+{
+ "id": "32488",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, corrected the Elephant's Child's nose, and removed the outcome from the letter story's recap.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Mythic dawn of the world"
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "his nose is big as a boot, not small; the point is he has no trunk",
+   "index": 0,
+   "old": "Elephant's Child, an inquisitive young elephant with a small nose who is always being spanked for asking questions",
+   "new": "Elephant's Child, an inquisitive young elephant with no trunk who is always being spanked for asking questions"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says how the part comes out",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A Neolithic girl named Taffy draws a message for her father's spear and sends a stranger off with it, causing a great muddle.",
+   "new": "A Neolithic girl named Taffy draws a picture message about her father's broken spear and sends a passing stranger to carry it home.",
+   "anchor": "ONCE upon a most early time was a Neolithic man."
+  }
+ ],
+ "page": {
+  "hook": "Kipling's playful just-so fables tell how the whale, camel, and leopard got their shapes.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "whimsical",
+   "funny",
+   "cozy"
+  ],
+  "pacing": "Each tale moves briskly through a string of comic episodes, with repeated refrains that give it a bedtime rhythm and occasional verse breaks that slow the reading.",
+  "pace": 4,
+  "cast": [
+   "Elephant's Child, an inquisitive young elephant with a small nose who is always being spanked for asking questions",
+   "Camel, a lazy, grumbling beast of the Howling Desert who only says 'Humph!'",
+   "Taffy (Taffimai Metallumai), a clever, mischievous little Neolithic girl who goes fishing with her father",
+   "Tegumai Bopsulai, a Neolithic man who goes carp-fishing with his small daughter",
+   "Eldest Magician, a powerful figure who sets the animals to their plays at the Very Beginning",
+   "Suleiman-bin-Daoud, a wise King with a ring that summons spirits and nine hundred and ninety-nine quarrelsome wives"
+  ],
+  "themes": [
+   "curiosity",
+   "origins",
+   "mischief",
+   "cleverness",
+   "nature"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Whale's Appetite",
+    "recap": "A hungry Whale has eaten nearly every fish in the sea, and the one small fish left has a suggestion about what he might eat next.",
+    "note": "",
+    "anchor": "IN the sea, once upon a time, O my Best"
+   },
+   {
+    "i": 1,
+    "label": "Humph in the Desert",
+    "recap": "A lazy Camel in the Howling Desert ignores the Horse, the Dog, and the Ox, who each ask him to take up his share of work.",
+    "note": "",
+    "anchor": "In the beginning of years, when the world was so"
+   },
+   {
+    "i": 2,
+    "label": "Hunting on the Veldt",
+    "recap": "A Leopard and an Ethiopian hunt across the High Veldt, where the sandy-coloured game is hard to spot and keeps slipping away.",
+    "note": "",
+    "anchor": "IN the days when everybody started fair, Best Beloved, the"
+   },
+   {
+    "i": 3,
+    "label": "Questions by the Limpopo",
+    "recap": "A young elephant with a short nose asks endless questions and gets spanked for it, then sets out for the Limpopo to learn an answer.",
+    "note": "",
+    "anchor": "IN the High and Far-Off Times the Elephant, O Best"
+   },
+   {
+    "i": 4,
+    "label": "A Letter in Pictures",
+    "recap": "A Neolithic girl named Taffy draws a message for her father's spear and sends a stranger off with it, causing a great muddle.",
+    "note": "",
+    "anchor": "ONCE upon a most early time was a Neolithic man."
+   },
+   {
+    "i": 5,
+    "label": "Play at the Beginning",
+    "recap": "The Eldest Magician gives every beast and creature its play at the Very Beginning, but one small creature refuses to follow the plan.",
+    "note": "",
+    "anchor": "BEFORE the High and Far-Off Times, O my Best Beloved,"
+   },
+   {
+    "i": 6,
+    "label": "The Cat Who Waits",
+    "recap": "A wild Cat who walks by himself watches the Woman win over the other wild animals and wants a place in her warm Cave too.",
+    "note": "",
+    "anchor": "HEAR and attend and listen; for this befell and behappened"
+   },
+   {
+    "i": 7,
+    "label": "A Quarrelsome Palace",
+    "recap": "King Suleiman-bin-Daoud, worn out by his many quarrelling wives, is teased by a butterfly who boasts about what he could do to the palace.",
+    "note": "",
+    "anchor": "THIS, O my Best Beloved, is a story--a new and"
+   }
+  ]
+ }
+}

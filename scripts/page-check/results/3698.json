@@ -1,0 +1,139 @@
+{
+ "id": "3698",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place; part notes for Books II–V were shifted one book off, and Book VI had no note.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a time",
+   "old": "Rural England",
+   "new": "Late 18th-century rural England"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book I content, not The Timepiece",
+   "index": 2,
+   "part_field": "note",
+   "old": "Garden and park walks, the thresher, and reflections on trees and the wholesome labour of life.",
+   "new": "News of the world's wrongs: slavery, national vice, fashionable clergy and lax schooling.",
+   "anchor": "BOOK II. THE TIMEPIECE. Oh for a lodge in some"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book II content, not The Garden",
+   "index": 3,
+   "part_field": "note",
+   "old": "Attacks on the corruption of cities, fashionable clergy, and the failures of human philosophy without revelation.",
+   "new": "Retirement and domestic peace, the stricken deer, gardening and the greenhouse, and human learning's vanity.",
+   "anchor": "BOOK III. THE GARDEN. As one who, long in thickets"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book V content, not The Winter Evening",
+   "index": 4,
+   "part_field": "note",
+   "old": "A winter morning walk, the frozen landscape, the hothouse, and reflections on kings and liberty.",
+   "new": "The post and newspaper arrive, fireside evenings, the rural poor, and the decline of village virtue.",
+   "anchor": "BOOK IV. THE WINTER EVENING. Hark! 'tis the twanging horn"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book VI content, not The Winter Morning Walk",
+   "index": 5,
+   "part_field": "note",
+   "old": "A winter noon walk, nature's renewal, cruelty to animals, and a vision of the coming restoration.",
+   "new": "A frosty morning walk, the Russian empress's ice palace, kings and war, and political and spiritual liberty.",
+   "anchor": "BOOK V. THE WINTER MORNING WALK. 'Tis morning; and the"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note is missing",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Village bells and memory, nature's renewal, cruelty to animals, and a vision of the world restored.",
+   "anchor": "BOOK VI. THE WINTER WALK AT NOON. There is in"
+  }
+ ],
+ "page": {
+  "hook": "A poet set the humble task of writing on a sofa wanders into meditations on nature and life.",
+  "era": "Rural England",
+  "voice": "verse",
+  "moods": [
+   "pastoral",
+   "contemplative",
+   "whimsical"
+  ],
+  "pacing": "Long, discursive blank-verse meditations on many subjects open the book, then give way to a quick comic ballad and short, tender lyrics.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "nature",
+   "faith",
+   "liberty",
+   "domesticity",
+   "solitude"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Preface explaining how Lady Austen prompted the poem and how John Gilpin came to be published with it.",
+    "anchor": "INTRODUCTION. After the publication of his \"Table Talk\" and other"
+   },
+   {
+    "i": 1,
+    "label": "Book I",
+    "recap": "",
+    "note": "The sofa's history, a walk through the countryside, and the poet's love of rural views.",
+    "anchor": "BOOK I. THE SOFA. [\"The history of the following production"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "Garden and park walks, the thresher, and reflections on trees and the wholesome labour of life.",
+    "anchor": "BOOK II. THE TIMEPIECE. Oh for a lodge in some"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Attacks on the corruption of cities, fashionable clergy, and the failures of human philosophy without revelation.",
+    "anchor": "BOOK III. THE GARDEN. As one who, long in thickets"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "A winter morning walk, the frozen landscape, the hothouse, and reflections on kings and liberty.",
+    "anchor": "BOOK IV. THE WINTER EVENING. Hark! 'tis the twanging horn"
+   },
+   {
+    "i": 5,
+    "label": "Book V",
+    "recap": "",
+    "note": "A winter noon walk, nature's renewal, cruelty to animals, and a vision of the coming restoration.",
+    "anchor": "BOOK V. THE WINTER MORNING WALK. 'Tis morning; and the"
+   },
+   {
+    "i": 6,
+    "label": "Book VI",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK VI. THE WINTER WALK AT NOON. There is in"
+   }
+  ]
+ }
+}

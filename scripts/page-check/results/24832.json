@@ -1,0 +1,123 @@
+{
+ "id": "24832",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The era named a place instead of a period, and part 2's title and recap gave away how the courtship ends.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "names a place, not a period",
+   "old": "Newfoundland and Labrador coast",
+   "new": "Early twentieth century"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the courtship ends in marriage",
+   "index": 1,
+   "part_field": "label",
+   "old": "A Winter Wedding",
+   "new": "Joe's Winter House",
+   "anchor": "We had just reached hospital from a long trip \"on"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the courtship comes out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A fisherman who has built his own house courts a young woman, and with the doctor's help a wedding is arranged before the supply season begins.",
+   "new": "A fisherman who has built his own house courts a young woman and seeks the doctor's help before the supply season begins.",
+   "anchor": "We had just reached hospital from a long trip \"on"
+  }
+ ],
+ "page": {
+  "hook": "Vivid tales of hardy fisherfolk battling storm, ice, and misfortune along the harsh Newfoundland and Labrador coast.",
+  "era": "Newfoundland and Labrador coast",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "pastoral"
+  ],
+  "pacing": "Plain, brisk tales told in dialect, with bursts of vivid action as a narrator moves between anecdote and reflection, so the book reads steadily from one sketch to the next.",
+  "pace": 3,
+  "cast": [
+   "John Mitchell, skipper of a firewood boat and father of two boys",
+   "Joe, a fisherman who has built himself a winter house",
+   "Nancy, a spirited young woman courted by Joe",
+   "Uncle Eph, a solitary man who nurses a grievance",
+   "Malcolm McCrea, an eighteen-year-old trapper from a Scottish-descended family",
+   "Uncle Rube, an old sailor who lives alone with a foster child"
+  ],
+  "themes": [
+   "survival",
+   "hardship",
+   "community",
+   "sea",
+   "loss"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Firewood Boat",
+    "recap": "After a late spring thaw, a skipper sets out with his crew and two boys to haul firewood from the bay, despite their grandmother's worry.",
+    "note": "",
+    "anchor": "The ice in the big bay had broken up suddenly"
+   },
+   {
+    "i": 1,
+    "label": "A Winter Wedding",
+    "recap": "A fisherman who has built his own house courts a young woman, and with the doctor's help a wedding is arranged before the supply season begins.",
+    "note": "",
+    "anchor": "We had just reached hospital from a long trip \"on"
+   },
+   {
+    "i": 2,
+    "label": "Uncle Eph's Yarn",
+    "recap": "A tired traveller asks his host for a story, and the host begins telling of a man he once knew, remembered for his nickname and odd habit.",
+    "note": "",
+    "anchor": "\"Spin me a yarn, Uncle Eph. I'm fairly played out."
+   },
+   {
+    "i": 3,
+    "label": "The Doctor's Fee",
+    "recap": "Tourists ask how a doctor gets paid on a remote coast, and he explains the barter economy through the case of a poor family.",
+    "note": "",
+    "anchor": "A crowd of visitors had landed from the fortnightly mail"
+   },
+   {
+    "i": 4,
+    "label": "A Trapper's Trail",
+    "recap": "An old trapper's hidden past and his family's hardships on a rough island are told, along with the courtship of his daughter.",
+    "note": "",
+    "anchor": "Jean Marquette had nothing French about him but his name."
+   },
+   {
+    "i": 5,
+    "label": "Christmas Eve Trapping",
+    "recap": "A young trapper takes in a stranger on Christmas Eve, and a flour debt and a stolen trap line set off a tense search.",
+    "note": "",
+    "anchor": "It was Christmas Eve, and Malcolm McCrea, just back from"
+   },
+   {
+    "i": 6,
+    "label": "Late Season Passage",
+    "recap": "A trader carrying winter supplies to the bay sets out late in the year, with pack ice closing in and a strained rig.",
+    "note": "",
+    "anchor": "It was getting late in the year. The steep cliffs"
+   },
+   {
+    "i": 7,
+    "label": "Gale at Uncle Rube's",
+    "recap": "A storm keeps a lonely old sailor and his foster child indoors, and memories of an old wreck and a lost son return.",
+    "note": "",
+    "anchor": "The house was fairly shaking in the gale, and any"
+   }
+  ]
+ }
+}

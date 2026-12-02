@@ -1,0 +1,135 @@
+{
+ "id": "44969",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Parts II to V are only contents lists, so their notes described ballads not in this volume; Volume IV and V ranges were off; the last part had a garbled title and no note.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "only a contents list here; those ballads are not in this volume",
+   "index": 1,
+   "part_field": "note",
+   "old": "Ballads 54 to 113, including Child Maurice, Lord Lovel, Sir Patrick Spens, Lamkin, and the Great Silkie.",
+   "new": "Contents list for Volume II of the set, ballads 54 to 113.",
+   "anchor": "VOLUME II 54. THE CHERRY-TREE CAROL 1 (Additions and Corrections:"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "only a contents list here; those ballads are not in this volume",
+   "index": 2,
+   "part_field": "note",
+   "old": "Ballads 114 to 188: mainly the Robin Hood cycle, then Border ballads such as Otterburn and Kinmont Willie.",
+   "new": "Contents list for Volume III of the set, ballads 114 to 188.",
+   "anchor": "VOLUME III 114. JOHNIE COCK 1 (Additions and Corrections: IV,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "only a contents list; range also ends at 265",
+   "index": 3,
+   "part_field": "note",
+   "old": "Ballads 189 to 264: Border and Scottish ballads, including Hobie Noble, the Gypsy Laddie, and Glenlogie.",
+   "new": "Contents list for Volume IV of the set, ballads 189 to 265.",
+   "anchor": "VOLUME IV 189. HOBIE NOBLE 1 190. JAMIE TELFER OF"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "contents list only, and ballads start at 266",
+   "index": 4,
+   "part_field": "note",
+   "old": "Ballads 265 to 305 with fragments, plus glossary, sources, airs, indexes, bibliography, and Hart's appendix on Child.",
+   "new": "Contents list for Volume V of the set, ballads 266 to 305, with glossary, indexes and appendices.",
+   "anchor": "VOLUME V 266. JOHN THOMSON AND THE TURK 1 (Additions"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off fragment of the text",
+   "index": 5,
+   "part_field": "label",
+   "old": "Introduction — (See P. 7), The Other, 31, Nearly A Repetition Of Sandvig'S",
+   "new": "Ballads and Commentary, Continued",
+   "anchor": "introduction (see p. 7), the other, 31, nearly a repetition"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 5,
+   "part_field": "note",
+   "old": "",
+   "new": "More ballad texts with commentary comparing them to Scandinavian and other foreign versions.",
+   "anchor": "introduction (see p. 7), the other, 31, nearly a repetition"
+  }
+ ],
+ "page": {
+  "hook": "The great scholarly gathering of English and Scottish ballads, riddles, and tragic old songs.",
+  "era": "medieval Britain",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "tragic",
+   "adventurous"
+  ],
+  "pacing": "Dense scholarly commentary and long variant lists slow the reading, while the short ballad texts between them give brief, brisk bursts of incident.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "ballads",
+   "folklore",
+   "riddles",
+   "fairies",
+   "love"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Volume I",
+    "recap": "",
+    "note": "Ballads 1 to 53, opening with the riddle and wit-contest ballads, including The Elfin Knight and Tam Lin.",
+    "anchor": "VOLUME I NEW YORK DOVER PUBLICATIONS, INC. This Dover edition,"
+   },
+   {
+    "i": 1,
+    "label": "Volume II",
+    "recap": "",
+    "note": "Ballads 54 to 113, including Child Maurice, Lord Lovel, Sir Patrick Spens, Lamkin, and the Great Silkie.",
+    "anchor": "VOLUME II 54. THE CHERRY-TREE CAROL 1 (Additions and Corrections:"
+   },
+   {
+    "i": 2,
+    "label": "Volume III",
+    "recap": "",
+    "note": "Ballads 114 to 188: mainly the Robin Hood cycle, then Border ballads such as Otterburn and Kinmont Willie.",
+    "anchor": "VOLUME III 114. JOHNIE COCK 1 (Additions and Corrections: IV,"
+   },
+   {
+    "i": 3,
+    "label": "Volume IV",
+    "recap": "",
+    "note": "Ballads 189 to 264: Border and Scottish ballads, including Hobie Noble, the Gypsy Laddie, and Glenlogie.",
+    "anchor": "VOLUME IV 189. HOBIE NOBLE 1 190. JAMIE TELFER OF"
+   },
+   {
+    "i": 4,
+    "label": "Volume V",
+    "recap": "",
+    "note": "Ballads 265 to 305 with fragments, plus glossary, sources, airs, indexes, bibliography, and Hart's appendix on Child.",
+    "anchor": "VOLUME V 266. JOHN THOMSON AND THE TURK 1 (Additions"
+   },
+   {
+    "i": 5,
+    "label": "Introduction — (See P. 7), The Other, 31, Nearly A Repetition Of Sandvig'S",
+    "recap": "",
+    "note": "",
+    "anchor": "introduction (see p. 7), the other, 31, nearly a repetition"
+   }
+  ]
+ }
+}

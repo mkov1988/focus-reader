@@ -1,0 +1,222 @@
+{
+ "id": "22222",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Empty era, too few moods, and three misplaced or broken part titles with missing notes.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "1920s America"
+  },
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "only one mood given; at least two required",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "cozy"
+   ]
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is the table of contents, not Chapter VII",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter VII",
+   "new": "Contents",
+   "anchor": "CHAPTER VII THE BUSINESS LETTER 135 SALES AND ANNOUNCEMENT LETTERS"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 0,
+   "part_field": "note",
+   "old": "",
+   "new": "The book's table of contents.",
+   "anchor": "CHAPTER VII THE BUSINESS LETTER 135 SALES AND ANNOUNCEMENT LETTERS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not the book's introduction but sample letters of introduction within Chapter V",
+   "index": 6,
+   "part_field": "label",
+   "old": "Introduction",
+   "new": "Chapter V, continued: Letters of Introduction",
+   "anchor": "introduction. (A) New York, N. Y., June 8, 1922. Dear"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 6,
+   "part_field": "note",
+   "old": "",
+   "new": "Sample letters of introduction and other social and friendly letters.",
+   "anchor": "introduction. (A) New York, N. Y., June 8, 1922. Dear"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a cut-off sentence fragment",
+   "index": 9,
+   "part_field": "label",
+   "old": "Conclusion — It Is Better To Keep Down To The Bare, Although Complete,",
+   "new": "Chapter VII, continued: Real Estate and Beyond",
+   "anchor": "conclusion. It is better to keep down to the bare,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 9,
+   "part_field": "note",
+   "old": "",
+   "new": "Real estate, bank, order, complaint, credit, application, reference, and inquiry letters, with samples.",
+   "anchor": "conclusion. It is better to keep down to the bare,"
+  }
+ ],
+ "page": {
+  "hook": "A friendly guide to writing letters that actually say something, for business and heart alike.",
+  "era": "",
+  "voice": "other",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Brisk and practical, with short instructions broken up by sample letters and little sustained argument.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "letters",
+   "clarity",
+   "etiquette",
+   "business",
+   "correspondence"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER VII THE BUSINESS LETTER 135 SALES AND ANNOUNCEMENT LETTERS"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Defines a letter as a conveyance of thought, distinct from an epistle, with historical notes on letter writing.",
+    "anchor": "CHAPTER I WHAT IS A LETTER? It is not so"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "A letter has a single purpose, conveying thought; plain, ordinary words serve readers best.",
+    "anchor": "CHAPTER II THE PURPOSE OF THE LETTER No one can"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The parts of a letter: heading, inside address, salutation, body, close, signature, and superscription.",
+    "anchor": "CHAPTER III THE PARTS OF A LETTER The mechanical construction"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Common etiquette offenses and stale business phrases, with plainer alternatives to use instead.",
+    "anchor": "CHAPTER IV BEING APPROPRIATE--WHAT TO AVOID COMMON OFFENSES Under this"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Social letters: invitations, replies, condolence, congratulation, introduction, thanks, and friendly letters, with samples.",
+    "anchor": "CHAPTER V PERSONAL LETTERS--SOCIAL AND FRIENDLY INVITATIONS AND ACKNOWLEDGMENTS _General"
+   },
+   {
+    "i": 6,
+    "label": "Introduction",
+    "recap": "",
+    "note": "",
+    "anchor": "introduction. (A) New York, N. Y., June 8, 1922. Dear"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Personal business letters: orders, complaints, estimates, servant references, and property or schooling inquiries.",
+    "anchor": "CHAPTER VI PERSONAL BUSINESS LETTERS One does not have to"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Business letters: stating the aim plainly; sales, announcements, collections, banking, real estate, and inquiries.",
+    "anchor": "CHAPTER VII THE BUSINESS LETTER 135 SALES AND ANNOUNCEMENT LETTERS"
+   },
+   {
+    "i": 9,
+    "label": "Conclusion — It Is Better To Keep Down To The Bare, Although Complete,",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. It is better to keep down to the bare,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Form paragraphs: how standardized paragraphs cut dictation costs and keep routine mail uniform in tone.",
+    "anchor": "CHAPTER VIII THE USE OF FORM PARAGRAPHS A considerable part"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Sample children's letters: invitations, replies, thanks, sympathy, a letter to a teacher, and a grandmother's birthday.",
+    "anchor": "CHAPTER IX CHILDREN'S LETTERS Children's letters may be written on"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Telegram wording and word-counting rules, then sample greetings for holidays, birthdays, weddings, condolences, and congratulations.",
+    "anchor": "CHAPTER X TELEGRAMS Perhaps the most important thing to guard"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Legal principles of letters: contracts by correspondence, timing of mailed acceptance, libel, and letter copyright.",
+    "anchor": "CHAPTER XI THE LAW OF LETTERS--CONTRACT LETTERS There are forty-eight"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Estimating what a letter costs, with breakdowns for circular letters and personally dictated letters.",
+    "anchor": "CHAPTER XII THE COST OF A LETTER Discovering the exact"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Choosing stationery: paper sizes, colors, crests, monograms, and business letterhead and envelope standards.",
+    "anchor": "CHAPTER XIII STATIONERY, CRESTS AND MONOGRAMS SOCIAL CORRESPONDENCE For all"
+   }
+  ]
+ }
+}

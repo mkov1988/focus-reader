@@ -1,0 +1,129 @@
+{
+ "id": "4341",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era named a place rather than a period, and the notes for Chapters III and IV described the wrong material.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "book is not set in Siberia; written 1890s Britain",
+   "old": "Siberia, 19th century",
+   "new": "Late 19th century"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes end of Chapter II, not savages",
+   "index": 3,
+   "part_field": "note",
+   "old": "Questions competition within species, arguing natural checks like weather and disease matter more than rivalry for food.",
+   "new": "Mutual aid among early peoples: tribal origins of society, Bushmen, Hottentots, Australians, Papuans, Eskimos, and customary law.",
+   "anchor": "CHAPTER III MUTUAL AID AMONG SAVAGES Supposed war of each"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Chapter III peoples, not barbarians",
+   "index": 4,
+   "part_field": "note",
+   "old": "Presents clan organization and the lives of Bushmen, Australians, Eskimos, and others as evidence of human mutual aid.",
+   "new": "Mutual aid among the barbarians: the village community, communal work, tribal law, and examples from Buryates, Kabyles, and Caucasian mountaineers.",
+   "anchor": "CHAPTER IV MUTUAL AID AMONG THE BARBARIANS The great migrations."
+  }
+ ],
+ "page": {
+  "hook": "A naturalist argues that cooperation, not just competition, drives the survival and progress of life.",
+  "era": "Siberia, 19th century",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Essay-like and argumentative, dense with citations and examples, it moves at a deliberate pace and talks more than it acts.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "cooperation",
+   "evolution",
+   "society",
+   "community",
+   "ethics"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Preface on the author's Siberian observations, Kessler's lecture on mutual aid, and the book's aims and publication history.",
+    "anchor": "INTRODUCTION Two aspects of animal life impressed me most during"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Contrasts Darwin's wider sense of struggle with narrow competition; shows mutual aid among ants, bees, crabs, and beetles.",
+    "anchor": "CHAPTER I MUTUAL AID AMONG ANIMALS Struggle for existence. Mutual"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Mutual aid among birds in migration, nesting, and hunting, and among mammals such as wolves, rodents, and monkeys.",
+    "anchor": "CHAPTER II MUTUAL AID AMONG ANIMALS (continued) Migrations of birds."
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Questions competition within species, arguing natural checks like weather and disease matter more than rivalry for food.",
+    "anchor": "CHAPTER III MUTUAL AID AMONG SAVAGES Supposed war of each"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Presents clan organization and the lives of Bushmen, Australians, Eskimos, and others as evidence of human mutual aid.",
+    "anchor": "CHAPTER IV MUTUAL AID AMONG THE BARBARIANS The great migrations."
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Mutual aid in medieval guilds and cities: self-jurisdiction, guild brotherhood, honourable craft labour, and the cities' origins.",
+    "anchor": "CHAPTER V MUTUAL AID IN THE MEDIAEVAL CITY Growth of"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Medieval crafts and labour, city leagues against lords, and the causes of decline into centralized states.",
+    "anchor": "CHAPTER VI MUTUAL AID IN THE MEDIAEVAL CITY (continued) Likeness"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "How the State suppressed popular mutual-aid institutions, and which village-community customs survive in Switzerland, France, Germany, and Russia.",
+    "anchor": "CHAPTER VII MUTUAL AID AMONGST OURSELVES Popular revolts at the"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Mutual support among industrial workers: guild destruction, unions, strikes, co-operatives, artels, rescues, and neighbourly care.",
+    "anchor": "CHAPTER VIII MUTUAL AID AMONGST OURSELVES (continued) Labour-unions grown after"
+   },
+   {
+    "i": 9,
+    "label": "Conclusion",
+    "recap": "",
+    "note": "Sums up the inquiry: mutual aid as a factor in evolution and ethics, set beside self-assertion.",
+    "anchor": "CONCLUSION If we take now the teachings which can be"
+   }
+  ]
+ }
+}

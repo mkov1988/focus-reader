@@ -1,0 +1,157 @@
+{
+ "id": "66619",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Several part notes for the Ancient Mariner and the Lady of Shalott described events from the wrong part; the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Sleep, rain and the crew rising come in Part V, not here",
+   "index": 4,
+   "part_field": "note",
+   "old": "The Mariner blesses the water-snakes, is granted sleep and rain, and the dead crew rise to work the ship.",
+   "new": "The frightened Wedding-Guest listens as the Mariner, alone among the dead, suffers until he blesses the water-snakes.",
+   "anchor": "PART IV [Sidenote: The Wedding-Guest feareth that a spirit is"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Leaves out the sleep, rain and crew rising that open this part",
+   "index": 5,
+   "part_field": "note",
+   "old": "Two spirits discuss the Mariner's penance as the ship is driven on, and he wakes to a changed night.",
+   "new": "Sleep and rain refresh the Mariner, the dead crew rise to work the ship, and two spirits speak of his penance.",
+   "anchor": "PART V ‘O sleep! it is a gentle thing, Beloved"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The sinking and the confession happen in Part VII",
+   "index": 6,
+   "part_field": "note",
+   "old": "The Mariner reaches home, the ship sinks, and a hermit hears his confession before he wanders on.",
+   "new": "Two voices explain the ship's speed, the spell lifts, and the Mariner sights his home harbour and a pilot's boat.",
+   "anchor": "PART VI _First Voice_: ‘“But tell me, tell me! speak"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "The web and mirror first appear in Part II",
+   "index": 8,
+   "part_field": "note",
+   "old": "The Lady of Shalott lives on an island, weaving a web and watching the road to Camelot in a mirror.",
+   "new": "The island of Shalott lies beside the road to Camelot, its unseen lady known only to reapers who hear her sing.",
+   "anchor": "PART I [Sidenote: An ancient Mariner meeteth three gallants bidden"
+  }
+ ],
+ "page": {
+  "hook": "Six centuries of the finest English lyric poetry gathered into one enduring anthology.",
+  "era": "England, 1250 to 1900",
+  "voice": "verse",
+  "moods": [
+   "contemplative",
+   "romantic",
+   "pastoral"
+  ],
+  "pacing": "Short, self-contained lyrics change mood and poet quickly, with the long Mariner and the ballads as the most sustained stretches, so the whole reads at a steady, browsable pace.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "love",
+   "nature",
+   "time",
+   "mortality",
+   "faith"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The editor explains the anthology's range, its arrangement of poets by birth, its spelling policy and its preference for lyrical pieces.",
+    "anchor": "PREFACE For this Anthology I have tried to range over"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "The Mariner stops a wedding guest and tells how he shot the albatross, bringing ruin on the becalmed ship.",
+    "anchor": "PART I [Sidenote: An ancient Mariner meeteth three gallants bidden"
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "The ship sails on, the sailors blame the Mariner, and calm and thirst drive the crew to despair.",
+    "anchor": "PART II ‘The Sun now rose upon the right: Out"
+   },
+   {
+    "i": 3,
+    "label": "Part III",
+    "recap": "",
+    "note": "A skeleton ship appears, Death and Life-in-Death claim the crew, and the Mariner is left alone with the dead.",
+    "anchor": "PART III [Sidenote: The ancient Mariner beholdeth a sign in"
+   },
+   {
+    "i": 4,
+    "label": "Part IV",
+    "recap": "",
+    "note": "The Mariner blesses the water-snakes, is granted sleep and rain, and the dead crew rise to work the ship.",
+    "anchor": "PART IV [Sidenote: The Wedding-Guest feareth that a spirit is"
+   },
+   {
+    "i": 5,
+    "label": "Part V",
+    "recap": "",
+    "note": "Two spirits discuss the Mariner's penance as the ship is driven on, and he wakes to a changed night.",
+    "anchor": "PART V ‘O sleep! it is a gentle thing, Beloved"
+   },
+   {
+    "i": 6,
+    "label": "Part VI",
+    "recap": "",
+    "note": "The Mariner reaches home, the ship sinks, and a hermit hears his confession before he wanders on.",
+    "anchor": "PART VI _First Voice_: ‘“But tell me, tell me! speak"
+   },
+   {
+    "i": 7,
+    "label": "Part VII",
+    "recap": "",
+    "note": "The Mariner closes with a lesson on loving all creatures, and the Wedding-Guest goes home sadder and wiser.",
+    "anchor": "PART VII [Sidenote: The Hermit of the Wood.] ‘This hermit"
+   },
+   {
+    "i": 8,
+    "label": "Part I",
+    "recap": "",
+    "note": "The Lady of Shalott lives on an island, weaving a web and watching the road to Camelot in a mirror.",
+    "anchor": "PART I [Sidenote: An ancient Mariner meeteth three gallants bidden"
+   },
+   {
+    "i": 9,
+    "label": "Part II",
+    "recap": "",
+    "note": "Shadows in the mirror show passing knights, funerals and lovers, and the lady grows weary of them.",
+    "anchor": "PART II ‘The Sun now rose upon the right: Out"
+   },
+   {
+    "i": 10,
+    "label": "Part III",
+    "recap": "",
+    "note": "Sir Lancelot rides past her tower in shining armour, and she leaves her loom as the mirror cracks.",
+    "anchor": "PART III [Sidenote: The ancient Mariner beholdeth a sign in"
+   },
+   {
+    "i": 11,
+    "label": "Part IV",
+    "recap": "",
+    "note": "She floats down the river in a boat toward Camelot, singing her last song, and Lancelot pities her.",
+    "anchor": "PART IV [Sidenote: The Wedding-Guest feareth that a spirit is"
+   }
+  ]
+ }
+}

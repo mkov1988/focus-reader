@@ -1,0 +1,151 @@
+{
+ "id": "543",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Too few moods, a pacing line hinting at the late affair, and a final part title that gives away Carol leaving and returning.",
+ "fixes": [
+  {
+   "field": "moods",
+   "kind": "wrong",
+   "why": "only one mood given; the book is also a satire",
+   "old": [
+    "contemplative"
+   ],
+   "new": [
+    "contemplative",
+    "funny"
+   ]
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "hints at a late secret romance",
+   "old": "Satirical, episodic scenes and talky social set pieces build at a steady pace, quickening into gossip, secret meetings and sharp turns in the final stretch.",
+   "new": "Satirical, episodic scenes and talky social set pieces unfold at a steady, unhurried pace, with long stretches of reflection between bursts of small-town incident."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shown in advance reveals that Carol leaves the town and comes back",
+   "index": 11,
+   "part_field": "label",
+   "old": "Back in Gopher Prairie",
+   "new": "Familiar Porches",
+   "anchor": "SHE wondered all the way home what her sensations would"
+  }
+ ],
+ "page": {
+  "hook": "A restless young idealist marries into a small prairie town and chafes against its smug conformity.",
+  "era": "1910s Minnesota town",
+  "voice": "third-person",
+  "moods": [
+   "contemplative"
+  ],
+  "pacing": "Satirical, episodic scenes and talky social set pieces build at a steady pace, quickening into gossip, secret meetings and sharp turns in the final stretch.",
+  "pace": 3,
+  "cast": [
+   "Carol Kennicott, a restless, idealistic young librarian who wants to reform the prairie town she marries into",
+   "Will Kennicott, a large, blunt, practical country doctor from Gopher Prairie",
+   "Vida Sherwin, an energetic high-school teacher who takes Carol in hand",
+   "Miles Bjornstam, the Red Swede, a self-declared radical odd-jobs man",
+   "Guy Pollock, a lonely lawyer who loves poetry",
+   "Erik Valborg, a young tailor with literary ambitions"
+  ],
+  "themes": [
+   "conformity",
+   "idealism",
+   "marriage",
+   "loneliness",
+   "gossip"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Girl on a Hilltop",
+    "recap": "Carol Milford, a restless college student, dreams of a meaningful life of reform and wonders what she will do with her ambitions.",
+    "note": "",
+    "anchor": "ON a hill by the Mississippi where Chippewas camped two"
+   },
+   {
+    "i": 1,
+    "label": "Meeting the Doctor",
+    "recap": "Working in a St. Paul library, Carol meets a blunt country doctor at a supper, and he begins to take an interest in her.",
+    "note": "",
+    "anchor": "IT was a frail and blue and lonely Carol who"
+   },
+   {
+    "i": 2,
+    "label": "The Way Train",
+    "recap": "Carol and her new husband ride a dusty local train toward his home town, and her unease about the place grows.",
+    "note": "",
+    "anchor": "UNDER the rolling clouds of the prairie a moving mass"
+   },
+   {
+    "i": 3,
+    "label": "Withdrawal From Town",
+    "recap": "Carol's efforts to fit in with the town's social set meet mockery, and she begins to feel the whole town is watching her.",
+    "note": "",
+    "anchor": "SHE had tripped into the meadow to teach the lambs"
+   },
+   {
+    "i": 4,
+    "label": "Snowbound Talk with Bjornstam",
+    "recap": "Carol stops in the snow to hear a self-declared radical odd-jobs man mock the town's leading figures and its complacency.",
+    "note": "",
+    "anchor": "“Oh yes, they are! The dollar-sign has chased the crucifix"
+   },
+   {
+    "i": 5,
+    "label": "Carol Joins the Club",
+    "recap": "Hoping to liberalize the town, Carol joins the women's study club and is invited to speak to its members.",
+    "note": "",
+    "anchor": "SHE had often been invited to the weekly meetings of"
+   },
+   {
+    "i": 6,
+    "label": "Staging the Play",
+    "recap": "Carol takes charge of the dramatic association's play, but her committee has its own ideas about what the town will enjoy.",
+    "note": "",
+    "anchor": "SHE hurried to the first meeting of the play-reading committee."
+   },
+   {
+    "i": 7,
+    "label": "Carol Expecting",
+    "recap": "Pregnant and irritable, Carol puts up with the town matrons' advice while the pressure to conform to local ways grows.",
+    "note": "",
+    "anchor": "THE baby was coming. Each morning she was nauseated, chilly,"
+   },
+   {
+    "i": 8,
+    "label": "The Great Man Visits",
+    "recap": "A celebrated Boston executive returns to town with stories and charm, and Carol finds his attention unsettling.",
+    "note": "",
+    "anchor": "It was in June, two months after America's entrance into"
+   },
+   {
+    "i": 9,
+    "label": "Walk Beside the Rails",
+    "recap": "Carol takes her son for a walk and meets a young tailor with literary ambitions, whose talk of art turns personal.",
+    "note": "",
+    "anchor": "She saw Erik Valborg coming, in an ancient highwater suit,"
+   },
+   {
+    "i": 10,
+    "label": "Picnic at the Lake",
+    "recap": "A schoolteacher invites Carol on a lakeside picnic, where Carol and the young tailor find themselves walking apart from the others.",
+    "note": "",
+    "anchor": "FERN Mullins rushed into the house on a Saturday morning"
+   },
+   {
+    "i": 11,
+    "label": "Back in Gopher Prairie",
+    "recap": "After two years away, Carol returns to the town she once tried to change and must decide how she now sees it.",
+    "note": "",
+    "anchor": "SHE wondered all the way home what her sensations would"
+   }
+  ]
+ }
+}

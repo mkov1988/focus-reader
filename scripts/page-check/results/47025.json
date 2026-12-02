@@ -1,0 +1,279 @@
+{
+ "id": "47025",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Filled the empty era, repaired a cut-off preface title, and added the missing notes for the two contents parts.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "empty field",
+   "old": "",
+   "new": "1840s Germany"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title cut off with stray footnote bracket",
+   "index": 0,
+   "part_field": "label",
+   "old": "Preface — To The Second Edition. [1",
+   "new": "Preface to the Second Edition",
+   "anchor": "PREFACE TO THE SECOND EDITION. [1] The clamour excited by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 1,
+   "part_field": "note",
+   "old": "",
+   "new": "Lists the chapters of Part I, on the true or anthropological essence of religion.",
+   "anchor": "Part I. THE TRUE OR ANTHROPOLOGICAL ESSENCE OF RELIGION. II."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Lists the chapters of Part II, on the false or theological essence of religion.",
+   "anchor": "Part II. THE FALSE OR THEOLOGICAL ESSENCE OF RELIGION. XIX."
+  }
+ ],
+ "page": {
+  "hook": "Feuerbach's bold argument that in worshipping God, humanity unknowingly worships its own essence.",
+  "era": "",
+  "voice": "third-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, argumentative prose of long sentences, aphorisms and heavy quotation, advancing by stages through each doctrine and restating its thesis in new terms.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "religion",
+   "projection",
+   "humanity",
+   "faith",
+   "love"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface — To The Second Edition. [1",
+    "recap": "",
+    "note": "Defends the work against critics and restates its method as translating religion into plain human terms.",
+    "anchor": "PREFACE TO THE SECOND EDITION. [1] The clamour excited by"
+   },
+   {
+    "i": 1,
+    "label": "Part I",
+    "recap": "",
+    "note": "",
+    "anchor": "Part I. THE TRUE OR ANTHROPOLOGICAL ESSENCE OF RELIGION. II."
+   },
+   {
+    "i": 2,
+    "label": "Part II",
+    "recap": "",
+    "note": "",
+    "anchor": "Part II. THE FALSE OR THEOLOGICAL ESSENCE OF RELIGION. XIX."
+   },
+   {
+    "i": 3,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Argues that consciousness of the species separates man from animals, and that religion is consciousness of man's own infinite nature.",
+    "anchor": "INTRODUCTION. § 1. The Essential Nature of Man. Religion has"
+   },
+   {
+    "i": 4,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "God as the objectified nature of the understanding, the faculty of reason.",
+    "anchor": "CHAPTER II. GOD AS A BEING OF THE UNDERSTANDING. Religion"
+   },
+   {
+    "i": 5,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "God as moral law; the gap between perfection and condemnation is bridged by love.",
+    "anchor": "CHAPTER III. GOD AS A MORAL BEING, OR LAW. God"
+   },
+   {
+    "i": 6,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The Incarnation as divine love, expressing human worth and need made objective.",
+    "anchor": "CHAPTER IV. THE MYSTERY OF THE INCARNATION; OR, GOD AS"
+   },
+   {
+    "i": 7,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The suffering God as the human heart's sensibility, with divine and human predicates reversed.",
+    "anchor": "CHAPTER V. THE MYSTERY OF THE SUFFERING GOD. An essential"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The Trinity as an expression of social need, with the Mother of God completing the divine family.",
+    "anchor": "CHAPTER VI. THE MYSTERY OF THE TRINITY AND THE MOTHER"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "The Logos as imagination and the power of speech made objective as a divine being.",
+    "anchor": "CHAPTER VII. THE MYSTERY OF THE LOGOS AND DIVINE IMAGE."
+   },
+   {
+    "i": 10,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "God's self-distinction as the origin of the world, traced to human thought and fellowship.",
+    "anchor": "CHAPTER VIII. THE MYSTERY OF THE COSMOGONICAL PRINCIPLE IN GOD."
+   },
+   {
+    "i": 11,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Examines Böhme's doctrine of Nature in God and argues its mysticism conceals materialism.",
+    "anchor": "CHAPTER IX. THE MYSTERY OF MYSTICISM, OR OF NATURE IN"
+   },
+   {
+    "i": 12,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Creation out of nothing and Providence as expressions of subjective will.",
+    "anchor": "CHAPTER X. THE MYSTERY OF PROVIDENCE, AND CREATION OUT OF"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Judaism's doctrine of creation as an expression of practical egoism.",
+    "anchor": "CHAPTER XI. THE SIGNIFICANCE OF THE CREATION IN JUDAISM. The"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Prayer as the omnipotence of feeling and the wishes of the heart.",
+    "anchor": "CHAPTER XII. THE OMNIPOTENCE OF FEELING, OR THE MYSTERY OF"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Faith and miracle as realised subjective wishes, the work of imagination.",
+    "anchor": "CHAPTER XIII. THE MYSTERY OF FAITH--THE MYSTERY OF MIRACLE. Faith"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Resurrection and miraculous conception as satisfied human desires.",
+    "anchor": "CHAPTER XIV. THE MYSTERY OF THE RESURRECTION AND OF THE"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Christ as the personal God and the concentrated image of feeling.",
+    "anchor": "CHAPTER XV. THE MYSTERY OF THE CHRISTIAN CHRIST, OR THE"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Christianity contrasted with heathenism on the individual and the species.",
+    "anchor": "CHAPTER XVI. THE DISTINCTION BETWEEN CHRISTIANITY AND HEATHENISM. Christ is"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Celibacy and monastic life as consequences of faith in a heavenly life.",
+    "anchor": "CHAPTER XVII. THE CHRISTIAN SIGNIFICANCE OF VOLUNTARY CELIBACY AND MONACHISM."
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Heaven and personal immortality as identical with the idea of God.",
+    "anchor": "CHAPTER XVIII. THE CHRISTIAN HEAVEN, OR PERSONAL IMMORTALITY. The unwedded"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Religion's practical standpoint: God as the answer to human need and lack.",
+    "anchor": "CHAPTER XIX. THE ESSENTIAL STANDPOINT OF RELIGION. The essential standpoint"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The existence of God as a contradiction and the root of atheism.",
+    "anchor": "CHAPTER XX. THE CONTRADICTION IN THE EXISTENCE OF GOD. Religion"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Revelation as human nature projected and presented as an external fact.",
+    "anchor": "CHAPTER XXI. THE CONTRADICTION IN THE REVELATION OF GOD. With"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Contradictions in God's nature; incomprehensibility as the work of imagination.",
+    "anchor": "CHAPTER XXII. THE CONTRADICTION IN THE NATURE OF GOD IN"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "God's personality as projected human personality; Hegel's divine self-thought keeps the contradiction.",
+    "anchor": "CHAPTER XXIII. THE CONTRADICTION IN THE SPECULATIVE DOCTRINE OF GOD."
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "The Trinity pairs a unity with three persons who are only phantoms.",
+    "anchor": "CHAPTER XXIV. THE CONTRADICTION IN THE TRINITY. Religion gives reality"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Baptism and the Lord's Supper give natural materials supernatural meanings, sustained by faith.",
+    "anchor": "CHAPTER XXV. THE CONTRADICTION IN THE SACRAMENTS. As the objective"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Faith divides and excludes while love unites; Christianity mixes the two.",
+    "anchor": "CHAPTER XXVI. THE CONTRADICTION OF FAITH AND LOVE. The Sacraments"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Calls for admitting that consciousness of God is consciousness of the species, and putting human relations first.",
+    "anchor": "CHAPTER XXVII. CONCLUDING APPLICATION. In the contradiction between Faith and"
+   }
+  ]
+ }
+}

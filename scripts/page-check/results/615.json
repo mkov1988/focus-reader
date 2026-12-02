@@ -1,0 +1,133 @@
+{
+ "id": "615",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "The Biserta part's title and recap gave away the city's fall, and the duel recap wrongly said both fighters were disguised.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away that Biserta burns in this part",
+   "index": 6,
+   "part_field": "label",
+   "old": "Flames at Biserta",
+   "new": "Before Biserta",
+   "anchor": "I The diverse chances of that sea-fight dread, Here to"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the siege of the city turns out",
+   "index": 6,
+   "part_field": "recap",
+   "old": "With the naval battle off Biserta set aside, the poet follows the fleeing king and the burning city.",
+   "new": "With the naval battle off Biserta told only briefly, the poet follows the defeated king and the Christian army closing on the city.",
+   "anchor": "I The diverse chances of that sea-fight dread, Here to"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "only Rogero hides who he is; Bradamant fights openly",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Rogero prepares to fight Bradamant, each hiding their identity, with royal command binding the outcome and Rogero choosing his arms carefully.",
+   "new": "Rogero, bound by his promise to Leo, prepares to fight Bradamant in Leo's name, hiding who he is, with Charles's decree resting on the outcome.",
+   "anchor": "LXIV Rogero past the night before the day Wherein by"
+  }
+ ],
+ "page": {
+  "hook": "Knights, sorcerers, and a hero driven mad by love whirl through this vast Renaissance chivalric epic.",
+  "era": "Charlemagne-era chivalric legend",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "Ornate and digressive, the poem darts between chases, duels and tales within tales, with brisk battles and sudden reversals broken by long asides from the narrator.",
+  "pace": 3,
+  "cast": [
+   "Orlando, Charlemagne's great paladin, who loves Angelica and cannot rest without her",
+   "Angelica, a beautiful princess of Cathay, pursued by many knights",
+   "Rogero, a noble young Saracen knight held captive by the enchanter Atlante",
+   "Bradamante, a Christian woman warrior who loves Rogero",
+   "Rinaldo, Bradamante's brother and Orlando's rival for Angelica",
+   "Rodomont, a huge and proud Saracen king who rampages through Paris"
+  ],
+  "themes": [
+   "love",
+   "madness",
+   "chivalry",
+   "illusion",
+   "honor"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Arms, Love, and Invasion",
+    "recap": "The poet announces his theme of knights, ladies, arms and love, as the Moorish king Agramant's invading army threatens Charlemagne's France.",
+    "note": "",
+    "anchor": "I OF LOVES and LADIES, KNIGHTS and ARMS, I sing,"
+   },
+   {
+    "i": 1,
+    "label": "A Disguised Search",
+    "recap": "Orlando, desperate to find Angelica, slips in disguise through the enemy camps around Paris, hunting for her among the sleeping Saracen warriors.",
+    "note": "",
+    "anchor": "I What cannot, when he has a heart possess'd This"
+   },
+   {
+    "i": 2,
+    "label": "The Road to Damascus",
+    "recap": "Gryphon pursues his faithless lady toward Damascus while Rodomont's rampage leaves Paris in ruins and Charles tries to rally his men.",
+    "note": "",
+    "anchor": "I Love's penalties are manifold and dread: Of which I"
+   },
+   {
+    "i": 3,
+    "label": "Fleeing the Horn",
+    "recap": "Marphisa and her companions run from the terrifying blast of an enchanted horn, and the poet follows the shame and wanderings that come after.",
+    "note": "",
+    "anchor": "XCII But of Marphisa what will be your thought, And"
+   },
+   {
+    "i": 4,
+    "label": "Quarrels Before the King",
+    "recap": "Saracen lords quarrel over a horse, a shield and a sword, and King Agramant struggles to keep his divided camp in order.",
+    "note": "",
+    "anchor": "I A woman for the most part reasons best Upon"
+   },
+   {
+    "i": 5,
+    "label": "Challenge at the Bridge",
+    "recap": "Bradamant takes up a challenge at a bridge held by the Saracen king Rodomont, to avenge a murdered lady and help Flordelice.",
+    "note": "",
+    "anchor": "I Madonna, who will scale the high ascent Of heaven,"
+   },
+   {
+    "i": 6,
+    "label": "Flames at Biserta",
+    "recap": "With the naval battle off Biserta set aside, the poet follows the fleeing king and the burning city.",
+    "note": "",
+    "anchor": "I The diverse chances of that sea-fight dread, Here to"
+   },
+   {
+    "i": 7,
+    "label": "Duel in Disguise",
+    "recap": "Rogero prepares to fight Bradamant, each hiding their identity, with royal command binding the outcome and Rogero choosing his arms carefully.",
+    "note": "",
+    "anchor": "LXIV Rogero past the night before the day Wherein by"
+   },
+   {
+    "i": 8,
+    "label": "A Challenge at the Feast",
+    "recap": "At the wedding feast, the Saracen king Rodomont rides into court and accuses Rogero of treachery, demanding single combat.",
+    "note": "",
+    "anchor": "CV To Charles and to Rogero opposite, With a loud"
+   }
+  ]
+ }
+}

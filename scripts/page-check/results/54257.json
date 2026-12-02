@@ -1,0 +1,162 @@
+{
+ "id": "54257",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed Janshah's cast line, two recaps that told outcomes, and a recap that did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Janshah seeks the jinn maiden; she does not seek him",
+   "index": 5,
+   "old": "Janshah, a prince of Kabul sought by a jinn bride",
+   "new": "Janshah, a prince of Kabul, son of King Teghmus"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the Caliph's encounter comes out",
+   "index": 3,
+   "part_field": "recap",
+   "old": "The poet Abu Nowas feasts and drinks with three youths until the Caliph catches him and decides on a punishment.",
+   "new": "The poet Abu Nowas feasts and drinks with three youths, and the Caliph Harun al-Rashid comes upon the gathering.",
+   "anchor": "ABU NOWAS WITH THE THREE BOYS AND THE CALIPH HARUN AL-RASHID.[82] Abu Nowas one"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals that Shamsah leaves him later in the part",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Prince Janshah of Kabul, reunited with his jinn bride Shamsah, faces loss again when she flies off to her own people.",
+   "new": "Prince Janshah of Kabul is welcomed by King Shahlan, father of his jinn beloved Shamsah, and hopes at last to win her.",
+   "anchor": "Now when it was the Five Hundred and Twenty-sixth Night,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Bulukiya's homecoming; recap was also muddled",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Hasib is seized after entering a bath and pressed to cure King Karazdan, whom he has never met, by a method he must reveal.",
+   "new": "Bulukiya comes home at last; then Hasib, back in his own town, is seized at a bath and pressed to cure the ailing King Karazdan.",
+   "anchor": "She said, It hath reached me, O auspicious King, that when Bulukiya, standing at"
+  }
+ ],
+ "page": {
+  "hook": "More enchanting tales from the Thousand Nights, opening with a magical flying horse of ebony and its perilous gift.",
+  "era": "medieval Persia and Arabia",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "romantic"
+  ],
+  "pacing": "A collection of nested tales that moves briskly through short episodes of wit, verse and reversal, with a long question-and-answer contest in the middle and a quest-driven final stretch.",
+  "pace": 3,
+  "cast": [
+   "Kamar al-Akmar, a king's son who rides a magic ebony horse",
+   "Shams al-Nahar, a princess of Sana'a",
+   "Tawaddud, a learned slave-girl who answers every scholar",
+   "Harun al-Rashid, the Caliph who presides over wagers and punishments",
+   "Hasib Karim al-Din, a sage's son who cannot learn a trade",
+   "Janshah, a prince of Kabul sought by a jinn bride"
+  ],
+  "themes": [
+   "love",
+   "wisdom",
+   "fate",
+   "faith",
+   "cunning"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Gift from Persia",
+    "recap": "A Persian sage presents King Sabur with a wondrous ebony horse, and the king's son becomes eager to try it.",
+    "note": "",
+    "anchor": "There was once in times of yore and ages long"
+   },
+   {
+    "i": 1,
+    "label": "Lost Across Strange Lands",
+    "recap": "The princess is carried off on the horse, and the prince sets out through unfamiliar countries to find her.",
+    "note": "",
+    "anchor": "She said, It hath reached me, O auspicious King, that when the Persian sage"
+   },
+   {
+    "i": 2,
+    "label": "The Hidden Daughter",
+    "recap": "A Wazir's daughter in love with a guard is shut away, while her lover wanders in despair.",
+    "note": "",
+    "anchor": "UNS AL-WUJUD AND THE WAZIR’S DAUGHTER AL-WARD FI’L-AKMAM OR ROSE-IN-HOOD.[30]"
+   },
+   {
+    "i": 3,
+    "label": "Wine, Boys and the Caliph",
+    "recap": "The poet Abu Nowas feasts and drinks with three youths until the Caliph catches him and decides on a punishment.",
+    "note": "",
+    "anchor": "ABU NOWAS WITH THE THREE BOYS AND THE CALIPH HARUN AL-RASHID.[82] Abu Nowas one"
+   },
+   {
+    "i": 4,
+    "label": "The Garden Elders",
+    "recap": "Two elders accuse a pious woman of a crime she did not commit, and a boy named Daniel is called in.",
+    "note": "",
+    "anchor": "There was in times of yore and in ages long"
+   },
+   {
+    "i": 5,
+    "label": "Church and Poet",
+    "recap": "A Christian princess sees the poet Adi bin Zayd at church and falls in love, and her servant begins to arrange a meeting.",
+    "note": "",
+    "anchor": "Al-Nu’uman bin al-Munzir, King of the Arabs of Irak, had"
+   },
+   {
+    "i": 6,
+    "label": "The Learned Slave-Girl",
+    "recap": "A ruined merchant's son offers his learned slave-girl Tawaddud to the Caliph, who sets the scholars of Baghdad against her.",
+    "note": "",
+    "anchor": "There was once in Baghdad a man of consequence and"
+   },
+   {
+    "i": 7,
+    "label": "Questions on the Body",
+    "recap": "Before the Caliph, the physician questions Tawaddud on anatomy, and she describes the make-up of Adam, the veins, bones and humours.",
+    "note": "",
+    "anchor": "She said, It hath reached me, O auspicious King, that when the damsel defeated"
+   },
+   {
+    "i": 8,
+    "label": "Visits of the Angel",
+    "recap": "The Angel of Death comes to a proud king riding out in state and to a devout man in his devotions.",
+    "note": "",
+    "anchor": "THE ANGEL OF DEATH WITH THE PROUD KING AND THE DEVOUT MAN. It is"
+   },
+   {
+    "i": 9,
+    "label": "The Idle Sage's Son",
+    "recap": "A childless Greek sage prays for an heir to carry on his learning, and a son is born whose own path proves uncertain.",
+    "note": "",
+    "anchor": "There was once, in days of yore and in ages and times long gone before, a Grecian sage"
+   },
+   {
+    "i": 10,
+    "label": "The Castle of Jewels",
+    "recap": "Prince Janshah of Kabul, reunited with his jinn bride Shamsah, faces loss again when she flies off to her own people.",
+    "note": "",
+    "anchor": "Now when it was the Five Hundred and Twenty-sixth Night,"
+   },
+   {
+    "i": 11,
+    "label": "Summoned to the King",
+    "recap": "Hasib is seized after entering a bath and pressed to cure King Karazdan, whom he has never met, by a method he must reveal.",
+    "note": "",
+    "anchor": "She said, It hath reached me, O auspicious King, that when Bulukiya, standing at"
+   }
+  ]
+ }
+}

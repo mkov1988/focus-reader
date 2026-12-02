@@ -1,0 +1,105 @@
+{
+ "id": "1016",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was blank and part 1's title was cut off; everything else is fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "Dutch Golden Age, 1660s"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase",
+   "new": "Of the Ordinary Objects of Men's Desires"
+  }
+ ],
+ "page": {
+  "hook": "Spinoza asks what true and lasting good could hold the mind above wealth, fame, and pleasure.",
+  "era": "",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and abstract, the plain prose is argued in numbered sentences with many cross-references, moving by logical steps rather than events, and it breaks off unfinished.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "happiness",
+   "knowledge",
+   "method",
+   "reason",
+   "truth"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Search for a True Good",
+    "recap": "The narrator resolves to look for a real good that could give continuous, supreme happiness, instead of the usual pursuits of social life.",
+    "note": "",
+    "anchor": "[1] (1) After experience had taught me that all the"
+   },
+   {
+    "i": 1,
+    "label": "Of the Ordinary Objects of Men's",
+    "recap": "He examines riches, fame, and sensual pleasure, finding that each absorbs the mind and shuts out thought of any other good.",
+    "note": "",
+    "anchor": "[3] (1) I therefore debated whether it would not be"
+   },
+   {
+    "i": 2,
+    "label": "Of the Four Modes of Perception",
+    "recap": "He sorts all knowledge into four kinds, from hearsay and bare experience up to knowing a thing through its essence.",
+    "note": "",
+    "anchor": "[19] (1) Reflection shows that all modes of perception or"
+   },
+   {
+    "i": 3,
+    "label": "The Example of Proportion",
+    "recap": "Using the problem of finding a fourth proportional number, he compares how tradesmen, ordinary reasoners, and mathematicians each reach the answer.",
+    "note": "",
+    "anchor": "[23] (1) In order that the whole matter may be"
+   },
+   {
+    "i": 4,
+    "label": "Instruments of the Intellect",
+    "recap": "He argues that a true idea differs from its object, and that the mind builds its own tools for inquiry from such ideas.",
+    "note": "",
+    "anchor": "[33] (1) A true idea, [m], (for we possess a"
+   },
+   {
+    "i": 5,
+    "label": "Distinction of True Ideas",
+    "recap": "He begins the method by setting the true idea apart from fictitious and false ones, warning that dreams and waking can be confused.",
+    "note": "",
+    "anchor": "[50] (1) Let us then make a beginning with the"
+   },
+   {
+    "i": 6,
+    "label": "Of Doubt",
+    "recap": "He asks what makes a mind doubt, and whether doubt about clear and distinct ideas can ever properly be removed.",
+    "note": "",
+    "anchor": "[77] (1) Thus far we have treated of the false"
+   },
+   {
+    "i": 7,
+    "label": "Good Definitions",
+    "recap": "He sets out what makes a definition good: it must explain the inmost essence of a thing, not merely a property of it.",
+    "note": "",
+    "anchor": "[94] (1) Thus the true method of discovery is to"
+   }
+  ]
+ }
+}

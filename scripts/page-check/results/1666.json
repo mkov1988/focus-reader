@@ -1,0 +1,138 @@
+{
+ "id": "1666",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Socrates wrongly called Lucius's friend; one recap credited Aristomenes' night to Apuleius; last recap did not match where its part begins.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "Socrates is Aristomenes' friend, not Lucius's",
+   "index": 5,
+   "old": "Socrates, Lucius's old friend, met in a traveller's tale",
+   "new": "Socrates, the ragged old friend of Aristomenes, met in a traveller's tale"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the narrator here is Aristomenes in his tale, not Apuleius",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Uneasy about a witch's reach, Apuleius lies awake in a locked chamber while strange intruders enter and something violent happens before his eyes.",
+   "new": "In his tale, Aristomenes bars himself in a chamber beside the sleeping Socrates, fearing the witch Meroe, as strange intruders burst in.",
+   "anchor": "In speaking these words, and devising with my selfe of"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the part begins mid-procession, after the prayer",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Alone by the sea at Cenchreae, the ass prays to a goddess and waits for a procession to pass.",
+   "new": "At Cenchreae the ass watches the goddess's procession of priests and sacred relics pass, hoping the help promised him is near.",
+   "anchor": "The principall Priests which were apparelled with white surplesses hanging"
+  }
+ ],
+ "page": {
+  "hook": "A curious traveller's dabbling in magic goes wrong, turning him into a donkey and into wild adventures.",
+  "era": "ancient Thessaly and Rome",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "funny"
+  ],
+  "pacing": "An episodic run of comic horror, satire and tales within tales; the ornate prose lingers in digressions but the adventures move briskly, especially in the second half.",
+  "pace": 3,
+  "cast": [
+   "Lucius, a curious young traveller riding to Thessaly",
+   "Fotis, a quick-witted maid in Milo's house and keeper of her mistress's ointments",
+   "Milo, a miserly householder in Hipata who lodges the traveller",
+   "Byrrhena, Lucius's well-connected cousin, who warns him about the town's witches",
+   "Pamphiles, Milo's wife, reputed to be a powerful witch",
+   "Socrates, Lucius's old friend, met in a traveller's tale"
+  ],
+  "themes": [
+   "curiosity",
+   "transformation",
+   "magic",
+   "fortune",
+   "devotion"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Strangers on the Road",
+    "recap": "Apuleius rides toward Thessaly and falls in with two travellers whose quarrelsome talk turns to sorcery and tales of witches.",
+    "note": "",
+    "anchor": "As I fortuned to take my voyage into Thessaly, about"
+   },
+   {
+    "i": 1,
+    "label": "A Night of Witches",
+    "recap": "Uneasy about a witch's reach, Apuleius lies awake in a locked chamber while strange intruders enter and something violent happens before his eyes.",
+    "note": "",
+    "anchor": "In speaking these words, and devising with my selfe of"
+   },
+   {
+    "i": 2,
+    "label": "An Ointment Tried",
+    "recap": "Curious about magic and hoping to take a bird's form, Apuleius rubs on a maid's ointment and finds his body changing in ways he did not intend.",
+    "note": "",
+    "anchor": "After that I had well rubbed every part and member"
+   },
+   {
+    "i": 3,
+    "label": "Captives and a Grim Plan",
+    "recap": "The robbers return with their loot and plan a cruel, elaborate punishment for their captive girl and the ass.",
+    "note": "",
+    "anchor": "By and by the theeves came home laden with treasure,"
+   },
+   {
+    "i": 4,
+    "label": "News from the Cave",
+    "recap": "A robber brings word that blame for a robbery has fallen on Apuleius, and a new recruit joins the band.",
+    "note": "",
+    "anchor": "A soone as night was past, and the cleare Chariot"
+   },
+   {
+    "i": 5,
+    "label": "Feast of the Thieves",
+    "recap": "The thieves feast and drink heavily, while the ass grows suspicious of their newest companion.",
+    "note": "",
+    "anchor": "Then the young man spake againe, saying, Masters, why goe"
+   },
+   {
+    "i": 6,
+    "label": "The Tale of Charites",
+    "recap": "A young man tells of a bride, her husband and a rival's treachery, and the grief that followed.",
+    "note": "",
+    "anchor": "About midnight came a young man, which seemed to be"
+   },
+   {
+    "i": 7,
+    "label": "The Baker's Wife",
+    "recap": "Put to work grinding grain, the ass is harshly treated by his mistress and watches her secret affairs.",
+    "note": "",
+    "anchor": "The Baker which bought me was an honest and sober"
+   },
+   {
+    "i": 8,
+    "label": "Spectacle at Corinth",
+    "recap": "The ass is paraded for profit at Corinth and made to take part in a degrading public show.",
+    "note": "",
+    "anchor": "When he had bought such things as was necessary, he"
+   },
+   {
+    "i": 9,
+    "label": "Roses and a Prayer",
+    "recap": "Alone by the sea at Cenchreae, the ass prays to a goddess and waits for a procession to pass.",
+    "note": "",
+    "anchor": "The principall Priests which were apparelled with white surplesses hanging"
+   }
+  ]
+ }
+}

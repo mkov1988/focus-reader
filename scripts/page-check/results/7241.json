@@ -1,0 +1,225 @@
+{
+ "id": "7241",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Era was empty, and several part titles and notes were mislabeled: Book II, Book IV and Book IX continuations were titled Book IX, Book VII and Preface.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "broken",
+   "why": "era is empty",
+   "old": "",
+   "new": "17th-century France"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this short part holds only Book II's opening fable; the wolf and the lamb is in Book I",
+   "index": 1,
+   "part_field": "note",
+   "old": "Fables including the wolf and the lamb, the council of rats, and the astrologer who fell into a well.",
+   "new": "Opens Book II with a fable addressed against critics who are hard to please.",
+   "anchor": "BOOK II. I.--AGAINST THE HARD TO SUIT.[1] Were I a"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is Book II's council of rats, not Book IX",
+   "index": 2,
+   "part_field": "label",
+   "old": "Book IX — (Fable I)",
+   "new": "Book II (continued)",
+   "anchor": "Book IX. (Fable I). II.--THE COUNCIL HELD BY THE RATS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book IX, but the text is Book II",
+   "index": 2,
+   "part_field": "note",
+   "old": "Opening fable of Book IX: a preface on lying in fables introduces a merchant who claims a rat ate his iron.",
+   "new": "Further fables of Book II, including the council held by the rats and the astrologer who fell into a well.",
+   "anchor": "Book IX. (Fable I). II.--THE COUNCIL HELD BY THE RATS"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this short part holds only the opening fable; the ass with relics is in Book V",
+   "index": 4,
+   "part_field": "note",
+   "old": "Fables including the lion in love, the gardener and his lord, and the ass carrying relics.",
+   "new": "Opens Book IV with the lion in love, addressed to Mademoiselle de Sévigné.",
+   "anchor": "BOOK IV. I.--THE LION IN LOVE.[1] To Mademoiselle De Sévigné.[2]"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is Book IV's shepherd and the sea, not Book VII",
+   "index": 5,
+   "part_field": "label",
+   "old": "Book VII",
+   "new": "Book IV (continued)",
+   "anchor": "Book VII. II.--THE SHEPHERD AND THE SEA.[3] A shepherd, neighbour"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Book VII, but the text is Book IV",
+   "index": 5,
+   "part_field": "note",
+   "old": "Dedication to Madame de Montespan, then fables including a dying man who complains Death gave no warning.",
+   "new": "Further fables of Book IV, beginning with the shepherd and the sea and including the gardener and his lord.",
+   "anchor": "Book VII. II.--THE SHEPHERD AND THE SEA.[3] A shepherd, neighbour"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is a Book IX fable, not a preface",
+   "index": 10,
+   "part_field": "label",
+   "old": "Preface",
+   "new": "Book IX (continued)",
+   "anchor": "Preface. XVIII.--THE KITE AND THE NIGHTINGALE.[22] A noted thief, the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes front matter, but the text is Book IX fables",
+   "index": 10,
+   "part_field": "note",
+   "old": "Publishers' preface to the reprint, the translator's essay on the history of fable, and a biography of La Fontaine.",
+   "new": "Later fables of Book IX, beginning with the kite and the nightingale.",
+   "anchor": "Preface. XVIII.--THE KITE AND THE NIGHTINGALE.[22] A noted thief, the"
+  }
+ ],
+ "page": {
+  "hook": "The beloved animal fables rendered in lively English verse, each with a sting of wisdom.",
+  "era": "",
+  "voice": "verse",
+  "moods": [
+   "whimsical",
+   "funny",
+   "contemplative"
+  ],
+  "pacing": "Short, witty verse fables move briskly one after another, each turning on a sharp moral, while the preface and biography read more slowly and talkily.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "folly",
+   "cunning",
+   "power",
+   "justice",
+   "vanity"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opening fables, beginning with the grasshopper and the ant, drawn largely from Aesop and told in lively verse.",
+    "anchor": "BOOK I. I.--THE GRASSHOPPER AND THE ANT.[1] A Grasshopper gay"
+   },
+   {
+    "i": 1,
+    "label": "Book II",
+    "recap": "",
+    "note": "Fables including the wolf and the lamb, the council of rats, and the astrologer who fell into a well.",
+    "anchor": "BOOK II. I.--AGAINST THE HARD TO SUIT.[1] Were I a"
+   },
+   {
+    "i": 2,
+    "label": "Book IX — (Fable I)",
+    "recap": "",
+    "note": "Opening fable of Book IX: a preface on lying in fables introduces a merchant who claims a rat ate his iron.",
+    "anchor": "Book IX. (Fable I). II.--THE COUNCIL HELD BY THE RATS"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Fables including the miller, his son, and the ass, and the wolf who turns shepherd to deceive the flock.",
+    "anchor": "BOOK III. I.--THE MILLER, HIS SON, AND THE ASS [1]"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Fables including the lion in love, the gardener and his lord, and the ass carrying relics.",
+    "anchor": "BOOK IV. I.--THE LION IN LOVE.[1] To Mademoiselle De Sévigné.[2]"
+   },
+   {
+    "i": 5,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Dedication to Madame de Montespan, then fables including a dying man who complains Death gave no warning.",
+    "anchor": "Book VII. II.--THE SHEPHERD AND THE SEA.[3] A shepherd, neighbour"
+   },
+   {
+    "i": 6,
+    "label": "Book V",
+    "recap": "",
+    "note": "Opening fables, beginning with the woodman and Mercury, and ending with the bear-skin dealers' tale.",
+    "anchor": "BOOK V. I.--THE WOODMAN AND MERCURY.[1] To M. The Chevalier"
+   },
+   {
+    "i": 7,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Fables on lions, shepherds, Phoebus and Boreas, and a farmer who rents Jupiter's weather.",
+    "anchor": "BOOK VI. I.--THE SHEPHERD AND THE LION.[1] Of fables judge"
+   },
+   {
+    "i": 8,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Fables on death, a cobbler and a financier, a greedy wolf, a lion's court, and a stag at court.",
+    "anchor": "BOOK VIII. I.--DEATH AND THE DYING.[1] Death never taketh by"
+   },
+   {
+    "i": 9,
+    "label": "Book IX",
+    "recap": "",
+    "note": "A preface on lying, then fables of a merchant's stolen iron, a rat and an oyster, and a bear who kills his friend.",
+    "anchor": "BOOK IX. I.--THE FAITHLESS DEPOSITARY.[1] Thanks to Memory's daughters nine,"
+   },
+   {
+    "i": 10,
+    "label": "Preface",
+    "recap": "",
+    "note": "Publishers' preface to the reprint, the translator's essay on the history of fable, and a biography of La Fontaine.",
+    "anchor": "Preface. XVIII.--THE KITE AND THE NIGHTINGALE.[22] A noted thief, the"
+   },
+   {
+    "i": 11,
+    "label": "Book X",
+    "recap": "",
+    "note": "Address to Madame de la Sablière, then fables on animal reason, a tortoise carried by ducks, and a cormorant.",
+    "anchor": "BOOK X. I.--THE TWO RATS, THE FOX, AND THE EGG."
+   },
+   {
+    "i": 12,
+    "label": "Book XI",
+    "recap": "",
+    "note": "Opens with a sultan and a lion cub, whose vizier warns the ruler to act before the beast grows strong.",
+    "anchor": "BOOK XI. I.--THE LION.[1] Some time ago, a sultan Leopard,"
+   },
+   {
+    "i": 13,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "Closing lines of Book XI, praising the king's peace and asking later writers to continue the work.",
+    "anchor": "EPILOGUE. 'Tis thus, by crystal fount, my muse hath sung,"
+   },
+   {
+    "i": 14,
+    "label": "Book XII",
+    "recap": "",
+    "note": "The twelfth and final book: fables dedicated to princes and friends, ending with an index of all the fables.",
+    "anchor": "BOOK XII. I.--THE COMPANIONS OF ULYSSES. To Monseigneur The Duke"
+   }
+  ]
+ }
+}

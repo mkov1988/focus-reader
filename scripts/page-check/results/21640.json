@@ -1,0 +1,139 @@
+{
+ "id": "21640",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Fixed the guest count in the hook, the narrator voice, a pacing line that listed later events, and a cast line hinting at Baxter's secret.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "Nikola invites three guests, not four",
+   "old": "A cryptic letter, four strangers summoned to a private dinner, and the sinister Dr. Nikola launch a globe-spanning tale of intrigue and revenge.",
+   "new": "A cryptic letter, three strangers summoned to a private dinner, and the sinister Dr. Nikola launch a globe-spanning tale of intrigue and revenge."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "Hatteras narrates nearly all of it himself",
+   "old": "third-person",
+   "new": "first-person"
+  },
+  {
+   "field": "pacing",
+   "kind": "spoiler",
+   "why": "lists later plot events such as captivity and kidnapping",
+   "old": "Brisk and eventful, with plain, direct narration that races from dinner intrigue to romance, sea voyages, captivity, kidnapping and a chase across ship and island.",
+   "new": "Brisk and eventful, with plain, direct narration that moves quickly between scenes and rarely lingers on description."
+  },
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "hints at a secret the book reveals later",
+   "index": 5,
+   "old": "Baxter, a clean-shaven, clergyman-like tutor with a secret past",
+   "new": "Baxter, a clean-shaven, clergyman-like tutor to Lord Beckenham"
+  }
+ ],
+ "page": {
+  "hook": "A cryptic letter, four strangers summoned to a private dinner, and the sinister Dr. Nikola launch a globe-spanning tale of intrigue and revenge.",
+  "era": "1890s London and beyond",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "adventurous",
+   "eerie"
+  ],
+  "pacing": "Brisk and eventful, with plain, direct narration that races from dinner intrigue to romance, sea voyages, captivity, kidnapping and a chase across ship and island.",
+  "pace": 4,
+  "cast": [
+   "Richard Hatteras, a six-foot-two pearler from Thursday Island who narrates the story",
+   "Dr. Nikola, a dark, magnetic and sinister mastermind who summons agents from across the world",
+   "Phyllis Wetherell, a beautiful Sydney girl whom Hatteras loves",
+   "Sylvester Wetherell, the Colonial Secretary of New South Wales and Phyllis's father, who forbids the match",
+   "Lord Beckenham, a gentle, sheltered young Marquis whom Hatteras once saved from drowning",
+   "Baxter, a clean-shaven, clergyman-like tutor with a secret past"
+  ],
+  "themes": [
+   "revenge",
+   "pursuit",
+   "love",
+   "villainy",
+   "adventure"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Cryptic Invitation",
+    "recap": "A London restaurant manager receives a baffling letter, and three strangers arrive for a private dinner with their mysterious host, Dr. Nikola.",
+    "note": "",
+    "anchor": "The manager of the new Imperial Restaurant on the Thames"
+   },
+   {
+    "i": 1,
+    "label": "The Pearler's Tale",
+    "recap": "Richard Hatteras, a rough pearler from Thursday Island, introduces himself and prepares for a holiday in England with his life at sea behind him.",
+    "note": "",
+    "anchor": "First and foremost, my name, age, description, and occupation, as"
+   },
+   {
+    "i": 2,
+    "label": "Family Ties",
+    "recap": "Hatteras learns his sweetheart has left England and visits his father's family home, where an unwelcoming uncle hides a grim household secret.",
+    "note": "",
+    "anchor": "For the moment I could hardly believe my ears. Gone?"
+   },
+   {
+    "i": 3,
+    "label": "Joining the Liner",
+    "recap": "Hatteras boards the liner at Naples, still unwell, with Lord Beckenham and Baxter aboard and a suspicion that the voyage is a trap.",
+    "note": "",
+    "anchor": "Fortunately for me my arrangements fitted in exactly, so that"
+   },
+   {
+    "i": 4,
+    "label": "Chains and Darkness",
+    "recap": "Hatteras and Beckenham break free of their chains but find the door locked, and their attempt to escape leads them into a dark, unknown place.",
+    "note": "",
+    "anchor": "The old saying, \"Don't count your chickens before they're hatched,\""
+   },
+   {
+    "i": 5,
+    "label": "Landfall in Australia",
+    "recap": "The steamer lands the travellers in Australia, and Beckenham's strange lethargy on the voyage raises Hatteras's concern.",
+    "note": "",
+    "anchor": "The _Pescadore_, if she was slow, was certainly sure, and"
+   },
+   {
+    "i": 6,
+    "label": "Beckenham's Account",
+    "recap": "Beckenham recounts how a charming stranger lured him aboard a carriage and into a house where Nikola waited, and how he was drugged.",
+    "note": "",
+    "anchor": "\"When you left me, Mr. Hatteras, I remained in the"
+   },
+   {
+    "i": 7,
+    "label": "Letter and Plans",
+    "recap": "An anonymous ransom letter arrives, and the men plan to trap the sender, though someone in the household seems to be undermining them.",
+    "note": "",
+    "anchor": "For some moments after I had perused the curious epistle"
+   },
+   {
+    "i": 8,
+    "label": "The Wooden Stick",
+    "recap": "Aboard a yacht bound for the islands, Wetherell tells Hatteras why he fears Nikola and how a mysterious wooden stick came into his keeping.",
+    "note": "",
+    "anchor": "To those who have had no experience of the South"
+   },
+   {
+    "i": 9,
+    "label": "Night Landing",
+    "recap": "The landing party sneaks onto the island at night, and Hatteras sets out to find Phyllis while the hunt for her father presses on.",
+    "note": "",
+    "anchor": "Once we had left her side and turned our boat's"
+   }
+  ]
+ }
+}

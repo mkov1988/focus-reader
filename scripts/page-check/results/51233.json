@@ -1,0 +1,124 @@
+{
+ "id": "51233",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Barlow's hometown was wrong in the cast, part 6's recap hinted at its ending, and part 7's recap didn't match its opening.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "the book makes him an Evanston dealer, not a Chicago one",
+   "index": 1,
+   "old": "Honest John Barlow, a Chicago real estate dealer entombed in suspended animation centuries ago",
+   "new": "Honest John Barlow, an Evanston real estate dealer entombed in suspended animation centuries ago"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "hints at how the part ends",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Barlow learns that a project he never approved has moved ahead without him, and his statistician leads him toward a machine.",
+   "new": "Barlow learns that a project called Poprobterm has moved ahead without his approval, and demands answers from his statistician.",
+   "anchor": "The day after the American President departed, Barlow flew into"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "does not describe where the part begins",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Barlow's schemes come to a head as he faces the machine and the people who have been guiding him all along.",
+   "new": "Barlow finds himself sealed aboard a ship blasting away from Earth, and must reckon with what has been done to him.",
+   "anchor": "The door was closed. Acceleration slammed Barlow cruelly to the"
+  }
+ ],
+ "page": {
+  "hook": "In a future overrun by fools, one sharp operator wakes from suspended animation into a dangerous scheme.",
+  "era": "far-future Earth",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "funny",
+   "grim"
+  ],
+  "pacing": "A brisk run of short, satirical scenes with clipped dialogue, though the middle stretch slows to explain how the future world works.",
+  "pace": 4,
+  "cast": [
+   "Efim Hawkins, a potter at Goose Lake who digs up a buried vault",
+   "Honest John Barlow, a Chicago real estate dealer entombed in suspended animation centuries ago",
+   "Tinny-Peete, a psychist who drives Barlow around and manages his handling",
+   "Ryan-Ngana, a hawk-faced official of a hidden elite who weighs Barlow's usefulness",
+   "Gomez-Laplace, a buyer's secretary who speaks wearily of the department's failed programs",
+   "Rogge-Smith, a statistician who works at Barlow's side"
+  ],
+  "themes": [
+   "intelligence",
+   "satire",
+   "manipulation",
+   "power",
+   "salesmanship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Potter's Shop",
+    "recap": "Efim Hawkins runs his kiln shop by Goose Lake, where a buyer's visit shows a shallow, gadget-ridden world of trade.",
+    "note": "",
+    "anchor": "Some things had not changed. A potter's wheel was still"
+   },
+   {
+    "i": 1,
+    "label": "Digging in the Hillocks",
+    "recap": "Hawkins, hunting copper for his glazes, breaks into a buried mass of bronze and finds a plate bearing a long-dead man's name.",
+    "note": "",
+    "anchor": "He headed lackadaisically for the second largest hillock and sliced"
+   },
+   {
+    "i": 2,
+    "label": "Opening the Vault",
+    "recap": "Hawkins forces open the bronze vault, finds a body untouched by time, and decides to try to wake the sleeper.",
+    "note": "",
+    "anchor": "Hawkins extended the telescopic handle of the pick for the"
+   },
+   {
+    "i": 3,
+    "label": "A Ride Through the City",
+    "recap": "Barlow, newly woken and bewildered, is driven at startling speed through a city whose signs and customs make no sense to him.",
+    "note": "",
+    "anchor": "Barlow and Tinny-Peete arrived at the concrete highway where the"
+   },
+   {
+    "i": 4,
+    "label": "Behind the Office Door",
+    "recap": "Barlow is taken to a hidden office, where a hawk-faced official and a psychist size him up and weigh his possible uses.",
+    "note": "",
+    "anchor": "He yanked Barlow into an office building lobby and an"
+   },
+   {
+    "i": 5,
+    "label": "The Program Begins",
+    "recap": "Barlow strikes a bargain with the hidden elite, and a campaign starts that reaches into the lives of ordinary people.",
+    "note": "",
+    "anchor": "A week later, the program started with North America the"
+   },
+   {
+    "i": 6,
+    "label": "A Suspicious Project",
+    "recap": "Barlow learns that a project he never approved has moved ahead without him, and his statistician leads him toward a machine.",
+    "note": "",
+    "anchor": "The day after the American President departed, Barlow flew into"
+   },
+   {
+    "i": 7,
+    "label": "The Last Stretch",
+    "recap": "Barlow's schemes come to a head as he faces the machine and the people who have been guiding him all along.",
+    "note": "",
+    "anchor": "The door was closed. Acceleration slammed Barlow cruelly to the"
+   }
+  ]
+ }
+}

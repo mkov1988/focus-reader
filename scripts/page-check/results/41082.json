@@ -1,0 +1,88 @@
+{
+ "id": "41082",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": false,
+ "summary": "Part 3 had a broken fragment title and no note; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment from mid-chapter, wrongly called Conclusion",
+   "index": 3,
+   "part_field": "label",
+   "old": "Conclusion — If The Soul Is A Bird On The Wing, It May Be Attracted By",
+   "new": "Chapter II (continued) — Guarding the Soul",
+   "anchor": "conclusion. If the soul is a bird on the wing,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 3,
+   "part_field": "note",
+   "old": "",
+   "new": "Ways of luring back and guarding the soul, then taboos on acts, persons, things, and words.",
+   "anchor": "conclusion. If the soul is a bird on the wing,"
+  }
+ ],
+ "page": {
+  "hook": "From a strange priesthood in a sacred grove, Frazer unspools myth, magic, and dying gods worldwide.",
+  "era": "ancient Italy and beyond",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Dense, learned, and expository, it moves by piling up comparative examples in long catalogue-like paragraphs, with little narrative drive but some vivid sacrificial passages.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "religion",
+   "magic",
+   "kingship",
+   "sacrifice",
+   "vegetation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Frazer explains how he came to the study, thanks Mannhardt and Robertson Smith, and describes his method for interpreting the evidence.",
+    "anchor": "PREFACE. For some time I have been preparing a general"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I — The King Of The Wood",
+    "recap": "",
+    "note": "The Nemi priesthood and the Golden Bough, then worldwide examples of sympathetic magic, rain-making, divine kings, and tree-spirits.",
+    "anchor": "CHAPTER I. THE KING OF THE WOOD. “The still glassy"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — The Perils Of The Soul",
+    "recap": "",
+    "note": "Taboos on kings and priests, and early beliefs about the soul, its loss, and its dangers.",
+    "anchor": "CHAPTER II. THE PERILS OF THE SOUL. “O liebe flüchtige"
+   },
+   {
+    "i": 3,
+    "label": "Conclusion — If The Soul Is A Bird On The Wing, It May Be Attracted By",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. If the soul is a bird on the wing,"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III — Killing The God",
+    "recap": "",
+    "note": "Divine kings are killed before decline; mock kings, tree-spirit killings, and the Adonis, Attis, and Osiris rites follow.",
+    "anchor": "CHAPTER III. KILLING THE GOD. “Sed adhuc supersunt aliae superstitiones,"
+   }
+  ]
+ }
+}
