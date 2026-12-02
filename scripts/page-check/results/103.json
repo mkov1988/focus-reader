@@ -1,0 +1,152 @@
+{
+ "id": "103",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles gave away events before they happen, and one recap described events from before its part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the argument and bet happen before this part begins",
+   "index": 1,
+   "part_field": "recap",
+   "old": "An argument over newspaper timetables at the Reform Club hardens into an enormous bet, and Fogg proposes to leave that same evening.",
+   "new": "With the wager now in writing, Fogg returns home to tell his startled new valet they leave for Dover that very evening.",
+   "anchor": "A memorandum of the wager was at once drawn up and signed"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals passengers vanish after the attack",
+   "index": 9,
+   "part_field": "label",
+   "old": "Missing on the plains",
+   "new": "Halt at Fort Kearney",
+   "anchor": "Three passengers including Passepartout had disappeared. Had they been killed in"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Fogg's arrest before it happens",
+   "index": 10,
+   "part_field": "label",
+   "old": "A cell in Liverpool",
+   "new": "Landing at Liverpool",
+   "anchor": "Phileas Fogg was in prison. He had been shut up in the Custom House"
+  }
+ ],
+ "page": {
+  "hook": "A man who never wastes a minute bets half his fortune that he can circle the globe exactly on schedule.",
+  "era": "1872, around the world",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "funny"
+  ],
+  "pacing": "Brisk and clockwork: one leg of the journey per chapter, with regular pauses for gazetteer-style description of ports, railways and scenery that can read like a guidebook.",
+  "pace": 4,
+  "cast": [
+   "Phileas Fogg: a silent, immensely regular London gentleman whose fortune nobody can account for.",
+   "Jean Passepartout: his new French valet, once an acrobat and fireman, hoping now for a quiet life.",
+   "Fix: a nervous police detective, absolutely certain he knows what Fogg really is.",
+   "Sir Francis Cromarty: a brigadier-general met over cards, at home in India and baffled by his travelling companion.",
+   "Aouda: a young Parsee woman with an English education, met far from any friend of her own."
+  ],
+  "themes": [
+   "punctuality",
+   "chance",
+   "loyalty",
+   "curiosity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A new manservant",
+    "recap": "Having dismissed a valet over two degrees of shaving water, Phileas Fogg interviews a cheerful Frenchman and takes him on to the minute.",
+    "note": "",
+    "anchor": "The mansion in Saville Row, though not sumptuous, was exceedingly"
+   },
+   {
+    "i": 1,
+    "label": "The wager signed",
+    "recap": "An argument over newspaper timetables at the Reform Club hardens into an enormous bet, and Fogg proposes to leave that same evening.",
+    "note": "",
+    "anchor": "A memorandum of the wager was at once drawn up and signed"
+   },
+   {
+    "i": 2,
+    "label": "Watching at Suez",
+    "recap": "On the wharves at Suez a twitchy little man questions the British consul about steamers, passports and a robbery in London.",
+    "note": "",
+    "anchor": "Two men were promenading up and down the wharves, among the crowd of"
+   },
+   {
+    "i": 3,
+    "label": "Shoes at the pagoda",
+    "recap": "Sightseeing in Bombay, the valet wanders into a temple where his boots are very much not welcome, and leaves in a hurry.",
+    "note": "",
+    "anchor": "Passepartout, however, thinking no harm, went in like a simple tourist"
+   },
+   {
+    "i": 4,
+    "label": "Across India by rail",
+    "recap": "On the train out of Bombay the travellers fall in with a brigadier-general who finds Fogg the strangest man he has ever met.",
+    "note": "",
+    "anchor": "The train had started punctually. Among the passengers were a number of officers"
+   },
+   {
+    "i": 5,
+    "label": "A procession in the wood",
+    "recap": "Hidden in a thicket, the party watches a torchlit procession pass with priests, a corpse and a young woman, and learns what is planned for dawn.",
+    "note": "",
+    "anchor": "The discordant tones of the voices and instruments drew nearer, and now"
+   },
+   {
+    "i": 6,
+    "label": "Hong Kong harbour",
+    "recap": "The valet roams the docks of Hong Kong while the detective shadowing the party looks for one last way to delay it.",
+    "note": "",
+    "anchor": "Passepartout wandered, with his hands in his pockets, towards the Victoria port"
+   },
+   {
+    "i": 7,
+    "label": "A typhoon from the south",
+    "recap": "Aboard a small hired schooner the barometer swings, and her master warns that a typhoon is coming up behind them.",
+    "note": "",
+    "anchor": "At daybreak the wind began to blow hard again, and the heavens seemed"
+   },
+   {
+    "i": 8,
+    "label": "Long noses wanted",
+    "recap": "Stranded and penniless in Yokohama, the valet presents himself at a showman's cabin and asks for work of any kind.",
+    "note": "",
+    "anchor": "He followed the clown, and soon found himself once more in the Japanese"
+   },
+   {
+    "i": 9,
+    "label": "Missing on the plains",
+    "recap": "After a running fight on the prairie the train halts at a fort, several passengers cannot be found, and Fogg makes a decision.",
+    "note": "",
+    "anchor": "Three passengers including Passepartout had disappeared. Had they been killed in"
+   },
+   {
+    "i": 10,
+    "label": "A cell in Liverpool",
+    "recap": "Arrested the moment he sets foot in England, Fogg sits motionless in the Custom House while the hours he needs run out.",
+    "note": "",
+    "anchor": "Phileas Fogg was in prison. He had been shut up in the Custom House"
+   },
+   {
+    "i": 11,
+    "label": "London holds its breath",
+    "recap": "With opinion swinging back in his favour, London bets furiously and his five friends watch the door of the club saloon.",
+    "note": "",
+    "anchor": "It is time to relate what a change took place in English public opinion"
+   }
+  ]
+ }
+}

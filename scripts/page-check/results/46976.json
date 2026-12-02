@@ -1,0 +1,1597 @@
+{
+ "id": "46976",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed an era too narrow for the book, an edition mention in the Preface note, four missing notes, and a footnote fragment used as a title.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "The book covers all of Alexander's reign and campaigns into Persia and India, not one year in Asia Minor.",
+   "old": "Macedon and Asia Minor, 335 BC",
+   "new": "Alexander's conquests, 336–323 BC"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "Mentions the edition.",
+   "index": 0,
+   "part_field": "note",
+   "old": "The translator explains his literal method, his notes, and the index of proper names added to this edition.",
+   "new": "The translator explains his literal method, his notes, and his index of proper names.",
+   "anchor": "PREFACE. When I began this Translation, more than two years"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The note is missing.",
+   "index": 2,
+   "part_field": "note",
+   "old": "",
+   "new": "Book II: Memnon at Mitylene, the knot at Gordium, the battle of Issus, and the sieges of Tyre and Gaza.",
+   "anchor": "BOOK II. I. Capture of Mitylene by the Persians.—Death of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The note is missing.",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "Alexander reaches the Ister, where the Triballians have fled to an island and the Getae gather on the far bank.",
+   "anchor": "CHAPTER III. ALEXANDER AT THE DANUBE AND IN THE COUNTRY"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The note is missing.",
+   "index": 149,
+   "part_field": "note",
+   "old": "",
+   "new": "Alexander's speech continues, urging the army on toward the Ganges and the Eastern Sea.",
+   "anchor": "CHAPTER XXVI. ALEXANDER’S SPEECH (_continued_). “I, for my part, think,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The title is a fragment of a footnote, not a chapter.",
+   "index": 213,
+   "part_field": "label",
+   "old": "Chap XXIV — There Was The Same Omen In The Reign Of Tiberius,",
+   "new": "Notes",
+   "anchor": "chap. xxiv.). There was the same omen in the reign"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "The note is missing.",
+   "index": 213,
+   "part_field": "note",
+   "old": "",
+   "new": "The translator's notes on places, people, sources and sums mentioned in the history.",
+   "anchor": "chap. xxiv.). There was the same omen in the reign"
+  }
+ ],
+ "page": {
+  "hook": "Arrian's history of Alexander the Great opens with Philip's death and the young king's wars against the Thracians and Thebes.",
+  "era": "Macedon and Asia Minor, 335 BC",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling"
+  ],
+  "pacing": "Brisk battles, sieges and marches in short chapters, broken by long digressions on sources, geography and rumour, in plain, formal prose.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "conquest",
+   "ambition",
+   "kingship",
+   "war",
+   "loyalty"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "The translator explains his literal method, his notes, and the index of proper names added to this edition.",
+    "anchor": "PREFACE. When I began this Translation, more than two years"
+   },
+   {
+    "i": 1,
+    "label": "Book I",
+    "recap": "",
+    "note": "Opens the Anabasis: Alexander's accession, Thracian campaigns, the Theban revolt and destruction, and crossing into Asia.",
+    "anchor": "BOOK I. CHAP. I. Death of Philip and Accession of"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "",
+    "anchor": "BOOK II. I. Capture of Mitylene by the Persians.—Death of"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Book III: Egypt and Alexandria, the oracle of Ammon, the Tigris crossing, and preparations for the battle at Arbela.",
+    "anchor": "BOOK III. I. Conquest of Egypt.—Foundation of Alexandria 140 II."
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Book IV: Sogdiana and India, the murder of Clitus, Callisthenes' execution, and the sieges of Aornus and the Indus.",
+    "anchor": "BOOK IV. I. Rebellion of the Sogdianians 205 II. Capture"
+   },
+   {
+    "i": 5,
+    "label": "Book V",
+    "recap": "",
+    "note": "Book V: Nysa, the Indus crossing, the battle with Porus, Sangala, and the army's refusal to advance.",
+    "anchor": "BOOK V. I. Alexander at Nysa 265 II. Alexander at"
+   },
+   {
+    "i": 6,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Book VI: Voyages down the Indus, the Mallian wounding, the Gedrosian desert march, and governors in Carmania and Persis.",
+    "anchor": "BOOK VI. I. Preparations for a Voyage down the Indus"
+   },
+   {
+    "i": 7,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Book VII: Indian sages, Macedonian marriages, mutiny, Hephaestion's death, omens, Alexander's death, character and eulogy.",
+    "anchor": "BOOK VII. I. Alexander’s Plans.—The Indian Philosophers 369 II. Alexander’s"
+   },
+   {
+    "i": 8,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Philip's death, Alexander's accession, and his first campaign against the Thracians at Mount Haemus.",
+    "anchor": "CHAPTER I. DEATH OF PHILIP AND ACCESSION OF ALEXANDER.—HIS WARS"
+   },
+   {
+    "i": 9,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Alexander surprises the Triballians at the river Lyginus, and they flee into a woody glen.",
+    "anchor": "CHAPTER II. BATTLE WITH THE TRIBALLIANS. Alexander sent the booty"
+   },
+   {
+    "i": 10,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER III. ALEXANDER AT THE DANUBE AND IN THE COUNTRY"
+   },
+   {
+    "i": 11,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Alexander crosses the Ister by night, takes the Getae city, and receives Celtic envoys who fear the sky will fall.",
+    "anchor": "CHAPTER IV. ALEXANDER DESTROYS THE CITY OF THE GETAE.—THE AMBASSADORS"
+   },
+   {
+    "i": 12,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Clitus and Glaucias revolt; Langarus raids the Autariatians; Alexander marches toward Pelium.",
+    "anchor": "CHAPTER V. REVOLT OF CLITUS AND GLAUCIAS. He then advanced"
+   },
+   {
+    "i": 13,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Alexander drills his phalanx into a wedge and drives the rebels from the ridges near Pelium.",
+    "anchor": "CHAPTER VI. DEFEAT OF CLITUS AND GLAUCIAS. Then Alexander drew"
+   },
+   {
+    "i": 14,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Exiles enter Thebes by night, kill two Cadmea guards, and spread the false report that Alexander is dead.",
+    "anchor": "CHAPTER VII. REVOLT OF THEBES (_September_, B.C. 335). While these"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Alexander encircles Thebes; Perdiccas and Amyntas break the stockade, and the Macedonians enter the city.",
+    "anchor": "CHAPTER VIII. FALL OF THEBES. But Ptolemy, son of Lagus,"
+   },
+   {
+    "i": 16,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The Greeks react to the destruction of Thebes; the allies decree the city razed and its people sold.",
+    "anchor": "CHAPTER IX. DESTRUCTION OF THEBES. This was felt by the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Athens sends envoys; Alexander demands the surrender of orators, and pardons them after a second embassy.",
+    "anchor": "CHAPTER X. ALEXANDER’S DEALINGS WITH ATHENS. As soon as news"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Alexander crosses the Hellespont, sacrifices in the strait, and visits Ilium and its ancient arms.",
+    "anchor": "CHAPTER XI. ALEXANDER CROSSES THE HELLESPONT AND VISITS TROY. Having"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Alexander honours Achilles' tomb; Memnon advises a scorched-earth plan, which the Persian generals reject.",
+    "anchor": "CHAPTER XII. ALEXANDER AT THE TOMB OF ACHILLES.—MEMNON’S ADVICE REJECTED"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Parmenio advises camping by the Granicus, but Alexander leads his army into the river to attack at once.",
+    "anchor": "CHAPTER XIII. BATTLE OF THE GRANICUS (B.C. 334). Meantime Alexander"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Both armies draw up along the Granicus; Alexander leads the right wing and the cavalry into the ford.",
+    "anchor": "CHAPTER XIV. ARRANGEMENT OF THE HOSTILE ARMIES. Having spoken thus,"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Fighting on the bank: Alexander's spear breaks, he kills Mithridates, and Clitus saves him from Spithridates.",
+    "anchor": "CHAPTER XV. DESCRIPTION OF THE BATTLE OF THE GRANICUS. The"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "The Persians break and flee; Greek mercenaries are cut down; the losses on both sides are counted.",
+    "anchor": "CHAPTER XVI. DEFEAT OF THE PERSIANS.—LOSS ON BOTH SIDES. The"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Alexander takes Sardis and Ephesus, restores democracies, and directs Ephesian tribute to Artemis.",
+    "anchor": "CHAPTER XVII. ALEXANDER IN SARDIS AND EPHESUS. Having appointed Calas"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Alexander sends commanders to free the Ionian cities, and rejects Parmenio's advice to fight at sea.",
+    "anchor": "CHAPTER XVIII. ALEXANDER MARCHES TO MILETUS AND OCCUPIES THE ISLAND"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Miletus falls; Nicanor blocks the Persian fleet; a Persian raid on the island of Lade fails.",
+    "anchor": "CHAPTER XIX. SIEGE AND CAPTURE OF MILETUS. At this time"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Alexander disbands his fleet and besieges Halicarnassus; a surprise attempt on Myndus fails.",
+    "anchor": "CHAPTER XX. SIEGE OF HALICARNASSUS.—ABORTIVE ATTACK ON MYNDUS. Alexander now"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Two hoplites start a rash attack on the wall, and the defenders make further sallies against the engines.",
+    "anchor": "CHAPTER XXI. SIEGE OF HALICARNASSUS. A few days after this,"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "A mass sortie is fought at the breach and the triple gate, and the Halicarnassians lose many men.",
+    "anchor": "CHAPTER XXII. SIEGE OF HALICARNASSUS. A few days after this,"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "The Persians burn their own works and withdraw; Alexander razes the city and gives Ada control of Caria.",
+    "anchor": "CHAPTER XXIII. DESTRUCTION OF HALICARNASSUS.—ADA, QUEEN OF CARIA. Then Orontobates"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Alexander sends married soldiers home, then marches toward Lycia and Pamphylia and takes Phaselis.",
+    "anchor": "CHAPTER XXIV. ALEXANDER IN LYCIA AND PAMPHYLIA. Some of the"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Alexander son of Aeropus is accused of plotting with Darius; a swallow omen helps uncover the plot.",
+    "anchor": "CHAPTER XXV. TREASON OF ALEXANDER, SON OF AËROPUS. While the"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Alexander marches along the Pamphylian coast and deals with envoys from Aspendus and Side.",
+    "anchor": "CHAPTER XXVI. ALEXANDER IN PAMPHYLIA.—CAPTURE OF ASPENDUS AND SIDE. Alexander"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Alexander takes Aspendus on harder terms and passes the Termessian defile after the enemy withdraws.",
+    "anchor": "CHAPTER XXVII. ALEXANDER IN PHRYGIA AND PISIDIA. The greater part"
+   },
+   {
+    "i": 35,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Alexander allies with the Selgians, storms Sagalassus after a hard fight, and wins some Pisidian strongholds.",
+    "anchor": "CHAPTER XXVIII. OPERATIONS IN PISIDIA. While he was there, ambassadors"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Alexander reaches Celaenae, appoints Antigonus viceroy, and marches to Gordium where Parmenio joins him.",
+    "anchor": "CHAPTER XXIX. ALEXANDER IN PHRYGIA. Thence he went into Phrygia,"
+   },
+   {
+    "i": 37,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Memnon dies while besieging Mitylene; the Persians break their terms and install a garrison and despot.",
+    "anchor": "CHAPTER I. CAPTURE OF MITYLENE BY THE PERSIANS.—DEATH OF MEMNON."
+   },
+   {
+    "i": 38,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Persians take Tenedus; Proteas captures eight Persian ships at Siphnus by surprise at dawn.",
+    "anchor": "CHAPTER II. THE PERSIANS CAPTURE TENEDUS.—THEY ARE DEFEATED AT SEA."
+   },
+   {
+    "i": 39,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "At Gordium, Alexander examines the wagon and the cord of Gordius and loosens the knot.",
+    "anchor": "CHAPTER III. ALEXANDER AT GORDIUM. When Alexander arrived at Gordium,"
+   },
+   {
+    "i": 40,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Alexander conquers Cappadocia and passes the Cilician Gates; he falls ill at Tarsus and is saved by Philip.",
+    "anchor": "CHAPTER IV. CONQUEST OF CAPPADOCIA.—ALEXANDER’S ILLNESS AT TARSUS. The next"
+   },
+   {
+    "i": 41,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Alexander visits Sardanapalus' tomb at Anchialus, fines Soli, subdues Cilician hill tribes, and visits Mallus.",
+    "anchor": "CHAPTER V. ALEXANDER AT THE TOMB OF SARDANAPALUS.—PROCEEDINGS IN CILICIA."
+   },
+   {
+    "i": 42,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Darius camps in Assyria; Alexander sets out to meet him, but a storm delays him at Myriandrus.",
+    "anchor": "CHAPTER VI. ALEXANDER ADVANCES TO MYRIANDRUS.—DARIUS MARCHES AGAINST HIM. While"
+   },
+   {
+    "i": 43,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Darius crosses the mountains behind Alexander and reaches Issus; Alexander addresses his army.",
+    "anchor": "CHAPTER VII. DARIUS AT ISSUS.—ALEXANDER’S SPEECH TO HIS ARMY. Darius"
+   },
+   {
+    "i": 44,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Alexander retakes the Amanic pass and forms his army in order of battle; Darius deploys his forces.",
+    "anchor": "CHAPTER VIII. ARRANGEMENT OF THE HOSTILE ARMIES. Alexander then ordered"
+   },
+   {
+    "i": 45,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Alexander moves his Thessalian cavalry to the left and reinforces his right wing against the Persian cavalry.",
+    "anchor": "CHAPTER IX. ALEXANDER CHANGES THE DISPOSITION OF HIS FORCES. Meantime"
+   },
+   {
+    "i": 46,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The battle of Issus: Alexander charges into the river and breaks the Persian left while the Greeks fight on.",
+    "anchor": "CHAPTER X. BATTLE OF ISSUS. Having thus marshalled his men,"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Darius flees in his chariot, the Persian cavalry breaks up, and Alexander takes Darius' chariot and bow.",
+    "anchor": "CHAPTER XI. DEFEAT AND FLIGHT OF DARIUS. Hereupon the regiments"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Alexander buries the dead and treats Darius' mother and wife with kindness, according to two accounts.",
+    "anchor": "CHAPTER XII. KIND TREATMENT OF DARIUS’S FAMILY. The next day,"
+   },
+   {
+    "i": 49,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Macedonian deserters flee to Egypt; Agis of Sparta seeks money; Alexander occupies Phoenicia.",
+    "anchor": "CHAPTER XIII. FLIGHT OF MACEDONIAN DESERTERS INTO EGYPT.—PROCEEDINGS OF AGIS,"
+   },
+   {
+    "i": 50,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Darius writes asking for his family; Alexander replies with a demand that Darius submit.",
+    "anchor": "CHAPTER XIV. DARIUS’S LETTER, AND ALEXANDER’S REPLY. While Alexander was"
+   },
+   {
+    "i": 51,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Alexander frees two captured Greek ambassadors, keeps a third, and receives Byblus and Sidon.",
+    "anchor": "CHAPTER XV. ALEXANDER’S TREATMENT OF THE CAPTURED GREEK AMBASSADORS.—SUBMISSION OF"
+   },
+   {
+    "i": 52,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Tyre refuses Alexander entry to the temple of Heracles; he sends its ambassadors back in a rage.",
+    "anchor": "CHAPTER XVI. THE WORSHIP OF HERCULES IN TYRE.—THE TYRIANS REFUSE"
+   },
+   {
+    "i": 53,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Alexander argues to his officers that Tyre must fall before any move against Egypt or Babylon.",
+    "anchor": "CHAPTER XVII. SPEECH OF ALEXANDER TO HIS OFFICERS. “Friends and"
+   },
+   {
+    "i": 54,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Alexander begins a mole from the mainland to the island city of Tyre under constant fire.",
+    "anchor": "CHAPTER XVIII. SIEGE OF TYRE.—CONSTRUCTION OF A MOLE FROM THE"
+   },
+   {
+    "i": 55,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Tyrians send a fire ship against the mole's towers, and Alexander orders new engines and more ships.",
+    "anchor": "CHAPTER XIX. THE SIEGE OF TYRE. But to counteract this"
+   },
+   {
+    "i": 56,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Phoenician and Cypriot fleets join Alexander; he sails against Tyre and the Tyrians refuse a sea battle.",
+    "anchor": "CHAPTER XX. TYRE BESIEGED BY SEA AS WELL AS LAND."
+   },
+   {
+    "i": 57,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Alexander brings engines along the mole; the Tyrians counter at sea, and a stretch of the wall is shaken.",
+    "anchor": "CHAPTER XXI. SIEGE OF TYRE. He had now collected many"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "The Tyrians attack the moored fleet at midday, losing ships; Alexander counterattacks and breaches the wall.",
+    "anchor": "CHAPTER XXII. SIEGE OF TYRE.—NAVAL DEFEAT OF THE TYRIANS. It"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Alexander's shield-bearers mount the breach; Admetus is killed as he leads the first men up the wall.",
+    "anchor": "CHAPTER XXIII. SIEGE OF TYRE. The third day after this,"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Tyre is taken; the king Azemilcus and suppliants are spared; the rest are enslaved or sold.",
+    "anchor": "CHAPTER XXIV. CAPTURE OF TYRE. To return to the fleet,"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Darius offers ten thousand talents and a daughter; Alexander refuses, and Batis holds Gaza against him.",
+    "anchor": "CHAPTER XXV. THE OFFERS OF DARIUS REJECTED.—BATIS, GOVERNOR OF GAZA,"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Alexander besieges Gaza and builds a great mound; a bird drops a stone on him at the altar.",
+    "anchor": "CHAPTER XXVI. SIEGE OF GAZA. Gaza is about twenty stades"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Alexander is wounded at Gaza; the mined wall falls, and the city is taken and its people sold.",
+    "anchor": "CHAPTER XXVII. CAPTURE OF GAZA. When Alexander heard this, he"
+   },
+   {
+    "i": 64,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Alexander invades Egypt, takes Pelusium and Memphis, and marks out the boundaries of Alexandria.",
+    "anchor": "CHAPTER I. CONQUEST OF EGYPT.—FOUNDATION OF ALEXANDRIA. Alexander now led"
+   },
+   {
+    "i": 65,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Barley marks the walls of Alexandria; news arrives of events at Chios and Lesbos and the Aegean.",
+    "anchor": "CHAPTER II. FOUNDATION OF ALEXANDRIA.—EVENTS IN THE AEGEAN. The following"
+   },
+   {
+    "i": 66,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Alexander crosses the desert to the oracle of Ammon, guided by serpents or ravens and the sand gives way.",
+    "anchor": "CHAPTER III. ALEXANDER VISITS THE TEMPLE OF AMMON. After these"
+   },
+   {
+    "i": 67,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "A description of the oasis of Ammon, its cold and warm spring, its salt, and its palms and olives.",
+    "anchor": "CHAPTER IV. THE OASIS OF AMMON. The place where the"
+   },
+   {
+    "i": 68,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Alexander divides the government of Egypt among several governors and assigns garrison commanders.",
+    "anchor": "CHAPTER V. SETTLEMENT OF THE AFFAIRS OF EGYPT. At Memphis,"
+   },
+   {
+    "i": 69,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Alexander marches into Syria, and his early adherent Harpalus returns from exile to his post.",
+    "anchor": "CHAPTER VI. MARCH INTO SYRIA.—ALEXANDER’S KINDNESS TO HARPALUS AND HIS"
+   },
+   {
+    "i": 70,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Alexander crosses the Euphrates and Tigris; an eclipse of the moon is read as a favourable sign.",
+    "anchor": "CHAPTER VII. PASSAGE OF THE EUPHRATES AND TIGRIS. Alexander arrived"
+   },
+   {
+    "i": 71,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "A description of Darius' huge army at Gaugamela, with its many nations, elephants and scythed chariots.",
+    "anchor": "CHAPTER VIII. DESCRIPTION OF DARIUS’S ARMY AT ARBELA. Alexander therefore"
+   },
+   {
+    "i": 72,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Alexander reconnoitres the ground, and his speech to the officers before the coming battle is recorded.",
+    "anchor": "CHAPTER IX. ALEXANDER’S TACTICS.—HIS SPEECH TO THE OFFICERS. When Alexander"
+   },
+   {
+    "i": 73,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Parmenio urges a night attack on the Persians; Alexander refuses and insists on fighting in open daylight.",
+    "anchor": "CHAPTER X. REJECTION OF PARMENIO’S ADVICE. With these words and"
+   },
+   {
+    "i": 74,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The Persian and Macedonian battle lines before Gaugamela, as set out in Darius' captured written plan.",
+    "anchor": "CHAPTER XI. TACTICS OF THE OPPOSING GENERALS. Darius and his"
+   },
+   {
+    "i": 75,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Alexander arranges a second reserve line behind the front to meet attacks from the rear.",
+    "anchor": "CHAPTER XII. ALEXANDER’S TACTICS. In this way had Alexander marshalled"
+   },
+   {
+    "i": 76,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Armies close at Arbela; Scythian horse and scythe-chariots attack, and the Macedonian cavalry is pushed back.",
+    "anchor": "CHAPTER XIII. THE BATTLE OF ARBELA. When the armies drew"
+   },
+   {
+    "i": 77,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Alexander charges at the gap in the Persian line and drives straight toward Darius, who flees.",
+    "anchor": "CHAPTER XIV. BATTLE OF ARBELA.—FLIGHT OF DARIUS. As soon as"
+   },
+   {
+    "i": 78,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Parmenio's wing is in danger; Alexander turns back, defeats the Persian cavalry, and pursues Darius.",
+    "anchor": "CHAPTER XV. DEFEAT OF THE PERSIANS AND PURSUIT OF DARIUS."
+   },
+   {
+    "i": 79,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Darius escapes into Media. Alexander reaches Babylon, then Susa, and takes its treasure.",
+    "anchor": "CHAPTER XVI. ESCAPE OF DARIUS INTO MEDIA.—MARCH OF ALEXANDER TO"
+   },
+   {
+    "i": 80,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Alexander subdues the Uxian mountain tribes, who agree to a yearly tribute for passing through their land.",
+    "anchor": "CHAPTER XVII. SUBJUGATION OF THE UXIANS. He now set out"
+   },
+   {
+    "i": 81,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Ariobarzanes blocks the Persian Gates; Alexander's night march wins the pass, and Persepolis is taken.",
+    "anchor": "CHAPTER XVIII. DEFEAT OF ARIOBARZANES AND CAPTURE OF PERSEPOLIS. After"
+   },
+   {
+    "i": 82,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Alexander advances into Media after Darius, who has fled toward Parthia and Hyrcania.",
+    "anchor": "CHAPTER XIX. DARIUS PURSUED INTO MEDIA AND PARTHIA. After bringing"
+   },
+   {
+    "i": 83,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Alexander marches through the Caspian Gates chasing Darius, whose companions are deserting him.",
+    "anchor": "CHAPTER XX. MARCH THROUGH THE CASPIAN GATES. Then taking the"
+   },
+   {
+    "i": 84,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Bessus and his companions hold Darius captive; Alexander rushes after them through the night.",
+    "anchor": "CHAPTER XXI. DARIUS IS ASSASSINATED BY BESSUS. At this time"
+   },
+   {
+    "i": 85,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Reflections on Darius's life and death; his family is well treated, and Alexander becomes his son-in-law.",
+    "anchor": "CHAPTER XXII. REFLECTIONS ON THE FATE OF DARIUS. Alexander sent"
+   },
+   {
+    "i": 86,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Alexander advances into Hyrcania, dividing his army to reach the Tapurians and cut off Darius's Greek mercenaries.",
+    "anchor": "CHAPTER XXIII. EXPEDITION INTO HYRCANIA. Alexander now took the soldiers"
+   },
+   {
+    "i": 87,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Alexander marches against the Mardians, who surrender; Greek envoys are held, and others are released.",
+    "anchor": "CHAPTER XXIV. EXPEDITION AGAINST THE MARDIANS. He then marched forward"
+   },
+   {
+    "i": 88,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Alexander marches toward Bactra; the Areian viceroy Satibarzanes revolts and kills Anaxippus.",
+    "anchor": "CHAPTER XXV. MARCH TO BACTRA.—BESSUS AIDED BY SATIBARZANES. Having settled"
+   },
+   {
+    "i": 89,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Philotas is tried and put to death for plotting; Parmenio, the army's respected commander, is also killed.",
+    "anchor": "CHAPTER XXVI. PHILOTAS AND PARMENIO PUT TO DEATH. Here also"
+   },
+   {
+    "i": 90,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Amyntas is acquitted but later dies; Alexander divides the Companion cavalry and visits the Ariaspians.",
+    "anchor": "CHAPTER XXVII. TREATMENT OF AMYNTAS.—THE ARIASPIANS. They also say that"
+   },
+   {
+    "i": 91,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Alexander founds a city near the Caucasus and crosses its snowy heights, while Bessus withdraws.",
+    "anchor": "CHAPTER XXVIII. ALEXANDER CROSSES THE HINDU-KOOSH. After the transaction of"
+   },
+   {
+    "i": 92,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Alexander reaches Bactra and Drapsaca; Bessus burns his boats and flees across the Oxus.",
+    "anchor": "CHAPTER XXIX. CONQUEST OF BACTRIA, AND PURSUIT OF BESSUS ACROSS"
+   },
+   {
+    "i": 93,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Ptolemy captures Bessus, who is punished; Alexander reaches the Tanais and is wounded by an arrow.",
+    "anchor": "CHAPTER XXX. CAPTURE OF BESSUS.—EXPLOITS IN SOGDIANA. Here Ptolemy learned"
+   },
+   {
+    "i": 94,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Envoys come from the Abian and European Scythians; Sogdian rebels kill Macedonian garrison soldiers.",
+    "anchor": "CHAPTER I. REBELLION OF THE SOGDIANIANS. A few days after"
+   },
+   {
+    "i": 95,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Alexander takes five Sogdian cities in two days, killing the men and carrying off women and children.",
+    "anchor": "CHAPTER II. CAPTURE OF FIVE CITIES IN TWO DAYS. When"
+   },
+   {
+    "i": 96,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Alexander storms Cyropolis by a dry river channel; Scythians gather on the Tanais and Spitamenes besieges Maracanda.",
+    "anchor": "CHAPTER III. STORMING OF CYROPOLIS.—REVOLT OF THE SCYTHIANS. Having thus"
+   },
+   {
+    "i": 97,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Alexander crosses the Tanais under fire and defeats the Scythians, though he falls ill from bad water.",
+    "anchor": "CHAPTER IV. DEFEAT OF THE SCYTHIANS BEYOND THE TANAIS. In"
+   },
+   {
+    "i": 98,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Spitamenes destroys a Macedonian detachment at the Polytimetus; many are killed or enslaved.",
+    "anchor": "CHAPTER V. SPITAMENES DESTROYS A MACEDONIAN DETACHMENT. Soon after this,"
+   },
+   {
+    "i": 99,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Ambush and command dispute; Spitamenes escapes into the desert, and Alexander lays waste the rebel towns.",
+    "anchor": "CHAPTER VI. SPITAMENES DRIVEN INTO THE DESERT. But Aristobulus says"
+   },
+   {
+    "i": 100,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Bessus is mutilated and sent to be executed; the historian disapproves of the punishment.",
+    "anchor": "CHAPTER VII. TREATMENT OF BESSUS. When he had accomplished this,"
+   },
+   {
+    "i": 101,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "At a drinking party Clitus insults Alexander, who in rage kills him with a long pike.",
+    "anchor": "CHAPTER VIII. THE MURDER OF CLITUS. Here also I shall"
+   },
+   {
+    "i": 102,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Alexander grieves for Clitus, fasts three days, and is consoled by the sophist Anaxarchus.",
+    "anchor": "CHAPTER IX. ALEXANDER’S GRIEF FOR CLITUS. I think Clitus deserving"
+   },
+   {
+    "i": 103,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Callisthenes disputes with Anaxarchus over whether Alexander deserves divine honours like Dionysus and Heracles.",
+    "anchor": "CHAPTER X. DISPUTE BETWEEN CALLISTHENES AND ANAXARCHUS. But it is"
+   },
+   {
+    "i": 104,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Callisthenes argues against prostration before Alexander, saying divine honours must stay separate from men.",
+    "anchor": "CHAPTER XI. CALLISTHENES OPPOSES THE PROPOSAL TO HONOUR ALEXANDER BY"
+   },
+   {
+    "i": 105,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Callisthenes refuses to prostrate or kiss the king at the feast and is turned away.",
+    "anchor": "CHAPTER XII. CALLISTHENES REFUSES TO PROSTRATE HIMSELF. By making these"
+   },
+   {
+    "i": 106,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Hermolaus, humiliated by a scourging, plots with other pages to kill Alexander in his sleep.",
+    "anchor": "CHAPTER XIII. CONSPIRACY OF THE PAGES. It was a custom"
+   },
+   {
+    "i": 107,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Hermolaus and his fellows are executed; Callisthenes dies in chains, and the accounts disagree.",
+    "anchor": "CHAPTER XIV. EXECUTION OF CALLISTHENES AND HERMOLAUS. Aristobulus says that"
+   },
+   {
+    "i": 108,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Scythian envoys offer gifts and a princess; Alexander declines the marriage and makes Pharasmanes a friend.",
+    "anchor": "CHAPTER XV. ALLIANCE WITH THE SCYTHIANS AND CHORASMIANS. Another embassy"
+   },
+   {
+    "i": 109,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Alexander crosses the Oxus into Sogdiana; a spring of oil appears, and Spitamenes raids near Zariaspa.",
+    "anchor": "CHAPTER XVI. SUBJUGATION OF SOGDIANA.—REVOLT OF SPITAMENES. He therefore crossed"
+   },
+   {
+    "i": 110,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Craterus defeats the Massagetians; Spitamenes is killed by his own allies, who send his head to Alexander.",
+    "anchor": "CHAPTER XVII. DEFEAT AND DEATH OF SPITAMENES. When this news"
+   },
+   {
+    "i": 111,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Alexander besieges the Sogdian rock where Oxyartes's family is held; deep snow hampers the assault.",
+    "anchor": "CHAPTER XVIII. OXYARTES BESIEGED IN THE SOGDIAN ROCK. Meantime Coenus"
+   },
+   {
+    "i": 112,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Climbers scale the rock at night and the defenders surrender; Alexander meets and marries Roxana.",
+    "anchor": "CHAPTER XIX. ALEXANDER CAPTURES THE ROCK AND MARRIES ROXANA. All"
+   },
+   {
+    "i": 113,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Alexander treats Darius's family with honour; a eunuch reports the queen's chastity and Darius's prayer.",
+    "anchor": "CHAPTER XX. MAGNANIMOUS TREATMENT OF THE FAMILY OF DARIUS. In"
+   },
+   {
+    "i": 114,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Alexander takes the rock of Chorienes by building a causeway over a ravine; Chorienes surrenders.",
+    "anchor": "CHAPTER XXI. CAPTURE OF THE ROCK OF CHORIENES. When Alexander"
+   },
+   {
+    "i": 115,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Craterus defeats the rebels Catanes and Austanes; Alexander crosses the Caucasus and receives Taxiles.",
+    "anchor": "CHAPTER XXII. ALEXANDER REACHES THE RIVER CABUL, AND RECEIVES THE"
+   },
+   {
+    "i": 116,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Alexander attacks the Aspasian cities, storms the first walled city, and leaves Craterus to finish the rest.",
+    "anchor": "CHAPTER XXIII. BATTLES WITH THE ASPASIANS. Alexander now took command"
+   },
+   {
+    "i": 117,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Ptolemy kills an Indian chieftain in single combat, and Alexander pursues the Aspasians into the hills.",
+    "anchor": "CHAPTER XXIV. OPERATIONS AGAINST THE ASPASIANS. Alexander now took command"
+   },
+   {
+    "i": 118,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The Aspasians are defeated and fleeing; Alexander marches on the Assacenians and crosses the Guraeus.",
+    "anchor": "CHAPTER XXV. DEFEAT OF THE ASPASIANS.—THE ASSACENIANS AND GURAEANS ATTACKED."
+   },
+   {
+    "i": 119,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "The Indian defenders of Massaga are drawn out and beaten back; a bridge to the walls snaps under the Macedonians.",
+    "anchor": "CHAPTER XXVI. SIEGE OF MASSAGA. In the first place Alexander"
+   },
+   {
+    "i": 120,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Massaga's mercenaries are trapped in a night ambush; Ora falls at the first assault and its elephants are taken.",
+    "anchor": "CHAPTER XXVII. SIEGES OF MASSAGA AND ORA. Alexander now sent"
+   },
+   {
+    "i": 121,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Bazira's people flee to the rock of Aornus; Alexander fortifies the region and marches toward the Indus.",
+    "anchor": "CHAPTER XXVIII. CAPTURE OF BAZIRA.—ADVANCE TO THE ROCK OF AORNUS."
+   },
+   {
+    "i": 122,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Ptolemy takes a hidden path to the rock of Aornus and signals; Alexander's army joins him after a day's fighting.",
+    "anchor": "CHAPTER XXIX. SIEGE OF AORNUS. At this juncture some of"
+   },
+   {
+    "i": 123,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Alexander builds a mound up to the rock, the defenders withdraw, and he takes Aornus and reaches the Indus.",
+    "anchor": "CHAPTER XXX. CAPTURE OF AORNUS.—ARRIVAL AT THE INDUS. On the"
+   },
+   {
+    "i": 124,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "At Nysa the envoys ask Alexander to spare their city, which they say Dionysus founded; he grants it freedom.",
+    "anchor": "CHAPTER I. ALEXANDER AT NYSA. In this country, lying between"
+   },
+   {
+    "i": 125,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Alexander visits Mount Merus, where ivy grows, and the Macedonians celebrate; he demands horsemen from Nysa.",
+    "anchor": "CHAPTER II. ALEXANDER AT NYSA. All this was very pleasant"
+   },
+   {
+    "i": 126,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The author doubts Eratosthenes's view of the legends; Alexander's Indus bridge and Taxiles's gifts are described.",
+    "anchor": "CHAPTER III. INCREDULITY OF ERATOSTHENES.—PASSAGE OF THE INDUS. Any one"
+   },
+   {
+    "i": 127,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "The author describes the Indus and other Indian rivers, their size, and the tales he leaves unrecorded.",
+    "anchor": "CHAPTER IV. DIGRESSION ABOUT INDIA. The following are statements about"
+   },
+   {
+    "i": 128,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "A description of Asia's mountain ranges, Taurus and Caucasus, and the rivers that flow from them.",
+    "anchor": "CHAPTER V. MOUNTAINS AND RIVERS OF ASIA. But of the"
+   },
+   {
+    "i": 129,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The author argues that India's great plains were formed by river deposits, and compares the Indus to Asian rivers.",
+    "anchor": "CHAPTER VI. GENERAL DESCRIPTION OF INDIA. Whoever arranges the position"
+   },
+   {
+    "i": 130,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "How the Romans bridge rivers with vessels, a method the author describes, though Alexander's method is unknown.",
+    "anchor": "CHAPTER VII. METHOD OF BRIDGING RIVERS. How Alexander constructed his"
+   },
+   {
+    "i": 131,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Alexander crosses the Indus, takes Taxila, and has Coenus cut his boats up to carry them to the Hydaspes.",
+    "anchor": "CHAPTER VIII. MARCH FROM THE INDUS TO THE HYDASPES. This"
+   },
+   {
+    "i": 132,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Porus waits on the far bank of the Hydaspes with his army and elephants; Alexander moves about to confuse him.",
+    "anchor": "CHAPTER IX. PORUS OBSTRUCTS ALEXANDER’S PASSAGE. Alexander encamped on the"
+   },
+   {
+    "i": 133,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Alexander makes night noises along the bank to teach Porus to ignore false alarms, then plans a real crossing.",
+    "anchor": "CHAPTER X. ALEXANDER AND PORUS AT THE HYDASPES. Alexander therefore"
+   },
+   {
+    "i": 134,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Alexander chooses a wooded headland and island for a secret crossing, and orders Craterus to hold back.",
+    "anchor": "CHAPTER XI. ALEXANDER’S STRATAGEM TO GET ACROSS. There was in"
+   },
+   {
+    "i": 135,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Under cover of a night storm, the army crosses on inflated skins and galleys, unseen by Porus's sentinels.",
+    "anchor": "CHAPTER XII. PASSAGE OF THE HYDASPES. Such were the injunctions"
+   },
+   {
+    "i": 136,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Alexander lands on an island, wades a deep ford, and forms his cavalry and infantry for battle.",
+    "anchor": "CHAPTER XIII. PASSAGE OF THE HYDASPES. Alexander himself embarked in"
+   },
+   {
+    "i": 137,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Porus's son attacks with chariots, and the battle at the Hydaspes begins with Alexander's cavalry in the lead.",
+    "anchor": "CHAPTER XIV. THE BATTLE AT THE HYDASPES. Having thus arranged"
+   },
+   {
+    "i": 138,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Porus lines up elephants in front and infantry behind; his son is killed among the defeated cavalry.",
+    "anchor": "CHAPTER XV. ARRANGEMENTS OF PORUS. Ptolemy also says that Alexander"
+   },
+   {
+    "i": 139,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Alexander holds back his infantry and sends archers against the Indian left wing with his cavalry.",
+    "anchor": "CHAPTER XVI. ALEXANDER’S TACTICS. Such was the arrangement which Porus"
+   },
+   {
+    "i": 140,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Alexander's cavalry and Coenus trap the Indian horse; the elephants turn on friend and foe in the crush.",
+    "anchor": "CHAPTER XVII. DEFEAT OF PORUS. Meantime the Indians had collected"
+   },
+   {
+    "i": 141,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Porus is wounded and surrenders to Alexander through Taxiles and Meroës after the rout.",
+    "anchor": "CHAPTER XVIII. LOSSES OF THE COMBATANTS.—PORUS SURRENDERS. At the same"
+   },
+   {
+    "i": 142,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Alexander treats Porus as a king and enlarges his realm; Bucephalas dies of age and wear near the Hydaspes.",
+    "anchor": "CHAPTER XIX. ALLIANCE WITH PORUS.—DEATH OF BUCEPHALAS. When Alexander heard"
+   },
+   {
+    "i": 143,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Alexander subdues the Glausians, receives envoys from Abisares, and crosses the Acesines with boats and skins.",
+    "anchor": "CHAPTER XX. CONQUEST OF THE GLAUSIANS.—EMBASSY FROM ABISARES.—PASSAGE OF THE"
+   },
+   {
+    "i": 144,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Alexander crosses the Hydraotes and reduces its tribes; the country beyond is given to the other Porus.",
+    "anchor": "CHAPTER XXI. ADVANCE BEYOND THE HYDRAOTES. After crossing the river,[701]"
+   },
+   {
+    "i": 145,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "The Cathaeans gather behind their wagon fortress at Sangala; Alexander forces a march to meet them.",
+    "anchor": "CHAPTER XXII. INVASION OF THE LAND OF THE CATHAEANS. Meantime"
+   },
+   {
+    "i": 146,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Alexander attacks the wagon barricade at Sangala; the defenders climb the wagons and then flee into the city.",
+    "anchor": "CHAPTER XXIII. ASSAULT UPON SANGALA. As the Indians did not"
+   },
+   {
+    "i": 147,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Alexander storms Sangala and takes many captives; the city is razed, and he advances toward the Hyphasis.",
+    "anchor": "CHAPTER XXIV. CAPTURE OF SANGALA. Such were the orders he"
+   },
+   {
+    "i": 148,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The army refuses to march farther beyond the Hyphasis, and Alexander calls his officers to hear his case.",
+    "anchor": "CHAPTER XXV. THE ARMY REFUSES TO ADVANCE.—ALEXANDER’S SPEECH TO THE"
+   },
+   {
+    "i": 149,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "",
+    "anchor": "CHAPTER XXVI. ALEXANDER’S SPEECH (_continued_). “I, for my part, think,"
+   },
+   {
+    "i": 150,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Coenus answers Alexander for the army, asking him to end the campaign and return home with honour.",
+    "anchor": "CHAPTER XXVII. THE ANSWER OF COENUS. When Alexander had uttered"
+   },
+   {
+    "i": 151,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Alexander, angered, says he will go on alone; the army stays silent and he resolves to march back.",
+    "anchor": "CHAPTER XXVIII. ALEXANDER RESOLVES TO RETURN. When Coenus had concluded"
+   },
+   {
+    "i": 152,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Alexander sets up twelve altars and marches back across the Hydraotes and Acesines toward the Hydaspes.",
+    "anchor": "CHAPTER XXIX. ALEXANDER RECROSSES THE HYDRAOTES AND ACESINES. Then they"
+   },
+   {
+    "i": 153,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Alexander plans a voyage down the Hydaspes and Indus to the Great Sea and corrects his earlier Nile theory.",
+    "anchor": "CHAPTER I. PREPARATIONS FOR A VOYAGE DOWN THE INDUS. Alexander"
+   },
+   {
+    "i": 154,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Coenus dies; Porus is made king of the conquered Indians, and the fleet of about eighty galleys is readied.",
+    "anchor": "CHAPTER II. VOYAGE DOWN THE HYDASPES. At this time Coenus,"
+   },
+   {
+    "i": 155,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The fleet sets out on the Hydaspes with trumpets and libations, and Indians on the banks follow it singing.",
+    "anchor": "CHAPTER III. VOYAGE DOWN THE HYDASPES (_continued_). When he had"
+   },
+   {
+    "i": 156,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Voyage down the Hydaspes to its junction with the Acesines; dangerous eddies at the confluence.",
+    "anchor": "CHAPTER IV. VOYAGE DOWN THE HYDASPES INTO THE ACESINES. Sailing"
+   },
+   {
+    "i": 157,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Ships wrecked in the eddies; the fleet is repaired and divided, and its routes are set.",
+    "anchor": "CHAPTER V. VOYAGE DOWN THE ACESINES. When they came near"
+   },
+   {
+    "i": 158,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Night march through waterless country; a Mallian city is surprised and most of its people killed.",
+    "anchor": "CHAPTER VI. CAMPAIGN AGAINST THE MALLIANS. He then took the"
+   },
+   {
+    "i": 159,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Pursuit to the Hydraotes; a Brachman city is stormed and Alexander is first over the wall.",
+    "anchor": "CHAPTER VII. CAMPAIGN AGAINST THE MALLIANS (_continued_). After dining and"
+   },
+   {
+    "i": 160,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Mallian cities abandoned; battle at a Hydraotes ford; the Indians flee into a fortified city.",
+    "anchor": "CHAPTER VIII. DEFEAT OF THE MALLIANS AT THE RIVER HYDRAOTES."
+   },
+   {
+    "i": 161,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Assault on the Mallian citadel; Alexander leaps down inside the walls alone.",
+    "anchor": "CHAPTER IX. STORMING OF THE MALLIAN STRONGHOLD. On the following"
+   },
+   {
+    "i": 162,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Alexander is wounded in the chest and defended by his men as the citadel falls.",
+    "anchor": "CHAPTER X. ALEXANDER DANGEROUSLY WOUNDED. Meantime Peucestas and Abreas, the"
+   },
+   {
+    "i": 163,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Disputed accounts of the wound, the battle sites, and who really sheltered Alexander.",
+    "anchor": "CHAPTER XI. ALEXANDER WOUNDED. Hereupon some of them began to"
+   },
+   {
+    "i": 164,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The army hears Alexander is dead and fears for its leadership and its way home.",
+    "anchor": "CHAPTER XII. ANXIETY OF THE SOLDIERS ABOUT ALEXANDER. While Alexander"
+   },
+   {
+    "i": 165,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Alexander is carried by boat and shows himself alive; the army rejoices and he walks to his tent.",
+    "anchor": "CHAPTER XIII. JOY OF THE SOLDIERS AT ALEXANDER’S RECOVERY. When"
+   },
+   {
+    "i": 166,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Mallian and Oxydracian envoys surrender; a thousand hostages are sent; the voyage continues.",
+    "anchor": "CHAPTER XIV. VOYAGE DOWN THE HYDRAOTES AND ACESINES INTO THE"
+   },
+   {
+    "i": 167,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Viceroy Philip is set over the Mallians; cities are founded and Musicanus submits.",
+    "anchor": "CHAPTER XV. VOYAGE DOWN THE INDUS TO THE LAND OF"
+   },
+   {
+    "i": 168,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Campaign against Oxycanus, whose cities fall; Sambus flees; Brachmans are slain for revolt.",
+    "anchor": "CHAPTER XVI. CAMPAIGN AGAINST OXYCANUS AND SAMBUS. Then he took"
+   },
+   {
+    "i": 169,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Musicanus revolts and is hanged; the Patalian ruler submits; Patala lies deserted.",
+    "anchor": "CHAPTER XVII. MUSICANUS EXECUTED.—CAPTURE OF PATALA. Meantime he was informed"
+   },
+   {
+    "i": 170,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Patala is fortified and wells are dug; a storm damages the fleet on the western branch.",
+    "anchor": "CHAPTER XVIII. VOYAGE DOWN THE INDUS. After instructing Hephaestion to"
+   },
+   {
+    "i": 171,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Tides strand the ships and then lift them; Alexander makes sacrifices on two islands.",
+    "anchor": "CHAPTER XIX. VOYAGE DOWN THE INDUS INTO THE SEA. While"
+   },
+   {
+    "i": 172,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Alexander explores the Indus mouths, builds a harbour, and leaves a garrison at the lake.",
+    "anchor": "CHAPTER XX. EXPLORATION OF THE MOUTHS OF THE INDUS. Returning"
+   },
+   {
+    "i": 173,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Campaign against the Oritians; Hephaestion is left behind to found a city at Rhambacia.",
+    "anchor": "CHAPTER XXI. CAMPAIGN AGAINST THE ORITIANS. The season of the"
+   },
+   {
+    "i": 174,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Pass into Gadrosia; Apollophanes is made viceroy; myrrh, nard and strange trees in the desert.",
+    "anchor": "CHAPTER XXII. MARCH THROUGH THE DESERT OF GADROSIA. Again he"
+   },
+   {
+    "i": 175,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Desert march with little water; supplies are sent for and corn is seized for the fleet.",
+    "anchor": "CHAPTER XXIII. MARCH THROUGH THE DESERT OF GADROSIA. Thence Alexander"
+   },
+   {
+    "i": 176,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Arrival at Pura after sixty days; the march is compared with those of Cyrus and Semiramis.",
+    "anchor": "CHAPTER XXIV. MARCH THROUGH GADROSIA. He then advanced towards the"
+   },
+   {
+    "i": 177,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Soldiers kill their beasts; a winter flood sweeps away baggage, wives and children.",
+    "anchor": "CHAPTER XXV. SUFFERINGS OF THE ARMY. The soldiers killed many"
+   },
+   {
+    "i": 178,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Alexander pours out a helmet of scarce water; guides lose the way and he finds the sea.",
+    "anchor": "CHAPTER XXVI. ALEXANDER’S MAGNANIMOUS CONDUCT. Here I have resolved not"
+   },
+   {
+    "i": 179,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Viceroys are replaced; Cleander and Sitalces are executed for abuses in their provinces.",
+    "anchor": "CHAPTER XXVII. MARCH THROUGH CARMANIA.—PUNISHMENT OF VICEROYS. When he arrived"
+   },
+   {
+    "i": 180,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "A doubted story of Carmanian revelry; Peucestas joins the bodyguard; Nearchus returns.",
+    "anchor": "CHAPTER XXVIII. ALEXANDER IN CARMANIA. Certain authors have said (though"
+   },
+   {
+    "i": 181,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "Cyrus's tomb is found robbed and restored; the Magians are tortured and released.",
+    "anchor": "CHAPTER XXIX. ALEXANDER IN PERSIS.—TOMB OF CYRUS REPAIRED. He himself"
+   },
+   {
+    "i": 182,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "Viceroy Orxines is hanged and Peucestas is made viceroy of Persis, adopting Persian dress.",
+    "anchor": "CHAPTER XXX. PEUCESTAS APPOINTED VICEROY OF PERSIS. Thence he proceeded"
+   },
+   {
+    "i": 183,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Alexander's plans for further voyages and conquest; Indian sages stamp on the ground.",
+    "anchor": "CHAPTER I. ALEXANDER’S PLANS.—THE INDIAN PHILOSOPHERS. When Alexander arrived at"
+   },
+   {
+    "i": 184,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Diogenes and Dandamis refuse Alexander; the author contrasts their contentment with his ambition.",
+    "anchor": "CHAPTER II. ALEXANDER’S DEALINGS WITH THE INDIAN SAGES. On this"
+   },
+   {
+    "i": 185,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "The Indian Calanus is given a funeral pyre and burns himself before the whole army.",
+    "anchor": "CHAPTER III. SELF-SACRIFICE OF THE INDIAN CALANUS. This I have"
+   },
+   {
+    "i": 186,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Mass marriages of Macedonians to Persian brides at Susa; governors are punished for abuses.",
+    "anchor": "CHAPTER IV. MARRIAGES BETWEEN MACEDONIANS AND PERSIANS. At this time"
+   },
+   {
+    "i": 187,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "The soldiers' debts are paid from the treasury; commanders receive golden crowns.",
+    "anchor": "CHAPTER V. THE SOLDIERS REWARDED. He now thought it a"
+   },
+   {
+    "i": 188,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Thirty thousand Asian youths are trained as Macedonian soldiers; Macedonian resentment grows.",
+    "anchor": "CHAPTER VI. AN ARMY OF ASIATICS TRAINED UNDER THE MACEDONIAN"
+   },
+   {
+    "i": 189,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Voyage up the Tigris; Persian weirs are destroyed to make the river level.",
+    "anchor": "CHAPTER VII. NAVIGATION OF THE TIGRES. Alexander now ordered Hephaestion"
+   },
+   {
+    "i": 190,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "At Opis the Macedonians are offended; thirteen agitators are arrested and led to execution.",
+    "anchor": "CHAPTER VIII. THE MACEDONIANS OFFENDED AT ALEXANDER. When he arrived"
+   },
+   {
+    "i": 191,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Alexander's speech recalls what Philip and he himself gave the army.",
+    "anchor": "CHAPTER IX. ALEXANDER’S SPEECH. “The speech which I am about"
+   },
+   {
+    "i": 192,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "The speech continues, listing Alexander's own wounds and the rewards and debts of the army.",
+    "anchor": "CHAPTER X. ALEXANDER’S SPEECH (_continued_). “But some one may say,"
+   },
+   {
+    "i": 193,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "The army begs forgiveness; Alexander reconciles with it; a shared banquet of 9,000 follows.",
+    "anchor": "CHAPTER XI. RECONCILIATION BETWEEN ALEXANDER AND HIS ARMY. Having thus"
+   },
+   {
+    "i": 194,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Veterans are sent home under Craterus; the quarrel between Antipater and Olympias is reported.",
+    "anchor": "CHAPTER XII. TEN THOUSAND MACEDONIANS SENT HOME WITH CRATERUS.—DISPUTES BETWEEN"
+   },
+   {
+    "i": 195,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The Nisaean plain of royal mares; the story of the Amazons is judged unlikely.",
+    "anchor": "CHAPTER XIII. THE NISAEAN PLAIN.—THE AMAZONS. It is said that"
+   },
+   {
+    "i": 196,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Hephaestion dies at Ecbatana; Alexander's grief and the honours paid to his friend.",
+    "anchor": "CHAPTER XIV. DEATH OF HEPHAESTION. In Ecbatana Alexander offered sacrifice"
+   },
+   {
+    "i": 197,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Cossaeans subdued; embassies from distant nations; a doubted Roman embassy is discussed.",
+    "anchor": "CHAPTER XV. SUBJUGATION OF THE COSSAEANS.—EMBASSIES FROM DISTANT NATIONS. The"
+   },
+   {
+    "i": 198,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Heraclides is sent to explore the Caspian; Chaldaean priests warn Alexander against Babylon.",
+    "anchor": "CHAPTER XVI. EXPLORATION OF THE CASPIAN.—THE CHALDAEAN SOOTHSAYERS. After this,"
+   },
+   {
+    "i": 199,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Alexander ignores the Chaldaean advice and cannot enter Babylon from the east as he planned.",
+    "anchor": "CHAPTER XVII. THE ADVICE OF THE CHALDEES REJECTED. But he"
+   },
+   {
+    "i": 200,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Diviners' omens about Alexander and Hephaestion; Calanus's parting remark is recalled.",
+    "anchor": "CHAPTER XVIII. PREDICTIONS OF ALEXANDER’S DEATH. Moreover Aristobulus has recorded"
+   },
+   {
+    "i": 201,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Greek embassies arrive; a fleet and harbour are built at Babylon; an Arabian campaign is planned.",
+    "anchor": "CHAPTER XIX. EMBASSIES FROM GREECE.—FLEET PREPARED FOR INVADING ARABIA. As"
+   },
+   {
+    "i": 202,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Description of Arabia and its wealth; islands named Icarus and Tylus; explorers report back.",
+    "anchor": "CHAPTER XX. DESCRIPTION OF ARABIA.—VOYAGE OF NEARCHUS. The common report"
+   },
+   {
+    "i": 203,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "The Pallacopas canal is dammed; Alexander founds a city in the marshes.",
+    "anchor": "CHAPTER XXI. DESCRIPTION OF THE EUPHRATES AND THE PALLACOPAS. While"
+   },
+   {
+    "i": 204,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "A royal fillet blows into the marsh; a sailor retrieves it and is rewarded or punished, by two accounts.",
+    "anchor": "CHAPTER XXII. AN OMEN OF ALEXANDER’S APPROACHING DEATH. Having thus"
+   },
+   {
+    "i": 205,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Persian troops arrive and are placed among the Macedonians; Hephaestion is honoured as a hero.",
+    "anchor": "CHAPTER XXIII. THE ARMY RECRUITED FROM THE PERSIANS.—HEPHAESTION’S MEMORY HONOURED."
+   },
+   {
+    "i": 206,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "A man of low rank sits on the empty throne, and the Persians mourn the omen.",
+    "anchor": "CHAPTER XXIV. ANOTHER OMEN OF ALEXANDER’S DEATH. But Alexander’s own"
+   },
+   {
+    "i": 207,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "The Royal Diary's account of drinking at Medius's house and the onset of fever.",
+    "anchor": "CHAPTER XXV. ALEXANDER SEIZED WITH FEVER. The Royal Diary gives"
+   },
+   {
+    "i": 208,
+    "label": "Chapter XXVI",
+    "recap": "",
+    "note": "Alexander's last days and death; soldiers pass his bed; the question of succession is raised.",
+    "anchor": "CHAPTER XXVI. ALEXANDER’S DEATH. Such is the account given in"
+   },
+   {
+    "i": 209,
+    "label": "Chapter XXVII",
+    "recap": "",
+    "note": "Rumours of poisoning by Antipater, Iollas and others; the author says he does not credit them.",
+    "anchor": "CHAPTER XXVII. RUMOUR THAT ALEXANDER WAS POISONED. I am aware"
+   },
+   {
+    "i": 210,
+    "label": "Chapter XXVIII",
+    "recap": "",
+    "note": "Alexander's age, length of reign, and an account of his character.",
+    "anchor": "CHAPTER XXVIII. CHARACTER OF ALEXANDER. Alexander died in the hundred"
+   },
+   {
+    "i": 211,
+    "label": "Chapter XXIX",
+    "recap": "",
+    "note": "The author excuses Alexander's errors, his claim to divine birth, and his Persian dress.",
+    "anchor": "CHAPTER XXIX. APOLOGY FOR ALEXANDER’S ERRORS. That Alexander should have"
+   },
+   {
+    "i": 212,
+    "label": "Chapter XXX",
+    "recap": "",
+    "note": "The author's closing praise of Alexander and his claim that the history was divinely inspired.",
+    "anchor": "CHAPTER XXX. EULOGY OF ALEXANDER. Whoever therefore reproaches Alexander as"
+   },
+   {
+    "i": 213,
+    "label": "Chap XXIV — There Was The Same Omen In The Reign Of Tiberius,",
+    "recap": "",
+    "note": "",
+    "anchor": "chap. xxiv.). There was the same omen in the reign"
+   }
+  ]
+ }
+}

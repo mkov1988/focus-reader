@@ -1,0 +1,73 @@
+{
+ "id": "2680",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Two part titles were garbled fragments of the notes; replaced with plain titles.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled scrap of the notes text",
+   "index": 1,
+   "part_field": "label",
+   "old": "Book II — \"Both To Frequent\" (4). Gr. τὸ μή, C. Conjectures τὸ μὲ. The",
+   "new": "Notes on Book II",
+   "anchor": "BOOK II \"Both to frequent\" (4). Gr. τὸ μή, C."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled scrap of the notes text",
+   "index": 2,
+   "part_field": "label",
+   "old": "Book VII — Ix. C. Translates His Conjecture Mh For H. The Greek Means",
+   "new": "Notes on Book VII",
+   "anchor": "BOOK VII IX. C. translates his conjecture mh for h."
+  }
+ ],
+ "page": {
+  "hook": "Roman emperor Marcus Aurelius sets out private notes to himself, written amid wars, plague and a civil revolt.",
+  "era": "Roman Empire, 2nd century AD",
+  "voice": "first-person",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Unhurried and dense, with long historical sketches giving way to short numbered reflections and only a few concrete scenes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Stoicism",
+   "duty",
+   "death",
+   "virtue",
+   "reason"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Life of Marcus Aurelius, his reign and wars, then Stoic philosophy and a comparison with the Imitation of Christ.",
+    "anchor": "INTRODUCTION MARCUS AURELIUS ANTONINUS was born on April 26, A.D."
+   },
+   {
+    "i": 1,
+    "label": "Book II — \"Both To Frequent\" (4). Gr. τὸ μή, C. Conjectures τὸ μὲ. The",
+    "recap": "",
+    "note": "Scholarly notes on Book II: doubtful Greek readings, Claudius Maximus, congiaries and the word Cajeta.",
+    "anchor": "BOOK II \"Both to frequent\" (4). Gr. τὸ μή, C."
+   },
+   {
+    "i": 2,
+    "label": "Book VII — Ix. C. Translates His Conjecture Mh For H. The Greek Means",
+    "recap": "",
+    "note": "Scholarly notes on Book VII: Greek word play, quotations from Plato and Euripides, and Socrates' hardihood.",
+    "anchor": "BOOK VII IX. C. translates his conjecture mh for h."
+   }
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "98",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Four recaps told how their own parts come out (trial verdict, the Marquis's death, Darnay's arrest, his release and re-arrest); the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the trial ends, and Stryver, not Carton, points out the likeness",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Charles Darnay's London treason trial collapses when the lawyer Sydney Carton points out his uncanny resemblance to the accused.",
+   "new": "In London the young Frenchman Charles Darnay stands trial for treason, his life at stake, with Lucie and her father called as witnesses.",
+   "anchor": "Mr. Attorney-General had to inform the jury"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the Marquis's murder at the chapter's end",
+   "index": 5,
+   "part_field": "recap",
+   "old": "In France the cruel Marquis is found stabbed in his bed, a note left by the people he has trampled.",
+   "new": "At his stony chateau the cruel Marquis receives his nephew from England, and the two clash bitterly over the family's name and deeds.",
+   "anchor": "It was a heavy mass of building, that chateau of Monsieur the Marquis"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how his journey ends",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Darnay reaches Paris only to be seized as an emigrant aristocrat and thrown into prison.",
+   "new": "In autumn 1792 Darnay travels toward Paris through a France where every returning émigré is suspect and the old protections no longer hold.",
+   "anchor": "The traveller fared slowly on his way, who fared towards Paris"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the verdict and the re-arrest",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Hauled before the Revolutionary Tribunal, Darnay is freed thanks to Doctor Manette, only to be seized again.",
+   "new": "Darnay is called at last before the Revolutionary Tribunal, his life hanging on the verdict and on what Doctor Manette can do for him.",
+   "anchor": "The dread tribunal of five Judges"
+  }
+ ],
+ "page": {
+  "hook": "Two cities, one doctor recalled from the dead, and a revolution gathering like weather over a quiet family.",
+  "era": "1770s to 1790s, London and Paris",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Dense and digressive at first, with long satirical set pieces and insistent symbolism, then it tightens sharply once the Revolution arrives and the final third runs very fast.",
+  "pace": 3,
+  "cast": [
+   "Jarvis Lorry, an elderly Tellson's Bank man who insists he is nothing but a man of business.",
+   "Lucie Manette, a young Englishwoman called to Paris on news that shakes her badly.",
+   "Doctor Alexandre Manette, long imprisoned and lately freed, still bent over a shoemaker's bench.",
+   "Ernest Defarge, a Paris wine-shop keeper who watches everything and says very little.",
+   "Madame Defarge, his wife, seated behind the counter, knitting without pause.",
+   "Sydney Carton, a slovenly, brilliant lawyer's man who spends trials staring at the ceiling."
+  ],
+  "themes": [
+   "sacrifice",
+   "resurrection",
+   "revolution",
+   "vengeance"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Period",
+    "recap": "In 1775 England and France teeter on the edge of upheaval as the story opens.",
+    "note": "",
+    "anchor": "It was the best of times, it was the worst of times"
+   },
+   {
+    "i": 1,
+    "label": "Recalled to Life",
+    "recap": "At Dover, Mr Lorry of Tellson's Bank gently tells young Lucie Manette that the father she thought dead is alive.",
+    "note": "",
+    "anchor": "When the mail got successfully to Dover"
+   },
+   {
+    "i": 2,
+    "label": "The Shoemaker",
+    "recap": "In Paris the Defarges lead Lucie to her broken father, kept making shoes in a garret after long years in the Bastille.",
+    "note": "",
+    "anchor": "Good day! said Monsieur Defarge, looking down at the white head"
+   },
+   {
+    "i": 3,
+    "label": "A Disappointment",
+    "recap": "Charles Darnay's London treason trial collapses when the lawyer Sydney Carton points out his uncanny resemblance to the accused.",
+    "note": "",
+    "anchor": "Mr. Attorney-General had to inform the jury"
+   },
+   {
+    "i": 4,
+    "label": "Hundreds of People",
+    "recap": "At the Manettes' tranquil Soho home a circle of admirers gathers around the gentle Lucie.",
+    "note": "",
+    "anchor": "The quiet lodgings of Doctor Manette were in a quiet street-corner"
+   },
+   {
+    "i": 5,
+    "label": "The Gorgon's Head",
+    "recap": "In France the cruel Marquis is found stabbed in his bed, a note left by the people he has trampled.",
+    "note": "",
+    "anchor": "It was a heavy mass of building, that chateau of Monsieur the Marquis"
+   },
+   {
+    "i": 6,
+    "label": "Two Promises",
+    "recap": "Darnay asks Doctor Manette for Lucie's hand, promising to reveal his true name on the wedding morning.",
+    "note": "",
+    "anchor": "More months, to the number of twelve, had come and gone"
+   },
+   {
+    "i": 7,
+    "label": "A Fellow of No Delicacy",
+    "recap": "The wasted Sydney Carton confesses his hopeless love to Lucie and vows he would give his life for anyone she loves.",
+    "note": "",
+    "anchor": "If Sydney Carton ever shone anywhere"
+   },
+   {
+    "i": 8,
+    "label": "Echoing Footsteps",
+    "recap": "As happy years pass for Lucie in London, far off in Paris the storming of the Bastille begins.",
+    "note": "",
+    "anchor": "A wonderful corner for echoes, it has been remarked"
+   },
+   {
+    "i": 9,
+    "label": "Drawn to the Loadstone Rock",
+    "recap": "A desperate plea draws Darnay back to revolutionary Paris, straight into danger.",
+    "note": "",
+    "anchor": "In such risings of fire and risings of sea"
+   },
+   {
+    "i": 10,
+    "label": "In Secret",
+    "recap": "Darnay reaches Paris only to be seized as an emigrant aristocrat and thrown into prison.",
+    "note": "",
+    "anchor": "The traveller fared slowly on his way, who fared towards Paris"
+   },
+   {
+    "i": 11,
+    "label": "Triumph",
+    "recap": "Hauled before the Revolutionary Tribunal, Darnay is freed thanks to Doctor Manette, only to be seized again.",
+    "note": "",
+    "anchor": "The dread tribunal of five Judges"
+   },
+   {
+    "i": 12,
+    "label": "The Game Made",
+    "recap": "Carton uncovers Madame Defarge's deadly designs and quietly begins a plan of his own.",
+    "note": "",
+    "anchor": "While Sydney Carton and the Sheep of the prisons"
+   }
+  ]
+ }
+}

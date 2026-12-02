@@ -1,0 +1,542 @@
+{
+ "id": "25851",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook and era covered only his early years; one part had a garbled title and a note that did not match its text.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the childhood chapters, not a life of Dickens",
+   "old": "John Forster traces Dickens from a Portsea birth, through a boyhood of hardship, to a father held in the Marshalsea.",
+   "new": "Dickens's closest friend tells his life, from a hard boyhood to world fame, largely through Dickens's own vivid letters."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the book spans his whole life, not only to 1842",
+   "old": "Portsea, Chatham and London, 1812-1842",
+   "new": "England and abroad, 1812-1870"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a sentence fragment and the text is not a preface",
+   "index": 11,
+   "part_field": "label",
+   "old": "Preface — I Can Make To What I Feel That I Have No Alternative But To",
+   "new": "Chapter I, continued",
+   "anchor": "preface I can make to what I feel that I"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is Dickens's own account of his father, not edition corrections",
+   "index": 11,
+   "part_field": "note",
+   "old": "Corrections to earlier editions and a note on boyhood reading.",
+   "new": "Dickens's own account of his kind but improvident father and the family's early troubles.",
+   "anchor": "preface I can make to what I feel that I"
+  }
+ ],
+ "page": {
+  "hook": "John Forster traces Dickens from a Portsea birth, through a boyhood of hardship, to a father held in the Marshalsea.",
+  "era": "Portsea, Chatham and London, 1812-1842",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Long quoted letters and anecdotes make an unhurried, talky life story, with lively travel and theatre passages and a sombre close.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Genius",
+   "Poverty",
+   "Work",
+   "Friendship",
+   "Fame"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter I — 1812-1822",
+    "recap": "",
+    "note": "Dickens's birth at Portsea, childhood at Chatham, and the family's slide into debt in London.",
+    "anchor": "CHAPTER I. 1812-1822. Pages 21-46. CHILDHOOD. ÆT. 1-10. PAGE Birth"
+   },
+   {
+    "i": 1,
+    "label": "Chapter II — 1822-1824",
+    "recap": "",
+    "note": "His boyhood at the blacking warehouse and his father's stay in the Marshalsea.",
+    "anchor": "CHAPTER II. 1822-1824. Pages 47-70. HARD EXPERIENCES IN BOYHOOD. ÆT."
+   },
+   {
+    "i": 2,
+    "label": "Chapter VI — 1837",
+    "recap": "",
+    "note": "Writing The Pickwick Papers and Oliver Twist, a dispute over the Sketches, and seaside trips.",
+    "anchor": "CHAPTER VI. 1837. Pages 117-140. WRITING THE PICKWICK PAPERS. ÆT."
+   },
+   {
+    "i": 3,
+    "label": "Chapter XII — 1840-1841",
+    "recap": "",
+    "note": "The writing of The Old Curiosity Shop and the death of Little Nell.",
+    "anchor": "CHAPTER XII. 1840-1841. Pages 200-216. THE OLD CURIOSITY SHOP. ÆT."
+   },
+   {
+    "i": 4,
+    "label": "Chapter XIX — 1842",
+    "recap": "",
+    "note": "The first impressions of America: a rough Atlantic crossing, and a welcome in Boston.",
+    "anchor": "CHAPTER XIX. 1842. Pages 292-309. FIRST IMPRESSIONS OF AMERICA. ÆT."
+   },
+   {
+    "i": 5,
+    "label": "Chapter XX — 1842",
+    "recap": "",
+    "note": "Copyright disputes, a dinner speech, and travel to New York.",
+    "anchor": "CHAPTER XX. 1842. Pages 310-334. SECOND IMPRESSIONS OF AMERICA. ÆT."
+   },
+   {
+    "i": 6,
+    "label": "Chapter XXI — 1842",
+    "recap": "",
+    "note": "Philadelphia, Washington and Richmond, with prison visits and talk of slavery.",
+    "anchor": "CHAPTER XXI. 1842. Pages 335-357. PHILADELPHIA, WASHINGTON, AND THE SOUTH."
+   },
+   {
+    "i": 7,
+    "label": "Chapter XXII — 1842",
+    "recap": "",
+    "note": "Canal-boat and stage-coach travel toward Pittsburgh and Cincinnati.",
+    "anchor": "CHAPTER XXII. 1842. Pages 358-380. CANAL-BOAT JOURNEYS: BOUND FAR WEST."
+   },
+   {
+    "i": 8,
+    "label": "Chapter XXIII — 1842",
+    "recap": "",
+    "note": "Travel through the Far West to St. Louis, then Lake Erie and Niagara.",
+    "anchor": "CHAPTER XXIII. 1842. Pages 381-406. THE FAR WEST: TO NIAGARA"
+   },
+   {
+    "i": 9,
+    "label": "Chapter XXIV — 1842",
+    "recap": "",
+    "note": "Niagara and Montreal, a private play in Canada, and the journey home.",
+    "anchor": "CHAPTER XXIV. 1842. Pages 407-418. NIAGARA AND MONTREAL. ÆT. 30."
+   },
+   {
+    "i": 10,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Birth, childhood at Chatham, and the family's fall into poverty in London.",
+    "anchor": "CHAPTER I. CHILDHOOD 1812-1822. Birth at Landport in Portsea--Family of"
+   },
+   {
+    "i": 11,
+    "label": "Preface — I Can Make To What I Feel That I Have No Alternative But To",
+    "recap": "",
+    "note": "Corrections to earlier editions and a note on boyhood reading.",
+    "anchor": "preface I can make to what I feel that I"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The blacking warehouse, his lodgings, and his father's imprisonment.",
+    "anchor": "CHAPTER II. HARD EXPERIENCES IN BOYHOOD. 1822-1824. Mr. Dilke's Half-crown--Story"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Schooling at Wellington House Academy, then a clerk's post in a Gray's Inn office.",
+    "anchor": "CHAPTER III. SCHOOL-DAYS AND START IN LIFE. 1824-1830. Outcome of"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Newspaper and parliamentary reporting, his first published piece, and early sketches.",
+    "anchor": "CHAPTER IV. REPORTERS' GALLERY AND NEWSPAPER LITERATURE. 1831-1835. Reporting for"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Sketches by Boz, the origin of The Pickwick Papers, and Dickens's marriage.",
+    "anchor": "CHAPTER V. FIRST BOOK, AND ORIGIN OF PICKWICK. 1836. _Sketches"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Writing Pickwick and Oliver Twist, disputes over the Sketches, and visits to Broadstairs and Brighton.",
+    "anchor": "CHAPTER VI. WRITING THE PICKWICK PAPERS. 1837. First Letter from"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Editing Grimaldi, the Pickwick copyright deed, Oliver Twist, and the delayed Barnaby Rudge.",
+    "anchor": "CHAPTER VII. BETWEEN PICKWICK AND NICKLEBY. 1837-1838. Edits _Life of"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Completion of Oliver Twist, Cruikshank's plates, and the Barnaby postponement.",
+    "anchor": "CHAPTER VIII. OLIVER TWIST. 1838. Interest in Characters at Close"
+   },
+   {
+    "i": 19,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "The first numbers of Nicholas Nickleby, its popularity, and its characters.",
+    "anchor": "CHAPTER IX. NICHOLAS NICKLEBY. 1838-1839. Doubts of Success dispelled--Realities of"
+   },
+   {
+    "i": 20,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Life at Twickenham and Petersham, a Newgate visit, and his parents settled in Exeter.",
+    "anchor": "CHAPTER X. DURING AND AFTER NICKLEBY. 1838-1839. The Cottage at"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Plans for the weekly miscellany Master Humphrey's Clock and the publishers' agreement.",
+    "anchor": "CHAPTER XI. NEW LITERARY PROJECT. 1839. Thoughts for the Future--Doubts"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "The Little Nell story grows from a short tale into a full serial.",
+    "anchor": "CHAPTER XII. THE OLD CURIOSITY SHOP. 1840-1841. Visit to Walter"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Broadstairs letters, a coroner's inquest, the Barnaby settlement, and restored friendships.",
+    "anchor": "CHAPTER XIII. DEVONSHIRE TERRACE AND BROADSTAIRS. 1840. A Good Saying--Landor"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "A son is born, the raven Grip dies, and Barnaby Rudge is written.",
+    "anchor": "CHAPTER XIV. BARNABY RUDGE. 1841. Advantage in beginning _Barnaby_--Birth of"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The Scottish visit, an Edinburgh dinner, and the freedom of the city.",
+    "anchor": "CHAPTER XV. PUBLIC DINNER IN EDINBURGH. 1841. His Son Walter"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Highland travel, a flooded river crossing, and the Glencoe pass.",
+    "anchor": "CHAPTER XVI. ADVENTURES IN THE HIGHLANDS. 1841. A Fright--Fletcher's Eccentricities--The"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Political squibs, prison reform interests, and the agreement for a new serial.",
+    "anchor": "CHAPTER XVII. AGAIN AT BROADSTAIRS. 1841. Peel and his Party--Getting"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Plans for the American journey, family arrangements, illness, and departure.",
+    "anchor": "CHAPTER XVIII. EVE OF THE VISIT TO AMERICA. 1841. Greetings"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Stormy Atlantic crossing, grounding near Halifax, and the welcome in Boston.",
+    "anchor": "CHAPTER XIX. FIRST IMPRESSIONS OF AMERICA. 1842. Rough Passage--A Steamer"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "The copyright dispute, a New York ball, and Irving's failed speech.",
+    "anchor": "CHAPTER XX. SECOND IMPRESSIONS OF AMERICA. 1842. Second Letter--International Copyright--Third"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Philadelphia prisons, Washington, and a Virginia journey past slavery.",
+    "anchor": "CHAPTER XXI. PHILADELPHIA, WASHINGTON, AND THE SOUTH. 1842. At Philadelphia--Rule"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Canal boats and a stagecoach to Pittsburgh and Cincinnati, with travel hardships.",
+    "anchor": "CHAPTER XXII. CANAL-BOAT JOURNEYS: BOUND FAR WEST. 1842. Character in"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "St. Louis, a prairie outing, a steamer journey, and the coach road to Sandusky.",
+    "anchor": "CHAPTER XXIII. THE FAR WEST: TO NIAGARA FALLS. 1842. Descriptions"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Niagara Falls, a sketch of the secretary, and Montreal theatricals.",
+    "anchor": "CHAPTER XXIV. NIAGARA AND MONTREAL. 1842. Last Two Letters--Dickens vanquished--Obstacles"
+   },
+   {
+    "i": 35,
+    "label": "Chapter III — 1843-1844",
+    "recap": "",
+    "note": "Chuzzlewit's sales decline, publisher troubles, and the writing of A Christmas Carol.",
+    "anchor": "CHAPTER III. 1843-1844. Pages 63-92. CHUZZLEWIT DISAPPOINTMENTS AND CHRISTMAS CAROL."
+   },
+   {
+    "i": 36,
+    "label": "Chapter V — 1844",
+    "recap": "",
+    "note": "Settling at the Villa Bagnerello near Genoa, with slow work and Italian lessons.",
+    "anchor": "CHAPTER V. 1844. Pages 111-138. IDLENESS AT ALBARO: VILLA BAGNERELLO."
+   },
+   {
+    "i": 37,
+    "label": "Chapter VI — 1844",
+    "recap": "",
+    "note": "Work at the Palazzo Peschiere in Genoa, and the first outline of The Chimes.",
+    "anchor": "CHAPTER VI. 1844. Pages 139-162. WORK IN GENOA: PALAZZO PESCHIERE."
+   },
+   {
+    "i": 38,
+    "label": "Chapter VIII — 1845",
+    "recap": "",
+    "note": "The last months in Italy, travel to Rome and Naples, and home by Switzerland.",
+    "anchor": "CHAPTER VIII. 1845. Pages 179-200. LAST MONTHS IN ITALY. ÆT."
+   },
+   {
+    "i": 39,
+    "label": "Chapter IX — 1845-1846",
+    "recap": "",
+    "note": "Back in England: plans for a periodical, and a private theatrical.",
+    "anchor": "CHAPTER IX. 1845-1846. Pages 201-221. AGAIN IN ENGLAND. ÆT. 33-34."
+   },
+   {
+    "i": 40,
+    "label": "Chapter XII — 1846",
+    "recap": "",
+    "note": "Life at Lausanne, sketches of friends, and a climb to the Great St. Bernard.",
+    "anchor": "CHAPTER XII. 1846. Pages 261-276. SKETCHES CHIEFLY PERSONAL. ÆT. 34."
+   },
+   {
+    "i": 41,
+    "label": "Chapter XIII — 1846",
+    "recap": "",
+    "note": "Work on Dombey at Lausanne, plans for public readings, and visitors from England.",
+    "anchor": "CHAPTER XIII. 1846. Pages 277-294. LITERARY LABOUR AT LAUSANNE. ÆT."
+   },
+   {
+    "i": 42,
+    "label": "Chapter XIV — 1846",
+    "recap": "",
+    "note": "The Geneva revolution, the Christmas book, and leaving Switzerland for Paris in 1846.",
+    "anchor": "CHAPTER XIV. 1846. Pages 295-315. REVOLUTION AT GENEVA. CHRISTMAS BOOK"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XV — 1846-1847",
+    "recap": "",
+    "note": "Three months in Paris: the family house, the theatre, and illness at home.",
+    "anchor": "CHAPTER XV. 1846-1847. Pages 316-333. THREE MONTHS IN PARIS. ÆT."
+   },
+   {
+    "i": 44,
+    "label": "Chapter XVI — 1846-1848",
+    "recap": "",
+    "note": "Writing Dombey and Son, its illustrations, and its early numbers.",
+    "anchor": "CHAPTER XVI. 1846-1848. Pages 337-367. DOMBEY AND SON. ÆT. 34-36."
+   },
+   {
+    "i": 45,
+    "label": "Chapter XVII — 1847-1852",
+    "recap": "",
+    "note": "Amateur theatricals with friends and touring performances, 1847 to 1852.",
+    "anchor": "CHAPTER XVII. 1847-1852. Pages 368-402. SPLENDID STROLLING. ÆT. 35-40. Birth"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XVIII — 1848-1851",
+    "recap": "",
+    "note": "Seaside holidays at Broadstairs and Bonchurch, with Leech's drawings.",
+    "anchor": "CHAPTER XVIII. 1848-1851. Pages 403-441. SEASIDE HOLIDAYS. ÆT. 36-39. Louis"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XX — 1848-1851",
+    "recap": "",
+    "note": "The last years at Devonshire Terrace, David Copperfield, and deaths in the family.",
+    "anchor": "CHAPTER XX. 1848-1851. Pages 457-494. LAST YEARS IN DEVONSHIRE TERRACE."
+   },
+   {
+    "i": 48,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Return from America, American Notes, and the introductory chapter left out of the book.",
+    "anchor": "CHAPTER I. AMERICAN NOTES. 1842. Return from America--Longfellow in England--Thirty"
+   },
+   {
+    "i": 49,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "The Cornish tour, the first year of Martin Chuzzlewit, and the origin of Mrs. Gamp.",
+    "anchor": "CHAPTER II. FIRST YEAR OF MARTIN CHUZZLEWIT. 1843. A Sunset"
+   },
+   {
+    "i": 50,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Chuzzlewit's poor sales, the publishers' dispute, and the profits of A Christmas Carol.",
+    "anchor": "CHAPTER III. CHUZZLEWIT DISAPPOINTMENTS AND CHRISTMAS CAROL. 1843-1844. Sale of"
+   },
+   {
+    "i": 51,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Preparing for Italy, the piracy case, and a farewell dinner at Greenwich.",
+    "anchor": "CHAPTER IV. YEAR OF DEPARTURE FOR ITALY. 1844. Gore-house--Liverpool and"
+   },
+   {
+    "i": 52,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Arrival in Italy, the villa at Albaro, and Genoa's scenery and people.",
+    "anchor": "CHAPTER V. IDLENESS AT ALBARO: VILLA BAGNERELLO. 1844. Arrival at"
+   },
+   {
+    "i": 53,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "The move to the Palazzo Peschiere and the start of The Chimes.",
+    "anchor": "CHAPTER VI. WORK IN GENOA: PALAZZO PESCHIERE. 1844. Palace of"
+   },
+   {
+    "i": 54,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Northern Italy and Venice, then finishing The Chimes and reading it in London.",
+    "anchor": "CHAPTER VII. ITALIAN TRAVEL. 1844. Cities and People--Venice--Proposed Travel--At Lodi--Paintings--The"
+   },
+   {
+    "i": 55,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Travel south to Rome and Naples, then Florence, and back through Switzerland.",
+    "anchor": "CHAPTER VIII. LAST MONTHS IN ITALY. 1845. Jesuit Interferences--Travel Southward--Carrara"
+   },
+   {
+    "i": 56,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Private theatricals, a daily paper taken up, and quit within a few months.",
+    "anchor": "CHAPTER IX. AGAIN IN ENGLAND. 1845-1846. Proposed Weekly Paper--Christmas Book"
+   },
+   {
+    "i": 57,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Rosemont above Lausanne, English neighbours, institutions visited, and the start of Dombey.",
+    "anchor": "CHAPTER X. A HOME IN SWITZERLAND. 1846. On the Rhine--Travelling"
+   },
+   {
+    "i": 58,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Swiss villagers, a fete and a wedding, then Chamounix and Chillon.",
+    "anchor": "CHAPTER XI. SWISS PEOPLE AND SCENERY. 1846. The Mountains and"
+   },
+   {
+    "i": 59,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Politics and people, reading Hood, and the crossing of the Great St Bernard.",
+    "anchor": "CHAPTER XII. SKETCHES CHIEFLY PERSONAL. 1846. Home Politics--Malthus Philosophy--Mark Lemon--An"
+   },
+   {
+    "i": 60,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "The struggle to finish his Christmas book, Dombey, and a visit to Geneva.",
+    "anchor": "CHAPTER XIII. LITERARY LABOUR AT LAUSANNE. 1846. A Picture completed--Self-judgments--Christmas"
+   },
+   {
+    "i": 61,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "The Geneva uprising, the Christmas tale sent in parts, and the move to Paris.",
+    "anchor": "CHAPTER XIV. REVOLUTION AT GENEVA, CHRISTMAS BOOK, AND LAST DAYS"
+   },
+   {
+    "i": 62,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "The first months in Paris: a rented house, family illness, and sightseeing.",
+    "anchor": "CHAPTER XV. THREE MONTHS IN PARIS. 1846-1847. Lord Brougham--French Sunday--A"
+   },
+   {
+    "i": 63,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Dombey and Son: its design, Paul's death, and how the story took shape.",
+    "anchor": "CHAPTER XVI. DOMBEY AND SON. 1846-1848. Drift of the Tale--Why"
+   },
+   {
+    "i": 64,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Amateur theatrical tours for Leigh Hunt, and the Guild of Literature idea.",
+    "anchor": "CHAPTER XVII. SPLENDID STROLLING. 1847-1852. Birth of Fifth Son--Theatrical Benefit"
+   },
+   {
+    "i": 65,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Seaside holidays at Broadstairs, Brighton and Bonchurch, and Dickens's health.",
+    "anchor": "CHAPTER XVIII. SEASIDE HOLIDAYS. 1848-1851. Louis Philippe dethroned--French Missive from"
+   },
+   {
+    "i": 66,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "The Haunted Man, a Christmas tale of memory, and early plans for a weekly periodical.",
+    "anchor": "CHAPTER XIX. HAUNTED MAN AND HOUSEHOLD WORDS. 1848-1850. Friendly Plea"
+   },
+   {
+    "i": 67,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Last years at Devonshire Terrace: Fanny's death, Household Words, Copperfield, and deaths of his father and daughter.",
+    "anchor": "CHAPTER XX. LAST YEARS IN DEVONSHIRE TERRACE. 1848-1851. Sentiment about"
+   }
+  ]
+ }
+}

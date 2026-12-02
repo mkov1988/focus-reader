@@ -1,0 +1,129 @@
+{
+ "id": "37683",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Filled the empty pacing line, moved 'divine' to the part where it appears, and removed an edition note from the last part.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Dense and terse, a reference work of compact entries thick with abbreviations and etymologies, best consulted or browsed rather than read straight through."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "divine comes after direct, so it falls in the next part",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The D section opens with the letter's place in the alphabet and its musical value, then covers dab, the de- words and entries on the divine.",
+   "new": "The D section opens with the letter's place in the alphabet and its musical value, then covers dab, the de- words and the di- words up to direct.",
+   "anchor": "the fourth letter in our alphabet, as well as in"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "mentions corrections to the printed edition",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Entries from direct and the dis- words through do, dog and dollar to the end of D, closing with corrections to the printed original.",
+   "new": "Entries from direct and the dis- words through divine, do, dog and dollar to the end of D.",
+   "anchor": "DIRECT, di-rekt', _adj._ quite straight: straightforward: in the line of"
+  }
+ ],
+ "page": {
+  "hook": "A pronouncing English dictionary, with notes on its sounds, sources and abbreviations, and a long list of technical terms.",
+  "era": "Edinburgh and London, 1908",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "language",
+   "etymology",
+   "definition",
+   "usage",
+   "reference"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Editor's Preface",
+    "recap": "The editor introduces his third English dictionary, presenting it as an improvement on his earlier Library Dictionary while being more compact.",
+    "note": "",
+    "anchor": "This is the third English Dictionary which the present Editor"
+   },
+   {
+    "i": 1,
+    "label": "Explanations to the Student",
+    "recap": "Notes on how words, pronunciation, spelling, meanings and etymologies are arranged and marked throughout the dictionary, with lists of abbreviations and language codes.",
+    "note": "",
+    "anchor": "THE ARRANGEMENT OF THE WORDS.--Every word is given in its"
+   },
+   {
+    "i": 2,
+    "label": "The Letter A",
+    "recap": "The dictionary proper opens with the letter A and runs on through the A entries, from anamorphosis to words in aug- and auto-.",
+    "note": "",
+    "anchor": "the first letter in our alphabet, its corresponding symbol standing"
+   },
+   {
+    "i": 3,
+    "label": "The Letter B",
+    "recap": "The B entries begin with the letter's Phoenician origin and musical sense, then cover words such as baptise, bar, bee, beetle and bill.",
+    "note": "",
+    "anchor": "the second letter of our alphabet, called by the Phoenicians"
+   },
+   {
+    "i": 4,
+    "label": "Black and Body",
+    "recap": "A long entry for black with its many compounds and idioms, followed by body, boycott, budget and buff.",
+    "note": "",
+    "anchor": "BLACK, blak, _adj._ of the darkest colour: without colour: obscure:"
+   },
+   {
+    "i": 5,
+    "label": "The Letter C Begins",
+    "recap": "Entries from caddie through cancel, candle, canon, capital, cast, cat, chaff, chain, cheap and cherry, with compounds and etymologies.",
+    "note": "",
+    "anchor": "CADDIE, kad'i, _n._ a lad who attends a golfer at"
+   },
+   {
+    "i": 6,
+    "label": "Circle to Concrete",
+    "recap": "Entries running from circle, circuit and cluster through cog, cognate and the comp- and con- words, with Latin and Greek roots.",
+    "note": "",
+    "anchor": "CIRCLE, s[.e]r'kl, _n._ a plane figure bounded by one line"
+   },
+   {
+    "i": 7,
+    "label": "Counter and Country",
+    "recap": "Long entries on counter and country with compound forms and senses, followed by the cr- words through crime, critic and crusade.",
+    "note": "",
+    "anchor": "COUNTER, kown't[.e]r, _n._ (_Spens._) encounter.--_v.t._ to encounter: to contradict. COUNTERFEIT,"
+   },
+   {
+    "i": 8,
+    "label": "The Letter D",
+    "recap": "The D section opens with the letter's place in the alphabet and its musical value, then covers dab, the de- words and entries on the divine.",
+    "note": "",
+    "anchor": "the fourth letter in our alphabet, as well as in"
+   },
+   {
+    "i": 9,
+    "label": "Direct to Dziggetai",
+    "recap": "Entries from direct and the dis- words through do, dog and dollar to the end of D, closing with corrections to the printed original.",
+    "note": "",
+    "anchor": "DIRECT, di-rekt', _adj._ quite straight: straightforward: in the line of"
+   }
+  ]
+ }
+}

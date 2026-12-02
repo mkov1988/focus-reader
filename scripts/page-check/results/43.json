@@ -1,0 +1,149 @@
+{
+ "id": "43",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Four recaps gave away how their own parts end (Lanyon's death, the window, the transformation, Jekyll's fate); the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends: Lanyon's death",
+   "index": 5,
+   "part_field": "recap",
+   "old": "With Hyde gone Jekyll grows sociable again, then suddenly shuts himself away, while old Dr Lanyon sickens under some secret dread and dies.",
+   "new": "With Hyde gone Jekyll grows sociable again, then suddenly shuts himself away, while old Dr Lanyon falls ill under some secret dread.",
+   "anchor": "Time ran on; thousands of pounds were offered in reward"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the part's closing shock",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Chatting up at his window, Jekyll's face twists into such horror that Utterson and Enfield flee the courtyard in silence.",
+   "new": "Passing the old door again, Utterson and Enfield spot a pale, confined Jekyll at his window and try to coax him out.",
+   "anchor": "It chanced on Sunday, when Mr. Utterson was on his usual walk"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the potion and transformation, the book's central twist",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Lanyon's sealed letter reveals what he saw that night: a potion drunk, and a transformation so impossible it shattered him.",
+   "new": "Lanyon's sealed letter tells of a strange request from Jekyll and a midnight visitor who promised him something he would never forget.",
+   "anchor": "On the ninth of January, now four days ago, I received by the evening"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how Jekyll's story ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "In his own hand, Jekyll confesses the whole truth of his double life, and how it finally consumed him.",
+   "new": "In his own hand, Jekyll sets down the whole truth of his double life, from its first temptation onward.",
+   "anchor": "I was born in the year 18 to a large fortune, endowed besides"
+  }
+ ],
+ "page": {
+  "hook": "A cautious London lawyer follows a friend's ugly secret through fog and locked doors toward something he cannot bring himself to name.",
+  "era": "Foggy Victorian London",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Short and steady: measured Victorian prose that unfolds like a slow legal inquiry, then tightens into a fast, gripping final third.",
+  "pace": 3,
+  "cast": [
+   "Mr. Utterson, a dry, dependable London lawyer who would rather help a friend than judge him",
+   "Mr. Enfield, his cousin and Sunday walking companion, a man about town with a firm rule against asking questions",
+   "Dr. Henry Jekyll, a large, genial, wealthy doctor of fifty whose will keeps his lawyer awake at night",
+   "Dr. Lanyon, a hearty red-faced physician and old school friend who calls Jekyll's science balderdash",
+   "Mr. Edward Hyde, a small, plainly dressed man whom nobody can describe and nobody can bear to look at",
+   "Poole, Jekyll's elderly butler, twenty years in the house and proud of knowing his master"
+  ],
+  "themes": [
+   "duality",
+   "secrecy",
+   "reputation",
+   "addiction"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Story of the Door",
+    "recap": "Lawyer Utterson hears how a cold, brutal man named Hyde trampled a child and paid the family off with a cheque signed by the respected Dr Jekyll.",
+    "note": "",
+    "anchor": "Mr. Utterson the lawyer was a man of a rugged countenance"
+   },
+   {
+    "i": 1,
+    "label": "Search for Mr. Hyde",
+    "recap": "Troubled by Jekyll's will leaving everything to Hyde, Utterson haunts the door until he finally meets the chilling man face to face.",
+    "note": "",
+    "anchor": "That evening Mr. Utterson came home to his bachelor house in sombre"
+   },
+   {
+    "i": 2,
+    "label": "Dr. Jekyll Was Quite at Ease",
+    "recap": "Over dinner Jekyll airily waves off Utterson's worries, asking only that, whatever should happen, Hyde be looked after.",
+    "note": "",
+    "anchor": "A fortnight later, by excellent good fortune, the doctor gave one of"
+   },
+   {
+    "i": 3,
+    "label": "The Carew Murder Case",
+    "recap": "Hyde beats a kindly old gentleman to death in the street, and all London turns out in a manhunt for him.",
+    "note": "",
+    "anchor": "Nearly a year later, in the month of October"
+   },
+   {
+    "i": 4,
+    "label": "Incident of the Letter",
+    "recap": "Hyde has vanished. A pale, shaken Jekyll shows Utterson a farewell letter from Hyde, but its handwriting plants a fresh doubt.",
+    "note": "",
+    "anchor": "It was late in the afternoon, when Mr. Utterson found his way to Dr"
+   },
+   {
+    "i": 5,
+    "label": "Incident of Dr. Lanyon",
+    "recap": "With Hyde gone Jekyll grows sociable again, then suddenly shuts himself away, while old Dr Lanyon sickens under some secret dread and dies.",
+    "note": "",
+    "anchor": "Time ran on; thousands of pounds were offered in reward"
+   },
+   {
+    "i": 6,
+    "label": "Incident at the Window",
+    "recap": "Chatting up at his window, Jekyll's face twists into such horror that Utterson and Enfield flee the courtyard in silence.",
+    "note": "",
+    "anchor": "It chanced on Sunday, when Mr. Utterson was on his usual walk"
+   },
+   {
+    "i": 7,
+    "label": "The Last Night",
+    "recap": "Jekyll's butler Poole comes in terror: a stranger's voice is locked in the cabinet, and the two men resolve to break down the door.",
+    "note": "",
+    "anchor": "Mr. Utterson was sitting by his fireside one evening after dinner"
+   },
+   {
+    "i": 8,
+    "label": "Dr. Lanyon's Narrative",
+    "recap": "Lanyon's sealed letter reveals what he saw that night: a potion drunk, and a transformation so impossible it shattered him.",
+    "note": "",
+    "anchor": "On the ninth of January, now four days ago, I received by the evening"
+   },
+   {
+    "i": 9,
+    "label": "Henry Jekyll's Full Statement",
+    "recap": "In his own hand, Jekyll confesses the whole truth of his double life, and how it finally consumed him.",
+    "note": "",
+    "anchor": "I was born in the year 18 to a large fortune, endowed besides"
+   }
+  ]
+ }
+}

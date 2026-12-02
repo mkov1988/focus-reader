@@ -1,0 +1,145 @@
+{
+ "id": "10148",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "One part title gave away its own events, and part 9's title and recap described a different chapter.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away what Robin does in this part",
+   "index": 5,
+   "part_field": "label",
+   "old": "Robin turns butcher",
+   "new": "The butcher on the highroad",
+   "anchor": "At last he began to fret at his confinement; so one day he"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text there does not show Robin and Little John parting",
+   "index": 9,
+   "part_field": "label",
+   "old": "Parting on the path",
+   "new": "Waiting on the roads",
+   "anchor": "Little John, with threescore yeomen at his heels, had also gone forth that morning"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text there opens with Little John's band on the roads and Tuck in camp",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Robin and Little John split up to seek separate adventures, and Robin walks on alone down a shaded forest road.",
+   "new": "With great doings in Nottinghamshire, Little John and threescore yeomen watch the roads for a rich guest while Friar Tuck and others keep the glade.",
+   "anchor": "Little John, with threescore yeomen at his heels, had also gone forth that morning"
+  }
+ ],
+ "page": {
+  "hook": "England's boldest outlaw trades quarterstaff blows, stolen gold and sly jests with sheriffs, friars and kings beneath the greenwood tree.",
+  "era": "Medieval Sherwood Forest, England",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "funny",
+   "cozy"
+  ],
+  "pacing": "Episodic and easygoing: each chapter is a self-contained escapade told in thick mock-medieval English, and it reads quickly once your ear settles into the 'quoth he' rhythm.",
+  "pace": 3,
+  "cast": [
+   "Robin Hood, a hot-tempered young archer of Locksley Town who can split a wand at threescore rods",
+   "Little John, a seven-foot stranger with a blackthorn staff and no patience for being laughed at",
+   "Will Stutely, Robin's cheerful lieutenant, who loves a jest and names the newcomers",
+   "The Sheriff of Nottingham, sour-tempered and grim-faced, who wants both the reward and revenge",
+   "Friar Tuck, a stout, hard-drinking recluse of the riverside who sings sweetly and fights hard"
+  ],
+  "themes": [
+   "outlawry",
+   "loyalty",
+   "justice",
+   "mischief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A wager in the greenwood",
+    "recap": "An eighteen-year-old Robin sets out for an archery match and is taunted by a party of foresters feasting under an oak.",
+    "note": "",
+    "anchor": "When Robin was a youth of eighteen, stout of sinew and bold of heart"
+   },
+   {
+    "i": 1,
+    "label": "The stranger on the bridge",
+    "recap": "Hunting for adventure, Robin meets a very tall stranger at a narrow log bridge and neither will stand aside.",
+    "note": "",
+    "anchor": "At last he took a road by the forest skirts, a bypath that dipped"
+   },
+   {
+    "i": 2,
+    "label": "A warrant nobody wants",
+    "recap": "The Sheriff's messenger rides to Lincoln and stops at an inn where a loud, thirsty tinker is drinking with foresters.",
+    "note": "",
+    "anchor": "Bright shone the sun upon the dusty highway that led from Nottingham to"
+   },
+   {
+    "i": 3,
+    "label": "Shooting for the golden arrow",
+    "recap": "The best bowmen in England gather at Nottingham for the Sheriff's grand match and its glittering prize.",
+    "note": "",
+    "anchor": "Across the range from where the seats for the better folk were raised"
+   },
+   {
+    "i": 4,
+    "label": "A cart and a halter",
+    "recap": "One of Robin's men is brought out of Nottingham castle in a cart with a rope about his neck while the town looks on.",
+    "note": "",
+    "anchor": "The sun was low in the western sky when a bugle note sounded from"
+   },
+   {
+    "i": 5,
+    "label": "Robin turns butcher",
+    "recap": "Restless after a quiet year in the forest, Robin walks out to the highroad and falls in with a young butcher bound for market.",
+    "note": "",
+    "anchor": "At last he began to fret at his confinement; so one day he"
+   },
+   {
+    "i": 6,
+    "label": "Seeking the curtal friar",
+    "recap": "Robin arms himself in mail beneath his Lincoln green and rides out with four men to find a famously stout riverside friar.",
+    "note": "",
+    "anchor": "Then straightway Robin Hood donned a fine steel coat of chain mail, over which"
+   },
+   {
+    "i": 7,
+    "label": "A page from London",
+    "recap": "A richly dressed boy on a white horse rides down into Nottinghamshire carrying the Queen's business with him.",
+    "note": "",
+    "anchor": "Along the road a youth came riding upon a fair milk-white barb, and the"
+   },
+   {
+    "i": 8,
+    "label": "The King comes to town",
+    "recap": "Nottingham throws up arches and banners and builds a throne in the Guild Hall for a royal visit.",
+    "note": "",
+    "anchor": "And now came more bustle than ever; a great running hither and thither"
+   },
+   {
+    "i": 9,
+    "label": "Parting on the path",
+    "recap": "Robin and Little John split up to seek separate adventures, and Robin walks on alone down a shaded forest road.",
+    "note": "",
+    "anchor": "Little John, with threescore yeomen at his heels, had also gone forth that morning"
+   },
+   {
+    "i": 10,
+    "label": "The teller draws back",
+    "recap": "The storyteller pauses to warn that the merry days are over, then turns to Robin's last return to Sherwood.",
+    "note": "",
+    "anchor": "And now, dear friend, you who have journeyed with me in all these merry"
+   }
+  ]
+ }
+}

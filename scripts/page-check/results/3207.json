@@ -1,0 +1,529 @@
+{
+ "id": "3207",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Many chapter titles were cut off. Part 35 was mislabelled as a conclusion and had no note. Part 38's note described the segment instead of the book. Part 15's note gave the wrong range of laws.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the chapter gives laws three to nineteen, not three to nine",
+   "index": 15,
+   "part_field": "note",
+   "old": "Sets out laws three to nine, from keeping covenants to the ninth law against pride.",
+   "new": "Sets out the further laws of nature, from keeping covenants to equity and arbitration, and calls them the true moral philosophy.",
+   "anchor": "CHAPTER XV. OF OTHER LAWES OF NATURE The Third Law"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "not a conclusion to the book, just the rest of chapter XXXIV",
+   "index": 35,
+   "part_field": "label",
+   "old": "Conclusion — To Men That Understand The Signification Of These Words,",
+   "new": "Chapter XXXIV, continued",
+   "anchor": "conclusion. To men that understand the signification of these words,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note missing",
+   "index": 35,
+   "part_field": "note",
+   "old": "",
+   "new": "Finishes the chapter on what angel and inspiration mean in scripture.",
+   "anchor": "conclusion. To men that understand the signification of these words,"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "talks about the segment instead of the book",
+   "index": 38,
+   "part_field": "note",
+   "old": "Begins defining miracles and explaining how men are deceived by false ones; the segment ends mid-chapter.",
+   "new": "Defines miracles and what they are for, and explains how men are deceived by false ones.",
+   "anchor": "CHAPTER XXXVII. OF MIRACLES, AND THEIR USE A Miracle Is"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 8,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter VIII — Of The Vertues Commonly Called Intellectual; And Their Contrary Defects"
+  },
+  {
+   "field": "part",
+   "index": 13,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIII — Of The Naturall Condition Of Mankind, As Concerning Their Felicity, And Misery"
+  },
+  {
+   "field": "part",
+   "index": 17,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XVII — Of The Causes, Generation, And Definition Of A Common-Wealth"
+  },
+  {
+   "field": "part",
+   "index": 19,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XIX — Of The Severall Kinds Of Common-Wealth By Institution, And Of Succession To The Soveraigne Power"
+  },
+  {
+   "field": "part",
+   "index": 29,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXIX — Of Those Things That Weaken, Or Tend To The Dissolution Of A Common-Wealth"
+  },
+  {
+   "field": "part",
+   "index": 33,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXXIII — Of The Number, Antiquity, Scope, Authority, And Interpreters Of The Books Of Holy Scripture"
+  },
+  {
+   "field": "part",
+   "index": 34,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXXIV — Of The Signification Of Spirit, Angel, And Inspiration In The Books Of Holy Scripture"
+  },
+  {
+   "field": "part",
+   "index": 36,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXXV — Of The Signification In Scripture Of Kingdome Of God, Of Holy, Sacred, And Sacrament"
+  },
+  {
+   "field": "part",
+   "index": 39,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XXXVIII — Of The Signification In Scripture Of Eternall Life, Hell, Salvation, The World To Come, And Redemption"
+  },
+  {
+   "field": "part",
+   "index": 41,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XL — Of The Rights Of The Kingdome Of God, In Abraham, Moses, High Priests, And The Kings Of Judah"
+  },
+  {
+   "field": "part",
+   "index": 44,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XLIII — Of What Is Necessary For A Mans Reception Into The Kingdome Of Heaven"
+  },
+  {
+   "field": "part",
+   "index": 45,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XLIV — Of Spirituall Darknesse From Misinterpretation Of Scripture"
+  },
+  {
+   "field": "part",
+   "index": 46,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XLV — Of Daemonology, And Other Reliques Of The Religion Of The Gentiles"
+  },
+  {
+   "field": "part",
+   "index": 48,
+   "part_field": "label",
+   "kind": "broken",
+   "why": "title cut off",
+   "new": "Chapter XLVII — Of The Benefit That Proceedeth From Such Darknesse, And To Whom It Accreweth"
+  }
+ ],
+ "page": {
+  "hook": "Hobbes, writing in Paris, sets out the matter, form and power of a commonwealth, ecclesiastical and civil.",
+  "era": "Paris, France, 1651",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense, formal argument in long sentences with few scenes, reading slowly, though the later attacks on papal power and scholastic teaching are sharper.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "Sovereignty",
+   "Peace",
+   "Law",
+   "Religion",
+   "Obedience"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Likens a commonwealth to an artificial man and sets out the plan of the book.",
+    "anchor": "INTRODUCTION 1. OF SENSE 2. OF IMAGINATION 3. OF THE"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I — Of Sense",
+    "recap": "",
+    "note": "Explains that all thought begins in sense, caused by bodies pressing on our organs.",
+    "anchor": "CHAPTER I. OF SENSE Concerning the Thoughts of man, I"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II — Of Imagination",
+    "recap": "",
+    "note": "Describes imagination as decaying sense, and how it relates to memory, dreams and visions.",
+    "anchor": "CHAPTER II. OF IMAGINATION That when a thing lies still,"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III — Of The Consequence Or Trayne Of Imaginations",
+    "recap": "",
+    "note": "Explains how one thought leads to another, either wandering idly or guided by desire.",
+    "anchor": "CHAPTER III. OF THE CONSEQUENCE OR TRAYNE OF IMAGINATIONS By"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV — Of Speech",
+    "recap": "",
+    "note": "Traces the invention and uses of speech and names, and the abuses that follow.",
+    "anchor": "CHAPTER IV. OF SPEECH Originall Of Speech The Invention of"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V — Of Reason, And Science",
+    "recap": "",
+    "note": "Defines reason as reckoning with names, and science as knowing the consequences of names.",
+    "anchor": "CHAPTER V. OF REASON, AND SCIENCE. Reason What It Is"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI — Of The Interiour Beginnings Of Voluntary Motions",
+    "recap": "",
+    "note": "Explains the passions such as desire, fear and hope, and how the will comes from deliberation.",
+    "anchor": "CHAPTER VI. OF THE INTERIOUR BEGINNINGS OF VOLUNTARY MOTIONS COMMONLY"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII — Of The Ends Or Resolutions Of Discourse",
+    "recap": "",
+    "note": "Separates opinion, belief and conscience, and says how reasoning comes to an end.",
+    "anchor": "CHAPTER VII. OF THE ENDS OR RESOLUTIONS OF DISCOURSE Of"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII — Of The Vertues Commonly Called Intellectual; And Their",
+    "recap": "",
+    "note": "Describes wit, judgement and prudence, and how excess passion becomes madness.",
+    "anchor": "CHAPTER VIII. OF THE VERTUES COMMONLY CALLED INTELLECTUAL; AND THEIR"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX — Of The Severall Subjects Of Knowledge",
+    "recap": "",
+    "note": "Divides knowledge into fact and consequence, with a table of the sciences.",
+    "anchor": "CHAPTER IX. OF THE SEVERALL SUBJECTS OF KNOWLEDGE There are"
+   },
+   {
+    "i": 10,
+    "label": "Chapter X — Of Power, Worth, Dignity, Honour And Worthiness",
+    "recap": "",
+    "note": "Defines power, worth and honour, and what counts as honouring or dishonouring another.",
+    "anchor": "CHAPTER X. OF POWER, WORTH, DIGNITY, HONOUR AND WORTHINESS Power"
+   },
+   {
+    "i": 11,
+    "label": "Chapter XI — Of The Difference Of Manners",
+    "recap": "",
+    "note": "Argues that a restless desire for power is general to mankind and gives the causes of discord.",
+    "anchor": "CHAPTER XI. OF THE DIFFERENCE OF MANNERS What Is Here"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XII — Of Religion",
+    "recap": "",
+    "note": "Traces religion to fear and ignorance of causes, and how lawgivers and priests shaped it.",
+    "anchor": "CHAPTER XII. OF RELIGION Religion, In Man Onely Seeing there"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XIII — Of The Naturall Condition Of Mankind,",
+    "recap": "",
+    "note": "Argues men are equal in faculties, and that without a common power they live in war.",
+    "anchor": "CHAPTER XIII. OF THE NATURALL CONDITION OF MANKIND, AS CONCERNING"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIV — Of The First And Second Naturall Lawes, And Of Contracts",
+    "recap": "",
+    "note": "Defines natural right and the first two laws of nature, seeking peace and laying down right.",
+    "anchor": "CHAPTER XIV. OF THE FIRST AND SECOND NATURALL LAWES, AND"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XV — Of Other Lawes Of Nature",
+    "recap": "",
+    "note": "Sets out laws three to nine, from keeping covenants to the ninth law against pride.",
+    "anchor": "CHAPTER XV. OF OTHER LAWES OF NATURE The Third Law"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XVI — Of Persons, Authors, And Things Personated",
+    "recap": "",
+    "note": "Persons, authors, and things personated: who may act for whom, and who answers for the act.",
+    "anchor": "CHAPTER XVI. OF PERSONS, AUTHORS, AND THINGS PERSONATED A Person"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVII — Of The Causes, Generation, And Definition Of A",
+    "recap": "",
+    "note": "Causes and definition of a commonwealth: men give their power to one sovereign to keep the peace.",
+    "anchor": "CHAPTER XVII. OF THE CAUSES, GENERATION, AND DEFINITION OF A"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVIII — Of The Rights Of Soveraignes By Institution",
+    "recap": "",
+    "note": "Rights of a sovereign by institution: the sovereign's powers are indivisible and cannot be forfeited.",
+    "anchor": "CHAPTER XVIII. OF THE RIGHTS OF SOVERAIGNES BY INSTITUTION The"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XIX — Of The Severall Kinds Of Common-Wealth By Institution,",
+    "recap": "",
+    "note": "Kinds of commonwealth: monarchy, democracy and aristocracy, and how the sovereign power passes on.",
+    "anchor": "CHAPTER XIX. OF THE SEVERALL KINDS OF COMMON-WEALTH BY INSTITUTION,"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XX — Of Dominion Paternall And Despoticall",
+    "recap": "",
+    "note": "Paternal and despotical dominion: how authority over children and conquered people arises from consent.",
+    "anchor": "CHAPTER XX. OF DOMINION PATERNALL AND DESPOTICALL A Common-wealth by"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XXI — Of The Liberty Of Subjects",
+    "recap": "",
+    "note": "Liberty of subjects: what they may refuse, such as self-harm and fighting, and where the law is silent.",
+    "anchor": "CHAPTER XXI. OF THE LIBERTY OF SUBJECTS Liberty What Liberty,"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXII — Of Systemes Subject, Politicall, And Private",
+    "recap": "",
+    "note": "Systems of people: lawful and unlawful bodies, public and private leagues, and factions.",
+    "anchor": "CHAPTER XXII. OF SYSTEMES SUBJECT, POLITICALL, AND PRIVATE The Divers"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXIII — Of The Publique Ministers Of Soveraign Power",
+    "recap": "",
+    "note": "Public ministers: those who serve the commonwealth's office, such as treasurers, judges and envoys.",
+    "anchor": "CHAPTER XXIII. OF THE PUBLIQUE MINISTERS OF SOVERAIGN POWER In"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIV — Of The Nutrition, And Procreation Of A Common-Wealth",
+    "recap": "",
+    "note": "Nutrition and procreation of a commonwealth: distribution of land and goods, money, and colonies.",
+    "anchor": "CHAPTER XXIV. OF THE NUTRITION, AND PROCREATION OF A COMMON-WEALTH"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXV — Of Counsell",
+    "recap": "",
+    "note": "Of counsel: how counsel differs from command, and what makes a good counsellor.",
+    "anchor": "CHAPTER XXV. OF COUNSELL Counsell What How fallacious it is"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXVI — Of Civill Lawes",
+    "recap": "",
+    "note": "Civil laws: only the sovereign makes law, and laws must be made known and interpreted by authority.",
+    "anchor": "CHAPTER XXVI. OF CIVILL LAWES Civill Law what By CIVILL"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXVII — Of Crimes, Excuses, And Extenuations",
+    "recap": "",
+    "note": "Crimes, excuses, and extenuations: sin, crime, ignorance, and fear as causes of wrongdoing.",
+    "anchor": "CHAPTER XXVII. OF CRIMES, EXCUSES, AND EXTENUATIONS Sinne What A"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXVIII — Of Punishments, And Rewards",
+    "recap": "",
+    "note": "Defines punishment and reward, and what makes each just or unjust.",
+    "anchor": "CHAPTER XXVIII. OF PUNISHMENTS, AND REWARDS The Definition Of Punishment"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXIX — Of Those Things That Weaken, Or Tend To The Dissolution Of",
+    "recap": "",
+    "note": "Lists the internal diseases that weaken or dissolve a commonwealth.",
+    "anchor": "CHAPTER XXIX. OF THOSE THINGS THAT WEAKEN, OR TEND TO"
+   },
+   {
+    "i": 30,
+    "label": "Chapter XXX — Of The Office Of The Soveraign Representative",
+    "recap": "",
+    "note": "Sets out the sovereign's duties: teaching, justice, taxes, poor relief, laws and counsellors.",
+    "anchor": "CHAPTER XXX. OF THE OFFICE OF THE SOVERAIGN REPRESENTATIVE The"
+   },
+   {
+    "i": 31,
+    "label": "Chapter XXXI — Of The Kingdome Of God By Nature",
+    "recap": "",
+    "note": "Argues that God rules all men by his power and by natural reason.",
+    "anchor": "CHAPTER XXXI. OF THE KINGDOME OF GOD BY NATURE The"
+   },
+   {
+    "i": 32,
+    "label": "Chapter XXXII — Of The Principles Of Christian Politiques",
+    "recap": "",
+    "note": "Argues that scripture and revelation are the basis of a Christian commonwealth's rights and duties.",
+    "anchor": "CHAPTER XXXII. OF THE PRINCIPLES OF CHRISTIAN POLITIQUES The Word"
+   },
+   {
+    "i": 33,
+    "label": "Chapter XXXIII — Of The Number, Antiquity, Scope, Authority, And",
+    "recap": "",
+    "note": "Examines which books are scripture, who wrote them and when, and by what authority they bind.",
+    "anchor": "CHAPTER XXXIII. OF THE NUMBER, ANTIQUITY, SCOPE, AUTHORITY, AND INTERPRETERS"
+   },
+   {
+    "i": 34,
+    "label": "Chapter XXXIV — Of The Signification Of Spirit, Angel, And Inspiration In",
+    "recap": "",
+    "note": "Works out what spirit, angel and inspiration mean in scripture, as against ghosts.",
+    "anchor": "CHAPTER XXXIV. OF THE SIGNIFICATION OF SPIRIT, ANGEL, AND INSPIRATION"
+   },
+   {
+    "i": 35,
+    "label": "Conclusion — To Men That Understand The Signification Of These Words,",
+    "recap": "",
+    "note": "",
+    "anchor": "conclusion. To men that understand the signification of these words,"
+   },
+   {
+    "i": 36,
+    "label": "Chapter XXXV — Of The Signification In Scripture Of Kingdome Of God, Of",
+    "recap": "",
+    "note": "Explains the kingdom of God as a real civil kingdom, and the meaning of holy, sacred and sacrament.",
+    "anchor": "CHAPTER XXXV. OF THE SIGNIFICATION IN SCRIPTURE OF KINGDOME OF"
+   },
+   {
+    "i": 37,
+    "label": "Chapter XXXVI — Of The Word Of God, And Of Prophets",
+    "recap": "",
+    "note": "Explains the senses of word of God and prophet, and how God spoke to prophets.",
+    "anchor": "CHAPTER XXXVI. OF THE WORD OF GOD, AND OF PROPHETS"
+   },
+   {
+    "i": 38,
+    "label": "Chapter XXXVII — Of Miracles, And Their Use",
+    "recap": "",
+    "note": "Begins defining miracles and explaining how men are deceived by false ones; the segment ends mid-chapter.",
+    "anchor": "CHAPTER XXXVII. OF MIRACLES, AND THEIR USE A Miracle Is"
+   },
+   {
+    "i": 39,
+    "label": "Chapter XXXVIII — Of The Signification In Scripture Of Eternall Life,",
+    "recap": "",
+    "note": "Eternal life, hell and salvation in Scripture: where the faithful will live.",
+    "anchor": "CHAPTER XXXVIII. OF THE SIGNIFICATION IN SCRIPTURE OF ETERNALL LIFE,"
+   },
+   {
+    "i": 40,
+    "label": "Chapter XXXIX — Of The Signification In Scripture Of The Word Church",
+    "recap": "",
+    "note": "What the word church means in Scripture, and when a church is one body that can command under a sovereign.",
+    "anchor": "CHAPTER XXXIX. OF THE SIGNIFICATION IN SCRIPTURE OF THE WORD"
+   },
+   {
+    "i": 41,
+    "label": "Chapter XL — Of The Rights Of The Kingdome Of God, In Abraham, Moses,",
+    "recap": "",
+    "note": "How God's kingdom was ruled through Abraham, Moses, the high priests and the kings.",
+    "anchor": "CHAPTER XL OF THE RIGHTS OF THE KINGDOME OF GOD,"
+   },
+   {
+    "i": 42,
+    "label": "Chapter XLI — Of The Office Of Our Blessed Saviour",
+    "recap": "",
+    "note": "Christ's three offices as redeemer, teacher and king, and why his kingdom waits for judgment.",
+    "anchor": "CHAPTER XLI. OF THE OFFICE OF OUR BLESSED SAVIOUR Three"
+   },
+   {
+    "i": 43,
+    "label": "Chapter XLII — Of Power Ecclesiasticall",
+    "recap": "",
+    "note": "The church's power to teach and excommunicate, how Scripture became law, and a reply to Bellarmine.",
+    "anchor": "CHAPTER XLII. OF POWER ECCLESIASTICALL For the understanding of POWER"
+   },
+   {
+    "i": 44,
+    "label": "Chapter XLIII — Of What Is Necessary For A Mans Reception Into The",
+    "recap": "",
+    "note": "Faith in Christ and obedience are what salvation requires, and the civil sovereign must be obeyed.",
+    "anchor": "CHAPTER XLIII. OF WHAT IS NECESSARY FOR A MANS RECEPTION"
+   },
+   {
+    "i": 45,
+    "label": "Chapter XLIV — Of Spirituall Darknesse From Misinterpretation Of",
+    "recap": "",
+    "note": "Spiritual darkness from misreading Scripture, pagan demonology, vain philosophy and false traditions.",
+    "anchor": "CHAPTER XLIV. OF SPIRITUALL DARKNESSE FROM MISINTERPRETATION OF SCRIPTURE The"
+   },
+   {
+    "i": 46,
+    "label": "Chapter XLV — Of Daemonology, And Other Reliques Of The Religion Of The",
+    "recap": "",
+    "note": "Ghosts, exorcisms, image worship and saints traced to pagan custom and misread texts.",
+    "anchor": "CHAPTER XLV. OF DAEMONOLOGY, AND OTHER RELIQUES OF THE RELIGION"
+   },
+   {
+    "i": 47,
+    "label": "Chapter XLVI — Of Darknesse From Vain Philosophy, And Fabulous Traditions",
+    "recap": "",
+    "note": "Attacks scholastic philosophy, the universities and legends that confuse people about obedience.",
+    "anchor": "CHAPTER XLVI. OF DARKNESSE FROM VAIN PHILOSOPHY, AND FABULOUS TRADITIONS"
+   },
+   {
+    "i": 48,
+    "label": "Chapter XLVII — Of The Benefit That Proceedeth From Such Darknesse, And",
+    "recap": "",
+    "note": "Asks who profits from these doctrines, names the Roman and Presbyterian clergy, and ends the work.",
+    "anchor": "CHAPTER XLVII. OF THE BENEFIT THAT PROCEEDETH FROM SUCH DARKNESSE,"
+   }
+  ]
+ }
+}

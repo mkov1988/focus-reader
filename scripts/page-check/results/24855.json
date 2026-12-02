@@ -1,0 +1,289 @@
+{
+ "id": "24855",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Empty pacing line filled; four mid-chapter part titles were garbled or carried wrong chapter numbers.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Slow, dense reference reading in plain technical prose, packed with tables, figures and itemized cost data, best taken a chapter at a time."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "garbled title; this continues Chapter IX on forms",
+   "index": 10,
+   "part_field": "label",
+   "old": "Chapter XXI — Despite This Considerable Use Of Metal For Special Forms",
+   "new": "Chapter IX (continued)",
+   "anchor": "Chapter XXI. Despite this considerable use of metal for special"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text is part of Chapter XIII on retaining walls, not VIII",
+   "index": 15,
+   "part_field": "label",
+   "old": "Chapter VIII",
+   "new": "Chapter XIII (continued)",
+   "anchor": "Chapter VIII. ~WALLS IN TRENCH.~--In canal excavation, in subway work"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "mid-chapter cost data still in Chapter XIII",
+   "index": 16,
+   "part_field": "label",
+   "old": "Section 14",
+   "new": "Chapter XIII (continued)",
+   "anchor": "Section 14. The total cost of concrete on Section 15"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text continues Chapter XIX on buildings, not IV",
+   "index": 23,
+   "part_field": "label",
+   "old": "Chapter IV",
+   "new": "Chapter XIX (continued)",
+   "anchor": "Chapter IV. [Illustration: Fig. 218--Bucket Hoist for Building Work (Ransome).]"
+  }
+ ],
+ "page": {
+  "hook": "A 1908 handbook on the methods and costs of selecting, mixing and placing concrete, arranged by type of work.",
+  "era": "United States, 1908",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "construction",
+   "concrete",
+   "costs",
+   "engineering",
+   "materials"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "",
+    "anchor": "PREFACE. How best to perform construction work and what it"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Types of cement, and how Portland, natural and slag cement differ.",
+    "anchor": "CHAPTER I. METHODS AND COST OF SELECTING AND PREPARING MATERIALS FOR CONCRETE. Concrete"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Proportioning concrete by volume, voids in sand and stone, and mix tables.",
+    "anchor": "CHAPTER II. THEORY AND PRACTICE OF PROPORTIONING CONCRETE. American engineers"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Making and placing concrete by hand: stock piles, mixing boards, barrows, labor.",
+    "anchor": "CHAPTER III. METHODS AND COST OF MAKING AND PLACING CONCRETE"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Making and placing concrete by machine: plant layout, conveyors, mixer types.",
+    "anchor": "CHAPTER IV. METHODS AND COST OF MAKING AND PLACING CONCRETE BY MACHINE. The"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Depositing concrete under water with buckets, bags and tremies, with costs.",
+    "anchor": "CHAPTER V. METHODS AND COST OF DEPOSITING CONCRETE UNDER WATER AND OF SUBAQUEOUS GROUTING. Mixed concrete"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Rubble concrete with large stones, and asphaltic concrete, with examples.",
+    "anchor": "CHAPTER VI. METHODS AND COST OF MAKING AND USING RUBBLE AND ASPHALTIC CONCRETE. Two kinds of"
+   },
+   {
+    "i": 7,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Pouring concrete in freezing weather: salt, heating materials, housing the work.",
+    "anchor": "CHAPTER VII. METHODS AND COST OF LAYING CONCRETE IN FREEZING WEATHER. Reinforced concrete"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Finishing concrete surfaces: causes of blemishes, facings, washes and etching.",
+    "anchor": "CHAPTER VIII. METHODS AND COST OF FINISHING CONCRETE SURFACES. Good"
+   },
+   {
+    "i": 9,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Wood form construction, lumber sizes, form design, removal times and costs.",
+    "anchor": "CHAPTER IX. METHODS AND COST OF FORM CONSTRUCTION. Concrete being"
+   },
+   {
+    "i": 10,
+    "label": "Chapter XXI — Despite This Considerable Use Of Metal For Special Forms",
+    "recap": "",
+    "note": "Continues form work: design effects on forms, metal forms and form costs.",
+    "anchor": "Chapter XXI. Despite this considerable use of metal for special"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Concrete piles and piers: cast-in-place systems and molded driven piles.",
+    "anchor": "CHAPTER X. METHODS AND COST OF CONCRETE PILE AND PIER CONSTRUCTION FOR FOUNDATIONS."
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Heavy work for forts, locks, dams and breakwaters, with plant and costs.",
+    "anchor": "CHAPTER XI. METHODS AND COST OF HEAVY CONCRETE WORK IN FORTIFICATIONS, LOCKS, DAMS, BREAKWATERS AND PIERS. The construction problem"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Piers and abutments for bridges: forms, derricks, and sample projects.",
+    "anchor": "CHAPTER XII. METHODS AND COST OF CONSTRUCTING BRIDGE PIERS AND ABUTMENTS. The construction"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Retaining walls: plain versus reinforced sections and their comparative costs.",
+    "anchor": "CHAPTER XIII. METHODS AND COST OF CONSTRUCTING RETAINING WALLS. Concrete"
+   },
+   {
+    "i": 15,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Walls built in trenches, with mixing and placing costs for canal and subway work.",
+    "anchor": "Chapter VIII. ~WALLS IN TRENCH.~--In canal excavation, in subway work"
+   },
+   {
+    "i": 16,
+    "label": "Section 14",
+    "recap": "",
+    "note": "Cost comparison of two quarried-stone concrete sections, with cement prices.",
+    "anchor": "Section 14. The total cost of concrete on Section 15"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Pavement foundations: mixes, stock piles, hand and machine mixing, haulage.",
+    "anchor": "CHAPTER XIV. METHODS AND COST OF CONSTRUCTING CONCRETE FOUNDATIONS FOR PAVEMENTS. Contractor's skill"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Sidewalks, concrete pavement, and curb and gutter: methods and costs.",
+    "anchor": "CHAPTER XV. METHODS AND COST OF CONSTRUCTING SIDEWALKS, PAVEMENTS AND CURB AND GUTTER. Next to pavement"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Lining tunnels and subways, including traveling forms and relining old tunnels.",
+    "anchor": "CHAPTER XVI. METHODS AND COST OF LINING TUNNELS AND SUBWAYS. [Illustration: Fig. 126.--Section"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "Arch and girder bridges: centers, mixing plants, and built examples.",
+    "anchor": "CHAPTER XVII. METHODS AND COST OF CONSTRUCTING ARCH AND GIRDER BRIDGES. The construction"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Culverts: box and arch types, with mixer and placing costs.",
+    "anchor": "CHAPTER XVIII. METHODS AND COST OF CULVERT CONSTRUCTION. Culvert work"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Reinforced concrete buildings: forms, reinforcement, and mixing and placing.",
+    "anchor": "CHAPTER XIX. METHODS AND COST OF REINFORCED CONCRETE BUILDING CONSTRUCTION. If we set"
+   },
+   {
+    "i": 23,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Building plant for a nine-story store: hoists, runways and wheelbarrow gangs.",
+    "anchor": "Chapter IV. [Illustration: Fig. 218--Bucket Hoist for Building Work (Ransome).]"
+   },
+   {
+    "i": 24,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Separately molded columns, girders and wall blocks, and what they cost.",
+    "anchor": "CHAPTER XX. METHOD AND COST OF BUILDING CONSTRUCTION OF SEPARATELY MOLDED MEMBERS. This"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Aqueducts and sewers: forms, traveling centers, metal forms and pipe.",
+    "anchor": "CHAPTER XXI. METHODS AND COST OF AQUEDUCT AND SEWER CONSTRUCTION. Aqueducts and sewers"
+   },
+   {
+    "i": 26,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Reservoirs, tanks, standpipes and silos: forms, roofs and watertightness.",
+    "anchor": "CHAPTER XXII. METHODS AND COST OF CONSTRUCTING RESERVOIRS AND TANKS. Floor, wall and"
+   },
+   {
+    "i": 27,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Ornamental work: molds, specialist molding, and simple paneling.",
+    "anchor": "CHAPTER XXIII. METHODS AND COST OF CONSTRUCTING ORNAMENTAL WORK. The"
+   },
+   {
+    "i": 28,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Drilling and blasting concrete, and miscellaneous costs and machine data.",
+    "anchor": "CHAPTER XXIV. MISCELLANEOUS DATA ON MATERIALS, MACHINES AND COSTS. The"
+   },
+   {
+    "i": 29,
+    "label": "Chapter XXV",
+    "recap": "",
+    "note": "Waterproofing concrete structures: methods, and why results remain uncertain.",
+    "anchor": "CHAPTER XXV. METHODS AND COST OF WATERPROOFING CONCRETE STRUCTURES. Resistance"
+   }
+  ]
+ }
+}

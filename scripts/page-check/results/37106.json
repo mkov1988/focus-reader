@@ -1,0 +1,237 @@
+{
+ "id": "37106",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several recaps told how their parts end, Beth's death was signalled in a title, and two recaps did not match where their parts begin.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "The girls give their Christmas breakfast to a starving family, and are rewarded by their rich neighbor Mr Laurence.",
+   "new": "On a poor Christmas morning, Marmee asks the girls to give their own breakfast to a starving family nearby.",
+   "anchor": "Jo was the first to wake in the gray dawn of Christmas"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the burning, the ice accident and the reconciliation",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Jo's hot temper flares when Amy burns her manuscript, and a near-drowning on the ice teaches Jo to forgive.",
+   "new": "Left out of an outing, Amy vows revenge on Jo, and Jo's hot temper is about to be badly tested.",
+   "anchor": "Girls, where are you going? asked Amy"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals Beth's illness that comes at the part's end",
+   "index": 5,
+   "part_field": "recap",
+   "old": "While Marmee is away, gentle Beth catches scarlet fever from the poor family she has been visiting.",
+   "new": "With Marmee away, the sisters' good resolutions slip, and only Beth keeps faithfully visiting the poor Hummel family.",
+   "anchor": "For a week the amount of virtue in the old house"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after the crisis has passed",
+   "index": 6,
+   "part_field": "label",
+   "old": "Dark Days",
+   "new": "Waiting for Marmee",
+   "anchor": "Before the girls could believe the happy truth, the doctor came"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with Beth already out of danger",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Beth's fever worsens and the anxious sisters keep vigil until the crisis at last breaks.",
+   "new": "With Beth past the worst, the worn-out household quiets down and waits anxiously for Marmee to come home.",
+   "anchor": "Before the girls could believe the happy truth, the doctor came"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "Beth is said to seem well here, and the recap gives away Jo's decision",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Fearful for the fading Beth and dodging Laurie's deepening love, Jo decides to go away to New York.",
+   "new": "Marmee asks Jo to find out what secretly troubles Beth, while Laurie's growing feelings for Jo leave her uneasy.",
+   "anchor": "Jo, I'm anxious about Beth"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals Jo's refusal and Laurie's departure",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Laurie pours out his love to Jo, who gently refuses him, and he leaves heartbroken for Europe.",
+   "new": "Laurie graduates with honor and comes home with a question he has long meant to put to Jo.",
+   "anchor": "Whatever his motive might have been"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "the title shown in advance signals Beth's death",
+   "index": 12,
+   "part_field": "label",
+   "old": "The Valley of the Shadow",
+   "new": "Beth's Room",
+   "anchor": "When the first bitterness was over"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends",
+   "index": 12,
+   "part_field": "recap",
+   "old": "Surrounded by love, gentle Beth slips quietly away, and the family learns to live with the loss.",
+   "new": "Knowing Beth's time may be short, the family gathers close to make her last year a happy one.",
+   "anchor": "When the first bitterness was over"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Bhaer's rainy visit comes later; text opens with Jo alone at dusk",
+   "index": 13,
+   "part_field": "recap",
+   "old": "Professor Bhaer comes calling in the rain, and Jo finds the love she did not expect.",
+   "new": "Alone at dusk on the eve of her birthday, Jo broods over Beth's absence and her fears of a lonely future.",
+   "anchor": "Jo was alone in the twilight, lying on the old sofa"
+  }
+ ],
+ "page": {
+  "hook": "Four sisters, one shabby house and a war on: small quarrels and smaller triumphs that somehow add up to a life.",
+  "era": "1860s New England, Civil War",
+  "voice": "third-person",
+  "moods": [
+   "cozy",
+   "contemplative",
+   "tragic"
+  ],
+  "pacing": "Episodic and gentle, a chapter to each small lesson or outing; the second half slows into domestic detail, letters from abroad and long stretches of quiet.",
+  "pace": 2,
+  "cast": [
+   "Meg March: the eldest, pretty and quietly hungry for silk dresses and pleasant company, teaching other people's children.",
+   "Jo March: fifteen, bookish and hot-tempered, hides in the garret with apples and a manuscript and hates being called Josephine.",
+   "Beth March: shy and homebound, happiest at the piano, at the sewing basket, and out of sight.",
+   "Amy March: the youngest, an artist in training with a weakness for fine words and finer drawing pencils.",
+   "Marmee: their mother, warm and firm, holding a poor house together while their father is away with the army.",
+   "Laurie: the rich, lonely boy next door, eager to be adopted by a household full of girls."
+  ],
+  "themes": [
+   "family",
+   "ambition",
+   "duty",
+   "growing-up"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Playing Pilgrims",
+    "recap": "The four March sisters, poor while their father is away at war, resolve to bear their lot cheerfully one Christmas.",
+    "note": "",
+    "anchor": "Christmas won't be Christmas without any presents"
+   },
+   {
+    "i": 1,
+    "label": "A Merry Christmas",
+    "recap": "The girls give their Christmas breakfast to a starving family, and are rewarded by their rich neighbor Mr Laurence.",
+    "note": "",
+    "anchor": "Jo was the first to wake in the gray dawn of Christmas"
+   },
+   {
+    "i": 2,
+    "label": "The Laurence Boy",
+    "recap": "At a New Year's dance Jo strikes up a warm friendship with the Laurences' shy grandson, Laurie.",
+    "note": "",
+    "anchor": "Jo! Jo! where are you? cried Meg"
+   },
+   {
+    "i": 3,
+    "label": "Jo Meets Apollyon",
+    "recap": "Jo's hot temper flares when Amy burns her manuscript, and a near-drowning on the ice teaches Jo to forgive.",
+    "note": "",
+    "anchor": "Girls, where are you going? asked Amy"
+   },
+   {
+    "i": 4,
+    "label": "A Telegram",
+    "recap": "A telegram brings word that Mr March is gravely ill, and Marmee hurries away to nurse him at the front.",
+    "note": "",
+    "anchor": "Your husband is very ill. Come at once"
+   },
+   {
+    "i": 5,
+    "label": "Little Faithful",
+    "recap": "While Marmee is away, gentle Beth catches scarlet fever from the poor family she has been visiting.",
+    "note": "",
+    "anchor": "For a week the amount of virtue in the old house"
+   },
+   {
+    "i": 6,
+    "label": "Dark Days",
+    "recap": "Beth's fever worsens and the anxious sisters keep vigil until the crisis at last breaks.",
+    "note": "",
+    "anchor": "Before the girls could believe the happy truth, the doctor came"
+   },
+   {
+    "i": 7,
+    "label": "Pleasant Meadows",
+    "recap": "Mr March comes safely home for Christmas, and the recovered family is joyfully reunited.",
+    "note": "",
+    "anchor": "Like sunshine after storm were the peaceful weeks"
+   },
+   {
+    "i": 8,
+    "label": "The First Wedding",
+    "recap": "Eldest sister Meg marries the steady John Brooke in a simple wedding at home.",
+    "note": "",
+    "anchor": "The June roses over the porch"
+   },
+   {
+    "i": 9,
+    "label": "Literary Lessons",
+    "recap": "Jo sells her first stories and tastes the thrill and the pitfalls of being a published writer.",
+    "note": "",
+    "anchor": "Fortune suddenly smiled upon Jo"
+   },
+   {
+    "i": 10,
+    "label": "Tender Troubles",
+    "recap": "Fearful for the fading Beth and dodging Laurie's deepening love, Jo decides to go away to New York.",
+    "note": "",
+    "anchor": "Jo, I'm anxious about Beth"
+   },
+   {
+    "i": 11,
+    "label": "Heartache",
+    "recap": "Laurie pours out his love to Jo, who gently refuses him, and he leaves heartbroken for Europe.",
+    "note": "",
+    "anchor": "Whatever his motive might have been"
+   },
+   {
+    "i": 12,
+    "label": "The Valley of the Shadow",
+    "recap": "Surrounded by love, gentle Beth slips quietly away, and the family learns to live with the loss.",
+    "note": "",
+    "anchor": "When the first bitterness was over"
+   },
+   {
+    "i": 13,
+    "label": "Surprises",
+    "recap": "Professor Bhaer comes calling in the rain, and Jo finds the love she did not expect.",
+    "note": "",
+    "anchor": "Jo was alone in the twilight, lying on the old sofa"
+   }
+  ]
+ }
+}

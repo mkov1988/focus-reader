@@ -1,0 +1,136 @@
+{
+ "id": "51143",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 9's title and recap described the artillery, but the part opens with the 54th Foot's officer roll; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with the 54th Foot, not the artillery",
+   "index": 9,
+   "part_field": "label",
+   "old": "Royal Artillery Troops",
+   "new": "54th West Norfolk Roll",
+   "anchor": "54TH (OR THE WEST NORFOLK) REGIMENT OF FOOT. Rank in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this part opens with the 54th Foot's officer roll, not artillery troops",
+   "index": 9,
+   "part_field": "recap",
+   "old": "The Royal Horse Artillery troops are listed by captain, with footnotes on careers and on the wounds and deaths of several gunners.",
+   "new": "The officer roll of the 54th (West Norfolk) Regiment of Foot, with footnotes on each officer's career.",
+   "anchor": "54TH (OR THE WEST NORFOLK) REGIMENT OF FOOT. Rank in"
+  }
+ ],
+ "page": {
+  "hook": "A roll call of British officers at Waterloo, each with biographical notes, obituaries and anecdotes.",
+  "era": "Waterloo, Belgium, June 1815",
+  "voice": "other",
+  "moods": [
+   "grim",
+   "contemplative"
+  ],
+  "pacing": "Dry and list-driven, with dense abbreviations and rolls of officers that read slowly, relieved only by occasional vivid anecdotes and quotations from eyewitnesses.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "war",
+   "duty",
+   "courage",
+   "remembrance",
+   "regiments"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface to Second Edition",
+    "recap": "The editor explains that this 1904 edition adds new information from officers' relatives and a new list of rank-and-file men who were later commissioned.",
+    "note": "",
+    "anchor": "Time does not diminish the interest of Waterloo, for that"
+   },
+   {
+    "i": 1,
+    "label": "Introduction to First Edition",
+    "recap": "Sets out the British fear of Napoleon and the mixed Anglo-German army Wellington assembled for the 1815 campaign.",
+    "note": "",
+    "anchor": "Never since the days of Oliver Cromwell had any name"
+   },
+   {
+    "i": 2,
+    "label": "Editor's Notes on the List",
+    "recap": "The editor admits possible omissions, describes his sources, and compares Wellington and Napoleon as commanders and their armies.",
+    "note": "",
+    "anchor": "In offering this, the first annotated Waterloo Army List, to"
+   },
+   {
+    "i": 3,
+    "label": "Order of Battle",
+    "recap": "The army is laid out by division and brigade as it stood on 18 June 1815, with the cavalry regiments listed first.",
+    "note": "",
+    "anchor": "_As formed in Divisions and Brigades on the 18th June,"
+   },
+   {
+    "i": 4,
+    "label": "Drogheda Light Horse Origins",
+    "recap": "Notes on the Drogheda Light Horse, later the 18th Light Dragoons, from its raising in 1759 to its disbandment in 1821.",
+    "note": "",
+    "anchor": "Known as the “Drogheda Light Horse.” Raised in Ireland by"
+   },
+   {
+    "i": 5,
+    "label": "Foot Guards Grenadier Title",
+    "recap": "Notes on the Foot Guards' designation as grenadiers, granted in 1815 to commemorate the defeat of the French Imperial Guard.",
+    "note": "",
+    "anchor": "By a General Order, dated 29th July, 1815, H.R.H. the"
+   },
+   {
+    "i": 6,
+    "label": "Royal Scots at Quatre Bras",
+    "recap": "Notes on the 3rd Battalion of the Royal Scots and its stand against cavalry attacks at Quatre Bras.",
+    "note": "",
+    "anchor": "The 3rd Batt. of the Royal Scots, which was reduced"
+   },
+   {
+    "i": 7,
+    "label": "Letter from Jones's Memoirs",
+    "recap": "A letter quoted from George Jones's Waterloo Memoirs describes a 42nd Foot major's desperate fight on foot at Quatre Bras.",
+    "note": "",
+    "anchor": "In Capt. George Jones’s _Waterloo Memoirs_ is to be found"
+   },
+   {
+    "i": 8,
+    "label": "Cameron's Highlanders Roll",
+    "recap": "The 92nd Highlanders' officer roll, with notes on each officer's wounds, promotions and deaths after Quatre Bras and Waterloo.",
+    "note": "",
+    "anchor": "“And wild and high the Cameron’s gathering rose, The war-note"
+   },
+   {
+    "i": 9,
+    "label": "Royal Artillery Troops",
+    "recap": "The Royal Horse Artillery troops are listed by captain, with footnotes on careers and on the wounds and deaths of several gunners.",
+    "note": "",
+    "anchor": "54TH (OR THE WEST NORFOLK) REGIMENT OF FOOT. Rank in"
+   },
+   {
+    "i": 10,
+    "label": "Dragoon Muster Roll",
+    "recap": "The 2nd Dragoons' muster roll by troop, marking the men wounded at Waterloo and noting those killed or captured.",
+    "note": "",
+    "anchor": "A TRUE COPY OF THE LIST TRANSMITTED FROM THE HORSE"
+   },
+   {
+    "i": 11,
+    "label": "Heroes and Eyewitnesses",
+    "recap": "Anecdotes of individual heroes, letters from officers and eyewitness reminiscences, closing with an index of officers.",
+    "note": "",
+    "anchor": "Letter from Capt. (aftds. Lt.-Gen.) Alexander Macdonald, R.H.A., to Col."
+   }
+  ]
+ }
+}

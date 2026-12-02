@@ -1,0 +1,125 @@
+{
+ "id": "47530",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 4's recap skipped its opening and gave away Oliver being left behind; the titles of parts 4 and 7 gave away what happens in them.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part opens with Sikes carrying wounded Oliver from pursuers; 'alone' gives away being left behind",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Alone and cold in open country, Oliver is in danger and afraid of what any stranger will make of him.",
+   "new": "Chased through mist and darkness, Sikes carries the wounded Oliver and must decide what to do with the boy.",
+   "anchor": "As Sikes growled forth this imprecation, with the most desperate"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals where Oliver ends up",
+   "index": 4,
+   "part_field": "label",
+   "old": "The Ditch by the Road",
+   "new": "Pursuit in the Mist",
+   "anchor": "As Sikes growled forth this imprecation, with the most desperate"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals how Bumble's scene turns out",
+   "index": 7,
+   "part_field": "label",
+   "old": "Beadle Brought Low",
+   "new": "The Beadle's Parlour",
+   "anchor": "MR. BUMBLE sat in the workhouse parlour, with his eyes moodily fixed on"
+  }
+ ],
+ "page": {
+  "hook": "Oliver learns he will be taken to Bill Sikes that night, then is left alone with a book of crimes.",
+  "era": "London, 1830s thieves' underworld",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "thrilling"
+  ],
+  "pacing": "Fast and eventful in the opening burglary stretch, then slower and talkier, with comic scenes around the beadle and matron.",
+  "pace": 4,
+  "cast": [
+   "Oliver Twist, a young orphan boy kept in a den of thieves",
+   "Fagin, the old receiver who trains boys to steal",
+   "Bill Sikes, a violent housebreaker with a pistol",
+   "Nancy, a young woman who lives with Sikes and fetches Oliver",
+   "Mr. Bumble, the pompous parish beadle of the workhouse",
+   "Mrs. Corney, the workhouse matron"
+  ],
+  "themes": [
+   "crime",
+   "poverty",
+   "innocence",
+   "fear",
+   "greed"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Morning Departure",
+    "recap": "Oliver learns he is to be taken to Sikes's house and fears what the Jew has planned for him.",
+    "note": "",
+    "anchor": "When Oliver awoke in the morning he was a good deal surprised to find"
+   },
+   {
+    "i": 1,
+    "label": "Through the Waking City",
+    "recap": "Sikes marches Oliver across London in the rain, toward a purpose the boy still cannot guess.",
+    "note": "",
+    "anchor": "IT was a cheerless morning when they got into the street"
+   },
+   {
+    "i": 2,
+    "label": "Trouble at the Den",
+    "recap": "Back in the thieves' den, Fagin grows uneasy about the night's work and the people involved in it.",
+    "note": "",
+    "anchor": "WHILE these things were passing in the country workhouse, Mr. Fagin"
+   },
+   {
+    "i": 3,
+    "label": "Fagin Hunts for Sikes",
+    "recap": "Fagin searches the rough quarters of the city for news of Sikes and finds only guarded answers.",
+    "note": "",
+    "anchor": "The old man had gained the street corner before he began to recover"
+   },
+   {
+    "i": 4,
+    "label": "The Ditch by the Road",
+    "recap": "Alone and cold in open country, Oliver is in danger and afraid of what any stranger will make of him.",
+    "note": "",
+    "anchor": "As Sikes growled forth this imprecation, with the most desperate"
+   },
+   {
+    "i": 5,
+    "label": "The Ladies at Breakfast",
+    "recap": "In a quiet country household, two ladies and their friends hear of a disturbance in the night.",
+    "note": "",
+    "anchor": "The younger lady was in the lovely bloom and spring-time of womanhood;"
+   },
+   {
+    "i": 6,
+    "label": "Reunion on the Road",
+    "recap": "Oliver is caught up in strong feeling as old friends and new news meet him in the countryside.",
+    "note": "",
+    "anchor": "IT was almost too much happiness to bear. Oliver felt stunned and stupified by"
+   },
+   {
+    "i": 7,
+    "label": "Beadle Brought Low",
+    "recap": "Mr. Bumble sits gloomily in the workhouse parlour, finding his new married station less comfortable than he expected.",
+    "note": "",
+    "anchor": "MR. BUMBLE sat in the workhouse parlour, with his eyes moodily fixed on"
+   }
+  ]
+ }
+}

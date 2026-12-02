@@ -1,0 +1,90 @@
+{
+ "id": "844",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Act II's recap, and Act III's title and recap, gave away how the plot resolves; the rest is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the engagement clash that Act II builds to",
+   "index": 1,
+   "part_field": "recap",
+   "old": "At the country manor two young women each believe themselves engaged to the same imaginary man named Ernest.",
+   "new": "At Jack's country manor, Cecily dreams of Jack's wicked brother Ernest, and Algernon decides to pay her a visit under that name.",
+   "anchor": "Garden at the Manor House. A flight of grey stone steps"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title hints at how the name question is resolved",
+   "index": 2,
+   "part_field": "label",
+   "old": "Act III: Earnest at Last",
+   "new": "Act III: The Morning-Room",
+   "anchor": "Gwendolen and Cecily are at the window, looking out into the garden"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "says how the final act comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The tangle of names and false identities is untangled, revealing the truth behind the name Ernest.",
+   "new": "Gwendolen and Cecily confront the young men who deceived them, while two engagements hang on a name and on Lady Bracknell's approval.",
+   "anchor": "Gwendolen and Cecily are at the window, looking out into the garden"
+  }
+ ],
+ "page": {
+  "hook": "Two young men invent imaginary relations to escape their duties, then both fiancées turn up at the same country house.",
+  "era": "1890s England",
+  "voice": "play",
+  "moods": [
+   "funny",
+   "romantic",
+   "whimsical"
+  ],
+  "pacing": "Three short acts of almost unbroken epigram; it reads very fast, with barely any description and every line shaped to land a joke.",
+  "pace": 4,
+  "cast": [
+   "Jack Worthing, a solemn country gentleman who becomes somebody rather different whenever he comes up to town",
+   "Algernon Moncrieff, his idle, epigram-loving friend, permanently hungry and permanently short of money",
+   "Gwendolen Fairfax, Algernon's cousin, fashionable and entirely certain of her own opinions",
+   "Lady Bracknell, Gwendolen's mother, who keeps a list of eligible young men and firm views on everything else",
+   "Cecily Cardew, Jack's eighteen-year-old ward in the country, romantic and quietly ungovernable",
+   "Miss Prism, Cecily's governess, fond of moral maxims and of the local Rector"
+  ],
+  "themes": [
+   "identity",
+   "deception",
+   "marriage",
+   "class"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Act I: Bunburying",
+    "recap": "In his London flat Algernon needles his friend Jack about a double life, just as a marriage proposal sets a comic deception spinning.",
+    "note": "",
+    "anchor": "Morning-room in Algernon's flat in Half-Moon Street"
+   },
+   {
+    "i": 1,
+    "label": "Act II: The Country",
+    "recap": "At the country manor two young women each believe themselves engaged to the same imaginary man named Ernest.",
+    "note": "",
+    "anchor": "Garden at the Manor House. A flight of grey stone steps"
+   },
+   {
+    "i": 2,
+    "label": "Act III: Earnest at Last",
+    "recap": "The tangle of names and false identities is untangled, revealing the truth behind the name Ernest.",
+    "note": "",
+    "anchor": "Gwendolen and Cecily are at the window, looking out into the garden"
+   }
+  ]
+ }
+}

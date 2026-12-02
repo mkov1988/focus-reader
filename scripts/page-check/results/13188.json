@@ -1,0 +1,139 @@
+{
+ "id": "13188",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Empty pacing line filled in; three recaps named a first entry that falls before their part begins.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "A reference to dip into rather than read straight through, made of dense, terse word lists with almost no connecting prose."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with dagger, not dabbler",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The D entries begin with dabbler, each followed by related synonyms and associated words.",
+   "new": "The D entries begin with dagger, each followed by related synonyms and associated words.",
+   "anchor": "dagger, n. stiletto, poniard, bowie knife, dirk; obelisk. daily, a."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins with jabber, not jab",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Entries under J open with jab and move through jargon, jealousy, and jest, offering synonyms for each word.",
+   "new": "Entries under J open with jabber and move through jargon, jealousy, and jest, offering synonyms for each word.",
+   "anchor": "jabber, n. gibberish, chatter, gabble, babble.--v. gabble, gibber, babble, chatter."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part begins at ugly, so ubiquitous comes before it",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The U section lists words such as ubiquitous, ugly, unbelief, and unyielding, with their synonyms and antonyms.",
+   "new": "The U section lists words such as ugly, ultimate, unbelief, and unyielding, with their synonyms and antonyms.",
+   "anchor": "ugly, a. repulsive, unsightly, loathsome, hideous, grewsome, frightful; (Colloq.) crossgrained,"
+  }
+ ],
+ "page": {
+  "hook": "A synonym and antonym dictionary, grouped by familiar words, to help you find the exact term you need.",
+  "era": "Written in 1913 United States",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "words",
+   "synonyms",
+   "vocabulary",
+   "language",
+   "expression"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Author's Purpose Stated",
+    "recap": "The preface explains that the book lists usable words for reference rather than judging which usage is correct.",
+    "note": "",
+    "anchor": "The purpose of this book, as conceived by the author,"
+   },
+   {
+    "i": 1,
+    "label": "Entries Under A Begin",
+    "recap": "The alphabetical entries start with abandon, giving synonyms and antonyms for each headword.",
+    "note": "",
+    "anchor": "Abandon, v. desert, forsake, forego, discard, relinquish, repudiate, waive, renounce,"
+   },
+   {
+    "i": 2,
+    "label": "Entries Under D",
+    "recap": "The D entries begin with dabbler, each followed by related synonyms and associated words.",
+    "note": "",
+    "anchor": "dagger, n. stiletto, poniard, bowie knife, dirk; obelisk. daily, a."
+   },
+   {
+    "i": 3,
+    "label": "Entries Under F",
+    "recap": "Entries under F begin with fable and run through fact, failure, and fair, each glossed with synonyms.",
+    "note": "",
+    "anchor": "Fable, n. apologue (moral fable); fiction, fabrication, myth, untruth. fabler,"
+   },
+   {
+    "i": 4,
+    "label": "Entries Under J",
+    "recap": "Entries under J open with jab and move through jargon, jealousy, and jest, offering synonyms for each word.",
+    "note": "",
+    "anchor": "jabber, n. gibberish, chatter, gabble, babble.--v. gabble, gibber, babble, chatter."
+   },
+   {
+    "i": 5,
+    "label": "Machine and Madness Entries",
+    "recap": "Entries on machine, madness, magic, and maiden list near-synonyms and associated terms for each headword.",
+    "note": "",
+    "anchor": "Machine, n. automaton (self-moving machine); mechanism; organization, system. machinist, n."
+   },
+   {
+    "i": 6,
+    "label": "Play and Pleasure Entries",
+    "recap": "Entries on play, pleasure, and poverty list synonyms, antonyms, and associated words, with cross-references to other headwords.",
+    "note": "",
+    "anchor": "play, v. frolic, sport, gambol, disport, frisk, skip, caper, romp,"
+   },
+   {
+    "i": 7,
+    "label": "Shock to Sorrow",
+    "recap": "Entries for shock, shoot, shrink, and sorrow list words for blow, offense, and grief.",
+    "note": "",
+    "anchor": "shock, n. impact, blow, collision, concussion, onset, brunt, clash, percussion;"
+   },
+   {
+    "i": 8,
+    "label": "Letter U Entries",
+    "recap": "The U section lists words such as ubiquitous, ugly, unbelief, and unyielding, with their synonyms and antonyms.",
+    "note": "",
+    "anchor": "ugly, a. repulsive, unsightly, loathsome, hideous, grewsome, frightful; (Colloq.) crossgrained,"
+   },
+   {
+    "i": 9,
+    "label": "Addenda of Modern Terms",
+    "recap": "The Addenda lists newer terms such as automobile, electricity, and moving pictures, with associated words.",
+    "note": "",
+    "anchor": "automobile, n. motor car, autocar, motor. Associated Words: garage, tonneau,"
+   }
+  ]
+ }
+}

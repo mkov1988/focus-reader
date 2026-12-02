@@ -1,0 +1,114 @@
+{
+ "id": "40284",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook hinted at the identity twist, the first recap called the Terran pilot an alien, and the last part title gave away the two-husbands reveal.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "'never met' hints he is not really her husband",
+   "old": "He wakes beside a burning wreck with no memory, a wife he has never met, and strangers already hunting him.",
+   "new": "He wakes beside a burning wreck with no memory, a wife he cannot remember, and strangers already hunting him."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the pilot is a Terran flying an alien ship, not an alien",
+   "index": 0,
+   "part_field": "recap",
+   "old": "An alien scout pilots his ship down toward Earth, his mind on a woman named Elizabeth Danson.",
+   "new": "A man flies an alien scout ship down toward Earth, his mind on a woman named Elizabeth Danson.",
+   "anchor": "He left the mother ship and headed for Terra; he smiled at the instrument panel"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the twist of two identical husbands",
+   "index": 6,
+   "part_field": "label",
+   "old": "Two Husbands",
+   "new": "Beth",
+   "anchor": "She stood there for a moment and stared at the two of them, and he could see from her face that she was not sure which one was her husband"
+  }
+ ],
+ "page": {
+  "hook": "He wakes beside a burning wreck with no memory, a wife he has never met, and strangers already hunting him.",
+  "era": "Early 1960s rural Pennsylvania",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "adventurous",
+   "romantic"
+  ],
+  "pacing": "Short, fast pulp chapters that cut between the amnesiac, the detective and a dream world; the plot moves quickly and then stops dead for lingering descriptions of women's bodies.",
+  "pace": 4,
+  "cast": [
+   "Nick Danson: a man who wakes beside a burning wreck with a wallet full of clues and no memory whatever.",
+   "Beth Danson: the auburn-haired wife who spent thirteen months refusing to believe her husband was gone.",
+   "Nolan Brice: a detective lieutenant, Nick's old friend, quietly and hopelessly in love with Beth.",
+   "Andy: a talkative old roadside garage owner who feeds Nick, lends him a razor and covers for him.",
+   "Janet: a model with a taste for trouble who is frankly delighted that Nick cannot remember anything."
+  ],
+  "themes": [
+   "identity",
+   "memory",
+   "deception",
+   "love"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Toward Terra",
+    "recap": "An alien scout pilots his ship down toward Earth, his mind on a woman named Elizabeth Danson.",
+    "note": "",
+    "anchor": "He left the mother ship and headed for Terra; he smiled at the instrument panel"
+   },
+   {
+    "i": 1,
+    "label": "The Wreck",
+    "recap": "Detective Brice and an investigator pick over the wreckage of a strange downed aircraft.",
+    "note": "",
+    "anchor": "Detective Lieutenant Nolan Brice stood in the brush near the wrecked aircraft"
+   },
+   {
+    "i": 2,
+    "label": "The Painter",
+    "recap": "Back on Earth, the artist Nick broods over his paintings after Beth leaves for the night.",
+    "note": "",
+    "anchor": "Sometime near midnight, Beth took the car and went home"
+   },
+   {
+    "i": 3,
+    "label": "Among the Thistians",
+    "recap": "The ship lands among the friendly, yellow-eyed Thistians beside their walled white city.",
+    "note": "",
+    "anchor": "The ship came to rest upon a flat, ochre colored plain beside a brilliant white city"
+   },
+   {
+    "i": 4,
+    "label": "On the Home Planet",
+    "recap": "Far from Earth, Lors is drawn to a blue-eyed woman in the new fashion.",
+    "note": "",
+    "anchor": "For a moment, she didn't move and, in the silence, he allowed his eyes to finger her"
+   },
+   {
+    "i": 5,
+    "label": "The Prisoner",
+    "recap": "Lors goes to win over the captured detective Brice, the harder of his two prisoners to persuade.",
+    "note": "",
+    "anchor": "Lors left the wardroom and walked along the hollow, brightly lighted corridors toward the hospital"
+   },
+   {
+    "i": 6,
+    "label": "Two Husbands",
+    "recap": "Beth faces two identical men and cannot tell which is truly her husband.",
+    "note": "",
+    "anchor": "She stood there for a moment and stared at the two of them, and he could see from her face that she was not sure which one was her husband"
+   }
+  ]
+ }
+}

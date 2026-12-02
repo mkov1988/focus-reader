@@ -1,0 +1,165 @@
+{
+ "id": "4085",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Three part titles gave away or misdescribed events (the shipwreck, the father and fortune, the poet), and two recaps were fixed to match; everything else is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the wreck that happens in this part",
+   "index": 8,
+   "part_field": "label",
+   "old": "Shipwrecked",
+   "new": "Homeward Bound",
+   "anchor": "Now that I could return to my native country in a creditable way, I felt"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the voyage ends",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Homeward bound under the brutal Crampley, Roderick is wrecked on the English coast and robbed of everything.",
+   "new": "Leaving the deadly island at last, Roderick sails for home under the insolent, slandering Crampley, hoping for a creditable return.",
+   "anchor": "Now that I could return to my native country in a creditable way, I felt"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the poet's tale is already told; the part opens with a visitor in prison",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Poet Melopoyn",
+   "new": "A Visitor in the Marshalsea",
+   "anchor": "While we ate our breakfast together, I made him acquainted with the character and condition of the poet"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the poet's tale is already told; the part opens with Roderick telling a friend about the poet",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Thrown into a debtors' prison, Roderick befriends the luckless poet Melopoyn and hears his tale of literary misfortune.",
+   "new": "Still a debtor in the Marshalsea, Roderick shares breakfast with his reappeared uncle Bowling and tells him of the luckless poet Melopoyn.",
+   "anchor": "While we ate our breakfast together, I made him acquainted with the character and condition of the poet"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "seen in advance, it reveals the father's return and Roderick's fortune",
+   "index": 10,
+   "part_field": "label",
+   "old": "Father and Fortune",
+   "new": "Return to Scotland",
+   "anchor": "My father intending to revisit his native country, and pay the"
+  }
+ ],
+ "page": {
+  "hook": "Disinherited at birth, a hot-tempered Scot fights, sails and swindles his way across the eighteenth century in search of a fortune.",
+  "era": "1740s Britain and the Caribbean",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "grim",
+   "funny"
+  ],
+  "pacing": "Fast and episodic; a fresh scrape every few chapters, told at speed, with two long inset life-stories that pause the main thread.",
+  "pace": 4,
+  "cast": [
+   "Roderick Random: a sharp-tempered, quick-witted Scot born to a disinherited father and left with nothing but an education.",
+   "Hugh Strap: a barber and old schoolfellow who attaches himself to Roderick and hands over everything he owns.",
+   "Tom Bowling: Roderick's plain-spoken sailor uncle, who talks entirely in ship's rigging and turns up when least expected.",
+   "Narcissa: a young gentlewoman of taste and reading, kept under the thumb of a fox-hunting brother.",
+   "Miss Williams: a woman met in the worst of circumstances, who tells Roderick her own long history."
+  ],
+  "themes": [
+   "survival",
+   "cruelty",
+   "class",
+   "luck"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Born in Scotland",
+    "recap": "Disowned father, mother dead young: little Roderick Random is left to the mercy of a cold grandfather and cruel relations.",
+    "note": "",
+    "anchor": "I was born in the northern part of this united kingdom, in the house of"
+   },
+   {
+    "i": 1,
+    "label": "Uncle Bowling",
+    "recap": "His rough but warm-hearted uncle, Lieutenant Tom Bowling, arrives to rescue the neglected boy.",
+    "note": "",
+    "anchor": "About this time my mother's only brother, who had been long"
+   },
+   {
+    "i": 2,
+    "label": "Apprenticed to Surgery",
+    "recap": "Penniless and shunned, Roderick learns surgery under the cynical Mr Crab, who at last stakes him to seek his fortune in London.",
+    "note": "",
+    "anchor": "The fumes of my resentment being dissipated, as well as the vanity of my success"
+   },
+   {
+    "i": 3,
+    "label": "The Road to London",
+    "recap": "Roderick and his devoted friend Strap set off for London, meeting a colourful and dangerous crew of fellow travellers.",
+    "note": "",
+    "anchor": "We travelled half-a-mile without exchanging one word; my thoughts being"
+   },
+   {
+    "i": 4,
+    "label": "Green in the City",
+    "recap": "Reaching London as raw newcomers, the pair are gulled and fleeced at every turn.",
+    "note": "",
+    "anchor": "We arrived at our inn, supped, and went to bed; but Strap's distemper"
+   },
+   {
+    "i": 5,
+    "label": "The Apothecary's House",
+    "recap": "Working for the French apothecary Lavement, Roderick is caught between a scheming mother and her daughter.",
+    "note": "",
+    "anchor": "Next day, while I was at work in the shop, a"
+   },
+   {
+    "i": 6,
+    "label": "Pressed to Sea",
+    "recap": "Forced aboard a man of war, Roderick endures the brutal squalor of the ship's surgery in the cockpit.",
+    "note": "",
+    "anchor": "While he was thus discoursing to me, we heard a voice on the cockpit"
+   },
+   {
+    "i": 7,
+    "label": "Cartagena",
+    "recap": "His ship joins the disastrous British assault on Cartagena, amid disease, blunder and slaughter.",
+    "note": "",
+    "anchor": "Our forces being landed and stationed as I have already mentioned"
+   },
+   {
+    "i": 8,
+    "label": "Shipwrecked",
+    "recap": "Homeward bound under the brutal Crampley, Roderick is wrecked on the English coast and robbed of everything.",
+    "note": "",
+    "anchor": "Now that I could return to my native country in a creditable way, I felt"
+   },
+   {
+    "i": 9,
+    "label": "The Poet Melopoyn",
+    "recap": "Thrown into a debtors' prison, Roderick befriends the luckless poet Melopoyn and hears his tale of literary misfortune.",
+    "note": "",
+    "anchor": "While we ate our breakfast together, I made him acquainted with the character and condition of the poet"
+   },
+   {
+    "i": 10,
+    "label": "Father and Fortune",
+    "recap": "Reunited at last with his long-lost father and his fortune made, Roderick heads home to buy back the family estate.",
+    "note": "",
+    "anchor": "My father intending to revisit his native country, and pay the"
+   }
+  ]
+ }
+}

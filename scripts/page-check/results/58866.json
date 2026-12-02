@@ -1,0 +1,167 @@
+{
+ "id": "58866",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a mismatched recap, a part title that gave away the second body, and a final recap that revealed the romance's outcome.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Giraud already arrived in an earlier part; this part opens with the gardener's questioning",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The brilliant, arrogant Paris detective Giraud arrives and treats Poirot's methods with open scorn.",
+   "new": "The magistrate questions the household staff while Giraud and Poirot pursue their rival methods of detection.",
+   "anchor": "In the Salon I found the examining magistrate busily interroga"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the discovery made in this part",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Second Body",
+   "new": "In the Shed",
+   "anchor": "Waiting for no more, I turned and ran up the path to the shed"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how Hastings's romance ends",
+   "index": 13,
+   "part_field": "recap",
+   "old": "The last truths come out, and Hastings finds his own heart finally settled.",
+   "new": "Amid the confusion of that night, Hastings presses Poirot for answers as the last threads of the case come together.",
+   "anchor": "I have confused memories of the further events of that night"
+  }
+ ],
+ "page": {
+  "hook": "Poirot answers a millionaire's terrified summons to a French seaside villa and arrives a few hours too late.",
+  "era": "1920s northern France",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "funny",
+   "romantic"
+  ],
+  "pacing": "Brisk and talky: short chapters, lots of interrogation and banter, with one long digression into an old trial about halfway through.",
+  "pace": 4,
+  "cast": [
+   "Captain Hastings: the narrator, a decent, old-fashioned Englishman who thinks women should be womanly and is constantly proved wrong.",
+   "Hercule Poirot: the small, immaculate Belgian detective who insists the work is done from within, with the little grey cells.",
+   "Cinderella: a quick-tongued young acrobat and dancer met on the Calais train, who refuses to give her real name.",
+   "M. Bex and M. Hautet: the courteous local commissary and examining magistrate who welcome Poirot into the case.",
+   "Giraud: the celebrated Sûreté detective who crawls the ground for cigarette ends and treats Poirot as a museum piece.",
+   "Mrs. Renauld: the striking, silver-haired mistress of the Villa Geneviève, formidable even from a sickbed."
+  ],
+  "themes": [
+   "deception",
+   "vanity",
+   "loyalty",
+   "identity"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Fellow Traveller",
+    "recap": "On the train back from France, Hastings has a sparring encounter with a saucy young woman he dubs Cinderella.",
+    "note": "",
+    "anchor": "I believe that a well-known anecdote exists to the effect that"
+   },
+   {
+    "i": 1,
+    "label": "An Appeal for Help",
+    "recap": "Poirot receives an urgent letter from a wealthy stranger in France, begging him to come at once.",
+    "note": "",
+    "anchor": "It was five minutes past nine when I entered our joint sitting"
+   },
+   {
+    "i": 2,
+    "label": "At the Villa Geneviève",
+    "recap": "They arrive too late: the millionaire Paul Renauld has already been found murdered.",
+    "note": "",
+    "anchor": "In a moment Poirot had leapt from the car, his eyes blazing"
+   },
+   {
+    "i": 3,
+    "label": "The Letter Signed Bella",
+    "recap": "Renauld lies stabbed in the back in an open grave on the golf links, a love letter among the first clues.",
+    "note": "",
+    "anchor": "Françoise had left the room. The magistrate was drumming"
+   },
+   {
+    "i": 4,
+    "label": "Mrs. Renauld's Story",
+    "recap": "The widow tells of masked intruders who seized her husband from his bed in the night.",
+    "note": "",
+    "anchor": "We found M. Hautet awaiting us in the hall"
+   },
+   {
+    "i": 5,
+    "label": "Madame Daubreuil",
+    "recap": "Suspicion stirs around the Renaulds' beautiful and secretive neighbour, Madame Daubreuil.",
+    "note": "",
+    "anchor": "As we retraced our steps to the house, M. Bex excused himself"
+   },
+   {
+    "i": 6,
+    "label": "Giraud Finds Clues",
+    "recap": "The brilliant, arrogant Paris detective Giraud arrives and treats Poirot's methods with open scorn.",
+    "note": "",
+    "anchor": "In the Salon I found the examining magistrate busily interroga"
+   },
+   {
+    "i": 7,
+    "label": "Jack Renauld",
+    "recap": "The dead man's son, Jack Renauld, returns and falls under a cloud of suspicion.",
+    "note": "",
+    "anchor": "What the next development of the conversation would have been"
+   },
+   {
+    "i": 8,
+    "label": "The Girl with the Anxious Eyes",
+    "recap": "Hastings crosses paths again with his mysterious Cinderella, whose nerves seem strangely on edge.",
+    "note": "",
+    "anchor": "We lunched with an excellent appetite. I understood well enough"
+   },
+   {
+    "i": 9,
+    "label": "The Second Body",
+    "recap": "A shocking second discovery throws the whole investigation into confusion.",
+    "note": "",
+    "anchor": "Waiting for no more, I turned and ran up the path to the shed"
+   },
+   {
+    "i": 10,
+    "label": "The Beroldy Case",
+    "recap": "Poirot recalls an old murder trial whose details echo eerily through the present mystery.",
+    "note": "",
+    "anchor": "Some twenty years or so before the opening of the present stor"
+   },
+   {
+    "i": 11,
+    "label": "Poirot on the Case",
+    "recap": "His grey cells triumphant, Poirot lays out the reasoning that unlocks the puzzle.",
+    "note": "",
+    "anchor": "In a measured voice, Poirot began his exposition"
+   },
+   {
+    "i": 12,
+    "label": "An Unexpected Dénouement",
+    "recap": "The courtroom proceedings take a sudden and dramatic turn.",
+    "note": "",
+    "anchor": "We were present the following morning at the examination of Ja"
+   },
+   {
+    "i": 13,
+    "label": "Journey's End",
+    "recap": "The last truths come out, and Hastings finds his own heart finally settled.",
+    "note": "",
+    "anchor": "I have confused memories of the further events of that night"
+   }
+  ]
+ }
+}

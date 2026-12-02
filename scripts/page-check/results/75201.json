@@ -1,0 +1,131 @@
+{
+ "id": "75201",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's title and recap gave away the wounding, and part 5's recap gave away how Frederic escapes.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the wounding in that part",
+   "index": 2,
+   "part_field": "label",
+   "old": "Wounded",
+   "new": "The Offensive",
+   "anchor": "The road was crowded and there were screens of corn-stalk and straw"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "During a night offensive a shell tears through Frederic's dugout, badly wounding his legs.",
+   "new": "Frederic and his drivers move up to a forward post by the river as a night attack is readied.",
+   "anchor": "The road was crowded and there were screens of corn-stalk and straw"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how his escape comes out",
+   "index": 5,
+   "part_field": "recap",
+   "old": "As the retreat from Caporetto collapses into murderous chaos, Frederic breaks from the battle police and plunges into the river to save his life.",
+   "new": "As the retreat from Caporetto collapses into chaos, battle police seize Frederic among the officers being questioned and shot.",
+   "anchor": "I saw the carabiniere start for me, come through the edge of"
+  }
+ ],
+ "page": {
+  "hook": "An American driving ambulances on the Italian front falls in love in the middle of a war that will not let him alone.",
+  "era": "First World War Italy",
+  "voice": "first-person",
+  "moods": [
+   "tragic",
+   "romantic",
+   "grim"
+  ],
+  "pacing": "Short chapters in flat, plain sentences; the war passages move fast, the quiet stretches drift, and almost nothing is explained to you.",
+  "pace": 3,
+  "cast": [
+   "Frederic Henry: an American serving as a lieutenant with the Italian ambulance corps, plainspoken and slow to say what he feels.",
+   "Catherine Barkley: an English nurse at a hospital near the front, already carrying a loss when they meet.",
+   "Rinaldi: an Italian surgeon and Henry's roommate, teasing, affectionate and permanently in need of company.",
+   "The priest: a young chaplain the officers bait at dinner, who talks to Henry about his home in the Abruzzi.",
+   "Helen Ferguson: Catherine's fellow nurse, sharper-eyed about the pair of them than either would like."
+  ],
+  "themes": [
+   "love",
+   "war",
+   "chance",
+   "loss"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Front",
+    "recap": "An American, Lieutenant Frederic Henry, drives ambulances for the Italian army on the quiet Alpine front.",
+    "note": "",
+    "anchor": "In the late summer of that year we lived in a house in a village that"
+   },
+   {
+    "i": 1,
+    "label": "Miss Barkley",
+    "recap": "Frederic strikes up a flirtation with the English nurse Catherine Barkley, at first only a game to pass the time.",
+    "note": "",
+    "anchor": "The next afternoon I went to call on Miss Barkley again"
+   },
+   {
+    "i": 2,
+    "label": "Wounded",
+    "recap": "During a night offensive a shell tears through Frederic's dugout, badly wounding his legs.",
+    "note": "",
+    "anchor": "The road was crowded and there were screens of corn-stalk and straw"
+   },
+   {
+    "i": 3,
+    "label": "The Milan Hospital",
+    "recap": "Recovering in Milan, Frederic is overjoyed to find Catherine posted to the same hospital, and their game turns to real love.",
+    "note": "",
+    "anchor": "We got into Milan early in the morning and they unloaded us in the"
+   },
+   {
+    "i": 4,
+    "label": "Back to the Front",
+    "recap": "Healed, and carrying the secret that Catherine is expecting their child, Frederic returns to a weary, demoralised front.",
+    "note": "",
+    "anchor": "Now in the fall the trees were all bare and the roads were muddy"
+   },
+   {
+    "i": 5,
+    "label": "The River",
+    "recap": "As the retreat from Caporetto collapses into murderous chaos, Frederic breaks from the battle police and plunges into the river to save his life.",
+    "note": "",
+    "anchor": "I saw the carabiniere start for me, come through the edge of"
+   },
+   {
+    "i": 6,
+    "label": "A Separate Peace",
+    "recap": "Finished with the war for good, Frederic makes his way back to find Catherine.",
+    "note": "",
+    "anchor": "I dropped off the train in Milan as it slowed to come into the station"
+   },
+   {
+    "i": 7,
+    "label": "Switzerland",
+    "recap": "Safe across the border, the lovers settle into a peaceful mountain winter to wait for the baby.",
+    "note": "",
+    "anchor": "That fall the snow came very late. We lived in a brown wooden house in"
+   },
+   {
+    "i": 8,
+    "label": "Lausanne",
+    "recap": "As the baby's arrival draws near, the couple moves down to the town of Lausanne.",
+    "note": "",
+    "anchor": "We took the train to Lausanne from Montreux"
+   }
+  ]
+ }
+}

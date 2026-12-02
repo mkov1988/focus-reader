@@ -1,0 +1,145 @@
+{
+ "id": "8492",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Voice was wrong for a mixed collection, and three recaps hinted at their tales' endings or twists.",
+ "fixes": [
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the first six pieces are first-person; the four Paris street stories are third-person",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'fatal' gives away how the tale ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A painter and his model are drawn toward horror by a corpse-like churchyard watchman and a fatal symbol.",
+   "new": "A painter and his model are drawn toward horror by a corpse-like churchyard watchman and a strange symbol.",
+   "anchor": "When I first saw the watchman his back was toward me"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'out of the past' reveals the tale's twist",
+   "index": 4,
+   "part_field": "recap",
+   "old": "A hunter lost on the lonely moors slips into a vanished world of falconry and a lady out of the past.",
+   "new": "A hunter lost on the lonely Breton moors meets a mysterious young lady and her falconers.",
+   "anchor": "The utter desolation of the scene began to have its effect"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "'sorrowful discovery' tells how the tale ends",
+   "index": 6,
+   "part_field": "recap",
+   "old": "A stray cat leads a painter to a quiet, sorrowful discovery in a garret across the way.",
+   "new": "A stray cat wanders into a painter's Latin Quarter studio, and he grows curious about where she came from.",
+   "anchor": "The animal paused on the threshold, interrogative, alert"
+  }
+ ],
+ "page": {
+  "hook": "A forbidden play drives every reader mad, and ten tales orbit its poison from a white marble death house to the studios of Paris.",
+  "era": "1890s Paris, near-future New York",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "grim",
+   "romantic"
+  ],
+  "pacing": "Deliberately uneven: the first four tales are short, dense and hallucinatory, then the book turns into leisurely Paris romance with long stretches of scenery, studio banter and description.",
+  "pace": 2,
+  "cast": [
+   "Hildred Castaigne: a young New Yorker recovered from a bad fall and quietly certain of his own sanity.",
+   "Mr. Wilde: a tiny, earless, fingerless man in an attic who calls himself a Repairer of Reputations.",
+   "Boris Yvain: a gifted young sculptor in Paris who has stumbled on a discovery he means to keep secret.",
+   "Tessie Reardon: a cheerful artist's model who keeps waking at an open window after the same dream.",
+   "Severn, Hastings and Selby: American art students adrift in the Latin Quarter."
+  ],
+  "themes": [
+   "madness",
+   "dread",
+   "art",
+   "obsession"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Repairer of Reputations",
+    "recap": "In a strange near-future New York, a man unhinged by a forbidden play nurses a secret claim to a throne.",
+    "note": "",
+    "anchor": "Toward the end of the year 1920 the Government of the United States had"
+   },
+   {
+    "i": 1,
+    "label": "The Mask",
+    "recap": "A sculptor discovers a fluid that turns living things to marble, amid a love triangle shadowed by the cursed play.",
+    "note": "",
+    "anchor": "Although I knew nothing of chemistry, I listened fascinated. He picked"
+   },
+   {
+    "i": 2,
+    "label": "In the Court of the Dragon",
+    "recap": "Having read the dreaded play, a man feels himself pursued through a Paris church by a sinister organist.",
+    "note": "",
+    "anchor": "In the Church of St. Barnabé vespers were over; the clergy left the"
+   },
+   {
+    "i": 3,
+    "label": "The Yellow Sign",
+    "recap": "A painter and his model are drawn toward horror by a corpse-like churchyard watchman and a fatal symbol.",
+    "note": "",
+    "anchor": "When I first saw the watchman his back was toward me"
+   },
+   {
+    "i": 4,
+    "label": "The Demoiselle d'Ys",
+    "recap": "A hunter lost on the lonely moors slips into a vanished world of falconry and a lady out of the past.",
+    "note": "",
+    "anchor": "The utter desolation of the scene began to have its effect"
+   },
+   {
+    "i": 5,
+    "label": "The Prophets' Paradise",
+    "recap": "A series of brief, dreamlike prose-poems forms a haunting interlude.",
+    "note": "",
+    "anchor": "He smiled, saying, Seek her throughout the world"
+   },
+   {
+    "i": 6,
+    "label": "The Street of the Four Winds",
+    "recap": "A stray cat leads a painter to a quiet, sorrowful discovery in a garret across the way.",
+    "note": "",
+    "anchor": "The animal paused on the threshold, interrogative, alert"
+   },
+   {
+    "i": 7,
+    "label": "The Street of the First Shell",
+    "recap": "Amid the Prussian siege and bombardment of Paris, lovers cling together as the shells fall.",
+    "note": "",
+    "anchor": "The room was already dark. The high roofs opposite cut off"
+   },
+   {
+    "i": 8,
+    "label": "The Street of Our Lady of the Fields",
+    "recap": "An American art student finds love in the Latin Quarter of Paris.",
+    "note": "",
+    "anchor": "The street is not fashionable, neither is it shabby. It is a pariah"
+   },
+   {
+    "i": 9,
+    "label": "Rue Barrée",
+    "recap": "The art students of the Quarter vie over an unattainable young woman known to them only as Rue Barrée.",
+    "note": "",
+    "anchor": "Selby, shy and nervous, walked over and began"
+   }
+  ]
+ }
+}

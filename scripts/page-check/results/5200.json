@@ -1,0 +1,74 @@
+{
+ "id": "5200",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing was empty, and the last part's title and recap gave away the ending.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "pacing line is empty",
+   "old": "",
+   "new": "Plain, precise prose that moves slowly through small domestic moments, with long stretches inside Gregor's anxious thoughts and little dialogue."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title hints at Gregor's fate",
+   "index": 2,
+   "part_field": "label",
+   "old": "The End",
+   "new": "The Lodgers",
+   "anchor": "No-one dared to remove the apple lodged in Gregor's flesh"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the book ends",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Wounded and unwanted, Gregor wastes away, and his relieved family turns hopefully toward the future.",
+   "new": "Still wounded by the apple, Gregor lingers in his neglected room while the family, short of money, works and takes in lodgers.",
+   "anchor": "No-one dared to remove the apple lodged in Gregor's flesh"
+  }
+ ],
+ "page": {
+  "hook": "A travelling salesman wakes one morning to find himself transformed, and his first worries are about the train.",
+  "era": "Central Europe, early 1900s",
+  "voice": "third-person",
+  "moods": [
+   "grim",
+   "funny"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Transformation",
+    "recap": "Gregor Samsa wakes transformed into a monstrous insect, and his family recoils as he fails to leave for work.",
+    "note": "",
+    "anchor": "One morning, when Gregor Samsa woke from troubled dreams"
+   },
+   {
+    "i": 1,
+    "label": "A Prisoner at Home",
+    "recap": "Shut in his room, Gregor adjusts to his strange body while his sister warily feeds him and the household strains.",
+    "note": "",
+    "anchor": "It was not until it was getting dark that evening that Gregor awoke"
+   },
+   {
+    "i": 2,
+    "label": "The End",
+    "recap": "Wounded and unwanted, Gregor wastes away, and his relieved family turns hopefully toward the future.",
+    "note": "",
+    "anchor": "No-one dared to remove the apple lodged in Gregor's flesh"
+   }
+  ]
+ }
+}

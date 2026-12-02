@@ -1,0 +1,167 @@
+{
+ "id": "1695",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several recaps gave away their own part's twist (Syme's, the Professor's and the Marquis's secrets), and one title revealed the election result.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away Syme's secret, which is this part's reveal",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Gregory secretly leads Syme to an underground anarchist meeting, never guessing Syme is an undercover detective.",
+   "new": "Gregory takes Syme to a grimy beershop to prove his anarchism is real, but first each man swears the other to secrecy.",
+   "anchor": "The cab pulled up before a particularly dreary"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away who wins the election",
+   "index": 2,
+   "part_field": "label",
+   "old": "Elected Thursday",
+   "new": "The Man Who Was Thursday",
+   "anchor": "Before one of the fresh faces could appear"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part's contest comes out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Syme boldly gets himself elected to the anarchist Central Council under the code name Thursday.",
+   "new": "Syme, a stranger among the anarchists, challenges Gregory for the vacant seat of Thursday on the Central Council.",
+   "anchor": "Before one of the fresh faces could appear"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the Professor's secret, this part's twist",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The Professor reveals he too is an undercover detective, and the council's terror starts to come apart.",
+   "new": "Cornered in a tavern by the old Professor who has dogged his steps, Syme braces to learn what the man wants.",
+   "anchor": "When Gabriel Syme found himself"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the duel's outcome and the opponent's secret",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Syme fights a strange, almost unkillable duel with a council member who turns out to be yet another ally.",
+   "new": "In France Syme picks a quarrel with the Marquis de St. Eustache, hoping a duel will keep him from the anarchists' plot in Paris.",
+   "anchor": "Syme sat down at a café table"
+  }
+ ],
+ "page": {
+  "hook": "A poet who defends law and timetables swears an oath, follows a red-haired anarchist beneath a London pub, and cannot get out.",
+  "era": "Edwardian London and France",
+  "voice": "third-person",
+  "moods": [
+   "thrilling",
+   "funny",
+   "eerie",
+   "philosophical"
+  ],
+  "pacing": "Fast and short-chaptered, one chase piling onto the next, though Chesterton keeps stopping to polish a paradox or paint an enormous sky.",
+  "pace": 4,
+  "cast": [
+   "Gabriel Syme, a mild fair-bearded poet who insists that order and railway timetables are the true poetry",
+   "Lucian Gregory, the red-haired anarchist poet of Saffron Park, a blend of the angel and the ape",
+   "Rosamond Gregory, his sister, with the same red braids and a kinder face beneath them",
+   "Sunday, the enormous unreadable President of the Central Anarchist Council, named for a day of the week",
+   "The Secretary, a pale classic-featured man whose smile goes wrong, all on one side",
+   "Professor de Worms, an ancient palsied anarchist with lifted eyebrows and leaden eyelids"
+  ],
+  "themes": [
+   "order",
+   "anarchy",
+   "identity",
+   "faith"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Two Poets",
+    "recap": "In a London suburb the poet of order, Gabriel Syme, clashes with the red-haired anarchist poet Lucian Gregory.",
+    "note": "",
+    "anchor": "The suburb of Saffron Park lay on the sunset side of London"
+   },
+   {
+    "i": 1,
+    "label": "The Secret of Gabriel Syme",
+    "recap": "Gregory secretly leads Syme to an underground anarchist meeting, never guessing Syme is an undercover detective.",
+    "note": "",
+    "anchor": "The cab pulled up before a particularly dreary"
+   },
+   {
+    "i": 2,
+    "label": "Elected Thursday",
+    "recap": "Syme boldly gets himself elected to the anarchist Central Council under the code name Thursday.",
+    "note": "",
+    "anchor": "Before one of the fresh faces could appear"
+   },
+   {
+    "i": 3,
+    "label": "The Tale of a Detective",
+    "recap": "Syme recalls how a man in a pitch-dark room recruited him into a secret philosophical police force.",
+    "note": "",
+    "anchor": "Gabriel Syme was not merely a detective"
+   },
+   {
+    "i": 4,
+    "label": "The Feast of Fear",
+    "recap": "Syme sits in dread at the Council's table beneath its vast, terrifying leader, the man called Sunday.",
+    "note": "",
+    "anchor": "At first the large stone stair seemed"
+   },
+   {
+    "i": 5,
+    "label": "The Exposure",
+    "recap": "Syme and the sinister Professor de Worms watch one another warily, each fearing the other has seen through him.",
+    "note": "",
+    "anchor": "Such were the six men who had sworn"
+   },
+   {
+    "i": 6,
+    "label": "The Professor Explains",
+    "recap": "The Professor reveals he too is an undercover detective, and the council's terror starts to come apart.",
+    "note": "",
+    "anchor": "When Gabriel Syme found himself"
+   },
+   {
+    "i": 7,
+    "label": "The Duel",
+    "recap": "Syme fights a strange, almost unkillable duel with a council member who turns out to be yet another ally.",
+    "note": "",
+    "anchor": "Syme sat down at a café table"
+   },
+   {
+    "i": 8,
+    "label": "The Earth in Anarchy",
+    "recap": "One by one the anarchists are unmasked as fellow detectives, all fleeing a mob that seems to be the whole world.",
+    "note": "",
+    "anchor": "Urging the horses to a gallop"
+   },
+   {
+    "i": 9,
+    "label": "The Pursuit of Sunday",
+    "recap": "The detectives give chase to the elusive, godlike Sunday across the country in an ever wilder pursuit.",
+    "note": "",
+    "anchor": "Next morning five bewildered but hilarious"
+   },
+   {
+    "i": 10,
+    "label": "The Accuser",
+    "recap": "In a dreamlike finale Sunday reveals himself, and Syme faces the strange meaning behind the whole ordeal.",
+    "note": "",
+    "anchor": "As Syme strode along the corridor"
+   }
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "id": "57342",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 10 was wrongly titled 'Epilogue' when it continues Book IX and had no note; the era named the author's homeland instead of the book's period.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here continues Timon's life in Book IX; it is not an epilogue",
+   "index": 10,
+   "part_field": "label",
+   "old": "Epilogue",
+   "new": "Book IX, continued",
+   "anchor": "epilogue. But the first book contains the same subjects, with"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "note was missing",
+   "index": 10,
+   "part_field": "note",
+   "old": "",
+   "new": "The rest of Timon's life, his writings and his followers.",
+   "anchor": "epilogue. But the first book contains the same subjects, with"
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "Cilicia is only the author's birthplace, not the book's setting",
+   "old": "Ancient Greece and Cilicia",
+   "new": "Ancient Greece, 600–250 BC"
+  }
+ ],
+ "page": {
+  "hook": "Brief lives of ancient Greek philosophers, from Thales and Solon through Socrates and Plato to Epicurus.",
+  "era": "Ancient Greece and Cilicia",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Plain and talky, a long run of short biographies built from anecdotes, sayings, verses and doctrine lists, with little plot to pull a reader along.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "wisdom",
+   "virtue",
+   "happiness",
+   "nature",
+   "death"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface",
+    "recap": "",
+    "note": "Explains who Diogenes Laertius was, the work's ten books, its sources and its likely date.",
+    "anchor": "PREFACE. Diogenes, the author of the following work, was a"
+   },
+   {
+    "i": 1,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Surveys claims that philosophy began among foreign peoples, the origin of the word, the wise men, and the schools.",
+    "anchor": "INTRODUCTION. I. Some say that the study of philosophy originated"
+   },
+   {
+    "i": 2,
+    "label": "Book II",
+    "recap": "",
+    "note": "Lives of the natural philosophers and of Socrates and his circle, from Anaximander to Menedemus.",
+    "anchor": "BOOK II. LIFE OF ANAXIMANDER. I. Anaximander, the son of"
+   },
+   {
+    "i": 3,
+    "label": "Book III",
+    "recap": "",
+    "note": "Plato's family, birth, early training, travels, will, pupils and writings.",
+    "anchor": "BOOK III. LIFE OF PLATO. I. Plato was the son"
+   },
+   {
+    "i": 4,
+    "label": "Book IV",
+    "recap": "",
+    "note": "Short lives of Speusippus, Xenocrates, Polemo, Crates, Crantor, Arcesilaus, Bion, Lacydes and Carneades.",
+    "anchor": "BOOK IV. LIFE OF SPEUSIPPUS. I. The long account which"
+   },
+   {
+    "i": 5,
+    "label": "Book V",
+    "recap": "",
+    "note": "Aristotle's life, will and writings, then Theophrastus, Strato, Lycon, Demetrius and Heraclides.",
+    "anchor": "BOOK V. LIFE OF ARISTOTLE. I. Aristotle was the son"
+   },
+   {
+    "i": 6,
+    "label": "Book VI",
+    "recap": "",
+    "note": "Antisthenes, Diogenes of Sinope and his sayings, and the other Cynics.",
+    "anchor": "BOOK VI. LIFE OF ANTISTHENES. I. Antisthenes was an Athenian,"
+   },
+   {
+    "i": 7,
+    "label": "Book VII",
+    "recap": "",
+    "note": "Zeno's life, his honours and letters, and Stoic doctrines on logic, ethics and nature.",
+    "anchor": "BOOK VII. LIFE OF ZENO. I. Zeno was the son"
+   },
+   {
+    "i": 8,
+    "label": "Book VIII",
+    "recap": "",
+    "note": "Pythagoras, his rules and teachings, then Empedocles, Archytas and other Italian philosophers.",
+    "anchor": "BOOK VIII. LIFE OF PYTHAGORAS. I. Since we have now"
+   },
+   {
+    "i": 9,
+    "label": "Book IX",
+    "recap": "",
+    "note": "Lives of Heraclitus, Xenophanes, Parmenides, Democritus, Protagoras, Pyrrho and Timon, with their doctrines and anecdotes.",
+    "anchor": "BOOK IX. LIFE OF HERACLITUS. I. Heraclitus was the son"
+   },
+   {
+    "i": 10,
+    "label": "Epilogue",
+    "recap": "",
+    "note": "",
+    "anchor": "epilogue. But the first book contains the same subjects, with"
+   },
+   {
+    "i": 11,
+    "label": "Book X",
+    "recap": "",
+    "note": "Epicurus: his life and will, his letters on nature and on happiness, and his maxims.",
+    "anchor": "BOOK X. LIFE OF EPICURUS. I. Epicurus was an Athenian,"
+   }
+  ]
+ }
+}

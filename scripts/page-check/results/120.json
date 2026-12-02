@@ -1,0 +1,197 @@
+{
+ "id": "120",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook hinted at the crew's secret; several recaps told how their part ends; part 11 title and recap did not match where its text begins.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "spoiler",
+   "why": "hints that the crew are secretly not who they seem",
+   "old": "A boy finds a dead sailor's map and sails with a crew where nobody is quite who they claim.",
+   "new": "A boy finds an old buccaneer's treasure map and sails for a distant island in this classic tale of pirates and buried gold."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the confrontation ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "A sinister visitor named Black Dog confronts the old captain, and the shock brings on a fit.",
+   "new": "A sinister visitor named Black Dog comes to the inn asking for the old captain, his former shipmate.",
+   "anchor": "It was not very long after this that there occurred the first"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the captain's death in this part",
+   "index": 2,
+   "part_field": "recap",
+   "old": "A blind beggar delivers the dreaded black spot, and the terror of it strikes the captain down.",
+   "new": "A blind beggar comes tapping up the road to the inn, bringing the message the ailing captain has long dreaded.",
+   "anchor": "About noon I stopped at the captain's door with some cooling drinks"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the tension aboard comes out",
+   "index": 8,
+   "part_field": "recap",
+   "old": "The ship anchors off the gloomy island and the mutiny breaks into the open.",
+   "new": "The ship anchors off the gloomy island, the crew turns sullen, and the men are sent ashore while the officers wait.",
+   "anchor": "The appearance of the island when I came on deck next morning"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins after the fight with Hands is over",
+   "index": 11,
+   "part_field": "label",
+   "old": "Israel Hands",
+   "new": "Pieces of Eight",
+   "anchor": "Owing to the cant of the vessel, the masts hung far out over the water"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the fight, which ends just before this part",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Alone on the drifting schooner with the treacherous coxswain, Jim fights for his life in the rigging.",
+   "new": "Shaken but master of the schooner, Jim heads back toward the stockade in the dark, not knowing who now holds it.",
+   "anchor": "Owing to the cant of the vessel, the masts hung far out over the water"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the standoff ends",
+   "index": 12,
+   "part_field": "recap",
+   "old": "At the empty treasure cache the mutineers turn on Silver, and rescue arrives in the nick of time.",
+   "new": "At the empty treasure cache the furious mutineers turn on Silver and Jim, and everything hangs on what happens next.",
+   "anchor": "There never was such an overturn in this world"
+  }
+ ],
+ "page": {
+  "hook": "A boy finds a dead sailor's map and sails with a crew where nobody is quite who they claim.",
+  "era": "Mid-1700s England and Caribbean",
+  "voice": "first-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Fast and lean; short chapters, a lot of salty talk, and long quiet stretches where nothing happens but dread piles up.",
+  "pace": 4,
+  "cast": [
+   "Jim Hawkins: an innkeeper's son, telling the whole business down years afterwards.",
+   "Billy Bones: the sabre-scarred lodger who drinks, sings, terrifies the neighbours and never opens his sea-chest.",
+   "Dr. Livesey: the neat, calm country doctor who also happens to be a magistrate.",
+   "Squire Trelawney: a rich, loud gentleman who cannot keep anything to himself.",
+   "Long John Silver: a one-legged ship's cook, quick, smiling and impossible to read.",
+   "Captain Smollett: a blunt sailing master who says exactly what he thinks of the voyage."
+  ],
+  "themes": [
+   "greed",
+   "loyalty",
+   "betrayal",
+   "courage"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Old Sea-Dog",
+    "recap": "Young Jim Hawkins recalls the scarred old buccaneer who lodged at his family's inn and dreaded a one-legged man.",
+    "note": "",
+    "anchor": "Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me"
+   },
+   {
+    "i": 1,
+    "label": "Black Dog Appears",
+    "recap": "A sinister visitor named Black Dog confronts the old captain, and the shock brings on a fit.",
+    "note": "",
+    "anchor": "It was not very long after this that there occurred the first"
+   },
+   {
+    "i": 2,
+    "label": "The Black Spot",
+    "recap": "A blind beggar delivers the dreaded black spot, and the terror of it strikes the captain down.",
+    "note": "",
+    "anchor": "About noon I stopped at the captain's door with some cooling drinks"
+   },
+   {
+    "i": 3,
+    "label": "The Sea-Chest",
+    "recap": "With the captain dead and danger closing in, Jim and his mother open the sea-chest and snatch a packet.",
+    "note": "",
+    "anchor": "I lost no time, of course, in telling my mother all that I knew"
+   },
+   {
+    "i": 4,
+    "label": "The Captain's Papers",
+    "recap": "The packet proves to hold a map to Flint's buried treasure, and the squire vows to fit out a ship.",
+    "note": "",
+    "anchor": "We rode hard all the way till we drew up before Dr. Livesey's door"
+   },
+   {
+    "i": 5,
+    "label": "I Go to Bristol",
+    "recap": "Jim joins the venture and meets the genial one-legged ship's cook, Long John Silver.",
+    "note": "",
+    "anchor": "It was longer than the squire imagined ere we were ready for the sea"
+   },
+   {
+    "i": 6,
+    "label": "The Voyage",
+    "recap": "The Hispaniola puts to sea, though uneasy currents already run among the crew.",
+    "note": "",
+    "anchor": "All that night we were in a great bustle getting things stowed"
+   },
+   {
+    "i": 7,
+    "label": "Council of War",
+    "recap": "As the island is sighted Jim shares what he overheard hidden in the apple barrel: the crew means mutiny.",
+    "note": "",
+    "anchor": "There was a great rush of feet across the deck"
+   },
+   {
+    "i": 8,
+    "label": "My Shore Adventure",
+    "recap": "The ship anchors off the gloomy island and the mutiny breaks into the open.",
+    "note": "",
+    "anchor": "The appearance of the island when I came on deck next morning"
+   },
+   {
+    "i": 9,
+    "label": "The Man of the Island",
+    "recap": "Ashore and alone, Jim meets Ben Gunn, a sailor long marooned and desperate to get home.",
+    "note": "",
+    "anchor": "From the side of the hill, which was here steep and stony"
+   },
+   {
+    "i": 10,
+    "label": "My Sea Adventure",
+    "recap": "Jim slips away from the stockade and paddles out into the dark in Ben Gunn's tiny coracle.",
+    "note": "",
+    "anchor": "There was no return of the mutineers"
+   },
+   {
+    "i": 11,
+    "label": "Israel Hands",
+    "recap": "Alone on the drifting schooner with the treacherous coxswain, Jim fights for his life in the rigging.",
+    "note": "",
+    "anchor": "Owing to the cant of the vessel, the masts hung far out over the water"
+   },
+   {
+    "i": 12,
+    "label": "The Fall of a Chieftain",
+    "recap": "At the empty treasure cache the mutineers turn on Silver, and rescue arrives in the nick of time.",
+    "note": "",
+    "anchor": "There never was such an overturn in this world"
+   }
+  ]
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "71046",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "All part titles were garbled text fragments, pacing was empty, and two notes gave reversed alphabetical ranges.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Dense, terse reference entries packed with abbreviations, dates and source lists; made for looking things up rather than reading straight through."
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 0,
+   "part_field": "label",
+   "old": "C. Kean 2 Vols._ (1860), _portrait_; _w. Marston’S Our Recent",
+   "new": "Keane and Others",
+   "anchor": "C. Kean 2 vols._ (1860), _portrait_; _W. Marston’s Our recent"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "alphabetical range is reversed",
+   "index": 0,
+   "part_field": "note",
+   "old": "Entries from Keane to Kean: lawyers, naval officers, a baronet, an architect.",
+   "new": "Entries beginning with Keane: lawyers, naval officers, a baronet, an architect.",
+   "anchor": "C. Kean 2 vols._ (1860), _portrait_; _W. Marston’s Our recent"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 1,
+   "part_field": "label",
+   "old": "L. Fairlie 1839 And Other Works. _d._ 1 St. John’S Wood Road,",
+   "new": "Landseer and Others",
+   "anchor": "L. Fairlie 1839 and other works. _d._ 1 St. John’s"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 2,
+   "part_field": "label",
+   "old": "C. Newsam’S Poets Of Yorkshire_ (1845) 163–5; _w. Grainge’S",
+   "new": "Liston and Others",
+   "anchor": "C. Newsam’s Poets of Yorkshire_ (1845) 163–5; _W. Grainge’s Poets"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "alphabetical range is reversed",
+   "index": 2,
+   "part_field": "note",
+   "old": "Entries from Liston to Litchfield: actors, a peer, and Indian army officers.",
+   "new": "Entries beginning with Liston: actors, a peer, and Indian army officers.",
+   "anchor": "C. Newsam’s Poets of Yorkshire_ (1845) 163–5; _W. Grainge’s Poets"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 3,
+   "part_field": "label",
+   "old": "L. Lowe 1885 To Death; Member Of The Vestry Of St. Giles’ And",
+   "new": "Lowe to Lowenthal",
+   "anchor": "L. Lowe 1885 to death; member of the vestry of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 4,
+   "part_field": "label",
+   "old": "C. Cameron’S History Of College Of Surgeons In Ireland_ (1886)",
+   "new": "Mc Donnell and Others",
+   "anchor": "C. Cameron’s History of college of surgeons in Ireland_ (1886)"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 5,
+   "part_field": "label",
+   "old": "I. Murchison_, 2 _vols._ (1875) _portrait_; _dunkin’S Obituary",
+   "new": "Murchison to Murdoch",
+   "anchor": "I. Murchison_, 2 _vols._ (1875) _portrait_; _Dunkin’s Obituary notices of"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 6,
+   "part_field": "label",
+   "old": "C. Scott’S The Cape Mail 27 Oct. 1881, Miss Kilmore In B. C.",
+   "new": "The Murrays",
+   "anchor": "C. Scott’s The Cape mail 27 Oct. 1881, Miss Kilmore"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 7,
+   "part_field": "label",
+   "old": "I. Murchison I_ 130, _ii_ 106, 374 (1875); _athenæUm 2 May 1874",
+   "new": "The Phillipses",
+   "anchor": "I. Murchison i_ 130, _ii_ 106, 374 (1875); _Athenæum 2"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 8,
+   "part_field": "label",
+   "old": "C. Gorham To Living Of Brampford Speke 1847, Gorham Appealed",
+   "new": "Phillpotts and Others",
+   "anchor": "C. Gorham to living of Brampford Speke 1847, Gorham appealed"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 9,
+   "part_field": "label",
+   "old": "L. Spindler Acquired The Lands For The Government Railways By",
+   "new": "Pinckard and Others",
+   "anchor": "L. Spindler acquired the lands for the government railways by"
+  },
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is a garbled text fragment",
+   "index": 10,
+   "part_field": "label",
+   "old": "C. Plowden 1868; Translated The Kalid-I-Afghani 1875, And The",
+   "new": "Plowden to Plumptre",
+   "anchor": "C. Plowden 1868; translated The Kalid-i-Afghani 1875, and The Ganj-i-Pakkto"
+  }
+ ],
+ "page": {
+  "hook": "A second volume of concise memoirs of English people who died after 1850, arranged alphabetically from I to Q.",
+  "era": "England, deaths from 1850 onward",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "biography",
+   "Victorian",
+   "reference",
+   "obituaries",
+   "England"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "C. Kean 2 Vols._ (1860), _portrait_; _w. Marston’S Our Recent",
+    "recap": "",
+    "note": "Entries from Keane to Kean: lawyers, naval officers, a baronet, an architect.",
+    "anchor": "C. Kean 2 vols._ (1860), _portrait_; _W. Marston’s Our recent"
+   },
+   {
+    "i": 1,
+    "label": "L. Fairlie 1839 And Other Works. _d._ 1 St. John’S Wood Road,",
+    "recap": "",
+    "note": "Entries from Landseer: painters, engravers and a Landseer family of artists.",
+    "anchor": "L. Fairlie 1839 and other works. _d._ 1 St. John’s"
+   },
+   {
+    "i": 2,
+    "label": "C. Newsam’S Poets Of Yorkshire_ (1845) 163–5; _w. Grainge’S",
+    "recap": "",
+    "note": "Entries from Liston to Litchfield: actors, a peer, and Indian army officers.",
+    "anchor": "C. Newsam’s Poets of Yorkshire_ (1845) 163–5; _W. Grainge’s Poets"
+   },
+   {
+    "i": 3,
+    "label": "L. Lowe 1885 To Death; Member Of The Vestry Of St. Giles’ And",
+    "recap": "",
+    "note": "Entries from Lowe to Lowenthal: a dean, a clergyman, a chess player.",
+    "anchor": "L. Lowe 1885 to death; member of the vestry of"
+   },
+   {
+    "i": 4,
+    "label": "C. Cameron’S History Of College Of Surgeons In Ireland_ (1886)",
+    "recap": "",
+    "note": "Entries from Mc Donnell to Macdougal: Irish lawyers, a professor, a Scottish draper.",
+    "anchor": "C. Cameron’s History of college of surgeons in Ireland_ (1886)"
+   },
+   {
+    "i": 5,
+    "label": "I. Murchison_, 2 _vols._ (1875) _portrait_; _dunkin’S Obituary",
+    "recap": "",
+    "note": "Entries from Murchison to Murdoch: astronomers, a hangman, bishops, colonial officials.",
+    "anchor": "I. Murchison_, 2 _vols._ (1875) _portrait_; _Dunkin’s Obituary notices of"
+   },
+   {
+    "i": 6,
+    "label": "C. Scott’S The Cape Mail 27 Oct. 1881, Miss Kilmore In B. C.",
+    "recap": "",
+    "note": "Entries from Murray: actors, tailors and a Presbyterian preacher.",
+    "anchor": "C. Scott’s The Cape mail 27 Oct. 1881, Miss Kilmore"
+   },
+   {
+    "i": 7,
+    "label": "I. Murchison I_ 130, _ii_ 106, 374 (1875); _athenæUm 2 May 1874",
+    "recap": "",
+    "note": "Entries from Phillips: mining engineers, doctors and a Welsh solicitor.",
+    "anchor": "I. Murchison i_ 130, _ii_ 106, 374 (1875); _Athenæum 2"
+   },
+   {
+    "i": 8,
+    "label": "C. Gorham To Living Of Brampford Speke 1847, Gorham Appealed",
+    "recap": "",
+    "note": "Entries from Phillpotts: a controversial bishop, his clergy son and church disputes.",
+    "anchor": "C. Gorham to living of Brampford Speke 1847, Gorham appealed"
+   },
+   {
+    "i": 9,
+    "label": "L. Spindler Acquired The Lands For The Government Railways By",
+    "recap": "",
+    "note": "Entries from Pinckard: an actuary, soldiers, a physician and an engineer.",
+    "anchor": "L. Spindler acquired the lands for the government railways by"
+   },
+   {
+    "i": 10,
+    "label": "C. Plowden 1868; Translated The Kalid-I-Afghani 1875, And The",
+    "recap": "",
+    "note": "Entries from Plowden to Plumptre: diplomats, a journalist and an elocution lecturer.",
+    "anchor": "C. Plowden 1868; translated The Kalid-i-Afghani 1875, and The Ganj-i-Pakkto"
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "22187",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Hook, era and voice described only the opening story rather than the 1852 magazine issue; one part title gave away the disguise.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening story, not the magazine issue",
+   "old": "An orphaned heiress learns that her dead father wished her to marry a man she has never met.",
+   "new": "An 1852 issue of a popular Edinburgh weekly, pairing a courtship story with articles on continental railways, Robin Hood, and a Saharan snowstorm."
+  },
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "the issue dates from 1852, not the Regency",
+   "old": "England after Waterloo, society season",
+   "new": "Victorian Britain, 1852"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a mixed magazine with a first-person surgeon's account, not one narration",
+   "old": "third-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the disguise plot",
+   "index": 2,
+   "part_field": "label",
+   "old": "The Betrothal: A Disguise",
+   "new": "The Betrothal: Mrs Gaskoin's House",
+   "anchor": "Mrs Gaskoin's was a different sort of house to the Dunbars'."
+  }
+ ],
+ "page": {
+  "hook": "An orphaned heiress learns that her dead father wished her to marry a man she has never met.",
+  "era": "England after Waterloo, society season",
+  "voice": "third-person",
+  "moods": [
+   "romantic",
+   "funny"
+  ],
+  "pacing": "A mixed magazine issue: a brisk courtship story opens it, followed by plainly written factual articles, with the desert account the most vivid.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Marriage",
+   "Railways",
+   "Legend",
+   "Exploration",
+   "Science"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Betrothal: An Heiress",
+    "recap": "The opening story introduces an orphaned heiress placed in her aunt's care, and her dead father's wish for her marriage.",
+    "note": "",
+    "anchor": "Frances Seymour had been left an orphan and an heiress very early in"
+   },
+   {
+    "i": 1,
+    "label": "The Betrothal: Country Visits",
+    "recap": "The heiress passes time at a dull country house, finding some diversion in the company of a young lieutenant.",
+    "note": "",
+    "anchor": "Frances was not without resources. She was a fine musician, and played"
+   },
+   {
+    "i": 2,
+    "label": "The Betrothal: A Disguise",
+    "recap": "The story moves to another household, where a disguise is arranged so the heiress can avoid a visitor she dreads meeting.",
+    "note": "",
+    "anchor": "Mrs Gaskoin's was a different sort of house to the Dunbars'."
+   },
+   {
+    "i": 3,
+    "label": "The Betrothal: A Letter",
+    "recap": "A letter from another suitor arrives by the morning post and complicates the heiress's plans.",
+    "note": "",
+    "anchor": "By the same morning's post there arrived a letter from Vincent Dunbar,"
+   },
+   {
+    "i": 4,
+    "label": "Railways Across the Continent",
+    "recap": "A survey of European railways, from the writer's Bradshaw guide, and the varied currencies travellers must handle.",
+    "note": "",
+    "anchor": "Our Bradshaw leaves us little to notice on the continent beyond the"
+   },
+   {
+    "i": 5,
+    "label": "A Search for Robin Hood",
+    "recap": "An essay weighing old ballads and records for evidence on whether the famous outlaw truly existed.",
+    "note": "",
+    "anchor": "The adventures of an amateur in search of a picture, of a foundling in"
+   },
+   {
+    "i": 6,
+    "label": "Snow-Storm in the Sahara",
+    "recap": "A military surgeon's account of a French column caught in an unexpected snowfall in the desert.",
+    "note": "",
+    "anchor": "When it was determined by the French government in the spring of 1847,"
+   },
+   {
+    "i": 7,
+    "label": "Things Talked of in London",
+    "recap": "A column of London news and science items, covering emigration, African exploration and recent scientific findings.",
+    "note": "",
+    "anchor": "Research is as active as ever in France. M. Bernard, who is well known"
+   }
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "id": "5197",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed a cast line that told Minna's future, a Paris part title that gave away the outcome, and a recap with the wrong year.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "tells what becomes of her",
+   "index": 1,
+   "old": "Minna Planer, an actress who becomes his wife",
+   "new": "Minna Planer, an actress in the touring company he joins"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the outcome of his Paris efforts",
+   "index": 5,
+   "part_field": "label",
+   "old": "Paris Doors Stay Shut",
+   "new": "Seeking a Footing in Paris",
+   "anchor": "At first Schlesinger did not know what to do with me; the acquaintances"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the Dutchman sketch was sold in summer 1841, not 1840; text opens with relief",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Short of money and food outside Paris, the family struggles through the summer of 1840 with few hopes.",
+   "new": "After selling his Flying Dutchman sketch, the narrator hires a piano and spends the summer of 1841 outside Paris pressing on with his work.",
+   "anchor": "This extreme distress was relieved for a time, at the beginning of"
+  }
+ ],
+ "page": {
+  "hook": "Wagner recounts his Leipzig birth in 1813, his father's early death, and the actor stepfather who raised the family.",
+  "era": "Leipzig and Dresden, 1813-1850",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "romantic"
+  ],
+  "pacing": "Eventful and anecdotal, with quick vignettes of debt, travel and stage mishaps, slowed now and then by long reflective digressions.",
+  "pace": 3,
+  "cast": [
+   "Richard Wagner, the narrator, a restless young musician and would-be opera composer",
+   "Minna Planer, an actress who becomes his wife",
+   "Ludwig Geyer, his stepfather, an actor and portrait painter",
+   "Rosalie, his eldest sister, an actress and the family's main support",
+   "Schroder-Devrient, a celebrated singer who deeply impresses him",
+   "Lüttichau, the director of the Dresden court theatre"
+  ],
+  "themes": [
+   "ambition",
+   "music",
+   "poverty",
+   "revolution",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Birth in a Leipzig Inn",
+    "recap": "The narrator is born in Leipzig, and a stepfather, a large family and a theatre background begin to shape his youth.",
+    "note": "",
+    "anchor": "I was born at Leipzig on the 22nd of May 1813, in a room"
+   },
+   {
+    "i": 1,
+    "label": "The Theatre Returns",
+    "recap": "A passion for the stage takes hold of the young narrator again, and music starts to compete with his schoolwork.",
+    "note": "",
+    "anchor": "But the time now arrived when my interest in the theatre again took a"
+   },
+   {
+    "i": 2,
+    "label": "Departure From Leipzig",
+    "recap": "A friend is expelled by the police, and the narrator leaves Leipzig to conduct for a poorly paid touring theatre company.",
+    "note": "",
+    "anchor": "I engaged a room on the spot, agreed to Don Juan for Sunday"
+   },
+   {
+    "i": 3,
+    "label": "Work on the Opera",
+    "recap": "The narrator pushes ahead with a new opera while his company is unsteady and his debts grow.",
+    "note": "",
+    "anchor": "Amid such circumstances of encouragement the composition of my Liebesverbot made rapid"
+   },
+   {
+    "i": 4,
+    "label": "Arrival at Boulogne",
+    "recap": "After a stormy sea crossing, the narrator reaches Boulogne with his wife and takes rented rooms, hoping to make his name in France.",
+    "note": "",
+    "anchor": "On the 20th of August we crossed over to France by steamer"
+   },
+   {
+    "i": 5,
+    "label": "Paris Doors Stay Shut",
+    "recap": "In Paris he tries to win over singers, publishers and theatres, and money becomes a daily worry.",
+    "note": "",
+    "anchor": "At first Schlesinger did not know what to do with me; the acquaintances"
+   },
+   {
+    "i": 6,
+    "label": "A Hard Summer",
+    "recap": "Short of money and food outside Paris, the family struggles through the summer of 1840 with few hopes.",
+    "note": "",
+    "anchor": "This extreme distress was relieved for a time, at the beginning of"
+   },
+   {
+    "i": 7,
+    "label": "Winter Trip to Hamburg",
+    "recap": "The narrator travels to Hamburg in cold weather to stage an opera for a director who wants a sensation.",
+    "note": "",
+    "anchor": "Before the end of this winter I received a genuine invitation to"
+   },
+   {
+    "i": 8,
+    "label": "Weber's Remains Brought Home",
+    "recap": "The narrator takes on the plan of a ceremony to bring a famous composer's remains to Dresden.",
+    "note": "",
+    "anchor": "This was the removal of the remains of Carl Maria von Weber from London"
+   },
+   {
+    "i": 9,
+    "label": "A Gloomy Turn",
+    "recap": "An old friend's frank views on politics leave the narrator despondent about Prussia and German unity.",
+    "note": "",
+    "anchor": "My conversations with Hermann Franck about the social and political situation had"
+   },
+   {
+    "i": 10,
+    "label": "The Revolution Arrives",
+    "recap": "Revolution spreads across Europe, and the narrator watches Dresden stir, expecting little from it.",
+    "note": "",
+    "anchor": "Thus dawned the last days of February, which were to plunge Europe once"
+   },
+   {
+    "i": 11,
+    "label": "The Journey to Paris",
+    "recap": "With money short and his marriage strained, the narrator plans a new trip to Paris.",
+    "note": "",
+    "anchor": "We had entered upon the year 1850; I had decided to go to Paris,"
+   }
+  ]
+ }
+}

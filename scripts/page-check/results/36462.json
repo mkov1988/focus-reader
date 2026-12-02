@@ -1,0 +1,214 @@
+{
+ "id": "36462",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several recaps and two part titles gave away endings (Balin, Rome, Gareth's identity, Merlin's fate, Arthur's passing); the rest is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals how the Balin story ends",
+   "index": 4,
+   "part_field": "recap",
+   "old": "The brave but ill-fated Sir Balin is drawn into a tragic quarrel that ends between brothers.",
+   "new": "Sir Balin has offended Arthur's court, and an envious knight named Lancear rides after him to avenge the insult.",
+   "anchor": "Now there was a knight at the court more envious than the others of Sir"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the war with Rome comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Arthur defies the Roman emperor Lucius's demand for tribute and marches in triumph against him.",
+   "new": "Emperor Lucius demands tribute and homage from Arthur under pain of war, and the king must choose between submission and defiance.",
+   "anchor": "And now again the second time there came ambassadors from Lucius"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "names the kitchen-boy's hidden identity",
+   "index": 10,
+   "part_field": "label",
+   "old": "Sir Gareth",
+   "new": "Beaumains",
+   "anchor": "Again King Arthur held the Feast of Pentecost, with all the Table Round,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the kitchen-boy's secret identity and outcome",
+   "index": 10,
+   "part_field": "recap",
+   "old": "A mocked kitchen-boy proves himself the noble knight Sir Gareth, brother to Gawain.",
+   "new": "At the Pentecost feast a damsel seeks a champion for a strange adventure, and a scorned kitchen-boy called Beaumains begs to take it.",
+   "anchor": "Again King Arthur held the Feast of Pentecost, with all the Table Round,"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells Merlin's fate in this part",
+   "index": 12,
+   "part_field": "recap",
+   "old": "Merlin is lost to enchantment, and the knights set out on the long and holy quest for the Grail.",
+   "new": "Merlin falls into a dotage of love for a damsel of the lady of the lake, and the knights prepare for the holy quest of the Grail.",
+   "anchor": "After these things Merlin fell into a dotage of love for a damsel of the"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away Arthur's end",
+   "index": 14,
+   "part_field": "label",
+   "old": "The Passing of Arthur",
+   "new": "Agravaine and Modred",
+   "anchor": "Within a while thereafter was a jousting at the court, wherein Sir"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the ending",
+   "index": 14,
+   "part_field": "recap",
+   "old": "Old jealousies tear the fellowship apart, and Arthur is borne away at last to the isle of Avalon.",
+   "new": "Agravaine and Modred, Arthur's son, hate Sir Lancelot for his victories and seek a way to injure him, putting the fellowship at risk.",
+   "anchor": "Within a while thereafter was a jousting at the court, wherein Sir"
+  }
+ ],
+ "page": {
+  "hook": "Dragons beneath a tower, a sword set fast in stone, and a fellowship of knights riding out after every wonder.",
+  "era": "Legendary early Britain",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "tragic"
+  ],
+  "pacing": "Short episodic chapters in plain archaic prose; adventures pile up one after another with almost no pause, and the crowd of similar-sounding knights' names takes patience.",
+  "pace": 4,
+  "cast": [
+   "Arthur, a tall, courteous boy of fifteen raised in Sir Ector's house and knowing nothing of his father",
+   "Merlin, a fatherless boy turned prophet and counsellor who tells kings truths they would rather not hear",
+   "Sir Lancelot, only son of King Ban, raised by the lady of the lake and never fairly unhorsed",
+   "Guinevere, daughter of King Leodegrance, whom Arthur names the gentlest and fairest lady living",
+   "Sir Kay, Arthur's newly knighted foster-brother, quick to claim a prize",
+   "Sir Gawain, a knight of the court who knows the reputation of every dangerous man alive"
+  ],
+  "themes": [
+   "chivalry",
+   "loyalty",
+   "fate",
+   "betrayal"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Merlin Foretells Arthur's Birth",
+    "recap": "In a Britain torn by war the boy wizard Merlin reveals his powers and foretells the coming of a great king.",
+    "note": "",
+    "anchor": "King Vortigern the usurper sat upon his throne in London"
+   },
+   {
+    "i": 1,
+    "label": "The Sword Excalibur",
+    "recap": "Raised in secret by Sir Ector, young Arthur draws the sword from the stone and is revealed as the true king.",
+    "note": "",
+    "anchor": "Now Arthur the prince had all this time been nourished in Sir Ector's"
+   },
+   {
+    "i": 2,
+    "label": "Driving Out the Saxons",
+    "recap": "The young king puts down the rival kings and Saxon invaders who challenge his crown.",
+    "note": "",
+    "anchor": "Anon, thereafter, came word to King Arthur that Ryence, King of North"
+   },
+   {
+    "i": 3,
+    "label": "The King's Adventures",
+    "recap": "With Britain at peace, Arthur and his knights ride out in search of adventure.",
+    "note": "",
+    "anchor": "The land of Britain being now in peace, and many great and valiant"
+   },
+   {
+    "i": 4,
+    "label": "Balin and Balan",
+    "recap": "The brave but ill-fated Sir Balin is drawn into a tragic quarrel that ends between brothers.",
+    "note": "",
+    "anchor": "Now there was a knight at the court more envious than the others of Sir"
+   },
+   {
+    "i": 5,
+    "label": "The Round Table",
+    "recap": "Arthur weds the fair Guinevere and gathers his finest knights at the fellowship of the Round Table.",
+    "note": "",
+    "anchor": "It befell upon a certain day, that King Arthur said to Merlin"
+   },
+   {
+    "i": 6,
+    "label": "Arthur and Accolon",
+    "recap": "Treachery lures Arthur into a deadly duel against the knight Accolon of Gaul.",
+    "note": "",
+    "anchor": "Being now happily married, King Arthur for a season took his pleasure"
+   },
+   {
+    "i": 7,
+    "label": "Emperor at Rome",
+    "recap": "Arthur defies the Roman emperor Lucius's demand for tribute and marches in triumph against him.",
+    "note": "",
+    "anchor": "And now again the second time there came ambassadors from Lucius"
+   },
+   {
+    "i": 8,
+    "label": "Sir Gawain",
+    "recap": "Sir Gawain rides out on adventure and learns hard lessons of courtesy and mercy.",
+    "note": "",
+    "anchor": "Now it happened that as Sir Gawain was riding one day through the"
+   },
+   {
+    "i": 9,
+    "label": "Sir Lancelot",
+    "recap": "The peerless Sir Lancelot wins fame across the land through his many bold adventures.",
+    "note": "",
+    "anchor": "Then, at the following Pentecost, was held a feast of the Round Table at"
+   },
+   {
+    "i": 10,
+    "label": "Sir Gareth",
+    "recap": "A mocked kitchen-boy proves himself the noble knight Sir Gareth, brother to Gawain.",
+    "note": "",
+    "anchor": "Again King Arthur held the Feast of Pentecost, with all the Table Round,"
+   },
+   {
+    "i": 11,
+    "label": "Sir Tristram",
+    "recap": "The story turns to the gallant Sir Tristram and his ill-starred love for the fair Iseult.",
+    "note": "",
+    "anchor": "Again King Arthur held high festival at Caerleon, at Pentecost, and"
+   },
+   {
+    "i": 12,
+    "label": "The Quest of the Grail",
+    "recap": "Merlin is lost to enchantment, and the knights set out on the long and holy quest for the Grail.",
+    "note": "",
+    "anchor": "After these things Merlin fell into a dotage of love for a damsel of the"
+   },
+   {
+    "i": 13,
+    "label": "Lancelot and Elaine",
+    "recap": "The Grail quest ended, Lancelot's deeds and his love for the fair Elaine cast long shadows over the court.",
+    "note": "",
+    "anchor": "Now after the quest of the Sangreal was fulfilled and all the knights"
+   },
+   {
+    "i": 14,
+    "label": "The Passing of Arthur",
+    "recap": "Old jealousies tear the fellowship apart, and Arthur is borne away at last to the isle of Avalon.",
+    "note": "",
+    "anchor": "Within a while thereafter was a jousting at the court, wherein Sir"
+   }
+  ]
+ }
+}

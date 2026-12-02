@@ -1,0 +1,140 @@
+{
+ "id": "47642",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The hook covered only the Holmes story, the voice was wrong for a mixed magazine, and one part title hinted at the Holmes solution.",
+ "fixes": [
+  {
+   "field": "hook",
+   "kind": "wrong",
+   "why": "describes only the opening Holmes tale, as if the whole book were that story",
+   "old": "A visitor collapses in Baker Street, and Holmes must learn what drove a headmaster to travel from the north.",
+   "new": "A 1904 magazine issue opening with a Sherlock Holmes case, followed by a comic serial, Afghan fables and curious articles from around the world."
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "a mixed magazine of many authors and forms is not first-person throughout",
+   "old": "first-person",
+   "new": "other"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title hints that the Duke has something to confess",
+   "index": 3,
+   "part_field": "label",
+   "old": "The Duke Speaks Plainly",
+   "new": "Holdernesse Hall",
+   "anchor": "I will conceal nothing from you. I agree with you that complete"
+  }
+ ],
+ "page": {
+  "hook": "A visitor collapses in Baker Street, and Holmes must learn what drove a headmaster to travel from the north.",
+  "era": "Edwardian London, 1904",
+  "voice": "first-person",
+  "moods": [
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "A mixed magazine issue: quick in the detective tale, then varied short pieces, with slower stretches in the descriptive articles.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Mystery",
+   "Adventure",
+   "Fables",
+   "Invention",
+   "Travel"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Collapse at Baker Street",
+    "recap": "A Holmes story opens as a shaken schoolmaster collapses in Baker Street and asks Holmes to find a missing boy and master.",
+    "note": "",
+    "anchor": "We have had some dramatic entrances and exits upon our small stage"
+   },
+   {
+    "i": 1,
+    "label": "Night at the School",
+    "recap": "Holmes and Watson travel north to the school and meet the missing boy's father, the Duke, and his secretary.",
+    "note": "",
+    "anchor": "That evening found us in the cold, bracing atmosphere of the Peak"
+   },
+   {
+    "i": 2,
+    "label": "A Roadside Inn",
+    "recap": "The Holmes story moves to a squalid roadside inn on the moor, where the landlord is watched with suspicion.",
+    "note": "",
+    "anchor": "As we approached the forbidding and squalid inn, with the sign of a"
+   },
+   {
+    "i": 3,
+    "label": "The Duke Speaks Plainly",
+    "recap": "The Duke is pressed to give a full account of his household as the Holmes story reaches its close.",
+    "note": "",
+    "anchor": "I will conceal nothing from you. I agree with you that complete"
+   },
+   {
+    "i": 4,
+    "label": "Talk in the Parlour",
+    "recap": "A tale of smuggled gold begins in an inn at Gravesend, where old sailors argue about treasure.",
+    "note": "",
+    "anchor": "They were talking of treasure in the parlour of the Three Tuns at"
+   },
+   {
+    "i": 5,
+    "label": "A Bet at Dialstone Lane",
+    "recap": "The start of a comic serial, in which a tradesman hears of a buried treasure and his friends want to join the search.",
+    "note": "",
+    "anchor": "Mr. Chalk, with his mind full of the story he had just heard, walked"
+   },
+   {
+    "i": 6,
+    "label": "Mr. Tasker and the Captain",
+    "recap": "A story continues mid-scene as Mr. Tasker talks to a captain about a neighbour who drinks and a wife who defies everyone.",
+    "note": "",
+    "anchor": "\"That was two years ago,\" continued Mr. Tasker; \"and his spirit's quite"
+   },
+   {
+    "i": 7,
+    "label": "Afghan Beast Fables",
+    "recap": "A set of animal tales from Afghanistan, each teaching a moral about craft and cunning.",
+    "note": "",
+    "anchor": "Like other peoples the world over, the Afghans use the beast fable to"
+   },
+   {
+    "i": 8,
+    "label": "A Circus Wheel Stunt",
+    "recap": "A Wonders of the World item on a performer who rides a heavy wheel round a looping track in Berlin.",
+    "note": "",
+    "anchor": "There seems to be no finality in the art of invention, whether it be"
+   },
+   {
+    "i": 9,
+    "label": "A Gambling Clean-Up",
+    "recap": "A short article on Philadelphia burning over thirteen hundred penny gambling machines.",
+    "note": "",
+    "anchor": "The reason for the fire was the abnormal growth in Philadelphia of"
+   },
+   {
+    "i": 10,
+    "label": "A Banquet Below Ground",
+    "recap": "An account of a city dinner held inside a new flood sewer in Waterloo, Iowa.",
+    "note": "",
+    "anchor": "The table was spread in a sewer constructed by the city to carry"
+   },
+   {
+    "i": 11,
+    "label": "Inside Lhassa",
+    "recap": "A traveller's description of the city of Lhassa, its temples, the Dalai-Lama's palace and its society.",
+    "note": "",
+    "anchor": "M. G. T. Tsybikov is by birth a Russian Bouriat from the Trans-Baikal"
+   }
+  ]
+ }
+}

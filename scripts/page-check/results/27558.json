@@ -1,0 +1,213 @@
+{
+ "id": "27558",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing was empty, and the titles and recaps for the country-entry parts named the wrong alphabetical ranges.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "empty",
+   "old": "",
+   "new": "Dense and reference-style, built from terse field-by-field entries and long tables meant to be consulted rather than read straight through."
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part starts at Chad and runs to Israel",
+   "index": 2,
+   "part_field": "label",
+   "old": "Country Entries, Cayman to Cyprus",
+   "new": "Country Entries, Chad to Ireland",
+   "anchor": "Background: Chad, part of France's African holdings until 1960, endured"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers far more than the C range",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Entries for countries and territories in the C range, with background notes on conflict, coups and political division alongside economic data.",
+   "new": "Entries from Chad onward, with background notes on conflict, coups and political division alongside economic data.",
+   "anchor": "Background: Chad, part of France's African holdings until 1960, endured"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part starts at Israel and runs to Russia",
+   "index": 3,
+   "part_field": "label",
+   "old": "Country Entries, Ireland to Laos",
+   "new": "Country Entries, Israel to Romania",
+   "anchor": "Background: Following World War II, the British withdrew from their"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "wrong range",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Profiles from Ireland through Laos, covering histories such as Israel, Japan, the Koreas and Kuwait, with figures from 2001 to 2003.",
+   "new": "Profiles from Israel onward, covering histories such as Japan, the Koreas and Kuwait, with figures from 2001 to 2003.",
+   "anchor": "Background: Following World War II, the British withdrew from their"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part starts at Russia and runs to the United States",
+   "index": 4,
+   "part_field": "label",
+   "old": "Country Entries, Philippines to Sao Tome",
+   "new": "Country Entries, Russia to United Kingdom",
+   "anchor": "Background: Repeated devastating defeats of the Russian army in World"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "names countries from an earlier part",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Profiles from the Philippines onward, including Poland, Puerto Rico and Russia, each with a short historical summary and field-by-field data.",
+   "new": "Profiles from Russia onward, each with a short historical summary and field-by-field data.",
+   "anchor": "Background: Repeated devastating defeats of the Russian army in World"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "part starts at the United States",
+   "index": 5,
+   "part_field": "label",
+   "old": "Country Entries, Turkmenistan to West Bank",
+   "new": "Country Entries, United States to Zimbabwe",
+   "anchor": "Background: Britain's American colonies broke with the mother country in"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "names countries from an earlier part",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Profiles from Turkmenistan through the West Bank, including Ukraine, the United Kingdom and the United States.",
+   "new": "Profiles from the United States through the end of the country list.",
+   "anchor": "Background: Britain's American colonies broke with the mother country in"
+  }
+ ],
+ "droppedFixes": [
+  {
+   "field": "part",
+   "index": 1,
+   "part_field": "label",
+   "kind": "mismatch",
+   "why": "part runs past Antarctica up to Chad",
+   "new": "Country Entries, Afghanistan to Central African Republic"
+  }
+ ],
+ "page": {
+  "hook": "A 2003 country-by-country almanac of the world, listed alphabetically from Afghanistan onward.",
+  "era": "Global snapshot, January 2003",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "geography",
+   "government",
+   "economy",
+   "population",
+   "borders"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Glossary of Terms",
+    "recap": "Defines the Factbook's terms, abbreviations and standards, including the economic and demographic measures used in every country entry.",
+    "note": "",
+    "anchor": "In addition to the updated information, The World Factbook printed"
+   },
+   {
+    "i": 1,
+    "label": "Afghanistan to Antarctica",
+    "recap": "The country profiles begin, each giving background, geography, people, government, economy, communications, transportation, military and transnational issues.",
+    "note": "",
+    "anchor": "Background: Afghanistan's recent history is characterized by war and civil"
+   },
+   {
+    "i": 2,
+    "label": "Country Entries, Cayman to Cyprus",
+    "recap": "Entries for countries and territories in the C range, with background notes on conflict, coups and political division alongside economic data.",
+    "note": "",
+    "anchor": "Background: Chad, part of France's African holdings until 1960, endured"
+   },
+   {
+    "i": 3,
+    "label": "Country Entries, Ireland to Laos",
+    "recap": "Profiles from Ireland through Laos, covering histories such as Israel, Japan, the Koreas and Kuwait, with figures from 2001 to 2003.",
+    "note": "",
+    "anchor": "Background: Following World War II, the British withdrew from their"
+   },
+   {
+    "i": 4,
+    "label": "Country Entries, Philippines to Sao Tome",
+    "recap": "Profiles from the Philippines onward, including Poland, Puerto Rico and Russia, each with a short historical summary and field-by-field data.",
+    "note": "",
+    "anchor": "Background: Repeated devastating defeats of the Russian army in World"
+   },
+   {
+    "i": 5,
+    "label": "Country Entries, Turkmenistan to West Bank",
+    "recap": "Profiles from Turkmenistan through the West Bank, including Ukraine, the United Kingdom and the United States.",
+    "note": "",
+    "anchor": "Background: Britain's American colonies broke with the mother country in"
+   },
+   {
+    "i": 6,
+    "label": "Cross-Country Tables",
+    "recap": "Tables comparing every country on a single measure at a time, such as growth rates, dependency status, age structure and sector shares.",
+    "note": "",
+    "anchor": "Congo, Democratic Republic of the 3.5% (2002 est.) Congo, Republic"
+   },
+   {
+    "i": 7,
+    "label": "Executive Branch Listings",
+    "recap": "Heads of state, heads of government, cabinets and election results for each country, following the other field-by-field listings.",
+    "note": "",
+    "anchor": "Afghanistan note: following the Taliban's refusal to hand over Usama"
+   },
+   {
+    "i": 8,
+    "label": "Rank Order Tables",
+    "recap": "Ranked tables of countries by death rate, military spending, highways, infant mortality, railways and more, led by the top-ranked country in each.",
+    "note": "",
+    "anchor": "1 Botswana 31.00 2003 est. 2 Mozambique 30.04 2003 est."
+   },
+   {
+    "i": 9,
+    "label": "Appendix A: Abbreviations",
+    "recap": "Defines the acronyms and terms used throughout the Factbook.",
+    "note": "",
+    "anchor": "ABEDA: Arab Bank for Economic Development in Africa ACC: Arab"
+   },
+   {
+    "i": 10,
+    "label": "Appendix B: International Organizations",
+    "recap": "Describes major international bodies with their founding dates, aims and member countries.",
+    "note": "",
+    "anchor": "advanced developing countries: another term for those less developed countries"
+   },
+   {
+    "i": 11,
+    "label": "Appendix F: Geographic Names",
+    "recap": "Lists place names alphabetically with the Factbook entry each belongs to and its coordinates.",
+    "note": "",
+    "anchor": "Abidjan (capital) Cote d'Ivoire 5 19 N 4 02 W"
+   }
+  ]
+ }
+}

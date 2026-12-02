@@ -1,0 +1,244 @@
+{
+ "id": "768",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away deaths, Heathcliff's disappearance, the imprisonment and the ending; one recap described the wrong part.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the ghost scene",
+   "index": 1,
+   "part_field": "label",
+   "old": "A Ghost at the Window",
+   "new": "A Night at the Heights",
+   "anchor": "While leading the way upstairs, she recommended"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the night turns out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Snowbound overnight, Lockwood is terrified by a dream of a ghost child at the window begging to be let in.",
+   "new": "Snowbound overnight, Lockwood is secretly lodged in a chamber his landlord lets no one use.",
+   "anchor": "While leading the way upstairs, she recommended"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes the earlier part, not old Earnshaw's failing",
+   "index": 2,
+   "part_field": "recap",
+   "old": "Housekeeper Nelly tells how old Earnshaw's adopted foundling Heathcliff and his daughter Catherine grew inseparable, to Hindley's jealousy.",
+   "new": "Old Mr. Earnshaw grows ill and irritable, doting on Heathcliff while Hindley's jealousy and Catherine's wildness strain the household.",
+   "anchor": "In the course of time Mr. Earnshaw began to fail"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Heathcliff leaves",
+   "index": 4,
+   "part_field": "label",
+   "old": "Heathcliff Vanishes",
+   "new": "A Stormy Night",
+   "anchor": "He entered, vociferating oaths dreadful to hear"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Overhearing Catherine say it would degrade her to marry him, Heathcliff disappears into the storm.",
+   "new": "With drunken Hindley terrorising the house, Catherine confides to Nelly that Edgar Linton has asked her to marry him.",
+   "anchor": "He entered, vociferating oaths dreadful to hear"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Heathcliff's absence and return",
+   "index": 5,
+   "part_field": "label",
+   "old": "His Return",
+   "new": "Years Later",
+   "anchor": "A charming introduction to a hermit's life"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Catherine's decline",
+   "index": 6,
+   "part_field": "label",
+   "old": "Catherine's Decline",
+   "new": "A Divided House",
+   "anchor": "While Miss Linton moped about the park"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Catherine's death",
+   "index": 7,
+   "part_field": "label",
+   "old": "Catherine's Death",
+   "new": "The Younger Catherine",
+   "anchor": "About twelve o'clock that night was born the Catherine"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals the imprisonment",
+   "index": 9,
+   "part_field": "label",
+   "old": "Trapped at the Heights",
+   "new": "A Promise Kept",
+   "anchor": "Seven days glided away, every one marking"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the part ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Heathcliff imprisons young Cathy and forces her to marry Linton so he can seize both family estates.",
+   "new": "As Edgar Linton weakens by the day, Cathy keeps her promise to meet the ailing Linton on the moor.",
+   "anchor": "Seven days glided away, every one marking"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title reveals Heathcliff's death",
+   "index": 11,
+   "part_field": "label",
+   "old": "Heathcliff's End",
+   "new": "Nights on the Moor",
+   "anchor": "For some days after that evening, Mr. Heathcliff shunned"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the book ends",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Worn out by his obsession, Heathcliff stops eating and dies, longing only to rejoin his Catherine at last.",
+   "new": "Heathcliff grows strange and withdrawn, scarcely eating or sleeping, while Cathy and Hareton's friendship grows under his eye.",
+   "anchor": "For some days after that evening, Mr. Heathcliff shunned"
+  }
+ ],
+ "page": {
+  "hook": "A traveller shelters at a bleak moorland house and asks about its master, opening a story better left buried.",
+  "era": "Late-1700s Yorkshire moors",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "tragic",
+   "romantic"
+  ],
+  "pacing": "Slow and puzzling for the first few chapters, then absorbing; one servant's broad dialect speeches are heavy going throughout.",
+  "pace": 2,
+  "cast": [
+   "Mr. Lockwood: the new tenant at Thrushcross Grange, a townsman who mistakes rudeness for reserve.",
+   "Heathcliff: his landlord, a dark, forbidding man who was brought to the house as a foundling child.",
+   "Nelly Dean: the housekeeper who has served both families since girlhood and tells most of the story.",
+   "Catherine Earnshaw: the daughter of the house, wilful and quick-tempered, inseparable from Heathcliff as a child.",
+   "Hindley Earnshaw: her elder brother, jealous of the foundling and cruel to him once he has the power.",
+   "Edgar Linton: the gentle, well-off young man from the sheltered house down in the valley."
+  ],
+  "themes": [
+   "obsession",
+   "revenge",
+   "class",
+   "grief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Lockwood's Visit",
+    "recap": "The new tenant Lockwood calls on his sullen landlord Heathcliff at the bleak, windswept Wuthering Heights.",
+    "note": "",
+    "anchor": "1801—I have just returned from a visit to my landlord"
+   },
+   {
+    "i": 1,
+    "label": "A Ghost at the Window",
+    "recap": "Snowbound overnight, Lockwood is terrified by a dream of a ghost child at the window begging to be let in.",
+    "note": "",
+    "anchor": "While leading the way upstairs, she recommended"
+   },
+   {
+    "i": 2,
+    "label": "The Foundling",
+    "recap": "Housekeeper Nelly tells how old Earnshaw's adopted foundling Heathcliff and his daughter Catherine grew inseparable, to Hindley's jealousy.",
+    "note": "",
+    "anchor": "In the course of time Mr. Earnshaw began to fail"
+   },
+   {
+    "i": 3,
+    "label": "Catherine and the Lintons",
+    "recap": "Catherine returns from the refined Lintons changed, torn between wild Heathcliff and gentle Edgar Linton.",
+    "note": "",
+    "anchor": "Cathy stayed at Thrushcross Grange five weeks"
+   },
+   {
+    "i": 4,
+    "label": "Heathcliff Vanishes",
+    "recap": "Overhearing Catherine say it would degrade her to marry him, Heathcliff disappears into the storm.",
+    "note": "",
+    "anchor": "He entered, vociferating oaths dreadful to hear"
+   },
+   {
+    "i": 5,
+    "label": "His Return",
+    "recap": "Years later, with Catherine now married to Edgar, a hardened and wealthy Heathcliff suddenly returns.",
+    "note": "",
+    "anchor": "A charming introduction to a hermit's life"
+   },
+   {
+    "i": 6,
+    "label": "Catherine's Decline",
+    "recap": "Caught between the two men, Catherine sinks into a feverish decline as Heathcliff schemes against the Lintons.",
+    "note": "",
+    "anchor": "While Miss Linton moped about the park"
+   },
+   {
+    "i": 7,
+    "label": "Catherine's Death",
+    "recap": "Catherine dies giving birth to a daughter, leaving Heathcliff wild with grief and a desperate vow.",
+    "note": "",
+    "anchor": "About twelve o'clock that night was born the Catherine"
+   },
+   {
+    "i": 8,
+    "label": "The Next Generation",
+    "recap": "Years on, Catherine's daughter Cathy is drawn toward the Heights and Heathcliff's sickly son Linton.",
+    "note": "",
+    "anchor": "Summer drew to an end, and early autumn"
+   },
+   {
+    "i": 9,
+    "label": "Trapped at the Heights",
+    "recap": "Heathcliff imprisons young Cathy and forces her to marry Linton so he can seize both family estates.",
+    "note": "",
+    "anchor": "Seven days glided away, every one marking"
+   },
+   {
+    "i": 10,
+    "label": "Lockwood Returns",
+    "recap": "A year later Lockwood comes back to find young Cathy and the rough Hareton quietly drawn together.",
+    "note": "",
+    "anchor": "1802.—This September I was invited to devastate the moors"
+   },
+   {
+    "i": 11,
+    "label": "Heathcliff's End",
+    "recap": "Worn out by his obsession, Heathcliff stops eating and dies, longing only to rejoin his Catherine at last.",
+    "note": "",
+    "anchor": "For some days after that evening, Mr. Heathcliff shunned"
+   }
+  ]
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "26492",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 7 was mislabelled Chapter XX though it continues Chapter VI, and the pacing line was empty.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here continues Chapter VI's Amanitas, not Chapter XX",
+   "index": 7,
+   "part_field": "label",
+   "old": "Chapter XX",
+   "new": "Chapter VI (continued)",
+   "anchor": "Chapter XX. =Amanita frostiana= Pk. =Poisonous.=--According to Dr. Peck, who"
+  },
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "field is empty",
+   "old": "",
+   "new": "Slow, plain and methodical reference prose that goes species by species, with technical descriptions and measurements broken up by practical notes on edibility."
+  }
+ ],
+ "page": {
+  "hook": "A field guide to American mushrooms, with life-size photographs and plain descriptions of edible and poisonous species.",
+  "era": "Ithaca, New York, 1900",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "",
+  "pace": null,
+  "cast": [],
+  "themes": [
+   "mushrooms",
+   "identification",
+   "edibility",
+   "classification",
+   "cultivation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Introduction",
+    "recap": "",
+    "note": "Purpose of the book, its photographs, and how to tell edible from poisonous mushrooms.",
+    "anchor": "INTRODUCTION. Since the issue of my \"Studies and Illustrations of"
+   },
+   {
+    "i": 1,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Form of mushrooms and their parts: cap, gills, stem, ring and volva.",
+    "anchor": "CHAPTER I. FORM AND CHARACTERS OF THE MUSHROOM. =Value of"
+   },
+   {
+    "i": 2,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "How mushrooms develop, including the white spawn that feeds them.",
+    "anchor": "CHAPTER II. DEVELOPMENT OF THE MUSHROOM. When the stems of"
+   },
+   {
+    "i": 3,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Gill-bearing fungi, grouped by the colour of their spores.",
+    "anchor": "CHAPTER III. GILL BEARING FUNGI: AGARICACEAE.[A] The gill bearing fungi"
+   },
+   {
+    "i": 4,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Purple-brown-spored gill fungi, including the edible field mushroom.",
+    "anchor": "CHAPTER IV. THE PURPLE-BROWN-SPORED AGARICS.[B] The members of this subdivision"
+   },
+   {
+    "i": 5,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Black-spored gill fungi, including the shaggy-mane, which dissolves into ink.",
+    "anchor": "CHAPTER V. THE BLACK-SPORED AGARICS. The spores are black in"
+   },
+   {
+    "i": 6,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "White-spored gill fungi, including the Amanitas, some deadly and some edible.",
+    "anchor": "CHAPTER VI. THE WHITE-SPORED AGARICS. The spores are white in"
+   },
+   {
+    "i": 7,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Continues the Amanitas with Amanita frostiana, a small poisonous species.",
+    "anchor": "Chapter XX. =Amanita frostiana= Pk. =Poisonous.=--According to Dr. Peck, who"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Rosy-spored gill fungi, such as the grey-brown Pluteus cervinus.",
+    "anchor": "CHAPTER VII. THE ROSY-SPORED AGARICS. The spores are rosy, pink,"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Ochre-spored gill fungi, such as the edible Pholiota praecox.",
+    "anchor": "CHAPTER VIII. THE OCHRE-SPORED AGARICS. The spores are ochre yellow,"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Tube-bearing fungi with pores underneath, mostly shelf-like and woody.",
+    "anchor": "CHAPTER IX. THE TUBE-BEARING FUNGI. POLYPORACEAE. The plants belonging to"
+   },
+   {
+    "i": 11,
+    "label": "Chapter X",
+    "recap": "",
+    "note": "Hedgehog fungi, which bear spines or teeth on their undersides.",
+    "anchor": "CHAPTER X. HEDGEHOG FUNGI: HYDNACEAE. The plants belonging to this"
+   },
+   {
+    "i": 12,
+    "label": "Chapter XI",
+    "recap": "",
+    "note": "Coral fungi, branched and club-shaped, all said to be edible.",
+    "anchor": "CHAPTER XI. CORAL FUNGI: CLAVARIACEAE. This family is a very"
+   },
+   {
+    "i": 13,
+    "label": "Chapter XII",
+    "recap": "",
+    "note": "Trembling fungi, soft and jelly-like, growing mostly on wood.",
+    "anchor": "CHAPTER XII. THE TREMBLING FUNGI: TREMELLINEAE. These fungi are called"
+   },
+   {
+    "i": 14,
+    "label": "Chapter XIII",
+    "recap": "",
+    "note": "Leathery and shelf-like fungi, including the chanterelle look-alike.",
+    "anchor": "CHAPTER XIII. THELEPHORACEAE. Many of the species of the Thelephoraceæ"
+   },
+   {
+    "i": 15,
+    "label": "Chapter XIV",
+    "recap": "",
+    "note": "Puff-balls and earth stars, which release spore dust from their walls.",
+    "anchor": "CHAPTER XIV. PUFF-BALLS: LYCOPERDACEAE. This is not the place for"
+   },
+   {
+    "i": 16,
+    "label": "Chapter XV",
+    "recap": "",
+    "note": "Stinkhorn fungi, which rise from an egg-like volva and smell foul.",
+    "anchor": "CHAPTER XV. THE STINK-HORN FUNGI: PHALLOIDEAE Fries. Most of the"
+   },
+   {
+    "i": 17,
+    "label": "Chapter XVI",
+    "recap": "",
+    "note": "Morels and cup fungi, most of them good to eat.",
+    "anchor": "CHAPTER XVI. MORELS, CUP-FUNGI, HELVELLAS, ETC.: DISCOMYCETES. The remaining fungi"
+   },
+   {
+    "i": 18,
+    "label": "Chapter XVII",
+    "recap": "",
+    "note": "How to collect and preserve fleshy fungi, with a list of equipment.",
+    "anchor": "CHAPTER XVII. COLLECTION AND PRESERVATION OF THE FLESHY FUNGI. In"
+   },
+   {
+    "i": 19,
+    "label": "Chapter XVIII",
+    "recap": "",
+    "note": "Rules for choosing mushrooms safely and preparing them for the table.",
+    "anchor": "CHAPTER XVIII. SELECTION AND PREPARATION OF MUSHROOMS FOR THE TABLE. In the selection"
+   },
+   {
+    "i": 20,
+    "label": "Chapter XIX",
+    "recap": "",
+    "note": "Mushrooms as food, condiments and a pleasure of the hunt.",
+    "anchor": "CHAPTER XIX. USES OF MUSHROOMS.[C] The most prominent and at"
+   },
+   {
+    "i": 21,
+    "label": "Chapter XX",
+    "recap": "",
+    "note": "Growing mushrooms in cellars, caves, tunnels and houses, and what it pays.",
+    "anchor": "CHAPTER XX. CULTIVATION OF MUSHROOMS. The increasing interest in mushrooms"
+   },
+   {
+    "i": 22,
+    "label": "Chapter XXI",
+    "recap": "",
+    "note": "Recipes for cooking mushrooms, by Mrs. Sarah Tyson Rorer.",
+    "anchor": "CHAPTER XXI. RECIPES FOR COOKING MUSHROOMS. By MRS. SARAH TYSON"
+   },
+   {
+    "i": 23,
+    "label": "Chapter XXII",
+    "recap": "",
+    "note": "Chemical makeup of edible mushrooms, and the danger of poisoning.",
+    "anchor": "CHAPTER XXII. CHEMISTRY AND TOXICOLOGY OF MUSHROOMS. By J. F."
+   },
+   {
+    "i": 24,
+    "label": "Chapter XXIII",
+    "recap": "",
+    "note": "Glossary of terms for describing the parts of mushrooms.",
+    "anchor": "CHAPTER XXIII. DESCRIPTION OF TERMS APPLIED TO CERTAIN STRUCTURAL CHARACTERS OF MUSHROOMS. By"
+   },
+   {
+    "i": 25,
+    "label": "Chapter XXIV",
+    "recap": "",
+    "note": "Analytical keys for sorting the fungi into families and genera.",
+    "anchor": "CHAPTER XXIV. ANALYTICAL KEYS. By the Author. CLASS FUNGI. SUB-CLASS"
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "2852",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Fixed one wrong recap and spoilers in the recaps and title for parts 7–9.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Miss Stapleton mistakes Watson for Sir Henry and warns Watson, not Sir Henry",
+   "index": 5,
+   "part_field": "recap",
+   "old": "Watson meets the naturalist Stapleton and his striking sister, who strangely begs Sir Henry to leave the moor.",
+   "new": "Watson meets the naturalist Stapleton and his striking sister, who strangely begs Watson to go back to London.",
+   "anchor": "The fresh beauty of the following morning"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the stranger's identity, the part's twist",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Trailing a stranger to a stone hut on the moor, Watson discovers it is Holmes himself, secretly at work.",
+   "new": "Trailing a mysterious stranger to a stone hut on the moor, Watson waits inside, revolver ready, to learn who he is.",
+   "anchor": "The extract from my private diary"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away a death in this part",
+   "index": 8,
+   "part_field": "label",
+   "old": "Death on the Moor",
+   "new": "A Cry on the Moor",
+   "anchor": "For a moment or two I sat breathless"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells whose body it is",
+   "index": 8,
+   "part_field": "recap",
+   "old": "A body is found on the rocks; to their relief it is the convict, and Holmes prepares to spring his trap.",
+   "new": "Reunited with Holmes, Watson hears a terrible cry on the moor as Holmes moves to close his net.",
+   "anchor": "For a moment or two I sat breathless"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the climax ends",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Out of the fog the monstrous glowing hound attacks Sir Henry, and Holmes shoots it down and exposes the killer.",
+   "new": "Holmes springs his trap near Merripit House as fog rolls over the moor and Sir Henry walks home alone.",
+   "anchor": "One of Sherlock Holmes's defects"
+  }
+ ],
+ "page": {
+  "hook": "A country doctor brings Baker Street a legend, a corpse, and the footprints of something no coroner would name.",
+  "era": "Late-Victorian London and Dartmoor",
+  "voice": "first-person",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "adventurous"
+  ],
+  "pacing": "Fast and tightly plotted, kept moving by Watson's letters and diary; only the long Dartmoor descriptions slow it down.",
+  "pace": 5,
+  "cast": [
+   "Sherlock Holmes: the Baker Street consulting detective, quick, vain about his methods and easily bored.",
+   "Dr. Watson: Holmes's friend and narrator, a practical army doctor who does most of the legwork.",
+   "Dr. James Mortimer: a tall, peering country practitioner with a passion for skulls and a problem he cannot solve.",
+   "Sir Henry Baskerville: the young heir, raised in America, sturdily built, hot-tempered and new to his inheritance.",
+   "Mr. Stapleton: a naturalist who lives on the moor with his sister and knows its paths better than anyone.",
+   "Barrymore: the black-bearded butler at the Hall, whose manner invites suspicion."
+  ],
+  "themes": [
+   "superstition",
+   "inheritance",
+   "deduction",
+   "isolation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Mr. Sherlock Holmes",
+    "recap": "Holmes and Watson examine a walking-stick left by Dr Mortimer and deduce a great deal before the visitor returns.",
+    "note": "",
+    "anchor": "Mr. Sherlock Holmes, who was usually very late in the mornings"
+   },
+   {
+    "i": 1,
+    "label": "The Curse of the Baskervilles",
+    "recap": "Mortimer reads the old legend of a demonic hound said to haunt and hunt the Baskerville family.",
+    "note": "",
+    "anchor": "I have in my pocket a manuscript"
+   },
+   {
+    "i": 2,
+    "label": "The Problem",
+    "recap": "Mortimer recounts Sir Charles Baskerville's mysterious death, with the footprints of a gigantic hound found nearby.",
+    "note": "",
+    "anchor": "I confess at these words a shudder passed through me"
+   },
+   {
+    "i": 3,
+    "label": "Sir Henry Baskerville",
+    "recap": "The young heir Sir Henry arrives in London, already being shadowed and sent an anonymous warning to stay away.",
+    "note": "",
+    "anchor": "Our breakfast table was cleared early"
+   },
+   {
+    "i": 4,
+    "label": "Baskerville Hall",
+    "recap": "Watson escorts Sir Henry to the gloomy hall on the moor, where an escaped convict is also at large.",
+    "note": "",
+    "anchor": "Sir Henry Baskerville and Dr. Mortimer were ready"
+   },
+   {
+    "i": 5,
+    "label": "The Stapletons",
+    "recap": "Watson meets the naturalist Stapleton and his striking sister, who strangely begs Sir Henry to leave the moor.",
+    "note": "",
+    "anchor": "The fresh beauty of the following morning"
+   },
+   {
+    "i": 6,
+    "label": "Watson's Watch",
+    "recap": "Settled at the hall, Watson tracks odd happenings: a sobbing in the night and the butler signalling across the dark.",
+    "note": "",
+    "anchor": "From this point onward I will follow the course of events"
+   },
+   {
+    "i": 7,
+    "label": "The Man on the Tor",
+    "recap": "Trailing a stranger to a stone hut on the moor, Watson discovers it is Holmes himself, secretly at work.",
+    "note": "",
+    "anchor": "The extract from my private diary"
+   },
+   {
+    "i": 8,
+    "label": "Death on the Moor",
+    "recap": "A body is found on the rocks; to their relief it is the convict, and Holmes prepares to spring his trap.",
+    "note": "",
+    "anchor": "For a moment or two I sat breathless"
+   },
+   {
+    "i": 9,
+    "label": "The Hound",
+    "recap": "Out of the fog the monstrous glowing hound attacks Sir Henry, and Holmes shoots it down and exposes the killer.",
+    "note": "",
+    "anchor": "One of Sherlock Holmes's defects"
+   },
+   {
+    "i": 10,
+    "label": "A Retrospection",
+    "recap": "In London Holmes explains how Stapleton, a hidden Baskerville heir, used a painted hound to murder for the estate.",
+    "note": "",
+    "anchor": "It was the end of November, and Holmes"
+   }
+  ]
+ }
+}

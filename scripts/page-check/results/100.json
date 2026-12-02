@@ -1,0 +1,130 @@
+{
+ "id": "100",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Era was too narrow for works written up to 1613, and voice should be play since the book is mostly plays; parts and notes are fine.",
+ "fixes": [
+  {
+   "field": "era",
+   "kind": "wrong",
+   "why": "many works (Macbeth, Othello, Antony, Coriolanus) are Jacobean, after 1603",
+   "old": "Elizabethan England, late 1500s",
+   "new": "Elizabethan and Jacobean England"
+  },
+  {
+   "field": "voice",
+   "kind": "wrong",
+   "why": "the collection is mostly plays, not poems",
+   "old": "verse",
+   "new": "play"
+  }
+ ],
+ "page": {
+  "hook": "Sonnets open the collection, urging a beautiful young man to have children and so keep his beauty alive.",
+  "era": "Elizabethan England, late 1500s",
+  "voice": "verse",
+  "moods": [
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "A very large collection: lively, witty comedies and brisk histories alternate with slower tragedies and ornate poems, so the pace shifts from piece to piece.",
+  "pace": 3,
+  "cast": [],
+  "themes": [
+   "Love",
+   "Power",
+   "Betrayal",
+   "Time",
+   "Revenge"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Sonnets",
+    "recap": "A sequence of 154 poems, opening with pleas to a beautiful young man to have children, then turning to time, praise and the poet's own love.",
+    "note": "",
+    "anchor": "From fairest creatures we desire increase, That thereby beauty’s rose might never die,"
+   },
+   {
+    "i": 1,
+    "label": "Antony and Cleopatra",
+    "recap": "A tragedy of the Roman general Antony and the queen of Egypt, pulled between love in Alexandria and duty in Rome.",
+    "note": "",
+    "anchor": "Lo now, if it lay in their hands to make me a cuckold, they"
+   },
+   {
+    "i": 2,
+    "label": "Coriolanus",
+    "recap": "A tragedy set in early Rome, where hungry citizens riot and the proud soldier Martius is drawn into a quarrel with the people.",
+    "note": "",
+    "anchor": "Before we proceed any further, hear me speak."
+   },
+   {
+    "i": 3,
+    "label": "Hamlet",
+    "recap": "A tragedy in Denmark that begins with sentinels on the castle wall seeing a ghost that looks like the dead king.",
+    "note": "",
+    "anchor": "Thou art a scholar; speak to it, Horatio."
+   },
+   {
+    "i": 4,
+    "label": "Henry IV, Part One",
+    "recap": "A history play of rebellion against King Henry, mixing the rebels' plans with Falstaff and Prince Hal in the tavern world.",
+    "note": "",
+    "anchor": "Bardolph, get thee before to Coventry; fill me a bottle of sack."
+   },
+   {
+    "i": 5,
+    "label": "Henry VI, Part Two",
+    "recap": "A history play of court quarrels and plots in England, as nobles scheme around the weak young king.",
+    "note": "",
+    "anchor": "Why doth the great Duke Humphrey knit his brows,"
+   },
+   {
+    "i": 6,
+    "label": "Julius Caesar",
+    "recap": "A tragedy of Rome, beginning on a holiday as tribunes scold the crowds and fear grows over Caesar's rising power.",
+    "note": "",
+    "anchor": "Hence! home, you idle creatures, get you home."
+   },
+   {
+    "i": 7,
+    "label": "Macbeth",
+    "recap": "A tragedy in Scotland that opens with witches on a heath and two generals returning from battle.",
+    "note": "",
+    "anchor": "So foul and fair a day I have not seen."
+   },
+   {
+    "i": 8,
+    "label": "Othello",
+    "recap": "A tragedy of a Moorish general, his young wife and his ensign Iago, played out among soldiers on Cyprus.",
+    "note": "",
+    "anchor": "Reputation, reputation, reputation! O, I have lost my reputation!"
+   },
+   {
+    "i": 9,
+    "label": "Romeo and Juliet",
+    "recap": "A tragedy of two feuding families in Verona and the young lovers born into them.",
+    "note": "",
+    "anchor": "Two households, both alike in dignity, In fair Verona, where we lay our scene,"
+   },
+   {
+    "i": 10,
+    "label": "Twelfth Night",
+    "recap": "A comedy set in Illyria, with a lovesick duke, a shipwrecked girl in disguise and a household of schemers.",
+    "note": "",
+    "anchor": "If music be the food of love, play on,"
+   },
+   {
+    "i": 11,
+    "label": "Venus and Adonis",
+    "recap": "A narrative poem in which the goddess of love pursues a reluctant young hunter; this stretch comes near its close.",
+    "note": "",
+    "anchor": "Thus weary of the world, away she hies,"
+   }
+  ]
+ }
+}

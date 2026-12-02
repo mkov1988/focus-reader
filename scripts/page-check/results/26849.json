@@ -1,0 +1,381 @@
+{
+ "id": "26849",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "The first part's title was cut off and it was labelled as Chapter VIII when it is the opening material; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "broken",
+   "why": "title is cut off mid-phrase, and this opening section is front matter, not Chapter VIII",
+   "index": 0,
+   "part_field": "label",
+   "old": "Chapter VIII — That The Lawfulness Of The Ceremonies Cannot Be",
+   "new": "Opening Matter",
+   "anchor": "CHAPTER VIII. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "this section is the contents and opening material, not the Chapter VIII argument",
+   "index": 0,
+   "part_field": "note",
+   "old": "Argues the civil magistrate's ordinance cannot make the ceremonies lawful, and explains his power in spiritual things.",
+   "new": "Opening material and contents, before the dispute against the ceremonies begins.",
+   "anchor": "CHAPTER VIII. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE"
+  }
+ ],
+ "page": {
+  "hook": "A 1640s Scottish minister argues, part by part, against church ceremonies, starting with their supposed necessity.",
+  "era": "Scotland, 1640s church dispute",
+  "voice": "other",
+  "moods": [
+   "philosophical",
+   "contemplative"
+  ],
+  "pacing": "Dense and argumentative, with long point-by-point rebuttals and quotations; a brisk memoir opens it, but most of it reads slowly.",
+  "pace": 1,
+  "cast": [],
+  "themes": [
+   "ceremonies",
+   "conscience",
+   "liberty",
+   "authority",
+   "reformation"
+  ],
+  "story": false,
+  "ownChapters": true,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Chapter VIII — That The Lawfulness Of The Ceremonies Cannot Be",
+    "recap": "",
+    "note": "Argues the civil magistrate's ordinance cannot make the ceremonies lawful, and explains his power in spiritual things.",
+    "anchor": "CHAPTER VIII. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE"
+   },
+   {
+    "i": 1,
+    "label": "Prologue",
+    "recap": "",
+    "note": "Laments the church's decline into popish ceremonies and urges readers to seek the truth and defend it.",
+    "anchor": "PROLOGUE. How good reason those wise men had for them"
+   },
+   {
+    "i": 2,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Shows that opponents press the disputed ceremonies as necessary, by their practice and their pleading.",
+    "anchor": "CHAPTER I. THAT OUR OPPOSITES DO URGE THE CEREMONIES AS THINGS NECESSARY. _Sect_. 1. This"
+   },
+   {
+    "i": 3,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Answers the claim that Acts xv makes the ceremonies necessary by the church's appointment.",
+    "anchor": "CHAPTER II. THE REASON TAKEN OUT OF ACTS XV. TO PROVE THE NECESSITY OF THE CEREMONIES, BECAUSE OF THE CHURCH’S APPOINTMENT, CONFUTED. The Bishop of"
+   },
+   {
+    "i": 4,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that ceremonies imposed as necessary take away Christian liberty by restricting outward practice.",
+    "anchor": "CHAPTER III. THAT THE CEREMONIES THUS IMPOSED AND URGED AS THINGS NECESSARY, DO BEREAVE US OF OUR CHRISTIAN LIBERTY, FIRST, BECAUSE OUR PRACTICE IS ADSTRICTED. _Sect._ 1. Who can blame"
+   },
+   {
+    "i": 5,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues the ceremonies bind conscience itself, and examines how church laws can bind at all.",
+    "anchor": "CHAPTER IV. THAT THE CEREMONIES TAKE AWAY OUR CHRISTIAN LIBERTY PROVED BY A SECOND REASON, NAMELY, BECAUSE CONSCIENCE ITSELF IS BOUND AND ADSTRICTED. _Sect._ 1."
+   },
+   {
+    "i": 6,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues the ceremonies take away liberty because they are forced on people whose consciences condemn them.",
+    "anchor": "CHAPTER V. THAT THE CEREMONIES TAKE AWAY CHRISTIAN LIBERTY, PROVED BY A THIRD REASON, VIZ., BECAUSE THEY ARE URGED UPON SUCH AS, IN THEIR CONSCIENCES, DO CONDEMN THEM. _Sect._ 1."
+   },
+   {
+    "i": 7,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues the ceremonies are pressed by bare will and authority, with no reason given to satisfy conscience.",
+    "anchor": "CHAPTER VI. THAT THE CEREMONIES TAKE AWAY CHRISTIAN LIBERTY PROVED BY A FOURTH REASON, VIZ., BECAUSE THEY ARE PRESSED UPON US BY NAKED WILL AND AUTHORITY, WITHOUT GIVING ANY REASON TO SATISFY OUR CONSCIENCES. _Sect._"
+   },
+   {
+    "i": 8,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues from the law of God that festival days take away the liberty to work six days.",
+    "anchor": "CHAPTER VII. THAT FESTIVAL DAYS TAKE AWAY OUR LIBERTY, WHICH GOD HATH GIVEN US, PROVED; AND FIRST OUT OF THE LAW. _Sect._ 1. That which"
+   },
+   {
+    "i": 9,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues from Galatians and Colossians that festival days take away Christian liberty under the gospel.",
+    "anchor": "CHAPTER VIII. THAT FESTIVAL DAYS TAKE AWAY OUR CHRISTIAN LIBERTY, PROVED OUT OF THE GOSPEL. _Sect._ 1. My second argument"
+   },
+   {
+    "i": 10,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Shows the weakness of pretences used to defend holidays, including ancient practice and the Scottish oath.",
+    "anchor": "CHAPTER IX. SHOWING THE WEAKNESS OF SOME PRETENCES WHICH OUR OPPOSITES USE FOR HOLIDAYS. _Sect._"
+   },
+   {
+    "i": 11,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Answers those who admit the ceremonies are inconvenient yet urge conformity, and compares them with the apostles' Jewish rites.",
+    "anchor": "CHAPTER I. AGAINST SOME OF OUR OPPOSITES, WHO ACKNOWLEDGE THE INCONVENIENCY OF THE CEREMONIES, AND YET WOULD HAVE US YIELD TO THEM. _Sect._ 1. The"
+   },
+   {
+    "i": 12,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Answers those who argue the ceremonies are expedient, such as the surplice, catechising and kneeling at communion.",
+    "anchor": "CHAPTER II. AGAINST THOSE OF OUR OPPOSITES WHO PLEAD FOR THE CEREMONIES AS THINGS EXPEDIENT. _Sect._ 1. As for those"
+   },
+   {
+    "i": 13,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues the ceremonies are inexpedient because they prepare the way for greater evils, such as doctrinal drift.",
+    "anchor": "CHAPTER III. THAT THE CEREMONIES ARE INEXPEDIENT, BECAUSE THEY ARE PREPARATIVES FOR GREATER EVILS. First,"
+   },
+   {
+    "i": 14,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues the ceremonies hinder edification by obscuring the substance of religion and taking time from preaching.",
+    "anchor": "CHAPTER IV. THAT THE CEREMONIES ARE INEXPEDIENT, BECAUSE THEY HINDER EDIFICATION. _Sect._ 1. That the"
+   },
+   {
+    "i": 15,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues the ceremonies cause injury to faithful ministers, who are deprived, imprisoned and branded Puritans.",
+    "anchor": "CHAPTER V. THAT THE CEREMONIES ARE INEXPEDIENT, BECAUSE THEY ARE OCCASIONS OF INJURY AND CRUELTY. _Sect._ 1. The ceremonies serve"
+   },
+   {
+    "i": 16,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues the ceremonies harden the Papists in popery by giving them fuel for division.",
+    "anchor": "CHAPTER VI. THAT THE CEREMONIES ARE INEXPEDIENT, BECAUSE THEY HARDEN AND CONFIRM THE PAPISTS. The"
+   },
+   {
+    "i": 17,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues the ceremonies disturb church peace, and gives four marks for judging who is to blame in a contention.",
+    "anchor": "CHAPTER VII. THAT THE CEREMONIES ARE INEXPEDIENT, BECAUSE THEY DISTURB THE PEACE OF THE CHURCH. _Sect._ 1. The great evils"
+   },
+   {
+    "i": 18,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Sets out twelve propositions on scandal, distinguishing scandal given from scandal taken.",
+    "anchor": "CHAPTER VIII. THAT THE INEXPEDIENCY OF THE CEREMONIES, IN RESPECT OF THE SCANDAL OF THE WEAK, MAY BE PLAINLY PERCEIVED. TWELVE PROPOSITIONS TOUCHING SCANDAL ARE PREMITTED. _Sect._ 1. There remaineth"
+   },
+   {
+    "i": 19,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Answers the defences of the ceremonies against scandal, including the claim that obedience removes it.",
+    "anchor": "CHAPTER IX. ALL THE DEFENCES OF THE CEREMONIES, USED TO JUSTIFY THEM AGAINST THE SCANDAL IMPUTED TO THEM, ARE CONFUTED. _Sect._ 1. From that which"
+   },
+   {
+    "i": 20,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Argues the ceremonies are superstitious, testing holidays and private administration of the sacraments against a definition.",
+    "anchor": "CHAPTER I. THAT THE CEREMONIES ARE UNLAWFUL, BECAUSE SUPERSTITIOUS, WHICH IS PARTICULARLY INSTANCED IN HOLIDAYS, AND MINISTERING THE SACRAMENTS IN PRIVATE PLACES. _Sect._ 1. The"
+   },
+   {
+    "i": 21,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Argues the ceremonies are idolatrous as monuments of past idolatry, with kneeling as the case in point.",
+    "anchor": "CHAPTER II. THAT THE CEREMONIES ARE UNLAWFUL BECAUSE THEY ARE MONUMENTS OF BY-PAST IDOLATRY, WHICH NOT BEING NECESSARY TO BE RETAINED, SHOULD BE UTTERLY ABOLISHED, BECAUSE OF THEIR IDOLATROUS ABUSES: ALL WHICH IS PARTICULARLY MADE GOOD OF KNEELING. _Sect._ 1."
+   },
+   {
+    "i": 22,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that sharing the rites of idolaters makes worshippers guilty of idolatry, citing Scripture and antiquity.",
+    "anchor": "CHAPTER III. THAT THE CEREMONIES ARE UNLAWFUL, BECAUSE THEY SORT US WITH IDOLATERS, BEING THE BADGES OF PRESENT IDOLATRY AMONG THE PAPISTS. _Sect._ 1. It"
+   },
+   {
+    "i": 23,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Argues the ceremonies have become idols to their defenders, and that kneeling at the Lord's supper is idolatry.",
+    "anchor": "CHAPTER IV. THAT THE CEREMONIES ARE IDOLS AMONG THE FORMALISTS THEMSELVES; AND THAT KNEELING IN THE LORD’S SUPPER BEFORE THE BREAD AND WINE, IN THE ACT OF RECEIVING THEM, IS FORMALLY IDOLATRY. _Sect._ 1. My"
+   },
+   {
+    "i": 24,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues that man-made mystical signs are empty and usurp the teaching office of the word.",
+    "anchor": "CHAPTER V. THE FIFTH ARGUMENT AGAINST THE LAWFULNESS OF THE CEREMONIES TAKEN FROM THE MYSTICAL AND SIGNIFICANT NATURE OF THEM. _Sect._ 1. That mystical significations"
+   },
+   {
+    "i": 25,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Tests the scriptural and customary warrants offered for holy days and ceremonies, and finds them insufficient.",
+    "anchor": "CHAPTER VI. THAT THE LAWFULNESS OF THE CEREMONIES IS FALSELY GROUNDED UPON THE HOLY SCRIPTURE; WHERE SUCH PLACES AS ARE ALLEGED BY OUR OPPOSITES, EITHER FOR ALL THE CEREMONIES IN GENERAL, OR FOR ANY ONE OF THEM IN PARTICULAR, ARE VINDICATED FROM THEM. _Sect._ 1."
+   },
+   {
+    "i": 26,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Opens the question of whether church law or its power over worship can make the disputed rites lawful.",
+    "anchor": "CHAPTER VII. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE WARRANTED BY ANY ECCLESIASTICAL LAW, NOR BY ANY POWER WHICH THE CHURCH HATH TO PUT ORDER TO THINGS BELONGING TO DIVINE WORSHIP. _Sect._ 1. We"
+   },
+   {
+    "i": 27,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues that the king's supremacy gives no power to enjoin sacred ceremonies, answering the Bishop's examples.",
+    "anchor": "CHAPTER VIII. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE WARRANTED BY ANY ORDINANCE OF THE CIVIL MAGISTRATE; WHOSE POWER IN THINGS SPIRITUAL OR ECCLESIASTICAL IS EXPLAINED. _Sect._ 1. Now"
+   },
+   {
+    "i": 28,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Opens the argument that the law of nature does not warrant the disputed ceremonies such as holidays and kneeling.",
+    "anchor": "CHAPTER IX. THAT THE LAWFULNESS OF THE CEREMONIES CANNOT BE WARRANTED BY THE LAW OF NATURE. _Sect._ 1. What our"
+   },
+   {
+    "i": 29,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Traces how opponents retreated from expediency and lawfulness to the claim that the ceremonies are indifferent.",
+    "anchor": "CHAPTER I. OF OUR OPPOSITES’ PLEADING FOR THE INDIFFERENCY OF THE CEREMONIES. If it seem"
+   },
+   {
+    "i": 30,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Defines things indifferent and argues the term cannot fit single actions, since every deliberate act is good or evil.",
+    "anchor": "CHAPTER II. OF THE NATURE OF THINGS INDIFFERENT. _Sect._ 1."
+   },
+   {
+    "i": 31,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Gives three rules for judging deliberate acts: piety, charity and purity.",
+    "anchor": "CHAPTER III. WHETHER THERE BE ANYTHING INDIFFERENT IN ACTU EXERCITO. _Sect._ 1. For our better"
+   },
+   {
+    "i": 32,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Sets the rule for judging indifference: God's word, its precepts and examples, and imitation of Christ.",
+    "anchor": "CHAPTER IV. OF THE RULE BY WHICH WE ARE TO MEASURE AND TRY WHAT THINGS ARE INDIFFERENT. _Sect._ 1. That"
+   },
+   {
+    "i": 33,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Argues the cup must be handed from one to another, citing Christ's command to divide it.",
+    "anchor": "CHAPTER V. THE FIRST POSITION WHICH WE BUILD UPON THE GROUND CONFIRMED IN THE FORMER CHAPTER. _Sect._ 1. From that"
+   },
+   {
+    "i": 34,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Argues that sitting at the Lord's supper follows Christ's example, and answers objections about the posture.",
+    "anchor": "CHAPTER VI. ANOTHER POSITION BUILT UPON THE SAME GROUND. _Sect._"
+   },
+   {
+    "i": 35,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Argues the words \"This is my body\", the breaking of bread and the plural address are not indifferent.",
+    "anchor": "CHAPTER VII. OTHER POSITIONS BUILT UPON THE FORMER GROUND. _Sect._"
+   },
+   {
+    "i": 36,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Argues that Scotland's solemn oath against the ceremonies binds the church, and answers the Bishop's reading of it.",
+    "anchor": "CHAPTER VIII. THAT THE CEREMONIES ARE NOT THINGS INDIFFERENT TO THE CHURCH OF SCOTLAND; BECAUSE SHE DID ABJURE AND REPUDIATE THEM BY A MOST SOLEMN AND GENERAL OATH. _Sect._ 1."
+   },
+   {
+    "i": 37,
+    "label": "Chapter IX",
+    "recap": "",
+    "note": "Lists further objections: scandal, superstition, idolatry, conformity to Rome, and unfitness for worship.",
+    "anchor": "CHAPTER IX. A RECAPITULATION OF SUNDRY OTHER REASONS AGAINST THE INDIFFERENCY OF THE CEREMONIES. _Sect._"
+   },
+   {
+    "i": 38,
+    "label": "Chapter I",
+    "recap": "",
+    "note": "Shows Coleman contradicts himself on whether church government is distinct from the civil power.",
+    "anchor": "CHAPTER I. THAT MR COLEMAN DOTH STILL CONTRADICT HIMSELF IN THE STATING OF THIS PRESENT CONTROVERSY ABOUT CHURCH GOVERNMENT. It"
+   },
+   {
+    "i": 39,
+    "label": "Chapter II",
+    "recap": "",
+    "note": "Answers Coleman's replies on church government, excommunication and the Zurich divines, point by point.",
+    "anchor": "CHAPTER II. A CONFUTATION OF THAT WHICH MR COLEMAN HATH SAID AGAINST CHURCH GOVERNMENT; SHOWING ALSO THAT HIS LAST REPLY IS NOT MORE, BUT LESS SATISFACTORY THAN THE FORMER, AND FOR THE MOST PART IS BUT A TERGIVERSATION AND FLEEING FROM ARGUMENTS BROUGHT AGAINST HIM, AND FROM MAKING GOOD HIS OWN ASSERTIONS AND ARGUMENTS CONCERNING THE DISTINCTION OF CIVIL AND CHURCH GOVERNMENT. The reverend brother said in his sermon, “I could never yet see how two coordinate governments, exempt from"
+   },
+   {
+    "i": 40,
+    "label": "Chapter III",
+    "recap": "",
+    "note": "Argues that Coleman's and Hussey's opposition to church government cannot be reconciled with the Covenant.",
+    "anchor": "CHAPTER III. THAT MR COLEMAN’S AND MR HUSSEY’S OPPOSING OF CHURCH GOVERNMENT NEITHER IS NOR CAN BE RECONCILED WITH THE SOLEMN LEAGUE AND COVENANT. Mr"
+   },
+   {
+    "i": 41,
+    "label": "Chapter IV",
+    "recap": "",
+    "note": "Lists thirteen alleged errors in divinity in Hussey's and Coleman's writings.",
+    "anchor": "CHAPTER IV. MR COLEMAN AND MR HUSSEY’S ERRORS IN DIVINITY. Mr Hussey all along calls"
+   },
+   {
+    "i": 42,
+    "label": "Chapter V",
+    "recap": "",
+    "note": "Shows the two authors' views clash with Parliament's votes and ordinances on church government.",
+    "anchor": "CHAPTER V. THE PRELATICAL WAY AND TENETS OF MR COLEMAN AND MR HUSSEY, REPUGNANT ALSO, IN DIVERS PARTICULARS, TO THE VOTES AND ORDINANCES OF PARLIAMENT. 1. Mr Coleman, in his"
+   },
+   {
+    "i": 43,
+    "label": "Chapter VI",
+    "recap": "",
+    "note": "Defends the Church of Scotland against Coleman's charges about communion, banishment and the Assembly.",
+    "anchor": "CHAPTER VI. MR COLEMAN’S WRONGING OF THE CHURCH OF SCOTLAND. Mr Coleman ends his _Male"
+   },
+   {
+    "i": 44,
+    "label": "Chapter VII",
+    "recap": "",
+    "note": "Answers calumnies against the author and argues the magistrate is not Christ's vicegerent.",
+    "anchor": "CHAPTER VII. CALUMNIES CONFUTED, AND THAT QUESTION BRIEFLY CLEARED, WHETHER THE MAGISTRATE BE CHRIST’S VICEGERENT. Mr Hussey, in his title"
+   },
+   {
+    "i": 45,
+    "label": "Chapter VIII",
+    "recap": "",
+    "note": "Charges Coleman with twisting his own declaration and the testimonies of the authors he cites.",
+    "anchor": "CHAPTER VIII. THAT MR COLEMAN DOTH GREAT VIOLENCE, BOTH TO HIS OWN WORDS AND TO THE WORDS OF OTHERS WHOM HE CITETH. The reverend brother"
+   },
+   {
+    "i": 46,
+    "label": "Preface — To The Reader",
+    "recap": "",
+    "note": "Preface laying out the sermon's three aims: the easy road to heaven, opposition to reform, and Scotland's distress.",
+    "anchor": "PREFACE TO THE READER. I have in this sermon applied"
+   }
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "id": "1513",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Four recaps told how their own parts end (the duel, the Friar's plan, the potion, the final deaths); rewritten to give only the situation and what is at stake.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells the deaths and banishment that end this part",
+   "index": 4,
+   "part_field": "recap",
+   "old": "Tybalt kills Mercutio; a grief-stricken Romeo kills Tybalt in turn, and the Prince banishes Romeo from Verona.",
+   "new": "Tybalt comes hunting Romeo, now secretly his kinsman, while Mercutio itches to quarrel and the Prince's death sentence hangs over any brawl.",
+   "anchor": "Enter Mercutio, Benvolio, Page and Servants. BENVOLIO. I pray thee, good"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the Friar's plan revealed in this part",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Desperate, Juliet takes a potion from Friar Lawrence that will make her seem dead so she can slip away to Romeo.",
+   "new": "Juliet, pressed to marry Paris within days, turns to Friar Lawrence in despair, and he devises a dangerous way to save her from the match.",
+   "anchor": "Enter Friar Lawrence and Paris. FRIAR LAWRENCE. On Thursday, sir"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how this part comes out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "Alone and afraid, Juliet drinks the potion and sinks into a deathlike sleep.",
+   "new": "On the eve of her wedding to Paris, Juliet sends the Nurse away and faces the Friar's potion alone, with all its terrors.",
+   "anchor": "Enter Juliet and Nurse. JULIET. Ay, those attires are best"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away the ending",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Believing Juliet dead, Romeo drinks poison at her tomb; waking to find him gone, Juliet takes her own life, and the families at last make peace.",
+   "new": "Paris mourns at Juliet's tomb as Romeo, believing her dead, arrives by night, while the Friar races to reach her before she wakes.",
+   "anchor": "Enter Paris, and his Page bearing flowers and a torch"
+  }
+ ],
+ "page": {
+  "hook": "Two teenagers from feuding families meet at a party and decide, within hours, to marry in secret.",
+  "era": "Renaissance Verona, Italy",
+  "voice": "play",
+  "moods": [
+   "tragic",
+   "romantic",
+   "thrilling",
+   "funny"
+  ],
+  "pacing": "Fast. Verse that moves at a run, broken up by dense wordplay and long comic riffs from Mercutio and the Nurse that reward slowing down.",
+  "pace": 4,
+  "cast": [
+   "Romeo: a young Montague, lovesick and full of grand speeches, at the start over a girl who wants nothing to do with him.",
+   "Juliet: a Capulet daughter not yet fourteen, quicker and steadier than anyone around her expects.",
+   "Mercutio: Romeo's friend, a fountain of bawdy jokes who cannot leave a quarrel alone.",
+   "Tybalt: Juliet's cousin, who says he hates the word peace as he hates hell.",
+   "The Nurse: Juliet's earthy, chattering servant, who raised her and enjoys tormenting her with delay.",
+   "Friar Lawrence: a herb-gathering priest who preaches moderation and agrees to help anyway."
+  ],
+  "themes": [
+   "love",
+   "feud",
+   "fate",
+   "haste"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Street Brawl",
+    "recap": "The feuding Montagues and Capulets clash in Verona until the Prince warns that the next to break the peace will die; lovesick Romeo pines for another.",
+    "note": "",
+    "anchor": "Enter Sampson and Gregory armed with swords and bucklers"
+   },
+   {
+    "i": 1,
+    "label": "The Capulet Feast",
+    "recap": "At the Capulets' masked ball Romeo and Juliet meet and fall in love at once, only to learn they are children of sworn enemies.",
+    "note": "",
+    "anchor": "Musicians waiting. Enter Servants. FIRST SERVANT. Where's Potpan"
+   },
+   {
+    "i": 2,
+    "label": "The Balcony",
+    "recap": "Beneath Juliet's window the two pledge their love and resolve to marry in secret.",
+    "note": "",
+    "anchor": "Enter Romeo. ROMEO. He jests at scars that never felt a wound"
+   },
+   {
+    "i": 3,
+    "label": "Married in Secret",
+    "recap": "Friar Lawrence weds Romeo and Juliet, hoping their union might heal the families' feud.",
+    "note": "",
+    "anchor": "Enter Friar Lawrence and Romeo. FRIAR LAWRENCE. So smile the heavens"
+   },
+   {
+    "i": 4,
+    "label": "Mercutio and Tybalt",
+    "recap": "Tybalt kills Mercutio; a grief-stricken Romeo kills Tybalt in turn, and the Prince banishes Romeo from Verona.",
+    "note": "",
+    "anchor": "Enter Mercutio, Benvolio, Page and Servants. BENVOLIO. I pray thee, good"
+   },
+   {
+    "i": 5,
+    "label": "Parting at Dawn",
+    "recap": "Romeo flees to Mantua after their one night together, just as Juliet's father commands her to marry Paris.",
+    "note": "",
+    "anchor": "Enter Romeo and Juliet. JULIET. Wilt thou be gone? It is not yet near"
+   },
+   {
+    "i": 6,
+    "label": "The Friar's Plan",
+    "recap": "Desperate, Juliet takes a potion from Friar Lawrence that will make her seem dead so she can slip away to Romeo.",
+    "note": "",
+    "anchor": "Enter Friar Lawrence and Paris. FRIAR LAWRENCE. On Thursday, sir"
+   },
+   {
+    "i": 7,
+    "label": "The Potion",
+    "recap": "Alone and afraid, Juliet drinks the potion and sinks into a deathlike sleep.",
+    "note": "",
+    "anchor": "Enter Juliet and Nurse. JULIET. Ay, those attires are best"
+   },
+   {
+    "i": 8,
+    "label": "The Tomb",
+    "recap": "Believing Juliet dead, Romeo drinks poison at her tomb; waking to find him gone, Juliet takes her own life, and the families at last make peace.",
+    "note": "",
+    "anchor": "Enter Paris, and his Page bearing flowers and a torch"
+   }
+  ]
+ }
+}

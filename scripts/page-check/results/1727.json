@@ -1,0 +1,211 @@
+{
+ "id": "1727",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several recaps told how their own parts end, and the last part title gave away the climax. Fixed those and one cast line that revealed backstory told later.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "his own past as a stranger is backstory told later",
+   "index": 5,
+   "old": "Eumaeus, a swineherd who feeds strangers properly because he was once a stranger himself.",
+   "new": "Eumaeus, a loyal swineherd who treats a ragged stranger with kindness and good food."
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the raft voyage ends",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Released at last by the nymph Calypso, Ulysses builds a raft and sails, only to be wrecked by Poseidon's storm.",
+   "new": "The gods order the nymph Calypso to let Ulysses go; he builds a raft and sets out alone across the open sea.",
+   "anchor": "And now, as Dawn rose from her couch beside Tithonus"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the Cyclops episode ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Ulysses tells how he blinded the man-eating Cyclops Polyphemus to escape his cave, drawing down Poseidon's wrath.",
+   "new": "At the Phaeacian court Ulysses names himself and tells how he and his men were trapped in the cave of the man-eating Cyclops Polyphemus.",
+   "anchor": "And Ulysses answered, “King Alcinous"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells that he beats Circe",
+   "index": 4,
+   "part_field": "recap",
+   "old": "After the wind-god's bag and the cannibal Laestrygonians, Ulysses outwits the enchantress Circe, who turns men to swine.",
+   "new": "Ulysses tells of the wind-god Aeolus, the cannibal Laestrygonians, and the enchantress Circe, who turns men into swine.",
+   "anchor": "Thence we went on to the Aeolian island"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals the crew's fate",
+   "index": 6,
+   "part_field": "recap",
+   "old": "Past the Sirens and the monsters Scylla and Charybdis, his starving crew doom themselves by eating the Sun-god's cattle.",
+   "new": "Back on Circe's island, Ulysses is warned of the Sirens, Scylla and Charybdis, and the Sun-god's cattle, then sails on to face them.",
+   "anchor": "After we were clear of the river Oceanus"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the meeting comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Ulysses reveals himself to his son Telemachus, and together they plot against the suitors plaguing his house.",
+   "new": "Telemachus, back from his travels, arrives at the swineherd's hut, where his disguised father is waiting by the fire.",
+   "anchor": "Meanwhile Ulysses and the swineherd had lit a fire"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals who wins the contest",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Penelope sets the contest of the great bow, which none of the suitors can string, that only Ulysses can win.",
+   "new": "Penelope brings out Ulysses' great bow and promises to marry whichever suitor can string it and shoot through the axes.",
+   "anchor": "Minerva now put it in Penelope's mind"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the climax",
+   "index": 11,
+   "part_field": "label",
+   "old": "The Killing of the Suitors",
+   "new": "In the Hall",
+   "anchor": "Then Ulysses tore off his rags"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the fight and reunion end",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Ulysses throws off his disguise and, with Telemachus, slays the suitors and reclaims his home and his queen.",
+   "new": "Ulysses throws off his rags and, with Telemachus and two loyal herdsmen, turns his bow on the suitors in the hall.",
+   "anchor": "Then Ulysses tore off his rags"
+  }
+ ],
+ "page": {
+  "hook": "Ten years after the war ends, one soldier is still trying to get home, and the sea keeps deciding otherwise.",
+  "era": "Bronze Age Greece and its seas",
+  "voice": "third-person",
+  "moods": [
+   "adventurous",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Butler's prose is plain and brisk, but expect long formal speeches, repeated stock phrases, and a slow four book start before the sea stories begin.",
+  "pace": 2,
+  "cast": [
+   "Ulysses, a soldier twenty years from home, better at talking his way out than fighting.",
+   "Telemachus, his son, grown up in a house full of men eating through his inheritance.",
+   "Penelope, his wife, holding off suitors with patience and delaying tactics.",
+   "Minerva, the goddess who takes an interest and keeps turning up in borrowed shapes.",
+   "Antinous, the loudest and least pleasant of the suitors camped in the hall.",
+   "Eumaeus, a swineherd who feeds strangers properly because he was once a stranger himself."
+  ],
+  "themes": [
+   "homecoming",
+   "cunning",
+   "loyalty",
+   "hospitality"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Gods in Council",
+    "recap": "The poet calls on the Muse; the gods agree it is time for long-lost Ulysses to be freed from Calypso's island and brought home.",
+    "note": "",
+    "anchor": "Tell me, O Muse, of that ingenious hero"
+   },
+   {
+    "i": 1,
+    "label": "Calypso",
+    "recap": "Released at last by the nymph Calypso, Ulysses builds a raft and sails, only to be wrecked by Poseidon's storm.",
+    "note": "",
+    "anchor": "And now, as Dawn rose from her couch beside Tithonus"
+   },
+   {
+    "i": 2,
+    "label": "Nausicaa",
+    "recap": "Cast ashore, Ulysses is discovered by the kind princess Nausicaa, who sends him on toward her father's palace.",
+    "note": "",
+    "anchor": "So here Ulysses slept, overcome by sleep and toil"
+   },
+   {
+    "i": 3,
+    "label": "The Cyclops",
+    "recap": "Ulysses tells how he blinded the man-eating Cyclops Polyphemus to escape his cave, drawing down Poseidon's wrath.",
+    "note": "",
+    "anchor": "And Ulysses answered, “King Alcinous"
+   },
+   {
+    "i": 4,
+    "label": "Circe",
+    "recap": "After the wind-god's bag and the cannibal Laestrygonians, Ulysses outwits the enchantress Circe, who turns men to swine.",
+    "note": "",
+    "anchor": "Thence we went on to the Aeolian island"
+   },
+   {
+    "i": 5,
+    "label": "The Visit to the Dead",
+    "recap": "Ulysses sails to the edge of the underworld to question the prophet Tiresias and meet the shades of the dead.",
+    "note": "",
+    "anchor": "Then, when we had got down to the sea shore we drew"
+   },
+   {
+    "i": 6,
+    "label": "The Sirens and Scylla",
+    "recap": "Past the Sirens and the monsters Scylla and Charybdis, his starving crew doom themselves by eating the Sun-god's cattle.",
+    "note": "",
+    "anchor": "After we were clear of the river Oceanus"
+   },
+   {
+    "i": 7,
+    "label": "Return to Ithaca",
+    "recap": "The Phaeacians carry the sleeping Ulysses home to Ithaca, where Minerva hides him in the shape of an old beggar.",
+    "note": "",
+    "anchor": "Thus did he speak, and they all held their peace"
+   },
+   {
+    "i": 8,
+    "label": "The Swineherd",
+    "recap": "In disguise Ulysses is taken in by his faithful old swineherd Eumaeus, who does not know his master.",
+    "note": "",
+    "anchor": "Ulysses now left the haven, and took the rough track"
+   },
+   {
+    "i": 9,
+    "label": "Father and Son",
+    "recap": "Ulysses reveals himself to his son Telemachus, and together they plot against the suitors plaguing his house.",
+    "note": "",
+    "anchor": "Meanwhile Ulysses and the swineherd had lit a fire"
+   },
+   {
+    "i": 10,
+    "label": "The Trial of the Bow",
+    "recap": "Penelope sets the contest of the great bow, which none of the suitors can string, that only Ulysses can win.",
+    "note": "",
+    "anchor": "Minerva now put it in Penelope's mind"
+   },
+   {
+    "i": 11,
+    "label": "The Killing of the Suitors",
+    "recap": "Ulysses throws off his disguise and, with Telemachus, slays the suitors and reclaims his home and his queen.",
+    "note": "",
+    "anchor": "Then Ulysses tore off his rags"
+   }
+  ]
+ }
+}

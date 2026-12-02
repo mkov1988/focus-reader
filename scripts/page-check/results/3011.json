@@ -1,0 +1,108 @@
+{
+ "id": "3011",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition, the Canto IV recap had Ellen's love wrong, and the Canto VI recap gave away who Fitz-James really is.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "talks about the edition and its notes section",
+   "old": "The action stanzas gallop, but Scott lingers hard on Highland scenery, inset songs and antiquarian detail; this school edition also stops the poem at roughly the halfway mark and follows it with a very long notes section.",
+   "new": "The action stanzas gallop, but Scott lingers hard on Highland scenery, inset songs and antiquarian detail, so the poem reads at an unhurried, ornate pace."
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Ellen's heart is given to Malcolm, not Fitz-James",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A seer's grim prophecy hangs over the gathering, while Ellen's heart turns to the gallant stranger Fitz-James.",
+   "new": "As the clans muster, a seer's augury promises victory to whoever first spills a foe's blood, and Fitz-James returns to seek Ellen.",
+   "anchor": "The rose is fairest when 't is budding new"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "reveals Fitz-James's secret identity",
+   "index": 5,
+   "part_field": "recap",
+   "old": "All paths lead at last to the king's court, where the true identity of Fitz-James is revealed.",
+   "new": "In Stirling, Ellen braves a rough guard-room to seek the king's mercy for her father, with only a stranger's ring to help her.",
+   "anchor": "The sun, awakening, through the smoky air"
+  }
+ ],
+ "page": {
+  "hook": "A lost hunter, a girl with a skiff, and a Highland chief spoiling for war, told in verse that moves like the chase itself.",
+  "era": "Sixteenth-century Scottish Highlands",
+  "voice": "verse",
+  "moods": [
+   "adventurous",
+   "romantic",
+   "pastoral"
+  ],
+  "pacing": "The action stanzas gallop, but Scott lingers hard on Highland scenery, inset songs and antiquarian detail; this school edition also stops the poem at roughly the halfway mark and follows it with a very long notes section.",
+  "pace": 2,
+  "cast": [
+   "Ellen Douglas: a chieftain's daughter living hidden with her father on an island in Loch Katrine.",
+   "James Fitz-James: a knight in Lincoln green, courteous, restless, and drawn to danger for its own sake.",
+   "Roderick Dhu: the fierce outlawed chief of Clan-Alpine, whose word rules five hundred armed men.",
+   "Douglas: Ellen's father, once great at court, now an exile sheltering in the Highlands.",
+   "Allan-bane: the old household harper, given to visions and gloomy prophecy.",
+   "Malcolm Graeme: a young Highlander whom Ellen favours over her powerful kinsman."
+  ],
+  "themes": [
+   "honour",
+   "loyalty",
+   "disguise",
+   "feud"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Canto I: The Chase",
+    "recap": "A royal stag-hunt in the Highlands leads a lost huntsman to a lovely maiden, Ellen, beside a lonely lake.",
+    "note": "",
+    "anchor": "The stag at eve had drunk his fill"
+   },
+   {
+    "i": 1,
+    "label": "Canto II: The Island",
+    "recap": "On Ellen's island we meet her father, the outlawed Douglas, and the fierce chieftain Roderick Dhu who loves her.",
+    "note": "",
+    "anchor": "At morn the black-cock trims his jetty wing"
+   },
+   {
+    "i": 2,
+    "label": "Canto III: The Gathering",
+    "recap": "Roderick Dhu raises the clans for war, sending the Fiery Cross flaming across the glens.",
+    "note": "",
+    "anchor": "Time rolls his ceaseless course. The race of yore"
+   },
+   {
+    "i": 3,
+    "label": "Canto IV: The Prophecy",
+    "recap": "A seer's grim prophecy hangs over the gathering, while Ellen's heart turns to the gallant stranger Fitz-James.",
+    "note": "",
+    "anchor": "The rose is fairest when 't is budding new"
+   },
+   {
+    "i": 4,
+    "label": "Canto V: The Combat",
+    "recap": "Fitz-James and Roderick Dhu meet as foes, and a fierce single combat decides much.",
+    "note": "",
+    "anchor": "Fair as the earliest beam of eastern light"
+   },
+   {
+    "i": 5,
+    "label": "Canto VI: The Guard-Room",
+    "recap": "All paths lead at last to the king's court, where the true identity of Fitz-James is revealed.",
+    "note": "",
+    "anchor": "The sun, awakening, through the smoky air"
+   }
+  ]
+ }
+}

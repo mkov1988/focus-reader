@@ -1,0 +1,89 @@
+{
+ "id": "2542",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Acts II and III recaps gave away how their acts come out, and the Act III title gave away the final confrontation.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "gives away that the letter reaches the box during this act",
+   "index": 1,
+   "part_field": "recap",
+   "old": "As blackmail closes in, Nora desperately tries to keep her husband away from the letterbox.",
+   "new": "As Krogstad's threats close in, Nora desperately tries to stop the truth about the debt from reaching her husband.",
+   "anchor": "The Christmas Tree is in the corner by the piano, stripped of its ornaments"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the final act and the play come out",
+   "index": 2,
+   "part_field": "recap",
+   "old": "The truth comes out at last, forcing Nora to confront what her marriage has really been.",
+   "new": "After the fancy-dress ball, the letter lies in Helmer's locked box, and Nora waits for the moment he reads it.",
+   "anchor": "The table has been placed in the middle of the stage, with chairs around it"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the final confrontation",
+   "index": 2,
+   "part_field": "label",
+   "old": "Act III: The Reckoning",
+   "new": "Act III: After the Ball",
+   "anchor": "The table has been placed in the middle of the stage, with chairs around it"
+  }
+ ],
+ "page": {
+  "hook": "A wife with a secret debt has three days before the only man who knows about it decides to talk.",
+  "era": "1870s Norwegian town",
+  "voice": "play",
+  "moods": [
+   "thrilling",
+   "contemplative"
+  ],
+  "pacing": "Fast and tight: three acts in one room, almost no digression, and every casual line quietly loading the next.",
+  "pace": 5,
+  "cast": [
+   "Nora Helmer, a young wife who is petted, teased and called a lark or a squirrel by her husband",
+   "Torvald Helmer, newly promoted at the bank, proud of his principles and of his pretty household",
+   "Mrs Christine Linde, an old schoolfriend, widowed, tired and looking for any work she can get",
+   "Nils Krogstad, a clerk at the bank with a spoiled reputation and sons to think of",
+   "Doctor Rank, the family's closest friend, wry about his own health",
+   "Anne, the nurse who once gave up a child of her own"
+  ],
+  "themes": [
+   "marriage",
+   "money",
+   "freedom",
+   "deception"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Act I: Christmas Eve",
+    "recap": "On Christmas Eve, Nora Helmer hides the secret debt she once took on to save her husband's life.",
+    "note": "",
+    "anchor": "A room furnished comfortably and tastefully, but not extravagantly"
+   },
+   {
+    "i": 1,
+    "label": "Act II: The Tarantella",
+    "recap": "As blackmail closes in, Nora desperately tries to keep her husband away from the letterbox.",
+    "note": "",
+    "anchor": "The Christmas Tree is in the corner by the piano, stripped of its ornaments"
+   },
+   {
+    "i": 2,
+    "label": "Act III: The Reckoning",
+    "recap": "The truth comes out at last, forcing Nora to confront what her marriage has really been.",
+    "note": "",
+    "anchor": "The table has been placed in the middle of the stage, with chairs around it"
+   }
+  ]
+ }
+}

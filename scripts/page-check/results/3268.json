@@ -1,0 +1,244 @@
+{
+ "id": "3268",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away deaths, Montoni's fate, the siege and the ending, and two recaps did not match where their parts begin; the rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title announces the mother's death before part 0 shows it",
+   "index": 1,
+   "part_field": "label",
+   "old": "A Mother Lost",
+   "new": "Leaving La Vallée",
+   "anchor": "Madame St. Aubert was interred in the neighbouring village church"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the death happens before this part begins; this part covers mourning and setting out",
+   "index": 1,
+   "part_field": "recap",
+   "old": "Emily's mother dies, and her grieving father takes her travelling through the mountains for his failing health.",
+   "new": "Grieving her mother, Emily sets out with her ailing father on a journey through the Pyrenees in hope of restoring his health.",
+   "anchor": "Madame St. Aubert was interred in the neighbouring village church"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the father's death",
+   "index": 3,
+   "part_field": "label",
+   "old": "Alone in the World",
+   "new": "The Road to Languedoc",
+   "anchor": "Emily, called, as she had requested, at an early hour, awoke"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the part ends",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Far from home, Emily's beloved father dies, leaving her an orphan.",
+   "new": "As St. Aubert's illness worsens on the road, Emily watches anxiously over the father who is all she has left.",
+   "anchor": "Emily, called, as she had requested, at an early hour, awoke"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away a later attack on the castle",
+   "index": 8,
+   "part_field": "label",
+   "old": "Under Siege",
+   "new": "The Chamber over the Portal",
+   "anchor": "Emily was somewhat surprised, on the following day, to find that"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "Emily is already at the château; this part opens on her meeting Valancourt again",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Having escaped Udolpho, Emily finds shelter at the château among new friends.",
+   "new": "Sheltered at the château, Emily must face Valancourt again, troubled by what she has heard of him since they parted.",
+   "anchor": "In the evening, when Emily was at length informed, that Count De"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title announces what becomes of Montoni",
+   "index": 12,
+   "part_field": "label",
+   "old": "Montoni's Fate",
+   "new": "Montoni and Venice",
+   "anchor": "We now return to the mention of Montoni, whose rage and disappointment"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap tells how the part comes out",
+   "index": 12,
+   "part_field": "recap",
+   "old": "Word arrives of the reckoning that has at last overtaken the tyrant Montoni.",
+   "new": "The story turns back to Montoni, whose plundering has grown too great for the Venetian senate to ignore.",
+   "anchor": "We now return to the mention of Montoni, whose rage and disappointment"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title says how the mysteries end; text opens on the weddings",
+   "index": 14,
+   "part_field": "label",
+   "old": "All Explained",
+   "new": "The Last Chapter",
+   "anchor": "The marriages of the Lady Blanche and Emily St. Aubert were celebrated"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "recap gives away the ending",
+   "index": 14,
+   "part_field": "recap",
+   "old": "Every lingering mystery is unravelled at last, and Emily finds her long-delayed happiness.",
+   "new": "The story draws to its close at Château-le-Blanc.",
+   "anchor": "The marriages of the Lady Blanche and Emily St. Aubert were celebrated"
+  }
+ ],
+ "page": {
+  "hook": "A gentle French girl is carried into a crumbling Apennine fortress, where every corridor hides a locked door and a rumour.",
+  "era": "1580s France and Italy",
+  "voice": "third-person",
+  "moods": [
+   "eerie",
+   "romantic",
+   "contemplative"
+  ],
+  "pacing": "Very slow and very long: pages of mountain scenery and verse epigraphs between events, with suspense stretched out over hundreds of pages before anything is explained.",
+  "pace": 1,
+  "cast": [
+   "Emily St. Aubert: a young Gascon woman raised on poetry, drawing and long walks, and easily moved by landscape.",
+   "Monsieur St. Aubert: her father, a gentle retired gentleman in poor health who prizes reason over sensibility.",
+   "Valancourt: an open-hearted young traveller met on a mountain road, poorer than his family name suggests.",
+   "Madame Cheron: Emily's wealthy, vain aunt near Toulouse, quick to suspect and quicker to boast.",
+   "Signor Montoni: a proud, secretive Italian who thrives on difficulty and treats esteem with contempt.",
+   "Annette: a talkative French maid who loves a ghost story more than she fears one."
+  ],
+  "themes": [
+   "fear",
+   "imagination",
+   "virtue",
+   "isolation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "La Vallée",
+    "recap": "In a peaceful corner of Gascony, the gentle Emily St. Aubert grows up devoted to her parents and to nature.",
+    "note": "",
+    "anchor": "On the pleasant banks of the Garonne, in the province of Gascony"
+   },
+   {
+    "i": 1,
+    "label": "A Mother Lost",
+    "recap": "Emily's mother dies, and her grieving father takes her travelling through the mountains for his failing health.",
+    "note": "",
+    "anchor": "Madame St. Aubert was interred in the neighbouring village church"
+   },
+   {
+    "i": 2,
+    "label": "Valancourt",
+    "recap": "On the journey a tender attachment grows between Emily and the spirited young Valancourt.",
+    "note": "",
+    "anchor": "In the morning, Valancourt breakfasted with St. Aubert and Emily"
+   },
+   {
+    "i": 3,
+    "label": "Alone in the World",
+    "recap": "Far from home, Emily's beloved father dies, leaving her an orphan.",
+    "note": "",
+    "anchor": "Emily, called, as she had requested, at an early hour, awoke"
+   },
+   {
+    "i": 4,
+    "label": "Madame Cheron",
+    "recap": "Emily is taken in by her cold and vain aunt, Madame Cheron.",
+    "note": "",
+    "anchor": "Madame Cheron's house stood at a little distance from the city"
+   },
+   {
+    "i": 5,
+    "label": "Montoni",
+    "recap": "Madame Cheron marries the sinister Italian Montoni, and the household is carried off toward Venice.",
+    "note": "",
+    "anchor": "The carriages were at the gates at an early hour; the bustle of the"
+   },
+   {
+    "i": 6,
+    "label": "The Castle of Udolpho",
+    "recap": "Montoni shuts them up in his brooding, half-ruined castle deep in the Apennines.",
+    "note": "",
+    "anchor": "Daylight dispelled from Emily's mind the glooms of superstition"
+   },
+   {
+    "i": 7,
+    "label": "Whispers in the Castle",
+    "recap": "Servants' tales of ghosts and a dreadful secret behind a black veil prey on Emily's mind.",
+    "note": "",
+    "anchor": "Annette came almost breathless to Emily's apartment in the morning"
+   },
+   {
+    "i": 8,
+    "label": "Under Siege",
+    "recap": "Montoni fills the castle with rough soldiers as his schemes turn openly violent.",
+    "note": "",
+    "anchor": "Emily was somewhat surprised, on the following day, to find that"
+   },
+   {
+    "i": 9,
+    "label": "Montoni's Tyranny",
+    "recap": "Standing alone, Emily resists Montoni's threats and his demands that she sign away her estates.",
+    "note": "",
+    "anchor": "When Montoni was informed of the death of his wife"
+   },
+   {
+    "i": 10,
+    "label": "Château-le-Blanc",
+    "recap": "The scene shifts to a haunted château in Languedoc and its kindly new owner, the Count De Villefort.",
+    "note": "",
+    "anchor": "We now return to Languedoc and to the mention of Count De Villefort"
+   },
+   {
+    "i": 11,
+    "label": "A New Refuge",
+    "recap": "Having escaped Udolpho, Emily finds shelter at the château among new friends.",
+    "note": "",
+    "anchor": "In the evening, when Emily was at length informed, that Count De"
+   },
+   {
+    "i": 12,
+    "label": "Montoni's Fate",
+    "recap": "Word arrives of the reckoning that has at last overtaken the tyrant Montoni.",
+    "note": "",
+    "anchor": "We now return to the mention of Montoni, whose rage and disappointment"
+   },
+   {
+    "i": 13,
+    "label": "The North Apartments",
+    "recap": "Strange happenings in the château's shut-up north rooms revive old fears and buried secrets.",
+    "note": "",
+    "anchor": "The Count gave orders for the north apartments to be opened"
+   },
+   {
+    "i": 14,
+    "label": "All Explained",
+    "recap": "Every lingering mystery is unravelled at last, and Emily finds her long-delayed happiness.",
+    "note": "",
+    "anchor": "The marriages of the Lady Blanche and Emily St. Aubert were celebrated"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "12758",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "A cast line hinted at the Horla's ending, and one recap wrongly called the narrator Roman.",
+ "fixes": [
+  {
+   "field": "cast",
+   "kind": "spoiler",
+   "why": "Hints that the diary ends somewhere dark",
+   "index": 1,
+   "old": "A country gentleman whose diary begins with lovely weather and ends elsewhere",
+   "new": "A country gentleman who keeps a diary at his old family house by the Seine"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "The narrator, Lucius, is a Greek visitor in Thessaly, not a Roman",
+   "index": 10,
+   "part_field": "recap",
+   "old": "Walking home unsteadily from a feast, a Roman guest loses his torch to the wind and finds three large men attacking his door.",
+   "new": "Walking home unsteadily from a feast, a guest loses his torch to the wind and finds three large men attacking his door.",
+   "anchor": "But at the very first corner we turned, a sudden gust of wind"
+  }
+ ],
+ "page": {
+  "hook": "Nineteen tales of dread and detection from France, Italy, Spain and ancient Rome, gathered when the mystery story was still young.",
+  "era": "Mostly nineteenth-century continental Europe",
+  "voice": "other",
+  "moods": [
+   "eerie",
+   "thrilling",
+   "grim"
+  ],
+  "pacing": "Nineteen separate pieces, most of them ten to thirty minutes; the short French tales move fast and land hard, while the Balzac and Voltaire entries are long, digressive and satirical.",
+  "pace": 3,
+  "cast": [
+   "Mathilde, a clerk's wife who was born, she feels, for a finer life than she got",
+   "A country gentleman whose diary begins with lovely weather and ends elsewhere",
+   "A sunburned traveller who claims that courage and fearlessness are different things",
+   "Pedro Arbuez d'Espila, a Grand Inquisitor who weeps over the souls he cannot save",
+   "Zadig, a good-natured young Babylonian who tries to be reasonable about everything"
+  ],
+  "themes": [
+   "fear",
+   "deception",
+   "fate",
+   "justice"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Necklace",
+    "recap": "A clerk's wife, born for luxuries she will never have, borrows jewellery from a richer friend so that she can shine for one evening.",
+    "note": "",
+    "anchor": "She was one of those pretty and charming girls who are sometimes"
+   },
+   {
+    "i": 1,
+    "label": "An Uncomfortable Bed",
+    "recap": "A guest at a country chateau is certain his hosts are preparing a joke, and takes elaborate precautions before going to bed.",
+    "note": "",
+    "anchor": "My friends were fond of practical joking, as all my friends are"
+   },
+   {
+    "i": 2,
+    "label": "Fear",
+    "recap": "On a moonlit deck a sunburned traveller argues that real fear has nothing to do with danger, and offers two occasions when he felt it.",
+    "note": "",
+    "anchor": "We went up on deck after dinner. Before us the Mediterranean lay"
+   },
+   {
+    "i": 3,
+    "label": "The Horla",
+    "recap": "A country gentleman begins a diary of fine spring days at his house by the river, and starts to record small things he cannot explain.",
+    "note": "",
+    "anchor": "I have spent all the morning lying in the grass in front"
+   },
+   {
+    "i": 4,
+    "label": "The Torture by Hope",
+    "recap": "A Grand Inquisitor descends to a Segovia dungeon to visit a prisoner who has endured a year of torture without recanting.",
+    "note": "",
+    "anchor": "Many years ago, as evening was closing in, the venerable Pedro Arbuez"
+   },
+   {
+    "i": 5,
+    "label": "The Invisible Eye",
+    "recap": "A penniless young man rents a garret in Nuremberg with a magnificent view over the town, and finds his neighbours worth watching.",
+    "note": "",
+    "anchor": "poor as a church mouse, I took refuge in the roof"
+   },
+   {
+    "i": 6,
+    "label": "Melmoth Reconciled",
+    "recap": "Balzac introduces the cashier as a species bred by city life, and follows one such man to his counting-house on a bad evening.",
+    "note": "",
+    "anchor": "There is a special variety of human nature obtained in the Social"
+   },
+   {
+    "i": 7,
+    "label": "The Conscript",
+    "recap": "In Revolutionary Carentan the town's leading people gather as usual at Madame de Dey's, though tonight everyone is watching her closely.",
+    "note": "",
+    "anchor": "On a November evening in the year 1793 the principal citizens"
+   },
+   {
+    "i": 8,
+    "label": "Zadig the Babylonian",
+    "recap": "A rich, level-headed young Babylonian sets out to live reasonably, and finds that reason is not much protection against fortune.",
+    "note": "",
+    "anchor": "There lived at Babylon, in the reign of King Moabdar, a young man"
+   },
+   {
+    "i": 9,
+    "label": "The Nail",
+    "recap": "A traveller boarding a stagecoach hopes for tolerable company and gets a fellow passenger he will not be able to forget.",
+    "note": "",
+    "anchor": "The thing which is most ardently desired by a man who steps"
+   },
+   {
+    "i": 10,
+    "label": "The Three Robbers",
+    "recap": "Walking home unsteadily from a feast, a Roman guest loses his torch to the wind and finds three large men attacking his door.",
+    "note": "",
+    "anchor": "But at the very first corner we turned, a sudden gust of wind"
+   },
+   {
+    "i": 11,
+    "label": "Letter to Sura",
+    "recap": "Pliny writes to a friend asking whether ghosts truly exist, and sets out the stories that incline him to believe they do.",
+    "note": "",
+    "anchor": "Our leisure furnishes me with the opportunity of learning from you"
+   }
+  ]
+ }
+}

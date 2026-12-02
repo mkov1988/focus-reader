@@ -1,0 +1,104 @@
+{
+ "id": "48438",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 2's title and recap did not match its text; part 3's recap misstated the turkey episode.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with his childhood world, not reading",
+   "index": 2,
+   "part_field": "label",
+   "old": "Boyhood Reading",
+   "new": "The World of His Boyhood",
+   "anchor": "I remember the time when I had not seen any other river than the"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text begins with the river and mountains of his small childhood world",
+   "index": 2,
+   "part_field": "recap",
+   "old": "He remembers learning to read with his mother and a fable that left a lasting impression.",
+   "new": "He recalls the small world of his childhood, bounded by the clear river near his town and the blue mountains of his province.",
+   "anchor": "I remember the time when I had not seen any other river than the"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "his father could not supply the turkey; he did not refuse",
+   "index": 3,
+   "part_field": "recap",
+   "old": "A short piece on a tenant who refuses to hand over a turkey and the rent dispute that follows.",
+   "new": "An episode in which an epidemic kills his father's turkeys and the estate manager angrily demands the customary turkey anyway.",
+   "anchor": "But one season there came some epidemic and almost all the turkeys"
+  }
+ ],
+ "page": {
+  "hook": "José Rizal's own account of his life, illustrated with family photographs and scenes from Kalamba, Biñan and the Ateneo.",
+  "era": "Philippines and Europe, 19th century",
+  "voice": "first-person",
+  "moods": [
+   "contemplative",
+   "pastoral"
+  ],
+  "pacing": "Plain, calm memoir prose in short episodes, followed by reference material such as proverbs, a chronology and notes, so it reads in small pieces.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "childhood",
+   "family",
+   "education",
+   "colonialism",
+   "memory"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Earliest Childhood Memories",
+    "recap": "Rizal recalls his birth and first years in his family's village, and the care his parents gave him.",
+    "note": "",
+    "anchor": "I was born on Wednesday, the nineteenth of June, 1861. It was a few"
+   },
+   {
+    "i": 1,
+    "label": "Schooling Away From Home",
+    "recap": "As a boy he is sent to live with relatives in a distant town and placed under a strict schoolmaster.",
+    "note": "",
+    "anchor": "Biñan is a town about one and one-half hour's drive from my own town,"
+   },
+   {
+    "i": 2,
+    "label": "Boyhood Reading",
+    "recap": "He remembers learning to read with his mother and a fable that left a lasting impression.",
+    "note": "",
+    "anchor": "I remember the time when I had not seen any other river than the"
+   },
+   {
+    "i": 3,
+    "label": "A Turkey and a Tenancy",
+    "recap": "A short piece on a tenant who refuses to hand over a turkey and the rent dispute that follows.",
+    "note": "",
+    "anchor": "But one season there came some epidemic and almost all the turkeys"
+   },
+   {
+    "i": 4,
+    "label": "Return to Manila",
+    "recap": "He describes his 1892 arrival in Manila, questioning by officials, and the guarded journey south.",
+    "note": "",
+    "anchor": "I arrived in Manila the 26th of June, 1892."
+   },
+   {
+    "i": 5,
+    "label": "A Mountain Folk Tale",
+    "recap": "A folk tale about a mysterious young woman who lives on a mountain and deals with the people nearby.",
+    "note": "",
+    "anchor": "Mariang Makiling was a young woman. She lived somewhere on the"
+   }
+  ]
+ }
+}

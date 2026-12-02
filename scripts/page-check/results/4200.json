@@ -1,0 +1,130 @@
+{
+ "id": "4200",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Pacing mentioned the edition's footnotes, and the servants line named a servant who isn't in the diary.",
+ "fixes": [
+  {
+   "field": "pacing",
+   "kind": "broken",
+   "why": "mentions the edition's editor and footnotes",
+   "old": "Built for small daily doses: each entry is short and busy, though naval office business and the editor's long footnotes slow the flow.",
+   "new": "Built for small daily doses: each entry is short and busy, though long stretches of naval office business slow the flow."
+  },
+  {
+   "field": "cast",
+   "kind": "wrong",
+   "why": "no servant named Nanine in the diary",
+   "index": 4,
+   "old": "Jane, Nanine and the other servants — the maids and boys who share the house and turn up on nearly every page.",
+   "new": "Jane, Will Hewer and the other servants — the maids and boys who share the house and turn up on nearly every page."
+  }
+ ],
+ "page": {
+  "hook": "Nine years of London life set down nightly in secret shorthand: gossip, music, plague, fire, and one very human bookkeeper.",
+  "era": "1660s Restoration London",
+  "voice": "diary",
+  "moods": [
+   "funny",
+   "cozy",
+   "grim"
+  ],
+  "pacing": "Built for small daily doses: each entry is short and busy, though naval office business and the editor's long footnotes slow the flow.",
+  "pace": 2,
+  "cast": [
+   "Samuel Pepys — a rising navy clerk in his late twenties, vain, curious, and startlingly honest with his own journal.",
+   "Elizabeth Pepys — his young wife, quick-tempered and often left at home while he is out about town.",
+   "My Lord Sandwich — his powerful kinsman and patron, whose favour set his career going.",
+   "Sir William Batten and Sir William Penn — Navy Office colleagues and next-door neighbours, rivals and dinner companions by turns.",
+   "Jane, Nanine and the other servants — the maids and boys who share the house and turn up on nearly every page."
+  ],
+  "themes": [
+   "ambition",
+   "curiosity",
+   "marriage",
+   "survival"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The first entry",
+    "recap": "Pepys opens his journal with a note on his health, his tiny household in Axe Yard, and the unsettled state of the nation.",
+    "note": "",
+    "anchor": "Blessed be God, at the end of the last year I was in"
+   },
+   {
+    "i": 1,
+    "label": "The King comes ashore",
+    "recap": "Sailing home with the returning King, Pepys goes ashore at Dover among enormous crowds and a great deal of shouting.",
+    "note": "",
+    "anchor": "The King and the two Dukes did eat their breakfast before they went"
+   },
+   {
+    "i": 2,
+    "label": "Coronation day",
+    "recap": "He waits seven hours on a scaffold in the Abbey to see the crowning, then wanders the feast in Westminster Hall.",
+    "note": "",
+    "anchor": "About 4 I rose and got to the Abbey, where I followed"
+   },
+   {
+    "i": 3,
+    "label": "An ordinary busy day",
+    "recap": "A typical working day of navy contracts, a new viol, tavern gossip and a sharp word with a neighbour.",
+    "note": "",
+    "anchor": "Up and dispatched things into the country and to my father’s, and two keggs"
+   },
+   {
+    "i": 4,
+    "label": "Plague summer",
+    "recap": "With sickness in town he ventures out in a new wig and wonders who will dare buy hair again.",
+    "note": "",
+    "anchor": "Up; and put on my coloured silk suit very fine, and my new periwigg"
+   },
+   {
+    "i": 5,
+    "label": "A day of two halves",
+    "recap": "He weighs good news and his own safety against a lengthening list of neighbours, servants and watermen dead.",
+    "note": "",
+    "anchor": "Where, when I come home I spent some thoughts upon the occurrences of this"
+   },
+   {
+    "i": 6,
+    "label": "Fire in the City",
+    "recap": "Woken before dawn, Pepys watches the fire spread, carries word to the King, and finds the Lord Mayor overwhelmed.",
+    "note": "",
+    "anchor": "Jane called us up about three in the morning, to tell us"
+   },
+   {
+    "i": 7,
+    "label": "Burying the cheese",
+    "recap": "With flames close by he digs pits in the garden for wine and papers and sups in the office without napkins.",
+    "note": "",
+    "anchor": "Sir W. Batten not knowing how to remove his wine, did dig a pit"
+   },
+   {
+    "i": 8,
+    "label": "The Dutch in the river",
+    "recap": "With enemy ships in the Thames he sends his wife away with gold, makes his will, and hears treason talked in the streets.",
+    "note": "",
+    "anchor": "No sooner up but hear the sad newes confirmed of the Royall Charles"
+   },
+   {
+    "i": 9,
+    "label": "A bad month at home",
+    "recap": "He closes a month shamed by the worst quarrel of his marriage and uneasy about the young woman at the centre of it.",
+    "note": "",
+    "anchor": "So ends this month with some quiet to my mind, though not perfect"
+   },
+   {
+    "i": 10,
+    "label": "Laying down the pen",
+    "recap": "Failing eyesight forces Pepys to stop keeping the journal in his own hand.",
+    "note": "",
+    "anchor": "having done now so long as to undo my eyes almost every"
+   }
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "id": "84",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away what happens in their own parts; those are fixed, and the rest of the page is fine.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the murder before the part is read",
+   "index": 5,
+   "part_field": "label",
+   "old": "News of a Death",
+   "new": "A Letter from Geneva",
+   "anchor": "On my return, I found the following letter from my father"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells the verdict of the trial in this part",
+   "index": 6,
+   "part_field": "recap",
+   "old": "The gentle servant Justine is tried and condemned for William's death, though Victor dreads who is truly to blame.",
+   "new": "The gentle servant Justine stands trial for William's death, while Victor dreads who is truly to blame.",
+   "anchor": "We passed a few sad hours until eleven o'clock, when the trial"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the encounter in this part",
+   "index": 7,
+   "part_field": "label",
+   "old": "Meeting on the Glacier",
+   "new": "Among the Glaciers",
+   "anchor": "I spent the following day roaming through the valley"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away how the creature's approach ends",
+   "index": 9,
+   "part_field": "label",
+   "old": "Rejected by All",
+   "new": "The Cottagers",
+   "anchor": "Such was the history of my beloved cottagers"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how its own part comes out",
+   "index": 9,
+   "part_field": "recap",
+   "old": "After secretly learning tenderness from a poor family, the creature is driven off in terror the moment it is seen.",
+   "new": "Having secretly learned tenderness from a poor family, the creature longs to reveal itself to them and hopes for welcome.",
+   "anchor": "Such was the history of my beloved cottagers"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away Victor's choice in this part",
+   "index": 11,
+   "part_field": "label",
+   "old": "The Promise Broken",
+   "new": "The Island Laboratory",
+   "anchor": "I sat one evening in my laboratory; the sun had set"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how its own part comes out",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Sickened by his task, Victor destroys the half-finished second creature, and his enemy vows a terrible revenge.",
+   "new": "Alone on a remote island, Victor labours over a second creature, torn by fear of what a mate might bring into the world.",
+   "anchor": "I sat one evening in my laboratory; the sun had set"
+  }
+ ],
+ "page": {
+  "hook": "A young scientist gives life to a being he cannot bear to look at, and cannot escape.",
+  "era": "1790s Europe and the Arctic",
+  "voice": "first-person",
+  "moods": [
+   "grim",
+   "eerie",
+   "tragic",
+   "philosophical"
+  ],
+  "pacing": "Slow and heavily rhetorical, with long stretches of alpine scenery and lamentation between a handful of sharply dramatic scenes.",
+  "pace": 1,
+  "cast": [
+   "Victor Frankenstein: a Genevan student whose hunger to know outruns every caution.",
+   "Robert Walton: an ambitious sea captain writing letters home from the polar ice.",
+   "Henry Clerval: Victor's warm, adventurous boyhood friend, drawn to poetry and enterprise.",
+   "Elizabeth Lavenza: the gentle adopted cousin who is the calm centre of the Frankenstein household.",
+   "Alphonse Frankenstein: Victor's upright, doting father, long a public man in Geneva.",
+   "The creature: the being Victor assembles, huge, swift, and horrifying to look at."
+  ],
+  "themes": [
+   "ambition",
+   "isolation",
+   "responsibility",
+   "creation"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Walton's Letters",
+    "recap": "Explorer Robert Walton writes home from the edge of the Arctic, longing for a true friend as his ship pushes north.",
+    "note": "",
+    "anchor": "You will rejoice to hear that no disaster has accompanied"
+   },
+   {
+    "i": 1,
+    "label": "A Stranger on the Ice",
+    "recap": "Walton's crew rescues a wasted, haunted traveller from the ice, Victor Frankenstein, who begins to tell his tale.",
+    "note": "",
+    "anchor": "So strange an accident has happened to us that I cannot forbear"
+   },
+   {
+    "i": 2,
+    "label": "Victor's Childhood",
+    "recap": "Victor recalls a happy Geneva boyhood and his beloved adopted sister Elizabeth.",
+    "note": "",
+    "anchor": "I am by birth a Genevese, and my family is one of the most distinguished"
+   },
+   {
+    "i": 3,
+    "label": "The Spark of Life",
+    "recap": "At university Victor masters natural philosophy and grows obsessed with discovering the secret of life itself.",
+    "note": "",
+    "anchor": "From this day natural philosophy, and particularly chemistry"
+   },
+   {
+    "i": 4,
+    "label": "The Creature Wakes",
+    "recap": "On a dreary November night Victor gives his creation life, then flees in horror at the thing he has made.",
+    "note": "",
+    "anchor": "It was on a dreary night of November that I beheld the accomplishment"
+   },
+   {
+    "i": 5,
+    "label": "News of a Death",
+    "recap": "A letter from home brings terrible news: Victor's young brother William has been murdered.",
+    "note": "",
+    "anchor": "On my return, I found the following letter from my father"
+   },
+   {
+    "i": 6,
+    "label": "Justine's Trial",
+    "recap": "The gentle servant Justine is tried and condemned for William's death, though Victor dreads who is truly to blame.",
+    "note": "",
+    "anchor": "We passed a few sad hours until eleven o'clock, when the trial"
+   },
+   {
+    "i": 7,
+    "label": "Meeting on the Glacier",
+    "recap": "High on a mountain glacier the creature finds Victor and demands, at last, to be heard.",
+    "note": "",
+    "anchor": "I spent the following day roaming through the valley"
+   },
+   {
+    "i": 8,
+    "label": "The Creature's Tale",
+    "recap": "The creature recounts its lonely awakening and how, unseen, it slowly learned to feel and to survive.",
+    "note": "",
+    "anchor": "It is with considerable difficulty that I remember the original era of my being"
+   },
+   {
+    "i": 9,
+    "label": "Rejected by All",
+    "recap": "After secretly learning tenderness from a poor family, the creature is driven off in terror the moment it is seen.",
+    "note": "",
+    "anchor": "Such was the history of my beloved cottagers"
+   },
+   {
+    "i": 10,
+    "label": "A Terrible Bargain",
+    "recap": "The creature demands that Victor build him a mate, swearing to vanish from mankind forever in return.",
+    "note": "",
+    "anchor": "The being finished speaking and fixed his looks upon me"
+   },
+   {
+    "i": 11,
+    "label": "The Promise Broken",
+    "recap": "Sickened by his task, Victor destroys the half-finished second creature, and his enemy vows a terrible revenge.",
+    "note": "",
+    "anchor": "I sat one evening in my laboratory; the sun had set"
+   },
+   {
+    "i": 12,
+    "label": "The Pursuit North",
+    "recap": "All he loved now taken from him, Victor chases the creature across the frozen north, back to where Walton found him.",
+    "note": "",
+    "anchor": "My present situation was one in which all voluntary thought was swallowed up"
+   }
+  ]
+ }
+}

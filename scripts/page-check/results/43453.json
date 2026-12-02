@@ -1,0 +1,94 @@
+{
+ "id": "43453",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 1's title and recap did not match the text that begins there; everything else is ok.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here begins with his real death and the fate of his house, not the mock funeral",
+   "index": 1,
+   "part_field": "label",
+   "old": "The Mock Funeral",
+   "new": "Dexter's Death and Mansion",
+   "anchor": "Lord Dexter died at his house, on the 26th of October, 1806,"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "short section opens with his death and burial, not his spending and quarrels",
+   "index": 1,
+   "part_field": "recap",
+   "old": "The editor describes Dexter's wild spending, his family quarrels, his death and a joking funeral he staged while still alive.",
+   "new": "The editor records Dexter's death and burial in 1806 and what became of his mansion and its many statues.",
+   "anchor": "Lord Dexter died at his house, on the 26th of October, 1806,"
+  }
+ ],
+ "page": {
+  "hook": "A self-styled lord who filled his garden with statues of himself sets down his unpunctuated writings in his own words.",
+  "era": "Newburyport, Massachusetts, late 1700s",
+  "voice": "first-person",
+  "moods": [
+   "whimsical",
+   "funny"
+  ],
+  "pacing": "The writing is loose, digressive and full of misspellings, moving from short biography to rants and boasts with little sense of plot, so it reads slowly and oddly.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "vanity",
+   "wealth",
+   "eccentricity",
+   "religion",
+   "politics"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "A Note on the Author",
+    "recap": "The editor introduces Timothy Dexter and the odd book that follows, with a sketch of his early life and business.",
+    "note": "",
+    "anchor": "Timothy Dexter, the author of the following curious and unique production,"
+   },
+   {
+    "i": 1,
+    "label": "The Mock Funeral",
+    "recap": "The editor describes Dexter's wild spending, his family quarrels, his death and a joking funeral he staged while still alive.",
+    "note": "",
+    "anchor": "Lord Dexter died at his house, on the 26th of October, 1806,"
+   },
+   {
+    "i": 2,
+    "label": "The Pickle Begins",
+    "recap": "Dexter opens his own book with a public address about his marble statues, his kings and his household, in his own spelling.",
+    "note": "",
+    "anchor": "To mankind at Large the time is Com at Last"
+   },
+   {
+    "i": 3,
+    "label": "A Guess at the World",
+    "recap": "Dexter offers his own theory that the earth is a living creature, and argues that mankind is the cruelest beast.",
+    "note": "",
+    "anchor": "Whereas many philosophers has judged or guessed at many things about"
+   },
+   {
+    "i": 4,
+    "label": "Dexter Explains His Fortune",
+    "recap": "Dexter tells how he got rich by speculating on whalebone, warming pans and Bibles, and the fear this brought him.",
+    "note": "",
+    "anchor": "How Did Dexter make his money Inw ye says bying whale bone"
+   },
+   {
+    "i": 5,
+    "label": "Praise in the Appendix",
+    "recap": "The appendix closes the book with extravagant praise of Dexter as a philosopher, followed by verses and a comic letter.",
+    "note": "",
+    "anchor": "This great philosopher may indeed be styled a phenomenon in nature!"
+   }
+  ]
+ }
+}

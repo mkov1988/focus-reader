@@ -1,0 +1,154 @@
+{
+ "id": "76639",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 3's title and recap don't match the text that begins there; Part 11's recap wrongly says the husband alone witnessed her last days.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "text here is about a hoped-for meeting turning to worry, not exile on the rocks",
+   "index": 3,
+   "part_field": "label",
+   "old": "Exile among the rocks",
+   "new": "Hopes turned to fears",
+   "anchor": "What a wonderful alteration has a short space of time produced"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "recap describes a different letter than the one beginning here",
+   "index": 3,
+   "part_field": "recap",
+   "old": "Sent away to a bleak shore in winter, he spends his days on a cliff with a borrowed telescope trained on her house.",
+   "new": "A meeting he longed for now fills him with dread, as he sees dangers he cannot set aside.",
+   "anchor": "What a wonderful alteration has a short space of time produced"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Clara was also present at the end; he was not the only witness",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Eloisa's husband sets down for her friend the story of her last days, which he alone witnessed.",
+   "new": "Eloisa's husband writes to her friend about her last days and everything that passed at Clarens.",
+   "anchor": "I was unwilling to interrupt the first transports of your grief"
+  }
+ ],
+ "page": {
+  "hook": "A penniless tutor falls in love with the pupil he was hired to teach, and both spend their lives paying for it.",
+  "era": "1730s Switzerland, Lake Geneva",
+  "voice": "letters",
+  "moods": [
+   "romantic",
+   "contemplative",
+   "philosophical",
+   "tragic"
+  ],
+  "pacing": "Very slow and very long; whole letters are essays on virtue, suicide, music or housekeeping, with the story advancing between them.",
+  "pace": 1,
+  "cast": [
+   "St. Preux: a young tutor of no birth or fortune, hired to teach the daughter of the house and undone by it.",
+   "Eloisa: his pupil, beautiful, devout and strong-minded, caught between her feelings and her family.",
+   "Clara, later Mrs. Orbe: Eloisa's cousin and constant confidante, warmer and quicker than either lover.",
+   "Baron d'Etange: Eloisa's father, an old soldier who is proud of his rank and immovable about it.",
+   "Lord B----: an English nobleman who befriends the young man and keeps trying to arrange matters for the pair.",
+   "Mr. Wolmar: a calm, unsentimental older man who comes into the family's affairs later."
+  ],
+  "themes": [
+   "virtue",
+   "passion",
+   "duty",
+   "friendship"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The tutor's first letter",
+    "recap": "A young tutor writes to the girl he was hired to teach, saying he cannot stay in her mother's house and asking her to send him away.",
+    "note": "",
+    "anchor": "I must fly from you, madam, in truth I must"
+   },
+   {
+    "i": 1,
+    "label": "The confession",
+    "recap": "Eloisa answers by admitting what she has been hiding, and begs him to defend her against her own heart.",
+    "note": "",
+    "anchor": "Must I then, at last, confess, the fatal, the ill-disguised, secret"
+   },
+   {
+    "i": 2,
+    "label": "A day in the bower",
+    "recap": "After a day in the country he writes in a fever about the reward she gave him among the trees.",
+    "note": "",
+    "anchor": "Ah! Eloisa, Eloisa! what have you done? You meant to requite me"
+   },
+   {
+    "i": 3,
+    "label": "Exile among the rocks",
+    "recap": "Sent away to a bleak shore in winter, he spends his days on a cliff with a borrowed telescope trained on her house.",
+    "note": "",
+    "anchor": "What a wonderful alteration has a short space of time produced"
+   },
+   {
+    "i": 4,
+    "label": "An English friend writes",
+    "recap": "An English nobleman who has watched the pair closely sets down for Eloisa his frank opinion of them both.",
+    "note": "",
+    "anchor": "Your cousin will give you information concerning your friend"
+   },
+   {
+    "i": 5,
+    "label": "A confession of disgrace",
+    "recap": "Separated and abroad, he writes to Eloisa's cousin to confess a fault he is bitterly ashamed of.",
+    "note": "",
+    "anchor": "Ah, why do I live to open my eyes on my own unworthiness"
+   },
+   {
+    "i": 6,
+    "label": "A promise to a mother",
+    "recap": "He writes to Eloisa's mother, swearing to keep away from her daughter for as long as she requires it.",
+    "note": "",
+    "anchor": "Overwhelmed with endless sorrow, I throw myself at your feet, madam"
+   },
+   {
+    "i": 7,
+    "label": "A long reckoning",
+    "recap": "Eloisa writes a long, careful account of her life so far, looking back over the years since she first met him.",
+    "note": "",
+    "anchor": "I have been so long accustomed to make you the confident of"
+   },
+   {
+    "i": 8,
+    "label": "Two cousins, years later",
+    "recap": "Settled in a household of her own, Eloisa presses her cousin to give up her separate house and come and live with her.",
+    "note": "",
+    "anchor": "How tedious is your stay! This going backward and forward is very"
+   },
+   {
+    "i": 9,
+    "label": "Under the same roof",
+    "recap": "After years away he arrives at her home and writes in the middle of the night, too happy to sleep.",
+    "note": "",
+    "anchor": "Just risen from my bed: ’tis yet the dead of night"
+   },
+   {
+    "i": 10,
+    "label": "A day on the lake",
+    "recap": "A boating party is caught by the wind, and the walk that follows takes them to a place he has not seen in ten years.",
+    "note": "",
+    "anchor": "I must give you an account, my Lord, of a danger we have incurred"
+   },
+   {
+    "i": 11,
+    "label": "The husband's account",
+    "recap": "Eloisa's husband sets down for her friend the story of her last days, which he alone witnessed.",
+    "note": "",
+    "anchor": "I was unwilling to interrupt the first transports of your grief"
+   }
+  ]
+ }
+}

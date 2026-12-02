@@ -1,0 +1,146 @@
+{
+ "id": "27279",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Part 5's recap wrongly called the woman a widow, and part 9's title and recap did not match its text.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "the woman speaking has a husband, so she is not a widow",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A frontier sergeant hears that redcoats raided a widow's farm and plans to strike back.",
+   "new": "A farm wife tells a frontier sergeant that redcoats raided her house, and he plans to strike back.",
+   "anchor": "Who should come in this morning, just after my husband had cleverly"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the text opens on North Carolina's settlers, not on the end of slavery",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Vance describes how ending slavery will reshape Southern country life and the farms and households that depended on it.",
+   "new": "Vance describes who settled North Carolina, their largely Scotch-Irish origins, and the character they gave the State.",
+   "anchor": "Virginia to the north of us was settled by English Cavaliers; South"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "the title does not fit text about the State's settlers",
+   "index": 9,
+   "part_field": "label",
+   "old": "A Governor on Change",
+   "new": "Vance on North Carolina's Settlers",
+   "anchor": "Virginia to the north of us was settled by English Cavaliers; South"
+  }
+ ],
+ "page": {
+  "hook": "A survey of Southern American writers from 1579 to 1895, pairing extracts and criticism for schools and general readers.",
+  "era": "Southern United States, 1579-1895",
+  "voice": "other",
+  "moods": [
+   "contemplative",
+   "philosophical"
+  ],
+  "pacing": "Mostly plain extracts and short sketches, unhurried, with occasional vivid episodes, ending in dry lists of writers and editorial notes.",
+  "pace": 2,
+  "cast": [],
+  "themes": [
+   "Southern",
+   "history",
+   "literature",
+   "war",
+   "education"
+  ],
+  "story": false,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "Preface: Aims for Teachers",
+    "recap": "The editor explains why the book exists and how teachers may use it alongside history lessons.",
+    "note": "",
+    "anchor": "The primary object of this book is to furnish our children with"
+   },
+   {
+    "i": 1,
+    "label": "An Adventurer Begins",
+    "recap": "A short life of Captain John Smith, the first writer of Virginia, and his years in the colony.",
+    "note": "",
+    "anchor": "CAPTAIN JOHN SMITH, the first writer of Virginia, was born at"
+   },
+   {
+    "i": 2,
+    "label": "Henry Answers the Doubters",
+    "recap": "Henry argues that delay will not help the colonies, which must act now or lose their liberty.",
+    "note": "",
+    "anchor": "Sir, we are not weak, if we make a proper use of those means"
+   },
+   {
+    "i": 3,
+    "label": "Siege at Fort Motte",
+    "recap": "Lee and Marion press their siege and must decide whether to burn a lady's house to force surrender.",
+    "note": "",
+    "anchor": "The large mansion in the centre of the encircling trench, left but a"
+   },
+   {
+    "i": 4,
+    "label": "Calhoun, the Statesman",
+    "recap": "A sketch of John C. Calhoun's political life, from his early schooling to his death in Washington.",
+    "note": "",
+    "anchor": "JOHN CALDWELL CALHOUN is one of the greatest statesmen that America"
+   },
+   {
+    "i": 5,
+    "label": "A Sergeant and a Boy",
+    "recap": "A frontier sergeant hears that redcoats raided a widow's farm and plans to strike back.",
+    "note": "",
+    "anchor": "Who should come in this morning, just after my husband had cleverly"
+   },
+   {
+    "i": 6,
+    "label": "A Stephens Anecdote",
+    "recap": "A tall, armed judge presses a knife on a small statesman who refuses to take back his words.",
+    "note": "",
+    "anchor": "An instance of his remarkable bravery is the affair with Judge Cone."
+   },
+   {
+    "i": 7,
+    "label": "Curry's Early Years",
+    "recap": "A Georgia-born lawyer moves to Alabama, serves in the legislature and Congress, then enters the Confederate army.",
+    "note": "",
+    "anchor": "DR. CURRY was born in Georgia, but his father removed to Alabama in 1838,"
+   },
+   {
+    "i": 8,
+    "label": "A Colonial Capital Falls",
+    "recap": "Rebel leaders in 1676 weigh whether to hold a captured capital while loyalist ships threaten to win it back.",
+    "note": "",
+    "anchor": "Scarcely had Berkeley and his adherents departed on their flight from Jamestown,"
+   },
+   {
+    "i": 9,
+    "label": "A Governor on Change",
+    "recap": "Vance describes how ending slavery will reshape Southern country life and the farms and households that depended on it.",
+    "note": "",
+    "anchor": "Virginia to the north of us was settled by English Cavaliers; South"
+   },
+   {
+    "i": 10,
+    "label": "Salzburger Exiles",
+    "recap": "Persecuted Protestants flee their valley and are offered an asylum in Georgia, where Oglethorpe and the trustees help them.",
+    "note": "",
+    "anchor": "During the four years commencing in 1729 and ending in 1732, more than"
+   },
+   {
+    "i": 11,
+    "label": "Requests for Corrections",
+    "recap": "The compiler asks readers to send corrections and further facts about the listed writers.",
+    "note": "",
+    "anchor": "Corrections and further information are earnestly requested. Address"
+   }
+  ]
+ }
+}

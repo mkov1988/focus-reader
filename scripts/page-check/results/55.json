@@ -1,0 +1,213 @@
+{
+ "id": "55",
+ "model": "opus",
+ "checked": "2026-12-02",
+ "listed": true,
+ "summary": "Several part titles and recaps gave away the poppies, the Witch's end, the Wizard twist and the wishes; late recaps did not match their parts.",
+ "fixes": [
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the poppy danger ends",
+   "index": 5,
+   "part_field": "recap",
+   "old": "A field of deadly poppies nearly claims Dorothy and the Lion before the others carry them to safety.",
+   "new": "Crossing a bright field of scarlet poppies toward the Emerald City, the travelers walk into a danger none of them expected.",
+   "anchor": "Our little party of travelers awakened the next morning"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells how the attacks turn out",
+   "index": 7,
+   "part_field": "recap",
+   "old": "The Witch sets wolves, crows, and winged monkeys on the travelers, then captures Dorothy as a slave.",
+   "new": "Sent to destroy the Wicked Witch of the West, the four set out across her country, and she sees them coming.",
+   "anchor": "The soldier with the green whiskers led them through the streets"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title shown early reveals the Witch's fate",
+   "index": 8,
+   "part_field": "label",
+   "old": "The Witch Melts",
+   "new": "The Golden Cap",
+   "anchor": "The Cowardly Lion was much pleased to hear"
+  },
+  {
+   "field": "part",
+   "kind": "wrong",
+   "why": "Monkeys are not freed here; the part begins after the Witch is gone",
+   "index": 8,
+   "part_field": "recap",
+   "old": "Dorothy melts the Wicked Witch with a bucket of water and frees her friends and the Winged Monkeys.",
+   "new": "With the Witch gone, Dorothy frees the Lion and the Winkies and sets out to rescue the Scarecrow and the Tin Woodman.",
+   "anchor": "The Cowardly Lion was much pleased to hear"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title gives away the Wizard twist",
+   "index": 9,
+   "part_field": "label",
+   "old": "The Man Behind the Curtain",
+   "new": "Back to the Emerald City",
+   "anchor": "The four travelers walked up to the great gate of Emerald City"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "tells the twist this part reveals",
+   "index": 9,
+   "part_field": "recap",
+   "old": "Back in the city they discover the great and terrible Oz is only an ordinary humbug hiding behind a curtain.",
+   "new": "The four return to the Emerald City to claim what the great Oz promised them, but he is in no hurry to see them.",
+   "anchor": "The four travelers walked up to the great gate of Emerald City"
+  },
+  {
+   "field": "part",
+   "kind": "spoiler",
+   "why": "title tells the outcome",
+   "index": 10,
+   "part_field": "label",
+   "old": "Wishes Granted",
+   "new": "The Wizard's Promises",
+   "anchor": "Next morning the Scarecrow said to his friends"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "covers only the start of a long part and tells how it comes out",
+   "index": 10,
+   "part_field": "recap",
+   "old": "The humbug Wizard cleverly gives the Scarecrow, the Woodman, and the Lion the brains, heart, and courage they craved.",
+   "new": "Oz sets about keeping his promises to the Scarecrow, the Woodman and the Lion, and searches for a way to send Dorothy home.",
+   "anchor": "Next morning the Scarecrow said to his friends"
+  },
+  {
+   "field": "part",
+   "kind": "mismatch",
+   "why": "describes Glinda's scene, which comes before this part",
+   "index": 11,
+   "part_field": "recap",
+   "old": "Glinda reveals the silver shoes can carry Dorothy anywhere, and she returns at last to Kansas and Aunt Em.",
+   "new": "Dorothy is back on the Kansas prairie, running toward Aunt Em with Toto at her heels.",
+   "anchor": "Aunt Em had just come out of the house to water"
+  }
+ ],
+ "page": {
+  "hook": "A Kansas farm girl and her small dog are blown into a land of witches, and must walk a golden road home.",
+  "era": "Turn-of-century Kansas and Oz",
+  "voice": "third-person",
+  "moods": [
+   "whimsical",
+   "adventurous",
+   "cozy"
+  ],
+  "pacing": "Short chapters and a brisk episodic march; each stop brings a new oddity and settles it quickly, so it reads very fast.",
+  "pace": 4,
+  "cast": [
+   "Dorothy: a plain-spoken Kansas farm girl carried a long way from a very grey home.",
+   "Toto: her small black dog, the one thing on the prairie that still plays.",
+   "The Scarecrow: a straw man lifted off his pole, convinced he has no brains at all.",
+   "The Tin Woodman: a woodcutter made of tin, rusted stiff and wishing he had a heart.",
+   "The Cowardly Lion: a beast the size of a small horse whose roar is far braver than he is.",
+   "Aunt Em and Uncle Henry: the worn, unsmiling couple who raise Dorothy on a failing farm."
+  ],
+  "themes": [
+   "friendship",
+   "courage",
+   "home",
+   "self-belief"
+  ],
+  "story": true,
+  "ownChapters": false,
+  "parts": [
+   {
+    "i": 0,
+    "label": "The Cyclone",
+    "recap": "A cyclone carries Dorothy, her dog Toto, and the whole farmhouse far away from the grey Kansas prairie.",
+    "note": "",
+    "anchor": "Dorothy lived in the midst of the great Kansas prairies"
+   },
+   {
+    "i": 1,
+    "label": "The Munchkins",
+    "recap": "The house lands on the Wicked Witch of the East; the grateful Munchkins give Dorothy silver shoes and send her to the Wizard for help getting home.",
+    "note": "",
+    "anchor": "She was awakened by a shock"
+   },
+   {
+    "i": 2,
+    "label": "The Scarecrow",
+    "recap": "On the yellow brick road Dorothy frees a friendly Scarecrow who wishes only for brains.",
+    "note": "",
+    "anchor": "When Dorothy was left alone she began to feel hungry"
+   },
+   {
+    "i": 3,
+    "label": "The Tin Woodman",
+    "recap": "They free a rusted Tin Woodman who longs above all for a heart.",
+    "note": "",
+    "anchor": "When Dorothy awoke the sun was shining through the trees"
+   },
+   {
+    "i": 4,
+    "label": "The Cowardly Lion",
+    "recap": "A great but timid Lion joins the company, hoping the Wizard can grant him courage.",
+    "note": "",
+    "anchor": "All this time Dorothy and her companions had been walking"
+   },
+   {
+    "i": 5,
+    "label": "The Poppy Field",
+    "recap": "A field of deadly poppies nearly claims Dorothy and the Lion before the others carry them to safety.",
+    "note": "",
+    "anchor": "Our little party of travelers awakened the next morning"
+   },
+   {
+    "i": 6,
+    "label": "The Emerald City",
+    "recap": "In the dazzling Emerald City the Wizard appears differently to each, and will help only if they destroy the Wicked Witch of the West.",
+    "note": "",
+    "anchor": "Even with eyes protected by the green spectacles"
+   },
+   {
+    "i": 7,
+    "label": "The Wicked Witch",
+    "recap": "The Witch sets wolves, crows, and winged monkeys on the travelers, then captures Dorothy as a slave.",
+    "note": "",
+    "anchor": "The soldier with the green whiskers led them through the streets"
+   },
+   {
+    "i": 8,
+    "label": "The Witch Melts",
+    "recap": "Dorothy melts the Wicked Witch with a bucket of water and frees her friends and the Winged Monkeys.",
+    "note": "",
+    "anchor": "The Cowardly Lion was much pleased to hear"
+   },
+   {
+    "i": 9,
+    "label": "The Man Behind the Curtain",
+    "recap": "Back in the city they discover the great and terrible Oz is only an ordinary humbug hiding behind a curtain.",
+    "note": "",
+    "anchor": "The four travelers walked up to the great gate of Emerald City"
+   },
+   {
+    "i": 10,
+    "label": "Wishes Granted",
+    "recap": "The humbug Wizard cleverly gives the Scarecrow, the Woodman, and the Lion the brains, heart, and courage they craved.",
+    "note": "",
+    "anchor": "Next morning the Scarecrow said to his friends"
+   },
+   {
+    "i": 11,
+    "label": "Home Again",
+    "recap": "Glinda reveals the silver shoes can carry Dorothy anywhere, and she returns at last to Kansas and Aunt Em.",
+    "note": "",
+    "anchor": "Aunt Em had just come out of the house to water"
+   }
+  ]
+ }
+}
