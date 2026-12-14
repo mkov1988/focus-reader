@@ -89,12 +89,12 @@ bytes (see ../docs/BACKUP.md for why that makes backups load bearing).
 | Step | Command | Notes |
 |---|---|---|
 | authored + verdicts | `data-src/scenes-src.json`, `data-src/story-starts-overrides.json` | precious, committed, hand + agent authored |
-| build starts | `npm run build:starts` | resolves anchors → `src/data/story-starts.json` |
+| build starts | `npm run build:starts` | resolves anchors → `src/data/story-starts.json`. Caution: a full rebuild moves 541 committed starts (the deep pass added scene maps after it was last built); for one new book use `node scripts/build-story-starts.mjs --id <id> --merge` |
 | merge verdicts | `npm run merge:starts` | folds overrides in |
 | build scenes | `npm run build:scenes` | resolves anchors → `src/data/scenes.json` |
 | deep pass merge | `node scripts/merge-deep-pass.mjs <results.json>` | one funnel: updates the `deep-starts/` stores, appends to scenes-src, refreshes ../DEEP-PASS-CHECKLIST.md |
 | bulk starts file | `node scripts/build-starts-bundle.mjs` | → `public/starts-v1.json` (filename IS the version, never mutate v1) |
-| levels (pickup meters) | `node scripts/deep-starts/measure-levels.mjs --long` | → `deep-starts/levels.json` `{ words, language?, pace?, chapters? }` for every book with a served text (55,917: the ids in meta.json, starts-v1.json and the app's lists). Fetches each text once from the Pages site, 16 at a time over 4 processes, measures the story only, keeps only counts; about 28 minutes for the whole catalog, in a session. Resumable: one appended line per book in `deep-starts/levels-measures.jsonl`, and a rerun skips what is there. `--band` re-cuts the levels from that file without fetching; `--show=<ids>` prints a book's measures. The calibration is frozen in `deep-starts/levels-reference.json` (the 476 books the bands were cut on and the words a fifth of them use), so a book already graded never moves. No language level for plays, verse, reference works, other languages and texts too short. `chapters` is how many of the book's own chapters make parts the page can show. `pace` (1 Slow burn to 5 Gripping) comes from a whole-book read and the script never touches it. |
+| levels (pickup meters) | `node scripts/deep-starts/measure-levels.mjs --long` | → `deep-starts/levels.json` `{ words, language?, pace?, chapters? }` for every book with a served text (55,917: the ids in meta.json, starts-v1.json and the app's lists). Fetches each text once from the Pages site, 16 at a time over 4 processes, measures the story only, keeps only counts; about 28 minutes for the whole catalog, in a session. Resumable: one appended line per book in `deep-starts/levels-measures.jsonl`, and a rerun skips what is there. `--band` re-cuts the levels from that file without fetching; `--show=<ids>` prints a book's measures. The calibration is frozen in `deep-starts/levels-reference.json` (the 476 books the bands were cut on and the words a fifth of them use), so a book already graded never moves. No language level for plays, verse, reference works, other languages and texts too short. `chapters` is how many of the book's own chapters make parts the page can show. `pace` (1 Slow burn to 5 Gripping) comes from a whole-book read and the script never touches it. A rerun also rewrites the 428 rows the whole-book read left with both `pace` and `paceEst` (it drops the unused `paceEst`); nothing served changes. Originals (`data-src/originals/`) are read from their file, so they can be measured before a deploy. |
 | serve it for every book | `node scripts/build-about-pieces.mjs` | → `public/about-v3/<n>.json`, 100 ids a piece (book 1342 is in piece 13): 791 pieces, the biggest 145 KB, each holding hook, era, voice, moods (meta.json), length, language, chapter count, `lang` when the text is not English, and pace (rated, else measured: levels.json), plus pacing, cast and parts for search-only books a model has read (`details.json`, `deep-starts/read-parts.json` from `node scripts/deep-starts/build-read-parts.mjs`). The app fetches only the piece holding the book that was picked up. **The directory name IS the version: a published piece is never changed.** A read book that is not a story also carries `ownParts` (its parts are its own chapters) and `themes`. `about-v1` (500 ids a piece) and `about-v2` (250) stay in `public/` for installs that still ask for them; the next change to served data is `about-v4` and one constant in the Android `src/services/aboutPieces.ts` (two if the piece size changes). A hook carrying the word "Gutenberg" fails the build. Then deploy, preview first. |
 | a measured Pace | `node scripts/deep-starts/pace-model.mjs` then `node scripts/deep-starts/measure-levels.mjs --band` | Fits a weighted sum to the rated paces of the listed books from what is on file for every book (measures + mood tags + voice), checks it on books held back, writes `deep-starts/pace-model.json`. `--band` then writes `paceEst` for every book without a rated pace, only if the check passed its gate. Refit after a read adds rated books. |
 | eras left blank | `node scripts/deep-starts/fill-eras.mjs` | one small call per listed book with no era |
@@ -169,6 +169,24 @@ here needs committing for it; build-manifest.mjs skips the non-numeric id.
 - `lib/strip-gutenberg.mjs`, THE canonical strip, imported by both mirror scripts
 - `check-strip-sync.mjs`, verifies every strip copy agrees (run after touching any)
 - `resweep-trademark.mjs`, cleans stored files after a strip fix
+
+### Withdrawn titles and our own texts
+
+- `data-src/withdrawn.json`, books we must never bundle or serve because
+  their text is still under copyright (5 since 2026-12-14: #79, #2488, #5200,
+  #34318, #34323). Every generator skips them (`lib/withdrawn.mjs`), the three
+  serving functions 404 them (each keeps an inline copy of the list), and the
+  Android app gets `src/data/withdrawn.ts` from `export-native.mjs`: it never
+  downloads them and live search never offers them.
+- `data-src/originals/`, texts we made ourselves, served under ids from
+  9000001 up (never a Gutenberg id). 9000001 is our translation of Kafka's
+  Metamorphosis from the German, replacing #5200. See its README.
+- `node scripts/withdraw-titles.mjs` prunes the listed ids from the committed
+  data and prints the rebuilds to run next; `--check` (with
+  `FOCUS_READER_ANDROID` in a session) proves nothing withdrawn is left in
+  either repo and every original is wired in. Adding an id: list it in
+  withdrawn.json and in the three functions, run the tool, follow its steps,
+  then deploy and purge the id's files from both R2 buckets.
 
 ## Deploy and QA
 

@@ -36,6 +36,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 // The canonical boilerplate strip (legally load bearing — see LEGAL.md).
 import { stripGutenbergBoilerplate as stripBoilerplate } from './lib/strip-gutenberg.mjs';
+import { isWithdrawn, isOriginal } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CURATED_PATH = path.join(ROOT, 'src', 'data', 'curated.json');
@@ -99,7 +100,7 @@ function collectIds() {
     return (async () => {
         if (IDS.length) {
             for (const id of IDS) ids.add(String(id));
-            return [...ids];
+            return [...ids].filter((id) => !isWithdrawn(id) && !isOriginal(id));
         }
         if (!VIBE) {
             const curated = JSON.parse(await readFile(CURATED_PATH, 'utf8'));
@@ -114,7 +115,9 @@ function collectIds() {
                 }
             }
         }
-        return [...ids];
+        // Withdrawn books are never mirrored; originals are not Gutenberg's to
+        // fetch (stageOriginals copies them from data-src/originals).
+        return [...ids].filter((id) => !isWithdrawn(id) && !isOriginal(id));
     })();
 }
 

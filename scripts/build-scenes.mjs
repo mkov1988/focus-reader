@@ -19,6 +19,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { anchorFinder } from './lib/anchor-finder.mjs';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC_PATH = path.join(ROOT, 'data-src', 'scenes-src.json');
@@ -59,6 +60,7 @@ async function main() {
 
     for (const [id, scenes] of Object.entries(src)) {
         if (id.startsWith('_')) continue; // skip _comment
+        if (isWithdrawn(id)) { problems.push(`#${id}: withdrawn (data-src/withdrawn.json) but still in scenes-src; run node scripts/withdraw-titles.mjs`); continue; }
         const file = path.join(BOOKS_DIR, `${id}.txt`);
         if (!existsSync(file)) { problems.push(`#${id}: no mirrored text (run mirror:books)`); continue; }
         const words = tokenize(await readFile(file, 'utf8'));

@@ -20,9 +20,10 @@ const check = (label, cond, detail = '') => {
 
 // Static surface: 11.webp is bundled; everything else gets the SPA fallback
 // (index.html, status 200) exactly like Pages does.
-const STATIC = { '11.webp': 'static-webp-bytes' };
+const STATIC = { '11.webp': 'static-webp-bytes', '5200.webp': 'stale-static-copy' };
 const STORE = {
     'covers/84.webp': { body: 'r2-webp-bytes', size: 13 },
+    'covers/34323.webp': { body: 'r2-copy-of-withdrawn', size: 20 },
 };
 const ctx = (method, id) => ({
     request: { method },
@@ -60,6 +61,12 @@ const ctx = (method, id) => ({
 for (const bad of ['84.jpg', '../books/84.txt', '84', 'x.webp', '84.webp.txt']) {
     const res = await onRequest(ctx('GET', bad));
     check(`GET bad shape "${bad}": 404`, res.status === 404);
+}
+// Withdrawn ids (data-src/withdrawn.json) are 404 even when a stale static
+// copy or an R2 object still exists.
+for (const id of ['5200.webp', '34323.webp']) {
+    const res = await onRequest(ctx('GET', id));
+    check(`GET withdrawn ${id}: 404 with CORS`, res.status === 404 && res.headers.get('Access-Control-Allow-Origin') === '*');
 }
 {
     const res = await onRequest(ctx('POST', '84.webp'));

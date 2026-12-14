@@ -1,6 +1,6 @@
 {
-  "comment": "Minimum content counts a production deploy must carry. public/books and public/covers are gitignored local artifacts, so a deploy from a machine missing them would otherwise silently wipe the live data plane every installed app reads. Update these numbers only when the curated set deliberately changes (see scripts/README.md).",
-  "minBooks": 1401,
-  "minCovers": 1468,
-  "mustExist": ["starts-v1.json", "narration-v1.json", "about-v1/0.json", "about-v1/2.json", "about-v2/0.json", "about-v2/5.json", "about-v3/0.json", "about-v3/13.json"]
+  "comment": "Minimum content counts a production deploy must carry. public/books and public/covers are gitignored local artifacts, so a deploy from a machine missing them would otherwise silently wipe the live data plane every installed app reads. Update these numbers only when the curated set deliberately changes (see scripts/README.md). 2026-12-14: 1401/1468 -> 1397/1463 for the five withdrawn books (data-src/withdrawn.json) plus our own Metamorphosis, books/9000001.txt (data-src/originals), which has no cover yet.",
+  "minBooks": 1397,
+  "minCovers": 1463,
+  "mustExist": ["starts-v1.json", "narration-v1.json", "about-v1/0.json", "about-v1/2.json", "about-v2/0.json", "about-v2/5.json", "about-v3/0.json", "about-v3/13.json", "books/9000001.txt"]
 }

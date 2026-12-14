@@ -99,8 +99,10 @@ Re-synthesizes all three voices; the four pairs already in the manifest are reje
 ## Wave 3: 10 books, 57 synth jobs, 87 artifacts, 871,503 words, ~8 h
 
 ```
-1400,36462,1080,23,86,3207,209,829,5200,16
+1400,36462,1080,23,86,3207,209,829,16
 ```
+
+(5200 was in this wave as narrated, then withdrawn on 2026-12-14: its text is a copyrighted translation. See `data-src/withdrawn.json`; its replacement, our own translation 9000001, has not been narrated yet. The id line above leaves it out so it cannot be dispatched again.)
 
 | id | title | span words | shards | jobs |
 |---|---|---:|---:|---:|
@@ -112,7 +114,7 @@ Re-synthesizes all three voices; the four pairs already in the manifest are reje
 | 3207 | Leviathan | 212,384 | 4 | 12 |
 | 209 | The Turn of the Screw | 42,277 | 1 | 3 |
 | 829 | Gulliver's Travels into Several Remote Nations of the World | 103,042 | 2 | 6 |
-| 5200 | Metamorphosis | 21,935 | 1 | 3 |
+| 5200 | Metamorphosis (withdrawn 2026-12-14) | 21,935 | 1 | 3 |
 | 16 | Peter Pan : $b [Peter and Wendy] | 47,112 | 1 | 3 |
 
 ## Wave 4: 9 books, 45 synth jobs, 72 artifacts, 620,579 words, ~7 h
@@ -271,9 +273,9 @@ Gated out by the leftover gate (legally load bearing):
 - 47642 The Strand Magazine, Vol. 27, February 1904, No. 1
 - 21765 The Metamorphoses of Ovid, Books I-VII
 - 18459 Hypnerotomachia: The Strife of Loue in a Dreame
-- 34323 The Samurai Strategy
+- 34323 The Samurai Strategy (withdrawn 2026-12-14: still under copyright)
 - 4499 Complete Short Works of George Meredith
-- 34318 Life Blood
+- 34318 Life Blood (withdrawn 2026-12-14: still under copyright)
 - 3922 The Red Lily — Complete
 - 393 The Blue Lagoon: A Romance
 - 2620 The Home Book of Verse — Volume 2

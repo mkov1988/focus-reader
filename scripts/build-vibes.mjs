@@ -20,6 +20,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CURATED_PATH = path.join(ROOT, 'src', 'data', 'curated.json');
@@ -191,7 +192,7 @@ async function fetchShelf(shelf, pages = 2) {
         const byId = new Map(data.results.map((b) => [String(b.id), mapRaw(b)]));
         for (const id of shelf.ids.map(String)) {
             const m = byId.get(id);
-            if (m && m.textUrl) out.push(m);
+            if (m && m.textUrl && !isWithdrawn(id)) out.push(m);
         }
         return out;
     }
@@ -200,6 +201,8 @@ async function fetchShelf(shelf, pages = 2) {
     for (let p = 0; p < pages && url; p++) {
         const data = await getJson(url);
         for (const b of data.results) {
+            // Still-copyrighted and withdrawn books never make a shelf or a hero row.
+            if (b.copyright === true || isWithdrawn(b.id)) continue;
             const m = mapRaw(b);
             if (m.textUrl) out.push(m);
         }

@@ -4,6 +4,13 @@
 // ship modernity-v2.json and bump one constant in the app. Never mutate v1 in
 // place; immutable caching depends on this.
 //
+// One deliberate exception, 2026-12-14: v1 was rewritten in place to REMOVE
+// the "metamorphosis" work. It retold, and quoted, a copyrighted translation
+// (Gutenberg 5200, withdrawn: data-src/withdrawn.json), and only a removal
+// stops serving it. No existing work's fields changed meaning; an install that
+// already cached v1 keeps the old copy, which is the accepted cost. Withdrawals
+// are the only reason to touch a published version.
+//
 // Run npm run build:modernity first; this wraps src/data/modernity.json.
 import fs from 'node:fs';
 import path from 'node:path';

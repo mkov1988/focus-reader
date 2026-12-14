@@ -29,9 +29,19 @@
  *   node scripts/build-story-starts.mjs            # build + report
  *   node scripts/build-story-starts.mjs --report   # write full triage report, no write to src
  *   node scripts/build-story-starts.mjs --id 11    # inspect one book
+ *   node scripts/build-story-starts.mjs --id 11 --merge
+ *                                  # resolve one book and write ONLY its key into
+ *                                  # the committed story-starts.json
+ *
+ * Careful with the full build: the committed story-starts.json predates the
+ * 2026-11 deep pass, whose new scene maps would seed 541 books' starts
+ * differently (later, at their first scene). Until someone decides to take
+ * that change, add or fix single books with --id <id> --merge. Withdrawn ids
+ * (data-src/withdrawn.json) are never written.
  */
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -45,6 +55,9 @@ const REPORT_PATH = path.join(ROOT, 'scripts', '.story-starts-report.json');
 const args = process.argv.slice(2);
 const ONLY_ID = args.includes('--id') ? args[args.indexOf('--id') + 1] : null;
 const REPORT_ONLY = args.includes('--report');
+const MERGE = args.includes('--merge');
+if (MERGE && !ONLY_ID) { console.error('--merge needs --id <id>'); process.exit(1); }
+if (ONLY_ID && isWithdrawn(ONLY_ID)) { console.error(`#${ONLY_ID} is withdrawn (data-src/withdrawn.json); refusing.`); process.exit(1); }
 
 // ── Tokenization (must match parseText's token id space) ─────────────────────
 // parseText collapses blank-line runs to a [P] marker that is NOT added to the
@@ -379,7 +392,7 @@ async function main() {
         overrides = JSON.parse(await readFile(OVERRIDES_PATH, 'utf8'));
     }
 
-    const files = ONLY_ID ? [`${ONLY_ID}.txt`] : (await readdir(BOOKS_DIR)).filter((f) => f.endsWith('.txt'));
+    const files = ONLY_ID ? [`${ONLY_ID}.txt`] : (await readdir(BOOKS_DIR)).filter((f) => f.endsWith('.txt') && !isWithdrawn(f.replace(/\.txt$/, '')));
     const map = {};
     const report = [];
     const counts = { override: 0, seeded: 0, high: 0, low: 0, prose: 0, none: 0 };
@@ -433,6 +446,14 @@ async function main() {
 
     if (ONLY_ID) {
         console.log('\n' + JSON.stringify(report[0], null, 2));
+        if (MERGE) {
+            const existing = JSON.parse(await readFile(OUT_PATH, 'utf8'));
+            existing[ONLY_ID] = map[ONLY_ID];
+            // Same key order a full build writes: numeric ids ascending.
+            const sorted = Object.fromEntries(Object.entries(existing).sort(([a], [b]) => Number(a) - Number(b) || a.localeCompare(b)));
+            await writeFile(OUT_PATH, JSON.stringify(sorted));
+            console.log(`Merged #${ONLY_ID} = ${map[ONLY_ID]} into ${path.relative(ROOT, OUT_PATH)} (${Object.keys(sorted).length} books).`);
+        }
         return;
     }
 

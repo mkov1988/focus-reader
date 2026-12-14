@@ -18,6 +18,10 @@
  * bucket browser.
  */
 const PATH_SHAPE = /^\d+\/[a-z]+\/(seg-\d{3}\.opus|timing-v1\.json)$/;
+// Withdrawn books: still under copyright, so never served from any door, even
+// while a static copy or an R2 object still exists. Keep in sync with
+// data-src/withdrawn.json (node scripts/withdraw-titles.mjs --check verifies).
+const WITHDRAWN = new Set(['79', '2488', '5200', '34318', '34323']);
 
 export async function onRequest(ctx) {
     const method = ctx.request.method;
@@ -26,7 +30,7 @@ export async function onRequest(ctx) {
     }
 
     const rel = Array.isArray(ctx.params.path) ? ctx.params.path.join('/') : String(ctx.params.path ?? '');
-    if (!PATH_SHAPE.test(rel)) {
+    if (!PATH_SHAPE.test(rel) || WITHDRAWN.has(rel.split('/')[0])) {
         return new Response(method === 'HEAD' ? null : 'Not found', {
             status: 404,
             headers: { 'Access-Control-Allow-Origin': '*' },
