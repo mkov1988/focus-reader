@@ -12,6 +12,14 @@ name: Narration batch
 # GitHub caps a matrix at 256 jobs — run big shelves in waves of ~25 books.
 # Books the gate excludes are reported in the prepare job summary and land
 # in NARRATION-CHECKLIST.md at collect time.
+#
+# Chaining: pass next_waves (id lines separated by ';') and each wave, once
+# its audio is in R2 and its manifest is on master, deploys the data plane
+# and dispatches the next wave on the same ref. The chain stops on the first
+# wave whose collect fails, so a human looks before more compute is spent.
+#
+# Running from a branch is safe: collect commits the manifest onto a fresh
+# origin/master (cherry-pick), never the branch's own history.
 
 on:
   workflow_dispatch:
@@ -19,15 +27,22 @@ on:
       ids:
         description: "Comma-separated Gutenberg ids for this wave"
         required: true
+      next_waves:
+        description: "Waves to run after this one, each a comma-separated id line, waves separated by ';'. Each deploys when done and starts the next."
+        default: ""
       resume_from_run:
         description: "Reuse synthesized WAVs from this earlier batch run id (skips synth)"
         default: ""
       collect_from_run:
         description: "Reuse VERIFIED bout-* from this earlier batch run id (skips synth AND finish)"
         default: ""
+      hear_slow:
+        description: "true = a segment under the 110 wpm rail is listened to (whisper + silence check) instead of failed; see verify.mjs --hear-slow"
+        default: ""
 
 permissions:
   contents: write
+  actions: write   # list and download another run's artifacts; dispatch deploy-pages and the next wave
 
 concurrency:
   group: narration-batch
@@ -36,7 +51,14 @@ concurrency:
 jobs:
   prepare:
     name: plan, gate, size shards
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest. On 2026-11-11 the latest image rolled to
+    # ubuntu-26.04 in the middle of wave 9; the same afternoon all 30 finish
+    # jobs died in apt-get ("Temporary failure resolving security.ubuntu.com",
+    # a two-hour runner DNS outage, now retried below), the chain stopped and
+    # the shard WAVs expired before anyone looked. The outage was not the
+    # image's fault, but a mid-campaign image change is a risk we don't need:
+    # everything here was validated on 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     outputs:
       synth_matrix: ${{ steps.mk.outputs.synth_matrix }}
@@ -51,7 +73,7 @@ jobs:
         run: |
           mkdir -p /tmp/texts
           for id in $(echo "${{ github.event.inputs.ids }}" | tr ',' ' '); do
-            curl -fsSL "https://focus-reader-48z.pages.dev/books/${id}.txt" -o "/tmp/texts/${id}.txt" || echo "::warning::${id}: fetch failed"
+            curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${id}.txt" -o "/tmp/texts/${id}.txt" || echo "::warning::${id}: fetch failed"
           done
           node scripts/narration/plan.mjs --ids="${{ github.event.inputs.ids }}" --text-dir=/tmp/texts || true
       - name: Build matrices
@@ -96,11 +118,18 @@ jobs:
     name: synth ${{ matrix.id }}/${{ matrix.voice }} ${{ matrix.shard }}
     needs: prepare
     if: ${{ !github.event.inputs.resume_from_run && !github.event.inputs.collect_from_run }}
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest. On 2026-11-11 the latest image rolled to
+    # ubuntu-26.04 in the middle of wave 9; the same afternoon all 30 finish
+    # jobs died in apt-get ("Temporary failure resolving security.ubuntu.com",
+    # a two-hour runner DNS outage, now retried below), the chain stopped and
+    # the shard WAVs expired before anyone looked. The outage was not the
+    # image's fault, but a mid-campaign image change is a risk we don't need:
+    # everything here was validated on 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 16
+      max-parallel: 19   # the Free plan allows 20 concurrent jobs; one stays free for deploys
       matrix: ${{ fromJSON(needs.prepare.outputs.synth_matrix) }}
     steps:
       - uses: actions/checkout@v4
@@ -109,16 +138,30 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - name: System deps
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+        # Three tries: an apt mirror hiccup must not cost a shard.
+        run: for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg && break; [ "$i" = 3 ] && exit 1; sleep 20; done
       - run: npm ci --no-audit --no-fund
       - name: Python deps
         run: |
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet kokoro soundfile
+          # Kokoro's English G2P (misaki) pip-installs the spaCy model from a
+          # GitHub release at first import. That download answered HTTP 504 for
+          # an hour on 2026-11-09 and cost wave 2 nine shards; pip does not
+          # retry a 5xx. Fetch the wheel here with curl's retry and install it
+          # from the file, so the import finds it already present. If even this
+          # fails, fall through: misaki will try its own download as before.
+          WHL=en_core_web_sm-3.8.0-py3-none-any.whl
+          if curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "/tmp/$WHL" \
+               "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/$WHL"; then
+            pip install --quiet "/tmp/$WHL"
+          else
+            echo "::warning::spaCy model prefetch failed after retries; leaving it to misaki's own download"
+          fi
       - name: Fetch text + plan
         run: |
           mkdir -p /tmp/texts
-          curl -fsSL "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
           node scripts/narration/plan.mjs --ids="${{ matrix.id }}" --text-dir=/tmp/texts
       - name: Synthesize shard
         run: python scripts/narration/synth.py --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}" --unit-stride="${{ matrix.shard }}"
@@ -127,7 +170,10 @@ jobs:
         with:
           name: bwavs-${{ matrix.id }}-${{ matrix.voice }}-${{ strategy.job-index }}
           path: scripts/narration/work/${{ matrix.id }}/${{ matrix.voice }}/unit-*
-          retention-days: 3
+          # 7, not 3: wave 9's shards expired over a long weekend before the
+          # failed finish stage could be re-run, and the whole wave had to be
+          # synthesized again. Artifact storage is free on a public repo.
+          retention-days: 7
           if-no-files-found: error
 
   finish:
@@ -135,8 +181,19 @@ jobs:
     needs: [prepare, synth]
     # A skipped ancestor propagates down the needs chain, so a resume run has
     # to say so explicitly or finish never starts.
-    if: ${{ always() && !github.event.inputs.collect_from_run && needs.prepare.result == 'success' && (needs.synth.result == 'success' || needs.synth.result == 'skipped') }}
-    runs-on: ubuntu-latest
+    # 'failure' is accepted on purpose: synth is fail-fast:false, so one dead
+    # shard (a runner shutdown, say) must cost its own book x voice, not the
+    # whole wave's finish stage. That pair fails here with "unit N not
+    # synthesized yet"; everything else ships.
+    if: ${{ always() && !github.event.inputs.collect_from_run && needs.prepare.result == 'success' && (needs.synth.result == 'success' || needs.synth.result == 'skipped' || needs.synth.result == 'failure') }}
+    # Pinned, not ubuntu-latest. On 2026-11-11 the latest image rolled to
+    # ubuntu-26.04 in the middle of wave 9; the same afternoon all 30 finish
+    # jobs died in apt-get ("Temporary failure resolving security.ubuntu.com",
+    # a two-hour runner DNS outage, now retried below), the chain stopped and
+    # the shard WAVs expired before anyone looked. The outage was not the
+    # image's fault, but a mid-campaign image change is a risk we don't need:
+    # everything here was validated on 24.04.
+    runs-on: ubuntu-24.04
     # 60 was sized for a novel. The complete Shakespeare is ~80 hours of audio
     # in one job: ~10 GB of artifacts to pull, ~275 segments to encode, and an
     # ffprobe pass over every one of them.
@@ -160,25 +217,28 @@ jobs:
           sudo docker image prune -af >/dev/null 2>&1 || true
           df -h / | tail -1
       - name: System deps
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        run: for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; [ "$i" = 3 ] && exit 1; sleep 20; done
       - run: npm ci --no-audit --no-fund
       - name: Fetch text + plan
         run: |
           mkdir -p /tmp/texts
-          curl -fsSL "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
           node scripts/narration/plan.mjs --ids="${{ matrix.id }}" --text-dir=/tmp/texts
       - name: Download shard WAVs
-        uses: actions/download-artifact@v4
-        with:
-          pattern: bwavs-${{ matrix.id }}-${{ matrix.voice }}-*
-          path: scripts/narration/work/${{ matrix.id }}/${{ matrix.voice }}
-          merge-multiple: true
-          run-id: ${{ github.event.inputs.resume_from_run || github.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+        # Not actions/download-artifact: its cross-run listing stops at the
+        # newest 100 artifacts and silently drops the rest (see fetch-artifacts.sh).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/narration/ci/fetch-artifacts.sh "${{ github.event.inputs.resume_from_run || github.run_id }}" "bwavs-${{ matrix.id }}-${{ matrix.voice }}-" "scripts/narration/work/${{ matrix.id }}/${{ matrix.voice }}" merge
       - name: Align, time, encode
         run: node scripts/narration/finish.mjs --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}"
+      - name: Speech-to-text for --hear-slow
+        if: ${{ github.event.inputs.hear_slow == 'true' }}
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet openai-whisper
       - name: Verify
-        run: node scripts/narration/verify.mjs --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}"
+        run: node scripts/narration/verify.mjs --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}" ${{ github.event.inputs.hear_slow == 'true' && '--hear-slow' || '' }}
       - name: Upload verified output
         uses: actions/upload-artifact@v4
         with:
@@ -197,7 +257,14 @@ jobs:
     # pair that actually verified. A wave with zero verified pairs is caught
     # below, at reassembly.
     if: ${{ always() && (needs.finish.result == 'success' || needs.finish.result == 'failure' || needs.finish.result == 'skipped') }}
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest. On 2026-11-11 the latest image rolled to
+    # ubuntu-26.04 in the middle of wave 9; the same afternoon all 30 finish
+    # jobs died in apt-get ("Temporary failure resolving security.ubuntu.com",
+    # a two-hour runner DNS outage, now retried below), the chain stopped and
+    # the shard WAVs expired before anyone looked. The outage was not the
+    # image's fault, but a mid-campaign image change is a risk we don't need:
+    # everything here was validated on 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -205,12 +272,9 @@ jobs:
         with: { node-version: 20, cache: npm }
       - run: npm ci --no-audit --no-fund
       - name: Download verified pairs
-        uses: actions/download-artifact@v4
-        with:
-          pattern: bout-*
-          path: /tmp/pairs
-          run-id: ${{ github.event.inputs.collect_from_run || github.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/narration/ci/fetch-artifacts.sh "${{ github.event.inputs.collect_from_run || github.run_id }}" "bout-" /tmp/pairs split
       - name: Reassemble work layout + audio tree
         run: |
           set -e
@@ -230,28 +294,6 @@ jobs:
             cp "scripts/narration/work/$id/$voice/out/"* "audio-tree/$id/$voice/"
           done
           du -sh audio-tree
-      - name: Build manifest + checklist
-        run: |
-          node scripts/narration/build-manifest.mjs
-          node scripts/narration/build-narration-checklist.mjs
-      - name: Commit manifest + checklist to master
-        run: |
-          git config user.name "narration-batch"
-          git config user.email "actions@users.noreply.github.com"
-          git add public/narration-v1.json NARRATION-CHECKLIST.md
-          if git diff --cached --quiet; then
-            echo "::notice::manifest unchanged — nothing to commit"
-          else
-            # Commit BEFORE syncing: the files we just wrote are
-            # tracked, and `pull --rebase` refuses to run with
-            # unstaged changes (exit 128).
-            git commit -m "feat(narration): batch manifest (run ${{ github.run_id }})
-
-          Co-Authored-By: Claude <noreply@anthropic.com>"
-            git fetch origin master
-            git rebase origin/master
-            git push origin master
-          fi
       - name: Upload to R2 (only when secrets are configured)
         env:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -289,6 +331,51 @@ jobs:
             echo "::error::R2 holds $held objects but this wave sent $sent — upload incomplete"
             exit 1
           fi
+      - name: Build manifest + checklist, commit to master
+        # Runs AFTER the R2 upload on purpose: a manifest entry must never
+        # exist without its audio. Builds against master's CURRENT manifest
+        # (not this checkout's, which may be a branch or a stale master) with
+        # THIS checkout's scripts, then commits the two built files into a
+        # separate worktree of origin/master, so a run from any ref pushes
+        # exactly one commit of exactly these two files. No merge or
+        # cherry-pick is involved (the first version cherry-picked and would
+        # have hit conflicts in the one-line-per-book JSON; it also died on
+        # `cherry-pick -q`, which is not a flag). Retries when another run
+        # pushed first.
+        run: |
+          set -e
+          git config user.name "narration-batch"
+          git config user.email "actions@users.noreply.github.com"
+          WT=/tmp/master-worktree
+          for attempt in 1 2 3; do
+            # Explicit refspec: actions/checkout only configures the fetch
+            # refspec for the ref it checked out, so on a branch run a bare
+            # "git fetch origin master" would not update origin/master.
+            git fetch -q --force origin master:refs/remotes/origin/master
+            git checkout -q origin/master -- public/narration-v1.json NARRATION-CHECKLIST.md
+            node scripts/narration/build-manifest.mjs
+            node scripts/narration/build-narration-checklist.mjs
+            git worktree remove --force "$WT" 2>/dev/null || true
+            git worktree add -q --detach "$WT" origin/master
+            cp public/narration-v1.json "$WT/public/narration-v1.json"
+            cp NARRATION-CHECKLIST.md "$WT/NARRATION-CHECKLIST.md"
+            git -C "$WT" add public/narration-v1.json NARRATION-CHECKLIST.md
+            if git -C "$WT" diff --cached --quiet; then
+              echo "::notice::manifest unchanged — nothing to commit"
+              break
+            fi
+            git -C "$WT" commit -q -m "feat(narration): batch manifest (run ${{ github.run_id }})
+
+          Co-Authored-By: Claude <noreply@anthropic.com>"
+            if git -C "$WT" push origin HEAD:master; then
+              echo "manifest pushed to master as $(git -C "$WT" rev-parse --short HEAD)"
+              break
+            fi
+            echo "::warning::push to master rejected (attempt $attempt) — someone pushed first; rebuilding on the new master"
+            [ "$attempt" -eq 3 ] && exit 1
+            sleep 10
+          done
+          git worktree remove --force "$WT" 2>/dev/null || true
       - name: Upload batch bundle
         uses: actions/upload-artifact@v4
         with:
@@ -298,3 +385,46 @@ jobs:
             public/narration-v1.json
             NARRATION-CHECKLIST.md
           retention-days: 14
+
+
+  chain:
+    name: deploy, then next wave
+    needs: collect
+    # Only after collect succeeded: audio read back from R2 and manifest on
+    # master. A failed wave stops the chain so a human looks first.
+    # `!cancelled()` is load bearing: without a status function in the
+    # expression GitHub ANDs in an implicit success(), which looks at the whole
+    # needs tree, and on a collect_from_run/resume_from_run run synth and
+    # finish are skipped, so this job was skipped too (run 42445119637 put
+    # its manifest on master and then deployed nothing).
+    if: ${{ !cancelled() && needs.collect.result == 'success' }}
+    # Pinned, not ubuntu-latest. On 2026-11-11 the latest image rolled to
+    # ubuntu-26.04 in the middle of wave 9; the same afternoon all 30 finish
+    # jobs died in apt-get ("Temporary failure resolving security.ubuntu.com",
+    # a two-hour runner DNS outage, now retried below), the chain stopped and
+    # the shard WAVs expired before anyone looked. The outage was not the
+    # image's fault, but a mid-campaign image change is a risk we don't need:
+    # everything here was validated on 24.04.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Deploy the data plane
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref master -f preview=false
+      - name: Start the next wave
+        # Never on a re-run: "re-run failed jobs" re-runs this job too, and
+        # the first attempt already dispatched the next wave. A duplicate
+        # dispatch would run the same books again and chain a second copy of
+        # every wave after it.
+        if: ${{ github.event.inputs.next_waves != '' && github.run_attempt == 1 }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NEXT: ${{ github.event.inputs.next_waves }}
+        run: |
+          IDS="${NEXT%%;*}"
+          REST="${NEXT#*;}"
+          [ "$REST" = "$NEXT" ] && REST=""
+          echo "next wave: $IDS"
+          echo "waves after it: ${REST:-none}"
+          gh workflow run narration-batch.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f ids="$IDS" -f next_waves="$REST"

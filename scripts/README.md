@@ -6,10 +6,17 @@ rerun casually. Authored source data lives in `../data-src/` (precious,
 committed); `scripts/` itself is code plus gitignored scratch (dotfiles) plus
 the committed deep pass stores under `deep-starts/`.
 
-**Every pipeline ends the same way:** `npm run export:native` writes the four
+**Every pipeline ends the same way:** `npm run export:native` writes the
 bundled data files into the Android repo in native schema. Hand copying is
 retired; if you changed data and the app should see it, run the export and
-bump `expo.version` over there.
+bump `APP_VERSION` in its `src/version.ts` (the export prints the reminder).
+
+Two switches for a checkout that is not Michael's desk (a cloud session):
+`FOCUS_READER_ANDROID=<path>` points the export at an Android repo that is
+not at `../Focus Reader Android`, and `--only=about.json` (any of the file
+names, comma separated) writes just those files. The rush covers and the
+shelf need `public/covers/`, a gitignored local mirror, so `--only` is how a
+checkout without it still exports the JSON data.
 
 ## 1. Curated catalog
 
@@ -26,11 +33,32 @@ The 988 book curated set in `src/data/curated.json`.
 ## 2. Covers and curated book text (the hot set)
 
 Outputs are gitignored local artifacts served as Pages static assets; the
-deploy guard in deploy-pages.mjs counts them before any push.
+deploy guard in deploy-pages.mjs counts them before any push. Since 2026-11
+the same files also live in the `focus-reader-books` bucket (`books/`,
+`covers/`) and `functions/covers/[id].js` / `functions/books/[id].js` serve
+them from there when a deploy lacks the static copy: after any cover or
+curated-text mirror AND a deploy, run the GitHub Actions workflow "R2 hot set"
+(`.github/workflows/r2-hot-set.yml`) so the bucket catches up.
 
 - `npm run mirror:covers` → `public/covers/` (1,468 webp)
+- `node scripts/classify-stamped-covers.mjs` → `src/data/stamped-covers.json`,
+  the covers that carry Project Gutenberg's name (a pixel pass over the
+  mirrored webp files; `--sheets=<folder>` draws contact sheets to check
+  by eye). The paywall's shelf shows our generated cover for those. Rerun
+  after any cover mirror, then `npm run export:native`.
 - `npm run mirror:books` → `public/books/` (1,401 txt, stripped at mirror
   time by `lib/strip-gutenberg.mjs`)
+- Covers for the whole catalog (~55k ids, bucket only — Pages caps a deploy
+  at 20k files): GitHub Actions workflow "Covers for the long tail"
+  (`.github/workflows/covers-long-tail.yml` → `scripts/mirror-covers-all.mjs`).
+  Fetches from the official mirror gutenberg.pglaf.org at concurrency 4,
+  same WebP as above, into `covers/<id>.webp`; resumable, re-run until it
+  reports "to fetch 0". Books without a cover are listed in the bucket's
+  `covers/_no-cover.json`. First full run 2026-11-10 (run 42768188504): 54,505
+  covers in 55 minutes, none missing, none failed; with the 1,468 curated
+  ones the bucket holds a cover for every one of the 55,973 ids the app can
+  show. The Android app has to ask `COVER_BASE/<id>.webp` for long-tail ids
+  too before any of this shows.
 
 ## 3. Bulk mirror and R2 (the 55,863 book long tail)
 
@@ -66,7 +94,42 @@ bytes (see ../docs/BACKUP.md for why that makes backups load bearing).
 | build scenes | `npm run build:scenes` | resolves anchors → `src/data/scenes.json` |
 | deep pass merge | `node scripts/merge-deep-pass.mjs <results.json>` | one funnel: updates the `deep-starts/` stores, appends to scenes-src, refreshes ../DEEP-PASS-CHECKLIST.md |
 | bulk starts file | `node scripts/build-starts-bundle.mjs` | → `public/starts-v1.json` (filename IS the version, never mutate v1) |
-| ship | `npm run export:native` | scenes + starts into the app |
+| levels (pickup meters) | `node scripts/deep-starts/measure-levels.mjs --long` | → `deep-starts/levels.json` `{ words, language?, pace?, chapters? }` for every book with a served text (55,917: the ids in meta.json, starts-v1.json and the app's lists). Fetches each text once from the Pages site, 16 at a time over 4 processes, measures the story only, keeps only counts; about 28 minutes for the whole catalog, in a session. Resumable: one appended line per book in `deep-starts/levels-measures.jsonl`, and a rerun skips what is there. `--band` re-cuts the levels from that file without fetching; `--show=<ids>` prints a book's measures. The calibration is frozen in `deep-starts/levels-reference.json` (the 476 books the bands were cut on and the words a fifth of them use), so a book already graded never moves. No language level for plays, verse, reference works, other languages and texts too short. `chapters` is how many of the book's own chapters make parts the page can show. `pace` (1 Slow burn to 5 Gripping) comes from a whole-book read and the script never touches it. |
+| serve it for every book | `node scripts/build-about-pieces.mjs` | → `public/about-v3/<n>.json`, 100 ids a piece (book 1342 is in piece 13): 791 pieces, the biggest 145 KB, each holding hook, era, voice, moods (meta.json), length, language, chapter count, `lang` when the text is not English, and pace (rated, else measured: levels.json), plus pacing, cast and parts for search-only books a model has read (`details.json`, `deep-starts/read-parts.json` from `node scripts/deep-starts/build-read-parts.mjs`). The app fetches only the piece holding the book that was picked up. **The directory name IS the version: a published piece is never changed.** A read book that is not a story also carries `ownParts` (its parts are its own chapters) and `themes`. `about-v1` (500 ids a piece) and `about-v2` (250) stay in `public/` for installs that still ask for them; the next change to served data is `about-v4` and one constant in the Android `src/services/aboutPieces.ts` (two if the piece size changes). A hook carrying the word "Gutenberg" fails the build. Then deploy, preview first. |
+| a measured Pace | `node scripts/deep-starts/pace-model.mjs` then `node scripts/deep-starts/measure-levels.mjs --band` | Fits a weighted sum to the rated paces of the listed books from what is on file for every book (measures + mood tags + voice), checks it on books held back, writes `deep-starts/pace-model.json`. `--band` then writes `paceEst` for every book without a rated pace, only if the check passed its gate. Refit after a read adds rated books. |
+| eras left blank | `node scripts/deep-starts/fill-eras.mjs` | one small call per listed book with no era |
+| hook, voice, era, moods for a listed book with none | `node scripts/deep-starts/lean-queue.mjs` → Workflow `deep-starts/wf-listed-lean.mjs` → `node scripts/deep-starts/check-lean.mjs --all` → `node scripts/deep-starts/merge-lean.mjs` | The opening-pages pass for listed books (the prompt and fields of `wf-chunk-lean.mjs`, the opening 170 lines only). Agents write to `deep-starts/lean-results/` and run the check on their own batch. Ran once, 2026-11-28: 925 books in 24 batches, all passing on the smallest model (haiku). The books it called pure reference works are in `deep-starts/listed-reference.json`. |
+| the same read for search-only books, most downloaded first | `node scripts/deep-starts/popular-queue.mjs --pages 90` → `node scripts/deep-starts/read-books.mjs --popular --count 60` (repeat) → `node scripts/deep-starts/build-listed-chunk.mjs` → `node scripts/merge-deep-pass.mjs <the file it prints>` → `node scripts/deep-starts/build-read-parts.mjs` → `node scripts/build-about-pieces.mjs` under a NEW version name → deploy → the app's `ABOUT_DIR` | Ran 2026-12-01 over the 500 most downloaded search-only books that have a Language level, are in English, are under 600,000 words and had not been read: 498 passed the checks (187 stories; 311 books that are not stories, 134 of them keeping their own chapters), about 145 million tokens, about 90 minutes. `popular-queue.mjs` fetches the ranking the app's search uses (gutendex.com, 32 books a page, about a minute a page; a rerun fetches only pages it lacks) into `deep-starts/popular.json`. `deep-queue.mjs --popular` takes the ranking's pages from the first up to the first one missing, fetches each text once from the Pages site into `mirror/books/` (ignored), and gives up on a book two runs could not get past the checks (`deep-work/<id>/tries`). The ledger is `deep-starts/search-deep.json`. Results reach the phone only through the served pieces, so each such run needs a new piece version (the row above). |
+| parts, pacing, pace, cast for a listed book (a whole-book read) | `node scripts/deep-starts/read-books.mjs --count 150` → `node scripts/deep-starts/build-listed-chunk.mjs` → `node scripts/merge-deep-pass.mjs <the file it prints>` → `npm run build:scenes` → `npm run export:native -- --only=scenes.json,about.json` | The deep pass for listed books with no authored parts, most downloaded first, then the vibe shelf books. Ran 2026-11-28 to 2026-11-30 over all 924 such books: 412 stories, 512 books that are not stories (249 of them keeping their own chapters, 17 reference works left with no parts). Needs `public/books/` (`node scripts/fetch-data-plane.mjs`) and the `claude` CLI. Each book is cut into segments of about 240 KB; a reader (haiku) takes each segment and leaves notes, an editor (sonnet) composes the book from the notes. **Use `read-books.mjs`, not the workflow**: it makes ONE call per segment (the text goes in with the instructions, the reader names the numbered paragraph each beat starts on, and the script cuts the anchor from the served text), about 85,000 tokens a segment and 150 books in 15 to 30 minutes. The workflow form (`deep-queue.mjs \| split-chunk.mjs 8`, then one run of `wf-listed-deep.mjs` per line) did the first 250 books and is kept as the record of them; its readers took eleven turns each and cost about nine times as much. `deep-starts/check-deep.mjs` checks every anchor against the served text (inside its segment, in reading order) before anything is gathered, and `build:scenes` resolves them again. A book that is not a story keeps its own chapters as its parts, each with a plain `note`, and has no cast; pure reference works are not read through. The pace goes to `levels.json`. `deep-starts/listed-deep.json` is the ledger (a story or not, authored parts or its own chapters), and how a resumed run knows where to go on: `deep-queue.mjs --left`, and `--requeue` after a run was cut short (reader notes already made are kept). Working files are in `deep-starts/deep-work/` (ignored). |
+| ship | `npm run export:native` | scenes + starts + about into the app |
+
+**What the app says about a book** (`about.json`, the Android pickup page: the
+page a held book opens to). The export builds it straight from the deep pass
+stores, for the bundled books only: hook, era, narrative voice and mood tags
+from `deep-starts/meta.json`; pacing, cast and themes from
+`deep-starts/details.json`; word count, language level and pace from
+`deep-starts/levels.json` (not the content notes: many name a twist or an
+ending, so they need a spoiler pass before any page shows them). No build step of its own: merge a deep pass
+round, run the export. Every listed book has an entry (hook, era, voice,
+moods, length, language); pacing, pace, cast and authored parts are there
+for the books a whole-book read has reached. The export refuses to write if
+any of it carries the word "Gutenberg". Every other book the app can reach
+gets its hook, era, voice, moods, length, language and chapter count from the
+served pieces (`about-v1`, the row above); the bundled entries win.
+
+The page shows a book's own chapters as its parts only where the parser's
+confidence is high AND the list holds up (`partStarts`: no contents pages, no
+list with most of the book in one part, none that starts late). That function
+lives twice: in the Android `src/open/pickup.ts` (what the page runs on the
+parsed text) and in `measure-levels.mjs` (what counts `chapters` ahead of
+time, so the page can hold the block's place). Change them together, and ship
+a new about version if the counts move. The Android `chapterDetection.ts` and
+the readable bounds in its `textProcessing.ts` must stay the same as
+`src/utils/` here for those counts to agree.
+
+`build:scenes` and the deep pass checks match anchors through
+`lib/anchor-finder.mjs`: one normalised stream per book, the same answers as
+the per-anchor matcher in build-story-starts.mjs.
 
 Deep pass tooling lives in `deep-starts/` (wf-chunk, collect-journal,
 merge-redo and friends, committed together with the stores they produced).
@@ -94,6 +157,13 @@ LONG RUN: Michael's terminal, never a session. One-time venv setup lives in
 Contract tests (no Kokoro needed): `node scripts/narration/test-narration.mjs`
 and `node scripts/test-audio-function.mjs`.
 
+The Android app's intro tutorial has a voice track too, but it ships INSIDE
+the app rather than through R2 and the manifest: the Android repo's
+`node scripts/build-intro-narration.mjs` runs this same plan → synth →
+finish → verify chain over the intro text (work dir `narration/work/intro/`,
+ignored like the rest) and copies the verified output into that repo. Nothing
+here needs committing for it; build-manifest.mjs skips the non-numeric id.
+
 ## Legal toolkit (read ../LEGAL.md first)
 
 - `lib/strip-gutenberg.mjs`, THE canonical strip, imported by both mirror scripts
@@ -103,7 +173,14 @@ and `node scripts/test-audio-function.mjs`.
 ## Deploy and QA
 
 - `node scripts/deploy-pages.mjs` (`--preview` for a non production URL);
-  content guard counts come from `deploy-manifest.json`
+  content guard counts come from `deploy-manifest.json`. After the upload it
+  reads every `mustExist` file back from the site it deployed and compares
+  it with the build, so a preview run proves a new static file loads. In a
+  session, deploy through the GitHub Actions workflow "Deploy Pages"
+  (`preview: true` on the branch first, then on master)
+- `.github/workflows/r2-hot-set.yml`, copies the static hot set into the
+  bucket (never overwrites, reads back); `test-covers-function.mjs` and
+  `test-audio-function.mjs`, contract tests for the R2 doors
 - `test-bounds.mjs` (`npm test`), readable bounds integration test
 - `build-parity-viewer.mjs`, the parity pack viewer
 
