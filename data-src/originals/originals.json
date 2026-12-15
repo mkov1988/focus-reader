@@ -1,7 +1,7 @@
 {
-  "_comment": "Books whose text is ours, not Project Gutenberg's. Each text lives next to this file as <id>.txt and is staged into public/books by scripts/lib/withdrawn.mjs stageOriginals() (called by fetch-data-plane.mjs and deploy-pages.mjs). Ids start at 9000001, far above Gutenberg's numbering, and stay numeric because the covers, audio and data-plane code accept digits only. See README.md here.",
+  "_comment": "Books whose text is ours, not Project Gutenberg's. Each text lives next to this file as <id>.txt and is staged into public/books by scripts/lib/withdrawn.mjs stageOriginals() (called by fetch-data-plane.mjs and deploy-pages.mjs). Ids start at 9000001, far above Gutenberg's numbering (9000001 is Hagakure, kept in data-src/hagakure-src.json and not listed here; the next free id is 9000003), and stay numeric because the covers, audio and data-plane code accept digits only. See README.md here.",
   "books": {
-    "9000001": {
+    "9000002": {
       "title": "Metamorphosis",
       "author": "Franz Kafka",
       "language": "en",

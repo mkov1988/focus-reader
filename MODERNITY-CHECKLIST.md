@@ -64,7 +64,7 @@ the store is data-src/modernity-src.json. Rerun the script to refresh.
 - [x] #209 **The Turn of the Screw** — Henry James
 - [x] #829 **Gulliver's Travels into Several Remote Nations of the World** — Jonathan Swift
 - [x] #8800 **The divine comedy** — Dante Alighieri
-- [ ] #9000001 **Metamorphosis** — Franz Kafka
+- [ ] #9000002 **Metamorphosis** — Franz Kafka
 - [x] #16 **Peter Pan: [Peter and Wendy]** — J. M. (James Matthew) Barrie
 - [x] #18857 **A Journey to the Centre of the Earth** — Jules Verne
 - [x] #36034 **White nights, and other stories** — Fyodor Dostoyevsky

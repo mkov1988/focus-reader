@@ -178,9 +178,11 @@ here needs committing for it; build-manifest.mjs skips the non-numeric id.
   serving functions 404 them (each keeps an inline copy of the list), and the
   Android app gets `src/data/withdrawn.ts` from `export-native.mjs`: it never
   downloads them and live search never offers them.
-- `data-src/originals/`, texts we made ourselves, served under ids from
-  9000001 up (never a Gutenberg id). 9000001 is our translation of Kafka's
-  Metamorphosis from the German, replacing #5200. See its README.
+- `data-src/originals/`, texts we made ourselves, under ids from 9000001 up
+  (never a Gutenberg id). 9000002 is our translation of Kafka's
+  Metamorphosis from the German, replacing #5200; like Hagakure (9000001,
+  kept in `data-src/hagakure-src.json`) its text is bundled in the Android
+  app. See the folder's README.
 - `node scripts/withdraw-titles.mjs` prunes the listed ids from the committed
   data and prints the rebuilds to run next; `--check` (with
   `FOCUS_READER_ANDROID` in a session) proves nothing withdrawn is left in

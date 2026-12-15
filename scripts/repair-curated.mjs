@@ -89,7 +89,7 @@ async function resolve(entry) {
 async function main() {
     const curated = JSON.parse(await readFile(CURATED_PATH, 'utf8'));
     // An original (data-src/originals) has no Gutenberg edition: never "repair"
-    // it, or Metamorphosis 9000001 would be swapped back to the copyrighted 5200.
+    // it, or Metamorphosis 9000002 would be swapped back to the copyrighted 5200.
     // Stage it instead (scripts/lib/withdrawn.mjs stageOriginals).
     const dead = curated.filter((b) => b.id && !isOriginal(b.id) && !existsSync(path.join(BOOKS_DIR, `${b.id}.txt`)));
     console.log(`Dead (unmirrored) curated entries: ${dead.length}\n`);

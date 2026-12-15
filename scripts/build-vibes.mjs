@@ -40,6 +40,15 @@ const ONLY = (process.argv.find((x) => x.startsWith('--only=')) || '').split('='
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Our own translations. They have no Gutenberg edition, so Gutendex can't
+// resolve them and they carry no textUrl: the Android app bundles their text
+// (src/data/bundled-books/<id>.json). `words` is that bundled text's count.
+// Their ids sit far above Gutenberg's range. Listed in a vibe's heroIds, they
+// go in as is, with no text check.
+const OWN_BOOKS = {
+    9000001: { id: '9000001', title: 'Hagakure', author: 'Yamamoto Tsunetomo, translated by the Gaijin', downloadCount: 0, words: 29599 },
+};
+
 // ── Taxonomy: each shelf maps to one Gutendex topic (matches subjects +
 //    bookshelves). Topics were validated by scripts/crawl-vibes.mjs. ──────────
 const VIBES = [
@@ -102,7 +111,7 @@ const VIBES = [
     // pulled in railway stories, and every query surfaced Gutenberg "Index of the
     // Works of…" pages, which are catalog listings, not readable books.
     { key: 'levelheads', title: 'Level Heads',
-        heroIds: [2680, 871, 56075, 64488],
+        heroIds: [2680, 9000001, 871, 56075, 64488],
         shelves: [
             { title: 'The Mind of Marcus Aurelius', ids: [55317, 6920, 15877] },
             { title: 'The Words of Epictetus', ids: [45109, 10661, 39855] },
@@ -235,10 +244,11 @@ async function main() {
         // cover. Either way every kept book is verified to have readable text.
         const hero = [];
         if (vibe.heroIds) {
-            const pool = await fetchShelf({ ids: vibe.heroIds });
+            const pool = await fetchShelf({ ids: vibe.heroIds.filter((id) => !OWN_BOOKS[id]) });
             const byId = new Map(pool.map((b) => [b.id, b]));
             for (const id of vibe.heroIds.map(String)) {
                 if (hero.length >= HERO_SIZE) break;
+                if (OWN_BOOKS[id]) { hero.push(OWN_BOOKS[id]); continue; }
                 const b = byId.get(id);
                 if (!b) continue;
                 const v = await verifyText(b);

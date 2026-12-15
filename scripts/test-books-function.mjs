@@ -21,7 +21,7 @@ const check = (label, cond, detail = '') => {
 // Static surface: 84.txt is bundled, and so is a stale copy of a withdrawn
 // book; everything else gets the SPA fallback (index.html, status 200)
 // exactly like Pages does.
-const STATIC = { '84.txt': 'static-text', '5200.txt': 'stale-static-copy', '9000001.txt': 'our-own-text' };
+const STATIC = { '84.txt': 'static-text', '5200.txt': 'stale-static-copy', '9000002.txt': 'our-own-text' };
 const STORE = {
     'books/1342.txt': { body: 'r2-text', size: 7 },
     'books/34323.txt': { body: 'r2-copy-of-withdrawn', size: 20 },
@@ -44,8 +44,8 @@ const ctx = (method, id) => ({
     check('GET static book: 200 from ASSETS', res.status === 200 && (await res.text()) === 'static-text');
 }
 {
-    const res = await onRequest(ctx('GET', '9000001.txt'));
-    check('GET original 9000001: 200 from ASSETS', res.status === 200 && (await res.text()) === 'our-own-text');
+    const res = await onRequest(ctx('GET', '9000002.txt'));
+    check('GET original 9000002: 200 from ASSETS', res.status === 200 && (await res.text()) === 'our-own-text');
 }
 {
     const res = await onRequest(ctx('GET', '1342.txt'));

@@ -2,9 +2,13 @@
 
 Most of what the app serves is a Project Gutenberg text, stripped of the
 Gutenberg name (LEGAL.md). A few books are our own texts instead, kept here as
-`<id>.txt` and registered in `originals.json`. Today there is one.
+`<id>.txt` and registered in `originals.json`. Today there is one here,
+Metamorphosis (9000002). Our other own text, Hagakure (9000001), is kept
+differently: its source and readings are in `data-src/hagakure-src.json`, its
+text is bundled in the Android app and served from the data plane like any
+other book, and it is not listed in this folder.
 
-## 9000001: Metamorphosis (Franz Kafka), a new translation
+## 9000002: Metamorphosis (Franz Kafka), a new translation
 
 Why it exists: the English Metamorphosis we used to serve, Gutenberg 5200, is
 David Wyllie's 2002 translation, which is still under copyright (Gutenberg's
@@ -19,7 +23,7 @@ How it was made (2026-12-14, in a Claude Code session):
 - Source: *Die Verwandlung*, Kurt Wolff Verlag, Leipzig, 1917 printing, as
   transcribed in Gutenberg ebook 22367 (fetched, stripped, split at its three
   parts).
-- A shared style sheet (`9000001.style.md`) fixed the register and the
+- A shared style sheet (`9000002.style.md`) fixed the register and the
   glossary first, so parallel translators stayed consistent.
 - Six model translators each translated one piece directly from the German,
   paragraph for paragraph (97 paragraphs). They were told not to consult or
@@ -45,7 +49,8 @@ keep the app's About line ("works in the public domain") true.
   `replacedBy`. `stageOriginals()` refuses a staged copy that differs.
 - Ids start at 9000001 and stay numeric: the covers and audio functions and
   the data-plane scripts accept digits only, and Gutenberg's own numbering is
-  nowhere near.
+  nowhere near. 9000001 is Hagakure and 9000002 is Metamorphosis; the next
+  free id is 9000003. Check both this folder and the catalog before taking one.
 - No gutenberg.org URL anywhere in an original's entries. Its `textUrl` points
   at our site, so the app's live-Gutenberg fallback can never fetch someone
   else's edition.
@@ -71,4 +76,9 @@ keep the app's About line ("works in the public domain") true.
    (start each anchor on the part's first word),
    then `npm run build:scenes`, then
    `node scripts/build-story-starts.mjs --id <id> --merge`.
-5. `npm run export:native`, deploy (preview first), then the app's OTA.
+5. Bundle the text in the Android app (`src/data/bundled-books/<id>.json`,
+   `{ id, title, author, text }` with the text from here byte for byte, and
+   a case in `src/bundledBooks.ts`), so the book opens without the server,
+   as Hagakure does.
+6. `npm run export:native`, then the app's OTA. The site picks up the served
+   copy at its next deploy (preview first).

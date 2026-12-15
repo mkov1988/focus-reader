@@ -102,7 +102,7 @@ Re-synthesizes all three voices; the four pairs already in the manifest are reje
 1400,36462,1080,23,86,3207,209,829,16
 ```
 
-(5200 was in this wave as narrated, then withdrawn on 2026-12-14: its text is a copyrighted translation. See `data-src/withdrawn.json`; its replacement, our own translation 9000001, has not been narrated yet. The id line above leaves it out so it cannot be dispatched again.)
+(5200 was in this wave as narrated, then withdrawn on 2026-12-14: its text is a copyrighted translation. See `data-src/withdrawn.json`; its replacement, our own translation 9000002, has not been narrated yet. The id line above leaves it out so it cannot be dispatched again.)
 
 | id | title | span words | shards | jobs |
 |---|---|---:|---:|---:|
