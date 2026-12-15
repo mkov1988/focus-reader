@@ -15,6 +15,8 @@
  *   node scripts/add-vibe-wordcounts.mjs --conc=6   concurrency (default 4)
  */
 import { readFile, writeFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import { isOriginal, isWithdrawn, originalTextPath } from './lib/withdrawn.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -77,6 +79,13 @@ async function main() {
 
     let cache = {};
     try { cache = JSON.parse(await readFile(CACHE_PATH, 'utf8')); } catch { /* fresh */ }
+    // Our own texts (data-src/originals) have no gutenberg.org file to HEAD:
+    // count their words from the committed text, every run (the same count
+    // withdraw-titles.mjs writes). Withdrawn ids are never measured.
+    for (const id of books.keys()) {
+        if (isOriginal(id)) cache[id] = readFileSync(originalTextPath(id), 'utf8').split(/\s+/).filter(Boolean).length;
+        if (isWithdrawn(id)) books.delete(id);
+    }
 
     const todo = [...books.values()].filter((b) => cache[b.id] == null || cache[b.id] < REFETCH_BELOW);
     console.log(`${books.size} unique books; ${Object.keys(cache).length} cached; ${todo.length} to fetch (conc ${CONCURRENCY}).`);

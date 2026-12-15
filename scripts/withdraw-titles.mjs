@@ -22,7 +22,11 @@
  *   src/data/curated.json          drop withdrawn entries; an original that
  *                                  `replaces` one takes its slot; any other
  *                                  original is appended
- *   src/data/vibes.json            same, on hero rows and shelves
+ *   src/data/vibes.json            same, on hero rows and shelves; an
+ *                                  original also goes back on every shelf
+ *                                  its `vibes` list in originals.json names
+ *                                  (at its download rank) when a vibes
+ *                                  rebuild has dropped it
  *   src/data/rush-covers.json      drop from open, slam, pool, shelfSkip
  *   src/data/stamped-covers.json   drop from ids and reasons
  *   src/data/story-starts.json     drop keys (an original's start comes from
@@ -125,10 +129,26 @@ function swapList(list, makeEntry) {
         const shelves = (v.shelves ?? []).map((s) => {
             const r = swapList(s.books ?? [], vibeEntry);
             notes.push(...r.notes.map((n) => `${v.key}/${s.title} ${n}`));
-            return { ...s, books: r.out };
+            let books = r.out;
+            // build-vibes.mjs only knows Gutendex ids, so a rebuild drops an
+            // original from its shelf: put it back where its downloads rank it.
+            for (const id of ORIGINAL_IDS) {
+                const placed = (ORIGINALS[id].vibes ?? []).some((p) => p.key === v.key && p.shelf === s.title);
+                if (!placed || books.some((b) => String(b.id) === id)) continue;
+                const at = books.findIndex((b) => (b.downloadCount ?? 0) < (ORIGINALS[id].downloadCount ?? 0));
+                books = at < 0 ? [...books, vibeEntry(id)] : [...books.slice(0, at), vibeEntry(id), ...books.slice(at)];
+                notes.push(`${v.key}/${s.title} +${id}`);
+            }
+            return { ...s, books };
         });
         return { ...v, hero: hero.out, shelves };
     });
+    for (const id of ORIGINAL_IDS) {
+        for (const p of ORIGINALS[id].vibes ?? []) {
+            const shelf = next.find((v) => v.key === p.key)?.shelves?.find((s) => s.title === p.shelf);
+            if (!shelf) findings.push(`original ${id}: originals.json names vibe shelf ${p.key}/${p.shelf}, which src/data/vibes.json does not have`);
+        }
+    }
     saveJson(file, doc, next, notes.join(', '));
 }
 
@@ -244,6 +264,15 @@ if (CHECK) {
         if (!curatedIds.has(id)) findings.push(`original ${id}: not in src/data/curated.json`);
         if (!plane.has(id)) findings.push(`original ${id}: not in scripts/deploy-data-plane.json books`);
     }
+    // ...and carry what a book in its slot has: a story start, and its scenes
+    // when scenes-src lists some.
+    const webStarts = readJson('src/data/story-starts.json');
+    const webScenes = readJson('src/data/scenes.json');
+    const scenesSrc = readJson('data-src/scenes-src.json');
+    for (const id of ORIGINAL_IDS) {
+        if (!(id in webStarts)) findings.push(`original ${id}: no story start in src/data/story-starts.json (node scripts/build-story-starts.mjs --id ${id} --merge)`);
+        if (id in scenesSrc && !(id in webScenes)) findings.push(`original ${id}: in data-src/scenes-src.json but not in src/data/scenes.json (npm run build:scenes)`);
+    }
 
     // The Android app's bundled data.
     const androidRoot = [process.env.FOCUS_READER_ANDROID, path.join(ROOT, '..', 'Focus Reader Android'), path.join(ROOT, '..', 'focus-reader-android')]
@@ -272,7 +301,20 @@ if (CHECK) {
             if (!same) findings.push('android src/data/withdrawn.ts: out of sync with data-src/withdrawn.json (run npm run export:native)');
         }
         const catalogIds = new Set(aj('catalog.json').map((b) => String(b.id)));
-        for (const id of ORIGINAL_IDS) if (!catalogIds.has(id)) findings.push(`original ${id}: not in android catalog.json (run npm run export:native)`);
+        const aStarts = aj('story-starts.json');
+        const aScenes = aj('scenes.json');
+        const aAbout = aj('about.json');
+        const aVibes = aj('vibes.json');
+        for (const id of ORIGINAL_IDS) {
+            if (!catalogIds.has(id)) findings.push(`original ${id}: not in android catalog.json (run npm run export:native)`);
+            if (!(id in aStarts)) findings.push(`original ${id}: not in android story-starts.json (run npm run export:native)`);
+            if (id in webScenes && !(id in aScenes)) findings.push(`original ${id}: not in android scenes.json (run npm run export:native)`);
+            if (!(id in aAbout)) findings.push(`original ${id}: not in android about.json (run npm run export:native)`);
+            for (const p of ORIGINALS[id].vibes ?? []) {
+                const shelf = aVibes.find((v) => v.key === p.key)?.shelves?.find((s) => s.title === p.shelf);
+                if (!shelf?.books?.some((b) => String(b.id) === id)) findings.push(`original ${id}: not on android vibe shelf ${p.key}/${p.shelf} (run npm run export:native)`);
+            }
+        }
     } else {
         console.log('(Android repo not found; its bundled data was not checked.)');
     }
@@ -292,6 +334,11 @@ if (CHECK) {
     console.log('\nCheck OK: nothing withdrawn remains, and every original is wired in.');
 } else {
     console.log(changes.length ? `\nChanged:\n${changes.map((c) => '  ' + c).join('\n')}` : '\nNothing to change.');
+    if (findings.length) {
+        console.error(`\n${findings.length} problem(s) to fix by hand:`);
+        for (const f of findings) console.error('  ' + f);
+        process.exitCode = 1;
+    }
     console.log(`
 Next (in order):
   1. node scripts/narration/build-manifest.mjs --drop=<id>/<voice> for any narrated withdrawn id,
@@ -300,5 +347,9 @@ Next (in order):
   3. npm run build:scenes, then node scripts/build-story-starts.mjs --id <original> --merge for each original
   4. FOCUS_READER_ANDROID=<path> npm run export:native   (a full export: shelf and rush covers need public/covers)
   5. node scripts/withdraw-titles.mjs --check
-  6. update scripts/deploy-manifest.json floors, deploy --preview, then production, then the app's OTA`);
+  6. update scripts/deploy-manifest.json floors, deploy --preview, then production, then the app's OTA
+  7. delete the withdrawn ids' objects from both R2 buckets (books/<id>.txt, covers/<id>.webp, audio/<id>/)
+  8. old Cloudflare Pages deployments keep their own copy of every file at their own
+     https://<hash>.focus-reader-48z.pages.dev address, with functions that predate the
+     withdrawal: delete the ones built before it (this gives up rolling back to them)`);
 }

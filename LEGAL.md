@@ -102,7 +102,9 @@ Two narration-specific rules:
    Original words are free; a modern translation, introduction, or footnotes
    can be independently copyrighted. Old works and old translations are safe.
    Applied 2026-12-14: the five titles Gutenberg itself marks as copyrighted
-   are withdrawn everywhere (`data-src/withdrawn.json`), and Kafka's
+   are withdrawn from the app, the data and the live site
+   (`data-src/withdrawn.json`; old Pages deployments keep their own copies at
+   their hash addresses until deleted, see scripts/README.md), and Kafka's
    Metamorphosis now ships as our own translation from the German
    (`data-src/originals/`). Per-title evidence for the rest of the hot set
    (author and translator dates) is in `data-src/rights-src.json`

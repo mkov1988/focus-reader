@@ -59,10 +59,16 @@ keep the app's About line ("works in the public domain") true.
 2. `node scripts/withdraw-titles.mjs` adds its catalog entry to
    `src/data/curated.json` (and, when it `replaces` a withdrawn book, takes
    that book's place in curated and on its vibe shelves) and adds the id to
-   `scripts/deploy-data-plane.json`.
+   `scripts/deploy-data-plane.json`. List the shelves in the entry's `vibes`
+   (`[{ "key", "shelf" }]`): build-vibes.mjs only knows Gutendex ids, so a
+   vibes rebuild drops an original, and withdraw-titles puts it back on
+   those shelves at its download rank (`--check` reports it missing).
 3. `scripts/lib/withdrawn.mjs` `stageOriginals()` copies the text into
    `public/books/` (fetch-data-plane.mjs and deploy-pages.mjs call it).
-4. A scene map in `data-src/scenes-src.json` with anchors cut from THIS text,
+   build-scenes, build-story-starts, measure-levels and add-vibe-wordcounts
+   read the text from here directly, so they work without that copy.
+4. A scene map in `data-src/scenes-src.json` with anchors cut from THIS text
+   (start each anchor on the part's first word),
    then `npm run build:scenes`, then
    `node scripts/build-story-starts.mjs --id <id> --merge`.
 5. `npm run export:native`, deploy (preview first), then the app's OTA.

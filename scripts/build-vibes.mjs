@@ -291,7 +291,7 @@ async function main() {
     await writeFile(OUT_PATH, JSON.stringify(out));
     const grand = out.reduce((n, v) => n + v.hero.length + v.shelves.reduce((m, s) => m + s.books.length, 0), 0);
     console.log(`\nWrote ${OUT_PATH}  (${out.length} vibes, ${grand} books${ONLY ? `; rebuilt only "${ONLY}"` : ''})`);
-    console.log('Next: run mirror-covers.mjs to mirror the covers, then set VITE_COVER_BASE.');
+    console.log('Next: node scripts/withdraw-titles.mjs (puts our own texts, data-src/originals, back on their vibe shelves), then mirror-covers.mjs for the covers.');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

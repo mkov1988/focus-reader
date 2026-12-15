@@ -41,7 +41,7 @@
  */
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { isWithdrawn } from './lib/withdrawn.mjs';
+import { isWithdrawn, isOriginal, originalTextPath, ORIGINAL_IDS } from './lib/withdrawn.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -392,7 +392,13 @@ async function main() {
         overrides = JSON.parse(await readFile(OVERRIDES_PATH, 'utf8'));
     }
 
-    const files = ONLY_ID ? [`${ONLY_ID}.txt`] : (await readdir(BOOKS_DIR)).filter((f) => f.endsWith('.txt') && !isWithdrawn(f.replace(/\.txt$/, '')));
+    // Originals (data-src/originals) always take part and are read from their
+    // committed file, so a checkout whose public/books never had them staged
+    // (mirror:books skips them) does not silently drop their starts.
+    const files = ONLY_ID ? [`${ONLY_ID}.txt`] : [...new Set([
+        ...(await readdir(BOOKS_DIR)).filter((f) => f.endsWith('.txt') && !isWithdrawn(f.replace(/\.txt$/, ''))),
+        ...[...ORIGINAL_IDS].map((id) => `${id}.txt`),
+    ])];
     const map = {};
     const report = [];
     const counts = { override: 0, seeded: 0, high: 0, low: 0, prose: 0, none: 0 };
@@ -400,7 +406,8 @@ async function main() {
 
     for (const f of files) {
         const id = f.replace(/\.txt$/, '');
-        const raw = await readFile(path.join(BOOKS_DIR, f), 'utf8');
+        const fid = f.replace(/\.txt$/, '');
+        const raw = await readFile(isOriginal(fid) ? originalTextPath(fid) : path.join(BOOKS_DIR, f), 'utf8');
         const tokens = tokenize(raw);
 
         // 1) Explicit override anchor (verified truth).

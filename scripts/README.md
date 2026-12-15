@@ -186,7 +186,11 @@ here needs committing for it; build-manifest.mjs skips the non-numeric id.
   `FOCUS_READER_ANDROID` in a session) proves nothing withdrawn is left in
   either repo and every original is wired in. Adding an id: list it in
   withdrawn.json and in the three functions, run the tool, follow its steps,
-  then deploy and purge the id's files from both R2 buckets.
+  then deploy and purge the id's files from both R2 buckets. Old Pages
+  deployments still serve their own copies at their
+  `https://<hash>.focus-reader-48z.pages.dev` addresses until they are
+  deleted (Cloudflare dashboard, or the Pages API), so delete the ones built
+  before the withdrawal; that gives up rolling back to them.
 
 ## Deploy and QA
 

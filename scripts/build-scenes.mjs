@@ -19,7 +19,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { anchorFinder } from './lib/anchor-finder.mjs';
-import { isWithdrawn } from './lib/withdrawn.mjs';
+import { isWithdrawn, isOriginal, originalTextPath } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC_PATH = path.join(ROOT, 'data-src', 'scenes-src.json');
@@ -61,8 +61,10 @@ async function main() {
     for (const [id, scenes] of Object.entries(src)) {
         if (id.startsWith('_')) continue; // skip _comment
         if (isWithdrawn(id)) { problems.push(`#${id}: withdrawn (data-src/withdrawn.json) but still in scenes-src; run node scripts/withdraw-titles.mjs`); continue; }
-        const file = path.join(BOOKS_DIR, `${id}.txt`);
-        if (!existsSync(file)) { problems.push(`#${id}: no mirrored text (run mirror:books)`); continue; }
+        // An original (data-src/originals) is read from its committed file:
+        // the bytes the site serves, whether or not public/books has a copy.
+        const file = isOriginal(id) ? originalTextPath(id) : path.join(BOOKS_DIR, `${id}.txt`);
+        if (!existsSync(file)) { problems.push(`#${id}: ${isOriginal(id) ? `missing ${path.relative(ROOT, file)}` : 'no mirrored text (run mirror:books)'}`); continue; }
         const words = tokenize(await readFile(file, 'utf8'));
         // One normalised stream per book (lib/anchor-finder.mjs): the same
         // matcher as resolveAnchor above, not rebuilt for every scene.
