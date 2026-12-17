@@ -224,9 +224,12 @@ jobs:
       - name: System deps (espeak-ng, ffmpeg)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
       - name: Python deps (CPU torch + kokoro)
+        # torch is pinned: the newest torch dropped torch.jit.script, which a
+        # spaCy plugin that Kokoro's text front end loads still calls.
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet "kokoro>=0.9.4" soundfile numpy
+          python -c "import torch; print('torch', torch.__version__)"
       - name: Synthesize
         run: python scripts/narration/voice-samples/make_samples.py --engine kokoro --voice "${{ matrix.voice }}" --out out
       - name: Encode MP3
