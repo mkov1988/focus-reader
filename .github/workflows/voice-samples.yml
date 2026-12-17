@@ -224,10 +224,11 @@ jobs:
       - name: System deps (espeak-ng, ffmpeg)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
       - name: Python deps (CPU torch + kokoro)
-        # torch is pinned: the newest torch dropped torch.jit.script, which a
-        # spaCy plugin that Kokoro's text front end loads still calls.
+        # torch is pinned: torch 2.15 dropped torch.jit.script, which a spaCy
+        # plugin that Kokoro's text front end loads still calls, and Kokoro's
+        # own model class needs torch 2.6 or newer.
         run: |
-          pip install --quiet "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet "kokoro>=0.9.4" soundfile numpy
           python -c "import torch; print('torch', torch.__version__)"
       - name: Synthesize
