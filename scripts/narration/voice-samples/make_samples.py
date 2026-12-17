@@ -10,6 +10,8 @@ Engines:
   tontaube  TontaubeV1.1 through its local server (preset voice, audiobook style)
   flash     TontaubeV1.1 Flash through its local server (one built-in voice)
   qwen      Qwen3-TTS 1.7B CustomVoice in-process (built-in speaker)
+  kokoro    today's personas (marlowe, rowan, hazel) with the shipping recipe
+            from ../synth.py and ../voices.json, as the baseline to compare against
 """
 import argparse
 import base64
@@ -92,9 +94,32 @@ def qwen_reader(voice):
     return read
 
 
+def kokoro_reader(persona):
+    import sys
+
+    sys.path.insert(0, str(HERE.parent))
+    import synth  # the shipping pipeline's own voice recipe
+
+    cfg = synth.VOICES["personas"][persona]
+    spec = cfg["kokoro"]
+    pipeline = synth.make_pipeline(spec, None)
+    voice = synth.load_blend(pipeline, spec)
+    speed = synth.persona_speed(cfg, synth.VOICES["speed"])
+
+    def read(text):
+        parts = []
+        for paragraph in [p for p in text.split("\n\n") if p.strip()]:
+            audio, _ = synth.synth_unit(pipeline, voice, paragraph, speed)
+            parts.append(audio)
+            parts.append(np.zeros(int(synth.SAMPLE_RATE * 0.35), dtype="float32"))
+        return np.concatenate(parts), synth.SAMPLE_RATE
+
+    return read, lambda path: synth.apply_pitch(path, cfg.get("pitchSemitones"))
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--engine", required=True, choices=["tontaube", "flash", "qwen"])
+    parser.add_argument("--engine", required=True, choices=["tontaube", "flash", "qwen", "kokoro"])
     parser.add_argument("--voice", required=True)
     parser.add_argument("--passage", default="all")
     parser.add_argument("--out", default="out")
@@ -102,8 +127,11 @@ def main():
 
     out = pathlib.Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    post = None
     if args.engine == "qwen":
         read = qwen_reader(args.voice)
+    elif args.engine == "kokoro":
+        read, post = kokoro_reader(args.voice)
     else:
         read = lambda text: tontaube_predict(text, args.voice, flash=args.engine == "flash")
 
@@ -114,6 +142,8 @@ def main():
         seconds, elapsed = len(audio) / rate, time.time() - started
         target = out / f"{name}--{args.engine}-{args.voice.lower()}.wav"
         sf.write(target, audio, rate, subtype="PCM_16")
+        if post:
+            post(target)
         words_per_minute = len(text.split()) / (seconds / 60)
         print(
             f"  wrote {target.name}: {seconds:.0f}s audio in {elapsed:.0f}s "

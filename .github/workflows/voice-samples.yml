@@ -6,6 +6,9 @@ name: Voice upgrade samples
 # samples/voice-upgrade/. Runs here for the same reason as the chapter test:
 # cloud Claude sessions cannot reach huggingface.co, runners can.
 #
+# scripts/narration/voice-samples/run.txt lists which groups a push runs
+# (tontaube, qwen, kokoro), so adding one group does not regenerate the rest.
+#
 # Nothing here is shippable audio and nothing touches the Kokoro pipeline.
 # The synth jobs run third-party model code, so they get a read-only token
 # and no stored credentials; only the publish jobs can write.
@@ -26,8 +29,22 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  plan:
+    name: Read run.txt
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.read.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: read
+        run: echo "groups=$(tr -s ' \n' ',' < scripts/narration/voice-samples/run.txt)" >> "$GITHUB_OUTPUT"
+
   tontaube:
     name: tontaube ${{ matrix.engine }} ${{ matrix.voice }}
+    needs: plan
+    if: contains(needs.plan.outputs.groups, 'tontaube')
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -88,6 +105,8 @@ jobs:
 
   qwen:
     name: qwen ${{ matrix.voice }} ${{ matrix.passage }}
+    needs: plan
+    if: contains(needs.plan.outputs.groups, 'qwen')
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:
@@ -128,7 +147,7 @@ jobs:
   publish-tontaube:
     name: Publish Tontaube samples
     needs: tontaube
-    if: always()
+    if: always() && needs.tontaube.result != 'skipped'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -158,7 +177,7 @@ jobs:
   publish-qwen:
     name: Publish Qwen samples
     needs: qwen
-    if: always()
+    if: always() && needs.qwen.result != 'skipped'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -179,6 +198,76 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add samples/voice-upgrade
           git commit -m "Voice upgrade listen-test samples: Qwen3-TTS (run ${{ github.run_id }})"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && exit 0
+            sleep 15
+          done
+          exit 1
+
+  kokoro:
+    name: current voice ${{ matrix.voice }}
+    needs: plan
+    if: contains(needs.plan.outputs.groups, 'kokoro')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        voice: [marlowe, rowan, hazel]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: System deps (espeak-ng, ffmpeg)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+      - name: Python deps (CPU torch + kokoro)
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "kokoro>=0.9.4" soundfile numpy
+      - name: Synthesize
+        run: python scripts/narration/voice-samples/make_samples.py --engine kokoro --voice "${{ matrix.voice }}" --out out
+      - name: Encode MP3
+        if: always()
+        run: |
+          for f in out/*.wav; do
+            [ -f "$f" ] && ffmpeg -hide_banner -loglevel error -y -i "$f" -codec:a libmp3lame -b:a 96k -ac 1 "${f%.wav}.mp3"
+          done
+          ls -la out || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: current-${{ matrix.voice }}
+          path: out/*.mp3
+          if-no-files-found: ignore
+          retention-days: 14
+
+  publish-kokoro:
+    name: Publish current-voice samples
+    needs: kokoro
+    if: always() && needs.kokoro.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: current-*
+          merge-multiple: true
+          path: incoming
+      - name: Commit samples to this branch
+        run: |
+          ls incoming/*.mp3 > /dev/null 2>&1 || { echo "no samples to publish"; exit 0; }
+          mkdir -p samples/voice-upgrade && cp incoming/*.mp3 samples/voice-upgrade/
+          git config user.name "voice-samples"
+          git config user.email "actions@users.noreply.github.com"
+          git add samples/voice-upgrade
+          git commit -m "Voice upgrade listen-test samples: current Kokoro voices (run ${{ github.run_id }})"
           for i in 1 2 3 4 5; do
             git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && exit 0
             sleep 15
