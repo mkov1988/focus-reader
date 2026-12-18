@@ -13,6 +13,12 @@
  * named descriptively only; a buy link in the manifest, never in the text
  * (URLs trip the narration gate and are not for the reading view).
  *
+ * Two shapes ship (LEGAL.md, December 2026). The cards above are the short
+ * form every title has. A title may also carry a long read,
+ * data-src/summaries-long/<id>.json: sections of plain paragraphs under the
+ * same rules except length (LIMITS.long). When a long read exists, build.mjs
+ * serves it as the title's text; the cards stay as the verified short form.
+ *
  * Ids: every title carries a stable numeric id (800001 upward) assigned once
  * in data-src/summaries-src.json. Numeric so the narration pipeline
  * (scripts/narration/*) handles a summary exactly like a book:
@@ -26,6 +32,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const PATHS = {
     source: path.join(ROOT, 'data-src', 'summaries-src.json'),      // the title list (committed)
     cards: path.join(ROOT, 'data-src', 'summaries'),                 // verified cards, one <id>.json each (committed)
+    long: path.join(ROOT, 'data-src', 'summaries-long'),             // long reads, one <id>.json each, for titles that have one (committed)
     hidden: path.join(ROOT, 'data-src', 'summaries-hidden.json'),    // kill switch: ids pulled from the shelf (committed)
     work: path.join(ROOT, 'scripts', 'summaries', 'work'),           // raw model runs, sources, batch ledgers (gitignored)
     textDir: path.join(ROOT, 'public', 'summaries'),                 // rendered <id>.txt, served at /summaries/<id>.txt (gitignored build output)
@@ -45,6 +52,13 @@ export const LIMITS = {
     maxTitleWords: 8, maxWhyWords: 30,
     maxTotalWords: 1000,            // idea + why + title words over the whole set, not counting the frame
     ngram: 8,                       // a run of this many words shared with the source text is a copy
+    // The long read (LEGAL.md): the same rules as the cards except length.
+    long: {
+        minSections: 8, maxSections: 20,
+        maxTitleWords: 10,
+        maxSectionWords: 450,       // one section's paragraphs
+        maxTotalWords: 4500,        // section titles + paragraphs over the whole read, not counting the frame
+    },
 };
 
 // Same patterns as scripts/narration/plan.mjs's leftover gate: a rendered
@@ -70,6 +84,7 @@ export function resolvePaths(argv = process.argv) {
     return {
         source: arg('source', PATHS.source, argv),
         cards: arg('cards', PATHS.cards, argv),
+        long: arg('long', PATHS.long, argv),
         hidden: arg('hidden', PATHS.hidden, argv),
         work: arg('work', PATHS.work, argv),
         textDir: arg('text-dir', PATHS.textDir, argv),
@@ -228,6 +243,61 @@ export function renderText(entry, verified) {
     ];
     verified.cards.forEach((c, i) => {
         lines.push('', `${i + 1}. ${c.title.trim()}`, '', c.idea.trim(), '', `Why it matters: ${c.why.trim()}`);
+    });
+    lines.push('', `If these ideas speak to you, the full book by ${entry.author} goes much deeper than any summary can.`);
+    return lines.join('\n') + '\n';
+}
+
+/**
+ * The name a title carries on the shelf and at the top of its text. The words
+ * Key Ideas from are part of the name, at the same size as the book's title:
+ * a listing that reads as the book itself is the thing LEGAL.md rules out.
+ */
+export const shelfTitle = (entry) => `Key Ideas from ${shortTitle(entry.title)}`;
+
+/** Violations for one long read ({ about, sections: [{ title, paragraphs: [string] }] }): [] when clean. */
+export function checkLong(long) {
+    const L = LIMITS.long;
+    if (!long || typeof long !== 'object' || Array.isArray(long)) return [{ rule: 'shape', detail: 'not an object' }];
+    const v = [];
+    if (typeof long.about !== 'string' || !long.about.trim() || wordCount(long.about) > 60) v.push({ rule: 'about', detail: 'missing or over 60 words' });
+    const sections = long.sections;
+    const okSection = (s) => s && typeof s === 'object' && typeof s.title === 'string' && s.title.trim()
+        && Array.isArray(s.paragraphs) && s.paragraphs.length > 0 && s.paragraphs.every((p) => typeof p === 'string' && p.trim());
+    if (!Array.isArray(sections) || !sections.every(okSection)) {
+        v.push({ rule: 'shape', detail: 'sections must be [{ title, paragraphs: [non-empty strings] }]' });
+        return v;
+    }
+    if (sections.length < L.minSections || sections.length > L.maxSections) v.push({ rule: 'section-count', detail: `${sections.length} sections` });
+    let total = 0;
+    sections.forEach((s, i) => {
+        const n = wordCount(s.paragraphs.join(' '));
+        total += n + wordCount(s.title);
+        if (wordCount(s.title) > L.maxTitleWords) v.push({ rule: 'title-length', detail: `section ${i + 1}: ${wordCount(s.title)} words` });
+        if (STRUCTURE_RE.test(s.title)) v.push({ rule: 'structure', detail: `section ${i + 1} title walks the book's structure: ${s.title}` });
+        if (n > L.maxSectionWords) v.push({ rule: 'section-length', detail: `section ${i + 1}: ${n} words` });
+        if (s.paragraphs.some((p) => /\n/.test(p) || /^\s*[-*•#]/.test(p))) v.push({ rule: 'markup', detail: `section ${i + 1}: a paragraph holds a line break, list or heading markup` });
+    });
+    if (total > L.maxTotalWords) v.push({ rule: 'total-words', detail: `${total} words` });
+    const titles = sections.map((s) => s.title.trim().toLowerCase());
+    if (new Set(titles).size !== titles.length) v.push({ rule: 'duplicate-title', detail: 'two sections share a title' });
+    const all = [long.about, ...sections.flatMap((s) => [s.title, ...s.paragraphs])].join('\n');
+    if (QUOTE_RE.test(all)) v.push({ rule: 'quotation', detail: 'quotation marks' });
+    for (const { name, re } of GATE_PATTERNS) if (re.test(all)) v.push({ rule: `gate-${name}`, detail: name });
+    return v;
+}
+
+/** The reading-view text for a title's long read: the same frame as renderText, sections in place of cards. */
+export function renderLongText(entry, long) {
+    const title = shortTitle(entry.title);
+    const lines = [
+        shelfTitle(entry),
+        '',
+        `Key ideas from ${title} by ${entry.author}, retold in Focus Reader's own words. This is an independent guide to the book's main ideas. It is not the book, and it is not affiliated with the author or publisher. ${long.about}`.replace(/\s+/g, ' ').trim(),
+    ];
+    long.sections.forEach((s, i) => {
+        lines.push('', `${i + 1}. ${s.title.trim()}`);
+        for (const p of s.paragraphs) lines.push('', p.replace(/\s+/g, ' ').trim());
     });
     lines.push('', `If these ideas speak to you, the full book by ${entry.author} goes much deeper than any summary can.`);
     return lines.join('\n') + '\n';

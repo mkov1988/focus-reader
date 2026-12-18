@@ -23,7 +23,7 @@ import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS } from './lib.mjs';
+import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS, checkLong } from './lib.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
@@ -68,7 +68,8 @@ const cardFile = (id) => path.join(cards, `${id}.json`);
 const textFile = (id) => path.join(texts, `${id}.txt`);
 const generateArgs = ['--mock', `--ids=${IDS.join(',')}`, `--work=${work}`];
 const verifyArgs = [`--ids=${IDS.join(',')}`, `--work=${work}`, `--cards=${cards}`, `--checklist=${checklist}`];
-const buildArgs = [`--cards=${cards}`, `--text-dir=${texts}`, `--manifest=${manifest}`, `--native=${native}`, `--hidden=${hidden}`];
+const longDir = path.join(tmp, 'long');
+const buildArgs = [`--cards=${cards}`, `--text-dir=${texts}`, `--manifest=${manifest}`, `--native=${native}`, `--hidden=${hidden}`, `--long=${longDir}`];
 
 try {
     // ── 1. generate --mock: run files, resumability, --force ───────────────
@@ -241,6 +242,43 @@ try {
             check('plan: units tile the span', plan.units.reduce((n, u) => n + u.count, 0) === plan.spanWords && plan.units.length > 0);
             check('plan: sourceSha256 matches the manifest sha256 (same bytes hashed)', plan.sourceSha256 === readJson(manifest).titles.find((t) => t.id === 800003).sha256);
         }
+    }
+
+    // ── 5b. The long read: served in place of the cards, same rules but length ─
+    {
+        const para = 'People act first and explain afterward, and the explanation is usually built to be believed by others more than to be true.';
+        const longRead = {
+            v: 1, id: PUBLIC_DOMAIN_ID, about: 'It is a short practical book about wealth and habits of mind.',
+            sections: Array.from({ length: LIMITS.long.minSections }, (_, i) => ({ title: `Idea number ${i + 1} in plain words`, paragraphs: [para, para] })),
+            checked: false,
+        };
+        const longFile = path.join(longDir, `${PUBLIC_DOMAIN_ID}.json`);
+        const writeLong = (obj) => { mkdirSync(longDir, { recursive: true }); writeFileSync(longFile, JSON.stringify(obj, null, 2) + '\n'); };
+        check('long: the fixture passes checkLong', checkLong(longRead).length === 0, JSON.stringify(checkLong(longRead)));
+        check('long: checkLong names a quotation', checkLong({ ...longRead, sections: [{ title: 'A', paragraphs: ['He said \u201cno\u201d.'] }, ...longRead.sections.slice(1)] }).some((x) => x.rule === 'quotation'));
+        check('long: checkLong names a read over the word cap', checkLong({ ...longRead, sections: Array.from({ length: LIMITS.long.maxSections }, (_, i) => ({ title: `Title ${i} here`, paragraphs: Array.from({ length: 20 }, () => para) })) }).some((x) => x.rule === 'total-words'));
+        check('long: checkLong names a title that walks the structure', checkLong({ ...longRead, sections: [{ title: 'Chapter 3 and onward', paragraphs: [para] }, ...longRead.sections.slice(1)] }).some((x) => x.rule === 'structure'));
+
+        writeLong(longRead);
+        const r = run('summaries/build.mjs', buildArgs);
+        check('long: build exits 0 with a long read present', r.status === 0, tail(r));
+        const text = existsSync(textFile(PUBLIC_DOMAIN_ID)) ? readFileSync(textFile(PUBLIC_DOMAIN_ID), 'utf8') : '';
+        const t = readJson(manifest).titles.find((x) => x.id === PUBLIC_DOMAIN_ID);
+        check('long: the served text is the long read under the Key Ideas name', text.startsWith('Key Ideas from ') && text.includes(`${LIMITS.long.minSections}. Idea number ${LIMITS.long.minSections} in plain words`) && text.includes('It is not the book') && !text.includes('Why it matters:'));
+        check('long: manifest says form long, counts sections, hashes the long text', t && t.form === 'long' && t.sections === LIMITS.long.minSections && t.sha256 === sha256(text) && t.words > 0, JSON.stringify(t));
+        check('long: manifest carries the shelf name', t && t.shelfTitle === `Key Ideas from ${t.title}` && readJson(manifest).titles.every((x) => x.shelfTitle.startsWith('Key Ideas from ')));
+        check('long: the other title stays in card form', readJson(manifest).titles.find((x) => x.id === 800003)?.form === 'cards');
+        check('long: an unchecked long read keeps the title unchecked', t && t.checked === false);
+        const stamp = readJson(manifest).generatedAt;
+        const again = run('summaries/build.mjs', buildArgs);
+        check('long: a rebuild that changes nothing leaves the manifest byte for byte', again.status === 0 && readJson(manifest).generatedAt === stamp && readFileSync(manifest, 'utf8') === readFileSync(native, 'utf8'));
+
+        writeLong({ ...longRead, sections: longRead.sections.slice(0, 2) });
+        const bad = run('summaries/build.mjs', buildArgs);
+        check('long: a long read that breaks a rule stops the build by name', bad.status === 1 && /section-count/.test(bad.stderr), tail(bad));
+        rmSync(longFile);
+        const back = run('summaries/build.mjs', buildArgs);
+        check('long: without the long read the cards are served again', back.status === 0 && readFileSync(textFile(PUBLIC_DOMAIN_ID), 'utf8') === textsBefore[PUBLIC_DOMAIN_ID] && readJson(manifest).titles.find((x) => x.id === PUBLIC_DOMAIN_ID).form === 'cards');
     }
 
     // ── 6. The leftover gate: a URL in a card means no text, exit 1 ────────

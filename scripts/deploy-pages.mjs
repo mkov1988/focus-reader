@@ -51,6 +51,19 @@ const revert = () => {
   if (!PREVIEW) writeFileSync(versionFile, JSON.stringify({ version: current }, null, 2) + '\n')
 }
 
+// The Key Ideas shelf (scripts/summaries/): its texts are a build output that
+// is not committed, so they are rendered here, before the site build copies
+// public/ into dist/. build.mjs exits 1 when a text fails its gate, and a
+// deploy that would quietly drop a title from the shelf is refused.
+if (existsSync('data-src/summaries')) {
+  const summaries = sh('node', ['scripts/summaries/build.mjs'])
+  if (summaries.status !== 0) {
+    revert()
+    console.error(`Summaries build failed, not deploying — version stays ${current}`)
+    process.exit(summaries.status ?? 1)
+  }
+}
+
 // Build with the bumped version baked in. If it fails, roll the version back so
 // a broken build doesn't burn a number.
 const build = sh('npm', ['run', 'build'])
@@ -66,7 +79,15 @@ const countFiles = (dir, ext) => {
 }
 const books = countFiles('dist/books', '.txt')
 const covers = countFiles('dist/covers', '.webp')
-const missing = (manifest.mustExist ?? []).filter((f) => !existsSync(`dist/${f}`))
+// Files the apps depend on: the fixed list, plus the Key Ideas manifest and
+// the text of every title on the shelf that is not hidden.
+const shelf = existsSync('dist/summaries-v1.json') ? JSON.parse(readFileSync('dist/summaries-v1.json', 'utf8')).titles : []
+const mustExist = [
+  ...(manifest.mustExist ?? []),
+  ...(shelf.length ? ['summaries-v1.json'] : []),
+  ...shelf.filter((t) => t.textUrl).map((t) => t.textUrl.replace(/^\//, '')),
+]
+const missing = mustExist.filter((f) => !existsSync(`dist/${f}`))
 if (books < manifest.minBooks || covers < manifest.minCovers || missing.length) {
   revert()
   console.error('DEPLOY REFUSED — the build is missing live content:')
@@ -77,7 +98,7 @@ if (books < manifest.minBooks || covers < manifest.minCovers || missing.length) 
   console.error('or deploy from the machine that has public/books and public/covers.')
   process.exit(1)
 }
-console.log(`Content guard OK: ${books} books, ${covers} covers, ${(manifest.mustExist ?? []).join(', ')} present`)
+console.log(`Content guard OK: ${books} books, ${covers} covers, ${mustExist.join(', ')} present`)
 
 // --branch=main targets the production branch so it lands on the main
 // *.pages.dev URL regardless of the local git branch name. Any other branch
@@ -97,7 +118,7 @@ const sleep = (ms) => new Promise((done) => setTimeout(done, ms))
 let unserved = []
 for (let attempt = 1; attempt <= 6; attempt++) {
   unserved = []
-  for (const f of manifest.mustExist ?? []) {
+  for (const f of mustExist) {
     try {
       const res = await fetch(`${origin}/${f}`, { cache: 'no-store' })
       const type = res.headers.get('content-type') || ''
@@ -115,4 +136,4 @@ if (unserved.length) {
   console.error(`DEPLOYED BUT NOT SERVED from ${origin}: ${unserved.join('; ')}`)
   process.exit(1)
 }
-console.log(`Read back OK from ${origin}: ${(manifest.mustExist ?? []).join(', ')}`)
+console.log(`Read back OK from ${origin}: ${mustExist.join(', ')}`)

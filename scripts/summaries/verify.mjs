@@ -348,6 +348,7 @@ function buildChecklist(paths) {
         'One row per verified card file (`data-src/summaries/<id>.json`); verify.mjs rewrites this ledger on every run.',
         'Flagged cards want a human read against the hard copy: single-run (only one model run produced the idea), unconfirmed-claim (the other run never mentions that person, study or number), claim-not-in-text (not found in the public-domain source text).',
         'To mark a title checked, set `"checked": true` in its card file; verify.mjs then leaves that file alone unless --force.',
+        'A title with a long read (`data-src/summaries-long/<id>.json`) is served as that text. Its row lists what the second read could not confirm; the long read has its own `"checked"` mark.',
         '',
         `**${recs.length}** title(s): ${count('ok')} ok, ${count('needs-check')} needs-check, ${count('rejected')} rejected, ${checked} checked.`,
         '',
@@ -365,6 +366,11 @@ function buildChecklist(paths) {
         cards.forEach((c, i) => {
             if (c.flags?.length) lines.push(`  - card ${i + 1} ${c.title}: ${c.flags.join('; ')}`);
         });
+        const long = readJson(path.join(paths.long, `${r.id}.json`), null);
+        if (long && Array.isArray(long.sections)) {
+            const unconfirmed = Array.isArray(long.review?.unconfirmed) ? long.review.unconfirmed : [];
+            lines.push(`  - long read: ${long.sections.length} sections${long.checked === true ? ' ☑ checked' : ', not checked'}${unconfirmed.length ? `; not confirmed by the second read: ${unconfirmed.join('; ')}` : ''}`);
+        }
     }
     writeAtomic(paths.checklist, lines.join('\n') + '\n');
     return recs.length;

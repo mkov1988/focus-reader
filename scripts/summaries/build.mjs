@@ -44,16 +44,24 @@
  * means re-plan before shipping; and when a build changes a text that was
  * already there, it says so and names the re-plan command.
  *
- * Manifest (v 1): { v, generatedAt, titles: [ { id, slug, title, fullTitle,
- * author, textUrl, words, sha256, cards, status, checked, hidden, rights,
- * faith, buyUrl, rank } ] }, sorted by rank ascending, null ranks last, ties
- * by id.
+ * Manifest (v 1): { v, generatedAt, titles: [ { id, slug, title, shelfTitle,
+ * fullTitle, author, textUrl, words, sha256, cards, form, sections, status,
+ * checked, hidden, rights, faith, buyUrl, rank } ] }, sorted by rank
+ * ascending, null ranks last, ties by id. generatedAt moves only when the
+ * titles do, so a rebuild that changes nothing leaves both files byte for
+ * byte as they were (a deploy rebuilds them and must not dirty the tree).
+ *
+ * The long read: a title with <long>/<id>.json (lib.mjs checkLong) is served
+ * as that text, form 'long', and its sections are counted; the cards stay in
+ * the card file as the short form. A long read that breaks a rule is an
+ * error by name before any file is written. shelfTitle is the only name an
+ * app may show for a title (Key Ideas from ..., LEGAL.md).
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync, unlinkSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
-import { resolvePaths, arg, loadSource, renderText, gateScan, slugify, shortTitle, readJson, ID_BASE, PATHS } from './lib.mjs';
+import { resolvePaths, arg, loadSource, renderText, renderLongText, checkLong, shelfTitle, gateScan, slugify, shortTitle, readJson, ID_BASE, PATHS } from './lib.mjs';
 
 const SHIPPED_STATUSES = new Set(['ok', 'needs-check']);
 
@@ -153,7 +161,24 @@ for (const name of readdirSync(paths.cards).filter((f) => f.endsWith('.json')).s
     // as a TypeError mid-build after some texts are already written.
     const badCard = card.cards.findIndex((c) => !c || typeof c !== 'object' || typeof c.title !== 'string' || typeof c.idea !== 'string' || typeof c.why !== 'string');
     if (badCard !== -1) fail(`${file}: card ${badCard + 1} needs string title, idea and why`);
-    shipped.push({ entry, card });
+    // The long read, when the title has one.
+    let long = null;
+    const longFile = path.join(paths.long, `${id}.json`);
+    if (existsSync(longFile)) {
+        try {
+            long = JSON.parse(readFileSync(longFile, 'utf8'));
+        } catch (err) {
+            fail(`${longFile}: unreadable (${err.message})`);
+        }
+        if (long && long.id !== undefined && long.id !== id) fail(`${longFile}: named ${id} but carries id ${long.id}`);
+        const longV = checkLong(long);
+        if (longV.length) fail(`${longFile}: the long read breaks ${longV.map((x) => `${x.rule} (${x.detail})`).join('; ')}`);
+    }
+    shipped.push({ entry, card, long });
+}
+if (existsSync(paths.long)) {
+    const orphanLong = readdirSync(paths.long).filter((f) => /^\d+\.json$/.test(f) && !shipped.some((s) => `${s.entry.id}.json` === f));
+    if (orphanLong.length) console.log(`long read with no shipped card file (not served): ${orphanLong.join(', ')}`);
 }
 const orphanHidden = hidden.filter((id) => !shipped.some((s) => s.entry.id === id));
 if (orphanHidden.length) console.log(`hidden with no shipped card file (kept in the list): ${orphanHidden.join(', ')}`);
@@ -164,7 +189,7 @@ let tp = null;          // the real reader tokenizer, loaded on first use (trans
 const titles = [];
 const written = new Set();
 const gateFailed = [];
-for (const { entry, card } of shipped) {
+for (const { entry, card, long } of shipped) {
     const id = entry.id;
     const isHidden = hiddenSet.has(id);
     let words = 0;
@@ -173,7 +198,7 @@ for (const { entry, card } of shipped) {
         // LF only, no trailing or leading blanks on a line, one blank line
         // between paragraphs: byte noise inside a card field must not reach
         // the served file (or move its sha256). Words are untouched.
-        const text = renderText(entry, card).replace(/\r\n?/g, '\n').replace(/[ \t]+$/gm, '').replace(/^[ \t]+/gm, '').replace(/\n{3,}/g, '\n\n');
+        const text = (long ? renderLongText(entry, long) : renderText(entry, card)).replace(/\r\n?/g, '\n').replace(/[ \t]+$/gm, '').replace(/^[ \t]+/gm, '').replace(/\n{3,}/g, '\n\n');
         const hits = gateScan(text);
         if (hits.length) {
             gateFailed.push(id);
@@ -195,14 +220,17 @@ for (const { entry, card } of shipped) {
         id,
         slug: slugify(shortTitle(entry.title)),
         title: shortTitle(entry.title),
+        shelfTitle: shelfTitle(entry),
         fullTitle: entry.title,
         author: entry.author,
         textUrl: isHidden ? null : `/summaries/${id}.txt`,
         words,
         sha256,
         cards: card.cards.length,
+        form: long ? 'long' : 'cards',
+        sections: long ? long.sections.length : null,
         status: card.status,
-        checked: card.checked === true,
+        checked: card.checked === true && (!long || long.checked === true),
         hidden: isHidden,
         rights: entry.rights ?? null,
         faith: entry.faith === true,
@@ -236,7 +264,15 @@ const slugOwners = new Map();
 for (const t of titles) slugOwners.set(t.slug, [...(slugOwners.get(t.slug) ?? []), t.id]);
 for (const [slug, ids] of slugOwners) if (ids.length > 1) console.log(`warning: slug "${slug}" is shared by ${ids.join(', ')}`);
 
-const json = JSON.stringify({ v: 1, generatedAt: new Date().toISOString(), titles }, null, 2) + '\n';
+// generatedAt moves only when the titles do.
+let generatedAt = new Date().toISOString();
+try {
+    const before = readJson(paths.manifest, null);
+    if (before && typeof before.generatedAt === 'string' && JSON.stringify(before.titles) === JSON.stringify(titles)) generatedAt = before.generatedAt;
+} catch {
+    // an unreadable manifest is simply rewritten
+}
+const json = JSON.stringify({ v: 1, generatedAt, titles }, null, 2) + '\n';
 writeAtomic(paths.manifest, json);
 writeAtomic(paths.native, json);
 

@@ -21,6 +21,10 @@ put to them at the same time:
    packs (the open TTS model behind the narrator personas) for use in a paid
    product. The synthesized audio itself is Apache-2.0-licensed model output;
    the question is the voices' training provenance.
+4. The Key Ideas shelf (below): whether own-words summaries of books still
+   in copyright are acceptable in a paid product at the long-read length (up
+   to 4,500 words a title), or whether to fall back to the card form (1,000
+   words a title).
 
 ## The text is free to sell
 
@@ -116,10 +120,19 @@ go live; the rules below are what the pipeline enforces on every card set
 so the output stays on the summary side of the line the Twin Peaks and
 Seinfeld cases drew (abridgments that substitute for the work lose).
 
-- **Shape caps, enforced by `scripts/summaries/lib.mjs`:** 8 to 12 cards,
-  40 to 80 words each, 1,000 words a title. Ideas are ordered by usefulness,
-  never by the book's chapter order, and card titles may not walk the
+- **Shape caps, enforced by `scripts/summaries/lib.mjs`.** Two forms. The
+  card form: 8 to 12 cards, 40 to 80 words each, 1,000 words a title. The
+  long read (December 2026): 8 to 20 sections, at most 450 words a section
+  and 4,500 words a title. In both, ideas are ordered by usefulness to the
+  reader, never by the book's chapter order, and titles may not walk the
   book's own structure (no Law 1, Habit 3, Chapter 5).
+  Michael chose the long read on 2026-12-18, after reading the first card
+  set (The Righteous Mind) and finding that two pages left most of the book
+  out. He was told that a fuller summary is closer to standing in for the
+  book, which is what the caps exist to avoid, and chose it. Every other
+  rule in this list applies to the long read unchanged. The card form is
+  the fallback: delete a title's file in `data-src/summaries-long/`, rebuild,
+  and its cards are served again.
 - **Never a quotation.** No quotation marks anywhere; verify.mjs rejects
   them mechanically. Public-domain titles are generated from their full
   stripped text and any 8-word run shared with the source drops the card.
@@ -127,10 +140,18 @@ Seinfeld cases drew (abridgments that substitute for the work lose).
   is listed as a claim; a claim that only one of the two independent runs
   makes is flagged for Michael's check against his hard copy
   (SUMMARIES-CHECKLIST.md). Public-domain claims must appear in the text.
+  A long read has no second run to merge with: it gets one independent
+  read for errors and for wording close to the book's, and what that read
+  could not confirm is listed in the same checklist.
 - **Descriptive use only.** Title and author are named plainly, once, with
   the line that this is not the book and is not affiliated with the author
   or publisher. Generated covers only, never jacket art or publisher marks.
   The buy link lives in the manifest, never in the text.
+- **The name.** A title is listed as `Key Ideas from <title>` and nothing
+  else (lib.mjs `shelfTitle`, the manifest's `shelfTitle`). The words Key
+  Ideas from are shown at the same size as the book's title. Never list
+  the bare title, and never shrink the words that say it is a summary: a
+  listing that reads as the book itself is the risk, not the protection.
 - **Kill switch.** `public/summaries-v1.json` is served with a five-minute
   cache; `npm run summaries:build -- --hide=<id>` pulls a title in minutes
   with no app release. Any complaint from a rights holder is answered by
