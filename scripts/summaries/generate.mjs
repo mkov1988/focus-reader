@@ -29,9 +29,13 @@
  * is never summarised from memory.
  *
  * Run file shape:
- *   { v: 1, id, run, model, mode: 'direct' | 'batch' | 'mock', requestedAt,
+ *   { v: 1, id, run, model, mode: 'direct' | 'batch' | 'mock' | 'session', requestedAt,
  *     usage: { input_tokens, output_tokens, cache_read_input_tokens, cache_creation_input_tokens },
  *     stop_reason, output: { about, cards } | null, error: null | { type, message } }
+ * mode 'session' is not written by this script: it marks a run file made by
+ * hand inside a coding session with no API key, from this file's own prompt
+ * and schema, one fresh model run per label with no web access (first used
+ * for 800112). verify.mjs treats it like any other run.
  * Resumable: a run whose file exists with a non-null output is skipped unless
  * --force. Every file is written atomically (<file>.tmp, then rename).
  *

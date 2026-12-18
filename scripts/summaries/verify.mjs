@@ -45,9 +45,14 @@ import {
 } from './lib.mjs';
 
 // Two cards from different runs describe the same idea when the Jaccard
-// similarity of their content words (title + idea, stopwords removed) reaches
-// this. Deterministic on purpose: verification never calls the model.
-const MATCH_THRESHOLD = 0.2;
+// similarity of their content words (title + idea, stopwords removed, word
+// endings trimmed) reaches this. Deterministic on purpose: verification never
+// calls the model. Set from the first real title (800112, December 2026): two
+// runs word the same idea differently enough that true pairs scored 0.16 to
+// 0.34 and different ideas at most 0.11. At the earlier 0.2 with untrimmed
+// words, two true pairs were missed and the merged set carried one idea twice.
+// Check the gap again on the next real titles before trusting it widely.
+const MATCH_THRESHOLD = 0.15;
 // A run with more violating cards than this is thrown out whole rather than
 // patched: that many misses means the run did not follow the brief.
 const MAX_VIOLATING_CARDS = 2;
@@ -154,11 +159,16 @@ function gateRun(run, label) {
 function runCommonWords(cards) {
     if (cards.length < 3) return new Set();
     const counts = new Map();
-    for (const c of cards) for (const w of new Set(words(`${c.title} ${c.idea}`))) counts.set(w, (counts.get(w) ?? 0) + 1);
+    for (const c of cards) for (const w of new Set(matchWords(c))) counts.set(w, (counts.get(w) ?? 0) + 1);
     return new Set([...counts].filter(([, n]) => n > cards.length / 2).map(([w]) => w));
 }
 
-const contentWords = (card, ignore) => new Set(words(`${card.title} ${card.idea}`).filter((w) => !STOPWORDS.has(w) && !ignore.has(w)));
+// unites/unite, blinds/blind, groups/group: the same word for matching. A
+// plain ending trim, kept only when at least three letters remain.
+const trimEnding = (w) => w.replace(/'s$/, '').replace(/(ing|ed|es|s)$/, (m, _g, at) => (at >= 3 ? '' : m));
+const matchWords = (card) => words(`${card.title} ${card.idea}`).filter((w) => !STOPWORDS.has(w)).map(trimEnding);
+
+const contentWords = (card, ignore) => new Set(matchWords(card).filter((w) => !ignore.has(w)));
 
 function jaccard(A, B) {
     let both = 0;
