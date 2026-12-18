@@ -5,7 +5,7 @@ The pipeline and run order live in `docs/narration-plan.md` §13.
 Finished pairs come from `public/narration-v1.json`, the manifest the installed apps read.
 In-progress, failed and excluded rows come from the live `scripts/narration/work/` run.
 
-**637 / 642** book×voice pairs finished across 214 book(s).
+**634 / 639** book×voice pairs finished across 213 book(s).
 
 - 11: ☑ marlowe  ☑ rowan  ☑ hazel
 - 16: ☑ marlowe  ☑ rowan  ☑ hazel
@@ -97,7 +97,6 @@ In-progress, failed and excluded rows come from the live `scripts/narration/work
 - 4363: ☑ marlowe  ☑ rowan  ☑ hazel
 - 4367: ☑ marlowe  ☑ rowan  ☑ hazel
 - 5197: ☑ marlowe  ☑ rowan  ☑ hazel
-- 5200: ☑ marlowe  ☑ rowan  ☑ hazel
 - 5921: ☑ marlowe  ☑ rowan  ☑ hazel
 - 6081: ☑ marlowe  ☑ rowan  ☑ hazel
 - 6130: ☑ marlowe  ☑ rowan  ☑ hazel

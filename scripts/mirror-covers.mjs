@@ -25,6 +25,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { isWithdrawn, isOriginal } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CURATED_PATH = path.join(ROOT, 'src', 'data', 'curated.json');
@@ -87,6 +88,7 @@ async function run() {
     const byId = new Map();
     for (const b of [...all, ...vibeBooks]) {
         if (!b.id || byId.has(b.id)) continue;
+        if (isWithdrawn(b.id) || isOriginal(b.id)) continue; // never ours to fetch from gutenberg.org
         const coverUrl = b.coverUrl || `https://www.gutenberg.org/cache/epub/${b.id}/pg${b.id}.cover.medium.jpg`;
         byId.set(b.id, { ...b, coverUrl });
     }

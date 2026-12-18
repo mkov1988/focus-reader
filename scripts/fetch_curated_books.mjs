@@ -7,6 +7,7 @@
 
 import { writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 
 const PAGE_COUNT = 32;        // Gutendex returns 32 books per page → ~1024 books
 const CONCURRENCY = 4;        // Be polite to the free public API
@@ -47,7 +48,9 @@ async function fetchPage(page) {
     const res = await fetch(url);
     if (!res.ok) throw new Error(`page ${page}: HTTP ${res.status}`);
     const data = await res.json();
-    return data.results.map(mapBook);
+    // Never take a book Gutenberg marks as still copyrighted, nor one we have
+    // withdrawn (data-src/withdrawn.json).
+    return data.results.filter((b) => b.copyright !== true && !isWithdrawn(b.id)).map(mapBook);
 }
 
 async function main() {
@@ -83,6 +86,7 @@ async function main() {
     const kb = (JSON.stringify(slim).length / 1024).toFixed(1);
     console.log(`Wrote ${slim.length} books (${all.length - usable.length} skipped, no text URL) → ${OUT}`);
     console.log(`File size: ${kb} KB raw (gzip will shrink this 3-4x on the wire).`);
+    console.log('Now run node scripts/withdraw-titles.mjs: a refetch drops our own texts (data-src/originals), and that puts them back.');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

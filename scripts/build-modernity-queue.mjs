@@ -49,7 +49,9 @@ const CORE_STORY = [
   // canon promoted from ranks 101-300 (raw downloads undersell these)
   { id: '23', register: 'testimony' }, { id: '86' }, { id: '4300' },
   { id: '3207', format: 'stack' }, { id: '209' }, { id: '829', also: ['17157'] },
-  { id: '8800' }, { id: '5200' }, { id: '16' },
+  // 9000002 is our own Metamorphosis translation (data-src/originals); it
+  // replaced 5200, a copyrighted translation withdrawn 2026-12-14.
+  { id: '8800' }, { id: '9000002' }, { id: '16' },
   { id: '205', format: 'stack' }, { id: '18857' }, { id: '36034' },
   { id: '1952' }, { id: '103' }, { id: '27673' }, { id: '1837' },
   { id: '2527' }, { id: '45' }, { id: '135' }, { id: '14244' },

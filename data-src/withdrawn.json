@@ -1,0 +1,36 @@
+{
+  "_comment": "Books withdrawn from everything we bundle and serve because their text is still under copyright. Gutenberg hosts them with the rights holder's permission, which does not extend to us. Evidence per title is in data-src/rights-src.json (flag gutenberg-copyrighted). Read by scripts/lib/withdrawn.mjs: the generators skip these ids, scripts/withdraw-titles.mjs prunes them from committed outputs, and export-native.mjs and deploy-pages.mjs refuse to ship any of them. functions/books, functions/covers and functions/audio carry the same list inline (withdraw-titles.mjs --check verifies they agree). Adding an id here is a deliberate withdrawal: run node scripts/withdraw-titles.mjs, then the steps it prints.",
+  "ids": {
+    "79": {
+      "title": "Terminal Compromise",
+      "author": "Winn Schwartau",
+      "reason": "1991 novel, author living; Gutenberg record says Copyrighted",
+      "withdrawn": "2026-12-14"
+    },
+    "2488": {
+      "title": "Twenty Thousand Leagues Under the Seas: An Underwater Tour of the World",
+      "author": "Jules Verne",
+      "reason": "Frederick Paul Walter translation (translator died 2024); Gutenberg record says Copyrighted. The public-domain Mercier translation, 164, stays.",
+      "withdrawn": "2026-12-14"
+    },
+    "5200": {
+      "title": "Metamorphosis",
+      "author": "Franz Kafka",
+      "reason": "David Wyllie 2002 translation; Gutenberg record says Copyrighted. Replaced by our own translation from the public-domain German, 9000002 (data-src/originals).",
+      "withdrawn": "2026-12-14",
+      "replacedBy": "9000002"
+    },
+    "34318": {
+      "title": "Life Blood",
+      "author": "Thomas Hoover",
+      "reason": "Modern novel; Gutenberg record says Copyrighted",
+      "withdrawn": "2026-12-14"
+    },
+    "34323": {
+      "title": "The Samurai Strategy",
+      "author": "Thomas Hoover",
+      "reason": "Modern novel; Gutenberg record says Copyrighted",
+      "withdrawn": "2026-12-14"
+    }
+  }
+}

@@ -20,13 +20,16 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, renameSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isOriginal, stageOriginals } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = (process.env.BOOK_BASE || 'https://focus-reader-48z.pages.dev').replace(/\/+$/, '');
 const plane = JSON.parse(readFileSync(path.join(ROOT, 'scripts', 'deploy-data-plane.json'), 'utf8'));
 
 const jobs = [
-    ...plane.books.map((id) => ({ url: `${BASE}/books/${id}.txt`, out: path.join(ROOT, 'public', 'books', `${id}.txt`), type: 'text/plain' })),
+    // Originals (data-src/originals) are staged from the repo below, not
+    // fetched: a new one is not on production until this deploy puts it there.
+    ...plane.books.filter((id) => !isOriginal(id)).map((id) => ({ url: `${BASE}/books/${id}.txt`, out: path.join(ROOT, 'public', 'books', `${id}.txt`), type: 'text/plain' })),
     ...plane.covers.map((id) => ({ url: `${BASE}/covers/${id}.webp`, out: path.join(ROOT, 'public', 'covers', `${id}.webp`), type: 'image' })),
 ];
 mkdirSync(path.join(ROOT, 'public', 'books'), { recursive: true });
@@ -64,6 +67,9 @@ await Promise.all(Array.from({ length: 24 }, async () => {
 }));
 
 console.log(`fetched ${done - skipped}, already present ${skipped}, of ${jobs.length} (${plane.books.length} books, ${plane.covers.length} covers)`);
+const staged = stageOriginals();
+if (staged.length) console.log(`staged ${staged.length} original(s) from data-src/originals: ${staged.join(', ')}`);
+
 if (failures.length) {
     console.error(`\n${failures.length} FAILED — refusing a deploy that would drop production content:`);
     for (const f of failures.slice(0, 20)) console.error('  ' + f);

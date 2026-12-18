@@ -21,10 +21,22 @@
  * HEAD fell through to the SPA fallback and answered 200 text/html, which made
  * curl -I report long-tail books as present-but-HTML.
  */
+// Withdrawn books: still under copyright, so never served from any door, even
+// while a static copy or an R2 object still exists. Keep in sync with
+// data-src/withdrawn.json (node scripts/withdraw-titles.mjs --check verifies).
+const WITHDRAWN = new Set(['79', '2488', '5200', '34318', '34323']);
+
 export async function onRequest(ctx) {
     const method = ctx.request.method;
     if (method !== 'GET' && method !== 'HEAD') {
         return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+    }
+
+    if (WITHDRAWN.has(String(ctx.params.id ?? '').replace(/\.txt$/, ''))) {
+        return new Response(method === 'HEAD' ? null : 'Not found', {
+            status: 404,
+            headers: { 'Access-Control-Allow-Origin': '*' },
+        });
     }
 
     // SPA fallback gotcha: ASSETS answers a MISSING file with index.html and

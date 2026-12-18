@@ -17,6 +17,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWithdrawn, isOriginal } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CURATED_PATH = path.join(ROOT, 'src', 'data', 'curated.json');
@@ -63,6 +64,7 @@ async function resolve(entry) {
     const author = lastName(entry.author);
     const candidates = (data.results || [])
         .filter((b) => pickTextUrl(b.formats || {}))
+        .filter((b) => b.copyright !== true && !isWithdrawn(b.id))
         .filter((b) => {
             const t = norm(b.title);
             const titleOk = t === want || t.includes(want) || want.includes(t);
@@ -86,7 +88,10 @@ async function resolve(entry) {
 
 async function main() {
     const curated = JSON.parse(await readFile(CURATED_PATH, 'utf8'));
-    const dead = curated.filter((b) => b.id && !existsSync(path.join(BOOKS_DIR, `${b.id}.txt`)));
+    // An original (data-src/originals) has no Gutenberg edition: never "repair"
+    // it, or Metamorphosis 9000002 would be swapped back to the copyrighted 5200.
+    // Stage it instead (scripts/lib/withdrawn.mjs stageOriginals).
+    const dead = curated.filter((b) => b.id && !isOriginal(b.id) && !existsSync(path.join(BOOKS_DIR, `${b.id}.txt`)));
     console.log(`Dead (unmirrored) curated entries: ${dead.length}\n`);
 
     let fixed = 0;

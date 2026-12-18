@@ -20,6 +20,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CURATED_PATH = path.join(ROOT, 'src', 'data', 'curated.json');
@@ -200,7 +201,7 @@ async function fetchShelf(shelf, pages = 2) {
         const byId = new Map(data.results.map((b) => [String(b.id), mapRaw(b)]));
         for (const id of shelf.ids.map(String)) {
             const m = byId.get(id);
-            if (m && m.textUrl) out.push(m);
+            if (m && m.textUrl && !isWithdrawn(id)) out.push(m);
         }
         return out;
     }
@@ -209,6 +210,8 @@ async function fetchShelf(shelf, pages = 2) {
     for (let p = 0; p < pages && url; p++) {
         const data = await getJson(url);
         for (const b of data.results) {
+            // Still-copyrighted and withdrawn books never make a shelf or a hero row.
+            if (b.copyright === true || isWithdrawn(b.id)) continue;
             const m = mapRaw(b);
             if (m.textUrl) out.push(m);
         }
@@ -298,7 +301,7 @@ async function main() {
     await writeFile(OUT_PATH, JSON.stringify(out));
     const grand = out.reduce((n, v) => n + v.hero.length + v.shelves.reduce((m, s) => m + s.books.length, 0), 0);
     console.log(`\nWrote ${OUT_PATH}  (${out.length} vibes, ${grand} books${ONLY ? `; rebuilt only "${ONLY}"` : ''})`);
-    console.log('Next: run mirror-covers.mjs to mirror the covers, then set VITE_COVER_BASE.');
+    console.log('Next: node scripts/withdraw-titles.mjs (puts our own texts, data-src/originals, back on their vibe shelves), then mirror-covers.mjs for the covers.');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

@@ -22,6 +22,10 @@
  * a Gutenberg id never changes); CORS wildcard on 200 and 404.
  */
 const ID_SHAPE = /^\d+\.webp$/;
+// Withdrawn books: still under copyright, so never served from any door, even
+// while a static copy or an R2 object still exists. Keep in sync with
+// data-src/withdrawn.json (node scripts/withdraw-titles.mjs --check verifies).
+const WITHDRAWN = new Set(['79', '2488', '5200', '34318', '34323']);
 
 export async function onRequest(ctx) {
     const method = ctx.request.method;
@@ -29,15 +33,17 @@ export async function onRequest(ctx) {
         return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
     }
 
-    const asset = await ctx.env.ASSETS.fetch(ctx.request);
-    const assetType = asset.headers.get('content-type') || '';
-    if (asset.ok && !assetType.includes('text/html')) return asset;
-
     const notFound = () => new Response(method === 'HEAD' ? null : 'Not found', {
         status: 404,
         headers: { 'Access-Control-Allow-Origin': '*' },
     });
     const id = String(ctx.params.id ?? '');
+    if (WITHDRAWN.has(id.replace(/\.webp$/, ''))) return notFound();
+
+    const asset = await ctx.env.ASSETS.fetch(ctx.request);
+    const assetType = asset.headers.get('content-type') || '';
+    if (asset.ok && !assetType.includes('text/html')) return asset;
+
     // Strict shape: this door serves covers, not the bucket.
     if (!ID_SHAPE.test(id)) return notFound();
 

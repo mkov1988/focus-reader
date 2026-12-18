@@ -29,6 +29,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWithdrawn, ORIGINAL_IDS } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = (process.env.BOOK_BASE || 'https://focus-reader-48z.pages.dev').replace(/\/+$/, '');
@@ -124,6 +125,11 @@ if (covers.errs.length || extraBooks.errs.length) {
 }
 
 for (const id of extraBooks.found) bookIds.add(String(id));
+// Withdrawn ids never return to the plane, even while production still serves
+// them; originals always belong in it (they are staged from data-src, not probed).
+for (const id of [...bookIds]) if (isWithdrawn(id)) bookIds.delete(id);
+for (const id of ORIGINAL_IDS) bookIds.add(id);
+covers.found = covers.found.filter((id) => !isWithdrawn(id));
 const num = (a) => a.map(Number).sort((x, y) => x - y).map(String);
 const out = {
     comment: 'Static data plane a deploy must carry, frozen by scripts/freeze-data-plane.mjs probing production. books = curated+vibes union plus production statics not in the R2 mirror; covers = exactly the .webp files production serves. Regenerate deliberately (data-plane-freeze.yml) when the curated set changes — never trim to make a deploy pass: a Pages deploy REPLACES the site and covers have no R2 fallback.',

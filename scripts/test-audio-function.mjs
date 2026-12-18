@@ -20,6 +20,9 @@ const check = (label, cond, detail = '') => {
 const STORE = {
     'audio/84/marlowe/seg-000.opus': { body: 'opus-bytes', size: 10 },
     'audio/84/marlowe/timing-v1.json': { body: '{"v":1}', size: 7 },
+    // Still in the bucket until it is purged, but withdrawn (data-src/withdrawn.json).
+    'audio/5200/marlowe/seg-000.opus': { body: 'withdrawn', size: 9 },
+    'audio/5200/marlowe/timing-v1.json': { body: '{"v":1}', size: 7 },
 };
 const ctx = (method, rel) => ({
     request: { method },
@@ -49,6 +52,10 @@ const ctx = (method, rel) => ({
 for (const bad of ['84/marlowe/../../books/84', '84/Marlowe/seg-000.opus', '84/marlowe/seg-0000.opus', 'x/marlowe/seg-000.opus', '84/marlowe/anything.txt', '84/marlowe/timing-v2.json']) {
     const res = await onRequest(ctx('GET', bad));
     check(`GET bad shape "${bad}": 404`, res.status === 404);
+}
+for (const rel of ['5200/marlowe/seg-000.opus', '5200/marlowe/timing-v1.json']) {
+    const res = await onRequest(ctx('GET', rel));
+    check(`GET withdrawn "${rel}": 404 with CORS`, res.status === 404 && res.headers.get('Access-Control-Allow-Origin') === '*');
 }
 {
     const res = await onRequest(ctx('POST', '84/marlowe/seg-000.opus'));

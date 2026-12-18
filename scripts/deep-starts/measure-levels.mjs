@@ -68,6 +68,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
 import { loadPaceModel, paceEstimate } from './pace-model.mjs';
+import { isOriginal, originalTextPath } from '../lib/withdrawn.mjs';
 
 const SELF = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(SELF), '..', '..');
@@ -172,6 +173,9 @@ function syllables(w) {
 }
 
 async function fetchText(id) {
+    // An original (data-src/originals) is read from its file in the repo:
+    // the same bytes the site serves, and measurable before it is deployed.
+    if (isOriginal(id)) return readFileSync(originalTextPath(id), 'utf8');
     for (let attempt = 0; attempt < 4; attempt += 1) {
         try {
             const res = await fetch(`${BASE}${encodeURIComponent(id)}.txt`);

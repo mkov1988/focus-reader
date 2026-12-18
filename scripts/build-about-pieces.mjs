@@ -40,6 +40,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWithdrawn } from './lib/withdrawn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VERSION = 'about-v3';
@@ -80,6 +81,7 @@ let books = 0;
 const tally = { hook: 0, era: 0, voice: 0, tags: 0, words: 0, language: 0, chapters: 0, lang: 0, pace: 0, pacing: 0, cast: 0, parts: 0, ownParts: 0, themes: 0 };
 for (const id of new Set([...Object.keys(meta), ...Object.keys(levels)])) {
     if (!/^\d+$/.test(id)) continue;
+    if (isWithdrawn(id)) continue; // data-src/withdrawn.json: never described as reachable
     const m = meta[id] ?? {};
     const l = levels[id] ?? {};
     const entry = {};

@@ -105,6 +105,14 @@ Two narration-specific rules:
 2. **Editions, translations, and introductions carry their own copyright.**
    Original words are free; a modern translation, introduction, or footnotes
    can be independently copyrighted. Old works and old translations are safe.
+   Applied 2026-12-14: the five titles Gutenberg itself marks as copyrighted
+   are withdrawn from the app, the data and the live site
+   (`data-src/withdrawn.json`; old Pages deployments keep their own copies at
+   their hash addresses until deleted, see scripts/README.md), and Kafka's
+   Metamorphosis now ships as our own translation from the German
+   (`data-src/originals/`). Per-title evidence for the rest of the hot set
+   (author and translator dates) is in `data-src/rights-src.json`
+   (`scripts/fetch-rights.mjs`); its flags are evidence, not verdicts.
 3. **Server access policy.** Gutenberg discourages bulk crawling and blocks
    IPs. Mirror from an official mirror site at a gentle rate. Operational,
    not copyright, but it gates the build step.
@@ -174,4 +182,6 @@ trademark license at all) remains an option as a premium source.
 
 Every bundled book entry carries its gutenberg.org source URL
 (`Focus Reader Android/src/data/catalog.json` and `vibes.json`), so the
-title list for lawyer review can be generated on demand.
+title list for lawyer review can be generated on demand. Our own texts are
+the exception: they are served from our origin, and `data-src/originals/`
+records each one's source edition and how it was made.

@@ -18,6 +18,7 @@
 // missing all book text and covers. Counts live in scripts/deploy-manifest.json.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { WITHDRAWN, stageOriginals } from './lib/withdrawn.mjs'
 
 const PROJECT = 'focus-reader'
 // The project's pages.dev host (the Android app's SERVING_ORIGIN).
@@ -64,6 +65,17 @@ if (existsSync('data-src/summaries')) {
   }
 }
 
+// Our own texts (data-src/originals) are committed, not mirrored: copy them
+// into public/books so the build carries them.
+try {
+  const staged = stageOriginals()
+  if (staged.length) console.log(`Staged original(s): ${staged.join(', ')}`)
+} catch (err) {
+  revert()
+  console.error(err.message)
+  process.exit(1)
+}
+
 // Build with the bumped version baked in. If it fails, roll the version back so
 // a broken build doesn't burn a number.
 const build = sh('npm', ['run', 'build'])
@@ -99,6 +111,15 @@ if (books < manifest.minBooks || covers < manifest.minCovers || missing.length) 
   process.exit(1)
 }
 console.log(`Content guard OK: ${books} books, ${covers} covers, ${mustExist.join(', ')} present`)
+
+// Withdrawn books (data-src/withdrawn.json: still under copyright) must not
+// ship, even from a desk whose public/ still holds an old copy.
+const shipped = [...WITHDRAWN].flatMap((id) => [`dist/books/${id}.txt`, `dist/covers/${id}.webp`]).filter((f) => existsSync(f))
+if (shipped.length) {
+  revert()
+  console.error(`Refusing to deploy withdrawn files (data-src/withdrawn.json): ${shipped.join(', ')}. Run node scripts/withdraw-titles.mjs (it deletes them from public/) and deploy again.`)
+  process.exit(1)
+}
 
 // --branch=main targets the production branch so it lands on the main
 // *.pages.dev URL regardless of the local git branch name. Any other branch

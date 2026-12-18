@@ -1,0 +1,17 @@
+{
+  "_comment": "Books whose text is ours, not Project Gutenberg's. Each text lives next to this file as <id>.txt and is staged into public/books by scripts/lib/withdrawn.mjs stageOriginals() (called by fetch-data-plane.mjs and deploy-pages.mjs). Ids start at 9000001, far above Gutenberg's numbering (9000001 is Hagakure, kept in data-src/hagakure-src.json and not listed here; the next free id is 9000003), and stay numeric because the covers, audio and data-plane code accept digits only. See README.md here.",
+  "books": {
+    "9000002": {
+      "title": "Metamorphosis",
+      "author": "Franz Kafka",
+      "language": "en",
+      "kind": "translation",
+      "source": "Die Verwandlung, Kurt Wolff Verlag, Leipzig, 1917 printing (public domain; Kafka died 1924), as transcribed in Gutenberg ebook 22367",
+      "made": "2026-12-14",
+      "replaces": "5200",
+      "vibes": [{ "key": "mindbreakers", "shelf": "Horror tales" }],
+      "downloadCount": 23697,
+      "downloadCountNote": "Not a real count: 5200's Gutendex count, kept so the book holds the same place in download-ranked lists. The app uses downloads only for sorting."
+    }
+  }
+}
