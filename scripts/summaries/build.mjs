@@ -46,7 +46,7 @@
  *
  * Manifest (v 1): { v, generatedAt, titles: [ { id, slug, title, shelfTitle,
  * fullTitle, author, textUrl, words, sha256, cards, form, sections, status,
- * checked, hidden, rights, faith, buyUrl, rank } ] }, sorted by rank
+ * checked, hidden, rights, faith, buyUrl, rank, vibe } ] }, sorted by rank
  * ascending, null ranks last, ties by id. generatedAt moves only when the
  * titles do, so a rebuild that changes nothing leaves both files byte for
  * byte as they were (a deploy rebuilds them and must not dirty the tree).
@@ -55,13 +55,14 @@
  * as that text, form 'long', and its sections are counted; the cards stay in
  * the card file as the short form. A long read that breaks a rule is an
  * error by name before any file is written. shelfTitle is the only name an
- * app may show for a title (Key Ideas from ..., LEGAL.md).
+ * app may show for a title (Key Ideas from ..., LEGAL.md). vibe is the app's
+ * vibe page the title is listed on (lib.mjs vibeOf), or null for search only.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync, unlinkSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
-import { resolvePaths, arg, loadSource, renderText, renderLongText, checkLong, shelfTitle, gateScan, slugify, shortTitle, readJson, ID_BASE, PATHS } from './lib.mjs';
+import { resolvePaths, arg, loadSource, renderText, renderLongText, checkLong, shelfTitle, gateScan, slugify, shortTitle, readJson, vibeKeys, vibeOf, ID_BASE, PATHS } from './lib.mjs';
 
 const SHIPPED_STATUSES = new Set(['ok', 'needs-check']);
 
@@ -183,13 +184,30 @@ if (existsSync(paths.long)) {
 const orphanHidden = hidden.filter((id) => !shipped.some((s) => s.entry.id === id));
 if (orphanHidden.length) console.log(`hidden with no shipped card file (kept in the list): ${orphanHidden.join(', ')}`);
 
+// Each title's vibe page, checked before any file is written.
+{
+    let keys;
+    try {
+        keys = vibeKeys();
+    } catch (err) {
+        fail(`${PATHS.vibes}: unreadable (${err.message})`);
+    }
+    for (const s of shipped) {
+        try {
+            s.vibe = vibeOf(s.entry, keys);
+        } catch (err) {
+            fail(`${paths.source}: ${err.message}`);
+        }
+    }
+}
+
 // ── Render, gate, write texts. ──────────────────────────────────────────────
 mkdirSync(paths.textDir, { recursive: true });
 let tp = null;          // the real reader tokenizer, loaded on first use (transpiles src/utils/*.ts)
 const titles = [];
 const written = new Set();
 const gateFailed = [];
-for (const { entry, card, long } of shipped) {
+for (const { entry, card, long, vibe } of shipped) {
     const id = entry.id;
     const isHidden = hiddenSet.has(id);
     let words = 0;
@@ -236,6 +254,7 @@ for (const { entry, card, long } of shipped) {
         faith: entry.faith === true,
         buyUrl: entry.amazon_url ?? null,
         rank: entry.rank ?? null,
+        vibe,
     });
 }
 

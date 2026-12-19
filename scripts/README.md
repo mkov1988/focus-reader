@@ -175,7 +175,7 @@ $0.20 a title, half on the Batch API); everything else is offline.
 
 | Step | Command | Notes |
 |---|---|---|
-| 0 | `data-src/summaries-src.json` | the title list (authored; append new titles, never renumber) |
+| 0 | `data-src/summaries-src.json` | the title list (authored; append new titles, never renumber). An entry's `vibe` (a vibe page key, such as `levelheads`) is the page the app lists it on; with none it is found by search only. Titles never go on the app's front page (Michael, 2026-12-19) |
 | 1 | `npm run summaries:generate -- --pilot=5` (or `--ids=…`, `--all`, `--batch`) | two model runs per title → `scripts/summaries/work/<id>/run-*.json` (resumable). Public-domain titles are fed their full stripped text and never written from memory |
 | 2 | `npm run summaries:verify -- --ids=…` | mechanical gates + cross-run consensus → `data-src/summaries/<id>.json` and `../SUMMARIES-CHECKLIST.md`, the hard-copy spot-check list. Set `"checked": true` in a card file once a title is checked; verify then leaves it alone, as it does a card file whose run files are gone (work/ is scratch), so a fresh clone cannot wipe verified cards |
 | 3 | `npm run summaries:build` (`-- --hide=800003` pulls a title) | renders `public/summaries/<id>.txt`, writes `public/summaries-v1.json` (served with a short cache: the kill switch) and `src/data/summaries.json` |

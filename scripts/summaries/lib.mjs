@@ -40,6 +40,7 @@ export const PATHS = {
     native: path.join(ROOT, 'src', 'data', 'summaries.json'),        // export:native copies this into the Android app (committed)
     checklist: path.join(ROOT, 'SUMMARIES-CHECKLIST.md'),            // the hard-copy spot-check ledger (committed)
     booksDir: path.join(ROOT, 'public', 'books'),                    // mirrored public-domain texts, if present
+    vibes: path.join(ROOT, 'src', 'data', 'vibes.json'),             // the app's vibe pages (build-vibes): a title's `vibe` names one
 };
 export const SERVING_ORIGIN = 'https://focus-reader-48z.pages.dev';
 export const MODEL = 'claude-opus-5-5';
@@ -120,6 +121,25 @@ export function selectEntries(src, argv = process.argv) {
     if (pilot > 0) return src.titles.slice(0, pilot);
     if (flag('all', argv)) return src.titles;
     throw new Error('Pass --ids=800003,800006 | --pilot=5 | --all');
+}
+
+/** The keys of the app's vibe pages (cozy, levelheads, ...). */
+export function vibeKeys(file = PATHS.vibes) {
+    return JSON.parse(readFileSync(file, 'utf8')).map((v) => v.key);
+}
+
+/**
+ * The vibe page a title is listed on in the app (summaries-src `vibe`), or
+ * null: a title with none is found by search only. Titles are kept off the
+ * app's front page (Michael, 2026-12-19). An unknown key is an error by
+ * name, so a typo cannot quietly leave a title on no page.
+ */
+export function vibeOf(entry, keys) {
+    if (entry.vibe === undefined || entry.vibe === null) return null;
+    if (typeof entry.vibe !== 'string' || !keys.includes(entry.vibe)) {
+        throw new Error(`${entry.id}: vibe ${JSON.stringify(entry.vibe)} is not a vibe page (${keys.join(', ')})`);
+    }
+    return entry.vibe;
 }
 
 export const slugify = (s) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()

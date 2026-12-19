@@ -23,7 +23,7 @@ import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS, checkLong } from './lib.mjs';
+import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS, checkLong, vibeKeys, vibeOf } from './lib.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
@@ -53,6 +53,17 @@ const src = loadSource(PATHS.source);
 for (const id of IDS) check(`fixture: ${id} is in the committed title list`, src.byId.has(id));
 check('fixture: 800006 is public domain with a Gutenberg id', src.byId.get(PUBLIC_DOMAIN_ID)?.rights === 'public_domain_us' && Boolean(src.byId.get(PUBLIC_DOMAIN_ID)?.gutenberg_id));
 check('fixture: 800003 is in copyright', src.byId.get(800003)?.rights === 'in_copyright');
+// A title's vibe page (lib.mjs vibeOf): a real page key, or none at all.
+{
+    const keys = vibeKeys();
+    check('vibe: the app has a Level Heads page', keys.includes('levelheads'), keys.join(','));
+    check('vibe: a page key passes through', vibeOf({ id: 1, vibe: 'levelheads' }, keys) === 'levelheads');
+    check('vibe: no vibe is null (search only)', vibeOf({ id: 1 }, keys) === null && vibeOf({ id: 1, vibe: null }, keys) === null);
+    let threw = '';
+    try { vibeOf({ id: 1, vibe: 'level-heads' }, keys); } catch (err) { threw = err.message; }
+    check('vibe: an unknown key is an error by name', /level-heads/.test(threw), threw);
+    check('vibe: every committed vibe names a page', src.all.every((e) => { try { vibeOf(e, keys); return true; } catch { return false; } }));
+}
 
 const tmp = mkdtempSync(path.join(os.tmpdir(), 'summaries-test-'));
 const work = path.join(tmp, 'work');
