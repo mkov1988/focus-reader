@@ -73,7 +73,7 @@ jobs:
         run: |
           mkdir -p /tmp/texts
           for id in $(echo "${{ github.event.inputs.ids }}" | tr ',' ' '); do
-            curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${id}.txt" -o "/tmp/texts/${id}.txt" || echo "::warning::${id}: fetch failed"
+            curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "$(bash scripts/narration/ci/text-url.sh "${id}")" -o "/tmp/texts/${id}.txt" || echo "::warning::${id}: fetch failed"
           done
           node scripts/narration/plan.mjs --ids="${{ github.event.inputs.ids }}" --text-dir=/tmp/texts || true
       - name: Build matrices
@@ -161,7 +161,7 @@ jobs:
       - name: Fetch text + plan
         run: |
           mkdir -p /tmp/texts
-          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "$(bash scripts/narration/ci/text-url.sh "${{ matrix.id }}")" -o "/tmp/texts/${{ matrix.id }}.txt"
           node scripts/narration/plan.mjs --ids="${{ matrix.id }}" --text-dir=/tmp/texts
       - name: Synthesize shard
         run: python scripts/narration/synth.py --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}" --unit-stride="${{ matrix.shard }}"
@@ -222,7 +222,7 @@ jobs:
       - name: Fetch text + plan
         run: |
           mkdir -p /tmp/texts
-          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://focus-reader-48z.pages.dev/books/${{ matrix.id }}.txt" -o "/tmp/texts/${{ matrix.id }}.txt"
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "$(bash scripts/narration/ci/text-url.sh "${{ matrix.id }}")" -o "/tmp/texts/${{ matrix.id }}.txt"
           node scripts/narration/plan.mjs --ids="${{ matrix.id }}" --text-dir=/tmp/texts
       - name: Download shard WAVs
         # Not actions/download-artifact: its cross-run listing stops at the

@@ -58,6 +58,7 @@ export const LIMITS = {
         minSections: 8, maxSections: 20,
         maxTitleWords: 10,
         maxSectionWords: 450,       // one section's paragraphs
+        maxNoteWords: 20,           // a section's plain line on the app's book page
         maxTotalWords: 4500,        // section titles + paragraphs over the whole read, not counting the frame
     },
 };
@@ -275,7 +276,57 @@ export function renderText(entry, verified) {
  */
 export const shelfTitle = (entry) => `Key Ideas from ${shortTitle(entry.title)}`;
 
-/** Violations for one long read ({ about, sections: [{ title, paragraphs: [string] }] }): [] when clean. */
+/** The app's twelve moods (scripts/deep-starts/check-lean.mjs TAGS; keep the two the same). */
+export const MOOD_TAGS = ['cozy', 'adventurous', 'grim', 'romantic', 'funny', 'eerie', 'contemplative', 'thrilling', 'tragic', 'whimsical', 'philosophical', 'pastoral'];
+/** The book page fields a long read may carry, and their caps (the deep pass's own: read-books.mjs). */
+export const PAGE_LIMITS = { hookWords: 25, eraWords: 6, pacingWords: 40, minTags: 2, maxTags: 4, minThemes: 3, maxThemes: 5, themeWords: 3 };
+
+/**
+ * What the app's book page (the pickup page) says about a title: `page` of a
+ * long read. hook, one sentence on what it is; era, where and when in six
+ * words; tags, two to four of the twelve moods; pacing, one sentence on how
+ * it reads (no hours or minutes: the page never shows them); themes, three
+ * to five words; language and pace, 1 to 5, only where measured
+ * (scripts/deep-starts/measure-levels.mjs and pace-model.mjs), never by eye.
+ * Returns violations like checkLong.
+ */
+export function checkPage(page) {
+    const P = PAGE_LIMITS;
+    if (page === undefined) return [];
+    if (!page || typeof page !== 'object' || Array.isArray(page)) return [{ rule: 'page', detail: 'not an object' }];
+    const v = [];
+    const known = new Set(['hook', 'era', 'tags', 'pacing', 'themes', 'language', 'pace', 'measured']);
+    for (const k of Object.keys(page)) if (!known.has(k)) v.push({ rule: 'page', detail: `unknown field ${k}` });
+    const str = (k, max, required) => {
+        const x = page[k];
+        if (x === undefined && !required) return;
+        if (typeof x !== 'string' || !x.trim() || wordCount(x) > max) v.push({ rule: `page-${k}`, detail: `missing or over ${max} words` });
+    };
+    str('hook', P.hookWords, true);
+    str('era', P.eraWords, false);
+    str('pacing', P.pacingWords, false);
+    if (page.tags !== undefined && (!Array.isArray(page.tags) || page.tags.length < P.minTags || page.tags.length > P.maxTags || page.tags.some((t) => !MOOD_TAGS.includes(t)))) {
+        v.push({ rule: 'page-tags', detail: `${P.minTags} to ${P.maxTags} of ${MOOD_TAGS.join(', ')}` });
+    }
+    if (page.themes !== undefined && (!Array.isArray(page.themes) || page.themes.length < P.minThemes || page.themes.length > P.maxThemes
+        || page.themes.some((t) => typeof t !== 'string' || !t.trim() || wordCount(t) > P.themeWords))) {
+        v.push({ rule: 'page-themes', detail: `${P.minThemes} to ${P.maxThemes} themes of at most ${P.themeWords} words` });
+    }
+    for (const k of ['language', 'pace']) {
+        if (page[k] !== undefined && !(Number.isInteger(page[k]) && page[k] >= 1 && page[k] <= 5)) v.push({ rule: `page-${k}`, detail: 'an integer 1 to 5' });
+    }
+    if ((page.language !== undefined || page.pace !== undefined) && (typeof page.measured !== 'string' || !page.measured.trim())) {
+        v.push({ rule: 'page-measured', detail: 'a language or pace level needs `measured`: how it was measured' });
+    }
+    if (page.pacing && /\b(hours?|minutes?|mins?)\b/i.test(page.pacing)) v.push({ rule: 'page-pacing', detail: 'no hours or minutes on the page' });
+    const all = [page.hook, page.era, page.pacing, ...(Array.isArray(page.themes) ? page.themes : [])].filter((x) => typeof x === 'string').join('\n');
+    if (QUOTE_RE.test(all)) v.push({ rule: 'page-quotation', detail: 'quotation marks' });
+    if (/gutenberg/i.test(all)) v.push({ rule: 'page-gutenberg', detail: 'the word Gutenberg' });
+    for (const { name, re } of GATE_PATTERNS) if (re.test(all)) v.push({ rule: `page-gate-${name}`, detail: name });
+    return v;
+}
+
+/** Violations for one long read ({ about, sections: [{ title, paragraphs: [string], note? }], page? }): [] when clean. */
 export function checkLong(long) {
     const L = LIMITS.long;
     if (!long || typeof long !== 'object' || Array.isArray(long)) return [{ rule: 'shape', detail: 'not an object' }];
@@ -297,14 +348,39 @@ export function checkLong(long) {
         if (STRUCTURE_RE.test(s.title)) v.push({ rule: 'structure', detail: `section ${i + 1} title walks the book's structure: ${s.title}` });
         if (n > L.maxSectionWords) v.push({ rule: 'section-length', detail: `section ${i + 1}: ${n} words` });
         if (s.paragraphs.some((p) => /\n/.test(p) || /^\s*[-*•#]/.test(p))) v.push({ rule: 'markup', detail: `section ${i + 1}: a paragraph holds a line break, list or heading markup` });
+        if (s.note !== undefined && (typeof s.note !== 'string' || !s.note.trim() || wordCount(s.note) > L.maxNoteWords)) v.push({ rule: 'note', detail: `section ${i + 1}: note missing or over ${L.maxNoteWords} words` });
     });
+    // A note under every section's title on the book page, or under none.
+    const noted = sections.filter((s) => s.note !== undefined).length;
+    if (noted > 0 && noted < sections.length) v.push({ rule: 'note', detail: `${noted} of ${sections.length} sections have a note: all or none` });
     if (total > L.maxTotalWords) v.push({ rule: 'total-words', detail: `${total} words` });
     const titles = sections.map((s) => s.title.trim().toLowerCase());
     if (new Set(titles).size !== titles.length) v.push({ rule: 'duplicate-title', detail: 'two sections share a title' });
-    const all = [long.about, ...sections.flatMap((s) => [s.title, ...s.paragraphs])].join('\n');
+    const all = [long.about, ...sections.flatMap((s) => [s.title, ...s.paragraphs, s.note ?? ''])].join('\n');
     if (QUOTE_RE.test(all)) v.push({ rule: 'quotation', detail: 'quotation marks' });
     for (const { name, re } of GATE_PATTERNS) if (re.test(all)) v.push({ rule: `gate-${name}`, detail: name });
+    v.push(...checkPage(long.page));
     return v;
+}
+
+/**
+ * The app's parts for a long read: where each section's heading starts in
+ * the rendered text, as a word index in the reader's own token space (the
+ * same parseText the app runs), with the section's title and note. Throws
+ * when a heading cannot be found where the renderer put it.
+ */
+export function longParts(text, long, tp) {
+    let from = 0;
+    return long.sections.map((s, i) => {
+        const heading = `${i + 1}. ${s.title.trim()}`;
+        const at = text.indexOf(`\n\n${heading}\n`, from);
+        if (at < 0) throw new Error(`section ${i + 1}: heading not found in the rendered text`);
+        from = at + 2;
+        const startIndex = tp.parseText(text.slice(0, from)).tokens.length;
+        const word = tp.parseText(text).tokens[startIndex]?.word;
+        if (word !== `${i + 1}.`) throw new Error(`section ${i + 1}: word ${startIndex} is ${JSON.stringify(word)}, not its heading`);
+        return { startIndex, label: s.title.trim(), ...(s.note ? { note: s.note.trim() } : {}) };
+    });
 }
 
 /** The reading-view text for a title's long read: the same frame as renderText, sections in place of cards. */

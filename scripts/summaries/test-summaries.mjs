@@ -23,7 +23,8 @@ import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS, checkLong, vibeKeys, vibeOf } from './lib.mjs';
+import { LIMITS, RUNS, QUOTE_RE, gateScan, sharedNgrams, loadSource, PATHS, checkLong, checkPage, longParts, MOOD_TAGS, vibeKeys, vibeOf } from './lib.mjs';
+import { loadTextProcessing } from '../lib/load-ts.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..', '..');
@@ -268,6 +269,23 @@ try {
         check('long: the fixture passes checkLong', checkLong(longRead).length === 0, JSON.stringify(checkLong(longRead)));
         check('long: checkLong names a quotation', checkLong({ ...longRead, sections: [{ title: 'A', paragraphs: ['He said \u201cno\u201d.'] }, ...longRead.sections.slice(1)] }).some((x) => x.rule === 'quotation'));
         check('long: checkLong names a read over the word cap', checkLong({ ...longRead, sections: Array.from({ length: LIMITS.long.maxSections }, (_, i) => ({ title: `Title ${i} here`, paragraphs: Array.from({ length: 20 }, () => para) })) }).some((x) => x.rule === 'total-words'));
+        // The book page (checkPage) and a note per section: what the app's pickup page shows.
+        const page = { hook: 'A short practical book on how wealth follows from a settled habit of mind.', era: 'The United States, 1910', tags: ['contemplative', 'philosophical'], pacing: 'Short sections, each one idea.', themes: ['Wealth', 'Habit', 'Belief'], pace: 3, measured: 'pace-model.mjs' };
+        const noted = { ...longRead, page, sections: longRead.sections.map((s, i) => ({ ...s, note: `What idea ${i + 1} says, in one line.` })) };
+        check('page: the fixture page and notes pass checkLong', checkLong(noted).length === 0, JSON.stringify(checkLong(noted)));
+        check('page: no page at all is fine', checkPage(undefined).length === 0);
+        check('page: a hook is required', checkPage({ era: 'Somewhere' }).some((x) => x.rule === 'page-hook'));
+        check('page: an unknown field is named', checkPage({ ...page, minutes: 20 }).some((x) => x.rule === 'page'));
+        check('page: a mood outside the twelve is named', checkPage({ ...page, tags: ['contemplative', 'sad'] }).some((x) => x.rule === 'page-tags') && MOOD_TAGS.length === 12);
+        check('page: one theme is too few', checkPage({ ...page, themes: ['Wealth'] }).some((x) => x.rule === 'page-themes'));
+        check('page: a level outside 1 to 5 is named', checkPage({ ...page, pace: 6 }).some((x) => x.rule === 'page-pace'));
+        check('page: a level needs to say how it was measured', checkPage({ ...page, measured: undefined }).some((x) => x.rule === 'page-measured'));
+        check('page: pacing may not give hours or minutes', checkPage({ ...page, pacing: 'About forty minutes of reading.' }).some((x) => x.rule === 'page-pacing'));
+        check('page: a quotation on the page is named', checkPage({ ...page, hook: 'The book says \u201cthink rich\u201d.' }).some((x) => x.rule === 'page-quotation'));
+        check('page: checkLong carries the page violations', checkLong({ ...noted, page: { ...page, hook: undefined } }).some((x) => x.rule === 'page-hook'));
+        check('note: a note on some sections but not all is named', checkLong({ ...noted, sections: [longRead.sections[0], ...noted.sections.slice(1)] }).some((x) => x.rule === 'note'));
+        check('note: a note over the cap is named', checkLong({ ...noted, sections: [{ ...noted.sections[0], note: Array.from({ length: LIMITS.long.maxNoteWords + 1 }, () => 'word').join(' ') }, ...noted.sections.slice(1)] }).some((x) => x.rule === 'note'));
+        check('note: a quotation in a note is named', checkLong({ ...noted, sections: [{ ...noted.sections[0], note: 'He said \u201cno\u201d.' }, ...noted.sections.slice(1)] }).some((x) => x.rule === 'quotation'));
         check('long: checkLong names a title that walks the structure', checkLong({ ...longRead, sections: [{ title: 'Chapter 3 and onward', paragraphs: [para] }, ...longRead.sections.slice(1)] }).some((x) => x.rule === 'structure'));
 
         writeLong(longRead);
@@ -283,6 +301,21 @@ try {
         const stamp = readJson(manifest).generatedAt;
         const again = run('summaries/build.mjs', buildArgs);
         check('long: a rebuild that changes nothing leaves the manifest byte for byte', again.status === 0 && readJson(manifest).generatedAt === stamp && readFileSync(manifest, 'utf8') === readFileSync(native, 'utf8'));
+
+        check('long: a read with no page or notes carries no page and plain parts', t && t.page === null && Array.isArray(t.parts) && t.parts.length === LIMITS.long.minSections && t.parts.every((p) => !('note' in p)), JSON.stringify(t?.parts));
+
+        // With a page and notes: the manifest carries both, and every part starts on its own heading.
+        writeLong(noted);
+        const rp = run('summaries/build.mjs', buildArgs);
+        check('parts: build exits 0 with a page and notes', rp.status === 0, tail(rp));
+        const tp2 = readJson(manifest).titles.find((x) => x.id === PUBLIC_DOMAIN_ID);
+        const text2 = readFileSync(textFile(PUBLIC_DOMAIN_ID), 'utf8');
+        const tokens = loadTextProcessing().parseText(text2).tokens;
+        check('parts: the manifest page keeps the shown fields and drops measured', tp2?.page && tp2.page.hook === page.hook && tp2.page.pace === 3 && !('measured' in tp2.page) && JSON.stringify(Object.keys(tp2.page)) === JSON.stringify(['hook', 'era', 'tags', 'pacing', 'themes', 'pace']), JSON.stringify(tp2?.page));
+        check('parts: one part per section, in order, with its title and note', tp2?.parts?.length === noted.sections.length && tp2.parts.every((p, i) => p.label === noted.sections[i].title && p.note === noted.sections[i].note && (i === 0 || p.startIndex > tp2.parts[i - 1].startIndex)), JSON.stringify(tp2?.parts));
+        check('parts: each part starts on its numbered heading in the reader\'s own words', tp2?.parts?.every((p, i) => tokens[p.startIndex]?.word === `${i + 1}.` && tokens[p.startIndex + 1]?.word === noted.sections[i].title.split(' ')[0]), JSON.stringify(tp2?.parts?.map((p) => tokens[p.startIndex]?.word)));
+        check('parts: longParts throws when a heading is missing', (() => { try { longParts(text2.replace('\n\n2. ', '\n\nTwo. '), noted, loadTextProcessing()); return false; } catch { return true; } })());
+        check('parts: the native copy matches the served manifest', readFileSync(manifest, 'utf8') === readFileSync(native, 'utf8'));
 
         writeLong({ ...longRead, sections: longRead.sections.slice(0, 2) });
         const bad = run('summaries/build.mjs', buildArgs);

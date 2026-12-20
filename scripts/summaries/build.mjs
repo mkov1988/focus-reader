@@ -46,7 +46,7 @@
  *
  * Manifest (v 1): { v, generatedAt, titles: [ { id, slug, title, shelfTitle,
  * fullTitle, author, textUrl, words, sha256, cards, form, sections, status,
- * checked, hidden, rights, faith, buyUrl, rank, vibe } ] }, sorted by rank
+ * checked, hidden, rights, faith, buyUrl, rank, vibe, page, parts } ] }, sorted by rank
  * ascending, null ranks last, ties by id. generatedAt moves only when the
  * titles do, so a rebuild that changes nothing leaves both files byte for
  * byte as they were (a deploy rebuilds them and must not dirty the tree).
@@ -57,12 +57,16 @@
  * error by name before any file is written. shelfTitle is the only name an
  * app may show for a title (Key Ideas from ..., LEGAL.md). vibe is the app's
  * vibe page the title is listed on (lib.mjs vibeOf), or null for search only.
+ * page and parts are what the app's book page shows (a long read's `page`,
+ * and each section's heading as a word index with its title and note,
+ * lib.mjs longParts); null for a title with no long read and for a hidden
+ * one, so a pulled title takes its page with it.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, renameSync, unlinkSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadTextProcessing } from '../lib/load-ts.mjs';
-import { resolvePaths, arg, loadSource, renderText, renderLongText, checkLong, shelfTitle, gateScan, slugify, shortTitle, readJson, vibeKeys, vibeOf, ID_BASE, PATHS } from './lib.mjs';
+import { resolvePaths, arg, loadSource, renderText, renderLongText, checkLong, longParts, shelfTitle, gateScan, slugify, shortTitle, readJson, vibeKeys, vibeOf, ID_BASE, PATHS } from './lib.mjs';
 
 const SHIPPED_STATUSES = new Set(['ok', 'needs-check']);
 
@@ -89,6 +93,8 @@ function idList(name) {
     return [...new Set(ids)];
 }
 
+/** The book page fields the app reads, in a fixed order (measured stays in the source). */
+const pageOf = (p) => Object.fromEntries(['hook', 'era', 'tags', 'pacing', 'themes', 'language', 'pace'].filter((k) => p[k] !== undefined).map((k) => [k, p[k]]));
 const sortIds = (ids) => [...new Set(ids)].sort((a, b) => a - b);
 
 const paths = resolvePaths(process.argv);
@@ -212,6 +218,7 @@ for (const { entry, card, long, vibe } of shipped) {
     const isHidden = hiddenSet.has(id);
     let words = 0;
     let sha256 = null;
+    let parts = null;
     if (!isHidden) {
         // LF only, no trailing or leading blanks on a line, one blank line
         // between paragraphs: byte noise inside a card field must not reach
@@ -226,6 +233,13 @@ for (const { entry, card, long, vibe } of shipped) {
         }
         tp ??= loadTextProcessing();
         words = tp.parseText(text).tokens.length;
+        if (long) {
+            try {
+                parts = longParts(text, long, tp);
+            } catch (err) {
+                fail(`${id}: ${err.message}`);
+            }
+        }
         sha256 = createHash('sha256').update(text).digest('hex');
         const file = path.join(paths.textDir, `${id}.txt`);
         if (existsSync(file) && readFileSync(file, 'utf8') !== text) {
@@ -255,6 +269,8 @@ for (const { entry, card, long, vibe } of shipped) {
         buyUrl: entry.amazon_url ?? null,
         rank: entry.rank ?? null,
         vibe,
+        page: !isHidden && long?.page ? pageOf(long.page) : null,
+        parts: isHidden ? null : parts,
     });
 }
 
