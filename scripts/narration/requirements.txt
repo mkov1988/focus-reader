@@ -6,7 +6,7 @@
 # build first (https://pytorch.org/get-started/locally/) and pip will keep it.
 kokoro>=0.9.4
 soundfile>=0.12
-torch>=2.2
+torch>=2.2,<2.16   # 2.16 dropped torch.jit.script, which the spaCy stack under Kokoro still calls
 
 # Optional, only for `verify.mjs --deep` re-transcription spot checks:
 # openai-whisper

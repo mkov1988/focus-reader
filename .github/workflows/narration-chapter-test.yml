@@ -58,7 +58,9 @@ jobs:
 
       - name: Python deps (CPU torch + kokoro)
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          # torch held below 2.16: 2.16 (2026-12-17) dropped torch.jit.script, which
+          # the spaCy stack Kokoro's G2P loads still calls (run 50582929394).
+          pip install --quiet "torch<2.16" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet kokoro>=0.9.4 soundfile
 
       - name: Fetch book text from the serving origin (exact mirror bytes)

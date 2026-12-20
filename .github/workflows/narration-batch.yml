@@ -143,7 +143,9 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - name: Python deps
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          # torch held below 2.16: 2.16 (2026-12-17) dropped torch.jit.script, which
+          # the spaCy stack Kokoro's G2P loads still calls (run 50582929394).
+          pip install --quiet "torch<2.16" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet kokoro soundfile
           # Kokoro's English G2P (misaki) pip-installs the spaCy model from a
           # GitHub release at first import. That download answered HTTP 504 for
@@ -235,7 +237,9 @@ jobs:
       - name: Speech-to-text for --hear-slow
         if: ${{ github.event.inputs.hear_slow == 'true' }}
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          # torch held below 2.16: 2.16 (2026-12-17) dropped torch.jit.script, which
+          # the spaCy stack Kokoro's G2P loads still calls (run 50582929394).
+          pip install --quiet "torch<2.16" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet openai-whisper
       - name: Verify
         run: node scripts/narration/verify.mjs --ids="${{ matrix.id }}" --voices="${{ matrix.voice }}" ${{ github.event.inputs.hear_slow == 'true' && '--hear-slow' || '' }}
